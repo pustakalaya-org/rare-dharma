@@ -1,0 +1,894 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-ic-242429-text/introduction-6.html">
+<link rel="prev" href="introduction-5.html">
+<link rel="next" href="introduction-7.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=62df96ec17"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION (6) - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction-6_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION (6)
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Sacred Books of the East: The Laws of Manu (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (5)
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION (6)
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction-6.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION (6)
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction-6_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (6)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="introduction-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (7)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (8)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (9)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (10)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (11)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (12)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (13)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (14)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (15)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (16)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (17)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (18)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (19)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (20)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-creation.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE CREATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-creation-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE CREATION (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-creation-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE CREATION (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-creation-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE CREATION (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sources-of-the-law.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. SOURCES OF THE LAW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="studentship.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. STUDENTSHIP
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="studentship-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. STUDENTSHIP (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="studentship-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. STUDENTSHIP (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="studentship-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. STUDENTSHIP (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="studentship-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. STUDENTSHIP (5)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="studentship-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. STUDENTSHIP (6)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-marriage.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. HOUSEHOLDER; MARRIAGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-marriage-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. HOUSEHOLDER; MARRIAGE (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-marriage-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. HOUSEHOLDER; MARRIAGE (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. HOUSEHOLDER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-daily-rites.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. HOUSEHOLDER; DAILY RITES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-sraddhas.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. HOUSEHOLDER; SRADDHAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. HOUSEHOLDER (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-sraddhas-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. HOUSEHOLDER; SRADDHAS (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-sraddhas-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. HOUSEHOLDER; SRADDHAS (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. HOUSEHOLDER (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-sraddhas-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. HOUSEHOLDER; SRADDHAS (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-sraddhas-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. HOUSEHOLDER; SRADDHAS (5)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-subsistence.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. HOUSEHOLDER; SUBSISTENCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-rules-for-a-snataka.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. HOUSEHOLDER; RULES FOR A SNATAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="veda-study.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. VEDA-STUDY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="veda-study-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. VEDA-STUDY (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="veda-study-rules-for-a-snataka.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. VEDA-STUDY; RULES FOR A SNATAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rules-for-a-snataka.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. RULES FOR A SNATAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rules.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. RULES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rules-for-a-snataka-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. RULES FOR A SNATAKA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rules-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. RULES (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lawful-and-forbidden-food.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. LAWFUL AND FORBIDDEN FOOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="impurity.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. IMPURITY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="impurity-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. IMPURITY (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="purification.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. PURIFICATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-hermit-in-the-forest.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. THE HERMIT IN THE FOREST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hermit-in-the-forest-the-ascetic.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. HERMIT IN THE FOREST; THE ASCETIC
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="punishment.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. PUNISHMENT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-king.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. THE KING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-king-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. THE KING (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-king-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. THE KING (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-king-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. THE KING (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-king-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+44. THE KING (5)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction-6_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (6)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction-6">INTRODUCTION (6)<a class="headerlink" href="#introduction-6" title="Permanent link">&para;</a></h1>
+<h2 id="introduction-6_1">INTRODUCTION (6)<a class="headerlink" href="#introduction-6_1" title="Permanent link">&para;</a></h2>
+<p>x %, .w^cience of government, ‘ because the science of dialectics or reasoning is a subdivision of the threefold (Vedic lore1), while Manu V II, 43 enumerates five branches of learning, or at least four, if either Medhatithi s or Narayawa s explanation of the term atmavidya, rendered in the transla­ tion by ! the knowledge of the (supreme) Soul,’ is accepted2. Again, we hear, Kamandaki XI, 67, that Manu fixed the number of ministers (amatya), which the king must appoint, at twelve.</p>
+<p>But according to Manu VII, 54&gt; no more than seven or eight are required.</p>
+<p>These quotations show that Kamandaki knew a work, attributed to Manu, which con­ tained rules on the duties of kings, and in some respects agreed with the seventh chapter of our Manu-smrfti.</p>
+<p>If I conclude that this must have been the old Mfinava Dharma-sfitra, it is because Kamandaki twice alludes to it by the title Manava/z, literally 1 those who study a work proclaimed by Manu,5 or, more freely rendered, ‘ the M&amp;nava school.’</p>
+<p>It is a very common practice of Indian authors to refer in this manner to the books restricted to special schools. But I know of no case wrhere the doctrines of the Manava Dharmarastra, or of any other work which is destined for all Aryans and acknowledged as authorita­ five by all, are cited in the same or in a similar way. Nor is it usual to contrast, as Kamandaki does, the rules taught by Manu with those of other teachers and afterwards to reject them3.</p>
+<p>If a Hindu writer on law finds it necessary to set aside an opinion of Manu, he either passes by it in silence or he interprets the passage where it occurs in accordance with the principles of some other Smrfti with fwr f? *rppn: 1 ^rwr tut</p>
+<p>*mi 11 311</p>
+<p>With respect to Medhfltithi’s and N&amp;r&amp;yawa’s explanations, sec the note to the translation. X will add that Kara. Nit. II, 7, f g 1 i+f<sup id="fnref:p33-1"><a class="footnote-ref" href="#fn:p33-1">1</a></sup><sup id="fnref:p33-2"><a class="footnote-ref" href="#fn:p33-2">2</a></sup> which he himself agrees.</p>
+<p>Hence it is not doubtful that Kamandaki’s references point to a work of Manu which, though highly esteemed, did not hold the same paramount position as Blm'gu’s version of Manu’s laws.</p>
+<p>In other words, Kamandaki’s Manu must have been the property of a particular school, and that was just the case with the Manava Dharma-sfttra.</p>
+<p>The fact that all the known Dharma-sutras contain a more or less detailed description of the duties of kings agrees well with this supposition, and so does the circumstance that Kamandaki’s Nitisara is either really an ancient work, composed long before the beginning of our era, or at least a later recension of such an old book1. These are all the certain indications of the fonnci existence ot a M&amp;nava L)harma-shtra which I have been able to find.</p>
+<p>It is possible that the same work is also alluded to in some verses of the twelfth and thirteenth 1 aryans of the Mahabharata.</p>
+<p>But this question is, as we shall see below, surrounded with great difficulties, and its solution somewhat doubtful.</p>
+<p>Among the passages, dis­ cussed above, none are so important as Vasishbfca’s quota­ tions.</p>
+<p>The remainder contribute, however, to give a more definite idea of the range of subjects included in the lost work, and they confirm the conclusion, drawn from the foimer, that the Manava Dharma-sutra closely resembled our Manu-smHti. The investigations concerning the last point, the question if any traces of a connexion of our Manu-smrz'ti with the writings of the Manava school are discoverable, have hitherto led, as stated above, to a negative result.</p>
+<p>They were, of course, directed to a comparison of the Manava G/vhya-sutra with the Dharmarastra, as both works of<sup id="fnref:p34-1"><a class="footnote-ref" href="#fn:p34-1">3</a></sup></p>
+<p>isity frequently treat of the same subjects.</p>
+<p>On com­ paring the corresponding portions of the rivo works, Pro­ fessor Jo lly1 found no special agreement with respect to the ages prescribed for the performance of the Sawzskaras, with respect to the marriage-rites and to the rules for the conduct of students and of Snatakas.</p>
+<p>Nor was he able to discover in the Manu-smrzti any of the curious technical terms and phrases used in the Grfhya-sutra, while -the somewhat closer resemblance in the Mantras of the Vauvadeva ceremony and in a few other points turned out to be without conclusiveness on account of the concurrent agreement of other Grfhya-sfitras.</p>
+<p>Dr. von Bradke’s re­ examination of the question 2 did not yield any other result. I can only bear witness to the general correctness of these remarks.</p>
+<p>Though it is possible to adduce some passages, not mentioned by Professor Jo lly3, in which the Grzhya-sutra shows a special affinity with the Snw'ti, the very<sup id="fnref:p35-1"><a class="footnote-ref" href="#fn:p35-1">4</a></sup><sup id="fnref:p35-2"><a class="footnote-ref" href="#fn:p35-2">5</a></sup><sup id="fnref:p35-3"><a class="footnote-ref" href="#fn:p35-3">6</a></sup><sup id="fnref:p35-4"><a class="footnote-ref" href="#fn:p35-4">7</a></sup><sup id="fnref:p35-5"><a class="footnote-ref" href="#fn:p35-5">8</a></sup><sup id="fnref:p35-6"><a class="footnote-ref" href="#fn:p35-6">9</a></sup></p>
+<p>iccurrence of Mantras, peculiar to the MaitrayazziyaiVlanava school in the Manu-sm^zti, do not permit us to consider them as decisive for the settlement of the question. On the other hand, this negative result does not preclude the possibility that the supposed connexion between the original of the Manu-smrz'ti and the Manava school may nevertheless have existed.</p>
+<p>For the examples of the Haira- /zyakeras and Madhyawzdinas show that the Sutras, adopted by a school, are not always composed by one and the same teacher, but sometimes are made up of fragments loriginally belonging to different authors.</p>
+<p>In the case of the M&amp;dhyawzdinas the author of the Srauta-sutra is a Katyayana, while the Grzhya-sittra bears the name of a PHraskara.</p>
+<p>In the case of the Hairazzyakeras the Dharma-sfitra, though it is ascribed to Hirazzyakerin Satyasharf/za, is in reality the work of Apastamba, and differs both in its language and in its contents very much from the Grzhya-sfitra</p>
+<p>Moreover, the Hairawyake^a A'ayanasutra has been taken over, as its colophon clearly proves, from the Bharadv^as.</p>
+<p>It is, therefore, still possible that the ancient Manava Dharma-sCitra was considered as the ^ special property of the Manavas, but was not composed by the same teacher as the Grzhya-sutra, or that, though both works had the same author, the materials for their composition were borrowed from different sources.</p>
+<p>Either supposition would explain the discrepancies between the two works.</p>
+<p>If we now could show that some other work belonging to the Manava K zrazza shows a special affinity to the Manu-smz'z’ti, the view that the original of the latter was first the property of that school might be still upheld. A renewed examination of the various treatises, studied and claimed as their own by the M&amp;navas, has convinced me that such a connecting link is actually found among them.</p>
+<p>This is the Araddhakalpa, a description of the ordinary funeral sacrifices which the Manava Grzhya-sutra does not treat in detail, but barely touches in the sections on the AshMka rites (II, 8-9).</p>
+<p>If this treatise has not been taken info consideration by Professor Jolly and<sup id="fnref:p36-1"><a class="footnote-ref" href="#fn:p36-1">10</a></sup> ^^TDr. von Braclke, the reason is that it is not contained in Professor Haug’s collection of the Manava Sfitras, the only one which has hitherto been accessible to European students.</p>
+<p>In my copy of the works of the Manava school it stands after the Pravaradhyaya k</p>
+<p>It consists of four short Khawffas.</p>
+<p>The first begins with the words, ‘ Now we will explain the rules for the funeral sacrifices,’ and treats of the following points : the invitation of qualified Brahmazzas, their hospitable reception with the Arghya in the house of the sacrificer, the invocations asking the Vbvcdevas and the manes to attend, and the burnt oblations offered to Soma, Yama, and Agni.</p>
+<p>The Mantras which are to be used seem, if not all, at least for the greater part, to have been taken from the Maitrdyazzi Sawhita.</p>
+<p>This section shows hardly any special agreement with the Manu-smrzti, except in the rule, known also from other Dharma-sutras, which prescribes the entertainment of two guests at the rite in honour of the gods, and of three at the offering to the manes or of one on either occasion, as well as in the number and the deities of the burnt oblations which precede the Xraddha (Manu III, 123, 211).</p>
+<p>But the second Khazzffa, which contains the description of the Nraddha ceremony, opens with a couple of verses, the first of which corres­ ponds almost literally2 with Manu III, 274.</p>
+<p>Tl^e^inly im­ portant difference is that at the end the words ‘ in the rainy season and under (the constellation) „MagM/z ’ take the place of Manu’s ‘ when .the shadow pf the elephant falls towards the east.1</p>
+<p>It! must be noted that, though Vishzzu LX X V III, 52-53 and VasishZ/za XI, 40 have passages which contain similar prayers of the manes, their wording differs very considerably from that of the Xniddhakalpa and of<sup id="fnref:p37-1"><a class="footnote-ref" href="#fn:p37-1">11</a></sup><sup id="fnref:p37-2"><a class="footnote-ref" href="#fn:p37-2">12</a></sup><sup id="fnref:p37-3"><a class="footnote-ref" href="#fn:p37-3">13</a></sup></p>
+<p>Manu-sm/ z'ti.</p>
+<p>The second verse^ bears a faint resem­ blance to Manu III, 202, as it declares that water offered in vessels of gold, silver, or Udumbara ‘ becomes imperish­ able.’</p>
+<p>The following prose portion has little in common with Manu s 1 ules.</p>
+<p>Curiously enough, it prescribes that the funeral cakes are to be offered after the guests have finished their meal, a custom which Manu III, 261 attri­ butes to 1 some.’</p>
+<p>The section closes with some Slokas2, the last of which is nearly identical with Manu III, 283.</p>
+<p>The chief difference is, that in the first line the word Sraddhe, ‘ at a Sraddha,’ occurs instead of snatva, ‘ after his bath.’</p>
+<p>The second var. lect. samahita/z, ‘ with a concentrated mind,’ instead of dvifottama/z, ‘ a Brahma;za,’ is found in the Southern MSS. of Manu.</p>
+<p>1. he next section, which is not numbered in the colophon as Khanda 3, but separately, treats of the Abhyudaya, or Wz'ddhi-jr&amp;ddha, the funeral oblations which must be offered on all joyful occasions, such as the celebration of the birth of a son, a wedding, and so forth3.</p>
+<p>As Manu mentions this variety of the Sraddha only incidentally, III, 254, the contents of this Khanda find no counterpart in the Snw ’ti.</p>
+<p>But among its numerous Slokas one line agrees literally with Manu IX, 186 ah</p>
+<p>The fourth and last section of the Kalpa, which is marked as the Paruishta, the addenda, gives miscellaneous rules regarding the times when Sraddhas may be performed, the manner in which the fulfilment of certain special wishes may be secured, and the persons to be entertained on such occasions.</p>
+<p><em>Scan pages 33–38 of the <a href="https://www.indianculture.gov.in/rare-books/title=The_Sacred_Books_of_the_East:_The_Laws_of_Manu/nid=242429">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p33-1">
+<p>The science of dialectics (is) a means of fully recognising the ScAil or Self,’ speaks in favour of Narayawa’s explanation, and that it would perhaps have been better if I had placed the latter in the text.&#160;<a class="footnote-backref" href="#fnref:p33-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-2">
+<p>As the learned editor of the Nitisaia (Preface, p. 2) asserts that its author was a Buddhist, it might be conjectured that the latter treated Manu with smnjl respect, because he belonged to a heterodox sect. But it ought to be noted that no proof is offered for the above (assertion, and that the work contains no trace of Buddhism.&#160;<a class="footnote-backref" href="#fnref:p33-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-1">
+<p>The work claims to be the composition of a pupil of A'anclragupta’s famous number A awakya Kanrilya or Kau/alya, to'whom a portion of the Mahgaia- ^arawa !S decimated, and who is frequently referred to as the Guru or teacher, though there is no clear evidence corroborating this statement, there is also none to rebut it.</p>
+<p>In favour of this claim speaks the fact that the name of the £utior is a nomen gentile,</p>
+<p>fo r among the ancient writers the practice of signing I en books with the family-name is almost universal. Later it seems to Manu ^l^dli^0 ^ bUSe‘</p>
+<p>Nftis&amp;ra is quoted by the oldest commentator of great differences which occur in other sections 4, the absence of an agreement in particularly characteristic rules6, and the&#160;<a class="footnote-backref" href="#fnref:p34-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-1">
+<p>On the Vish/zu Dharma-sutra and the KaMaka; Transactions of the Royal Bavarian Academy, 1879, ii, p. 82 seq.&#160;<a class="footnote-backref" href="#fnref:p35-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-2">
+<p>Journal of the German Oriental Society, vol. xxxii, p. 438.&#160;<a class="footnote-backref" href="#fnref:p35-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-3">
+<p>Among the rules which specially agree, I may mention one from the section on the Initiation, Man. Gri. Su. I, 23 (end),</p>
+<p>HTlj</p>
+<p>["T ty ] I [Skt.] *nir 1</p>
+<p>tjfef trmwt ^&#160;<a class="footnote-backref" href="#fnref:p35-3" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-4">
+<p>Next he shall go out to beg, first, to his mother and to other females who are friendly, or to as many as may be near.’</p>
+<p>These Sfitras correspond to Manu II, 50, * Let him first beg food of his mother, or of his sister, or of his own maternal aunt, or of (some other) female who will not disgrace him (by a refusal).’ I am not aware that this rule occurs in any other Smrfti.&#160;<a class="footnote-backref" href="#fnref:p35-4" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-5">
+<p>Among the very great discrepancies I would point to such as those occurring in the section on the marriage-rites. The Manu-sm/*/ti III, 20-34, describes the well-known eight modes by which a woman may be obtained from her family. But the Manava Grfhya-s&amp;tra I, 7-8, knows two only, the Brahma and the .Saulka rites, the latter of which corresponds to the Asura or Manusha rite of the other SmWtis, and sanctions the purchase of the bride from her parents.&#160;<a class="footnote-backref" href="#fnref:p35-5" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-6">
+<p>The absence of an agreement in characteristic rules is particularly notice able in the chapter on the study of the Veda and the stoppages of the Veda study.</p>
+<p>There the general rules, e.g. regarding the beginning, length, and end­ ing of the school-term, which are found also in other Smrjtis, agree in both w'orks. But none of those special prescriptions which the Manava Gr/liya-sutra, gives for the time when .and the ceremonies with which particular portions of the Maitraya;ri Sawhila are to be learnt can be traced in the Manu-smrrti.&#160;<a class="footnote-backref" href="#fnref:p35-6" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-1">
+<p>Sacrod Books of the East, vol. ii, p. xxiii.&#160;<a class="footnote-backref" href="#fnref:p36-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-1">
+<p>My MS. of the writings of the Manava JCa.ra.na., which was copied' in 1864-65 at Nasik, includes, besides the SamhitS. and the Upanishad, counted as the fifth Kano's, all the portions of the .Srauta-sfitra, known from Professor Haug’s [Skt.] together with the Kuril fira or Kumarila Bhasliya and portions of a later vWtti by Mirra Balakrishna, as well as the Grfhya-sutia with its Ilhashya, the Pdrawakhya, by Bha//a Ash/Svakra (not by Kumarila, as I conjectured in West and Bidder's Digest, p. 46, note a), and the .Sraddhakaipa.&#160;<a class="footnote-backref" href="#fnref:p37-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-2">
+<p>’srfq</p>
+<p>ijqreft&#160;<a class="footnote-backref" href="#fnref:p37-2" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-3">
+<p>'IB#</p>
+<p>qfnj ’q mrrcj qr 11 It consists chiefly of qtfir 7 ^ 1 [Skt.] ^ ^ (sic) n Tflyfri?: ftrrTrf n (sic) i errim fgaraf srnnt tiqqFifsr: fh^iTir s*rcf?TT: 1 77^mHtfrT fflfrT II 5ERTH: II \: J3e8innins ^ iTrsn* colophon, sfis n r^ n r Tsuf f r j fife:&#160;<a class="footnote-backref" href="#fnref:p37-3" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="introduction-5.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: INTRODUCTION (5)">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+INTRODUCTION (5)
+</div>
+</div>
+</a>
+<a href="introduction-7.html" class="md-footer__link md-footer__link--next" aria-label="Next: INTRODUCTION (7)">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+INTRODUCTION (7)
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

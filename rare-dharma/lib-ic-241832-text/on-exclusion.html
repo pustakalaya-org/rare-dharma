@@ -1,0 +1,639 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-ic-241832-text/on-exclusion.html">
+<link rel="prev" href="chap-ix.html">
+<link rel="next" href="chap-xi.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=62df96ec17"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>11. ON EXCLUSION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#111-on-exclusion" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+11. ON EXCLUSION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Elements of Hindu Law (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="elements.html" class="md-nav__link">
+<span class="md-ellipsis">
+ELEMENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chap-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CHAP. II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-adoption.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. ON ADOPTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chap-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAP. IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chap-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAP. V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="paternal-relation.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. PATERNAL RELATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-slavery.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. ON SLAVERY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chap-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAP. VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="held-in-skealt-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. HELD IN SKEALT V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chap-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAP. VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chap-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAP. IX
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+11. ON EXCLUSION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="on-exclusion.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+11. ON EXCLUSION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#111-on-exclusion" class="md-nav__link">
+<span class="md-ellipsis">
+11.1 ON EXCLUSION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chap-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAP. XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chap-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHAP. XII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#111-on-exclusion" class="md-nav__link">
+<span class="md-ellipsis">
+11.1 ON EXCLUSION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-11-on-exclusion">Chapter 11: ON EXCLUSION<a class="headerlink" href="#chapter-11-on-exclusion" title="Permanent link">&para;</a></h1>
+<h2 id="111-on-exclusion">11.1 ON EXCLUSION<a class="headerlink" href="#111-on-exclusion" title="Permanent link">&para;</a></h2>
+<p>fold point of view.</p>
+<p>This we leai’n from a case that was before the Sudder Dewanny Adawlut in 1 8 1 4, in which the official Pandits, having been referred to, distinguished between “ those which involve partial, and temporary de- “ gradation; and those which are followed by loss of “ caste — observing that “ in the former state, that of par- “ tial degradation, when the offence which occasions it is “ expiated, the impediment to succession is removed; but “ in the latter, where the degradation is complete, al- “ though the sinfulness of the offence may be removed by “ expiatory penance, yet the impediment to succession still “ remains; because a person finally excluded from his “ tribe must ever continue to be an outcaste.’X1)</p>
+<p>In the case alluded to, the party in question having been guilty of a scries of profligate and abandoned conduct, having “ been shamefully addicted to spirituous liquors ; having a been in the habit of associating and eating with persons “ of the lowest description, and most infamous character; “ having wantonly attacked and wounded several people “ at different times; having openly cohabited with a “ woman of the Mahomedan persuasion ; and having set “ fire to the dwelling-house of his adoptive mother, “ whom he had more than once attempted to destroy by “ other means,” the Pandits declared, that “ of all the of- “ fences proved to have been committed by Sheanauth, one only, namely, that of cohabiting with a Mahomedan “ woman, was of such a nature, as to subject him to the<sup id="fnref:p250-1"><a class="footnote-ref" href="#fn:p250-1">1</a></sup><sup id="fnref:p250-2"><a class="footnote-ref" href="#fn:p250-2">2</a></sup></p>
+<p>2 2 3</p>
+<p>F R O M</p>
+<p>I N H E R I T A N C E. of this opinion was the Court.</p>
+<p>The power to degrade is, in the first instance, with the caste themselves, assembled for the purpose; from whose sentence, if not acquiesced in&gt; there lay an appeal to the King’s Courts^1)</p>
+<p>In the case that has been cited, the question arose incidentally, upon a claim of inheritance ; and that case shews that the power amounts to a species o f censorship, applicable to the morals of the people, in instances to which the law, strictly speaking, would not perhaps otherwise extend. The sentence can be inflicted only for offences committed by the delinquent in his existing state;(-) and, where the offence is of an inferior nature, to justify it, it must have been repeated.(1 2 3 * 5)</p>
+<p>What distinguishes degradation from other causes of exclusion is, that it extends its effects to the son, who is involved in his father's forfeiture, if born subsequent to the act occasioning it.(-*)</p>
+<p>Bom before, he ls entitled to inherit, and takes, as though his father were</p>
+<p>Whereas, in every other instance of exclusion, the son, if not actually in the same predicament with his father, succeeds, maintaining h i m t h e same right extend­ ing as far as the great-grandson.(6)</p>
+<p>And, with regard to the father, or delinquent himself, where the exclusion from inheriting is not for natural defects, the cause must have arisen, previous to the division, or descent of the</p>
+<p>(1 ) Append, p. 339.—E.</p>
+<p>(i)D ovala, 3 Dig. 304.—Vi»bnu, Id. 310.</p>
+<p>Daya Crama SangTaha, ch. III. vii. l i t.</p>
+<p>(5 ) S Dig. 321.</p>
+<p>(6 ) Jim. Vah.ch. V. &#36; 19.— Mil. on Inh. ch. II, wet. x, &#36; 3.<sup id="fnref:p251-1"><a class="footnote-ref" href="#fn:p251-1">3</a></sup> property; if it do not occur till after, the succession is not divested by it.Q</p>
+<p>Hence, adultery in the wife, during coverture, bars her right o f inheritance ;(2) but, if it have once vested in her, it does not appear that she holds it, like our widows, in most instances o f copyhold dower, dum casta fuerit only; though, according to an opinion o f great respectability, for loss o f caste, unexpiated by pe­ nance, and unredeemed by atonement, it is forfeited.(3) In general, the law o f disqualification applies alike to both sexes.Q</p>
+<p>It appearing, then, that the incapacity to inherit, except in the instance o f the outcaste, is personal m erely; that one excluded may be said, in every case, to be entitled to be maintained ;(5) and that, in most, it is in his power, at any time, to restore himself to his rights;— whatever may be thought o f the wisdom o f some o f these pro­ visions, it cannot be said that they are universally des­ titute o f justice, or, in any instance, totally devoid of humanity.</p>
+<p>Nor, in comparing this part o f the law with our own, ought w'e to forget, that the latter has made none, for preventing the absolute disinheriting o f children by will.</p>
+<p>It has before appeared, (6) that, on entry into either of the two religious orders, the devotee (like the professed</p>
+<p>( t ) Mit; on Inh. ch. II. sect. x. 6. note.<sup id="fnref:p252-1"><a class="footnote-ref" href="#fn:p252-1">4</a></sup><sup id="fnref:p252-2"><a class="footnote-ref" href="#fn:p252-2">5</a></sup></p>
+<p>2 25</p>
+<p>F R O M</p>
+<p>I N H E R I T A N C E. Wonk with us before the Reformation) becomes civiliter tnortuus; and the next heir succeeds, as though he were</p>
+<p>And, as the devotee himself, ab­ naturally deceased. (*) dicating secular concerns, is incapacitated from inheriting, so is, very properly, the religious 'pretender, and the eventual apostate.</p>
+<p>Under the former term may be included hypocrites and impostors, used synonymously for those who, usurping sacred marks, practise austerities w*th an interested design. (2) d he remaining cause of exclusion to be noticed is, an 1)1competent marriage; that is, where the husband and wde are descended from the same stock.</p>
+<p>Such a marriage being incongruous, the issue of it cannot inherit, excepting among Sudras.</p>
+<p>And the consequence is the same, where the marriage has not been according to the order of class.(3) The heir, or heirs, under no disability, having suc­ ceeded to the inheritance, it is next to be seen, to what charges this is liable.</p>
+<p>(.1) Menu, ch. IX. ei l , 212.</p>
+<p>VaBishta, Mit. on Iub. ch. II. sect. s. § 3.</p>
+<p>S Dig. 3. 7.— Calyayaua, Id. 326.</p>
+<p>(t)D evala, 3 Dig. 304. 315.</p>
+<p>menu, ch. IV. 200. 211.</p>
+<p>Id. ch. VII. 154.</p>
+<p>Jim. Vah.ch. V 14.— 3 Dig- 327.</p>
+<p>2 2 6</p>
+<p>C H A P . X.</p>
+<p>C H A R G E S ON THE I N H E R I T A N C E. h e charges, to which the inheritance is liable, are of three kinds.</p>
+<p>First, debts, and other obligations, in the nature of legacies.</p>
+<p>Secondly, certain specific duties to be provided for out of it, where it has descended to a single heir, and out o f the common fund, where it has vested by survivorship, in undivided parceners.</p>
+<p>Thirdly, maintenance, of all requiring, and entitled to it.</p>
+<p>1. The first charge to be noticed is the payment o f debts;</p>
+<p>an obligation which the Hindu law inculcates upon the heir, as of importance to the peace of the de­ ceased, equally with the performance of his funeral cere­ monies ;— the two together constituting the true consi­ deration for inheritance.</p>
+<p>The most general position re­ specting it is, that debts follow the assets into whose­ soever hands they com c;(') the obligation to pay at­ taching, not upon the death only o f the ancestor, but on his becoming an anchoret, or having been so long absent from home, as to let in a presumption o f death. (2)</p>
+<p>But, to be thus binding', a debt must have been incurred on a good consideration.</p>
+<p>This excludes such as have arisen from gaming, or the purchase of spirituous liquors ; except 1<sup id="fnref:p254-1"><a class="footnote-ref" href="#fn:p254-1">6</a></sup></p>
+<p>CHARGES ON Till-. I N H E R I T A N C E.</p>
+<p>227 in privileged times, when excesses may be indulged. (‘) Debts due for tolls and fines are also excepted; (;) the reason o f which may be, that they are to be regarded as ready money payments, for which credit will have been given, at the risk of him by whom they ought to have been received.</p>
+<p>And, where the consideration of a debt may have been such, as in its nature to charge the. com­ mon fund, as for the nuptials of any of the family, the expense attending them must have been reasonable, ac­ cording to the usage and means of the fam ily; beyond which, if carried to excess, he, who so imprudently con­ tracted it will be alone liable, unless it have been adopted by the rest. (3)</p>
+<p>Contracted fairly, for the use o f the family, by whatsoever member of it not forbidden, it binds the whole. (*)</p>
+<p>Much as is said every where of the religious tie the son is under, to pay the debts of his an­ cestor, it seems settled at Bengal, that it has no legal force, independent ot assets.(*)</p>
+<p>But, to the Southward, the doctrine of the Mitacshara, supported by the Madhavya, and Chandrica, is said to render the payment of the father’s debts with interest, and the grandfather’s without interest, independent of assets, a legal, as well as sacred obligation.^)— A priority also is prescribed, in the payment of debts, suitable, in one respect, to the genius of</p>
+<p>(1 ) Menu, ch. VIII. 169.<sup id="fnref:p255-1"><a class="footnote-ref" href="#fn:p255-1">7</a></sup><sup id="fnref:p255-2"><a class="footnote-ref" href="#fn:p255-2">8</a></sup> 2 2 8</p>
+<p>C H A N G E S ON the law: depending, first, on class; next, upon the time when they have been severally contracted. Where creditors are of different classes, the Brahmin is to be preferred in pay­ ment ; and others, according to the order of their class; — while, among creditors of the same class, the payment is to he in the order, in which the respective debts due to them were contracted.</p>
+<p>But, as there is no fraction of a day, where debts due have been contracted on the same day, the payment is to be pari passu, by a proportionate distribution of the assets ; excluding altogether the cre­ ditor who, possessing a pledge, has trusted to it for his recovery. Q)</p>
+<p>To these rules, there is an exception in favour of a creditor, whoever he may be, and whensoever the debt due to him was contracted, with reference to assets produced by his particular loan; upon wdiich he has a sort of lien, being entitled to be paid out of them in the first instance ; and in preference to any other claimant. (-) The course for the payment of debts, on partition, may be either by disposing of a sufficient part of the property for the purpose, and thus paying them off at once; or, by apportioning them among the parceners, according to their respective shares;-— an arrangement which, to be binding upon creditors, would require their assent.(3) M o­ dified as the details of Hindu law are everywhere by local usage and practice, how far the whole of the ancient pro­</p>
+<p>TH E I N H E R I T A N C E.</p>
+<p>2 2 9 diction, within particular limits.</p>
+<p>W hat remains to be adduced on the subject will be more properly reserved for the chapter on Contracts.</p>
+<p>Connected with the above duty, is the discharge of obligations, resting on the intention of the deceased, suffi­ ciently manifested; since, though nothing occurs in the Hindu law expressly in favour of the testamentary power, as exercised under other codes, it provides distinctly for the performance of promises by the ancestor in his life­ time, to take effect after his death ; and, to this extent, a “ friendly gift,” as it. is called, not being an idle one, and far less, one founded on an immoral consideration, being available in law as a charge upon heirs, may be assimilated to a legacy.(')</p>
+<p>But, according to the doctrine of the Mitacshara, such a gift, referring to property held in common, in order to be good, must have had the consent of the deceased’s coparceners.(-)</p>
+<p>It differs also from a legacy in this, that it does not, like it, lapse by the death o f the donee in the lifetime of the donor, but descends, according to the general law of inheritance, as low as his great-grandson, or fourth in descent; and, in the event o( absence in a foreign country, to the seventh.^) This pecu­ liarity also attends it, that, if once vested in the donee, it is partible among his co-heirs, if he have any;— if, never vesting in him, in consequence of his death during the life of the donor, it descends to his heir, the latter takes<sup id="fnref:p257-1"><a class="footnote-ref" href="#fn:p257-1">9</a></sup><sup id="fnref:p257-2"><a class="footnote-ref" href="#fn:p257-2">10</a></sup><sup id="fnref:p257-3"><a class="footnote-ref" href="#fn:p257-3">11</a></sup></p>
+<p>C H A R G E S O K it, not liable to be shared. Q</p>
+<p>And, as with us, necessary Funeral expenses are allowed the executor, previous to all other debts and charges, to this place may be referred the duty enjoined by Vrihaspati to the Hindu heir, of setting apart a portion of the inheritance, to defray, on behalf o f the deceased, his monthly, six monthly, and annual obsequies;— on the ground o f wealth being intended for spiritual benefit, as well as for temporal enjoyment.^)</p>
+<p>2. Not less obligatory upon the heirs is the charge for the initiation o f the uninitiated, and the marriage o f the unmarried members o f the family.</p>
+<p>Initiation involves a succession of religious rites, attended with more or less ot expense; commencing with purification, and terminating in marriage.</p>
+<p>They are ten in num ber; o f which marriage is the only one competent to females and Sudras ; the rest being confined to males, o f the three superior classes.(3) The duty of initiating attaches to those who have them­ selves been initiated; and the provision for it is to be made before partition, out ot the common stock.(*) It has been already intimated/5) that charges of this nature, to be available against the inheritance, must be reasonable; though this is seldom attended to.— ■! hey regard brothers<sup id="fnref:p258-1"><a class="footnote-ref" href="#fn:p258-1">12</a></sup> .grt^ x a q i</p>
+<p>T H E I N H E R I T A N C E.</p>
+<p>Z o l 3. The general claims of the dependant members of the family come lastly to be considered; of which the first to be noticed is that of the widow, where she does not take as heir, to maintenance.</p>
+<p>In awarding it to her, what she possesses as Stridhana, or her peculiar property, is to be taken into account; the utmost that she can claim being, to have it made up to her, equal to what would be a son s share, in the event of pavtition.(l)</p>
+<p>The rio’ht of the widow to maintenance, where she does not take as heir, and where any peculiar property, that she possesses is not sufficient for the purpose, being esta­ blished, it remains to be seen, in what this charge on the inheritance consists, and how it is to be provided loi.^ It may be supplied by an assignment of land, or an allow­ ance of money ; in either case proportioned to her support, and that of those dependant upon her, including the per­ formance of charities, and the discharge of religious obli­ gations ; and this always, with a reference to the amount of the property, so as, at the utmost, (as has been said,) not to exceed a sons, or other parcener’s share.</p>
+<p>In whatever way the provision is made, care should be taken to.have t secured.</p>
+<p>The manner of doing this is discretionary, there being no special law, directing how provision is to be made.</p>
+<p>Whether, in estimating her Stridhana on the oc­ casion, her clothes, ornaments, and the like, arc U b. taken into account, or only such articles of hei piopi rty a. are productive of income to her, or conducive to her sub sistence, does not distinctly appear; though the restru ting</p>
+<p>(t ) Ante. p. 117.</p>
+<p>Append, p. :t&gt;- u&gt;3?0. 2 3 2</p>
+<p>CHARGES the account to the latter would seem to be reasonable, considering the object. Q</p>
+<p>An opinion, that her mainte­ nance should be independant of her peculiar property, is unsupported.(-•)</p>
+<p>As chastity is a condition other inherit­ ing, on failure of male issue,(3) so, it would seem that, by a want of it, she forfeits her right to maintenance;^) US, under similar circumstances, does the wife her alimony, by the ecclesiastical law of England ; leaving it a question, however, in the case of the Hindu, whether, notwithstand­ ing, she be not entitled, (as outcastes generally are,) to food and raiment.(4)</p>
+<p>Where her husband’s property proves de­ ficient, the duty of providing for her is cast upon his re­ lations; and, failing them, upon her ow n; an obligation that attaches, though she should have wasted what was assigned to her for the purpose; giving colour to the law, requiring her to live with them, that they may watch and</p>
+<p>The grandmother also, forming control her conduct.("’) a part of lire family, is alike entitled to maintenance.;^)</p>
+<p>M amed sisters are con­ as are also the stepmothers. (7)</p>
+<p>Unmarried ones, maintain­ sidered is provided for.(8} able out of the family property till marriage, are, upon 1<sup id="fnref:p260-1"><a class="footnote-ref" href="#fn:p260-1">13</a></sup><sup id="fnref:p260-2"><a class="footnote-ref" href="#fn:p260-2">14</a></sup><sup id="fnref:p260-3"><a class="footnote-ref" href="#fn:p260-3">15</a></sup></p>
+<p>T H E</p>
+<p>I K I I E l i X T A S C E.</p>
+<p>2 3 3 partition, a charge upon it, to the extent, as is com­ monly said, of a quarter of a share;(l) an allotment explained by various authorities, including the Chandrica and Madliavya, as meaning a sufficiency only for the expenses of their marriage; and widowed ones, not otherwise provided for, are entitled to be maintained.;’ ' The difficulty attending 1 lie apportionment to a sister, of an aliquot part of a brother’s share, is removed, by shew­ ing, that the allotment intended is not a lourtli to each sister, to be deducted from the share of each brother, (which, according to the state of particular families would, it is admitted, render the partition, as between brothers and sisters, quite disproportionate,) but a participation, out of the whole, equivalent to the fourth of a brother's share, without regard to the number of brothers.(’) Where the widow succeeds as heir, she takes, subject among other things, to defray the education and nuptials of an unmarried daughter ;(4)—-as also to maintain those whom the deceased was bound to support.</p>
+<p>But neither are these all the charges to which the in­ heritance is subject, before it is distributed.</p>
+<p>It has been seen that, in the Sudra class, illegitimate sons succeed as heirs, wholly, or partially, according to the state of the family in that respect ;(5) and, in all the classes, as with</p>
+<p>(l)M it. on Inh. ch. I. sect. vii. 5, 6.</p>
+<p>Jim*Vah. note to ch. XI. s.cct.</p>
+<p>Menu, ch. IX. 118.<sup id="fnref:p261-1"><a class="footnote-ref" href="#fn:p261-1">16</a></sup><sup id="fnref:p261-2"><a class="footnote-ref" href="#fn:p261-2">17</a></sup><sup id="fnref:p261-3"><a class="footnote-ref" href="#fn:p261-3">18</a></sup> 2 3 4</p>
+<p>C H A R G E S ON us, it is the duty o f the parent to maintain issue of this description ; an obligation that attaches to the survivors, and is to be provided for upon partition.Q</p>
+<p>The mothers, of such children also have the like claim, which the pro­ vidence o f the law, not content, with securing for them, in all ordinary' cases, has been careful to charge upon heirless property, in the hands of the king.Q</p>
+<p>The claim of another class of dependants remains to be noticed,— namely, that numerous one, the subject o f the preceding chapter, excluded, some by their destiny, others by va­ rious disabilities, from inheritance; but all, by the hu­ mane provision of the law, entitled, out o f it, to an abund­ ant maintenance ;(3) — all, unless the outcastc, and his issue subsequently born, are to be excepted.^)</p>
+<p>Accord­ ing In Menu, the substituted lioir is to provide it for life, without, stint, to Lite best of his power, subject to penalties and consequences, that have been already stated.(4)</p>
+<p>With regard to the outcastc, and his issue, authorities differ;(°) — upon which it is observable, however, that he not excepted by Mi mi, and that lie is admitted by Ynjnyn mlcyu.</p>
+<p>It is true, the measure is restricted to ! food and raiment ;”(7)—-to which, if tin outcastc he ad­ missible, it would seem difficult to exclude the adulterous t h e i n h e r i t a n c e,</p>
+<p>2 3 5 widow.</p>
+<p>O f persons disqualified to inherit, their childless wives, continuing chaste, are moreover to be provided for; as are also the maintenance and nuptials ot iheir unmarried daughters.</p>
+<p>So anxiously careful has.the Hindu law been, that there shall exist no final distress in 1,uni­ ties, while means exist to prevent it, even m instances of the most undeserving !</p>
+<p><em>Scan pages 250–263 of the <a href="https://www.indianculture.gov.in/rare-books/title=Elements_of_Hindu_Law;_Referable_to_British_Jud.../nid=241832">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p250-1">
+<p>penalty of expulsion from his tribe i r r e v o c a b l y and</p>
+<p>(1 ) Sheanauth Rai v. Jlur-summnul Dayamyec ; Hen ■- Hop. 18U p 4SJ.&#160;<a class="footnote-backref" href="#fnref:p250-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p250-2">
+<p>Dig. *79. 280.&#160;<a class="footnote-backref" href="#fnref:p250-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p251-1">
+<p>Dig. 304. 324.—Daya Crania Sangralia, ch. III. vii. 13.&#160;<a class="footnote-backref" href="#fnref:p251-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p252-1">
+<p>Dig. 479. (4 ) Wit. on Inli. cli. II. *ect. i. SO. SO,</p>
+<p>Vrihaapati, 4.&#160;<a class="footnote-backref" href="#fnref:p252-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p252-2">
+<p>Dig. 4j8.</p>
+<p>Vriddha Menu, Id. 478</p>
+<p>Deng. Rep. anto 1803. p. 64.</p>
+<p>Append, p. 420 - S.</p>
+<p>Id. 422.— C, (3 ) Append, p. 344.—C.</p>
+<p>See also 3 Dig. 479. (4) Mit. on lah. II, sect. x. 8. (5 ) Post, cb. X. p. 2S4. (6 ) Ante, ch- V . p. 114.&#160;<a class="footnote-backref" href="#fnref:p252-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p254-1">
+<p>(1 ) Yajnyawnlrya, 1 Dig. *70. and many subsequent pages. (* ) Vishnu, 1 Dig. *66. 268. 878. 880.&#160;<a class="footnote-backref" href="#fnref:p254-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p255-1">
+<p>Dig- 296. 30?. Vrlhanpati, 1 Dig. 50-1. 303. 311.</p>
+<p>Append, p. 411. ( 2 ) 1 Dig. 304. 507. S09. (S) 1 Dig. 294, 293. (4 ) Menu. cli. V II. 166.&#160;<a class="footnote-backref" href="#fnref:p255-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p255-2">
+<p>Dig. 28*, et seq. and *90. (5 ) l Dig. 3*0.</p>
+<p>Note to Id. *66 (6) 1 Dig. 270.— Append, from p. 346. top. 361 visions for the p iyiueiit. of debts &gt;.re at present applicable, must be left to the discretion of Courts, exercising juris- 1 (1 ) 1 Dig. 370 lo 379. (f)Catyaynua, 1 Dig. '.GO. (S ) Jim- Vali. cb. 1. 40 AppeuJ. p. 303— C. ( 1 ) Menu, trh. V III. 159. Jim. Vah. oh. I. { 47. Catyayana, 1 Dig. 299.&#160;<a class="footnote-backref" href="#fnref:p255-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p257-1">
+<p>Id. 96.&#160;<a class="footnote-backref" href="#fnref:p257-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p257-2">
+<p>id. 539.&#160;<a class="footnote-backref" href="#fnref:p257-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p257-3">
+<p>Dig. '247. 303 to 305. (2 ) Mit. on Inh. ch. I sect. i. &#36; 30. (3 ) Append, p. J3.1. — S. contra. and sisters only, not extending to [Skt.] ( l ) j C j t : 389. (8&gt;Jir... Vuh. «1» JC1. sect. »i 1 5. Vnhaspati, 5 Dig. 553. ( :'&gt;j Note to M i t . I n ! . , tli. I. ti".i vii. 3. Note to D att Mini, nod iv. 3J. Note to 3 Dig. 104. Id. 94. Vrilmepati, [Skt.] U)l. (4 ) Mit. on Tnh. civ I. sect. vii. 3. i.&#160;<a class="footnote-backref" href="#fnref:p257-3" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p258-1">
+<p>Dig, 96. 98. 103. (5 ) Ante, p. 227. (6 ) Append, p. 359.— C.&#160;<a class="footnote-backref" href="#fnref:p258-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p260-1">
+<p>11) Append. j». 377.— K.&#160;<a class="footnote-backref" href="#fnref:p260-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p260-2">
+<p>- i Append, p.&#160;<a class="footnote-backref" href="#fnref:p260-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p260-3">
+<p>0 Amo, cl,. VII. p. &gt;r7.</p>
+<p>Cuff, cli. li. p. 74'.’. ( V Append, p. 1 ’ 1, I. . It bat bee n su^gc ’.ted, titat the consequence of unchastii, ... , Hindu f. nr</p>
+<p>\: ttacb'- only where it is of a special nature; as by</p>
+<p>•l.e W.t</p>
+<p>or V illow.</p>
+<p>pref ••pint will. ! i pupil, 0r with a man of an in-</p>
+<p>fcrioi csisiu —Hut, 'lucre, Wl.ut uutlimity there is for so restricting it? (:&gt;) Mu- • - tub. cli. 11. te cl. i. 7</p>
+<p>Id. sect x. 14, 3:,. dim. Vab. ch, V. ’ 7.</p>
+<p>;; I)ig. .111i 479.</p>
+<p>Post, ch. XI p. 51.*. (6) 3 Dig. 12. if- 30. 90. (7 ) Day a CramaSangraha, ch. v II. 3.— But see Id. 7, 8. (0) Append, p. 383.—C.&#160;<a class="footnote-backref" href="#fnref:p260-3" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p261-1">
+<p>Dig. 90, et oq. Append, p. 383. 385.—C. (? ) 3 Dig. 92, et soq. (3) Mil. on Inh. ch. I. iect. vii. 5, ti »eq. (4) Jim. Vah. ch. XL Boot. i. [Skt.] 63. 66.&#160;<a class="footnote-backref" href="#fnref:p261-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p261-2">
+<p>Dig. 489.&#160;<a class="footnote-backref" href="#fnref:p261-2" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p261-3">
+<p>Id. p. 321 (5 ) Ante, p. 101. 153. (1) Mit. on Inh. eh. 1. soot. xii. [Skt.] 3. Auto, p. li&gt;3. ( * 1 M" on Jnli&gt; cb- 11 i. * 7. 28. Jim. Yah. ch. XI. sect. i. « 48. 5*. ( 3 ) Menu, ch. IX. *0*. j Dip. sill. (4 ) Jim. Vuh. ch. V. 11. (5 ) Ante, J-.IOO. Menu, ch. IX. 202. (6 ) Menu, cb. TX. £02. Mit. on inh. ch. II, &lt;,ect. s. i. Jim. Vale, citing Deraia, and Baudhayona, ch. V. 1 1 , IQ. (7 ) Mil. on Inh. ch. II. sect, z. 5.&#160;<a class="footnote-backref" href="#fnref:p261-3" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chap-ix.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 10. CHAP. IX">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+10. CHAP. IX
+</div>
+</div>
+</a>
+<a href="chap-xi.html" class="md-footer__link md-footer__link--next" aria-label="Next: 12. CHAP. XI">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+12. CHAP. XI
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

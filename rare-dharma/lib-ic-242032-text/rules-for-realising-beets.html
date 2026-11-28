@@ -1,0 +1,730 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-ic-242032-text/rules-for-realising-beets.html">
+<link rel="prev" href="of-debt.html">
+<link rel="next" href="kale-without-ownership.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=62df96ec17"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. RULES FOR REALISING BEETS - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31-rules-for-realising-beets" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. RULES FOR REALISING BEETS
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Vivada Chintamani (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-hindoo-daw.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE HINDOO DAW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="western-schools-including-mitiiixa.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. WESTERN SCHOOLS, INCLUDING MITIIIXA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-debt.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. OF DEBT
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. RULES FOR REALISING BEETS
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="rules-for-realising-beets.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. RULES FOR REALISING BEETS
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-rules-for-realising-beets" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 RULES FOR REALISING BEETS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="kale-without-ownership.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. KALE WITHOUT OWNERSHIP
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="concerns-among-partners.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CONCERNS AMONG PARTNERS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="subtbaction-of-what-has-been-given.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. SUBTBACTION OF WHAT HAS BEEN GIVEN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="non-payment-or-w.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. NON-PAYMENT OR W
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="wages-and-hire.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. WAGES AND HIRE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="non-performance-of-agreements.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. NON-PERFORMANCE OF AGREEMENTS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-rules-for-realising-beets" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 RULES FOR REALISING BEETS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3-rules-for-realising-beets">Chapter 3: RULES FOR REALISING BEETS<a class="headerlink" href="#chapter-3-rules-for-realising-beets" title="Permanent link">&para;</a></h1>
+<h2 id="31-rules-for-realising-beets">3.1 RULES FOR REALISING BEETS<a class="headerlink" href="#31-rules-for-realising-beets" title="Permanent link">&para;</a></h2>
+<p>RULES FOR REALISING BEETS-<sup id="fnref:p132-1"><a class="footnote-ref" href="#fn:p132-1">1</a></sup></p>
+<p>RULES For REALlStxa 'DEBTS.</p>
+<p>When a debtor dies, becomes an anchoret, or t]eJf0“en aie“ remains abroad for twenty years, his sons or be0?"*08, ,au grandsons shall pay the debt.</p>
+<p>It is optional Bis sons «ui grandsons to his great grandsons to pay it or not ; in other «jh«u pay ftk, words, they cannot be compelled to pay.</p>
+<p>Debts contracted under an agreement, shall be</p>
+<p>Obligation at to debts, unpaid by the debtor, his sons, or grandsons.</p>
+<p>an agree* meat,</p>
+<p>A pledge cannot be redeemed without paying</p>
+<p>Kow the debt</p>
+<p>The passage is explained in the Ratnahara</p>
+<p>How. tha passage is ex* and by some others as follows.</p>
+<p>If a debt, con- Plttme(l'»the</p>
+<p>Eatnakara and tracted by a person, be for the benefit of an by other#, undivided family, his sons, nephew, or brothers shall pay it twenty years after he has gone to a foreign country. According to the author of the Smritisartt, a</p>
+<p>%bt eon* debt contracted by the members of a family, after wmbtlV''* partition, for themselves, shall be paid by their sons, K if they go to foreign countries.</p>
+<p>The rule as to time tWwb refers to the above case.</p>
+<p>But it cannot be applied in the case of a debt contracted for the benefit of the family before partition, for all its members are then debtors.</p>
+<p>This explanation renders the provisions made by the sages free from obscurity. Consequently, when, a debt is to be paid in obedience to the orders of the sages, and not for contracting it, the period of twenty years is applicable.</p>
+<p>But a debt, contracted for the benefit of the family, is to</p>
+<p>RULES FOR REALISING DEBTS. b e p a id b e fo re tw e n ty y e a rs h a v e e la p se d.</p>
+<p>F o r Y a g n y a v a i/ky a sa y s, a d e b t c o n tr a c te d fo r th e b e n e fit o f th e fa m ily b e fo re p a r titio n , is to b e p a id b y a ll o f<sup id="fnref:p134-1"><a class="footnote-ref" href="#fn:p134-1">2</a></sup><sup id="fnref:p134-2"><a class="footnote-ref" href="#fn:p134-2">3</a></sup></p>
+<p>RULES FOR REALISING DEBTS. I f o n e o f t h e jo in t d e b to r s g o to a fo re ig n c o u n -</p>
+<p>. Bwpondbimy.OJ son of tr y , h is so n s h a ll p a y th e w h o le o f h is d e b ts.</p>
+<p>I f 0 1 0 °f ji,::u.t debtors.</p>
+<p>RULES for REALISING d e b t s.</p>
+<p>Particular</p>
+<p>G a u t a m a S p e a k s o f th e liq u id a tio n o f particular debts of fad e b t s in c u rr e d b y la th e r s. tbcrs.</p>
+<p>RULES fO Ii REALISING DEBTS. Naked a speaks of some cases in which e ven paternal paternal debts are not to be liquidated by sons. Where the property of a man is taken by one</p>
+<p>Debt to be man, and his wife by another, and he has a son, taiLs^'w his debt shall be paid by the first ; and, on the oftho default of the first two, by the son. On default of the first and third, the second shall when to bo paid by bim pay tile debt.</p>
+<p>ib» takes m» wife. Though there be a son who is competent to pay who the debt, but is in distress, he who takes the aLu pay the property shall be liable for the debt, On the default of a person, who has taken his when the property or one who has taken bis wife, his son, though he be in distress, shall he liable to getunj^his pay.</p>
+<p>property.</p>
+<p>On the default of a, person taking his property and when he a son competent to pay money, he who takes his wife the wife shall pay his debt.</p>
+<p>Therefore, if there be a person who has taken his the person estate, neither his son nor he who takes his wife w'tnl shall shall pay it.</p>
+<p>the</p>
+<p>V eiiiaspati says, if the son of a debtor be in</p>
+<p>According distress, lie who takes .his estate shall pay the debt, t0 Vriiia3pai1, and, on his default, he who has taken his wife shall pay it.</p>
+<p>RULES FOR REALISING DEBTS. a father’s</p>
+<p>K atyayana sa y s th a t a person sh a ll p a y h is debt under father’s debt, if he he not in distress and 11 he be paid certain oiroumstances.</p>
+<p>able to discharge it, or else he shall not pay it. who shidi</p>
+<p>Where the son is in distress, or is a minor, the l? a'person* debt is to be paid by. him who has taken his r8hfn H Z , father’s property, and, on his default, by him who iCu has taken his mother.</p>
+<p>Y a g n y a v a l k y a says that a son shall pay his</p>
+<p>According toYognjavaika fatiier&gt;g qebt on the default of him who has taken his father’s property or taken his mother. The heirs of</p>
+<p>If the debtor have no son, his heirs shall pay his a debtor shall , ,, pay his debt.</p>
+<p>u 6 D t. The son who</p>
+<p>Therefore, a person, whose father’s estate has not of'i.u'1 father! been taken by others, shall pay his debt even debt! m the though he have no means to do so.</p>
+<p>Therefore, that son who gets the post of his father shall bear his burden, and consequently he, and not his brothers, shall pay his fathers debt. Explanation.</p>
+<p>In short, the son who has taken the post of his father, and is competent to pay, shall liquidate his debt, even if there be one who has taken lus father’s property or wife.</p>
+<p>On the default of such a son, he who has obtained Who is to onydl!wiiitkof the estate shall pay the debt. such a son. When the</p>
+<p>If no one take his estate, he who has taken his S H h e d lw - wife shall pay the debt, even if there be sons pi’ "he debt? other than those who a r e competent to pay it,</p>
+<p>RULES FOE REALISING!' DEBTS, On the default of these, sons, who are unable to when sons pay and who have not taken the post of their father, the debt,0 It7, shall be liable to pay his debt.</p>
+<p>sUU be ll#ble‘ Of several sons, he who has been appointed to</p>
+<p>The son «ppointed to the the post of the .father shall pay his debt.</p>
+<p>p,st of the father shall pay the debt. N areda says tha/t persons, other than sons,, sh all</p>
+<p>According to</p>
+<p>BTareda, who is to pay the pay th e d eb t, debt. A debt, contracted, by an uncle, a brother, or</p>
+<p>Pobt con.</p>
+<p>tracted for the m other, before partition, for th e benefit o f th e benefit of the fam ily, sh a ll be paid b y a ll its m em bers. M enu says th at a debt, contracted for th e b en efit</p>
+<p>Aeoordingto o f th e fam ily b y a d ep en d en t o f its d ep en d en ts, M°uu’ w h eth er in the n ative cou n try or abroad, can n ot be d isow n ed by th e head o f th e fam ily. Vrxhaspati says that a debt, contracted for the Aeoordingto benefit of the family, by an uncle, brother, son, Vnhaspati‘ wife, servant, pupil, or dependent, shall be paid by the head of the family. If a debt, contracted by the servant of a family/</p>
+<p>A debt inshould be paid, it is plain that what is incurred joSfmember* by one of its members should also be paid.</p>
+<p>For it is a common saying that a debt, incurred by the members of a family who live together, shall be paid. Certain of the debts of a son are to be paid by Certain debt* his father. For instance, such debts as are approved b ^ u / ^ o by h:ts fathet- or such as the father shall pay out fafch'r&gt; - , of affection, or else he shall not pay it.</p>
+<p>RULES FOR</p>
+<p>REALISING DEBTS. Women are</p>
+<p>A ccord in g to V ish n u, w om en sh all n o t p a y d eb ts not linblo for the debts of due by their husbands and sons; nor shall, hushusbands and nous. 1 bands and sons pay such as are due by their re­ spective wives and mothers. i u w,oram't</p>
+<p>N aked a affirm s th a t th e d eb ts o f a w om an do fail her n o t fall on h er husband, u n less th e y be for th e ben efit o f th e fam ily.</p>
+<p>F o r a d eb t, contracted tor th e b en efit o f th e fam ily, m u st be paid. But tha debts</p>
+<p>But £]ie d eb ts o f th e w iv es o f w asherm en, fow lers, of the wives of washermen, milkmen, and wine-vendors, shall be paid by their paid by their husbands. For the latter depend entirely on, and their families are supported by, the former.</p>
+<p>This rule holds good where the women manage This rule where the families, and the men. are simple and without any distinction or caste* families, &amp;c,t Exemplifies-</p>
+<p>The above is merely an instance. For the debts tion.</p>
+<p>incurred by the wives of Brahmins, and so forth, for the benefit of the family, are likewise paid. what debts</p>
+<p>Y agnyavalkya sp eak s o f d eb ts th a t are to b e paid to be paid by ao- by women. He says that the debts of a man women, Yagnyavalkya. which his wife has consented to pay, and those incurred by both of them, shall be paid by her. ‘ con tracted b y a JCatyayaua*t0</p>
+<p>K atyayana sa y s th a t debts, w om an, w ith h er h u sb an d and son, and w h a t she incurred h erself, sh a ll b e paid b y her. According to</p>
+<p>N areda says, a w om an is n o t b ound to p ay th e debts due by her husband or son.</p>
+<p>RULES</p>
+<p>EOR REALISING DEBTS.</p>
+<p>If a man, on Ms death-bed, enjoin his wife to</p>
+<p>When woman is to pay his debt, she must pay it.</p>
+<p>pay her busband’s debt.</p>
+<p>In short, a woman shall pay such debts as she Debts whi-h woman &amp;gre6S to p&amp;y.</p>
+<p>agrees to pay.</p>
+<p>If she inherit the family estate, she must pay the debts, even if she do not agree to do so.</p>
+<p>For men with fonaily estates. she has taken the property.</p>
+<p>N aked a makes special mention of some of those</p>
+<p>Nareda on the responsiwho take others wives.</p>
+<p>biiity of those who tahe others’ wives-</p>
+<p>He who takes possession of the fourth or last He wi^takes of the shairinis, or first of the punorbhus (widows,) or last of the shall pay debts due by the husband.</p>
+<p>shai” p»y *he debts of the husband. He who takes the wife of a poor and childless j He who dead man, shall pay his debts, for the wife is the of a poor and childless dead dead mans property.</p>
+<p>man, shall pay his debts. N areda speaks of the fourth shairini and first punorbhu. By the fourth shairini is meant a woman, punorbhu dewfio, having come from a different country, or having been purchased by wealth, or being pressed by hunger or thirst, takes shelter with a man by saying that she will belong to him.</p>
+<p>By the first punorbhu is meant a woman, who, having lost her husband before she attained puberty, is married a second time.</p>
+<p>RULES FOR REALISING DEBTS. Debts</p>
+<p>K atyayana says, d eb ts d u e b y p oor and ch ild less fesswialvendf- w ine-ven d ors, &amp;c., sh a ll b e paid b y th o se w h o take ors, Ac., shall , i by their wives.</p>
+<p>paift those who take their wives.</p>
+<p>Wine-vendors, &amp;c., mean such as depend on their Explanation.</p>
+<p>wives for support. Debts due</p>
+<p>K atyayana says, d eb ts due by th o se w h o liv e live^abroid, abroad for a lo n g tim e , w h o are ch ild less, w h o are P»w h /‘ those v o id o f th e sen ses, w h o are m ad , and w h o are w!vJ,&amp;e.'heir anchorets, sh a ll h e paid by th o se w ho ta k e th eir w iv es and property, ev en w h en th e y are alive. How they shall</p>
+<p>These persons shall pay debts in the same manner ag gons pay their paternal debts ; but the pay debts.</p>
+<p>difference is th a t th e y do n ot p a y in terest, sin ce n o provision h a s b een m a d e to th a t effect. Who shall a r e d a s a y s t h a t , o n t h e d e a th o f a c h ild le s s of’ ’ a® deS Brahmin c r e d it o r, h is d u e s s h a ll b e p a id t o h is iirahmlri''ere- k iu sm en , an d on th eir d efault, to h is relations, ditor. other Brah-</p>
+<p>But if there he neither kinsmen nor relatives, them.</p>
+<p>his dues shall be given to Brahmins. . when they</p>
+<p>On their default, they shall he thrown into the shall be thrown into the water. Water. Htheoraili-</p>
+<p>If the creditors be soldiers, &amp;e., their dues stall paid to the king.</p>
+<p>For it is understood that all wealth, save that of Brahmins, devolves on the king</p>
+<p>Therefore, what belongs to Brahmins shall not be received by the king.</p>
+<p>RULES FOR REALISING- DEBTS.</p>
+<p>e n u s p e a k s o f t h e m e a n s t o b e t a k e n b y a c r e d it o r, i f t h e d e b t o r d o n o t p a y t h e d e b t o n Using a debt, d e m a n d. A creditor should be allowed to realise his debt be^ef ^ dlsby b y whatever means h e can do so.</p>
+<p>any means' Dhcirma ( m o d e o f r e c o v e r y c o n s o n a n t t o m o r a l o fF^ d u t y ) , vyavahara c o u r t ) , chhal</p>
+<p>( s u it</p>
+<p>( a r t f u l debt, m a n a g e m e n t ) , acharita ( d is tr e s s ), a n d bed</p>
+<p>( le g a l f iv e means w h e r e b y a d e b t m a y b e fo r c e ) , a re t h e realised.</p>
+<p>Each of these shall alternately be used on the failure of the other.</p>
+<p>d e fin e s mode c o n so n a n t to moral so^ r i h a s p a t i a co’“ duty t o b e t h e m o d e o f r e c o v e r y « b y t h e in t e r p o s idu,y t i o n o f f r ie n d s a n d k in s m e n , b y m i l d r e m o n s tr a n c e s, im p o r t u n a t e f o llo w in g , ”</p>
+<p>p e r f o r m in g dharna b e fo r e t h e h o u s e o f t h e d e b to r. If the debtor be a poor Brahmin, a debt shall be gradually realised from him according to his »Utod W income.</p>
+<p>a t y a y a n a d e fin e s t h e m o d e o f r e c o v e r y b y s u it i n c o u r t t o b e t h e m o d e o f r e c o v e r y b y a r r e s t in g a d e b to r, o p e n ly d r a g g in g h im b e fo r e t h e p u b lic a s s e m b ly, a n d c o n f in in g h im “ u n t i l p a y w h a t is d u e , a c c o r d in g to t h e im m e m o r ia l u s a g e o f t h e c o u - n tr y .”</p>
+<p>ROLES FOR RE A LI El...VO DEBTS. Artful man-</p>
+<p>Artful management means the act of realising SET*</p>
+<p>° a debt by borrowing a thing of the debtor with an artful design, or withholding a thing deposited by him, or the lite. *iue!istrcss de”</p>
+<p>-Distress signifies the realisation of the debt by confining the wife, son, or the cattle of the debtor, or preventing egress from, and ingress into, his house. Legal force</p>
+<p>Legal force means the realisation of the debt by defined.<sup id="fnref:p144-1"><a class="footnote-ref" href="#fn:p144-1">4</a></sup></p>
+<p>RULES FOR REALISING DEBTS. If they he poor Brahmins, debts shall be g r a - t w poor dually realised from them.</p>
+<p>RULES FOR REALISING DEBTS. When</p>
+<p>V riiiaspati says, w h en th e in te r e st h as risen to ins* twice the its h ig h e st p oin t, and it has b een ad d ed to the p.rin b e r ^ iw l! ^ cipal, in te r e st e x c e e d in g tw ice th e p rin cip al m a y be received.</p>
+<p>When the principal comprises principal with When the principal comprises principal in terest, cooip oiin d in te r e st m o y be cu&amp; rgeu on compound m&gt; tw ice th e priticipcii stud sohig otlxor in terest lxuxy c]wgod^a&amp;o,b9 be en jo y ed ; an d th e principal sh a ll c o n sist o i th e in te r e st an d principal. When a debt</p>
+<p>He speaks on the subject of the absence of the having debtors. Vhen a debt of valuable articles haying tioies the11 'debtors been doubled, the debtors have died or absconded, th.hr 'morales their movables shall be taken and disposed of with shall be token, the knowledge of witnesses.</p>
+<p>Their price being</p>
+<p>RULES FOR REALISING DEBTS. Y agnyavalkya says the king cannot prevent a mif„ot^ ‘f,Z creditor from realising his dues that have been admitted by the debtors. If such a debtor bring a suit against his ere-</p>
+<p>The debtor shall be fined, ditor, the former shall be fined and shall pay the if he bring a suit against debt.</p>
+<p>his creditor. A kryabadi debtor, who does not admit the claim de)ftorb7abadi of the creditor, cannot be forced to pay the debt by any of the aforesaid means and cannot be arrested. Y r i h a s p a t i confirms this by saying that a</p>
+<p>Vrihaspati confirms this. kryabadi debtor cannot, in doubtful cases, be (mngdhirdhata), arrested. He who causes the arrest of such a man be- gu^hrref ma°nf comes liable to just punishment.</p>
+<p>punishable. A kryabadi debtor means one who undertakes de£ torkd£ to pay what is legally due by him. Doubtful cases</p>
+<p>(sangdhirdhata) means cases dJ^bfatjoa£a™ where the nature of the coin lent, its number, &amp;e., the amount of interest, and the payment or non-pay­ ment, are disputed. M e n u says, the king shall impose, on wicked d creditors and debtors, a fine of twice the amount debtors shall be fined. which any of them endeavors to gam by cheating. This rule is applicable to the case of rich men.</p>
+<p>rich.</p>
+<p>RULES FOR REALISING DEBTS.</p>
+<p>M enu also enjoins that a person who, at first Menu fixes debtor*^who, declining to pay a debt, afterwards promises to pay hi*™todfttpay it, shall be fined five per cent.</p>
+<p>But if his debt wards promise be proved by evidence, he shall be fined ten per t0 pay l1, cent.</p>
+<p>This rule applies to the cases of men.</p>
+<p>Y agnyavalkya says, if the debt of a man who a debtor who refused to pay lua debt, &amp;o., refused to pay it, be proved by evidence, he shall shall bo punnot only pay the debt but also an equal amount ot ishad.</p>
+<p>fine. A creditor jf a creditor bring a false suit, he shall pay a bringing false suit to be fine of twice the amount claimed therein. fined. Where this</p>
+<p>This rule is for him who has failed in Icaranabad andpragnaobad (two sorts of reply). cable.</p>
+<p>It is for men of the middle classes. Middle class men. a rich man</p>
+<p>Yama says, if a rich man wickedly withhold holding "ply- payment of the dues of others, the king shall fiuea °simiiLbe cause them to be paid by fining him twice the amount of the debt.</p>
+<p>a ere-</p>
+<p>V ish n u says, if a creditor, b y in stitu tin g a su it, his claim, the p rove b is claim , th e d eb tor sh a ll pay it, an d a fine debtor shall be 1 equal to a tenth oi the same. fined.</p>
+<p>On realising a debt, the creditor shall give the a twentieth be given king a twentieth part of the amount. to th&amp; king.</p>
+<p>HOLES FOIl REALISING DEBTS. K aty a YANA says that a man, who is indebted to g,ml| several parties, shall pay him first, from whom he got the first loan. If the king or a Brahmin be one gw m « • of the creditors, he should be paid before others. If all the bonds have been written in one day, the debts, payments, balances, and interest, shall be equal; otherwise, according to the order of time. That creditor, who can prove that the debtor to™omUacquired money by means of his principal, must be pid beforeM&gt;y paid before any other creditor, it the debtor have no means' of liquidating all his debts. Y a g n y a v a l ic y a says that the bond shall be torn s!^ ° ,,0 upon payment of the debt.</p>
+<p>Where no deed exists, let one be prepared by way of a release.</p>
+<p>Hut a debt which was contracted before witnesses must be paid also before witnesses.</p>
+<p>DEPOSITS.</p>
+<p>N areda d efin es d ep o sit to be th e en tru stin g Deposit dored a.</p>
+<p>o f on e’s p rop erty w ith another person from con­ fiden ce and w ith o u t su sp icion.</p>
+<p>T h e w ise h ave inclu d ed it in th e category o f su b jects o f d isp u te. With whom</p>
+<p>M enu says th a t articles sh a ll b e d ep o sited w ith articles may is “ of h ig h birth and ot good he deposited.</p>
+<p>a person, w h o m orals,” w h o is v irtu ou s, w ho sp ea k s tru th , w h o has m an y k in sm en , an d w h o is w ea lth y and respectable.</p>
+<p>Y agxyavaekva sa y s th a t “a th in g en closed under Wh»t seal in a b o x or l‘pan' ’’</p>
+<p>cask et, w h ich th e ow ner delivers in to th e h an d s o f another, w ith o u t m e n tio n in g its hind, fo rm , or quantity, is ca lled upanidhi, and m u st b e restored in th e sam e co n d itio n .”</p>
+<p>N areda sa y s th a t “ d ep o sits are d eclared to h e Two sorts a fc tested aiKj unatte ste d .” T h ey sh ou ld of deposits.</p>
+<p>^ fw o ^ h e retu rn ed in th e sam e co n d itio n in w h ich th ey w ere delivered.</p>
+<p>O th erw ise, th e d ep o sita ry sh a ll be tried b y ordeal. He who con-</p>
+<p>V r u ia spa ti says, h e w h o con su m es a d ep osit or posit]*4c*com- from n e g le c t sp o ils it, co m m its a d eed as h ein o u s died8 Mu0U9 as th e m urder o f a son or friend by a m an, or the dam age d on e b y a w om an to h er h u sb an d. A depositary</p>
+<p>A d ep o sita ry sh a ll n o t d estro y a d ep osit.</p>
+<p>D or sitroy a deposit, it is in fam ou s to do so.</p>
+<p>l i e sh a ll k eep it w ith great care, and restore it on the first dem and.</p>
+<p>D E P O S I T S.</p>
+<p>As long as the depositor is alive, the deposit shall not be restored to any but him.</p>
+<p>deposit</p>
+<p>V rxiiaspati confirm s th is, by sa y in g th a t a depo- ^nthorityof sh a ll be sit resto red to th e d ep o sito r in th e the above, co n d itio n in w h ich h e left it, a n d n ot to h is sons.</p>
+<p>M e n u sa y s, i f a d e p o s ita r y d e liv e r s a d e p o s it t o a depositary</p>
+<p>SM 1 n o t t h e s o n s o t a d e p o s ito r a l t e r in s d e a th , n e i th e r th e harassed for k in g ’ n o r t h e k in s m e n o f t h e d e c e a s e d s h a ll h a r a s s deposit"® tha sons of a de- UlO.).</p>
+<p>ceased deposi­ tor.</p>
+<p>Nareda says, if a deposit be lost with the proif a deposit f* 11 lost with the petty ot the depositary, the loss will be the deposi- property of the tor’s.</p>
+<p>Such will also be the case, if the deposit be b ^ a n ^ ’t of lost by the act of God or of the k in g ; “ unless there was a fraudulent act on the part of the depositary.” depositor’s.4'10 But the depositary shall bear the loss, if the act</p>
+<p>The deposiof the ' king were occasioned by his fault, in which the^jowfiniio case the loss is attributable to him.</p>
+<p>w e owldoied by hia fault. This is also the opinion of Mend : —If the deposit</p>
+<p>Menu’s opibe stolen, “ washed away by water, or consumed mon* by fire,” the depositary shall not make it good, unless he himself took a part of it. If, a portion of a deposit being appropriated, when the the remainder be neglected, or kept with some r e X r e ^ ’the other person, in th e . hope that he may not be iyhole dt'p03lt' required to restore it, the depositary must restore the whole deposit,</p>
+<p>I) E EO S IT S.</p>
+<p>Ivatyayana says, t-lie depositary shall make good dapnsiu T t what is lost by his fault.</p>
+<p>Further, he, by whose lost by hi* limit. &amp;u]t a (]ep0S|t Js lost or taken away, shall be com pelled to make good the value of it with i nterest, unless it be lost by the act of God or of the king. The dep«*i- But if the act of the king were occasioned by uiiX .f d'0- his fault, the depositary shall bear the loss. o • the l ug wei’i} cecuslcne'd b y Lis iiult. ' ! e Tilae</p>
+<p>K atyayana speaks bf articles that are borrowed.</p>
+<p>He says that if a borrowed article, which is not i •. of f’boi- returned, on demand, when there is no further occasion for it, or the time of its return has expired, ho destroyed * even by the act of God or the king, the value of it shall be made good by the borrower.</p>
+<p>a k e d A says that this rule is applicable to Tins rale is for » dap. sits for delivery and the like, bailments with delivery. &amp;c.</p>
+<p>^ artist, sealed deposits, bailments in the form called nyasa, and mutual trusts.”</p>
+<p>wiw</p>
+<p>If a p erson deny that any article was left w ||h. \: » r r 3aie" lira, the judges shall ascertain the point in the following manner.</p>
+<p>They shall cause something to be lodged with him.</p>
+<p>If they get it back on pd-sQn.</p>
+<p>demand, they must conclude that he is not dishon­ est • otherwise they must consider him such. TWa role J#</p>
+<p>This rule is applicable in the case of a loan for.</p>
+<p>use (yachita.) It has not been mentioned in a proper loan for use.</p>
+<p>in t p e R a ln a h a ra.</p>
+<p>D E P O S I T S.</p>
+<p>h ih a s p a t i says, if the depositary spoil a deposit if the ftepositary spoil by keening it separate from his own articles, or » deposit, &amp;e.„</p>
+<p>*'ie value of it through carelessness, or do not return it on demand, shall he made the value of it shall be made good with interest.</p>
+<p>tiLk The meaning of the above is that, if a depositary Explanation, take care of his own articles by keeping them in a particular place, and neglect the deposit, he must pay the value of it with interest.</p>
+<p>If the deposit be not restored on demand, and sUnj10°t J g|p0°r: then be taken by the king, the depositary shall make good the value of it.</p>
+<p>w,,s. the positary shall make good its value, N a r e d a confirms this by saying that he, who does</p>
+<p>NamWs not return a deposit on demand, shall be punished point? °nl!ie by the king.</p>
+<p>If it be, in the mean time, spoiled, the value of it is to be paid. If the depositary, without the permission of the if tie dedepositor, use a deposit for gain, he shall be punished and compelled to surrender it with the gain derived. gX* the depo­ sitary shall be punished. V aasa says that, if a deposit he used, it shall he f If * deposit restored with interest.</p>
+<p>But if it be injured through he restored with carelessness, the value of it must be given. If it be fortuitously spoiled, a moderate price shall be given.</p>
+<p>Those who M en u s a y s t h a t h e , w h o t a k e s p o s s e s s io n o f o th e r s ’</p>
+<p>take possession property on false pretences, shall, with his accessaries, of others’ probe tortured to death in a public place.</p>
+<p>pretences, IS be tortured to death.</p>
+<p>d e p o s i t s. Thi* rale is</p>
+<p>This rule also holds good in other cases of this applicable in -■ other cases of description, the kind. Vriiiaspati’a</p>
+<p>V rihaspati confirms this by saying’ that, if a bailthe point. °n merit for delivery</p>
+<p>(cmvahita), a loan for use</p>
+<p>(yachita), bailments with an artist (shilpinasha,) &amp;c., be taken, this rule obtains. Explanation.</p>
+<p>“ Bailments with an artist” means gold, &amp;c., given to workmen to be manufactured into ornaments, &amp;e.</p>
+<p>Workmen jf Workmen, take them on false pretences, they punishable in the same man- s]ia]i })e liable to the aforesaid punishment. nei If an article</p>
+<p>If an article be left with a workman for repair in while it is with a specified time, and be inj ured after the expira- Lrepair™he tiou of that time, by accident or otherwise, the value must, bo made of it must be paid by the workman. good.by him. Explanation.</p>
+<p>The meaning of the above is that, if it be injured after the expiration of the fixed time, the artisan shall make good its value, and not otherwise. He who does</p>
+<p>Menu says, he who does not return a deposit and S o d f ”L! he who demands something which he did not deposbaiibepunish- •, i ]i ne punished as thieves, and fined in an ed as thieves.</p>
+<p>amount commensurate with what they endeavour</p>
+<p>. to gain by deceit. How tins</p>
+<p>In the Malsya Parana, this slokci is read in the. Z lT in 'Z following manner</p>
+<p>Instead of being equal to the nma8J’a ru' amount attempted to be taken by deceit, the fine shall be twice that amount.</p>
+<p>D E P O S I T S.</p>
+<p>The last reading is applicable to mean and dis-</p>
+<p>To whom the last muling honest rich persons.</p>
+<p>is applicable.</p>
+<p>But the injunction of Menu is applicable to poor jaJ |^ a Pi&#36;* and honest persons.</p>
+<p>®d t0 p°« «&gt;*i honestpersona,</p>
+<p>K atya yana says that he, who uses, neglects, or who unconsciously spoils any deposit, and so forth, shall po^t himself pay for it.</p>
+<p>His sons, and others who were sponsible! re* not concerned in injuring it, shall not be responsible.</p>
+<p>confirms this by saying that “ the</p>
+<p>Gautama’s G autam a necessity of making good a deposit, a thing bailed thfpS . °n for delivery to a third person, a pledge on a thing borrowed or hired, and the like, if destroyed by the fault of the bailee, shall not fall upon any of his heirs, if they were free from blame; but it falls on the bailee, by whose fault the thing was destroyed.” “ A thing bailed for delivery to a third person”</p>
+<p>Explanation, means an article left with one in. order to be given to another. K atya yam a defines upanidhi to be an article upamdhi &lt;ie-<sup id="fnref:p155-1"><a class="footnote-ref" href="#fn:p155-1">5</a></sup> SALE WITHOUT OWNERSHIP.<sup id="fnref:p156-1"><a class="footnote-ref" href="#fn:p156-1">6</a></sup><sup id="fnref:p156-2"><a class="footnote-ref" href="#fn:p156-2">7</a></sup></p>
+<p><em>Scan pages 132–156 of the <a href="https://www.indianculture.gov.in/rare-books/title=Vivada_Chintamani:_A_Succinct_Commentary_on_the.../nid=242032">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p132-1">
+<p>when V RiiiASPATi sa y s , a d e b to r s t a l l p a y h is d e b t o n pay bis debt, d e m a n d , if th e r e b e n o fix ed t u n e f o r p a y m e n t, o r o n th e e x p ir a tio n o f t h e a p p o in te d tim e if th e r e b e a n y.</p>
+<p>"W h ere n o t i m e is fix e d,</p>
+<p>t h e d e b t is to b e liq u id a te d,</p>
+<p>o n t h e in te r e s t r is in g to its h ig h e s t p o in t.</p>
+<p>O n d e f a u lt o f t h e d e b to r,</p>
+<p>h is s o n s s h a ll liq u i d a te it. On the death H ared A sa y s th a t, on the d e a th o f a d eb tor, h is wbo’islo pay sons, i f liv in g separate, sh all p a y h is d eb t in pro­ p ortion to th eir r esp ectiv e sh ares ; i f n o t sep arate, it sh a ll b e paid b y th a t son w h o ta k es th e b u rd en o f th e fa m ily on h im s e lf When [Skt.] rA v a l k yA sa y s, w h en a p erso n g o e s</p>
+<p>to a person goes to a foreign conn- f o r e ig n c o u n tr y , d ie s , o r is m g r e a t d a n g e r, h is s o n s sons and a n d g r a n d s o n s s h a ll p a y h is d e b t.</p>
+<p>I f th e y q u e s tio n r t T the th e j u s t i c e o f th e c la im s o f th e c r e d ito r , th e y s h o u ld debt‘ s a tis fy th e m b y r e c e iv in g e v id e n c e. ^According to</p>
+<p>H a r e d a s p e c ia lly s p e a k s o f a m a n w h o g o e s to a fo re ig n c o u n try.</p>
+<p>W h e n a p e r s o n g o e s to a f o r e ig n c o u n try , h is so n , n e p h e w , o r b r o th e r , s h a ll n o t p a y h is d e b t u n t i l t w e n t y y e a r s h a v e e la p s e d. interprets- T h e w o r d s “ tw e n t y y e a r s ,” t h a t o c c u r in t h e fo llo w ­ in g t e x t o f V is iin u , r e f e r to c a s e s in w h ic h p e r s o n s re s id e i n f o re ig n c o u n tr ie s j o r e ls e t h e r e w ill b e in c o n s is te n t o p in io n s.&#160;<a class="footnote-backref" href="#fnref:p132-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p134-1">
+<p>th e m , w h e n th e d e b to r d ie s o r g o e s to a fo re ig n c o u n try.</p>
+<p>T h e y s h o u ld n o t, in th is case, r e q u ir e tim e,, sin c e th e r e is n o n e c e s s ity fo r it.</p>
+<p>T im e s h o u ld b e a llo w e d w h e n a d e b t is c o n tra c te d a fte r p a r titio n. When time</p>
+<p>T im e is n o t n e c e s s a ry w h e n a d e b t is p a id d u r in g&#160;<a class="footnote-backref" href="#fnref:p134-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p134-2">
+<p>not necesea»-y for the t h e life -tim e o f t h e d e b to r, b e c a u s e V b ih a s p a t i sa y s, payment of* j p a person })G b lin d , d ea f, m a d , o r a fflic te d w ith so m e in c u ra b le d ise a se , h is s o n s s h a ll p a y h is d e b ts e s ta b lis h e d b y e v id e n c e,</p>
+<p>e v e n</p>
+<p>w h e n h e is n e a r th e m. who shall</p>
+<p>T h e</p>
+<p>P a r ija t a</p>
+<p>e x p la in s</p>
+<p>i t a s fo llo w s.</p>
+<p>W h e n nebt of a poor a p e rs o n is u n a b le to p a y h is j u s t d e b t o w in g to p o v e r ty , b is so n s, w h o liv e s e p a r a te fro m h im a n d h a v e m e a n s , a n d , o n th e ir d e fa u lt, h is g ra n d s o n s, i f th e y h a v e m e a n s , s h a ll p a y it. Debt con-</p>
+<p>W h e n a d e b t is c o n tra c te d b y s e v e ra l m e n , a n d tracted by eevorai men. o n e o f th e m s u rv iv e s th e r e s t,</p>
+<p>th e s u r v iv o r s h a ll p a y i t fo r a ll.</p>
+<p>O n h is d e fa u lt,</p>
+<p>h is so n s h a ll p a y o n ly h is s h a re o f th e d e b t. ingha BUjoint</p>
+<p>^ ^ ie r e b e a n a g re e m e n t to th e effect</p>
+<p>t h a t th e debtors eidu o ^ d i t o r s h a ll b o c o m p e te n t to r e a lis e h is m o n e y debt**18 eatir° f r o ra a n y o f th e j o i n t d e b to rs , th e s u r v iv in g o n e o r o n e s s h a ll p a y it.</p>
+<p>F o r i t is a t t h e o p tio n o f th e c r e d ito r to ta k e i t fro m a n y o f th e m. h e d ie , h is so n s h a ll p a y h is s h a r e a n d n o t t h a t o f a n y o th e r d e b to r. A s s u c h d e b t m u s t b e p a id, th e s e te x ts a re . w ,ty „ [Skt.] disallowed m e n tio n e d in d is a llo w a n c e o f tim e ,: in tllase twts- O n th e d e a th o f a n y o f t h e jo in t d e b to r s, h is Bha11 pay the debt s h a re o f th e d e b t s h a ll b e p a id b y h is so n. of*!&gt; deceased joint debtor. K a t y a y a n a sa y s , w h a t is p r o m is e d b y a m a n fo r “What promised for r e lig io u s p u rp o s e s , b e lie m h e a l t h o r s ic k , m u s t b e religious purp a id. O n h is d e a th , h is s o n s h a ll p a y i t. paid! nmst bs N a r e d a p a r tic u la r ly sa y s, a m in o r is n o t to p a y a minor is a d e b t, e v e n w h e n h e is in d e p e n d e n t. debt. ° IC a t y a y a n a a s s e r ts th a t, o n t h e d e a t h o f t h e i r Minora shall pay the debt lather, minors shall pay his debt m due time accord- &lt;&gt;f their dead father iu due m g to la w. I t th e y d o n o t p a y it, t h e y s h a ll time, d w e ll in h e ll. A c h ild o f e i g h t y e a rs o f a g e is e q u a l to o n e in Definition of t h e w o m b . A c h ild u n d e r h is s ix te e n th y e a r is c a lle d muiw‘,y* b a la o r p a g a n d a. A f t e r h is s ix te e n th y e a r, th e ; c h ild a tta i n s m a jo ri ty , a n d , i f h e h a v e n o p a r e n ts , b e c o m e s in d e p e n d e n t. K a t y a y a n a s a y s t h a t p e r s o n s s h a ll p a y th e j u s t Just debts, d e b ts , o r th e b a la n c e o f th e d e b ts , o f th e ir g r a n d - fathers. g‘a”'d" fa th e rs . B u t i f th e d e b t s w e r e c o n tr a c te d f o r g a m ­ b lin g o r d r in k in g, a n d w e re n o t a c k n o w le d g e d b y th e ir f a th e r s , th e y a r e n o t lia b le to p a y s u c h d e b ts. What debts T h e ir d e b ts , d u e fo r b e i n g s u re tie s , fo r lo s s e s sons are not s u s ta in e d in m e rc a n tile tr a n s a c tio n s , t h e p u rc h a s e HiJ 6 .0 pay, s p ir itu o u s liq u o rs , g a m in g , a n d fin e s, d o n o t d e v o lv e o n t h e i r so n s. Debt due D e b t d u e fo r b e i n g s u r e ty m e a n s t h a t in c u r r e d ty defined. f o r b e in g s u r e ty fo r a p p e a ra n c e a n d f o r co n fid e n c e. According to V rih a spa ti sa y s th a t son s are n o t liab le lor such fnimst d eb ts o f th e ir fath ers a s are d u e for th e purchase of sp iritu ou s liq u ors, for ga m in g , id ly -p ro m ised g ifts, lo v e, anger, su rety , fin es, to lls, a n d th e b alan ce of to lls or fines. Vynsa con- V yasa c o n firm s th is. F in e s , to lls , o r t h e i r Arms this. p a ]a n c e th e r e o f , a n d d e b t s fo r ir r e g u la r c o n d u c t, d u e fro m f a th e rs , s h a ll n o t b e p a id b y t h e i r so n s. Debts through K atyayana sp ea k s o f d eb ts in cu rred th ro u g h love and angeri lo v e a n d a n g e r. Debt through D e b t t h r o u g h lo v e m e a n s w h a t is p r o m is e d to love defined. a harlot. Debt through D e b t t h r o u g h a n g e r m e a n s w h a t is p r o m is e d to BDger dBfiUBd‘ a m a n a s c o m p e n s a tio n fo r a n y in ju r y d o n e h im. I d ly -p r o m is e d g i f t m e a n s w h a t is p r o m is e d w ith - idly-promised gift defined. o u t effe c t. F o r h o w c a n a m a n b e p r e v e n te d fro m g iv in g a t h i n g w h ic h h a s been a lr e a d y g i v e n ?. Debt by a D e b t b y a s u r e ty m e a n s a d e b t d u e f o r b e in g s«.uety eiiae s u r e py fo r a p p e a r a n c e a n d co n fid e n c e,&#160;<a class="footnote-backref" href="#fnref:p134-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p144-1">
+<p>binding the debtor, carrying him to the house of</p>
+<p>the creditor, and beating him, or other means.</p>
+<p>Demand</p>
+<p>Before adopting any of these means, it is necesehould at first be made.</p>
+<p>sary to make a demand. a debt from</p>
+<p>K atyayana says, if a king, master, or priest be a king, &amp;o., la to be realised the debtor, a debt is to be realised by ' mild exposby mild expostulation.</p>
+<p>tulation. Debts from</p>
+<p>Debts from shareholders and friends are to be shareholders, &amp;o„ to be rea- realised by artful management. lisetl by artful management. Debt? front</p>
+<p>B hkiou says, debts from merchants, agriculto be realised turists, and artisans are to be realised by suit in court.suit m court, and those from wicked men by legal force. How debts</p>
+<p>Y rihaspati speaks of cases where debts cannot are to be realised</p>
+<p>from f e realised by suit in court.</p>
+<p>If the debtors be vendors, &amp;c.</p>
+<p>poor wine-vendors, &amp;c., the creditor shall bring them</p>
+<p>to bis house and force them to liquidate their debts</p>
+<p>by bodily labor. Y a g n y a v a l k y a sa y s, if th e y b e p o o r a n d b e lo n g t o lo w c a s te s , th e y s h a ll b e fo rc e d to liq u id a te th e ir j&gt;i^u^iracte0dtllp-“ - d e b ts b y b o d ily la b o r. bi bodi_ B u t i f th e y b e p o o r B r a h m in s , d e b t s s h a ll b e p w fl'ora poor Brahmins g r a d u a lly r e a lis e d fro m th e m w ith re fe re n c e to far be gradually realised, th e ir in c o m e. K a ty a y a n a s p e a k s o f t h e p e n a lty f o r u s in g le g a l .Penalty for using legal force fo rc e a t th e o u ts e t. at the &lt;TOt3fct- I f t h e d e b to rs b e , in t h e b e g in n in g , fo rc e d to d o ,th.1 creditor shall a n y t h i n g w h ic h is d is a d v a n ta g e o u s to th e m a n d be fined, and the debtor a d v a n ta g e o u s to th e c r e d ito r s, th e l a t t e r s h a ll b e freed from hia fin e d th e f i r s t s a h a s a (2 5 0 p a n els,) a n d t h e f o rm e r s h a ll b e f re e d fro m t h e i r d e b ts. N areda sa y s, i f th e d e b to r s b e c o m e p o o r o w in g Debts shall to so m e u n fo re s e e n e v e n ts , d e b t s s h a ll b e g r a d u a lly m d i^ O o m r e a lis e d fro m th e m a c c o rd in g to th e ir in c o m e. some unfore­ seen events.. W h e n th e in te r e s t o f a lo a n r e a c h e s i t s h ig h e s t , ,When tha debtor can re-p o in t and th e d eb tor can n ot liq u id a te it, h e can, new a . loan on ii h e lik e, renew it on com p ou n d in terest. terest. Y iu II a sp ATI c o n firm s th is b y s a y in g t h a t c r e d ito r s vhhaspati s h a ll re a lis e m o n e y w ith in te r e s t o n t h e e x p ir a tio n o f t h e a p p o in te d tim e ; o r t h e d e b to r s ' s h a ll a g r e e b y w r itin g to g iv e c o m p o u n d in te r e s t. fixed, th e y sh a ll b e la id op en to p u b lic in sp ectio n. T h e d u e s o f th e cred itors b e in g ta k en after th e a d ju stm en t o f accou n ts, th e b a la n ce sh a ll b e g iv e n to th e d eb tors. Creditors are J f m o n ey b e rea lised in th e a b o v era en tio n ed udebts bo thus m ann er b efore th e k in sm e n o f th e d eb to rs, n o thehs'debtors^ b la m e can be attach ed to th e cred itors. kinsmen. A creditor T h e k in g sh o u ld n o t p u n ish a creditor, ev e n if punished, even h e rea lise th e d e b t b y le g a l force. if he realise the debt legal force. V isiiN U confirm s th is by s a y in g th a t th e k in g Vishnu consh ou ld n o t p rev en t a cred itor from r e a lisin g h is d u es b y a n y o f th e a foresaid m ean s.&#160;<a class="footnote-backref" href="#fnref:p144-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p155-1">
+<p>fined by Eaty« which has been sold but not delivered, or which is ay“ualeft with another person, on the owner’s going to another country, a pledge, a bailment for delivery, (aavahita,) a loan for use, or money advanced to tradesmen for gain. The deposit and restoration of articles, the care</p>
+<p>The rules of with which they should be kept, and the penalties, &amp;c., for neglect, are dealt with according to the rules of deposit. Sale ov gift N areda s a y s t h a t, a c c o rd in g to th e r u le s o f vwaom e«ith- J u d i c i a l P ro c e e d in g s , t h e s a le o r g if t o f a r tic le s b y miUblfl!UWd p e r s o n s , w h o h a v e n o ti t l e th e r e to , is in a d m is ­ s ib le. a ty a ta n a says t h a t t h e sale, gift, o r pledge of Sale, gift,' Uhwvthm.tto a r tic le s b y p e r s o n s w h o a r e n o t th e o w n e rs, a re owners, proliii -t -i bitea. p r o h ib ite d. He who sells M enu says th a t he, w h o se lls th e p ro p erty o f anotoer, wvtu- an oth er m an w ith o u t th e c o n se n t of th e ow ner, shall fsliIbaTreated n o t b e a d m itted as a co m p eten t w itn e ss, b u t sh a ll as a thief. be treate(] as a th ief, w h o p r e te n d s th a t h e has c o m m itte d n o th e f t. I f h e b e a n e a r k in s m a n o f&#160;<a class="footnote-backref" href="#fnref:p155-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p156-1">
+<p>0 0 punas.</p>
+<p>t h e o w n e r , h e s h a ll h e fin e d</p>
+<p>B u t if</p>
+<p>h e b e n e ith e r k in s m a n , n o r a b le to p r o d u c e a w r i t t e n</p>
+<p>d o c u m e n t t r a n s f e r r in g th e p r o p r ie ta r y r i g h t t o h im,</p>
+<p>h e s h a ll b e p u n is h e d lik e a th ie f.</p>
+<p>I f th e p r o p e r ty o f a n y p e r s o n</p>
+<p>s o ld w ith o u t Punishment }&gt;erty without p ig</p>
+<p>k n o w le d g e,</p>
+<p>t h e v e n d o r s h a ll b e</p>
+<p>fin e d&#160;<a class="footnote-backref" href="#fnref:p156-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p156-2">
+<p>0 0 or against the p u n a s i b .u t it i t b e d o n e a g a in s t th e w ill of th e owner.&lt;n</p>
+<p>o w n e r, t h e v e n d o r s h a ll b e p u n is h e d lik e a th ie f,</p>
+<p>t h a t is , h is h a n d s s h a ll h e c u t off. Vrihaapat;</p>
+<p>V r is h a p a t i s p e a k s o f th e m e a s u r e s to b e a d o p te d to be by a n h o n e s t m a n , w h e n a p e r s o n d e m a n d s surea</p>
+<p>fro m adopted, whoa one demanda h im a t h i n g w h ic h h e h a s p u r c h a s e d. a tiling honest­ ly purchased,&#160;<a class="footnote-backref" href="#fnref:p156-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="of-debt.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. OF DEBT">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. OF DEBT
+</div>
+</div>
+</a>
+<a href="kale-without-ownership.html" class="md-footer__link md-footer__link--next" aria-label="Next: 4. KALE WITHOUT OWNERSHIP">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+4. KALE WITHOUT OWNERSHIP
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

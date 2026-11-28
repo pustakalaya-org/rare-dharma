@@ -1,0 +1,877 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-ic-241832-text/chap-ii.html">
+<link rel="prev" href="introduction.html">
+<link rel="next" href="on-adoption.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=62df96ec17"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. CHAP. II - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-chap-ii" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. CHAP. II
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Elements of Hindu Law (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="elements.html" class="md-nav__link">
+<span class="md-ellipsis">
+ELEMENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. CHAP. II
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chap-ii.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. CHAP. II
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-chap-ii" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 CHAP. II
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="on-adoption.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. ON ADOPTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chap-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAP. IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chap-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAP. V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="paternal-relation.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. PATERNAL RELATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-slavery.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. ON SLAVERY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chap-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAP. VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="held-in-skealt-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. HELD IN SKEALT V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chap-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAP. VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chap-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAP. IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-exclusion.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. ON EXCLUSION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chap-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAP. XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chap-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHAP. XII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-chap-ii" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 CHAP. II
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-chap-ii">Chapter 1: CHAP. II<a class="headerlink" href="#chapter-1-chap-ii" title="Permanent link">&para;</a></h1>
+<h2 id="11-chap-ii">1.1 CHAP. II<a class="headerlink" href="#11-chap-ii" title="Permanent link">&para;</a></h2>
+<p>M A R R I A G E. B v no people is greater importance attached to mar­ riage, than by the Hindus.</p>
+<p>It is, among them, with one sex, (the female,) indispensable.</p>
+<p>With the other, it constitutes the order of Housekeeper, ( Grihasta;) the second, and most respectable of the four, by which, with them, the different periods of human life are dis­ tinguished. (*)</p>
+<p>It completes for the man the regenerating ceremonies, expiatory, as is believed, of the sinful taint that every child is supposed to contract in the parent’s womb and being, for the Sudra, and for women, the only one that is allowed,(*) its obligatoriness is, as to the latter, among the ordinances of the Veda. (*)— Thus religion and law co-</p>
+<p>(1) Menu, ch. IV . 1.</p>
+<p>VI. 89, 90.</p>
+<p>They are thus enumerated, l.T h c rcliyi.ni:- •</p>
+<p>(Brnfnn ichari,') who h ifl received investiture, and is in a<sup id="fnref:p62-1"><a class="footnote-ref" href="#fn:p62-1">1</a></sup><sup id="fnref:p62-2"><a class="footnote-ref" href="#fn:p62-2">2</a></sup></p>
+<p>ON M A K R IA G E. operate with the climate in its favour.</p>
+<p>The consider­ ation of it, regarded as the foundation of a family, o f which the husband is the head, involves not only the reciprocal rights and duties of man and wife, but the derivative ones also of parent and child, guardian and ward.</p>
+<p>To select a suitable husband for his daughter, at an age when she can have but very imperfect ideas of the object, every Hindu father is expressly bound; which having been omitted to be done for three years, from the time that she becomes marriageable, she is at liberty to choose for herself^1) the neglect how­ ever upon which this right depends being considered as C aching, only where the opportunity o f matching her properly has existed, and been suffered to lapse which, in respectable families, never happens.</p>
+<p>The ilght so to dispose of her, in default of father, is in a succession of paternal relations, and finally in the itio-</p>
+<p>If there be no one competent to tin: purpose, (a case that can rarely occur,) she is at her oun dis­ posal, as she has already been stated to be, where the Providing a husband for her has been neglected by her family, longer than is justifiable.</p>
+<p>And, as to the proper bmc, according to Culluea Bhatta, the distinguished expositor of Menu,(4) it precedes puberty,(*)—Menu<sup id="fnref:p63-1"><a class="footnote-ref" href="#fn:p63-1">3</a></sup></p>
+<p>ON MAI! M A G E. having enjoined every man to give his daughter in marriage, though she have not attained the age of eight.(*)</p>
+<p>This is to be understood, however, of what is called the bctrothment, leaving the girl under the care of her family, till her maturity admits of her husband claiming her; of which it is the province of the mother to give notice.</p>
+<p>Revolting as is the idea of an engagement of this nature being finally con­ tracted thus early, it is not a little aggravated by the restriction imposed on virgin widows, not to marry again;(2) and which is never violated, without a loss of character.</p>
+<p>The hetrothment, once effected, by the bride and bridegroom walking seven steps hand in hand, during a particular recital, the contract is complete upon their arriving at the seventh step, the texts al­ luded to having been pronounced;!5) though the period for what is vulgarly called the second marriage may be yet distant-!4)</p>
+<p>Previous, and up to betrothment, the affair rests legally in promise; which may be broken, subject to consequences, as the breach can, or cannot be justified.</p>
+<p>According to Hindu superstition, an agreement for the purpose would be lawfully determined, on the part of the man, by the occurrence o f unfavourable auspices; such as a flight o f birds, or the chirping of</p>
+<p>M A I U U A G B. u lizard, in the one or the other direction, when seeking a prosperous hour for the wedding ;(*) and a variety of causes are enumerated, warranting, as they respectively apply, retraction on either side: (c) but, where the attempt to withdraw is without excuse, performance of the engagement may be enforced, as it. might have been with us, previous to our marriage act.(3)</p>
+<p>Such is the law ; but, so obsolete is it in prac­ tice, that it may be considered as a dead letter, upon which no proceeding could be instituted at the present day, with any hope of success.</p>
+<p>Wherever, from the existence of a legal impediment, or the death o f the young woman, the ultimate ceremony lias been pre­ vented from taking eifect, the bridal presents are return­ able, the bridegroom, in the latter case, paying the expenses incurred on both sides. (*)</p>
+<p>These presents, where the marriage has been completed, constitute part of the woman’s Stridhanu, as explained in the preced­ must be bond Jide, ing chapter. ('*)</p>
+<p>Tlu however; that is, tokens of courtesy, and the fruit of affection</p>
+<p>(1) Apju.iit. 1'. SO.— C.</p>
+<p>Inlroiit iu tcJL rtlei aJicnua can it*,</p>
+<p>Anguis per unplttvitmi decitlil tic tegulis,</p>
+<p>Gnliioa cocinit;—inter«lixit hariolua:</p>
+<p>llaruspcu vjluit ante brumam :vli&lt;juid novi</p>
+<p>Nogoti incipere, &amp;c.</p>
+<p>T in . Phorniio, Act 1 . Sc. iv.</p>
+<p>(2) Menu, ch. I . 72.</p>
+<p>Culluca Rhfttla, 2 Dig. 193.</p>
+<p>Vasii hta, 1«1 490.</p>
+<p>Yajnvawalcva. III. 492.</p>
+<p>(3) Narcdn, 2 Dig. 492.</p>
+<p>Appeud. p 31</p>
+<p>(1) Mit. onlnh. ch. IT. reel. xi. 29, .10.</p>
+<p>Sauchn, 3 Dig oi l.</p>
+<p>Append. P* *Hl.</p>
+<p>ON M A R R I A G E. toward the girl, not received by her kinsmen for their own use, amounting to a sale of her, which is forbidden.Q</p>
+<p>W here such a gratuity had been given, and the man died before consummation, the widow was anciently marriageable to his brother, he and she both consenting; his consent being specially requisite, she being considered as blemished, by having been previously affianced to another. (=)</p>
+<p>Such a union is not to be con­ founded with a practice o f appointing a brother (or other near kinsman) to raise up issue to a childless husband; which, having existed among the Patriarchs, received from Moses the sanction o f law ; but which, reprobated from the beginning by the higher classes o f the Hindus, appears never to have prevailed but among Sudras only.(3) As was the case with the Hebrews in respect of tribe,(*) so with the Hindus, the contracting parties must be of the same class. (5)</p>
+<p>Without identity o f class between the married parties, the issue, according to some authori­ ties, was not esteemed legitimate; while, according to others, the stipulated equality was so construed, as to admit, within that description, the offspring o f lawful espousals, between a man of a superior, s^nd a woman of an inferior, provided she were o f a regenerate tribe; by regenerate, being intended any, other than that o f the<sup id="fnref:p66-1"><a class="footnote-ref" href="#fn:p66-1">4</a></sup><sup id="fnref:p66-2"><a class="footnote-ref" href="#fn:p66-2">5</a></sup></p>
+<p>M A R R I A G E. Sudra ; that is, any of the three superior ones;(*) the old law permitting- men of higher tribes to marry in tribes so far below them ; and allotting, to the issue of such mar­ riages, shares of the heritage, in certain decreasing pro­ portions.</p>
+<p>Such was the doctrine of the Eastern school, in which equality of class w as, with reference to the wife, understood as excluding, for a man of any of the three superior ones, a Sudra woman only.</p>
+<p>And, though the writers of the Western school extended the license without reserve, there is said, while it prevailed, to be no mention, even in the recital of any ancient story, o f a woman of the servile class becoming the first wife of either a Brahmin, or a Cshatrya, though ever so much at a loss for a suitable match— in such low estimation was the Sudra held by the other classes.(-) But it is unnecessary to dwell upon these distinctions, the practice of such intermarriages being con­ sidered to have been prohibited from the commencement of the present (the Cali) a g e; C) since when, equably ot tribe has been ever, as it is, in the strictest sense, essential to a legal marriage, though not to the legitimacy ot the issue: inasmuch an, should one so prohibited take place, the issue would notwithstanding be legitimate.</p>
+<p>M A R R I A G E. converse does not hold : the offspring o f a woman of a su perior tribe, by a man o f an inferior one, being excluded from the definition o f legitimacy, and consequently de­ barred from inheriting^1) But, though llie class must be the same, the parties must be o f distinct, and unconnected families, as by the Jewish, and other cod es; a condition, that is, by the Hindu law, carried much farther than in the Levitical, by which ours is, in this respect, regu­ la ted /0)</p>
+<p>The marriage o f a Sudra, indeed, with a wtoman o f the same primitive stock is allow ed; and the son born o f such marriage is of course capable o f in­ heriting.^)</p>
+<p>But, among the other castes, a woman, to be in this respect eligible, must not be descended from the paternal, or maternal ancestors of her proposed husband, within the sixth degree: and, upon the principle (as will hereafter appear) that an adopted son identifies, to all in­ tents and purposes, with a natural one, it follows that a marriage by such a son, with the daughter of him by whom he has been adopted, would be incompetent,__ liable to be regarded as incestuous, like a person marry­ ing iiis own sister.</p>
+<p>These points were agreed in a kd«&gt; case before the Supreme Court at Madras, after delibe­ ration, and consulting with the Judges and Pandits o f the Suddor Dewanny Adawlut at that Presidency, and after obtaining the opinion of the Pandits o f the. Supreme Court at Calcutta, with those of the most learned native 1 * 3</p>
+<p>ON MARRIAGE. jurists in several of the Provinces. (‘)</p>
+<p>Various texts of Menu discountenance the marriage of a younger brother, or sister, before their elder. 0</p>
+<p>Distinctions as to caste entering into almost every concern of Hindu life, the im­ portant one of marriage has its appropriate forms.(1 * 3 4 5) Eight are enumerated, the Brama, Daiva, Arsha, (or lli.shis,) Prajapalj/a, (or Cai/a,) Asura, Gandharva, Racshasa, and Paisacha.</p>
+<p>O f these, the four first, being approved ones, are proper for the Brahmin; the three next for the other classes; that is the Gandharva and Racshasa are per­ mitted to the Cshatrya, or military class, and the Asura to the mercantile and servile ones.</p>
+<p>Such is the usual distri­ bution: though Menu, as regarding the succession to the property of the woman, received at the time of her marriage in an unblamed form, adds the Gandharva to the four first.(*)</p>
+<p>Nuptial rites, accompanying them all,(;‘) have the otfect of distinguishing even the le&lt;s approved ones from commerce purely illicit, to which otherwise the Gandharva and Racshasa ones might be assimilated; the lot mi r importing an amorous connexion, fou nded on reciprocal</p>
+<p>M A R R I A G E. war ;(0 for whose lot the Mosaic law humanely provided in like manner, by requiring her captor, taken with her beauty, to marry her.Q O f the Asura form, appropriated to the two inferior classes, the characteristic is the payment of money by the bridegroom, to those who give the bride away ; considered to be a sordid proceeding, and, as such, constantly forbidden;(") while the Paisacha, denot­ ing an advantage taken by a lover of his mistress, when asleep, or otherwise off her guard, forbidden to all, is uni­ versally reprobated.(*)</p>
+<p>Menu, indeed, joins together the Asura and Paisacha, as never to be used ;(1 * 3 4 5 6) and it is said in the Digest, consistently with the above remarks, that “ at present, the Brama nuptials only are practised by “ good men though it is admitted that the more disap­ proved forms, as the Asura, and the rest, arc sometimes resorted fo by others ■(') and it is questionable whether, in Southern India, any other form than the Asura be now observed.</p>
+<p>On the solemnization of the marriage, ac­ cording to the one or the other set, depends, with the estimation o f the progeny, the course o f descent from the wife; ns will appear in treating on widowhood!(0</p>
+<p>The bride being known not to be a virgin, the rite is a dis­ tinct one; the customary office, founded on the eda, expressing that “ the Virgin (meaning the bride) worships<sup id="fnref:p70-1"><a class="footnote-ref" href="#fn:p70-1">6</a></sup><sup id="fnref:p70-2"><a class="footnote-ref" href="#fn:p70-2">7</a></sup></p>
+<p>M A K R T A O B. “ tlic generous Sun, in the form of fire;”(*) an invoca­ tion, sufficiently denoting the exclusion of one who is not so.(c) Like other institutions of a mixed nature, par­ taking of religious, as well as civil considerations, the one in question, being duly solemnized, is celebrated with ceremonies, the details of which are thus reca­</p>
+<p>“ The pitulated in the “ Essay” referred to below. ("') “ bridegroom goes in procession lo the house where the “ bride’s father resides, and is there welcomed as a guest. “ The bride is given to him by her father in the form “ usual at every solemn donation, and their heads arc “ bound together with grass.</p>
+<p>He clothes the bride with “ an upper and lower garment; and the skirts of her “ mantle and his are tied together.</p>
+<p>The bridegroom “ makes oblations to fire, and tin. bride drops rice on “ it, as an oblation.</p>
+<p>The bridegroom solemnly takes “ her hand in marriage.</p>
+<p>She treuds on a stone and “ mullar.</p>
+<p>They walk round the tire.</p>
+<p>The bride steps “ seven times, conducted by the bridegroom and lie<sup id="fnref:p71-1"><a class="footnote-ref" href="#fn:p71-1">8</a></sup><sup id="fnref:p71-2"><a class="footnote-ref" href="#fn:p71-2">9</a></sup></p>
+<p>M A R R IA G E. hand, and, on the other, o f the father, or whoever else gives away the bride.</p>
+<p>The union, once effected, in­ volves, I. Reciprocal rights and obligations o f a personal nature, as between husband and w ife; II. Special rights of property ; III. The right of supersession.</p>
+<p>O f each of these in its order: to which it is proposed to add, IV. A slight comparison of the Hindu law of marriage with*other codes, and particularly our own, on the same subject.</p>
+<p>The right of inheritance, as between husband and wife is, in a great degree, reciprocal; the latter suc­ ceeding as heir to the property of her husband, leaving .no male issue;—universally, if he died sole and exclusive owner of what he possessed; but with a difference in different parts of India, according to the prevalence of different schools, in the event of his having continued at his death a member of an undivided family.(*) But, where the husband died before consummation, it has been held that his widow is entitled to maintenance only.(2) Her title to the inheritance depends upon her having been chaste; adultery subjecting her to degradation from caste, by the loss of which she. forfeits her right of inheritance.(J) A c­ cording to one authority, it puts her life in his power, if committed with a man of low class; (*) and other texts, protective of her person, even in case of infidelity, are saiil not to apply to the aggravated instance just men­ tioned. (3)</p>
+<p>For every unbecoming- thought of tile j&lt;jn(j</p>
+<p>(1 ■ Poet. rh. VII. p. Mtf. 156.</p>
+<p>( .1 ) dmitirirauiain v. rn. nr,in;,11 ni.d nil,, r. . Supt. rot C urt, Madras a m.</p>
+<p>(;*) iVlif. on Inb. cb. 11*</p>
+<p>(4) VriUn j v i, 2.</p>
+<p>Dig. 12.S.</p>
+<p>(:*) Menu, 3 Dip. 123.</p>
+<p>ON II AUK I AG E. there must be expiation; (0 and, wherever the fact have taken place, there ensues for her not only a state of extreme mortification, short of nothing less than the want of ne­ cessary subsistence, Q but it authorizes the husband to take a second, the nuptial tie with the former remaining undissolved. Q</p>
+<p>It may be here noticed, that criminal conversation with another s wife is, with the Ilm strictly speaking, a crime, punishable as such; b} ia1 ll° minious tonsure, if committed by a priest; while, in the other classes, it may extend to life; the proof being deducible from circumstances, where direct evidence is not to be had.('4)</p>
+<p>But, in the King’s Courts, it would be action­ able, not falling within the description of either of the two subjects, in determining upon which, these are to admi­ nister the native law.</p>
+<p>In examining the part of the law under consideration, it is painful to remark its distrust with regard to female chastity ;(*) the deficiency of which, attri­ buted by it to the constitution of the. sex, may, it it exist, be more justly ascribed perhaps to their unnatural mar­ riages, not to mention with regard to women, the peculiar constraint attending their domestic lot. &lt;•)</p>
+<p>Liable, as the wife is, to lie coerced and abandoned for misconduct,</p>
+<p>(1) Menu, cb. IX. 21.</p>
+<p>Yajnyawalcyn, 2 Dig. M l.</p>
+<p>(2) Menu, cli. IX. 30.</p>
+<p>Id. XI. 177</p>
+<p>Nnudn 2 l)iK. 41S.</p>
+<p>Id. MS.</p>
+<p>VajByawalcya.SDig.-U2.</p>
+<p>r.UapaU. Id. 1!.,.</p>
+<p>Append, p. 3#.—E.</p>
+<p>(3 ) Dubois, p. 156.</p>
+<p>(4 ) Menu, ch. V III. 352 to</p>
+<p>Id. 371 to 30.&gt;.</p>
+<p>Append, p. 33 to 36.</p>
+<p>(5 ) Menu. ch. IX. v. 1 to 10.<sup id="fnref:p73-1"><a class="footnote-ref" href="#fn:p73-1">10</a></sup></p>
+<p>ON M A R R IA G E. desertion of a blameless one, beside being punishable in the husband, entitles her to a third of his property as a separate maintenance; (l) Menu exacting for her the utmost benevolence, (2) while he enjoins to both re­ ciprocal constancy as their supreme law, (') and mutual content as the indispensable condition of their happi­ ness.^)</p>
+<p>Other causes, as well a3 infidelity, operatum- to disappoint the primary object of marriage, lead to sepa­ ration; such as confirmed barrenness in the woman, and corporal imbecility in the man; with loathsome, or in­ curable disease in either. (')</p>
+<p>A husband also having provided for his wife, during his necessary absence abroad,^') different periods arc indicated, according as ■-he has, or ha:: not been heard of, during which, and no longer, she is to expect him b a ck ;!) “ long absence being (said to be) considered by sages as equivalent to “ natural death.”(") In a case of this kind, indeed, au­ thority exists to justify a wife in taking another husband; since the natural passion, (says Jagannatha on a similar occasion,) “ implanted in the human race by the divinity, “ is not to be endured.” ! )</p>
+<p>But the texts of Devala, re-<sup id="fnref:p74-1"><a class="footnote-ref" href="#fn:p74-1">11</a></sup><sup id="fnref:p74-2"><a class="footnote-ref" href="#fn:p74-2">12</a></sup></p>
+<p>A I A K R I A O E. ferred to, are considered as regarding past ages, not the present; and, at all events, not as legalising the act, but only as averting a consequent fine to the lung; as our statute of Janies against bigamy, under similar cir­ cumstances, excuses the felony it creates, aoiding at the same time the attempt at a second marriage.</p>
+<p>Sub­ traction of conjugal rights is denounced on either side with heavy penalties ;(l) and the relative duty of con­ stantly maintaining one another, is alike inculcated.( ) The early codes of all nations seem to have subjected the wife, among other members of a man s tamily, to corporal chastisement; the civil law, to the extent ot allowing the husband, for some misdemeanours, Jlagcllis et fustibus acriter earn vtrha arc, -for others, modicum castigationem adhibcre.</p>
+<p>Our own gave the like per­ mission, restricted only within somewhat more reasonable hounds;— end Menu, whether he sot, or on y lollnwed the unmanly example, certainly includes tlm wife among objects of domestic discipline, when conceived to deserve</p>
+<p>Less brutal indeed, in this respect, than tlm civil low, with him the authorised instrument is, “ a small shoot of “ a cane:’’ to which truth, however, compels to be added, the option of “ a rope;”— the correction however to be inflicted “ on the back part only of the body, and not on “ a noble part, by any means. ’(3)</p>
+<p>Tor what sort of de.<sup id="fnref:p75-1"><a class="footnote-ref" href="#fn:p75-1">13</a></sup></p>
+<p>ON lt A llIipitG E. linquences such barbarism might be indulged, may be collected perhaps out of an extract from Harita,^) with the comment on that citation.</p>
+<p>But, for the credit of Hindu law', a maxim, of authority deemed to be equiva­ lent to that o f Menu, says beautifully, “ strike not, even “ with a blossom, a wife guilty o f a hundred faults. ” (") And it may be confidently assumed that, at this day, in no British Court, administering whether the English or the Hindu law, would the claim be tolerated for an in­ stant, justifying so much as the lifting up a finger against a woman, any more than that of “ slaying or mutilating “ h e r w h i c h , in the case of a wife, the latter may be said always to have prohibited.(3)</p>
+<p>Though a wife be one of three persons declared to have in general no wealth exclusively their own, the position is modified by the authority that lays it down ;(4) — and it is certain that, beside the contingency of her succeeding as heir to her husband, a Hindu wife has present rights of property, of two kinds: — ]. That Stridluma, which being, generally speaking, exclusively hers, has already been treated of at large, under the title '■f pvopi rty;(/) and to which there will he occasion to 2. Whatever is not Stridhana possessed by the wife, subject to the direct and unlimited control of her husband.</p>
+<p>This, upon the preponderance of authorities, may be taken to comprehend what she acquires by her industry, (*) together with what she obtains from stran­ gers, or inherits, on failure of nearer heirs. (")</p>
+<p>It has already been stated, with regard to what devolves on her by inheritance, that the rule as to her property in it is not uniform in the different schools;(') while, with respect to the other two sources just mentioned, Jagannatha (4) observes, that “ no argument is found to shew, “ why a woman should not have independant power “ over that which she has gained by arts, or which has “ been given to her by a stranger on a religious consi- “ deration, or through friendship, but should have iude- “ pendant power over that which was received as a “ bribe:'- alludiim to the instance N° 2, in the preceding enumeration of Stridhana. (4)</p>
+<p>It is necessary also, in every case of ornaments belonging to her, to distinguish between such as were given to her by luu husband, or some of her relations, on, before, or con- Reeled with her marriage, and those worn by her occa­ sionally, not having been so given ; the latter nut being her property, but her husbands, descendible to Ins hens she surviving1 him, and divisible among them on parti-<sup id="fnref:p77-1"><a class="footnote-ref" href="#fn:p77-1">14</a></sup></p>
+<p>ON M A R R I A G E. tion : but it is otherwise if they were habitually worn by h er; since this would imply that they were hers; in which case, they are not partible. Q)</p>
+<p>O f her property, o f whatever kind, she dying- in the life o f her husband, it is a general rule, that, if she die without issue, it goes to her husband, or his nearest kinsmen (sapindas), allied by funeral oblations, pro­ vided the marriage was in an approved form ; if other­ wise, to her father. (~)</p>
+<p>But Jimuta Vahana and Jagannatlia say, that it applies to that part o f her property only which is acquired at the time o f her marriage; (1 * 3) while Vijnyaneswara, the Madhavya, and other south­ ern authorities are silent as to any such distinction. Leaving issue, it will go to her immediate female de­ scendants, whether daughters, or grand-daughters,— • taking per stirpes; the unmar­ the grand-daughters ried, and unendowed, o f the one, or the other, taking first.</p>
+<p>Where there are both daughters and grand­ daughters, it vests in the daughters exclusively, sub­ ject to such a provision for grand-daughters, as usage may warrant. (4)</p>
+<p>Daughters take equally, subject to the above distinction o f married and unmarried; fail­ ing female issue, sons and grandsons succeed; and,<sup id="fnref:p78-1"><a class="footnote-ref" href="#fn:p78-1">15</a></sup><sup id="fnref:p78-2"><a class="footnote-ref" href="#fn:p78-2">16</a></sup><sup id="fnref:p78-3"><a class="footnote-ref" href="#fn:p78-3">17</a></sup></p>
+<p>M A R R I A G E. failing the latter, the husband and his relatives. (’) W hat is called the wife's fee, or gratuity, goes, by way o f exception, to her brothers o f the whole blood. (s) So much, with regard to the descent o f the property o f the wife, dying in the life o f the husband.</p>
+<p>For the descent o f that of the husband, he dying first, it forms the subject o f the chapter on Inheritance. (3) And the de­ scent o f the widow’s is reserved for the chapter on W idowhood. (*)</p>
+<p>HI. Though it cannot, with Justinian, be said o f the Hindus, duas uxores eodem tempore habere non licet, and though it be made a question, whether, in any case, bigamy, by their law, be punishable as a crime, ( ’) it results from different texts, that a second marriage, by a man&gt; his first wife living, is not at his mere pleasure. H is, with reference to the first, called Supersession;^ which, according to circumstances, is justifiable, ad­ missible, or illegal.</p>
+<p>1- The grounds that justify it regard her conduct, her temper, or her state o f health; to which may be added barrenness, or the producing only daughters, during a period o f ten years. (7)</p>
+<p>In any of these cases, cheerful acquiescence on •her part entitles her to be</p>
+<p>M A R R I A G E. treated with proportionable liberality, while contuma­ cious opposition subjects her to coercion, to public * exposure, nay, even to the discipline of the rope. (*) 2. Upon the principle of volenti non fit injuria, the first wife’s assent supplies the want of a justifiable cause, as may be collected from various passages, indicating the means o f obtaining it, and reconciling her to the in­ tended purpose, by a suitable settlement; Q the measure of which is differently defined^1 2 3 *) the most intelligible one being “ a compensation, amounting, with her pre- “ vious Stridhana, to a value equivalent to the expenses “ o f the second marriage.”</p>
+<p>Such is the one adopted by Mr. Colebrooke; ( ‘) while Jagannatha, on a review o f the several criteria proposed by different authors, conceiving the best to be illusory, concludes that a rule on. the subject remains yet to be formed, on due con­ sideration o f the difficulties attending it. (5)</p>
+<p>That, in estimating it, account is to betaken o f what she already possesses, and that the difference only is to be given her, all are agreed; and, if the difference be the other way, then a trifle only, for form’s sake. (6)— This present, (as it is called.) however settled, classes as Stridhana,</p>
+<p>M A R R I A G E. as lias been already noticed. Q) 3. Illegal supersession, is the abandoning, with a view to another, a blameless and efficient wife, who has given neither cause nor assent;— a conduct, for which the husband (says N,areda)(*) shall be brought to his senses by the king, “ with a severe ch astisem en tth e same doctrine being held by Vishnu, (1 * 3) the Smriti Chandrica,(4 5 6) and other authori­ ties ; the desertion of a woman by her husband for any offence whatever, less than actual adultery, having been declared, by an anonymous Smriti, to be among the parts of ancient law, that were abrogated at the beginning of the present age.(s)</p>
+<p>A wife superseded, under whatever circumstances, must be provided for;(°) a benefit that is construed by the Pandits as rendering it imperative upon her to continue to reside in the house with her husband, bis fickleness even not absolving her from her nuptial vow.</p>
+<p>And, under whatever circumstances she live apart bom him, it is her duty to seek protection from his rela­ tions, and, failing them, from her own. (‘)</p>
+<p>“ But (says “ Dacsha, very feelingly) with sorrow does he eat, who has<sup id="fnref:p81-1"><a class="footnote-ref" href="#fn:p81-1">18</a></sup></p>
+<p>ON M A R R I A G E. where a plurality exists, the important point of precedency among them is settled by law.</p>
+<p>W hile the practice existed o f contracting marriages in different classes, it was accord­ ing to the order of class; the wife of the same class with the husband ranked before all the others;— dignity of class prevailing against the influence of more youthful charms, and a later selection.</p>
+<p>Her pretension consisted in the privilege o f personal attendance on her husband, notwithstanding her supersession, and in performance o f the daily business relating to acts of religion;— objects, in the discharge o f which it would have been discreditable to have suffered the wife of an inferior one to intermeddle. The latter indeed were rather in the nature of Concubines, being described by distinct appellatives.</p>
+<p>At least, they were not regarded as possessing the rank of regular wives, the law distinguishing between the wife, and the espoused woman. (’)— Like the concubine among the old Romans, described as quam quis non mariti cinimo, sed concubitus causa, sine stupri tamen crimine Jlagitiovc, domi habet; the connexion constituting amongst them a sort of left handed matrimony, as contra-distinguished from nuptial, or lawful wedlock— the countenance given to which has been considered as approaching very near the poly­ gamy of other nations. (*)<sup id="fnref:p82-1"><a class="footnote-ref" href="#fn:p82-1">19</a></sup></p>
+<p>M A R R I A G E. by intermarriages has long since ceased; (‘) and now that the parties must necessarily be o f the same class, the one first married is the one to be still honoured, not hav­ ing been superseded for any fault. (~)</p>
+<p>Other rules of pre­ ference are laid down, applicable to particular cases; but, in general, the elder wife, as she is called, takes the lead; elder, not necessarily in years, but according to priority of nuptials :(1 2 3) her husband's union with her being con­ sidered in law as having proceeded from a sense of duty, while his marriage with any other, she living, is referred rather to an impulse of passion. (4 5)</p>
+<p>How many it is com­ petent for a Hindu to have at one and the same time, does not distinctly appear. (4) She it is, (the elder or first,) that succeeds eventual!v to her husband as heir, maintaining the others, who inherit in their turn on her death ; or even during her life, in the event of her degradation, or the. like;— possessing, as they do, a capacity for the perform­ ance of religious ceremonies, being the consideration upon which the widow, as well as the son, is preferred in inhe­ ritance. (6)</p>
+<p>Such are the topics controvertible among the Hindus, between husband and wife.</p>
+<p>Infinitely delicate in their nature, judicial interference with them is far from be­ ing encouraged by their law,(7 *) the spirit of which, in this respect, has been virtually adopted by our own, in the</p>
+<p>(2 ) Yajnyawaltya, - Rig- 405, note to I&lt;I. 40G.</p>
+<p>(3) Catyaynna, l Rig* 407.</p>
+<p>Gen. fch. XVI.</p>
+<p>(4 ) Note to 2 Rig. 406.</p>
+<p>Dncshn, t Rig -109.</p>
+<p>Po*», p- 100. 1 ,n-</p>
+<p>(5 ) Note to Jim. Vah. ch. IX. 6.</p>
+<p>(6 ) Mit. on. Inh. note to ch. II. sect. i. 3.</p>
+<p>Post, ch. VII. on Inheritance, p. J jo.</p>
+<p>(J) Smriti; % Dig.</p>
+<p>with the note.</p>
+<p>U- 5?7.</p>
+<p>M A R R I A G E. enactments of the Charters and Acts of Parliament for India.</p>
+<p>But, however uncreditable or unbecoming- such litigation may be, it is not so prohibited, as to exclude either the one or the other party from the protection of our courts;^) in which, no doubt, as with us in our King’s Bench, articles, for instance, might be exhibited with effect, by the wife against the husband; the Court, in the exercise of its jurisdiction between them, having re­ gard always to the acknowledged authority, accord ini;' to their own law, as recognised by ours, of the Master of a family.</p>
+<p>IV. The comparison intended here between the Hindu and other codes, our own especially, on the subject under consideration, having been in some degree incidentally anticipated, a few additional remarks will suffice to answer the proposed purpose of illustration.</p>
+<p>The requisition of the Hindu legislator, that fidelity between man and wife should be mutual, was equitably and generously incul­ cated by the Civil law, directing that 11 judex adulterii<sup id="fnref:p84-1"><a class="footnote-ref" href="#fn:p84-1">20</a></sup><sup id="fnref:p84-2"><a class="footnote-ref" href="#fn:p84-2">21</a></sup></p>
+<p>ON M A R R I A G E. it is in this respect more liberal toward her than the English would be; which, in case of divorce by the Ecclesiastical Court for adultery, refuses her alimony, as it forfeits to her also her right to dower after her hus­ band’s death.</p>
+<p>The difference between the two codes, in the manner of viewing and treating the act of criminal conversation with another’s wife, the one proceeding against it as a crime, the other regarding it as a private injury only, to be compensated by damages, has already been noticed : but it is here to be observed, that the re­ mark is true as applicable to the temporal Courts only, — the spiritual ones in England taking cognizance of it as an offence, with a sparingness however in point of penalty, according to the provisions of the Canon law, that has been attributed to the constrained celibacy of ils first compilers; so that it meets w ith its most effectual corrective, after all, at the hands of a jury at the common law, in an action of trespass.</p>
+<p>For infidelity, or other ill usage on the part of the husband, destructiv e ot domestic happiness, the English wife lias her remedy in the last mentioned Courts; which have jurisdiction, in case of divorce, to provide for her out of his funds, according to her rank and condition in life, the means of her hus­ band, and the circumstances of the case; whence, upon the whole, it would appear, that a considerable analogy exists between the Hindu and the English law, upon this delicate subject. An English wife does in no ease inherit to her hus­ band;</p>
+<p>and here, therefore, the Hindu possesses an advantage over her;</p>
+<p>as she does perhaps also in the</p>
+<p>ON M A R l i i A G E. law of maintenance generally, as likewise of Stridhana, or a Hindu woman’s exclusive property; to which the paraphernalia of an English one bears an imperfect resemblance, pin-money bearing none, being matter of contract and settlement.</p>
+<p>For the law of polygamy, of which the practice is so familiar among the Hindus, it admits of less compa­ rison.</p>
+<p>Not prohibited merely, the thing is with us a crime, punishable as felony: and even among the Hin­ dus, it. appears to be sanctioned with considerable re­ serve, principally where the failure of legitimate male issue (with them the indispensable end of marriage) seems otherwise, upon reasonable grounds, to be ap­ prehended.</p>
+<p>Introduced into the world before the de­ luge, it was in use among the Jews, though not expli­ citly allowed by their law ; the fust instance of it upon record, that of Lanicch, one of the descendants of Cain, having always been considered as a departure from the original institution of marriage, as ordained to our first parents; (t) and it was forbidden by Christianity, that republication of the pure and undefiled law of nature. The</p>
+<p>Mahomet Ians in this respect imitate the Jews. “ Apud Grecos ant Romanos, (says Selden,(2)) rara qui- “ dan polygamia, sen kgilimarum, sen jnstarum uxorum “ plurium simul ext mpla. '</p>
+<p>How concubinage prevailed among the Romans, till prohibited by the Imperial Constitutions, has already appeared.</p>
+<p>And if, among the<sup id="fnref:p86-1"><a class="footnote-ref" href="#fn:p86-1">22</a></sup></p>
+<p>ON M A R R IA G E. Greeks, a wife could not be superseded, as she may be among the Hindus, too much at the pleasure of the husband, an Athenian one might be bequeathed by will, as appears by the bequest of one, of which the form is given by Sir William Jones, in his Commentary on Isieus. (*)</p>
+<p>Not only have the Acts and Charters for the King’s Courts in India prescribed, as the rule of determina­ tion between Native and Native, the native law, in all matters coming before them of Contract and Inherit­ ance, but, in providing for their modes of proceeding, they have been careful to enjoin generally, wherever the Natives are concerned, an especial attention to their religion, manners, and usages.</p>
+<p>These Courts exercis­ ing their jurisdiction in towns overflowing with native population, such a deference to local and ancient in­ stitutions was dictated alike by policy and justice. And the same considerations applying with increased force to the Company’s, dispersed in the interior, where (he population is wholly of this description, hence the ne­ cessity of some attention being paid by us to the In­ dian codes, and particularly to that of the Hindus. And though marriage, with the relations of man and wife, be not among the titles specially committed to us by those Charters, to be determined according to the law of the parties, and though the differences arising from these relations will often be of a kind with which</p>
+<p>M A R R I A G E. suit for the inheritance may turn upon a question, be­ longing to the subject of which it has been the busi­ ness of the preceding pages to exhibit a view ;— a question, therefore, upon which even the King’s Courts may have incidentally to decide; in which, with the ex­ ception of the titles that have been specified,— upon all others, unconnected with them, the Native, equally with the British inhabitant, is, in general, at the several Pre­ sidencies, bound by the English law. .toffs'• c i i a p . h i.</p>
+<p>A D O P T I O N. H a v i n g, in the preceding chapter, treated of marriage, with the reciprocal rights and duties of husband and wife, the transition would be easy to the subject of wi­ dowhood, which, peculiar as it is among the Hindus, de­ mands a separate consideration.</p>
+<p>But as this must in­ clude an account of succession to whatever property the widow may have possessed either during, or subsequent to her coverture, it will be more intelligible, if reserved till after the general law of inheritance shall have been discussed. (l)</p>
+<p>And the primary object of marriage, with the people in question, being the birth of a son, the present chapter will be conveniently appropriated to that of adoption, as a substitute for the failure of male issue: the future beatitude of the man depending, ac­ cording to Hindu superstition, on the performance of his obsequies, (s) and the payment of his debts by a son, (3} as the means of redeeming him from an instant state of suffering after death.</p>
+<p>The dread is, of a place called Put; (4) a place of horror, to which the manes of the<sup id="fnref:p89-1"><a class="footnote-ref" href="#fn:p89-1">23</a></sup><sup id="fnref:p89-2"><a class="footnote-ref" href="#fn:p89-2">24</a></sup><sup id="fnref:p89-3"><a class="footnote-ref" href="#fn:p89-3">25</a></sup></p>
+<p>ON ADOPTION. childless are supposed to be doomed ; there to be tor­ mented with hunger and thirst, for want of those obla­ tions of food, and libations of water, at prescribed pe­ riods, which it is the pious, and indeed indispensable duty of a son (puttra) to offer.</p>
+<p>O f the eventual condi­ tion alluded to, a lively idea is conveyed, in the repre­ sentation of the sage Mandagola, “ desiring admission “ to a region of bliss, but repulsed by the guards, who “ watch the abode of progenitors, because he had no “ male i s s u e (’)— and it is illustrated by the special mention of heaven being attained without it, as of some­ thing extraordinary.(-)</p>
+<p>Marriage failing in this its most important object, in order that obsequies in parti­ cular might not go unperformed, and celestial bliss be thereby forfeited, as well for ancestors, as for the de­ ceased, dying without leaving legitimate issue begot­ ten, the old law was provident to excess ; whence the different sorts of sons enumerated by different authori­ ties, all resolving themselves, with Menu, into twelve ;(3) that is, the legally begotten, and eleven subsidiary ones,— reckoning the son of the appointed daughter (putrica puli'll) (?) as the same in effect with the one legally begotten, and therefore not to be separately ac­ counted^*)— all formerly, in their turn and order, ca-</p>
+<p>ON ADOPTION. pablc of succession, for the double purpose of obsequies and of inheritance; (*) six (reckoning, with Menu, the legally begotten, and the son of the appointed daughter as one) deriving their pretensions from birth, six from distinct adoptions; (2) the first of the twelve, namely, the issue male of the body lawfully begotten, being the principal one of the whole, (3) as the son given in adop­ tion was always the preferable one, among those ob­ tainable expressly in this m ode.(4)</p>
+<p>And now, these two, the son by birth, emphatically so called, (Aurasa,) and ( Dattaca) the son by adoption, meaning always the son given, are, generally speaking, the only subsist­ ing ones allowed to be capable o f answering the pur­ pose ot sons; (5) — the rest, and all concerning them, being parts of ancient law, understood to have been ab­ rogated, as the cases arose, at the beginning o f the pre­ sent, the Cali age.</p>
+<p>It is so stated in the “ General Note” at the end of the translation of Menu, (&lt;s) and elsewhere repeated; (7) though it has been disputed; (“) ond it is true that, in some of tin northern provinces, forms of adoption, other than that of the Dattaca, at<sup id="fnref:p91-1"><a class="footnote-ref" href="#fn:p91-1">26</a></sup><sup id="fnref:p91-2"><a class="footnote-ref" href="#fn:p91-2">27</a></sup></p>
+<p>a d o p t i o n. Hindu’s obsequies may be performed by his w idow; or, in default of her, by a whole brother, or other heirs: Q but, according to the conception belonging to the subject, not with the same benefit as by a son. That a son, therefore, of some description is, with him, in a spiritual sense, next to indispensable, is abundantly certain.</p>
+<p>As, for obtaining one in a natural way, there is an express ceremony, (punsavana,) that takes place at the expiration of the third month of pregnancy, marking distinctly the importance of a son born, so is the adopt­ ing o f one as anxiously inculcated, where prayers and ceremonies for the desired issue have failed in their effect. (*)</p>
+<p>But, exacted as it is, wherever the want exists, in terms sufficiently peremptory, it is a right, and not a duty, the enforcement of which belongs to the civil power. (3)</p>
+<p>No good Hindu lawyer, sitting in any o f the King’s, or Company’s courts in India, would listen for a moment to an application to compel a childless Hindu to adopt -succession to his property being at all events provided for, whether he have a son to inherit it, or not. Assuming, then, the son given for the purpose to be the only subsidiary one now ge­ nerally recognised,^) what is farther material to be<sup id="fnref:p92-1"><a class="footnote-ref" href="#fn:p92-1">28</a></sup></p>
+<p>A D O P T I O N. known in the law of the subject, may be compre­ hended under the four following- heads:— I. The right of adoption, as well with regard to the giver, as to the receiver— the natural, as the adoptive parent.</p>
+<p>II.The person to be adopted.</p>
+<p>III. The mode and form;— with, IV. The effect of adoption.</p>
+<p>To which will be added, V. Some remarks on the practice among other nations.</p>
+<p>I- The right of adoption is in one destitute of legitimate &gt; mule issue, competent to the performance of his funeral rites; never having had any, or having lost what he had. The right of inheriting, and that of performing for the an­ cestor his funeral obsequies being correlative, if, by any of the legal disabilities, as by degradation from caste, bv insanity, incurable disease, or otherwise,(*) living issue have become disqualified in law for the former, the effect for the purpose in question being the same as if none existed, it is inferred that the right to adopt attaches.(-)</p>
+<p>On the other hand, adoption by one, being himself, through any o f the operative causaincapable of inheriting, seems to be of a qualified nature, not entitling the adopted to the full rights of his condition.( ’)</p>
+<p>The necessity of the thing ap­ plies, whether a man be single, married, or a widower; since to all, equally, his future state, according to his conception of it, is of the last importance.</p>
+<p>If, with the Hindus, tin</p>
+<p>( 1 ) Poet, cb IX p. 2 1.1.</p>
+<p>(2 ) S1jj.ukhundcr t . Narayni Dib. h . Jlong. Hep. 1B07</p>
+<p>Mr. Sutherland's Synop- p.</p>
+<p>(3) Datt. C'huudr. sect. vi. l. note.</p>
+<p>Mr. SutherlouJ’s Bynops. ]i. *14; ami note iv. to Id. ji. **:.</p>
+<p>T»»t. p. 83.</p>
+<p>ON A D O P T I O N. competency of a single man to adopt do not appear to rest upon much authority,Q it is probably owing to the circumstance of the marriage of males, as well as of females, at a comparatively early age, being so universal, that ce­ libacy is scarcely known among them.Q</p>
+<p>In general, it is in default of male issue that the right is exercised ;Q issue here including a grandson, or great grandson.CO</p>
+<p>But, as there exists nothing to prevent two successive adoptions, the first having failed, whether effected by a man himself, or by his widow or widows after his death, duly autho­ rized,(1 * * 4 5 *) so, even where the first subsists, a second may take place, such having been the pleasure and will of the husband; upon the principle of many sons being desirable, that some one of them may travel to Gaya ;— a pilgrim­ age, considered to be particularly efficacious, in for­ warding departed spirits beyond their destined place of torture. (c)</p>
+<p>The right of adoption, where it exists, is, as between husband and wife, absolute in the husband ;(7) I hough adoption having taken place, the adopted becomes son to both, and, as such, is capable of performing funeral<sup id="fnref:p94-1"><a class="footnote-ref" href="#fn:p94-1">29</a></sup><sup id="fnref:p94-2"><a class="footnote-ref" href="#fn:p94-2">30</a></sup><sup id="fnref:p94-3"><a class="footnote-ref" href="#fn:p94-3">31</a></sup><sup id="fnref:p94-4"><a class="footnote-ref" href="#fn:p94-4">32</a></sup></p>
+<p>ON A D O P T IO N. rites to the one, as well as to the other.</p>
+<p>A wife may adopt, but not without the assent of her husband ;Q) whence it is laid down, that a widow never can adopt, as she can never have the necessary assent.(')</p>
+<p>The ob­ jection to the wife’s independant competency, from her inability, as a woman, to perform the requisite solemni­ ties,^) would apply equally to Sudras; who yet may, and do adopt.(4)</p>
+<p>1 he better reason, therefore, perhaps is, that the necessity of a son to celebrate the funeral rite regards the man, rather than the woman, who depends less for redemption upon such means; so that, whenever a woman, duly authorized, adopts, it is on her husband’s account, and lor his sake, not her own.(J)</p>
+<p>It is moreover laid down, in the case ot women, that wherever the act to dene is (not of a spiritual, or solemn, but) o f a secular nature, a substitute may be appointed.(fi) Equally loose is the reason alleged against adoption by a w idow ; (’) since the assent of the husband maybe given, to take effect (like a will) after his death ; and, according to the doctrine of<sup id="fnref:p95-1"><a class="footnote-ref" href="#fn:p95-1">33</a></sup><sup id="fnref:p95-2"><a class="footnote-ref" href="#fn:p95-2">34</a></sup><sup id="fnref:p95-3"><a class="footnote-ref" href="#fn:p95-3">35</a></sup></p>
+<p>A D O P T I O N. the Benares and Maharashtra schools, .prevailing in the Peninsula, it may be supplied by that of his kindred, her natural guardians; (l) but it is otherwise by the law, that governs the Bengal provinces. (!)</p>
+<p>Upon the Benares principle, it has been thought that an adop­ tion by a mother, under an authority given her by her (dying) son, would be good.(3)</p>
+<p>This admitted, it does not follow that it would be so, if the son left a wi­ d o w ; since, in that case, an adoption through the mo­ ther, would derogate from the widow’s vested right. The capacity of a woman to adopt in her own right is indeed denied; yet it would appear rather that such an adoption may avail, with reference to herself, and her own exclusive property; (4) while, unauthorized by her husband, or some one duly representing him, it must be foreign to his interests; just as, before that part of the ancient law was abrogated, she could not, without his license, have admitted his brother, lie dying without leaving a son, to access for the purpose of raising up issue to hint, with a view to inheritance and obsequies.(6)</p>
+<p>The authority to the widow need not be in writing, though it generally is so ; as in prudence it</p>
+<p>(t ) Append. )i. OH. ? i. M —</p>
+<p>(2) Raj alt Shunt Share RIull t. Ranee, he. Bong. Rep. 1016. p, 506.</p>
+<p>Append, p. 7*.— C.</p>
+<p>70.--S. contra.</p>
+<p>(4) Mil. on Inh. not* to . b. I</p>
+<p>Mr. Sutherland’s Snop.«. nun v. p.</p>
+<p>Srcr.nnrrain R. • Hltya J .; Rang. Rep. 1812. p. 344.</p>
+<p>Append. p» 103.</p>
+<p>(5 ) Menu, cb. IX.</p>
+<p>Id. 167.</p>
+<p><em>Scan pages 62–96 of the <a href="https://www.indianculture.gov.in/rare-books/title=Elements_of_Hindu_Law;_Referable_to_British_Jud.../nid=241832">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p62-1">
+<p>nurse of * pillage.</p>
+<p>2. Thr heniseholdor, (GnTii,) or married man. 3. Tlio hermit, ( r.'.iiflju Min.)</p>
+<p>4. The luciidit mt, nicotic, or anchoret, (Uhikshv, Am toii, or Vttii.) Datt. Mini. p. 02, note 00. Menu, cli. VI. 1. 38, 39. 87. Ruin i.;, on th&lt; people of India, putt ii. ch. I p* 91. 4to edit.</p>
+<p>'Ihe first •luge n&gt;ay lie prolonged tarot.,-h life, without pa . .ine into the order of housekeeper , whence there .,»•« three religious orders: the perpetual atudent, the hermit, and the anchoret.-- C. Thcoo will ho found enumerated under the following refercmcoB, viz. Note toMit. on Iuh. ch. 1. seel. :i. J.--N no to Rutt.Miin. geek iv. 23.</p>
+<p>Note to 3 Rig* W *.</p>
+<p>See also Id. p.</p>
+<p>— (Menu, ch. VI. 91.—Aiiat. Res. toL vii. p* 310. O ) S Dig. 94.&#160;<a class="footnote-backref" href="#fnref:p62-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p62-2">
+<p>M. 891- Note to Mit. on lnh ch. X. «tct. nj. 9. Menu, ch. II- 67. (1 ) Mena, ch. IX. 4. 90. The King v. Kitmianm N .; Nu’os of Cat»ett at Madrae, vol. ii. p. (?) Menu, eh. IX. 89 Jiru. Yah. ch. XI. ?ta. vi. &lt;3.&#160;<a class="footnote-backref" href="#fnref:p62-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p63-1">
+<p>Dig. 491. (3 ) Yajuyawalcyn, 3 Dig. 106.</p>
+<p>Append, p. 2*J.—(.’. (4) Prefaco to translation of Menu, p. viv. (5) * Dig. 88(5, 387. 3 Id-.128. ( J ) M e n u , rh . I X . fit). 9 4. .1 in ,. a ■ cli. I. 3 9. (£) General note, end of tr inr-lniio,' of Menu, p. :ni i Asiat. R ob. vol. vir. p. 310. Cost, p, *40. (3 ) Mena, ch. III. 43. Ch, VIJl. 227. Note to J Dig. 464. Cutluca Hlmtt», W. 485. Ytunu, III. 408. ( i ) Menu, oli: IX- 47 Append, p. 25 to 29.— E. uml C.&#160;<a class="footnote-backref" href="#fnref:p63-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p66-1">
+<p>(l)M cnu . cli. 111. 51.54.</p>
+<p>I I). IX. (ill. 100,</p>
+<p>Ante, p. Vi. (J)Mcni), cl*- UK.</p>
+<p>j D r 10(1.</p>
+<p>Append. p.93.— E. (d) Menu, ch. IX. 59. 64. 66.&#160;<a class="footnote-backref" href="#fnref:p66-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p66-2">
+<p>Pig. 466. Append, to oh. III. p. 93. l.; &gt; iv .i. ( 4) Number.", cli. X X X VI. v. 6. (3) Menu, cli, HI. *•</p>
+<p>Ap.uumbu, 3 Dig. 159. But the 1 2 ( 1) R n n u ra tt, lias refctt.ee to Uio three dames of Brahmin, Cshatryu, and Vaisya, meaning, bora a i econd time, through the ceremony of when these higher classes were invested with the distinguishing thread; the Brahmin before the ago of nine, and the other two clauses at uty time previous to the nuptial ceremony. On it depends also tlm &lt; om mencemenl of the connexion between the pupil and hut spiritual leather for the purpose of instrai lion iu the Vedas. (2 ) Menu, oh. Ill- Id. Id. cb. IX . 128. (0) Jim. Vah. ch. XI. sect. i. 47. Mit. on lnh. ch. I. sett. viii. Sutherland’s Synttp*. p. 21-i- (1) Mit. on inlt. til. 1. ;jtd, xi 2. ( t) Menu, fli. 111. 4, 3. AjialP Res. rol. '• J’» G7. desire ;(6) the latter, the enjoyment of a captive seized in (1) Saulofftammuin Vcncatnrainia Pillav Volly-Urumail and Olliers. 3d Term, 1881. Ei rclat, Sir E. Stanley, Ch. J. Diut. Mim. sect. vi. *7. (« ) Menu, ck. 111. 154 100.170. Nolu to Datt. Mim. sect. vi. .VI. (3) M l.u, ill. III. .0, ft i-q. Yajnynwalcya, il Dig- 604* Menu, ch. IN. 196. Jira. Vah. ch. A', sect. iii. A Pont. i». 101. (5) Dot ala, :i Dig 606. (6) Menu, ch. 111. ;i» Y.ijnxa .uh&gt; t Post. ].. 101 ( 1) Menu, di. HI. •«. a:!. Yajuy..«al&lt; &gt;!», 3.&#160;<a class="footnote-backref" href="#fnref:p66-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p70-1">
+<p>Dig. 60,.</p>
+<p>(&lt;&gt;) Dent. ch. XXI. v. JO,</p>
+<p>(3) Menu, ch. III. M.</p>
+<p>Id. ch. IX. 00. 100.&#160;<a class="footnote-backref" href="#fnref:p70-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p70-2">
+<p>Dig. 187.</p>
+<p>Ante, p. 18.</p>
+<p>(4) Menu, ch. III. 34.</p>
+<p>(;,) Menu, ell- Ill- ' ’*</p>
+<p>(6) H)ig. 606.</p>
+<p>Asuu lU». Till. vii. p.311. C.</p>
+<p>(?) Mouu, cb. l i t 4"</p>
+<p>1W . ,b. XI.&#160;<a class="footnote-backref" href="#fnref:p70-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p71-1">
+<p>then dismisses the spectators, the m a r r ia g e being now&#160;<a class="footnote-backref" href="#fnref:p71-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p71-2">
+<p>complete and irrevocable.”</p>
+<p>The essence of the rite consists in the consent of the parties, (as with us formerly before the marriage act;)— that is, of the man on the one</p>
+<p>(1) Menu,&lt;;h.V111. 22b. — Nolo to Mit.onTnh. ch. 1. Biot. xi. 19.—3Dig- k30.</p>
+<p>(2) In the Sujmfine Court at Madras, miilmco was given of a i nocita of</p>
+<p>marriage called Ycltutam, amounting to a qualified adoption of the bride-</p>
+<p>groom by tlto bride's father; and it seemed admitu-d that</p>
+<p>M,1,'h</p>
+<p>custom prevailed, though the exact effect of it was not rtsttiWi-lio.l.</p>
+<p>A on-</p>
+<p>cntnrutiuain v. V.ncammall and otlicn.</p>
+<p>Sup. Court, Sd uml &gt;d l™&gt;.</p>
+<p>1824.</p>
+<p>Ex relatione Ch. J.</p>
+<p>(a )Em m on the tcligiou. ceremonies of the Hindus, by Mi. Cof.bt.iokc, Asmt.</p>
+<p>Res. vol. vii. p.</p>
+<p>1&gt;'» other da* riptiou* of a H*'1'1" natmagr, so*</p>
+<p>Dubois, on tbo Cltai trier, Mannmn, and Cm tom. r&gt;l lb" J 11)'</p>
+<p>of “ “ "t</p>
+<p>And Append. to this wot It, p. !&lt; I.</p>
+<p>Menu, ch. Ill, t, Sft.&#160;<a class="footnote-backref" href="#fnref:p71-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p73-1">
+<p>Dig. 88*</p>
+<p>Aleo the twelve traded from the M.dmbbarata. 3 T)ig SOI. (6) Sancba and Uchita, d Dig. 110, *31&#160;<a class="footnote-backref" href="#fnref:p73-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p74-1">
+<p>l&gt; IM'-i.u .1,. VIII. 311'... JN’uredft, 2 Dig. 413. Y^jnyawalcjrg, Id. « 0 Append, p. 38 to Id. (2) Menu, ch. I I I . e.fl.', to !,g. (3) Mt no, el. CX. 101, lo Odluca Bhalta, !» Dig. 497. (4) Menu, cb. 111. 60. s Big. 401, 402. (fi) Menu, cb. IX . fit.&#160;<a class="footnote-backref" href="#fnref:p74-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p74-2">
+<p>Pig. 4J9.</p>
+<p>Devnl 1, Id. 414, 470 Ynjnyuwalcya, ; Dig. 4111.</p>
+<p>Append, p. 45, 40. (6) Menu, ch. IX. 74. 73. X'jjnyawtdcyn, 2 IJig. 430 Post, p. 275. (7) Menu, «:b. IX. 70. Devala, 2 Dig. 470, 471. ( 8 ;* Dig V r J. (9) * Dig. 580. (1) Mena, cb. IX. 4. Id. 3 Dig.416. ribtupnti. * Dig. 98d. Smriti. Id- 453. (•) Menu, cb. V III-989.&#160;<a class="footnote-backref" href="#fnref:p74-2" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p75-1">
+<p>Dig. 406. 4«0.</p>
+<p>(8) Menu, * Dig. *09-</p>
+<p>Id. HI.</p>
+<p>Menu, ch. IX. [Skt.]</p>
+<p>Culluta BhatU, « Pig. 4*1. recur, in describing its descent.(u) 1 * 3 * 5 6 ( 1) 1 U J,J, Ct (* ) Nolo to Dig. aoy (3) Mi mi. Diu. w i. (.Ij Monu, U. VIII. n o. \: leg. fl&gt;. (5) Anto, [Skt.] Stn. (6 ) Pom, p. M ( t ) Menu, ch. VIII. 41b.&#160;<a class="footnote-backref" href="#fnref:p75-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p77-1">
+<p>nig. sey.</p>
+<p>a 1,1. see.</p>
+<p>(* ) 3 Dig. 56li. et [Skt.]</p>
+<p>( 4) 2 Dig. 57o.</p>
+<p>(.S) Ante, p. 20.</p>
+<p>V O L . X. (1 ) Menu, cl.. IX. [Skt.]&#160;<a class="footnote-backref" href="#fnref:p77-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p78-1">
+<p>Dig. 571.</p>
+<p>Apastamba, 3 Dig. 370. Devala, Id. 577. 469.</p>
+<p>Mit. on lnh. ch. I. sect. iv. 19. Append, p. 19. 47. (£) Menu, cb. IX. 196, Yajnyawalcya, 3 Dig. 006.</p>
+<p>Naroda, Id. 608. Mil. on lnh. ch. II. »cet. ii. 10, et oeq. Append, p. 50.&#160;<a class="footnote-backref" href="#fnref:p78-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p78-2">
+<p>Dig- 608, 609. (4) Menu, ch. IX. 193.&#160;<a class="footnote-backref" href="#fnref:p78-2" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p78-3">
+<p>Dig. 600. Mit. on Inil. ch. II. »*ct. ri. 17. (1) Mit. on Inti, ch, II. sect. xi. 24, 25. (2 ) Mit. on Inh. rh. II. sect, xi 14. Ante, p. SO. (3) Post, p. 141. (4) Post, p. 2S6. &lt;5) Append, p. 42. (6) Note to Mit. on Inh. ch. II. sect xi. S. end Id. 04 &lt;?) Menu. Ch. IX. 80, 81. DoxaK 2 Dig. 414. Id. M - hxnunobun Hoy * 1 Brief Remarks,” p. 0. (1) Menu, ch. [Skt.] 83- Culluca Jlhattn, 2 Dig. 421. (2) Jim. Vuh. cli. IV. urct. i. 14. - I 't. od lnh. clt. II. B&lt;fct. xi. .‘&gt;4, 33. Yajnyawalcya, 3 Dig. 358. Append, p. 51. (3 ) Yajnyawalcya, .1 Dig. 17. 561. Sricrialiiin IVrcalanctirr*., nud Vijny'mc^wajii, 3 Dig. io Blit, on fnlu ch. II. tirci. xi. 54, 5 &gt;. (4 , Append, p. 44 —C. Id. to ch. M I. p. 410. (5) M Dig. 3d2* (C) M. and Dnya Cr. Sangr.dm, ch. VI. 'J8, ct seq.&#160;<a class="footnote-backref" href="#fnref:p78-3" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p81-1">
+<p>two contentious wives.’)"') To avoid one obvious ground</p>
+<p>(1) Ante, p. 29.</p>
+<p>(*) 2 Dig. 413.</p>
+<p>(3) 2 Dig. 414.</p>
+<p>(4) Append. p, [Skt.] 41. [Skt.]</p>
+<p>General note, end of Irunilation oi Muiu, p. 334.</p>
+<p>(6) Culluca Bliatta, 2 Dig. 41 i.</p>
+<p>Yawyawalcya.</p>
+<p>Id. 121.</p>
+<p>(8 )2 Dig. 411. But this confusion of classes (l) ( l ) Menu, cL. IX. 05—87. Id. cl.. III. J7—19. TSIareila, an referred t&lt;» in Jim. V u]j. ch. XI. sect. i. 40, 49, Mit. on Inh. eh. II. sect. i. 7. 20.&#160;<a class="footnote-backref" href="#fnref:p81-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p82-1">
+<p>pig. 401, ot ueq. ( ’ Clement* of Civd Law, p. 96,*.&#160;<a class="footnote-backref" href="#fnref:p82-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p84-1">
+<p>ante oeulos habere debet, ct inquirere, an maritus, pudice&#160;<a class="footnote-backref" href="#fnref:p84-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p84-2">
+<p>vivens, mulieri quoque bonos mores colendi (tutor fuerit:" ad-ling, “ pain'n/uum enim videtur esse, utpudicitiam vir ah u.rore orient, quatn ipse non erhibeat."</p>
+<p>Upon which principle it is, that a husband cannot obtain a divorce in the English Ecclesiastical Courts for the adultery o f his wife, she recriminating with etl'cct.</p>
+<p>On the other hand if the Hindu law allows subsistence to an adulterous wife 1</p>
+<p>(1 ) 1 D if. S78.</p>
+<p>Append, p. bt.&#160;<a class="footnote-backref" href="#fnref:p84-2" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p86-1">
+<p>(t)LCTii. ch. XVIII. 18.</p>
+<p>Ddut. XXI. 16.</p>
+<p>... Sam. XII. «.</p>
+<p>Gen. IV. 19. Id. 11,21. ( j ; Ilf jut' Vat, ct Gent, jujt.i dueipliaam Hebworum, ht&gt;. v. e. VI. the less we interfere, the better, (*) it is obvious that a ( 1 ) P . ITT. 4 to e d it- 1770. (?) Append, p. 53.— E.&#160;<a class="footnote-backref" href="#fnref:p86-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p89-1">
+<p>(1) Chap. VII. p. 141. (2) For y.i account of those, son note to Datt. Mini. sect. iv 72, ami note ro</p>
+<p>Datt. Chandr. sect. i. 24, (3 ) Narecta, 1 Dig. 291.</p>
+<p>Id. 520, el scq. (1 ) Menu, ch. IX. 138.</p>
+<p>Id. IV. 88.. 89.</p>
+<p>Jim. Vah, ch. V. 6.&#160;<a class="footnote-backref" href="#fnref:p89-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p89-2">
+<p>Dig. 1:*A. 293, • t scq.&#160;<a class="footnote-backref" href="#fnref:p89-2" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p89-3">
+<p>Epist. of Peter, ch. Ill, 19. (1 )3 Dig. 153. (i) Menu, ch. V. 139. (3 ) Date Mim. oect. i. :J. Ilatt Ch»ndf. eoct. i. 3. Menu,eh. IX. 138. iflo Hang. Rep. &gt;•&gt;*• P* iu8- Append, p. 68. (4 ) Append, p. W.i. ( 8 ) Menu, ch. IX. l.Mj.et tn,. Note to Mit. on Inb. ch. I. t L ij, f t. Dtttt. Mim. sect. li. 55. 58. this day prevail. (s) It is also true that, failing a son, a (1) Date Mim. sect. ii. Cl, 62, and note. (2) Menu, ch. IX. 158. (3) Menu, ch. IX. 11:0. (4 ) Yajnyawalcya, S Dig. 241. (5) Note to 3 Dig. 276. Append, p. 60. 154. (6) Menu, p. 363. ( 7 ) Dolt, Mim. Eoct. &gt;. 64. Dntt, Chamlr. acct. i. 0.&#160;<a class="footnote-backref" href="#fnref:p89-3" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p91-1">
+<p>Dig. 271 708. Mohun Sing v. Cbumun Hai ; Bong. Hop. ante 1805. p. 31. Beng. Rep. 1016.&#160;<a class="footnote-backref" href="#fnref:p91-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p91-2">
+<p>Reranrlis," p. S ll. Append, p, 164.—C. Id, p. 179. 174. (8 ) Append, p. 91— E. (9 ) 3 Dig. *76. 289. (1) Vriliaipati, ■} ]jiE. Vriddha Menu, 3 Dig. 470. Patt- Mim. sect. i. 5B. (2) Patt. Mian. scot. i. 3. 5 45. Notes on Id. 51, b'i. (3 ) Append, p. [Skt.] ( 4) Datt. Mim i. 64. Datt. Chandr. aoct. i. 9.&#160;<a class="footnote-backref" href="#fnref:p91-2" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p92-1">
+<p>Pig. »89. Id.Synopu. 211. For a fuiicr account of the m rioi of sons., according to the ancient law nee Append, p. IdU.&#160;<a class="footnote-backref" href="#fnref:p92-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p94-1">
+<p>(1 ) 1 Dip. ii52. ( i ) Mr. Sutherland's Rynnp*. not" Iv. p. 4*4- (9) Datt. Mim. sect. i. &lt;&gt;. (4 ) Monti, ch. IX. 1.17.</p>
+<p>Date. Mim. sect. i. 13, 11 Datt. Chaadr. socl. i. 6.&#160;<a class="footnote-backref" href="#fnref:p94-1" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p94-2">
+<p>Dig. *95, et seq. (/&gt;) Kaiayni DilipUr. IhvkisUor Uai ; JUnp Rnp. ant" IHf'.’j. p. 44.</p>
+<p>SbtunckundrrT v. Namyni Uikoh , Id. 1807. p. 133. (0) Courccporidi iu i Ua •. Jymubt . Hony,. Rep. 1811. p.&#160;<a class="footnote-backref" href="#fnref:p94-2" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p94-3">
+<p>Dig- 190. #9.5. *97.</p>
+<p>Asiat. Ri*f£. vol. i. p. [Skt.]</p>
+<p>Append, p. t»l.</p>
+<p>Contra, se&lt;! tpi.</p>
+<p>Post, p. ^Ji’. (7) Datt. Mim. ru t t i. *24-&#160;<a class="footnote-backref" href="#fnref:p94-3" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p94-4">
+<p>Dig. 444. ('l)D att. Mini. sect. 1. 1 et scq. Append, p. CO.—S. 67.—h Id. 102. Janki Dibeh t’. Suda Shea. R a i; Beng. Rep, 1807. p. 121. (2 ) Datt. Alim, sect. i. 16, et ecq. ami 10. (3 ) Datt. Mini. 6ect. i. 23, 24.&#160;<a class="footnote-backref" href="#fnref:p94-4" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p95-1">
+<p>Dig. 26 (4 ) Datt. Mim. 6ect. i. 26.&#160;<a class="footnote-backref" href="#fnref:p95-1" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p95-2">
+<p>Dig. 109. Append, p. 64.— E. (5 ) Menu,ch. V. 160. Datt. Mini. sect. i. 19. 29. Notts ▼. vi. to Mr. Sutherland's Synops. jv 222. 2J.i.&#160;<a class="footnote-backref" href="#fnref:p95-2" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p95-3">
+<p>Dig. 463. Append, p. 07.— E. See- also, however. Append, p. CO.—S. ( 6 ) 2 Dig. 61. i 7) Append, p. 70.—S.&#160;<a class="footnote-backref" href="#fnref:p95-3" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="introduction.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: INTRODUCTION">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+INTRODUCTION
+</div>
+</div>
+</a>
+<a href="on-adoption.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. ON ADOPTION">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. ON ADOPTION
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
