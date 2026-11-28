@@ -1,0 +1,691 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-in-ernet-dli-2015-216412-text/lecture-xv.html">
+<link rel="prev" href="lecture-xiv.html">
+<link rel="next" href="appendix.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=62df96ec17"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>15. LECTURE XV - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#151-lecture-xv" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+15. LECTURE XV
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Hindu Law (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-hindu-law-a-treatise-on-the-law-administered.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE HINDU LAW: A TREATISE ON THE LAW ADMINISTERED EXCLUSIVELY BY BRITISH COURTS IN INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+TABLE OF CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-cases-cited.html" class="md-nav__link">
+<span class="md-ellipsis">
+TABLE OF CASES CITED
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. LECTURE I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. LECTURE II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. LECTURE III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. LECTURE IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. LECTURE V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. LECTURE VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. LECTURE VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. LECTURE VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. LECTURE IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. LECTURE X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. LECTURE XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. LECTURE XII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. LECTURE XIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. LECTURE XIV
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+15. LECTURE XV
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="lecture-xv.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+15. LECTURE XV
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#151-lecture-xv" class="md-nav__link">
+<span class="md-ellipsis">
+15.1 LECTURE XV
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#151-lecture-xv" class="md-nav__link">
+<span class="md-ellipsis">
+15.1 LECTURE XV
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-15-lecture-xv">Chapter 15: LECTURE XV<a class="headerlink" href="#chapter-15-lecture-xv" title="Permanent link">&para;</a></h1>
+<h2 id="151-lecture-xv">15.1 LECTURE XV<a class="headerlink" href="#151-lecture-xv" title="Permanent link">&para;</a></h2>
+<p>Qenerni obftcrvfttiona—Lej^al of interest amongst Hindus—Rulinpjs of High rate Ck)iirt of Bombay—High Court of Bengal—Texts—As respects mortgages Bedemption of mortgage—Sureties— Chose in action— Presumption as disappearance—Champerty and maintenance—Speculative and gambling contracts in aid of litigation. Although all matters of contract and dealing between G«nerAl observA* party and party” are as between Hindus to be treated to Hindu a Hindu and as between and a cording law, person governed by a different law, to be treated according to the law of the defendant, yet in practice the principles of English law, as established by the decisions of the Courts in England, are constantly, if not invariably, resorted to in the adjudication upon such matters and</p>
+<p>Those dealings. decisions form the best and the most repertory accessible of maxims of ** justice, equity, and good conscience,” which, in the end, under whatever Charter or Act, it k the object</p>
+<p>In a community comj&gt;08ed of Britidi to apply.</p>
+<p>that a uniform law of con- India, public convenience renders</p>
+<p>In the absence of a code upon tracts absolutely necessary. that subject, the ordinary maxims of fair dealing must trite precedence of any fanciful rules in whidi Hindu sages, Hke the Jewish priests, have embodied the duties of their fol-</p>
+<p>Family usages and the law of succession and inhelowers. ritance may fairly and easily be secured to the race to which they belong;</p>
+<p>but different races can never together live under the same government and administration of justice in the daily transaction of business, to which they bringdifferent ideas of obligation and without considerable right,</p>
+<p>In any convenience being the laws, result.</p>
+<p>conflict however, there is no question between the law of the domicil and the law of the place of contract the preference given in its entirety to the personal law of the defendant.</p>
+<p>in his Considerations of Hindu Sir Francis Macnaghteu Law* observes</p>
+<p>Although it is declared by all matters of statute that dealing between party and party shall be decontract and termined, in the case of Hindus, by the laAva and usages of Hindus, I never knew or heard of an instance in which the Supreme Court was called upon, in a case of contract, to decide by such laws and usages.” He said that he did not consider a chapter upon contracts which to be necessary in his work, but the texts that</p>
+<p>He says that had collected were interesting and curious.</p>
+<p>that head of law the Hindu system on appears</p>
+<p>It is abstracted from the Hindu religion, tional and moral. and depends ui)on ethics alone, and upon principles which</p>
+<p>And he adds the further observare universally admitted.</p>
+<p>required by the ation, that good faith and fair dealing are institutes of all civilized people.</p>
+<p>rules of the Hindu law But with regard to any special of contracts which have never been enforced by the Courts, they must now be considered to have fallen into disuse, and</p>
+<p>General convenience to have ceased to be of any validity.</p>
+<p>403.</p>
+<p>derived from usage, according And the authority received maxims of Hindus, combine to prevent the English in favor of any law of contracts being displaced obsolete rules, and will probably serve its general applito secure cation until such time as the Legislature shall have matured a Contract Code.</p>
+<p>of the Law</p>
+<p>Macpherson’s Outlines the preface</p>
+<p>Act of Parliament*</p>
+<p>Section of the of Contracts, the quoted r of contract and dealing between</p>
+<p>All matters party and party shall be determined, in the case of Mahomedans, by the laws and usages of Mahomedans</p>
+<p>; and in the case of</p>
+<p>; and when Gentoos, by and usages of Gentoos laws the shall be a Mahoinedan or Gentoo, only one of the parties by the laws and usages of the defendant.’’</p>
+<p>And the author adds</p>
+<p>That the Supreme apjdies Court of Calcutta, and there is a similar provision with respect to the Supreme Courts of Madras and Bombay,</p>
+<p>Courts which are not established by Royal those</p>
+<p>‘ succession, inherit- Charter, it is only in cases regarding marriage, caste, and religious usages and ance, all instithe Hindu law with regard to Hindus is to tutions,’f that be considered the general rule by which the Judges are to form their decisions.</p>
+<p>** Cases arising out of contract are left to be determined general by api»lylng to each the of justice, principles equity, and good</p>
+<p>As the equity spoken conscience. must in general follow the same law, it will follow the Eng-</p>
+<p>And accordingly, for a long series of years, the lish law.<sup id="fnref:p331-1"><a class="footnote-ref" href="#fn:p331-1">1</a></sup> principles and rules of English law are in such usually applied*” As a Contract Code, it is generally expected, will shortly become the law of</p>
+<p>British India, the subject of the law contract amongst Hindus less importance than ever/ is of and I shall only offer a very few observations upon special rules, differing from the ordinary provisions of law enforced by the Courts, would probably now be adopted</p>
+<p>Such unless some precedent for so doing be shewn.</p>
+<p>rule, to, would probably be deemed to have fallen if referred</p>
+<p>A few rules, specially</p>
+<p>Hindus, applicable into disuse.</p>
+<p>the Supreme times enforced by been however, have, the High</p>
+<p>Courts in original Courts and successors their jurisdiction, and I will shortly notice them before concluding the subject of Hindu law.</p>
+<p>Such rules are not necessarily to be followed by the Mofussil Courts, who to shape are equity, and good their decisions by the rules of ^^juslice, conscience,” and are not bound to ai)ply Hindu law in cases of contract, except so far as they may consider themselves bound in good conscience to do so. For instance, the High Court of Bombay* has held that Uenl of in the Hindu law, wdth regard the receipt interest, is «noi</p>
+<p>Huulus. as laid down by Menut:—'* Interest on money received once, not month by month, or day by day, as it ought, must never be more than enough to double the debt,—that is, more than the amount of the principal paid at the same time : on fruit, on wool or hair, on beasts of burden, lent grain, on it must not be to be paid in the same kind of equal value, more than enough to make the debt quintuple.^</p>
+<p>Stipulated<sup id="fnref:p332-1"><a class="footnote-ref" href="#fn:p332-1">2</a></sup></p>
+<p>and differing from beyond the the legal rate, interest</p>
+<p>; the wise call it an usurious way preceding rule, is invalid of lending, the lender is entitled at most to five in a hundred,” In the Mayukha it is stated:—‘‘But in any one case where interest is realized by degrees, or at various times also, more</p>
+<p>And than the legal or allowable interest may be levied.” HightJourt of law was declared by the Court in this case to of Bombay. the rule be that no greater arrear of interest can be recovered at principal sum any one time than what will amount to the but if the principal remain outstanding, and the interest be the amount smaller sums of the paid principal than limit to the amount of interest which money, there is no may be thus received from time to time. And again, the same Court, by in a case* referred the Acting Judge of the Surat district, it was held, followquoted, that no greater amount ing the decision last interest timn the principal sum can be recovered at any one time, and that Act XXVIII of 1855 has not, by repealing Section 12 of Regulation Y of</p>
+<p>1827, or otherwise, altered that rule. In recent years the High Court of Bengal has enforced HiffhOoart of Bengal in Hindu law more strictly the special rules relating volume of the a casef reported in the third interest. Bengal Law Reports, a Hindu brought a suit under the Bills of Exchange Act to recover Rs. 1,200 due on a promissory</p>
+<p>A decree was given for Ks. 700 only, that being, as note. the evidence showed, consideration for the the full note.</p>
+<p>\:—“ This suit is between two Hindus, Sir B. Peacock said<sup id="fnref:p333-1"><a class="footnote-ref" href="#fn:p333-1">3</a></sup><sup id="fnref:p333-2"><a class="footnote-ref" href="#fn:p333-2">4</a></sup><sup id="fnref:p333-3"><a class="footnote-ref" href="#fn:p333-3">5</a></sup> and in my</p>
+<p>Macnaghten in Ins — it must be determined opinion according</p>
+<p>What Hindu law.</p>
+<p>said by Sir Considerations of Hindu Law does not get rid of the express the High Court Charter directions contained that, such a case as this, we shall administer Hiudu law.</p>
+<p>a contract under seal imports obligation, and Fnglish law the receipt of the amount acknowledged in the contract</p>
+<p>So by</p>
+<p>English law evidence bill of of consideration.</p>
+<p>The exchange or a promissory note imports consideration.</p>
+<p>a recent case expressed a doubt Privy</p>
+<p>Council have whether by Hindu law a contract under seal does ifnjmrt</p>
+<p>I equally doubt whether by Hindu law consideration. promissory note imports consideraliou.” With regard to the rate of interest chargeable between Text*. Hindus,* there are the following texts:— First, one of Menu — A lender of money may take, in addition tolas capital, the interest allowed by Vasishtha, an eightieth part of a hundred by the month.” Next, one of Vasishtha—“Hear the interest for a money-lender declared by the words of Vasishfive masbasoronesuvema, for twenty pal as or eighty tha,t Buvernas, he may claim and should receive in each month.</p>
+<p>The in the BetnakaraJ as quoted Again</p>
+<p>Vrihaspati,</p>
+<p>; and if the eightieth part accrues monthly on the principal is doubtless doubled the interest be received, the loan tiiird of a year less than seven years,—that is, in six years and eight montlis.’’</p>
+<p>Again, there is a text by Vyasa§:—“ Monthly interest is<sup id="fnref:p334-1"><a class="footnote-ref" href="#fn:p334-1">6</a></sup></p>
+<p>; and given ; an eighth part is added if there is only a surety if there be neither pledge nor surety, two in the hundred may be taken from a debtor of the sacerdotal class.” Then, a further text of Menu*^:—‘‘If he have no pledge, a lender of money may the hundred take two in in the the duty of good men for by month, remembering thus taking two in the hundred, he becomes not a sinner for</p>
+<p>He may take in proportion to the risk and in thus gain.</p>
+<p>\: two in the hundred from a priest, direct order of the classes three from a soldier, four from a merchant, from a five mechanic or servile man, but never more as interest by the</p>
+<p>Yajnyavalkya ordainsf:—“All who month.”</p>
+<p>borrowers travel through vast forests may pay ten, and such as traverse the ocean twenty in the hundred lenders of all classes, or whatever interest has been stipulated by them the price of the risk to the lender.”</p>
+<p>\:—“ Whatever interest or price of the risk And Menuf shall be settled between the parties by men well acquainted with sea voyages and journeys by land, with times and with places, such interest shall have legal force.”</p>
+<p>is an Act</p>
+<p>There passed</p>
+<p>Imperial the</p>
+<p>Legislative Council,—that is, XXVIII of 1855,—for the repeal of the effect was to rei&gt;eal the various Regulausury laws.</p>
+<p>Its tions and Acts which the English Government had passed on the subject of usury, but not to repeal the Hindu law as to interest.</p>
+<p>Ellis observes§ that the Hindu Law of Contract being founded entirely on reason, and not on special ordinances, or<sup id="fnref:p335-1"><a class="footnote-ref" href="#fn:p335-1">7</a></sup></p>
+<p>313 natiooal usage, the on ly observation of which the opinions</p>
+<p>Laoririos ranging under this title are susceptible, is a general one, VIZ., that, when they contradict common sense, they must be</p>
+<p>To this, he says, there wrong.</p>
+<p>is but one exception, vtz., the assignment of rates of interest increasing in the inverse practice, though expressly ordained order of the castes by the law, now seldom observed.</p>
+<p>said, in a work is no law of authority, that there which restricts the mortgagee to the receipt in the whole ot</p>
+<p>And interest only equal to the amount of the principal.*</p>
+<p>Gartyaram of Narayan</p>
+<p>Babaji bin bin the case Kri&#36;hnaji, the High Court of Bombay held, in accordance, previous decisions, that the rule of said, with several it is from recovering Hindu creditor which prevents law greater than the amount of the principal did not interest apply to mortgages.</p>
+<p>in pronouncing the judgment But Chief Justice Couch, that he did not of the Court in a subsequent case,^ said</p>
+<p>The Court considered the concur in the above decision.</p>
+<p>case where to mortgages, except the apply did rule there was an account on both sides between mortgagor and mortgagee,—that is, where principal and interest are charged</p>
+<p>In such a on one side, and rents and profits on the other. case the rule of Hindu law would not be applied, for would be inequitable ‘that the interest should cease when it amounts to the same sum as the principal if the rents and profits continue to be charged.</p>
+<p>p&gt; 1543;</p>
+<p>p. 304;</p>
+<p>1859,</p>
+<p>See Macpherson on Mortgages, and 2 W. R., p. 389. •j- 5 Bombay H. C. Rep., A. C.</p>
+<p>p. 157.</p>
+<p>Hiraeband, 5 Bombay H. 0, r. Mulchand J Natbabhai Panacband Rep., A. C. J., p. 196. ‘^The Hindu law* no distinction between recognizes mortgages of land and pledge of other property, and the pledge might be for an unlimited time, for a limited and either usufructuary or for custody only There are numerous written in which possession is texts declared absolutely necessary order give</p>
+<p>The orivalidity to a contract of mortgage ginal doctrine has been modified, and whatconsiderably ever may a valid mortgage have been the case first, unaccompanied by possession, was a thing later times not unknown to the Hindu law.”</p>
+<p>for redemption of a mortgage, it was Again, in a Ucticmpsuitf ti&lt;»n of the mortgage-deed that there should not stipulated any right of redemption until of a the expiration certain</p>
+<p>According</p>
+<p>English law mortgagor would the term.</p>
+<p>The have no right to redeem until that term had expired.</p>
+<p>this case that the same principle existed in Court held Hindu law, viz,, that the right of the mortgagor to redeem in the absence of any circumstances or language does not, arise any sooner than indicating a contrary intention, the right of the mortgagee to foreclose.</p>
+<p>the Court referred In support of this ruling,</p>
+<p>Colebrooke*8 Digest,J where Vrihaspati is quoted as saying: When a house or field mortgaged for use has not been held to the close of its term, neither *can the debtor obtain</p>
+<p>And the the property, nor the creditor obtain the debt.” same dictum is repeated,§ with this addition:—" After the<sup id="fnref:p337-1"><a class="footnote-ref" href="#fn:p337-1">8</a></sup> period is completed, right of both the their respective property is ordained; but even while it is imexpired, they may restore their to each other by mutual cou« pro]&gt;erty</p>
+<p>In two cases between Hindus which arose the seut.’^ N. W. Provinces, and which are cited in Morley’s Digest, the right of the mortgagor to redeem before the mortgage term had expired was denied by the Court. In a suitf against sureties, the principal debtor had not</p>
+<p>Hindu was been was law held not sued.</p>
+<p>that the opposed law of Englisli the rule wJiich either the principal or the surety may be sued the election of the with whom</p>
+<p>The principle they have contracted. party imjjoses on the surety the rule that the contract the the payment or perfonnauce on the obligation see part of the principal. Again, an action J was upon a promissory uotc, and wn«&lt;‘ha»c the widow and of one of the two brought by executrix</p>
+<p>The question was plaintiff was payees.</p>
+<p>whether the titled to sue in her own name.</p>
+<p>The High Court said that, according to the Hindu law, a contract is assignable, and the assignee may sue his own</p>
+<p>The complete name.” remedy upon the contract is vested in the assignee</p>
+<p>; for not consubject-matter of a only the beneficial interest in the tract, but also the contract itself, is transferable.</p>
+<p>a Hindu wan In an bond, against action§ u[&gt;on was a bond not a negotiable behalf that objected his p. 259. t Totakot Menon r. Kurosingal</p>
+<p>C. Bep.^</p>
+<p>Kakii Varid, 4 Macinu&#36; 11. p. 190. I Vembakum Ammal v. P. Moone#sawcnj Clicttj, 4 Madrasi 11. C, Kep., p. 176,</p>
+<p>Nayak,</p>
+<p>Madras</p>
+<p>EaDgasvatni</p>
+<p>11. C. § Kadarbftcba</p>
+<p>Sahib D. 150. instrument, and that the plaintiff^ as assignee of a chost I.K('TIJHR action^ was proper</p>
+<p>Chief Justice not the party to sue. Scotland said:—</p>
+<p>The rule of Hindu law is the same which always</p>
+<p>English</p>
+<p>Courts that has prevailed Equity and in all countries where jurisprudence is founded the common law of England^ no the law.</p>
+<p>civil doubt, the assignee of a debt, except in case of the king, must always have sued in the assignor’s name,</p>
+<p>. but this mere shadow and relic of the old rule that a chose in action assigned, and can have no application here. could not action may The assignee of a chose in sue clearly his own name, whether not debtor the assents the transfer.” Again, upon the question* whether when a Hindu disap- Proflumpti&lt;»n a« to pears and is not heard of for a length of time, any person cliHapptiaranoc.</p>
+<p>take any can succeed to or in his property as his interest heir until after the expiry of twelve years from the date on heard of,—the which he was</p>
+<p>High</p>
+<p>Court of Bengal last held thM no such right could accrue.</p>
+<p>There was not much authority ujwn the subject, but a previous decision of the same Court had reversed a decision of a Zillah Judge who had applied the rule of English which provides that law, years’ absence a period of seven the is sufficient to raise presumption of death.</p>
+<p>subject of champerty and mainte- Witli regard to the Chftmt)erty and nance, the Chief Justice of the Madras High Courtf said, in considering and deciding objections to the civil iijM&gt;n contracts of natives on the ground of maintenance or cham-</p>
+<p>Keshab l»al Ghose</p>
+<p>Masuxndar</p>
+<p>Janmajai another, load</p>
+<p>{See and see Guru I&gt;a» Nag a Bengal Law Ucp., A. C., p, e. MatOal</p>
+<p>134 Nag, 6 Bengal I^aw Eep., App., p. 16.</p>
+<p>1 Madras High Court t BiUhakatd Cheiti r. Kamala Kayakkam, p. 133.</p>
+<p>317 perty, we must look to the general pritieiples as regardpublic policy and the administration ofjustice upon which the that extent we think the law can law at present rests.” properly be adopted and applied perfect consistency with the Hindu law relating to contracts.*</p>
+<p>In this case the of money by maintenance to be loan is alleged the the plaintiffto enable the defendant to sue and eject his tenant^ but that of itself is not sufficient.</p>
+<p>There should appear to be the instigation of improper litigation with a bad purpose or motive contrary to public policy and justice. The howe%"er, on is that of leading subject case, this Grose v. Amirtamnyi Dasi^ in which the validity of a deed by which a litigant had conveyed away all her interest it absolutely, half of it as secuthe subject of suit (half of rity for all disbursements^ to a person who agreed in consideration thereof to conduct the suit with due diligence and to find the necessary funds ability, and to the best of his litigant meanwhile, purj&gt;ose, and to maintain the for that to the law of champerty and was discussed reference</p>
+<p>The litigant in the case was a Hindu widow, maintenance. and the reversionary heirs of her husband sued set the</p>
+<p>It appeared that the brothers of the litigant’s deed aside.</p>
+<p>his death taken possession of deceased husband had upon the whole of his estate, and hod ever since held and enjoyed the same and received the profits and accumulations thereof, litigant to any right of the iiortion and had disputed the that she being a widow and estate, and of her husband’s unable personally to appear in public and having no knowto extreme ledge of business, and having been reduced poverty and distress in consequence of her being unable<sup id="fnref:p340-1"><a class="footnote-ref" href="#fn:p340-1">9</a></sup> to procure auy money from the estate of her late husband^ iiBCTUKE even for her maintenance, and being unable in consequence of such poverty to institute proceedings to obtain an account had applied person to the die for assistance estate, who subsequendy became the grantee iu the deed, and who claimed the prosecution of the successful suit according terms the of the entitled fruits all its deed. Under those circumstances the High Court of Bengal the deed moiety of regards the sub-aside the set away suit which had been conveyed ject absolutely litigant, and upheld by the to the moiety it with regard which was stand security disbursements for all made. With champerty and mainregard the subject tenance they referred to the dictum* of the Privy Council, or maintenance “ was in which they said that champerty something which must have the attributed qualities or maintenance by the</p>
+<p>It must</p>
+<p>English champerty law.</p>
+<p>policy and justice, something against good be something tending to promote unnecessary something that litigation, iu a legal sense is immoral and to the constitution of which a bad motive in the same sense is necessary,” With regard to that portion of the deed which conveyed Spoeultttivi anti away the moiety of the subject of the suit absolutely, they gantblmg contjractti said it was “ not binding against the reversionary in aid nl heirs, Utigaut&gt;Q. not upon the ground of champerty, upon the ground that it was an unconscionable bargain, and a speculative if not gambling contract.”t<sup id="fnref:p341-1"><a class="footnote-ref" href="#fn:p341-1">10</a></sup></p>
+<p>319 It has been laid down in some eases decided by the late Sudder Court of Bengal that there is no law against cham-</p>
+<p>However that perty maintenance the</p>
+<p>Mofussil. may be, they did occasionally aside deeds or agreeset ments which amounted to mere speculation or gambling in</p>
+<p>And suits, as illegal, because contrary to public jK)licy,* that that was a sound principle to act ujxm was recognized the High Court in the case of Grose v. Amirtamat/i DasL' An agreement said one learned Judge J in the void, Court of Appeal, if as a whole something against good and something tending promote policy justice, unnecessary litigation which is immoral;</p>
+<p>in a legal sense and therefore by the law of the Mofussil Courts as by the law of the High Court in its ordinary original civil jurisdiction, and whether the parties be European or Hindus,</p>
+<p>The such an agreement is against good policy, and void. ‘traffic of merchandizing in quarrels and huckstering in litigious discord’ prevails in this country to a very {lamentable it appears to me that the and most pernicious extent; and practice is in the highest degree against good policy.” * See Ramgolam Sing</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0343.jpg" alt="Page 343 of the scan: a picture, a plate or a page with little text." loading="lazy" width="1113" height="1589">
+<figcaption><strong>Scan page 343.</strong> Page 343 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 329–343 of the <a href="https://archive.org/details/in.ernet.dli.2015.216412">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p331-1">
+<p>21 Oeo. m, c. 70, 8. t Eegulstion Regulation VIII of 1705, section 15; 1703, aectton 3.&#160;<a class="footnote-backref" href="#fnref:p331-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p332-1">
+<p>Dkondo Jogoonsth v. Kamyen Rsmebunder, 1 [Skt.] H. C. R., p. 47# f S Mean, vene 151. J Verww&#160;<a class="footnote-backref" href="#fnref:p332-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p333-1">
+<p>Kbnsnlcband Lalch&amp;nd&#160;<a class="footnote-backref" href="#fnref:p333-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p333-2">
+<p>Bombaj H. C. Hep.,</p>
+<p>Ibrahim Fakir, A* 0. [Skt.] p. 23. t Ram Lai Mookeijee e. Hanm Cbattdra Dbar,&#160;<a class="footnote-backref" href="#fnref:p333-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p333-3">
+<p>B. L. E., O. C. J., p. 130, declared to be an eightieth part of the principal if a pledge be&#160;<a class="footnote-backref" href="#fnref:p333-3" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p334-1">
+<p>Oolebrooks^s Digest, Book I, Chap. II, Sec, I, verse</p>
+<p>f Ihid^ verse 24,</p>
+<p>verae 26.</p>
+<p>irf, verse 27.&#160;<a class="footnote-backref" href="#fnref:p334-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p335-1">
+<p>Oolehrodke's Digest, Book I,</p>
+<p>H, Sec. 1, verse 29. Ihidy verse 32. Ibid^ verse 33, [Skt.] See 2 Strsiige*s liinda Law, p. 472.&#160;<a class="footnote-backref" href="#fnref:p335-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p337-1">
+<p>Macpherson an Mortgages, p. 3.</p>
+<p>v, Yitto Lakba Qonda, 2 Bombay H. C. Eep., t Sakharam</p>
+<p>Sardesai p. 287. X Book I, Chap, III, verse 105. [Skt.] Jhidy verse 118.&#160;<a class="footnote-backref" href="#fnref:p337-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p340-1">
+<p>8ee Stnmge’8 Hindu Law, V«l j" 4 Bengal Law Rep., O. C. J., p. 27.&#160;<a class="footnote-backref" href="#fnref:p340-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p341-1">
+<p>8ee Fisher v, Komala N&amp;iohar, 8 Moore's Indian Appeals, p. 187.</p>
+<p>a. Baboo</p>
+<p>Baheb Prahlad Ben</p>
+<p>Baldeo I Bee</p>
+<p>Sing, UwR^., P. C., p. in. v. Keenit Sing, Select Reporte (new edition), Sing v, Teknarain Vol. IV, Brijnarain ; and otber cases. Sing, 6 8. D. R., p. 131 f 4 Bengal Law Rep., O. C. J., p. 27. Bengal Law Rep., O. Maepherson, X See judgment of p. 49.&#160;<a class="footnote-backref" href="#fnref:p341-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="lecture-xiv.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 14. LECTURE XIV">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+14. LECTURE XIV
+</div>
+</div>
+</a>
+<a href="appendix.html" class="md-footer__link md-footer__link--next" aria-label="Next: APPENDIX">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+APPENDIX
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

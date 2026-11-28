@@ -1,0 +1,703 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-ic-244420-text/of-partition.html">
+<link rel="prev" href="of-inheritance.html">
+<link rel="next" href="of-partition-2.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=62df96ec17"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>2. OF PARTITION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#21-of-partition" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+2. OF PARTITION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Considerations on the Hindoo Law, as it is Current in Bengal (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="considerations-on-the-hindoo-law.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONSIDERATIONS ON THE HINDOO LAW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-inheritance.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. OF INHERITANCE
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+2. OF PARTITION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="of-partition.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+2. OF PARTITION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-of-partition" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 OF PARTITION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="of-partition-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. OF PARTITION (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-partition-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. OF PARTITION (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-partition-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. OF PARTITION (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-reunion.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. OF REUNION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-adoption.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. OF ADOPTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-adoption-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. OF ADOPTION (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-adoption-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. OF ADOPTION (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-adoption-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. OF ADOPTION (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-adoption-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. OF ADOPTION (5)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-adoption-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. OF ADOPTION (6)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-adoption-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. OF ADOPTION (7)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-adoption-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. OF ADOPTION (8)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-adoption-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. OF ADOPTION (9)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-adoption-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. OF ADOPTION (10)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-gifts-and-unequal-distribution.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. OF GIFTS, AND UNEQUAL DISTRIBUTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-gifts-and-unequal-distribution-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. OF GIFTS, AND UNEQUAL DISTRIBUTION (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-gifts-and-unequal-distribution-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. OF GIFTS, AND UNEQUAL DISTRIBUTION (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-gifts-and-unequal-distribution-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. OF GIFTS, AND UNEQUAL DISTRIBUTION (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-gifts-and-unequal-distribution-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. OF GIFTS, AND UNEQUAL DISTRIBUTION (5)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-gifts-and-unequal-distribution-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. OF GIFTS, AND UNEQUAL DISTRIBUTION (6)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-gifts-and-unequal-distribution-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. OF GIFTS, AND UNEQUAL DISTRIBUTION (7)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-wills.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. OF WILLS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-wills-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. OF WILLS (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-wills-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. OF WILLS (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-wills-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. OF WILLS (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-wills-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. OF WILLS (5)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-wills-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. OF WILLS (6)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-wills-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. OF WILLS (7)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-contracts.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. OF CONTRACTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="judicial-proceedings.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. JUDICIAL PROCEEDINGS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-evidence.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. OF EVIDENCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-evidence-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. OF EVIDENCE (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-evidence-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. OF EVIDENCE (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-evidence-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. OF EVIDENCE (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="addendum.html" class="md-nav__link">
+<span class="md-ellipsis">
+ADDENDUM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX (5)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-of-partition" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 OF PARTITION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-2-of-partition">Chapter 2: OF PARTITION<a class="headerlink" href="#chapter-2-of-partition" title="Permanent link">&para;</a></h1>
+<h2 id="21-of-partition">2.1 OF PARTITION<a class="headerlink" href="#21-of-partition" title="Permanent link">&para;</a></h2>
+<p>To this chapter I shall subjoin some decisions of the Supreme Court, which may throw light upon the subjects of Inheritance and Partition. The right of a great grandmother to a share of the estate, upon a parti­ tion made of it by her great grandsons, is no where recognized in the Hindoo law.</p>
+<p>Between such parties it is not indeed likely that a question fhould ever arise— none, that I know of, has hitherto arisen--But whe­ ther it be that this is a casus omissus—or whether Hindoo legislators thought it impossible that a woman could live until her great grandsons divided the estate— or whether, contemplating the possibility, they thought she ought not to be entrusted with properly after having attained such an age, must be left to conjecture—The fact is certain, that there is no provision made, by which.the great grandmother can claim any share, in case of a partition of the estate by her great grandsons— By moral obligation how­ ever, they are bound to support her— and this is a duty, the performance of whichj might undoubtedly be enforced in the Supreme Court.</p>
+<p>A woman’s- right to a. share of the estate, if even one- of the partitioning parties: be &amp;-great grandson, is no where expressly declared.</p>
+<p>In the case of Gooroopcrsaud Bose v. Seebchunder Bose, &amp;c. the right of a woman to come in for a share upon partition made by her son and grandsons was questioned.— I shall have occasion to advert, to this.case</p>
+<p>In the mean while 1 shall say, that the opinions of such Pundits egaiu. as were acquainted with the contending parties, ran in opposite directions, — some affirming the woman’s right to a sons share, and some denying her right to any share.</p>
+<p>The case, so far as it relates to the. present point, was. shortly this,. Kismram Bose died leaving two sons, viz, Gooroopersaud, the complainant, and Muddungopaul, who before the filing of this bill had died, leaving six s o n s Kisnoram left a widow', named JK.*hunjunnee. Dosses, who was the mother of Gooroopcrsaud and Muddungopaul.— Upon a partition prayed as between Gooroopersaud, and the sons of Muddungopaid, (that is between K" hunjunnee's sou, and her grandsons,) the questi­</p>
+<p>It was admitted by off. the Pundits, that she would have been on arose. entitled tp one-third of Kisnoram's (her husband’s) estate, if the partition bad been made by. her sons Gooroopcrsaud and Muddungopaul,</p>
+<p>The una­ nimity of this concession may perhaps be accounted for, as it did. not affect the interest of any one of the litigants, or make any advance to*</p>
+<p>A s to the point at issue, some Pun­ wards a termination of the contest. dits declared, the partition having been postponed until after the death of Muddungopaul, that K'hunjunnee was not entitled to any share. Others declared that her right was the same, partition having been made between her son and grandsons, as it would have been had the partition been made, in the life time of Muddungopaul, between her two sons.</p>
+<p>In point. of in­ trinsic authority, these Pundits were equal, and they seemed equally w ell fortified by commentary and text.</p>
+<p>The Court made further, enquiry, grid obtained the best information ;—we were ultimately satisfied that, upon a partition by her son and grandsons, K'hunjtmme was entitled to share,, as «he would have been, had the partition been made by her sons.</p>
+<p>OF PARTITION. Since that time, I have had several conferences with the Supreme Court Pandits on the subject of a woman’s right to a share, if one of-the parti­ tioning parties should be a great grandson.</p>
+<p>They have invaribly said that the law is silent; but that from reason and analogy, she ought to have a share, and if such a question arose, they supposed it would be decided that she should have one.</p>
+<p>Yet it would seem, to entitle her to a share, that there must be some more proximate descendant than a great grandson, party to the partition— for if the partitioning parties he all so remote as great grandsons, it does not appear that her claim can, in any</p>
+<p>The Pundits are of opinion, if one o f her sms be a manner, be supported. party, that she ought to have a sorts share—and if her sons are all dead, and one of her grandsons be a party, that she ought to have a grandson's share. This is conformable to the principle of partition ;— for in a division between her son. and her grandsons, she will undoubtedly, be entitled to the share of a son. It is well established that she is entitled to a share, if tier sons, her grandsons, or her sons and grandsons should divide the estate*— And as there is nothing to exclude her in case .of a more remote descendant being' rf party to the Partition ; it is, I think, both reasonable and just that she should have her share, although such a person should chance to be one of the Partitioners. An expedient For the escape from difficulty, is seldom wanting to a Pundit; and it is said by some, that the Sanscrit word “ P o o tr o may be construed “ grandson” or “ great grandson.’</p>
+<p>Such a construction might indeed, readily rid us of all embarrassrtient; for it would, without doubt, give a share to the great grandmother, even if her great grandsons were the most proximate parties to a partition, just as it would do, if the partition had been made by her sons.</p>
+<p>But what share is she to take if her gvb%t grandsons are the Partitioners ?</p>
+<p>( pootro, be invested with the signification contended for, she will take the share of a sow— and that cannot be, because it is provided that she shall be entitled, the grandsons dividing, to a grandson's share only.</p>
+<p>This consideration would, 1 conceive o f itself, fee sufficient to deprive such ingenuity of all its ioree. For niy own part, I prefer the iknown rigours of any law, to the incerti­ tude of arbitrary interpretation-—and the attempt to which I have alluded, if successful, might justify ns in giving any meaning, to any words.</p>
+<p>1 f in­ deed it could fee shown that pootro was the only word fey which son, grandson, and great grandson were expressed in the Shaitras, the attempt made, might fee entitled to some notice— or if it could fee shown that the word .pootro .was - used when grand son or great grand son was evidently signified, we might consider it worthy of some attention..'but there are words, ■ “ .Pootro”—“ Pow lro— and</p>
+<p>“ Pro-powtm?'— three « fioii s son" — and “ Son's Son's son," each severally applied throughout the Simstras to the different ■ persons intended to be designated— and where a partition among grand sons is spoken of, Powtro, ox-sorts, son is. the term applied.</p>
+<p>I have therefore resisted this effort to get at that, which may fee ■considered by some as a desirable conclusion. I have assigned her a share, although hex great grandsons may fee aill on g the partit topers, provided sonic of her more immediate descendants are parties, or some one more immediate descendant is,a party, to the •partition ;—feiit I thought it proper to state all the authority upon which I have done so, The interest which a “mother has in property taken by her upon Parti­ tion, is- not at all satisfactorily defined by the Hindoo taw.</p>
+<p>In this, ease, as in-‘almost every other, the texts -admit of, and have received, different</p>
+<p>By some Pundits, it has been declared that she takes an ■constructions. 'absolute estate—and that his* proportion is at her own. free-and unrestricted disposal—By others it is held that »he takes an interest for lif&#36; only,; and that upon her death, her proportion will revert to the parties, or their representatives, from' whom she took her share when partition was made. — By others a distinction .between real, and personal (movable &amp;ud immov­ able), estate,, has been set up;, and they affirm that she takes the movable absolutely, and the -immovabUJor life only.</p>
+<p>Generally speaking, movable and immovable property, are subject to the same 'rules.— It is said that a wife, who receives a gi ft of immovable pro­ perty from her husband, shall not have the control over it until after.his death,--but that movable property shall be at her own disposal, from the time o f the gift, and during the life time of her husband (the don or This may he culled an exception to the rule, although it is certain that, he who gives, may annex what conditions lie pleases to the gift. It has also been said that immovable- property, xv ancestorial, is not to be dealt with in unequal distribution, as immovable' selj* acquired, or mova­ ble, however 'acquired, may be, --bu t I doubt; the validity oi' such, a doc­ trine,. even up to .this extent,— and,: considering all that has been adjudi­ cated upon the subject, l think reason to doubt will sufficiently. appear. I have -been unable to discover the authority, (and I believe there is not any) upon which a distinction between -movable mjal immmblc. pro­ perty, .coming to a widow by the death of her husband, or to a, woman by partition made among her descendants, Can possibly be supported nor do l believe there is any authority for saying, that a female who so takes, shall have more than a li fe interest in either.</p>
+<p>When there was not any way by which money .could, hepsecured, so as to give such parties the interest of. it for their lives ; and when it there­ fore, became necessary to entrust them -with: a, possession o f the princi-</p>
+<p>OF PARTITION ,' pal, it might have 'been inferred'that they had aright, as they certainly had a power, to diminish the capital'. *inie Pundits, (always excepting gifts made to Brahmins, and &amp;t/ter pious donations, pious because Brahmins receive the benefit of them,) inform us that it is immoral and sinful in. a woman to rcdu.ce the property of which she may have come into possession, by the partition of an estate, or the death of a husband;---yet some, indeed most, of them add, that her act, if she does so, is valid. The maxim 11 quod fieri not debet, sed fiactum valet” is of general, if not universal, application Jttthe Hindoo law;'— and depredation upon property in such hands, must necessarily be promoted by a recognition of the prin­ ciple ; for the embezzler is free from restraint, and the receiver protected against retribution. In almost every book upon Hindoo law, we have instances to prove the</p>
+<p>In the Dayctbhaga we find, « But the texts of influence of' this maxim. Vyasa exhibiting a prohibition, are 'intended to - show a 'moral offence “ They are wo# meant to invalidate the sale or other transfer.”--~So likewise other texts must be interpreted in the same manner.— b Therefore, since it is denied, that a gift or sale should be made, the Precept is infringed by making onei— but tfie gift or transfer is not null: for a fact cannot be altered by a hundred texts,” Here we are to suppose all the parties conusant of the circumstances, as well as of the precept—and we have only to ask, is it reasonable that goods shall be withheld from their owner, by a man who with a know­ ledge of their having been, stolen, had received them, because the theft cannot be nullified by a restitution ?—</p>
+<p>’ .y Vb.</p>
+<p>OF PARTITION. • Upon, the words “ a fact cannot be altered by a hundred texts,'*’there.,is .a note by Rag/ianandana, (author of the JDayatahva,) which, on account of-its singular felicity in the way of illustration, may be thought worth trans­</p>
+<p>He says, “ If a Brahman be slain, the precept, ‘ Slay not a MraAcribing. man,' does not annul the murder: nor does it render the killing of a Brak~ mana impossible.,</p>
+<p>What then ? It declares the sin." This exquisite gloss is from the pen of Rughunanden, whose compilati­ on of Hindoo law, Sir William Jones says, approaches nearly in method and in merit, to the Digest of Justinian. The Supreme Court has at all times limited the interest taken by a mo­ ther or a widow in immovable property, to an estate for life.</p>
+<p>The proper­ ty of many, perhaps of most, Hindoos, consists chiefly of money, jewels, and securities, or merchandise.</p>
+<p>They enjoy neither privilege nor fran­ chise from the possession of land; all are alike considered merely as wealth, and if it be not considered more reasonable that the reversioner should be defrauded out of one species of wealth, than out of another, it would surely be better to put them all upon the same footing, unless it can be shown, as I am sure it cannot, that the law is explicit and mani­ fest, securing expectants in one case, and leaving them defenceless in the other. From what has already taken place, if the next in expectancy were to file his bill, alleging that a widow or mother in possession of movable property, was making away with, or wasting, it to his prejudice, and if he were to establish such a case ; 1 believe the Supreme Court Would some way preserve it from dissipation and waste;—that it would be ordered into the Accountant General’s hands, or otherwise secured for the reversioner. I do not desire, and I believe I could not obtain, any advantage from those precepts*,; by which a Hindoo woman who has lost her luisband, is enjoin­ ed to, aa ascetic /life,-by which the usq; of ornaments is forbidden ; and lira*. Which is most spare, and most .homely iu dietf and in clothing, prescribed ■__for if she should be inclined to voluptuousness, we might be told oi. her freedom from -secular restraint— that .she was sinful in transgressing, but had nevertheless - a right to trausgt ess. In the case of Vialchund Adie v, Kishoree Dossee, the Supreme Court put movable and immovable property upon the taw footing, and declared that a woman, although taking under the will of her husband, was not en­ titled to more Rian a life interest in .either.</p>
+<p>The propriety of this decisi­ on, she having claimed under a will, may well be questioned,</p>
+<p>The pro­ perty o f the Testator had been acquired by himself; and looking at the de­ cree in any point of view, it cannot, in my humble judgment, be recon­ ciled to the principles by which;the Court, upon other occasions, appears to have been guided.</p>
+<p>The cause . was for many years pending, and the final decree was pronounced, in 1790.</p>
+<p>Such questions had very rarely been agitated before this period, and it seepis to have been thought, that a Hindoo woman could not take a greater interest than one for her life, in any description of property.</p>
+<p>If the distinction which afterwards arose, (whence it sprung I know not,) had then existed, the Court could not but have declared the legatee entitled to an absolute interest m the movable</p>
+<p>By the effect which is now given to the wills of estate of her ..husband. Hindoos, she would, 1 presume, at this day, be declared entitled loan absolute interest-in the -whole— bot rnyvabk and immovable. In bn answer, she relied upon her right, under the will of her hus­ band, to a moiety of all his property.</p>
+<p>This, as will appear when I come to treat of wills ; was given to her in the most express, and unambiguous tefjga.s, but her- claim-was disregarded by the Court,</p>
+<p>I now advert to the</p>
+<p>OF PA E TITiO S. ease, merely for the purpose of showing, that in the year 1799, the Court did not make any distinction between movable ’find -immovable property &amp; the hands of ft Hindoo woman.</p>
+<p>After that period, a distinction Originated—and widows claiming as heirs of their husbands, and mothers taking upon partition, were held to be entitled to mordble estate absolutely, and to immovable for life only. dows and mothers so taking Respectively, have:always'been considered to stand upon th e'smne looting in'point of’»VWeras&lt;*—and in the case of Cosi-* noth ttose and Mamamtk Bose against Mo&amp;rasbemthree Dossee, 'it was the opinion of the Court upon a bill of review, that a widow 'taking by the death of her husband,' was not entitled to mo¥e tlMn an estate tfor life in either movable or immovable property. This was in the year 1818. How the Court, came to distinguish 'between, movable ani immovable property,, with reference to th e ’rights 6l widows or of 'VAotkew, I am not</p>
+<p>The Hindoo law- is not e;uJ£~ (as I have before intimated)' at all informed.. eiently explicit upon "the subject, to justify such a distinction---and it must be. admitted, that giving these parties a life interest only, in each spe­ cies of estate,"’will be more just as it relates to others, and-more beneficial as: it relates to themselves.' The widow is generally instigated by her own relations to demand- a partition of the estate ;■— or she isi rather a tool in their hands, with which they may work out their o wn gains</p>
+<p>-give" her the interest ofberhaeband'% wealth for her life, and she will be maintained as she had been before his death ,;— give her the principal, and she will be pillaged out'of the means of subsistence. As to the mother, she herself cannot move towards a partition 5 but hir son who taay have an ascendancy over her, can enforce it.</p>
+<p>The comequeuceis, that this son may clif icleaa:eg:t^€^gaifts:f;-f;l'iO will of bis brethren* smd under the pretext M allotting' a~share. to bis mother, take in .reality, two shares to himself.</p>
+<p>'He will thud, without ■conferring airy benefit upon her, defraud those whom he forces into a division of the-estate* If., the mother is .to. take, as I : think shemught to take, a life interest on­ ly ; the'' incentive j to,fraud will he abated—the discord of .families may be prevented?— and .a degree of peace and contentment.preserved to the mo­ ther* herself, .-snob as she is.■ very unlikely vto enjoy, after having a proper­ tion of the family property, at her own .absolute' disposal. j shall add, that the right of a mother to a share,.upon partition being made, is a necessary consequence .'of .the act, for unless .the father clmse to distribute an estate, a division of it is not authorized until after the too­ ther's death. The eldest brother, ought, before partition, to manage the, pa­ trimony, ;aad the "others ought to live under him, as they had-lived'unde* their'father. The portion of the estate to be deducted for the eldest brother before partition of the heritage,, in o. twentieth part—for the middlempst, a/&lt;wiielh, and for the youngest an eightieth.</p>
+<p>But there is no distinction made in Bengal, and Menus is merely nominal, if there he not a tmmcendemy of learning and virtue on the part of the*-eldest soil.</p>
+<p>I his-tvanseen" timcy might he difficult of ascertainment, and the legislator says, “ Among brothers equally skilled in performing their sevend duties, there is no de- ’ duotion mf the best in,, ten, or the m o s t excellent chattel; though auww trifle as a mark of greater veneration, should be.given,to tire first-torn.'</p>
+<p>ibis trifle however, is with some degree-, of sarcasm,. denied by the Daya erama Smgruhu, to aJirstd/arn in the present'age. 1 st. In this (the Kali) age there.Jr.uo..difference as to the amount of</p>
+<p>By Menu, it is. laid.down, that shares taken'by brokers upon partition. sons bornof women of the.(Several castas or tribes, ' shall be, entitled to four,,</p>
+<p>He says, “ let the son.of a Brahmim three, - or two shares,- ©rone shave. take four shares;. the son of a K'kit try, three- shares ; the--.son"-of .* B/toice, two shares; and the son of.a Soodra one share,”</p>
+<p>This distinction is;now abolish edan d marriage,'except between men and women of the same caste, .absolutely prohibited.</p>
+<p>rIe eldest son was formerly favored, and is .declared- by-</p>
+<p>- to ;--be entitled to a larger share, by reason of a greater veneration; but this inequality of partition is no - longer' counte-*</p>
+<p>The author of the Daya cmrna Sangmha informs -us, that equalnanced division is the only mode adopted in this age, because younger brothers who entertain, the .veneration: spoken of by Menu are seldom met with, and b.ecause, elder brothers deserving ofit, are not more frequently to be found, ■ 2 nd,</p>
+<p>If there be two or mope brothers,' any, one-' of them, or the repre­ sentatives of any. one, may' enforce a partition of the-joint property ; as well that .which was- derived from- their ancestor, as .that which.was. joint* iy acquired by themselves,. 3rd. In case of a partition made among brothers, each will take an</p>
+<p>If some be dead, their representatives will share per-stirpes equal share. with the surviving brothers. Thus if A , B, 0 , and D, are four brothers of an -undivided family; upon a partition made between them, each will take am equal'shar«&gt; But if A shall have died, leaving two sons E and-F ; and B shall have, died, leaving two sons G and. H ; and G shall have died, leaving three sons'J, 1C, and L ; upon a partition made, the estate will he divid­ ed into four parts, of which the surviving brothers Oand D will each receive one. 33 and F, the sons of A , will receive one between them, and II (the mil of B) and I, K , and L, (the sons of G,) will receive the other between t h e m o f which last mentioned share, II will be entitled to one half, and Jf, K , and L jointly, to the otherhalf, l&gt;F PARTITION. 4tli, A widow, whose husband dies not leaving'a son, becomes his heir, and w ill, upon partition made by the brothers of her husband, (which partition she may enforce as well as any of the brothers) become entitled to a full share in right of her deceased husband.</p>
+<p>Thus, if there be three brothers, A, B, and € ; and A shall die leaving a wido w D and no son; the estate upon partition, shall be divided into three equal shares, of which D will take one, and &amp; and. € one each. 5 th. If A shall die leaving three sons B, C, and D , (whether they are all by one wife, or each by a different wife, will in this case make no variance.) B, C, and D will enjoy the estate of A jointly, or divide it per capita, ■If they all die in an undivided state, B leaving one son, C leaving two sons, and I) leaving three sons ; these sons of B, C, and D, will become entitled per stirpes—and upon partition among them of A ’s estate, it shall he divided into three parts, of which the son of B will take one, the two .sons of C will take one, and the three sons of D will take one. Oth.</p>
+<p>Suppose B, C, and B to have been sons of different mothers, wi­ dows of A, and they the widows all to be living when a partition of A ’s pro­ perty is made between his sons B, C, and D ; none of their mothers will in this case he entitled to a share.</p>
+<p>It would be the same if one wife of A had been the mother of B, and another the mother of C and D ; and if C and I) bad continued undivided, because it is a partition among her own sons or de­ scendants that gives the mother or grandmother a right to her share!— but if C and D had come to a partition among themselves, then their mother would have shared equally with them, and taken one-third of their two-thirds of A ’s estate—or if A had left his three sons B, C, and D by one wife, then upon a partition made between them, their mother would be entitled to her share ; that is, the estate of A would be divided into four parts, of which the mother of B, C, and I), would take one—and this she would do whether too of her sons remained undivided, or whether they all separated from each other,</p>
+<p>-»F :PAim T!OM ', 7lii. I f A 'shall die' leaving- a widow the-mother of B, C, and'D, 'andiheso three1'sorts sufv&amp;irtg him; ifrB then skill die leaving three sons,, E&gt;jF, aad &lt;*».- t o t C die leaving four sons H, I, R , and-L^-Und L die leaving two sons M and N, and a partition then take'place between the several parties, i e. D the surviving son of .A ; JE, F, and. G, the sons of R ;H , I, and K, the Bom oi 0'| arid M and N, the sons of li^/'tUe estate of A shall in the -first; i®,- stan.ee, he divided into four-parts, of which his‘.widow will lake one; 1&gt; his surviving son will take one; JE, Fond Cl, the sons of B, will take one; and the descendants, the sons and grandsons' of C, will take one; or if all the parties separate'. from each other, then the estate of A being divided into forty-eight parts, his widow will take twelve; 0 will take twelve-; E ,l? and Q, four each; M, 1 and K, three each ; and M and. N , one and a half each or three Between them, • 8th. W e Slave seen1 that oft a primary partition in -the last'mentioned case, the widow of A will be entitled to a fourth part o f his estate; that his surviving son JD will be entitled to a fourth part; that the sons of B will he entitled to a fourth part; and that the descendants of C will be entitled to a fourth part.</p>
+<p>Now let us suppose the widows of B, C, and L, to be living when their sons respectively come to a partition among them­ selves ; then the proportion of E, F, and G shall he divided into four parts, of which the widow of B will take one, and E, F, and G one each. The proportion of H , I, and K shall be divided into four parts, of which the widow of C will take one, and H, I, and K one each.</p>
+<p>The proportion of M and N shall be divided into three parts, of winch the widow of L</p>
+<p>But upon the primary partition, will take one, and M and N one each. A ’s will be the only widow entitled to a share.</p>
+<p>The claims of the other widows will not arise, until partition be made among their mva ions. This appears to me, to be clearly conformable to the Hindoo law. is true that no decision going the whole length of the case supposed in the 7th rule has ever been pronounced .by the Supreme Corurt, but at a; time when neither favor, ..nor prejudice, could exist, I 'consulted Pundits T as well as others on the subject, and they were all of opinion that if »uchJa question arose, A ’s widow ought to be decreed a fourth part of bis estate. Her right to a fourth part, will be found to depend upon partition being</p>
+<p><em>Scan pages 58–70 of the <a href="https://www.indianculture.gov.in/rare-books/title=Considerations_on_the_Hindoo_Law,_as_it_is_Curr.../nid=244420">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="of-inheritance.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. OF INHERITANCE">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. OF INHERITANCE
+</div>
+</div>
+</a>
+<a href="of-partition-2.html" class="md-footer__link md-footer__link--next" aria-label="Next: 3. OF PARTITION (2)">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+3. OF PARTITION (2)
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

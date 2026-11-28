@@ -1,0 +1,790 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-in-ernet-dli-2015-216412-text/lecture-x.html">
+<link rel="prev" href="lecture-ix.html">
+<link rel="next" href="lecture-xi.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=62df96ec17"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>10. LECTURE X - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#101-lecture-x" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+10. LECTURE X
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Hindu Law (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-hindu-law-a-treatise-on-the-law-administered.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE HINDU LAW: A TREATISE ON THE LAW ADMINISTERED EXCLUSIVELY BY BRITISH COURTS IN INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+TABLE OF CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-cases-cited.html" class="md-nav__link">
+<span class="md-ellipsis">
+TABLE OF CASES CITED
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. LECTURE I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. LECTURE II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. LECTURE III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. LECTURE IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. LECTURE V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. LECTURE VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. LECTURE VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. LECTURE VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. LECTURE IX
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+10. LECTURE X
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="lecture-x.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+10. LECTURE X
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#101-lecture-x" class="md-nav__link">
+<span class="md-ellipsis">
+10.1 LECTURE X
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. LECTURE XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. LECTURE XII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. LECTURE XIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. LECTURE XIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xv.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. LECTURE XV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#101-lecture-x" class="md-nav__link">
+<span class="md-ellipsis">
+10.1 LECTURE X
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-10-lecture-x">Chapter 10: LECTURE X<a class="headerlink" href="#chapter-10-lecture-x" title="Permanent link">&para;</a></h1>
+<h2 id="101-lecture-x">10.1 LECTURE X<a class="headerlink" href="#101-lecture-x" title="Permanent link">&para;</a></h2>
+<p>THE LAW OF SUCCESSION—EXCEPTIONAL RULES. Exceptions—Primogeniture—Equulity is the general rule—Impartible division the last owner—Effect of custom—As illustrated aeinindaries—Nomination of in the case of the Tippcrah zemindaries—Escheat^—Doctrine of the Privy Council as to escheat amongst Hindus—Stridhun—Daughters—Grand-daughters—</p>
+<p>Daughters' sons—Sons—Husband—Step-daughters—-Decisions with respect to daughters—Unbetrothed daughters—What constitutes stridhun—High Court of</p>
+<p>Bengal—High Court of Bombay—Adoptive mother's stridhun—Outcast women. In dealing with the exceptions to the ordinary rules of suctions* cession as they are presented to us by authors of the the Mitakshara and the Dayabhaga^ 1 include amongst shall them the law which governs of a woman’s the descent</p>
+<p>That law may fairly be regarded as an excep- Btridhun. tion from ordinary rules, it deals with only a for single event in the course of the devolution of property, viz.^ its character of a the isolated occasion of its passing</p>
+<p>If the woman herself obtained it woman’s separate estate.</p>
+<p>was by the operation of its ordinary inheritance rules, and the order of succession to her heir who takes in exceptional manner be regulated by the will again tibia general law. But ordinary Hindu law the exception chief the Primegwato be found in the mode in which the of inheritance</p>
+<p>There are rale of primogeniture is oocasionaliy observed. many indications that originally eldest son had conthe siderable advantages over younger ones;</p>
+<p>the his birth.</p>
+<p>benefit,* and he has for instance, confers greater spiritual of joint — the management the preferable still title property at the death of the</p>
+<p>There text of father. Nareda which distinctly says, to the eldest a greater share</p>
+<p>And Menu said,—</p>
+<p>The given ”1 on shall partition. eldest brother may take entire possession of the patrimony:</p>
+<p>others may and under him lived under the as they live and unless they choose to be separated their father, as a father again, support his sons, so let the first-shall born support his younger brothers</p>
+<p>; and let them behave to the eldest, according to law, as children should behave their father.</p>
+<p>** two According modes</p>
+<p>Vrihaspati partition among heirs are expressly mentioned,—one with attention to birth, and other with the equality of allotpriority</p>
+<p>With regard to ment. ”|| the former a double portion to the eldest seemed to be rule most with in favor the the but allotment gradually sages equality prevailed. Let equal shares be given without distinction,*^ all scripture, “ or let the said Baudhayana, citing the eldest deduct the most excellent chattel.”** It appears that not merely the best chattel was assigned Eqiuiity dsvUioo to him, he received the best apartment also of the house, rh(» rule. the rest being distributable according to the pretensions of each, ft ^ It 18 through him that the &amp;ther discharges his debt to his ancestors. f Colebrooke’s Digest, Book V, Chap. I, Sec. II, verse 71. J ihtd, Chap.</p>
+<p>Sec. I, verse 9. § Ihidf verse 12.</p>
+<p>Sec. II, verse 30.</p>
+<p>verses 39. 45.</p>
+<p>I Strange's Hindu l4iw,</p>
+<p>Book T,</p>
+<p>193;</p>
+<p>Colebrooke's</p>
+<p>Digest, a»ap. I, Sec. II, verse 46. The Courts, as soon as they had to consider the subject, at onceruled in favour of equality of division, and against the</p>
+<p>There is a decision* to that effect claim# of primogeniture.</p>
+<p>Although the first-in 1798 by the Sadder Court of Bengal. born, according to the older ahasters,might have been entitled in coni^eration of abilities and condition to a double share, or a share which was ^&lt;rth above that of the yet in rest; the</p>
+<p>Caliyug^ present age, since brothers of the elder requisite qualifications are not met with, and since elder brothers are not much reverenced by younger the brothers,</p>
+<p>And again, operation of that part of the shasters has ceased. in 1824, it wasf decided by the same Court that such a divileft by a Hindu father as should give a sion of property brothers, was forof two larger portion of it to the elder bidden by the shasters of this age.</p>
+<p>In a note to this case it is stated that the right of primogeniture, which was recognized by the ancient Hindu law, is of no force at the pre-</p>
+<p>There are many laws enacted by Menu:( which sent day. were confined to the three first ages of the world. The rule now is that all legitimate sons of the same rank are upon an equality, though the offspring of several wives, and although the number by each differs.</p>
+<p>The sons severally take per capita, and their rights at the distribution the joint or ancestral estate are not affected in any way by<sup id="fnref:p231-1"><a class="footnote-ref" href="#fn:p231-1">1</a></sup></p>
+<p>Seniority too^ by the order of their mothers’ marriages.</p>
+<p>Jit* gites a independently of the order of marriages, birth, preferable claim to the management of the joint property.</p>
+<p>of wives of an the case objectionable plurality be regarded by class, priority of marriage seems the law purpose only the regulating order the for amongst the wives themselves, and precedence the right husband of each succeed heir the default of sons. Heirship by right of primogeniture is therefore in Hindu impiirtibie events at the present day, an exception to the law, all law general inheritance.</p>
+<p>apjdicable the isf zemindaries and other estates which are considered the nature of principalities, and impartible.</p>
+<p>respects all other property, except under certain strictly limited grants from the Government, and in the case of some</p>
+<p>Uie oflSices, law at the present day right by sucdoes not recognize cession in one of several sons or in one of the male members of n-n undivided to the exclusion family, the others, preferential claim of the eldest to manage beyond the the inherited estate. And even with regard to zemindaries, although the to inheritance may, general law with respect in the case of great families, be controlled by long usage, unless there</p>
+<p>; and although a Raj, or poritive law to the contrary principality, may descend indivisible to the eldest son, yet that any not petty family it does follow liberty to make a law itself, and thus for set aside the general</p>
+<p>And the community.</p>
+<p>held by the law it has been</p>
+<p>Penimal</p>
+<p>Mutta</p>
+<p>See</p>
+<p>Sivaiumaiija</p>
+<p>Setbnrajar</p>
+<p>Bamalinga Setbniayar, 3 Madras H, C. EeporU, p, 73. Bombay Court* that a oustom in the case of a p^ty Hindu LKmfti family that the family estates should descend to the eldest sou^ the second and sons being entitled to mainte* other</p>
+<p>And in a later case, the nance only, cannot be supported.</p>
+<p>of Bombay High Court</p>
+<p>‘‘the custom of alsof observed, succession by reason of primogeniture has hitherto, so far as we are aware, been recognized other parts of India zemindaries and as applicable only to large other estates which are considered to partake of the nature of principa-^ in his work on the Customs of</p>
+<p>Steele4 the lities.</p>
+<p>to be found among that such a custom Hindus, states also among chief Maratha and the several families, Deshmukhs and Deshpandes.</p>
+<p>With regard to the great Maratha houses which acquired sway over kingdoms and statement without doubt principalities,</p>
+<p>Steele's correct, but amongst the lesser chieftains and district officers no uniform custom prevailed, and character has this generally when such set up a custom has been our Courts it has not been established." Primogeniture, therefore, is only recognized at the present day when a long established custom in the case of impartible is allowed zemindaries principalities override the general law.</p>
+<p>sometimes is determined by the nomi- Again, succession KommatbA tIoQ o(</p>
+<p>That owner. nation of the frequently the case in last owner.</p>
+<p>In an early case[| it was held respect to hereditary muihs,§<sup id="fnref:p233-1"><a class="footnote-ref" href="#fn:p233-1">2</a></sup> tiiftt, aooonling to the usage of the religious order of Gosains Ucwm or onnjmis^ the mohunt, his oapscitj of goru^ bnviag instmoted his chelas^ or pupils, in the doctrine of his soot, selects some one to succeed him</p>
+<p>Such nomahie death.</p>
+<p>is confirmed by of mohunts assembly nation bis funeral obsequies, and the pupil is duly installed*</p>
+<p>Long-established custom, in a particular family class,</p>
+<p>But custom must be have the effect of the will law.</p>
+<p>proved and</p>
+<p>If by any reason followed. strictly strictly the custom and cannot of effect in a particular case, fails law must be then general resorted followed, the The custom must prevail in entirety, otherwise fails its</p>
+<p>Where, altogether, and disregarded.</p>
+<p>will totally fur right of free choice, such instance, custom establishes the custom will not be controlled by any observance of a particular rule of selection, though uniform and without excep-</p>
+<p>If the right of free choice has not been exercised, resort tion. must be made to the general law of inheritance in order to</p>
+<p>When succeed.</p>
+<p>person entitled to the legally ascertain a custom proved supersedes the general exist, beyond however, which, regulates the law, all still custom.^ case concemiug the In an important succession the An which was admitted zemindaries,* Tippendbt that caiw ot raj and to both succession zemindari, the the right subject of litigation, was governed not by the general law but by kuktchar, or family custom, it appeared that the custom was that the reigning Biyah should name a Jubraj and a Bona Tbaknr, of whom the first succeeded to the throne,</p>
+<p>One and the latter to the ofiice of Jubraj.</p>
+<p>of the parties<sup id="fnref:p234-1"><a class="footnote-ref" href="#fn:p234-1">3</a></sup></p>
+<p>that he had to be appointed</p>
+<p>Jabraj, right contended partly in fulfilment of a promise made by a former Bajdbi, oldest living member of he was the and partly because to the family custom, a class out of which, according the</p>
+<p>The other claimant insist^ Jubraj could alone be selected.</p>
+<p>reigning Rajah was, that the the choice least</p>
+<p>The Privy Council within a certain class, absolutely free. considered that where custom established the right of free choice, the actual observance of seniority, though uniform and without exception, could not defeat the custom.</p>
+<p>selection had been made, Assuming, however, that no was contended in that case that seniority gave a preferential in the case of a raj, or kingdom, or</p>
+<p>It was said that title.</p>
+<p>estate descending by inheritance to a sole other impartible it were heir, the Court must view the property as though part of an undivided joint ancestral estate, and apply the to such an estate with a view to the seleclaw applicable tion of the eldest from those who would be equal in degree</p>
+<p>This position was advanced both in the co-parceners. High Court of Bengal and in the Privy Council without</p>
+<p>The Privy Council observed,—</p>
+<p>The normal state success. of every Hindu</p>
+<p>Presumably every family is joint.</p>
+<p>such family is joint in food, worship, and estate. In the absence of proof of division such is the legal presumption; but the members of the family may all or any sever in of these</p>
+<p>The family in which title to a kingdom three things. exists in one member follows this general law;</p>
+<p>but it fol^ to a kingdom lows it in part only, for the succession is an it from the very nature of the thing exception the family may have distinct from that to which a property sole heirdhip belongs and may</p>
+<p>Stall when continue joint<sup id="fnref:p235-1"><a class="footnote-ref" href="#fn:p235-1">4</a></sup> a raj sole member</p>
+<p>IB enjoyed inherited by one and of a it would family^ the law, by judicial to introduce into construction, also a involving contradiction, to fiction call this separate ownership, though coining by inheritance, at once sole and joint ownership, and so to constitute a joint ownership without the common incidents of oo-parcenership. The truth is the title to the throne and the royal lands is, ns case, one and the same title; survivorship cannot in this obtain in such a possession from its very nature</p>
+<p>; and there can be no community of interest, to an claims for estate in lands and to rights as to maintenance others over it,</p>
+<p>As there for instance, are distinct and inconsistent claims. can be no such survivorship, title by survivorship, where it varies from the ordinary title by cannot, the heirship, absence of custom, furnish the rule to ascertain the heir to is solely owned and enjoyed and which the property which passes by inheritance to a sole heir.</p>
+<p>In the case of Katama Natchin v. The Rajah of Shivagungaf it is stated, in a judgment which underwent the most careful consideration by their Lordships, that there are in the Hindu law two leading rules of inheritance,—that founded of oblation and on the religious duty and superior efficacy</p>
+<p>When the latter rule sacrifice, and of survivorship.</p>
+<p>that cannot apply, the former must</p>
+<p>Assuming resorted that no appointment of Jubraj or Burra Thakur had been made, the family custom required the union of two things to constitute the legal heir,— seniority in age and nearness of kin (which in truth is in conformity with the general law of royal descent); the claimant therefore who had but one himself,—ufz., seniority,—could of these qualifications</p>
+<p>Where a custont not entitle himself by the family custom.<sup id="fnref:p236-1"><a class="footnote-ref" href="#fn:p236-1">5</a></sup></p>
+<p>which, i« proved to exiet, it supersedes the general law,</p>
+<p>And a all beyond however, the custom.</p>
+<p>regulates still claimant who fails to establish a title by family custom must fall back on the general principles of law.^ The next subject which I may deal with in this lecture is Ettclieat.</p>
+<p>I mean the title by one of very exceptional occurrence.</p>
+<p>The following passage from the judgment of the escheat. Privy Council, in the case of GridJuiri Lai Roy v. Govern^ fnent of BengaU^ explains the law upon the subject *^It is impossible to read the second chapter of the Mitak*- shara without remarking the extreme jealousy with which the Hindu law regarded right of the king to take on the</p>
+<p>The</p>
+<p>7th of heirs.</p>
+<p>refuses altogether section failure right where was property that of a recognize that the Brahmin.</p>
+<p>Admitting to the property of the other it as</p>
+<p>‘ if there be no relations castes or classes, it expressly says, failure of him the of the deceased, the preceptor, or</p>
+<p>‘ if there be no pupil, the fellow-student pupil,* and again,</p>
+<p>It thus exhausts the relatives, and then the successor.* interposes between them and the king three classes of heirs with the deceased by blood or participation not connected</p>
+<p>The king title of the is afterwards in funeral oblations.</p>
+<p>^ The king may take the estate thus, affirmatively stated person of an of a Kshatriya or other tribe on inferior</p>
+<p>So Menu failure of heirs down to the fellow-student.* ordains,—* but the wealth of the other classes on failure of heirs, the king may take.*</p>
+<p>So far then the law would all to be that the king cannot take the property clear to the prejudice either of the maternal uncle or the maters nal grai^^uncle, either of whom is obviously a relative of The subject waa</p>
+<p>Lwcmm also disoacaed by the Privy</p>
+<p>Council the case of</p>
+<p>Collector of MasuJipatam v. Caoetlay the Veneata Narainapah**</p>
+<p>That case was beard iu ap(&gt;eal from</p>
+<p>Privy</p>
+<p>C!oaocit M the late Sudder Court at Madras, and one of the questions to ctAclieai which arose was, whether on the death of a Bmhmin with* liitutu*.</p>
+<p>heirs, the sovereign power in British India out is entitled</p>
+<p>The case was treated as one to take his estate by escheat to be determined merely by Hindu law. According to the Mitak8hara,t if there be no fellow-students, some learned and venerable priest should take the failing him a Brahmana may be property of a Brahmana never but a king the wealth of a take the heir shall priest;” for the text of MenuJ</p>
+<p>‘‘The property forbids of a Brahmana shall never be taken by the king;</p>
+<p>this is a</p>
+<p>\:—“If there be no</p>
+<p>Nareda’s text is also given fixed law.” heir of a Brahmana’s wealth, on his demise it must be given to a Brahmana, otherwise the king is tainted with sin.” some way or property of a Brahmin other therefore the who dies heirs must pass to other</p>
+<p>Bralimins;</p>
+<p>without certain power of selection implied from the text of being Menu§ that they must be such “ as have read the three in body and mind, as have subdued pure Vedas, as are their passions.” Prom these texts the Privy Council inferred that the beneficial enjojrment of a Brahmin's property ought not, on his death without king heirs, to pass to the that it ought, in some way or other, to pass to other Brahmins.<sup id="fnref:p238-1"><a class="footnote-ref" href="#fn:p238-1">6</a></sup><sup id="fnref:p238-2"><a class="footnote-ref" href="#fn:p238-2">7</a></sup><sup id="fnref:p238-3"><a class="footnote-ref" href="#fn:p238-3">8</a></sup> to Brahmins generally, or even to any definite or well-ascer- LEorimji tained class of men.</p>
+<p>the law, it seems to imply</p>
+<p>If this be</p>
+<p>; and a right of possession, at least ina ]&gt;ower of selection in somebody.</p>
+<p>It cannot termediate, of the property first Brahmin who could lay hands on supposed that the the j)roperty of a member of his caste dying without heirs, was to hold it, subject perhaps to the condition of shewing which that he personal possessed the the qualifications</p>
+<p>The</p>
+<p>Privy law</p>
+<p>Council therefore held requires,”</p>
+<p>that, to Hindu title of the king by escheat according law, the to the property of a Brahmin dying without heirs, ought, in any case, to prevail against any claimant who other</p>
+<p>They expressed no opinion upon cannot show a better title. the question whether Brahminical property so taken was in the hands of the king subject to a trust of Brahfavor if any, was one incapable of mins, or whether such trust, enforcement by reason of the uncertainty of its object. The Privy Council, however, considered the claim that of the king was not</p>
+<p>'wholly and merely determinable by Hindu law, but rested upon grounds of general unideath of any any owner, the absolute versal law.</p>
+<p>inheritance from him question touching the prohis a manner is determinable personal the })erty last owner; but when by the personal law there is a totalfailure to be determinable by such of heirs^ the question ceases</p>
+<p>Therefore, inasmuch property personal law.</p>
+<p>not all dedicated to certain religious trusts must have some legal owner, and there can be, legally speaking, no unowned property, Uie law of escheat intervenes and prevails, and adopted generally in all the Courts of this country;</p>
+<p>while, private ownership not existing, the State most be owner as ultimate lord. With reference to stridhun, or the separate property of a woman, including what was given to her by her father, mother, husband, or brother, and what was received by her at her marriage, or at her husband’s marriage to another wife, and any other separate the order of sucacquisition, cession differs from the order of succession to the separate or undivided property of a man.</p>
+<p>In all forms of marriage, if the woman</p>
+<p>Mitakshara,* leave proto the according geny,”—that is, if she leaves issue,—her property devolves</p>
+<p>** daughters,”</p>
+<p>In this place, by the term on her daughters. grand-daughters are signified. If the mother be dead,! daughters take her property in the Dwghters,</p>
+<p>In the case of competition between married first instance. and maiden daughters, the unmarried take the succession</p>
+<p>And married daughters succeed. on failure of them, the here again in case of competition between such as are proare unendowed, the unendowed for and those who vided those who take the succession first, but on failure of them are endowed.</p>
+<p>in the On failure of the daughters, the grand-daughterst they will succeed take the succession, and female line</p>
+<p>These grand-daughters in the Mtirpes and not per capita.^ female line, however, do not appear to be recognized as heirs so long as any of the daughters are living. Next to the daughters’ daughters, the daughters’ sons are according to the text of Nareda,<sup id="fnref:p240-1"><a class="footnote-ref" href="#fn:p240-1">9</a></sup><sup id="fnref:p240-2"><a class="footnote-ref" href="#fn:p240-2">10</a></sup> daughters their male issue/’ meaning, the commentator says, their daughters’ male issue. Failing daughters and both grand-daughters and grand- Simo sons in the female line, sons have the right of succession; * on failure of sons, grandsons in the male line will take ;t and</p>
+<p>The on failure of them the husband will succeed.} text</p>
+<p>Her kinsmen take it if she die one of Yajnyavalkya’s</p>
+<p>This is explained by without author of the Huttband.</p>
+<p>issue. ”§ the Mitakshara to mean that the property of a childless woman married according to any of the four unblamed modes of marriage, belongs in the first place to her husband and then</p>
+<p>; but, in the other forms of marriage, the his sapindas property of a childless woman goes first to her mother, next to her father ; and, on failure of them, their next of kin take the sucocssion.jl It appears, however, that step-daughters and their issue Stopdau^bt^ra. have a the order of succession, and place place that woman’s own apparently would be immediately the after</p>
+<p>The author of the Mitakshara, however, Bays,1[ that issue. the step-daughter in order to succeed must be sprung of a rival wife superior by class to the deceased.</p>
+<p>In the Dayabhaga the law is laid down to the following efiect</p>
+<p>A woman’s stridhun goes to her daughter, and not to her sons, if there be a daughter : first, to her unaffianced daughter second, to those who are betrothed; third, to those who are childless and</p>
+<p>If she be have been married,*^ married<sup id="fnref:p241-1"><a class="footnote-ref" href="#fn:p241-1">11</a></sup> aooordiag to the four admissible forms of marriage^ her atridhun goes to her husband, otherwise the mother inherits in preference to the husband, and in default of the mother the father uterine brother is succeeds* preferred the</p>
+<p>On failure mother and father as heir to the maiden sister. of heirs down to the husband,</p>
+<p>Vrihaspati propounds the those who are rule,* that similar to mothers take, viz., the mother's sister, the maternal uncle, the father's sister, the mother-in-law, and the wife of an elder</p>
+<p>The brother. order of succession is stated to be according to the various to the owner of the property from the degrees of benefit oblation of food at obsequies. With regard to step-daughters, it has been held by the</p>
+<p>Bengal</p>
+<p>Sudder son of</p>
+<p>Courtf that the coutem-* late porary wife will inherit, in preference to her paternal great-</p>
+<p>Such daughter’s son’s grandfather's daughter’s sou’s son.</p>
+<p>inherit under any</p>
+<p>It was not sons circumstances.</p>
+<p>will son had survived, he would if any daughter’s stated that have</p>
+<p>[roperty deceased the ancestral his inhei*ited maternal grandmother. As early as 1793, a cosej is rc|&gt;orted ujion subject, this in which a Hindu made over to his daughter on her marriage certain immoveable property by deed of gift</p>
+<p>It was gistered in the name</p>
+<p>She died of her husband.</p>
+<p>without left a daughter and but that daughter’s husissue male,</p>
+<p>Subsequently the daughter died, leaving a childless band,</p>
+<p>The husband of the donee survived his widowed daughter.</p>
+<p>The Court, in wife, and held the pro|&gt;erty till his death.<sup id="fnref:p242-1"><a class="footnote-ref" href="#fn:p242-1">12</a></sup> Hiocoidcmce with the opinion of its pnnditj ruled that» upon Licirm* her the property devolyed the death the donee,</p>
+<p>Though it was the stridhun of the mother, it daughter* was not the stridhun of the daughter, and upon her death it did not go to her daughter,—^that is, to the donee^s daughter’s daughter,—^but to the donee’s brother, and if he was not living,</p>
+<p>It is pointed out in the note to this case that to his son. the decision proceeds upon the supposition that the grand-daughter was a childless widow at the time of her mother’s</p>
+<p>If she had been then unmarried, or if her husband decease. had been living, she would have succeeded to her mother’s property of every description in preference to the mother’s</p>
+<p>Stridhifti, at a woman’s death, devolves brother or his son. on her daughter, whether married, unmarried, or widow.^ It was also pointed out by the High</p>
+<p>Court of Bengal case, that when stridhun has once devolved in that in a late character upon an heir, it does not continue to devolve as stridhun, but afterwards devolves according to the ordinary rules of Hindu law.f The that case was to recover certain moveable suit trotbed and immoveable pro{)erties which plaintiff claimed as the fUagbter. heiress to her mother, the properties having constituted her</p>
+<p>The plaintiff was unmarried, and claimed mother’s stridhun. to be entitled in preference to her brothers, the defendants, with whom she lived in commensality as ajoint Hindu family. The defendants denied the plaintiff's title to any portion of</p>
+<p>It was found as a that, although the tiie properties.</p>
+<p>fact plaint was unmarried, she was nevertheless betrothed at</p>
+<p>; and that the mother’s death mother, shortly before the</p>
+<p>See Dajmbhaga, Cbap. IV, Sec, II, vems 9, 12, &amp; 22. t Bnaaili ^ungopadhjra v. Sariiainangala Debi, 2 B. L, B., A. P» 144. her deaths gave birth to another girl, who was the sole nnaffianced daughterwho survived her mother, and whose death took place a very few days</p>
+<p>The Prinafter her mother’s.</p>
+<p>Sudder Ameen</p>
+<p>Rungpore cipal decided the that unbetrothed daughter betrothed or inherits her mother’s</p>
+<p>The High Court, on the authority property with the sons. of the Dayabhaga,* held that the betrothed daughter was take any share in her mother’s not entitled to inherit or</p>
+<p>\:— A woman’s pro-</p>
+<p>The passage was as follows stridhun. perty goes to her children, and her daughter is a sharer with them provided be unafHanced, but if married she shall she</p>
+<p>The word not receive the maternal wealth,”</p>
+<p>children” in this passage is explained by the commentator to mean sons, who, it is said, “ share their mother’s goods with unbetrothed daughters.” Some has at times been occasioned as to the what perplexity conwtil inheritance by a woman uiridhuu. extent to which property taken by will form</p>
+<p>It appears from the decipart of her stridhun.</p>
+<p>she may not include property which sions t that it does inherited from her husband have or son neither does it of another woman which may have stridhun include the</p>
+<p>It would devolved upon her.</p>
+<p>appear to include solely the property which she has inherited from her own relations.</p>
+<p>the High Court of Bengal it was In a case 1 before contended that, although landed estate which a mother has inherited from her son descends at her death to the heirs the law of Bengal, yet of that son according that,</p>
+<p>Mithila and Mitakshara laws, the estate according to the which a widow inherite from her husband, or a mother from<sup id="fnref:p244-1"><a class="footnote-ref" href="#fn:p244-1">13</a></sup></p>
+<p>thereby becomes her stridkun ; and that tihe heirs hsr sot), Lbotctejb of the widow or mother succeed, and not of the the heirs</p>
+<p>The</p>
+<p>Court, however, considered that husband or son* it was the case that on a property devolving on a woman by inheritance, the Mitakshsura law at once changed the whole it would have been clearly and disorder of succession,</p>
+<p>Stridhun is a sort of protinctly so expressed.</p>
+<p>special perty, and it is nowhere laid down either in Mitakshara or woman which law Mithila that projierty inherits all thereby becomes stridhun. Again, in a case decided by the High Court at Bombay,* Hitfh (’ourt of childless widowed daughter sued it appeared that it«&gt;mbay. recover some portion of the father’s self-acquired immoveable property from his two grandsons in the female line,</p>
+<p>It was held that t, c., through a step-sister of the plaintiff.</p>
+<p>a woman by though property acquired by inheritance</p>
+<p>Mitakshara,f in order classed as stridhun yet the her own it must become so acquired from stridhun</p>
+<p>The Court held that the two daughters took at family4 as co-heiresses an estate in remainder death their father’s subject to the widow’s life-estate ; and that as one daughter widow, her</p>
+<p>[mssed on her died leaving the vested right sons, who upon death by inheritance her the widow’s became mother death representing entitled their enter into the enjoyment of one-half of their grandfather’s property.</p>
+<p>The same question was discussed by the same Court in a very recent case,§ where the question was,—what right</p>
+<p>Jftmigfttram v. Bai Jumna, 2 Bombay H. C. Report®, p. 10. t Obapter II, 8ec. 11, verse 2.</p>
+<p>Ibid^ verse 4. I Narsappa lingappa p* Sdcharam Kridiiiia, 6 Bombay H. C. EepoHa,</p>
+<p>J., p. 215. a widow over property which she inherits from her minor son, her husband having died separated from his family, whether such property becomes part of her stridhun or</p>
+<p>It had been held that stridhun acquired by a widow not? by inheritance can only consist of property inherited from members own family.</p>
+<p>Although had her view this questioned by Messrs. West and been</p>
+<p>Biihlor, the editors of a Digest of Hindu law, the Court nevertheless conit was bound by rule which had sidered that been the</p>
+<p>They previously also considered it a followed.</p>
+<p>cori’ect rule,—nir., that the widow’s right of succession to her sou’s the same that under which separated property is she her husband’s succeeds separated property.</p>
+<p>the same volume of reports* it is held that an estate taken by at the death of his widow, is ranked the husband’s sister, as stridhun, and does not descend in the male line until the female line is exhausted. An adopted souf will take his adoptive mother’s stridhun in the same way as a son born would do, provided there are no daughters living at the death of the adoptive mother.</p>
+<p>Hindu woman who is an outcast in Again, if a conseof living by quence leaving daughters, prostitution, die, one a married woman, living respectably, and the others it has been held^ that the that case prostitute, in prosthe mother may inherit whatever titute daughters alone left, because the relation of the married and respecthave able daughter to her outcast mother has been severed. ^ Bhaskiu Trimbak Achaija 0 . Mabadeo</p>
+<p>Bamji, 6 Bombay<sup id="fnref:p246-1"><a class="footnote-ref" href="#fn:p246-1">14</a></sup></p>
+<p><em>Scan pages 229–246 of the <a href="https://archive.org/details/in.ernet.dli.2015.216412">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p231-1">
+<p>Bbyro Cband Rai</p>
+<p>Rusoomonec, Selcjct Rc{&gt;ort, new edition, Vol. I, p. 36 ; 4 S 8, D. It, p. 203.</p>
+<p>Singh o. Pah!wan</p>
+<p>new f Saliwar</p>
+<p>Singh^</p>
+<p>Select</p>
+<p>Reports,</p>
+<p>edition, Vol. m, p, 402. J In a note by Sir W. Jones to Uis Translation of Menu^s</p>
+<p>Insttttttes, it u stated that the learned Hindus are nnanimoiisly of that opinioa and the texts which led them to that conclosion are</p>
+<p>cited in the note ffom the work entitled</p>
+<p>madama^-ratiM^pinidipa in which they are</p>
+<p>collected.&#160;<a class="footnote-backref" href="#fnref:p231-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p233-1">
+<p>Baivantrav Kidingappa</p>
+<p>Mantappa</p>
+<p>I Bombay H.</p>
+<p>Kidingappa, 0. Rep., ApPm p. 42 (2nd edition.)</p>
+<p>Davalatraw Ghorpade</p>
+<p>bin</p>
+<p>Malcjirav bta Davaia* t Bkqlaiigrav ttav Ghorpade, S Bombay H. C. Hep., A. 0. J., p.</p>
+<ol>
+<li>I p. 28. I See «ale, Vol. I. Lectare [Skt.] p, 70. I Dbtmaing Gir v. Mya Gtr, I Select Reporta (new</li>
+</ol>
+<p>Vol.&#160;<a class="footnote-backref" href="#fnref:p233-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p234-1">
+<p>Nllkristo Deb Barmono e. Bir Chundm Tbskur, 3 B. L. R., F. ; a C„ 12 a W. E., P. C.. p. 2L&#160;<a class="footnote-backref" href="#fnref:p234-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p235-1">
+<p>See I Stomnge, p. 198,&#160;<a class="footnote-backref" href="#fnref:p235-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p236-1">
+<p>Moore*B L A., p. the deceased.** i B. Ii. R., F. Cn p. 49.&#160;<a class="footnote-backref" href="#fnref:p236-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p238-1">
+<p>But,” they said, “ the texts also show that it is not to jms&#160;<a class="footnote-backref" href="#fnref:p238-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p238-2">
+<p>8. W. R., P. a, p. 59.</p>
+<p>f Chap, n. Sec. [Skt.] verse* S, 4, 5.</p>
+<p>} 9 Mena, p.&#160;<a class="footnote-backref" href="#fnref:p238-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p238-3">
+<p>S9.</p>
+<p>[Skt.] Ihidy p. ISS.&#160;<a class="footnote-backref" href="#fnref:p238-3" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p240-1">
+<p>entitled to the succession&#160;<a class="footnote-backref" href="#fnref:p240-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p240-2">
+<p>Let daughters divide their mothers’ wealth, or on failure of</p>
+<p>Chap, n, Sec. XI, twc 12.</p>
+<p>Jtbid^ Terse 13.</p>
+<p>Ihid^ Teiwe 15.</p>
+<p>Ibidi Terse 16.</p>
+<p>Terse IS.&#160;<a class="footnote-backref" href="#fnref:p240-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p241-1">
+<p>Miteksbara, Chap. II, Sec. X, Terse 19. Ihid, verse 24.</p>
+<p>Terse 25. Ihid^ Twc 8. fhid^ Terse* 10 &amp; 11, Ibid^ Terse 22. Htyabbags, Chap. IV, See. II, Terse 23,&#160;<a class="footnote-backref" href="#fnref:p241-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p242-1">
+<p>Dayabhagai Chap. IV, Sec. Ill, I'ewc 31. t 6 S. D. R., p. 77.</p>
+<p>Select Reports</p>
+<p>Bhagwattee,</p>
+<p>Btng</p>
+<p>o. iluasamut I Prankisbeii edsdoo), Vol. I, p. 4.&#160;<a class="footnote-backref" href="#fnref:p242-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p244-1">
+<p>Chapter IV, Sec. B. f See Lectorc H, pp. 2e-32.</p>
+<p>Misscr, 3 SutherUad’s Weekly t JhiachaikaAd Ojbah</p>
+<p>Lall Ohuxid Bc^^erter, p. 140.&#160;<a class="footnote-backref" href="#fnref:p244-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p246-1">
+<p>Reports, O. C. J., p. ^ Tincowrie Chait^jee 0, Dinooath Baacijee, 3 Sutboriiiiid's Wedkij R^&gt;Ortet, p. 42. X Taramonee Dossee 0. Motee Buneaiiee, 7 B. D. E., p. 273.&#160;<a class="footnote-backref" href="#fnref:p246-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="lecture-ix.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 9. LECTURE IX">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+9. LECTURE IX
+</div>
+</div>
+</a>
+<a href="lecture-xi.html" class="md-footer__link md-footer__link--next" aria-label="Next: 11. LECTURE XI">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+11. LECTURE XI
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
