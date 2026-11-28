@@ -1,0 +1,754 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-hindulaw014853mbp-text/on-contracts.html">
+<link rel="prev" href="chapter-xii.html">
+<link rel="next" href="addendum-to-the-fourth-edition.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=62df96ec17"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>23. ON CONTRACTS - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#231-on-contracts" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+23. ON CONTRACTS
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">HINDU LAW (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hindu-law.html" class="md-nav__link">
+<span class="md-ellipsis">
+HINDU LAW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-the-fourth-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO THE FOURTH EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-the-second-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO THE SECOND EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-the-first-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO THE FIRST EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-to-the-third-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (TO THE THIRD EDITION)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hindu-law-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. HINDU LAW (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-property.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. ON PROPERTY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-marriage.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. ON MARRIAGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-the-paternal-relation.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. ON THE PATERNAL RELATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-adoption.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. ON ADOPTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-slavery.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. ON SLAVERY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-inheritance.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. ON INHERITANCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-disabilities-to-inherit.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. ON DISABILITIES TO INHERIT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. CHAPTER VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="charges-on-the-inheritance.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. CHARGES ON THE INHERITANCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. CHAPTER IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-partition.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. ON PARTITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. CHAPTER X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-widowhood.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. ON WIDOWHOOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. CHAPTER XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="testamentary-power.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. TESTAMENTARY POWER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. CHAPTER XII
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+23. ON CONTRACTS
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="on-contracts.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+23. ON CONTRACTS
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#231-on-contracts" class="md-nav__link">
+<span class="md-ellipsis">
+23.1 ON CONTRACTS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="addendum-to-the-fourth-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+ADDENDUM TO THE FOURTH EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#231-on-contracts" class="md-nav__link">
+<span class="md-ellipsis">
+23.1 ON CONTRACTS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-23-on-contracts">Chapter 23: ON CONTRACTS<a class="headerlink" href="#chapter-23-on-contracts" title="Permanent link">&para;</a></h1>
+<h2 id="231-on-contracts">23.1 ON CONTRACTS<a class="headerlink" href="#231-on-contracts" title="Permanent link">&para;</a></h2>
+<p>ntimerable treatises, that, excepting1 with, some special view, the field is scarcely open. At the same time^ they must be admittedto be a part of the law of nature, that is modified, more or less, everywhere, by local institutions andusage ; and theBritishCharters h aving, moreover, directed, that as well with regard to matters of CONTRACT, as of INHERITANCE and SUCCESSION, where the question shall be between Natives, the Native law shall determine *(a) some attention to the Hindu law of Contracts would appear to be of course., in a work professing to embrace the elements of that law generally, with reference to British judicature. Referring, then, In particular, for more systematic views of the subject, to the celebrated treatise of JVI. Pothler, of Orleans, as translated and edited by a learned jurist, not longsince deceased ;(*) — together with a still later one, so far as it goes, equally comprehensive and more compact, by Mr. Colebrooke ; (of which the introductory matter, with the continuation, remain as desiderata') — it is to be seen, what is proposed to be done here. Of the Digest, of which, In the preceding chapters, such frequent use, has been made, Successions and Contracts, being the professed subj ects, — thatof Contracts is made to occupy nearly one-half of the whc^le. But the compiler has Included, with a large proportion of irrelevant matter, some, not in general classed under this title; as, for instance, not only marriage, but the numerous and various duties to -which. It gives birth. That marriageisa contract; and that the Courts areboundto administer to parties the law of their faith under this</p>
+<p>(1) Mr. (afterwards Sir W.) Evans3 late Recorder of Bombay,</p>
+<p>[(a) This applies to the late Supreme Courts of Judicature. In regard to the law administered in the present High Courts and the Mofnaail Courts, see note at the end of this Chapter, page 306,] head, is unquestionable. But the scheme of this work has already included it, with every consideration that it involves, under a different distribution ; nor., considering how little it has been admired, it is intended, as to what remains, to follow the arrangement either of the Digest, or of Menu; but to adopt one more consonant perhaps to our own notions ; by collecting into one point of view, the most material observations, as applicable to Contracts in general ; and then considering the most usual sorts, in the order in which they may naturally present themselves ; confining the statement to such points, connected with the subject, as are either peculiar to the Hindu law, — or, with regard to which, it may, from their nature, be satisfactory to see, how far it is, with reference to them? coincident %vi tli our own.</p>
+<p>I. Intention, and consent, being the soul of every agreement, the Hindu law has evinced great care, that the mind of the parties shall be in a condition, afc the time, tobecapableof contracting/^ Hence, the ordinary disqualifications of minority, lunacy, and idiotcy, prominent in every code of law, occur In this :t2' in which the competency of the lunatic, during a lucid interval, is admitted. (3} With the insane person is classed, for this purpose, one intoxicated, (a) or incapable through extreme disease ;(4) and the case of minority<sup id="fnref:p331-1"><a class="footnote-ref" href="#fn:p331-1">1</a></sup> age ;(1) the party. In all these cases, being considered to be nan sui juris ; and, In all of them, the contract, so effected, declared by Menu to be utterly null.&lt;2* Upon the same principle, the law watches the influence on the mind of the various passions, by which It is apt to be disturbed; as of fear, anger, lust? and grief; holding as not done, anything done by one, while so agitated, &lt;3&gt; These disqualifications are chiefly expatiated upon, under the law of gifts ^ to which the law of contracts refers ; the same causes being regarded as productive of the same Invalidating effects^ in the one case, as In the other. &lt;5) A distinction, however, Is to be attended to between those that operate as a 'bar,, such as idlotcy, or lunacy ; and those, in which an account may be taken of concurrent circumstances, toward assisting to determime, how far the imputed disability is to be sustained, in order to justify the nullity contended for. The case of an agreement, for instance, under the circumstance of inebriation , is one, in which the English and the Hindu law will alike balance, in coming to a conclusion. (6) And the remark may apply to more of the questionable ones that have been specified; so as to affordground to discriminate between contracts,, so circumstanced, as not to be capable of standing inquiry for a moment, and such as only require to be subjected to a very strict one., before they are allowed. In asystem?inwhichmen are protectedagainst their own acts occasioned through^a-r^It follows tii&amp;tjbrce, constraining the will, can never be allowed to attain its end ; and, in none., is fraud detected less permitted to succeed. Nor is advantage to be taken of what was not seriously meant. " A true assent (says a learned " writer on the universal, including the Hindu law of " the subject) implies a serious, and perfectly free use " of power, both physical and moral. This essential ec (he adds) is wanting to promises made in jest, or " compliment; or made in earnest, but under mistake; " or under deception or delusion ; or in consequence " of compulsion. Therefore, consent (he concludes) " not seriously given, or conceded through error, — " extorted by force, or procured through fraud, is 66 unavailable. 3*(1) And, so well is the whole of this summed up by Jagannatha, according to the express doctrine of the Hindu law, that, not to give, at length, in his own words, the passage alluded to, were aninjury to the purpose of the present chapter. Commenting upon a text of Nareda, " where an owner (says he) " discriminating what may, andmay not be done, and " guided solely by his own will, declares, as is actu- 66 ally intended by him, his own property divested^ " and dominion vestedinaperson capable of receiving, €C and designed by the donor, over the thing meant to &lt;( be given, — such volitionvestspropertyin the donee. &lt;f In cases of fear and compulsion, the man Is not</p>
+<p>(1) Colebrooke on Obligations, &amp;e., p. 45. " guided, solely "by his own will , but solely by the will ef of another. In the case of a man agitated by anger, " or the like,, he is not a person who discriminates be- " tween what may, and may not be done. If, terrified ef by another 3 he give his whole estate to any person, *£ for relieving him from apprehensions, his mind is " not in its natural state; — but, after recovering tran- " quillity, if he give anything in the form of a re- " compense, the donation is valid. What is given as ff a bribe, or in jest, is a mere delivery, or a gift in " words only ; there is no volition, vesting property in £C another. As for what is given by mistake, as gold, ££ instead of silver, which should have been given, or u any thing delivered to a Sudra instead of a Brahmin, £C the gold and the Sudra are not the thing and the " person intended., namely, silver and a Brahmin. " Though itbeascertained that ten suvernas should be " paid, if anyhow, through inattention or the like, " fifteen suvernas be deli vered, the gift is not valid; for " they arenotwhat was really intended to be given/3(l) Not only must the mind of the parties be in a legal state to contract, but the subject, or cause of their contracting, must be a competent one, according to the apprehension of the law. The provision, with regard to this, consists principally in negatives ; and here recourse may be had to what was delivered from the Bench, some century ago, by one of the Judges of England, in a strain of eloquent indignation, worthy at once his seat, and the occasion ; — " This (said he) Is a contract to tempt a " man to transgress the law ; — to do that which isin- " jurious to the community ; it is void by the common *flaw; and the reason why the common law says such " contracts are void, is, for the public good. You " shall not stipulate for iniquity. All writers upon our " law agree in this ; — no polluted hand shall touch the *s pure fountain of justice. Proculo ! procul este pro- "fa-nil"®* — with more to the same effect; for all which, (noble as it is !) the Hindu, as well as the common law of England, would have supplied him with abundant authorities, had he (the eminent person alluded to) been at the time adjudicating among, and between Hindus.(2) Speaking of a bride.,(3) to give evidence, though true, or for subornation, ^ being one instance of the turpis causa,} — 6'It shall, by no means^ " be given,, (says Catyayana,) though the consideration. *c be performed ; and, he adds, if it had been at first •"'actually given, it shall be restored ;" thinking, it seems, as has been thought by some of our own sages., that it is more consonant to the principles of sound policy, and justice, that, wherever money has been paid on an illegal consideration, it shall be recovered back again, by the party who improperly paid it, than, by denying the remedy, to give effect to the illegal contract. (5^a) Asa whatever is given foran illegal act may be<sup id="fnref:p335-1"><a class="footnote-ref" href="#fn:p335-1">2</a></sup> taken back, so, in the case of a good consideration,, if unperformed,, the contract fails.00</p>
+<p>To consider next the case of the wife, and other dependent members of a man's family, with reference to the power in question of contracting. And, as respects the wife, it may be taken to be commensurate -with her right of property, as consisting in her Stridhana^ land excepted ; the exception applying, in the Bengal Provinces, only to such as may have been given her by her husband, of which she certainly cannot dispose, and with regard to which it follows, that she can - not contract^ Beyond this, it is laid down, very generally, in many places, that for necessaries* in support of the family, including herself, she may bind her husband by her contracts ;(4) as a man's slave even has power to do, according to Menu/5) The case usually put, is that of the absence of the husband from home ;lf&gt;) when it is but reasonable, that, while it continues, an authority should subsist somewhere, to provide for his family/7^ It is in the absence of his master ^ that Menu confers this right upon the slave. But, absence, in these texts, is construed to be illustrative only ; (8&gt; and, accordingly, Catyayana extends it to disability in the</p>
+<p>(1) Naxeda, 2, Dig., 181.— Vriliaspati, Id., 198.</p>
+<p>Menu, cli. VIII, 212, 213. — 2, Dig., 172.</p>
+<p>(2) 2, Dig., 129, 130.— Ante, p. 14.</p>
+<p>(4) ISTareda, 1, Dig., 295.— Vishnu, Id.—Catyayana, Id., 296.</p>
+<p>(5) Menu, cli. VIII, 167.— Daya Crama Sangraha, cli. XII, 1.</p>
+<p>(6) Catyayana, 1, Dig., 17.</p>
+<p>(7) Nareda, 1, Dig., 313. — Post, Append, to ck XII, p. 4£8. husband to act, arising from whatever cause ;(1) as, for instance, from incurable disease ; — including, among necessaries, for which provision may be made at his expense by others, the nuptials of his daughter, or disbursements for funeral rites. (2) And all this (he says) may be done by his servant, his wife, his mother, his pupil, or his son, — without his assent; though, in another text, he supposes his assent to have been given; —unnecessarily, as the law would imply it :(3) but such implication may be rebutted, by proof of his having withheld it, or otherwise ; in which case? there could "be no recovery against him, though it should appear that he had left his family destitute. (4) In certain trades, in which the wife is understood to have a special concern, she has a greater latitude ;(5) and universally, in proportion as the management of the family is confided to her, he is bound by her contracts/61 To what extent and under what circumstances, an undivided family generally is bound by the engagement of any one, particularly of him who is the managing parcener, has already been seen, In treating on coparcenary/75</p>
+<p>The Hindulaw, in no instance, requires that a con tract should be in writing; though it sets, upon all occasions, a due value upon written evidence. {8)'a) It admits the<sup id="fnref:p337-1"><a class="footnote-ref" href="#fn:p337-1">3</a></sup> benefit of one to be assigned according to Jagannatha, and the reasolo. of the thing ; thought it is remarkable that., under the head of assignment, he cites no authority.(1) And; as an excessive., or Illegal gift may be resumed., (the retraction of gifts being an express title of law)(a)(2) so may contracts, be rescinded ; the law, in the one case, and in the other, nearly identify iog,(3) as lias been already remarked. (4)</p>
+<p>II. Having thus, with reference to Hindu materials., considered the leading points, as regarding contracts generally, particular ones come next to be discussed^ under the following heads, viz. : 1, Of bailment; 2. Of loans; 3. Of sale or exchange * 4. Of debt* — 1. The contract of bailment claims particular attention, from its comprehensiveness, as well as its importance being, in a simple, and general point of view, a contract only to return in due time what the owner has confided to the bailee, under a responsibility suited to its specific nature; with a view to which a certain degree of care is virtually stipulated ; the extent varying with the object of the bailment, and constituting, for the most part, the point to be adjusted in every case, in which a question upon the subject can arise. And, so nice a one is it often, that, from the difficulty of definition, authority has iiotbeen wanting for referring it universally to the discretion of the Judge.(6)The degree depends,in the first in3tance,upon whether the benefit,</p>
+<p>(1) 1, Big., 00.— Id., 189, et seq.</p>
+<p>(2) Menu, ch. VIII, 4,212, 213.— 2, Big., 17O.</p>
+<p>(3) 2, Big., 328.</p>
+<p>(5) Essay on the Law of Bailments, p. 25. [(a) A complete and unconditional transfer of property in free gift in zxsicI0ration of affection, under a written, instrument cannot be revoked by the grata tor* —</p>
+<p>Mu&amp;ali v, Pauyan^i SfudaU, — Dec, M. S U.? p. #58, p. 61.} resulting from the bailment, be reciprocal between the parties; and, if not, to which of them It attaches; which isj in general, sufficiently obvious. Familiar as the subject must be, in every system of law, pro visions regarding it abound in Menu, and other text- writers among the Hindus ; and, admitting them (as has been remarked)^) to be consonant to the principles established elsewhere^ on the same subject^ the agreement can scarcely be classed with that * ' identity of conclusions, " which, in proportion as the subject is not of technical " institution j pure, unbiassed reason, in all ages, and te nations, seldom fails todraw.'^2) With regard to our own juridical system^ confessedly the most material., if not the whole of the principles alluded to, have been imported into it? through Bracton, from the Koinans. With us? therefore5 there has been in this instance, no such identity of conclusion drawn ; all has been derivation ; nor can it be reasonably doubted that, with the Hindii law, have originated (as far as we can see) those provisions, applicable to the subject in question, which the wisdom of fe ages and nations" the most civilized, has since been content to adopt. Of these, the standard, founded in the care that every prudent man takes of his own property, (3) remarkable as it is, is as old at least as Vrihaspati ; who charges with the value, adding interest, " the bailee, that suffers a thing bailed to foe " destroyed by his negligence, while he keeps his own " goods with very different care. "^ On the other hand,<sup id="fnref:p339-1"><a class="footnote-ref" href="#fn:p339-1">4</a></sup> " if a thing deposited be lost, together with the goods " of the bailee,, it is declared by various authorities, "to be lost to the 'bailor ^ — and numerous texts on the subject of responsibility, contain the equally remarkable exception, (not of inevitable necessity, but, in identical terms,) of u the act of God^ or of the</p>
+<p>Hindu writers differ in their division of bailments; some enumerating four;(3) others six;(4) Sir William Jones acknowledging only five. (5) Not to multiply them, (as he says,) inconveniently, by extending enquiry to every passible case, in which a man possesses for a time the goods of another, the most important ones, as they occur in the Hindu law, (from whence, it is plain, they havebeenderived into other codes),maybedistributed, according to theprinciple that governs their responsibility; this depends upon the objectandbenefitinvolvedj whichmay be entirely on the side of thebailor, — or on that of the bailee; or it may be mutual. Thus the simple deposit, together with the commission without re^vard^ are,forthe sake, and enure to the sole advantage, of the owner of the thing bailed. In loans for use, it Is the 'bailee, or borrower,, that is alone benefited. In the remaining cases ^mutual trusts ^pledges, and the various kinds of hiring, both parties have an interest.</p>
+<p>(2) ]STareda3 1, Dig., 420.</p>
+<p>Vriliaspati and Catyayana, Id,, 421, 423, 427.</p>
+<p>Yajnyawalcya, Id., 422, 430.</p>
+<p>(3) Yajnyawalcya, 1, Dig., 407.</p>
+<p>(4) Hareda, 1, Dig,, 408.</p>
+<p>(5) Essay on the Law of Bailments, p. 3o.</p>
+<p>To consider the matter, then, tinder thistriple point of view, beginning with, the principle, where the bailment is for the benefit of the bailor, applicable to deposits, andmandates, or commissions without rewards: and, first, of deposits ; by which he, who accepts one' is charged with the property of another, without any consideration on the part of the owner ; while, on that of the depositary, all is trouble and care. Subject to any special undertaking &lt;^ the law would be unreasonable, that would exact from such a bailee, in point of responsibility, more than the absence of such gross negligence, as must ever be regarded as inconsistent with any kind of engagement. The obligation to restore a deposit, is provided for by Menu; who requires that, " as the bailment was, so should be the re-delivery' " according to a rule in the Veda."&lt;2&gt; Or, as it is expressed by another authority, "the very thing bailed " must be restored, to the very- man who bailed it, in " the very manner in which it was bailed."&lt;8&gt; According to which, the defence set up by Demosthenes for a client of his, sued in an action to recover a deposit, must have prevailed at Benares, as we are told it did at Athens;— the action having been brought by two only, out of three who had been concerned in the bailment ,Demosthenesinsisted(itseems) thathisclient could not legally restore the deposit, unless all three proprietors were ready to receive it. ww Not controvertingthis,nor questioningthe precision of Vrihaspati, adelS</p>
+<p>(1) Jagannatlia,_2, Dig., 340</p>
+<p>&#36; ^U' Ch;-^1^' 18°' 194&gt; K*.-Nawda&gt; 1, Dig., 413.</p>
+<p>(3) Vrihaspati, 1, Dig., 415.— 2, Id., 139.</p>
+<p>(4) Essay on the Law of Bailments, p. 51. °f three knowledge of the other two to an^ rm 7-f-T vf T ee Dromers ^tn tiie ^=S£sa^^arC-|«Xsasc very m&#36;stantiaIfygQod,woiildldev&amp;lid, under a system, that gives effect, upon all occasions, to the reason of the I&amp;w, as opposed to the letter -, if not carried to ex~ cess.(1) Due caution beinginciilcated in the selection of a depositary/^ a deposit is one of those things, which, bringing with it nothing but responsibility, a prudent man, in the opinion of Vrihaspati, would not receive ; but? if he do receive it^ ho requires him to Jceep it with care* restoring it 011 a single demand. (3) Nor is the Hindu law surpassed by any, in the earnestness with which it exacts from every bailee, together with suitable care, the most perfect fidelity, denouncing as criminal., and punishable accordingly, him, who aliens a deposit without permission, uses it without consent, or neglects to preserve it^(4) — insomuch that, as at Home, so among the Hindus, the violation of one, in some instances, involves infamy. (6) One criterion, exonerating the bailee, is, if, with the goods bailed to him, his own have been lost ; in which case it is held, that the loss is the bailor's, though it should not have happened by any act (as it is called) of God, of the king, or of robbers ;(0) the presumption, in all these cases, being against everything like fault;<sup id="fnref:p342-1"><a class="footnote-ref" href="#fn:p342-1">5</a></sup> while the rule is, that he is to make good the deposit^ " if in fault, and not unless he be in fault. ?;(1) But, it does not folio w, though none of his own property have been lost, that he is to be necessarily answerable, if the deposit, having been kept with care, be lost notwithstanding; unless it can be shown, that he havekept his own with very different care ; disregarding the thing deposited, as being another's property, while he secures his own ;(2) much more, if he have appropriated any part of it.(3) And here it may be observed, that, where collusionisnotimputable,robbery always by theHindtz law, in opposition to theft, implies a degree of violence,, against which no bailee whatever, not specially undertaking, is held to contract ; whereas, if a loss happen by thieves, the distinction exists, and a bailee, even without reward, may be chargeable, where such a want of due care can be shown, as must be taken to have led to spoliation, be it of whatever kind.(4) On the other hand, if the depot that has been resorted to by the owner of the goods, be confessedly an exposed one, of which he has notice, it is his own fault, if he trust it, and they are lost, or injured, by a peril, to which, in the nature of the thing they would be liable.(5) In the case of a sealed deposit, the Hindu law accords with what (it seems) was considered to bethebetter opinion,, in the contest that existed on the point, among the lawyers of Home, namely, that the depositary " would u only be obliged to restore the casket as It was deli- " vered, without being responsible for the contents ;"(1) — Menu having in like manner declared, that, in such case, " the bailee shall incur no censure on the re-dsu livery, unless he have altered the seal, or taken out €f something. "(2) Though inevitable necessity must, in general, excuse, it will not, if the thing, having been previously demanded, was not restored in time ; or if it had been used by the bailee, contrary to the faith of the bailment; — -in either of which cases, he so far makes it his own, that the loss,, if it happen, becomes his, from whatever cause it have proceeded."(3j Though the heaviest punishment be denounced against him, who, by false pretences, gets into his hands the goods of another,(4) yet is such a proceeding justified, in the case of a creditor, who cannot, by ordinary means, obtain payment of his debts ; — as is, also, the retaining, under similar circumstances, what has been regularly deposited. (5) It is called legal deceit ; available among a people, with whom not deceit only, but force is allowed to be resorted to, whether for the securing of rights, or the discovery of truth,(e)</p>
+<p>Between the depositary, and the mandatary ', or him who, without expectation of reward, engages to execute for another a commission of any kind, the difference consist in the diligence, added to the care, for which, to a certain extent, the latter is pledged, according to the subject-matter of the mandate ;{1&gt; — insomuch that Grotius considers the deposit as a division of the mandate ; &lt;e car (to use the words of his French trans- " later) le depositaire donne ses soins £i la garde de la " chose deposfee entre ses mains ;"(2) as the mandatary gives his, in the execution of what is committed to him. Upon the principles of the Hindu law also, the responsibility is the same, in the one case, as in the other, so far as regards care, with the contingencies to which things so bailed may be liable ; the benefit, in either case, being exclusively his3 to whom the article belongs ;(3) — since, in a system, that mixes continually moral dictate, with legislative enactment, it never could be intended to attach legal effect to the position, that " to him who attends cattle as a favor, even, the " favor conferred by him, is his hire'*^</p>
+<p>Should it be objected, as hard, in the case of these two sorts of bailees, receiving nothing, that they should be responsible eventually for losses, the answer is, that reasonable care, as well as perfect fidelity, are of the essence of the confidence reposed; and, as Jagannatha says, the engagement should not be entered into, "by a person not disposed to an act of duty, ar amity."(6?</p>
+<p>Vrihaspati (as has been observed) discourages the acceptance of a deposit, as unworthy a prudent man.(1) This is not generous. And; unless his employment of it, as a means to deceive heirs^ receive the most favorable construction, such a purpose is far from commendable. But it belongs to the noble office of the Judge, to discountenance and disappoint all covert acts, practised to the prejudice of others' rights ; nor can Vrihaspati (thoughsaid to havebeen profoundly versed in the law)^3) be ever quoted, "with effect, in their support, whether in a Hindu, or in a British Court, administering justice upon Hindu principles; so long as attention shall be paid to the declaration, by the highest Hindu authority, that " when the Judge dis- " covers a fraudulent pledge, or sale j — a fraudulent " gift or acceptance ; or, in whatever other case he "detects fraud, he is to annul- the whole transaction."</p>
+<p>The next bailment to be considered is that of loans for use, in contradistinction to loans of money, or other things, for consumption, which are contracts of a different nature ; loans for use being for the 8ole benefit of the bailee,asin those just disposed of, the advantage is entirely on the side of the bailor. Exacting accordingly from the bailee, as thebaihnent in question does, extraordinary care, he is answerable for slight negligence, though not for inevitable accident or irresistible force* But, if the accident might have been avoided by reasonable care, or the force fairly resisted, the tor-</p>
+<p>(3) Menu, ch. VIII, 165. rower must be answerable, if the thing lent to him be lost ; much more^ If lie have exposed It to loss, by Ms improYideiice.(1&gt; So5 If it be lost, after the expiration of the period, for -which it was borrowed, the loss becomes the borrower's : and he must answer it to the lender with an equivalent, haying been in mord, as the Romans called it, — the law of deposits applying. In this respect, d fortiori, to loans for use.(2) On the other hand, the possession of the borrower is so far commensurate with the object of the loan, that the lender Is not to determine it at will, unless some pressing- and Indispensable purpose of his own -would be in danger of failing, if he did not get back, at the moment desired, the thing lent.(3) Like all other bailments, the one in question stipulates for the purest goodfaith; and, therefore, where a special use is in the contemplation of the borrower, at the time of borrowing, as if it were his Intention to send the thing borrowed, into another province, he should disclose it, if he wishes to be safe/4* the danger to the property lent being* eventually increased by such a purpose ; as, upon loans for interest, a higher than the legal rate may be exacted, where the borrower is to cross the Sindhu, to penetrate dangerous forests, or traverse the ocean :(5) — precautions, that are consistent with a liberal requisition of the law, in the instance in question ; — namely, that in " causes concerning a deposit, or a</p>
+<p>(1) ZSTareda, 1, Dig., 420. — Vrihaspati, Id,, 429.</p>
+<p>Essay on the Law of Bailments, p. 68.</p>
+<p>(2) Catyayana, 1, Big., 436, 437, 446.- — Matsya Parana, Id.5 445.</p>
+<p>2, Dig., 98. — Essay on the Law of Bailments, p. 70.</p>
+<p>(8) Catyayana, 1, Dig., 438. — Essay on the Law of Bailments, p. 07.</p>
+<p>(5) I, Dig., 46, 72, SO.— Essay on the Law of Bailments, p. 68. "friendly loan for use, the king Is to decide them, f * without showing- rigour to the depositary;" — against whom, on the contrary, " his honest disposition being " ascertained, the judge Is to proceed with mildness." d) Having discussed those bailments, where the benefit Is all on one side, the remaining class Is that of those where it is reciprocal. Such are mutual trusts, pledges, and the various kinds of hiring ; of each of which in their order. Mutual trusts, as referable to the law of bailments^ subsist specifically, where reciprocal deposits, loans,, or thelike^ are madebetween two or more parties; which, whether they bepartners In trade, co-parceners, or persons not otherwise connected than by the transaction In question, it Is plain must be governed by the rules that have been,, or are yet to be stated ; only with a reciprocal, instead of a single application. (2)</p>
+<p>The law of pledges requires a more detailed consideration ; the rules concerning them being chiefly deducible from the relative interest resulting from them to the debtor and creditor, as establishing credit on the one hand, and securing payment of a debt on the other. A pledge Is an accessory contract, being a bailment of something to the creditor, on a loan, of money ; which, by the Hindu law&gt; may be for security only, or for security joined with use ;(8) and, in this respect, it may be compared with the Vivum vadiurn, and the morfuumvadium ; — the living '3 and the</p>
+<p>(1) Menu, oh. VIII, 196, 187.— -Essay on the Law of Bailments, p. 30.</p>
+<p>(2) Nareda, 1, Dig., 408.— Id., 410.— Menu, Id., 415.</p>
+<p>Essay on the Law of Bailments, p, 82.</p>
+<p>(3) Post, Append, to oh. XII, p, 463. mortgage, in ours.(1) But,, though, this be in general so, and though, to ensure the efficacy of a pledge or mortgage, the Hindu law inculcates the necessity of possession,(2) the authorities to this purpose are not applicable to a sort of mortgage, much in use in Hindustan, and the Provinces subject to Bombay, termed Dri-shta bandhaca ; by which (according to the usual course of mortgages with us) the pledge is assigned to the creditor as a security without possession, or intention of possession, till the stipulated time arrive ;(3) so that it may be doubted, whether this mode of pledging- be not originally Hindu, instead of Attick, as has been supposed .^ In the case of a pledge for use, the debt and interest being extinguished by the use, or otherwise, it reverts to him who made it ; on the other hand, any part of the debt remaining, upon expiration of the time for payment, the pledgee, or creditor, may continue to use it, making a demand for payment, and giving notice of his intention to the debtor, or his representative ; or, if it be a pledge for security only, he may, under the like circumstances, begin to use it, If capable of use, without injury to the substance, giving like notice ; while an unjustifiable use of one, being a violation of an implied agreement, works a forfeiture of interest. (5) In either case, he may, by proper ap-<sup id="fnref:p349-1"><a class="footnote-ref" href="#fn:p349-1">6</a></sup> plication, attach the article, so as to have it sold for his benefit ; an account of what is due upon it being previously taken ; the excess, if any, upon the sale, to be paid into Court, for the benefit of the owner.11 And, on this ground it is, that a pledge should, in the judgment of Hindu lawyers, be always taken, where a loan is made to a kinsman , or a friend, against whom, compulsory payment cannot be so conveniently enforced.0^ So? in the absence of the creditor, and no one on the spot to represent him, the debtor may redeem his pledge, by paying into Court what is due upon it. By usage, contrary perhaps to the strict letter of the law, a pledge is assignable ; but the assignirsent (which can only be for an equal, or less sum, than the sum advanced upon it) should correspond with the original contract ; from which any variation might embarrass the redemption, on the part of the owner, by •whom it was firstpJ edged. (G) But a pledge by the owner, of thesamething-, at the same time, to two different persons,for the full valueto each, is fraudulent and punishable: and, as bet ween the different pledges, the first hypo thecation prevails, subject to priority of possession; or there may be an equitable adjustment of the right, according to circumstances. (4) As effects bailed cannot be legally aliened by the bailee/^ so is the law justly jealous of such an attempt on the part of the owner of property bailed,, while the interest of the bailee in it continues ; as in the case of a pledge. It is agreed., that a purchaser, being privy to the article being in mortgag'e at the time, the transfer would not avail him. Ib is farther admitted, that it may bp restrained by injunction, upon timely application to the Court ; and the result of a good deal of dubious discussion on the point is, that to render it valid, in favor of the alienee, he should see the thing for which he treats ; and not only have reason to be satisfied, that it is unencumbered, but obtain immediate possession ; from all which it may be collected, that a clandestine disposal by the owner, to a third person, of a thing already pledged to another for an existing debt, (like the case, with us, of a second irregular mortgage,) can scarcely take effect, unless (contrary to the general policy of the Hindu law) the creditor have improvidently allowed the pledge to remain in the hands of his debtor ;(1) conformably with the declaration of Yajnyawalcya, viz., that., in other contested matters, the latest act shall prevail; but that^ in the case of a pledge, a gift, or a sale, the prior contract has the greatest force ;(2) — as also with the observation of Jagannatha, that, were it otherwise, *tfno man " would make a loan, apprehending that the debtor a would sell to another, what he had already pledg- " ed ;"(3) — thus distinguishing between a pledge, and a deposit for safe custody ; which latter, as he remarks, has little comparative force, and may be at any time recalled by the owner«(1&gt; Prescription runs In other cases ; titles being gaioed by long possession^ and lost by silent neglect. (2) But his property in a pledge is never lost to the owner, by any lapse of time, while it remains, as such, out of possession j(3)(a) but, on the contrary, It must be faithfully preserved for restitution to him by the creditor ; who will be bound to indemnify Ms debtor, for any damage it may sustain in his hands* through want of due care ; the debtor, in the event of loss not attributable to the creditor, being bound to re-place3 or make it good : the debt, for which It was given^ with the interest running upon It, remaining payable notwithstanding. (4) A slave being pledged/51 the law protects him, in the hands of the pledgee, from insult ; and much more from blows, struck on a sensible</p>
+<p>The last bailment to be considered, as productive of mutual benefit, Is that of hiring 9 which is of various sorts, corresponding with others, where the benefit is not mutual, but on one side only. For as there may be a loan, so there may be a hiring for use; and* as a man may agree to execute a commission gratuitously, so, may the like service be undertaken for a reward, or adequate compensation ; which is always implied in hiring. And, as a commission either to do something about a thing bailed,, or simply to deliver it to another, may be without consideration, (anwahita,)™ in the same manner, a workman, or artist of any description, may hire out his labour or skill ; or, he may engage himself for pay, as a common carrier. So that the main difference between the bailments that have been already discussed^ where the consideration is all on one side, and hiring, in its various branches, is, that, in the latter, it is reciprocal; the owner of the thing hired, or the hirer of himself, for whatever purpose, being paid, in the one case, for the use of his property — in the other, for that of himself; while he who contracts for the particular thing, or service, derives a correspondent benefit from the temporary use of what he so hires. And, upon this reciprocity turns the responsibility, which the bailment in question stipulates. Such being the general principle, it is to be seen how it is applied in the Hindu law.</p>
+<p>" Wherever (says Jagannatha) the property of one t( person is, for some cause, delivered into the hands " of another, for safe custody, the rules declared in re- " gard to deposits are to be applied ; therefore the law " of bailments (he adds) applies to a carriage, and the<sup id="fnref:p353-1"><a class="footnote-ref" href="#fn:p353-1">7</a></sup><sup id="fnref:p353-2"><a class="footnote-ref" href="#fn:p353-2">8</a></sup> &amp;( of a guardian ;3?(1) — the meaning of which, must be construed to be, that it applies &amp; fortiori to the case of hire, which, as it is for the benefit of both parties^ cannot bnt be taken to impose a greater responsibility on the bailee^ than where the bailment is altogether for the sake,, and on account of him, by whom it is made. Nor is Jagannatha singular in appearing "to " make no difference in this respect between a keeper *' of goods for hire, and a simple depository ;" the same generality , on the same occasion, occurring in an author of our own ;(2) but, that the degree is to be estimated by the peculiar nature of the bailment^ is sufficiently plain, from the declaration of Nareda, that *c whatever (of things hired for a time, at a settled a price) be broken or lost, he (the hirer) shall make " good, except in the case of inevitable accident^ or ir- " resistible force "(^ It may be here noticed^ that, if a man build a house, on ground which he has rented, he has a right, on the expiration of his lease, to take with him the thatch, the wood, and the bricks, of which it is constructed/4) contrary to the maxim of the English law, cujus est solum, ejus est usque ad ccelum; from which, modern decisions, proceeding upon equitable principles, have been gradually departing, in favor of lessees for years.</p>
+<p>To proceed to that branch of hiring, which consists in the converting of the material bailed, into an article of use; — Indiahasever been celebrated for its workers In the precious metals^ to whom gold or the like being entrusted to make into ornaments, for hire, in propertion to the quality, and the natui*e of the thing wanted/1) whether the workman contract for the piece of work, or for time., if he fail in performance, he forfeits his hire, though the work want but little of being completed, or the time of being expired -^ and, as he is bound to be diligent in the execution of what he has undertaken, so is he answerable for reasonable care ; that is, for any injury to, or loss of, what has been entrusted to him, that can be traced to Ms fault. (3&gt; So, in the case of a common carrier, he is responsible for a loss, not happening by the act of God, or of the king ; to which, for anything appearing to the contrary, may be added seizure by robbers, the carrier not having led to it? by any indiscretion of his own, much less by any concurrence on his part, direct or implied ;(4) in which respect the Hindu differs from other later Codes^ particularly from the law of England, which makes the carrier liable for a loss by robbers, under whatever circumstances ; on the ground of policy, lest he should combine with them, for the purpose, without the possibility of detection/51</p>
+<p>Thushasbeen discussed the comprehensive, and important contract o"f bailment, under its various aspects, as recognized by the Hindu law; the bailor in every</p>
+<p>(1) 1, Big. 408.— 2, Id., 17.</p>
+<p>(2} Menu, en. VIII, 215, et seq.— Vriddka Menu, 2, Dig., 275,</p>
+<p>Matsya Purana, Id., 276.</p>
+<p>2, Bombay -Rep,, p. 234*</p>
+<p>(;3) Vishnu, 2? Dig,, 271.</p>
+<p>(4) Hareda, 2, Dig., 272. — Yajnyawalcya, Id., 274.</p>
+<p>Vriddha Menu, Id., 273.— Mean, cb, VIIT, 408,</p>
+<p>(5) Essay on the Law of Bailments, p. 103. case, retaining, in the thing bailed, a reversionary interest, to take effect, as soon as the purpose of the bailment shall have been answered ; the bailee being* bound to preserve with care, greater or less, according to the nature of the bailment, the thing bailed, while his temporary property, or possession of it, continues; as well as to pei^form about it, with effect, whatever he may have undertaken.</p>
+<p>2. Thenext contract to beconsidered, accordingto the order that has been proposed, is that of loan, or borrowing, for consumption; — whether of money, or other thing, answering the description.00 It differs from loan for use, (which is a bailment,) in that the property of the money, or other thing lent for consumption, vests In the borrower, to be (not returned, but) re-placed by him, within equivalent ; — together with such compensation for the loan, as may have been stipulated. The compensation for the loan of money is interest; and for performance of the terms of the contract, on the part of the borrower, it is usual to take security, consisting inpledges, or sureties, or both : — of each of which two subjects, namely, interest and security, in their order. Though interest upon loans appears to have been always allowed by the Hindu law,, yet, prohibited, as it is, as a means of acquisition to the two higher classes of Brahmin, and Cshatrya, the prejudice that existed against it with the Jews, and among other ancient nations, operated, it is plain, with the Hindu legislator," according to whom, " neither a priest, nor<sup id="fnref:p356-1"><a class="footnote-ref" href="#fn:p356-1">9</a></sup> " a military man must receive Interest on loans; tliougli u each of them (he adds,) may pay the small interest &lt;£ permitted by law; on borrowing- for some pious use, f£ to the sinful man who demands It."(1) But, as the Jews, restricted from taking- it from one another, "were permitted to take it from a stranger, W so is It expressly allowed to the mercantile class, (the Vaisyaj) as an unexceptionable mode of subsistence.00 Appropriate kinds are specified, varying in number with different authorities, according- as it has been contracted for ;(4) which Menu says^ ought to be from day to day,(5) though it is most commonly reserved by the month.(6} The longer or shorter period, by which interest i« reckoned., concerns the option of re-payment, and the avoiding of fractions. A. short period being considered to be in the debtor's favor, the creditor is not to stipulate for reckoning it by a longer one. Whatever may be the rate demandable by the sinful man, upon a loan for a pious use, it has, in general, ever been, high in India, according to the risk run, and in the direct order of the classes; a higher rate being demandable, as the class whether of the borrower or lender is inferior ; — the lower the tribe, the higher the interest that may be exacted.00 It varies also accord- Ing to the existence, or non-existence of a pledge.(i) Involved in apparent contradiction, the subject is considered by Jaganiiatha to be intricate ;(2) nor has his commentary always the effect of elucidating what is obscure, or disentangling what is perplexed. Though thelawhasprescribed certain rates, as respectively applicable to the different classes, and serving, as they do, to govern cases, in which interest becomes payable, without previous agreement, it is to be collected, that the rules OD the subject leave the parties at- liberty to disregard them, substituting other terms, where they think proper. (s) Like our own, the Hindu law contemplates cases, where the risk being greater than the .specified rate will compensate, a higher may be bargained for, according to the nature of it, whether it be by sea, or by land, answering, in some degree, to our respondentia; the consideration, in these cases, being not only the Increased risk of non-payment, but the superior profit accruing to the borrower, by the danger to whichhe and his property are exposed : — in all cases of the sort, the adjustment of the interest is to be settled between, the parties, " by men well acquainted with sea ei voyages, or journies by land;— with times, and with cc places* J3(4) It has shown the same consideration, where the contract has taken place in a foreign country, the rule being, that, however different, the customary rate prevails, and must be paid.(1) Whatever be the rate, or the reservation of it3 all authorities seem to be agreed, that interest, while it continues so, cannot bear interest ; and that compound interest cannot be contracted for.(2) At the same time, the debtor beingunable to pay the interest reserved, at the time agreed^ nothing exists to hinder the parties from renewing the contract, first coming to an account, and turning the interest due into principal ; from which date it will, in effect, carry interest. (3) But, it imports the lender not to let interest so run in arrear, as to equal the principal, before coming to such an account ; since it is also settled, (as with us/a)) that it never can be allowed to exceed the principal ; but must stop there, as it does upon a tender. &lt;4) The position, however, is confined, generally, to loans of money; — not extending to grain 9 and other things of which loans may be made^ not involving the notion of usury. Of those, the amount of interest, running on, is not limited to the principal. (5) On the other hand, many things are enumerated, that,, in their nature, bear no interest ; as a debt contracted at play ; a sum due on account of suretyship ; an unliquidated demand, and others ; though, upon any of them, it may be reserved by agreement/65 To proceed to the subject of Sureties, that of pledges having been already discussed. (1) In the adoption of sureties^ a variety of persons are enumerated, who (it is said) should never be accepted as such* The exceptions involve either some inconsistency with prior engagements, or some incompatibility with subsisting- connexion ; if not an evident risk of the object failing, from the character., or description of the person proposed, in the event of his being selected,, as the intended surety.(2) In a system, however, like that of the Hindus, not restricted to positive ordinance, they may be considered perhaps, for themost part, as affording matter of prudential caution, rather than of legal disqualification; — though the rejection of one undivided brother, as a surety for another, respecting a common interest, would indeed be consonant to the strictest law, as has appeared in the chapter on Parceners/^ Sureties are for appearance, for the honesty of the debtor, or for payment ;(4) and bail in an action may be taken from the plaintiff, as well as from the defendant. Sureties fox payment are bound for delivery to the creditor of effects pledged by the debtor ;(5) as suretyship for appearance, includes also that for tfrdeal^ (a mode of trial not available in our Courts,) so that, if the debtor, liable to ordeal, be not forthcoming, the surety must pay the debt : and, where it is for aptime and place agreed, subject to insuperable impediments, must be lonafide, so that lie may be amenable, if living, to payment ;(1) the law being indulgent with respect to the time allowed for producing him, where he has absconded ; as well as, in every case, with respect to the obligation of the surety to pay, where it has become absolute, by the failure of the principal/21 The surety for honesty is answerable, if, by confidence in his representation the creditor has been misled :(s; involving a question of responsibility, that occupied, not long since, agooddeal of attentionin "Westminster Hall; upon which the opinions of the Judges of England were divided. Between suretyship for payment, and the other two kinds, there is this difference, that, in the two latter cases, the surety dying, and the principal neglecting to pay, the sons of the surety are not answerable, unless their father was himself Indemnified ; and then the son is liable ; as he is, in all cases, subject always to assets, and without interest, where the undertaking was for payment.^ Of sureties, jointly bound, each is answerable for his propertion only of the debt to be paid, unless it shall have been otherwise agreecL&lt;6) The principal must in all cases, the first sued ; — the surety, having paid, has his claim over against his principal, for re-payment ; the measure of which varies, according to circumstances^ and according to the nature of the commodity, as distinct from money , for the return of which the principal has contracted. (1)</p>
+<p>In all cases of loans, not only is it urged to take either a pledge, or a surety ;^2&gt; but the acknowledgment of the surety, and the agreement for the loan, are also recommended to be in writing : of which forms are given in the Digest/3* Good rules ! but not indispensable ; — since, infringing them, " if (says c c Jagannatha) a man deliver a loan, without either c c pledge or writing, he violates no duty ; and the debt " being anyhow proved, the debtor shall be com- "pelled by the King to repay it to his creditor. ?&gt;^ Trade, and money-lending, though the proper business of the ( Va&gt;isya or) mercantile class/6} are permitted even to the Brahmin and the Cshatrya, if unable to subsist by more appropriate means. ^</p>
+<p>3. The subject of money-lending, or the contract of "borrowing, having been discussed, the next for consideration is, that of purchase and sale, or of exchange ; — barter being, in effect, a sale, aixd subject to the same rules ; the difference consisting only in the distinction between a price, which is applicable to a sale9 and an equivalent, which is applicable to exchange ; as remarked by Jagannatha/7*</p>
+<p>Sale, then, is constituted by payment of the price, and delivery of the article, accordingto agreement* On</p>
+<p>(1) 1, Big., 258 to 262,</p>
+<p>(2) Vrihaspati, 1, Big., 19.— Nareda, Id., 27.</p>
+<p>(3) 1, Big., 21 to 28.— Id., p. 241.</p>
+<p>(4) 1, Big., 27.</p>
+<p>(5) Menu, ch. VIII, 410.— 1, Big., 12.— Ante, p. 4,</p>
+<p>(6) Vrihaspati, 1, Big., 14.— Post, p. 302.</p>
+<p>(7) 2, Big., 336. goods sold and delivered, but not paid for on demand. Interest accrues after six months from the sale ; as it does on the price paid, where the article lias been " kept back ;(1) unless there have been a special agree- *'f merit, as to the times of delivery and payment. ??(2) A thing sold, and not delivered., (subject to any special agreement,) is at the risk of the vendor; so that, If? •while it remains unduly in his hands, its value sink, he must make it good, -with an attention to the eventual profit, where It was purchased for exportation; the same obligation attaching, by "whatever means It may be lost.(s) Where the price has not been stipulated, the law implies a reasonable one? (quantum vetlebat^) to be settled, in case of dispute, by merchants/45 If, instead of paying down the price, earnest be paid, and the buyer, afterwards break the agreement, the earnest Is forfeited ; and If, in such case, the seller break it, he is liable to repay the earnest two-fold.(5)(a) Where the matter rests on the original agreement, and the vendee, upon its being tendered, refuse to accept the commodity he has bought, there is, with regard to him, an end of the contract • and the owner may dispose of the article as he pleases, the vendee being responsible for any loss, resulting from his not having completed his purchase. {6J One of the most Important considerations In every sale, is the security<sup id="fnref:p363-1"><a class="footnote-ref" href="#fn:p363-1">10</a></sup> of the vendee, not only as to the right of the vendor to sell, but as to the thing sold proving what it was represented to be, according to the fair understanding of the buyer. And, upon these two points, as upon so many others, relating to contracts, there is a striking analogy between, the Hindu law and our own. "With regard to the first, the general principle is, that a sale without ownership in the vendor, being void, there is no safety for a purchaser but in marJcel overt. Market overt, as opposed to all traffic with suspicious characters in secret places, at improper times, or for unfair prices, as circumstances indicating fraud,(1) is, in strictness, that which is carried on before the King's officers; where, by means of a proper entry, the seller may be known, and got at ;(2) — the establishment of marJcets and fairs, with the regulations of weights and measures, as well as the rights of pre-emption and embargo, having belonged to the prerogative in India, ever since the days of Menu.(3) But, it is said, that market is mentioned as an instance only; and that the requisition of the law is satisfied, by a purchase made openly in the presence of respectable persons. (4) The purchase having been so far unexceptionableon thepart of the purchaser, it remainsfor him still, if questioned, to produce the seller, for which time is to be given ;(5) who, being produced, the owner</p>
+<p>(1) Yajnyawalcya, 1, "Dig., 489. — Vriliaspati, Id,, 511.</p>
+<p>Nareda, Id., 512.— 2, Id,, 14.</p>
+<p>(2) 1, Dig., 489.— 2, Id,, 145.</p>
+<p>(3) Menu, cli. VIII, 401, 403, 399.</p>
+<p>(5) Catyayana, 1, Dig.s 484, recovers Ms property, and the "buyer receives back Ms price»(1) The seller not being to be found., the owner is entitled to get back his property, paying the buyer* one-half what he paid for it ; presuming the purchase on his part to have been fair.(2) And, if not haying been made in market overt, the buyer cannot produce the seller, lie is liable to relinquish the goods so bought to the owner, on proof by the latter of his pro« perty ;(3) — a sale under these circumstances being regarded as void. The equity of the Hindu rules where the loss is divided, consists in the supposition of the owner having been in some fault ; since otherwise, it is imagined, he could not so have lost his property ; — an inference that is made by the law, even where he had been roUbed of it ;(4) for which supposed fault, he forfeits half its value, as the price of getting it back, under the special circumstances ; while the purchaser eventually loses half what he gave for it, as a punishment for buying from one, whom he cannot afterwards produced Not unlike the regulation, amongthe ancient Visigoths, noticed by Sir William Jones ; according to which^ ££ if precious things were deposited, and stolen, time £f was given to search for the thief j and, if he could u not be found within the time limited, a moiety of the *' value was to be paid by the depositary to the owner,<sup id="fnref:p365-1"><a class="footnote-ref" href="#fn:p365-1">11</a></sup> *c ut damnum ex media uterque sustineret"^ Such is the difference, by the Hindu law, between a public •and a private sale ;(2) each implying a warranty, in respect to the title of the vender ; as was the case by the civil law, and is by our own.</p>
+<p>"With respect to the second point, regarding the integrity of the article purchased, forming one of the eighteen titles of Hindu law, under the head of (f rescission of purchase and sale ;(3) here also, the law expects that a thing- be, what it is represented to be.(i) But, in general, it is the buyer's own fault, says Jagannatha, if he examine not the commodity j(6) and it is his duty, te to know what may be the loss on each ar- " tide* and what the gain."(6) Therefore, it is not sufficient, that the price of an article have been high, to subject the seller, on this account, to have it thrown back upon his hands ; it must, for this purpose, have been excessive.^ Of market able things, the prices are, as they may have been settled by authority for the market s(8) any combination to defeat which is .punishable with the highest amercement,(9) — being a thousand panasS1^ If the desire to rescind the contract arise from the discovery of a blemish, or defect in the article, unwithin the period limited for the purpose; different periods being allowed for examination, or trial, according to its nature, as it is more or less perishable* If fraudulently sold, with a concealed blemish, it may be returned at any tinie.(1) And fines are declared,, against those who falsify, or cheat in weights, or measures; who adulterate drugs or other things, with, improper mixtures, for the purpose of sale ; or who disguise one thing for another, counterfeiting " the skin of a tiger, " by coloring the skin of a cat ; or a ruby, by tinging u a glass bead with another hue ;" for which the penalty is eight times the amount of the sa!e,(2)</p>
+<p>4. The remaining contract, to be adverted to, is that ofde&amp;t, (jRinadan,) constituting the first of eighteen titles, enumerated by Menu ;(3&gt; reserved for mention here the last, as being involved in, and, for the most part, the result of, other contracts already detailed, rather than a substantive and independent one ; respecting which, most that occurs among the only authorities referred to, as such, in this work, has been anticipated, either in the preliminary observations upon contracts in general, referring, among other things, to the circumstances, under which, particular persons are, or are not, capable of contracting debt/4) with, the considerations that are excluded, as unlawful ;(5) or in the chapter of " Charges on the Inheritance," showing,</p>
+<p>(1) 2, Dig., 316.— Id., 309, et seq., 314, ct seq.,</p>
+<p>Nareda and Vriliaspati, 2, Dig., 325.</p>
+<p>(2) Yajnyawalcya, 3. Dig., 329? et seq,</p>
+<p>(3) Menu, ch. VIII, 4, 139, how far the obligation of payment attaches, upon the death of a debtor, on his representative ; as also the order in which It is to be made, where there is a deficiency of assets ;(1) or, lastly, in discussing the two accessory contracts of pledges/2* and sureties/3^ with the subject of interest. (4) Among the provisions applicable to the subject, is to be noticed the period, within which actions must be brought ; being, for the recovery of debt, or other personal matters, ten years.(5)(a) Nor is a suit the only mode of enforcing it ; the text of Menu, cited ia the Mitacshara, authorizing the recovery of a man's property, " by the aid of laws? divine 6£ or human, ; by stratagem ; by the practice of achari- " turn; and even by force ;??(0) — by acharitum, being meant that remarkable one of sitting dherna at the door of the debtor, abstaining from food ; till, by the fear of the creditor dying at his door, compliance., on the part; of the debtor, is exacted ; — an alarming species of importunity, prohibited in the Bengal Provinces, by one of the Bengal Regulations ; the preamble to which, drawn up by the late Mr. Duncan, while President at Benares, gives an Interesting description of this extraordinary proceeding ;(7) existing in practice probably, rather than warranted</p>
+<p>(5) Vriliaspati, 1, Big., 185. — Post, Append, to eh. XII, p. 477.</p>
+<p>(6) Bebustak of Hindu officers ; Heng. Rep., 1 80S, p, 175. — Buff's Hist, of</p>
+<p>Mahrattaa, vol. ii, p. 4. Kote. — Bishop Heber's Narrative, vol. iy p. 433.</p>
+<p>Menu, ch. VIII, 48, 40, 50, 176.-— 1, Big., p. 33 7*— Ante, ch. VI,</p>
+<p>(7) Vriliaspati, 1, Big., 339, 354. — Asiat. Keg., vol. iv, p. 333. [(a) Tkis and similar cases are now governed "by the law of Limitations a* in Act XIV of 1859.} In law ; if It be true, that In a Hindu Court, such a settlement would not be pleadableto an action by the creditor, against the same debtor^ for the same cause; on the ground, that the debtor should have resisted such a mode of enforcing- payment, making his creditor amenable for the attempt/1) In case of a suit, both arrest and bail are competent ; not, however^ without consideration of the character of the defendant 5 as to trustworthiness/2) If, upon the trial, the plaintiff be convicted of having preferred a false claim, or the defendant of having set up a false defence, either party is liable to be amerced, in twice the amount of the sum in dispute, having done it knowingly :(3) and, under any circumstances^ the parties are subject to a tax, towards defraying the charges of judicature. (4) The creditor being of equal or superior class with his debtor, an arrangement may be made for working out the debt ;(5) the work stipulated being consonant to the class of the debtor, and not excessive ; If It be, he will be entitled to his release. (0) Should he be incapable of labour, time must be given him for payment.(7) Such is the course, where a defendant has no effects to satisfy a judgment ; In which case, a Brahmin can only be compelled to pay according to<sup id="fnref:p369-1"><a class="footnote-ref" href="#fn:p369-1">12</a></sup> liis income, " by little and little. "(1) But, In this*, and every case of exemption in favour of the Brahmin, ono of the sacerdotal class is intended ; all being born capable of that class, but few, comparatively speaking', belonging to it ; the rest being secular Brahmins, pursuing1 various worldly pursuits permitted to them by the law.(2) The sacerdotal, learned Brahmin., has indeed various exemptions, extending to capital punishment ; but their number has probably, in all time, rendered their claim an evil of no greater importance, than what results in other communities from the tolerance of privileged orders ; and certainly not greater than what existed under our own law, while benefit of clergy was in full force. The above particulars, treated at sufficient length, by Hindu writers, on the title under consideration, it would be impertinent to dwell upon here ; the King's Charters, and Company's Regulations, having settled the means, by which matters in dispute between Hindus are to be pursued, in British Courts of justice. For the like reason, the law of pleading*® and of evidence, is passed over, though entering (particularly the latter) into Hindu, as well as European treatises, on the subject of contracts. But these parts of their law, also, not having been, by the Royal Charters, reserved to the Native, (1) sufficient be it to observe, that Hindu pleading was noticed with commendation by Sir William Jones ;(2) and that, with some trifling exceptions, the Hindu doctrine of evidence is, for the most part, distinguished nearly as much as our own, by the excellent sense that determines the competency, and designates the choice of witnesses, with the manner of examining, and the credit to be given them; as well as by the solemn earnestness, with which the obligation of truth is urged, and inculcated ; insomuch that less cannot be said of this part of their law, than that it will be read by every English lawyer with a mixture of admiration and delight, as it may be studied by him to advantage. (3) Even the pious perjury , which it has been supposed to sanction,(4) being resolvable, after all, into no greate r liberty, than what our juries (not indeed with perfect approbation) have long been allowed to take, where the life of a prisoner, on trial before them, is at stake, — credit is to be given to the pregnant brevity of the Hindu oath, viz., *&lt; What he know to have been transu acted in the matter before us, between the parties £C reciprocally, declare at large, and with truth ;7^6^ as also to the noble warning, with which the subject, as detailed by Menu, is usheredin, that, ^either the Court tf must not be entered by Judges, parties, and wit- " nesses, or law and truth must be openly declared.5^1) Nonrecurring to the code that has been under consideration, so far as Britain is concerned in administering it,, does aught* for the present^ appear to remain, but to repeat the hope, that it may adhere to the Policy., which dictated to its legislature the Acts, preserving to the Hindus its essentials ; — a policy, which it employed the powerful energies of one great man/2) exerted in the service, and for the benefit of his country, anxiously to establish and maintain ; as it did those of a distinguished ornament to his profession, exercising in their behalf, both on, and off the seat of justice, his elegant and varied faculties, to illustrate and promote ;(3) — a code, which liberal minds,, making allowance for ancient superstitions, and respecting, with indulgence, primeval usages, will be unwilling to disdain^ revered, (as it has been remarked tobe,)M "as the word u of the Most High !" — just as we, upon evidence deemed by us to be sufficient, believe the Decalogue to have been so delivered, at an early period, to the Jews ; while eminent persons among us have taught, (in common with the Hindus,) that letters themselves^ so far from being of human invention, were an immediate gift from " the beneficent Creator. ??fr&gt; For the system in question, we see plainly, that it is too much a mixture of * ' despotism and priest- « eraft,"(6) to have had the origin ascribed to it* But let us not, with, unbecoming self-sufficiency, be too severe upon human error; unable, aswe are, to estimate its source, or judge of its associations. Kather let iis&gt; with characteristic generosity, toward a people that deserve well of us, (doing, moreover, by them, as we would be clone by5) endeavour to preserve to them, inviolate, at least its most useful portions ; — in which hope and confidence, the present essay was begun, and has been finished ; — a work, long contemplated, and by many often desired; condensing, with probable, if not with perfect accuracy, within the shortest practicable compass, the principal doctrines of the Hindu law-, referable to subjects of special interest, as of the most frequent occurrence ; — in the course of whichhave been adjusted, and applied, the ancient authorities, compared with the opinions of the living ; not without attention to the conflicting tenets of different schools; with occasional reference, for the sake of illustration, to other codes, and especially to our own ; — the fruit finally, of independent leisure, earned by near twenty years' assiduous administration of justice, among the people whom it concerns. Having accomplished so much, toward rescuing parts of their law from the confusion in which it lies, and the uncertainty that has been thought to characterise it, despondence, as to how the attempt may be received,, ought not perhaps to be entertained* At least, a consciousness, as well with, regard to the design, as to the care employed in its execution^ cannot fail to afford a reward,, consonant to such an undertaking, namely, an. inward satisfaction, that will, no doubt? be vastly enhanced, should it prove of the use intended ; — thereby virtually contributing to the contentment, and thence to the attachment of our Hindu subjects, confessedly partial to their oivn institutions ; and thus warranting its author in ascribing to his connexion with India, in some small degree, the noble self-congratulation, to which the Athenian youth were, with reference to their country, by their early<sup id="fnref:p374-1"><a class="footnote-ref" href="#fn:p374-1">13</a></sup></p>
+<p>Account l&gt;y H. T. Colebrooke, Esq., of the</p>
+<p>Hindu Schools of Law*</p>
+<p>(Referred to Ante, Preface, p. x.) THE laws of the Hindus, civil and religions, are by them believed to be alike founded on revelation,, a portion of which has been preserved in the very words revealed, and constitutes the Vedas, esteeniedby them. as sacred writ. .Another portion has been preserved by inspired writers, who hadrevelation present to their memory, and who have recorded holy precepts, for which a divine sanction is to be presumed. This is termedSmritiy recollection, (remembered law,,) in contradistinction to Srutij audition, (revealed law,)</p>
+<p>The Vedas concern chiefly religion, and contain few passages directly applicable to jurisprudence. The law, civil and criminal, is to be found in the Smriti, otherwise termed Dharma Sastra, inculcating duty^ or means of moral 'merit. So much of this, as relates to religious observances, may be classed, together with ancient and modern rituals, (being the designation of Calpa or Paddhati^) as a separate branch ; and forensic law is more particularly understood when the Ztftarma Sastra is treated of.</p>
+<p>That law is to be sought primarily in the institutes, or collections (sanhitasj attributed to holy sages the true authors, whoever these were, having affixed to their compositions the names of sacred personages &amp;uch as Menu, Yajnyawalcya, Vishnu, Parasara, Gautama, &amp;c. They are implicitly received by Hindus, as authentic works of those personages. Their number is great : the sages reputed to be the authors being numerous ; (according to one list, eighteen; according- to another, twice as many ; according' to a third, many more ;) and several works being ascribed to the same author : his greater or less institutes, (Vrihat} or Caghu,} or a later work of the author, when old, fVriddha.)</p>
+<p>The written law, whether it be sruti or smriti, direct revelation, or tradition, is subject to the same rules of interpretation. Those rules are collected in the Mimdnsd, which is a disquisition on proof and authority of precepts. It is considered as a branch of philosophy ; and is properly the logic of the law. In the eastern part of India, viz., Bengal and Bahar, where the Vedas are less read, and the Mimdnsd less studied than in the south, the dialectic philosophy, or Nyaya&gt; Is more consulted, and is there relied on for rules of reasoning and mterpretatioii-upon questions of law, as well as upon metaphysical topics. Hence have arisen two principal sects or schools, which construing the same text variously , deduce upon some Important points of law different inferences from the same maxims of law, They are sub -divided, by farther diversity of doctrine., into several more schools or sects of jurisprudence, which, having adopted for their chief guide a favorite author, have given, currency to his doctrine in particular countries, or among distinct Hindu nations : for the whole Hindu people comprise divers tongues ; and the manners and opinions,, prevalent among them, differ not less than their language.</p>
+<p>The school of Benares, the prevailing one in middle India, is chiefly governed by the authority of the Mitacshara of Vijynaneswara, a commentary on the institutes of Yajnyawafoya. It is implicitly followed in the city and Province of Benares ; so much so, that the ordinary phraseology of references for law opinions of Pundits, from the Native Judges of Courts established there, previous to the institution of Adawluts superintended by English Judges and Magistrates, required the Pundit, to whom the reference was addressed^ " to consult the Mitacshara/* and report the exposition of the law there found,, applicable to the case propounded.</p>
+<p>A host of writers might be named, belonging to this school, who expound, illustrate, and defend the Mitacshara* &#36; interpretation of the law. It may be sufficient to indicate in this place, the VirOtmitrodaya of Mitra Misra, and the Vivada fandava, and other works of CamaZacara. They do not? so far as is at present recollected, dissent upon any martial question from their great master.</p>
+<p>The Mitacshara retains much, authority likewise In the south and In the west of India. But to that are added, in the peninsula, the Smriti Chandrica and other works "bearing a similar title, (as Dattaca Chandrica, &amp;c.,) compiled by Devana Bhutto, 9 together with the works of Madhava Acharz/a, and especially the Commentary on Parasara, and likewise the writings of Nunda Pandita, including his Vaijayanti, and Dattaca Mimdnsd ; and also some writers of less note.</p>
+<p>In the west of India, and particularly among the Mahrattas? the greatest authority, after the Milae*- shara, is Nilacant'/ia, author of the Vyavahara Mayucha and of other treatises bearing a similar title.</p>
+<p>In the east of India, the Mitacshara, though not absolutely discarded, is of less authority, having given place to others, which are there preferably followed. In North Baluir, or Mithila, the writings of numerous authors, natives of that province, prevail; and their doctrine, sanctioned by the authority of the paramount Raja of the country. Is known as that of the Mithila school. The most conspicuous works arc the Vivada Retnacara, and other compilations under the superintendence of Chandeswara ; the Vivada Chintamaniy with other treatises by Vachespati Misra; and the Vivada Chandra^ with a few more.</p>
+<p>To these are added, In Bengal, the works ofJimufa Vahana and those ofJRaghunandana^ and sever alothdrs, constituting- a distinct school of law, which deviates on many questions from that of Mithila^ and still more from those of Benares,, and the De&amp;hin, or southern peninsula.</p>
+<p>Note ~by Mr. ColebrooTce.</p>
+<p>An anonymous author, in a publication entitled, " Observations "upon the Law and Constitution of *c India/' (^ has adverted to my use of the term school in the sense in which it is here employed ; and has observed, that I talk " of the Bengal school, and the (i Benares school holding different laws, as if the " question were of taste, or of the fine arts."</p>
+<p>I am yet to learn, why schools are to be restricted, to matters of taste and the fine arts ; or why jurisprudence is not to be taught and studied in schools. Nor am I aware that any more appropriate term can be chosen, when speaking of diversity of doctrine, deduced by a varied train of reasoning and interpretation, from the same premises.</p>
+<p>I may remark, as I pass, that the anonymous author has misquoted me. I am not " found talking " of schools holding different laws" but different doctrines, and different opinions.</p>
+<p>(1) P. 230. When the author, In the same paragraph, affirmed that " uniformity in the law of succession is gener- " ally found in the same state/5 he had forgotten that the law is not the same in North and South Britain; and perhaps he had never heard of gavel-kind and borough English, nor of customs of the city of London, and of the county of York ; much less can he -have been apprized, that, but a few years ago, almost every province of France, everjPaysCoutumier in that kingdom, had peculiar laws in relation to succession. When he censured the Hindus for want of uniformity in their laws, he overlooked, among his favorite Mahomedans, the discordance of sects, and discrepancy of doctrine.</p>
+<p>Can he be ignorant, too, that the Hindu name comprises various nations, differing in language and In manners, as much as the various nations of Christian Europe ? It Is no more to be wondered, that law should be different in Bengal and Benares, than</p>
+<p>1 H. T. C. that it Is so In Germany and Spain..</p>
+<p>BY H. T. COLEBROOKE, ESQ. Extracted from Mr, Tuckers Financial Statement,</p>
+<p>1824, (p. 238.)</p>
+<p>(Referred to Ante., Preface, p. xiii.) As very Incorrect notions appear to have been entertained concerning the nature of the " Panchdyeti" prevailing from ancient times in India, it is expedient to consult the writings of the Hindus themselves, who, In treating of the administration of justice, have occasion to advert to the subject. The following is a brief summary from very ample disquisitions, contained in Treatises of Hindu Law. An assembly for the administration of justice is of various sorts : either stationary., being held in the town or village ; or moveable, being held in field or forest ; or it is a tribunal, superintended by the Chief Judge appointed by the Sovereign., and intrusted with the Royal Seal, to empower him to summon parties; or, it is a Court held before the Sovereign in person. The two first of these, are constituted at the request of parties, who solicit cognizance and determination of their differences; they are not established by operation of law, or by the act of the Kingv but by voluntary consent. The two last are Courts of Judicature, established by the Sovereign's authority such a Court Is resorted to for relief, as occasions occur ; and not as the first mentioned, constituted merely for the particular purpose.</p>
+<p>To accommodate or determine a dispute between contending parties ; the heads of the family, or the chiefs of the Society, or the inhabitants of the town or village select a referee approved by both parties.</p>
+<p>Among- persons who roam, the forest., an assembly for terminating; litigation, is to be held in the wilderness ; among those who belong to an army, in the camp ; and among merchants and artizans, in their societies.</p>
+<p>Places of resort for redress, are, I st. The Court of the Sovereign, who Is assisted by learned Brahmins, as Assessors. It Is ambulatory 9 being held were the King abides or sojourns.</p>
+<p>2nd. The tribunal of the Chief Judge (" Pradvivaca" or, tfc JDhcirmadhyacsha") appointed by the Sovereign, and sitting with three or more assessors. This is a stationary Court, being held at an appointed place*</p>
+<p>3rd. Inferior Judges, appointed by the S o vereigii's authority, for local jurisdictions. From their decisions, an appeal lies to the Court of the Chief Judge? and thence to the Kaja, or King, in person.</p>
+<p>The gradations in arbitration, are also three.</p>
+<p>1st. — Assemblies of townsmen, or meetings of persons belonging to various tribes, and following different professions, but inhabiting the same place.</p>
+<p>2nd. — Companies of traders or artizans : conventions of persons belonging to different tribes, but subsisting by the practice of the same profession.</p>
+<p>3rd, — Meetings of kinsmen, or assemblages of relations, connected by consanguinity.</p>
+<p>The technical terms in the Hindu, for these three gradations of assemblies, are, 1st, Puga ; 2nd, Sreni; 3rd, Cula.</p>
+<p>Their decisions or awards are subject to revision an unsatisfactory determination of the " Cula," or family, is revised by the " Sreni," or company, as less liable to suspicion of partiality, than the kindred; and an unsatisfactory decision of fellow-artizans, is revised by the " Piiga" or assembly of co-habitants, who are still less to be suspected of partiality. From the award of the " Puga" or assembly, an appeal lies, according to institutes of Hindu law, to the tribunal of the u Prddmvdca," or Judge; and, finally, to the Court of the Raja, or Sovereign Prince.</p>
+<p>The " Puga," " Srtni," and " Cula," are different degrees of " Panch&amp;yeti ;" "which, as is apparent, is not in the nature either of a jury, or of a rustic tribunal ; but merely a system of arbitration, subordinate to regularly constituted tribunals, or Courts of Justice.</p>
+<p>It was not the design of the Bengal regulations to abrogate the " Panchdyefi," or to discourage arbitration, The judicial regulations of 1772, provided that5 " in all cases of disputed accounts, &amp;c., it shall be recommended to the parties, to submit the decision of their cause to arbitration ; the award of which shall become a decree of the Court. Every encouragement is to be afforded to persons of character and credit^ to become arbitrators ; but no coercive means to be employed for that purpose/'</p>
+<p>This provision, in nearly the same words, of which the above is an extract, occurs in the regulations passed in 1780.</p>
+<p>It is repeated in the regulations of 1781, with this addition, that " the Judge do recommend, and as far as he can, without compulsion, prevail upon the parties to submit to the arbitration of one person to be mutually agreed upon by the parties ; and, with this farther provision, that no award of any arbitrator or arbitrators, be set aside, except on full proof, made by oath, of two credible witnesses, that the arbitrators had been guilty of gross corruption, or partiality, in the cause in which they had made their award.* ?</p>
+<p>Here we find the first deviation from the spirit of Hindu arbitration: the regulations of 1781 were drawn up by Sir E, Impey, and that deviation, which was intended to render arbitration more effectual, has, in its consequences, overset the system. Every dissatisfied party, unable to impeach the award of an arbitrator without proving partiality or corruption, set about calumniating the arbitrator; and imputed corruption to him simply that he might obtain a revision of the award, which, in the Hindu system, he mio-ht nave obtained in regular course of appeal, without any such imputation. As the practice grew, all respectable persons declined references, lest they should be calumniated by the discontented litigant: and " Panchdyeti" has fallen into disuse.</p>
+<p>Extract from Bombay Reports, vol. i, p. 2, note;</p>
+<p>and vol. ii, /?JD. 391, 392.</p>
+<p>(Referred to ante, p. Ivii.) PARSEES : — followers of Zooratusht, or Zoroaster, descendants of the ancient Mag"! of Persia, "who emigrated from their own country to India, upwards of 1,000 years ago, when it was overrun by the followers of Mohammed ; — having had before them the alternative of dying by the sword, or of submitting to the religion of the conquerors, by whom their ancient books were destroyed; so that everything concerning their Iaw? rests now in tradition,, and compilations of their learned men, since their arrival In India. On their landing, thejr entered Into a compact with the Hindu ruler, of the town of Sunjum, where they first settled; by which they bound themselves to an observance of the customs of the Hindus, to the extent that, even in matters connected with the Hindu religion, as adoption* marriage^ &amp;a ; the ceremonies of the two people are the same ; any material difference between them regarding matters of faith and religious worship only, not law.</p>
+<p><em>Scan pages 330–386 of the <a href="https://archive.org/details/hindulaw014853mbp">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p331-1">
+<p>is construed to comprehend that of decrepit old</p>
+<p>(1) Menu, oh. VIII, 168.</p>
+<p>(2) Menu, ch. VIII, 163.</p>
+<p>Yajuyawaleya, 2, Dig., 193. — 2, Bombay Rept&gt; p. 114,</p>
+<p>(3) 2, Dig., 193.</p>
+<p>(4) Menu, ch. VIII, 163.— 2, Dig., 191, 102, [(a) A bond executed by a man in a state of Intoxication for the price of articles of clothes, &amp;c., supplied, but of the supply of which, there was no proof, was held to be inoperative.— Macpherson on Contracts, p. 9a Ed, I860.] (1) 2, Dig., 187. (2) Merni, eh. VIII, 163. (3) ISTareda, 2, Dig., 181, 182. — Yajnyawalcya, 2, Dig., 193, Catyayana and Vrikaspati. — 23 Dig., 197. — Gautama, Id,, 20&lt;X (4) 2, Dig., 181. (5) 2, Dig., 328. (6) 2, Dig., 328,&#160;<a class="footnote-backref" href="#fnref:p331-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p335-1">
+<p>(1) Post, Append, to ch. XII, p. 454.</p>
+<p>(2) Cb. Justice Willes ; in Collins v* BlantOM), 2, WIls, 347.</p>
+<p>(3) 2, Dig,, 195.</p>
+<p>(4) 2, Dig., 196.</p>
+<p>(5) I/acaussade #. White, 7, TermBep.jp. 53eL</p>
+<p>[(a) la dealing with objections fco contracts oil the grotmd of maintenance or ctiamperty, the Court must look to the general principles regarding public policy and the adnimi strati on. of justice upon, which the law at present rests — Chttti Y. jfi?#mala Nay^k^m. — 13 Mad, Higii Court Keports3 p, 153.]&#160;<a class="footnote-backref" href="#fnref:p335-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p337-1">
+<p>(1) 1, Dig., 296.</p>
+<p>(2) 1, Big., 296.</p>
+<p>(3) Catyayana, 1, Dig., 17.— Id., 219, 220.</p>
+<p>Post, Append, to ob. XII, p. 456.</p>
+<p>(4) 1, Dig., 298, 299,— Post, Append, to en. XII, p. 460.</p>
+<p>(5) "Yajnyawalcya, Vriliaspati, Nareda, 1, Dig., 318.</p>
+<p>(6) 1, Dig., 318, 319.</p>
+<p>(7) Ante, ch. IX, p. 189.</p>
+<p>(8) 1, Dig., 19, et seq.—Id., 393, et seq. [(a) The late Madras Sndder TJdalnt have generally held, that oral evidence of sale land, (Dec. 1856, p. 150) assignment of a Bond (Id,, 1854, p. 40} and perpetual lease (Id., 1859, p. 63) is insufficient : bnt the High Court has maintained, on th* other hand, that an exchange of lands followed "by possession need not be fed by writing-.— I, M. H. C. Hep., p, 100.]&#160;<a class="footnote-backref" href="#fnref:p337-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p339-1">
+<p>(1) Essay on th.e Law of Bailments, p. 116. (2) Id., p. 114. (3) Id., p. 6. (4) 1, Dig., 429, 411.&#160;<a class="footnote-backref" href="#fnref:p339-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p342-1">
+<p>(1) 1, Dig., 419.— Vrihaspati, 2, Dig., 128, 153. Yajnyawalcya, 2, Dig., 570, note.— 3, Id., 25, 29. (2) Menu, ch. VIII, 179.— 1, Dig., 411. Essay on the Law of Bailments, p. 46. (3) 1, Dig., 416. (4) Vriliaspati, 1, Dig., 41 6, 417, 412, 426. Menu, eh. VIII, 191, 192.— 1, Dig., 432, et seq. (5) Vriliaspati, 4.— 1, Dig., 416, 417. (6&gt; 3tfareda? 1, Dig., 420. Vrihaspatiand Catyayana, Id., 421. — Yajnyawaleyajld,, 422. Essay on the Law of Bailments, p. 47. (1) Jagannatha, I, Dig., 421.— Catyayana, Id., 423. (2) Vrihaspati, I, Dig., 429.— Id., 421. Essay on tiie Ltaw of Bailments, pp. 47, 67. (3) Menu, oh. VIII, 189.— 1, Dig., 422. (4) 1, Dig., 423, 429. (5) Yrihaspati, I, Dig., 404, 423, — Catyayana, Id, 424. (1) Essay on the Law of Bailments, p. 39. (2) Menu, ch. VIII, p. 188. (3) Vrihaspati, 1, Dig., 426.— Yajnyawalcya, Id., 430. JSTareda, Id., 431. (4) Menu, ch. VIII, 193.— 1, Dig., 433. (5) Vrihaspati, 1, Dig., 341. (6) Menu, ch. VIII, 48, 49, 182. ls Dig., 196, 437, — Vrihaspati, Id,, 439, et seq, (1) Essay on the Law of Bailments, p. 23. (2) L. 1, ch. XII, [Skt.] 2, Barbeyrae's edit. (3) Catyayana, 1, Big., 405, 406.— Yajnyawalcya, Id., 407. (4) 2, Dig., 340. &lt;5) 1, Dig., 417.— Essay on the Law of Bailments. D. 42.&#160;<a class="footnote-backref" href="#fnref:p342-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p349-1">
+<p>(1) Post, Append, to ch. XII, pp. 461, 470. (2) Vyasa and Yrihaspati, 1, Dig., 205. — Post, Append to ch. XII.</p>
+<p>pp. 465— 467.— O. 2, Bombay Rep., p. 130. (3) Post, Append, to ch. XII, pp. 467, 469. (4) By Sir William Jones. See Essay on the Law of Bailments,</p>
+<p>p. 84. Catyayana, 1, Dig., 209, et seq. (5) Menu, ch. VIII, 144, 150. — Vishnu, 1, Dig., 135, 144.</p>
+<p>Yajnyawalcya, Id., 145, 147. — Vrihaspati, Id., 149, et seq.</p>
+<p>Vyasa, Id., 186. — Smriti, Id., 197, 198, et seq. — Catyayana,</p>
+<p>Id.; 200. (1) 1, Dig., 197 to 202, (2) Vrihaspati, 2, Dig., 69. — 1, Id., 18. &lt;3) Menu, ch. VIII, 143.— 1, -Dig., 189 to 192.— IdM 20. (4) Catyayana, 1, Dig., 209.— Id., 211.— Smriti, Id.» 213, et seq. Yajnyawalcya, Id., 476. (5) Dacsb.a? 2, Dig., 210.— Id., 152. (1) 2, Dig., 146. (2) 1, Dig., 476. (3) 2, Dig., 147. (1) 2, Dig., 147, 148. (ft) Menu, eh. Till, 147, 148. —1, Dig., 214. Yajnyawalcya, Id., 135. (3) Menu, ch. VIII, 145, 149.— Yajnyawaleya, 1, Big,, 185. (4) See the texts in the Digest, with the commentary upon them* vol. 1, pp. 144 to 165, (5) Ante, oh, V, p. 108. (6) Catyayana, 15 Dig., 153, 159. Lord Holt, as cited in the Essay on the Law of Bailments, p. 76. [(a) All mortgages are ordinarily redeemable after any lapse of time, and it is not requisite that power to redeem should, "be kept open by specific deed* and another v. MeenatcJiy lyen and others. — Deo. M, J?. "0., 185G, p, 58.]&#160;<a class="footnote-backref" href="#fnref:p349-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p353-1">
+<p>like received on hire : and so, in the case of a person&#160;<a class="footnote-backref" href="#fnref:p353-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p353-2">
+<p>delivered by the King, or the like, into the hands</p>
+<p>(1) 1, Dig., 405, 407. (1) i, Dig., 411. (2) St. Germain, as cited in Essay on tke Law of Bailments, p. 97. (B) Hareda, 2, Dig., 283. (4) Hareda, 2, Dig., 281, et seq.&#160;<a class="footnote-backref" href="#fnref:p353-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p356-1">
+<p>(I) Menu, ch. VIII, 151.— 1, Big., 32.</p>
+<p>Harita, 13 Big, ,53, (1) Menu, oh. X. 117.— 1, Dig., 434,— 2, Id., 137. - (2) Deut., oh. [Skt.] 20. (3) Menu, ch. X, 115, 116.— 2, Dig., 135, et seq. (4) Texts and Commentary, 1, Dig-, 49 to 51, (5) Menu, ch. VIII, 151. Id., adeo argentum afo Danistd. Apud Tliebas sumpsit f cenore. In dies mmasqiie argenti singular, nuinmis. — PX.ATJTITS. (6) Jagannatha, 1, Big., 34. (7) Menu, oh. VIII, H2.— 1, Big., 45.— Fost, Append, to ch. XII, p, 472.— [Skt.] (1) Menu, oh. VIII, 140, et seq.—l, Dig., 29, ot seq. (2) l, Dig., 53. (3) Catyayana, 1, Dig., 50. — Id., 70, et seq, (4) Yajnyawalcya, 1, Dig., 46. — Id,, 80. Menu, cfc. VIII, 157.— 1, Dig., 48. (1) ISIareda, 1, Big., 53.— Id., 83, 86, 88. (2) Menu, ch. VIII, 153.— Vrihaspati, 1, Dig., 49. Nareda, 1, Dig., 50. — Yajnyawalcya, Id., 51. (3) Menu, ch. VIII, 154, 155. — 1, Dig., 65, 83.— Vrihaspati, 2, Dig.} 70. (4) Yajnyawalcya and Vishnu, 1, Dig., 133. — Gautama, Id., 138, Post, Append, to ch. XII, p. 473. (5) Menu, eh. VIII, 151, and Texts from Ixii to Ixx, with the Commentary, 1, Dig., 112 to 123. (6) Text bcxi to Ixxv, with the Commentary upon them, '2, Dag., 124 to 133. [(a) The Usury la'ws have been repealed, as regards India, "by Act XXVIII of 1855, and the restriction here referred to is not applicable to honds, contracts, &amp;v,} executed or entered into on and after the 1st of January 1856,] pearance generally, the production of the debtor, at the (1) Ante, p. 280. (2) Catyayana, 1, Dig., 226. (3) Ante, ctu IX, p. 219. (4) Vilhaspati, 3, Dig., 233.— Nareda, Id., 237. Yajnyawaleya and Oatyayana, Id., 239. (5) 1, Dig., 246, (6) 1, Dig., 240.— Ante, p. (1) i, Dig., 243.— Post, Append, to du XII, p. 475. &amp;) 1, Dig., 244. (3) 2, Dig., 235.— 1, Bombay Hep., p. 98. (4) Menu, eh. [Skt.] 160, 162.— Yajnyawaleya, 1, Dig., 247. Catayayana, Id., 248, 255.— Post, Append, to ch. XII, p. 476. (5) 1, Dig., [Skt.]&#160;<a class="footnote-backref" href="#fnref:p356-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p363-1">
+<p>(1) Cafcyayana, 1, Big.,. 101. (2) JSTareda, 2, Dig,, 319. (3) Nareda, 2, Dig., 313, 319. — Yajnyawalcya, Id., 319. (4) Nareda, 2, Dig., 329* (5) Yajnyawalcya and Vyasa, 2, Dig., 327* — Id., 1, 205. (6) Nareda5 2, Dig., 327. — Yajnyawaleya, Id,, SO 4. [(a) With, any damages the purchaser may have sustained. — Alvar Chetti v. Yaidilinga Chetti. — 1? Madras High Court Reports, p. 9.]&#160;<a class="footnote-backref" href="#fnref:p363-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p365-1">
+<p>(1) Menu, cfcu VIII, 201, 202.— 1, Dig., 502, 487, et seq.</p>
+<p>Marichi, 1, Dig., 510, (2) TJie same authorities. (3) Ckandeswara, 1, Dig., 484. (4) 1, Dig., 129, ISO. (5) Vriliaspati, 1, Dig., 509.— Hareda, Id., 505.— Id., 508.</p>
+<p>Vishnu* Id., 510. known to l&gt;otJi parties at the time&gt; it may be returned^ (1) Essay on tlae Law of Bailments, p. 113. (2) 1, Dig,, 484. (3) Menu, eh. VIII, 222.— 2, Dig., 307. (4) Menu, ch. Till, 203,— 1, Dig., 514.— 2, Id., 316. (5) 2, Dig., 321. (6) JSTareda, 2, Dig., 313. (7) 2, Dig., 312, et seq. (8) Menu, ch. VIII, 402. — Yajnyawalcya, 2» Dig., 333? et seq. (9) Yajnyawaleya, 2, Dig., [Skt.] 333, (10) Menu, en. VIII, 138,&#160;<a class="footnote-backref" href="#fnref:p365-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p369-1">
+<p>(!) Ellis in [Skt.] pones me ; and see Menu, cli. VIII, 16&#36;. (2) Catyayana, 1, .Dig,, 346. (3) Mean, eh, VIII, 59 — Yajnyawalcya, 1, Big., 367.</p>
+<p>Post, Append, to cli. XII, p. 454. (4) Yajnyawolcya, 1, Big., 372.— Vishnu, Id., 374, (5) Menu, oh. VIII, 177. —Id., IX, 239. (6) Catyayana, 1, Big., 352. (7) Hareda, with the Commentary, 1, Big,, 35&#36;. (1) Menu, oh. VIII, 177. Yajnyawalcya, and Commentary, 1, Dig., 353, 385. Jagannatha, 1, Dig., 354. (2) Ante, pp. 53, 294. — And see Mr. Hickards, on subject of Castes, with Heber's Narrative, vol. ii, p. 327, 8vo, ed, , where the Bishop takes occasion to express the " suspicion he lias for some time enter* *e tained, that the distinction of Caste, weighs less on. the minds of e* men" (meaning the Natives) £t than it used to do," (S) Menu, oh. Till,— Vyosa, 1, Dig,, 369,— Hareda, Id., &#36;70, (1) See case of Syed Alley i Syed Kullee Mulla Khan, (1813); Kotes of cases at Madras, vol. ii, p. 33, ed. 1827. (2) See £&gt;reface to 2y Big,, p. xii, (3) Menu, ch. VIII, from v. 13 to v. 122, Yajnyawaloya, 1, Dig,, 393, ot seq.— Post, Append* to ch« from p. 478 to p, 487* (4) Menu, ch. VIII, v. 103, 104 — Pref. to same, p. xviii. See Hedaya, vol. ii, b, xxi, p. 666,— -Aul* G-elL lib, i, ch. Ill, (5) Memi,ch. VIII, 80. (1) Menu, oh. VIII, 13. (2) Tlie late Lord Viscount Melville. (3) The late Sir William Jones. (4) Preface to translation of Menu, p. xiac. (5) Menu, cited in 1, Dig., 24*, (6) Preface to translation of Menu, p, xvii.&#160;<a class="footnote-backref" href="#fnref:p369-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p374-1">
+<p>devotions, taught tO aspire T^y yrarpiSa [Skt.] eXarrco</p>
+<p>. — The King's Courts, as stated In the text,(a) and the Queen's too, were required, by their respective charters, to administer the Hindu law in all matters of contract and dealing between party and party where "both parties were Gentoos, but where only one belonged to that class, they were to be guided by the law and usages of the defendant^) This same provision has been extended to the present High Courts so far as regards the exercise of their ordinary civil jurisdiction ;(&lt;&gt;&gt; but in their extraordinary and appellate jurisdictions cases arising out of contract are to be determined, as in the late Sudder Udalut, on the principles of justice, equity, and good con-</p>
+<p>science.^) In the same manner are the Courts in the Mofussil to act in cases coming before them for which no specific rule exists/**) In practice, the English law, as far as applicable, is adopted by the Courts, but not imfrequently is reference to the Hindu law found necessary and a decision is given in. accordance therewith. There Is no definite rule as to what matters of contract are to be governed by the Hindu law and what not ; but some idea may be obtained of this by reference to the cases digested in the Addendum,</p>
+<p>(1) a Patriam liberis non relinquam in deteriore, scd potius In</p>
+<p>meliore, statu. Petit. Leq. Attic,, p. 12, 231.</p>
+<p>[(a) Ante, p. 262]</p>
+<p>f(b) 21 Geo. Ill, ch. LXX, sect, xvii.]</p>
+<p>[(c) Letters Patent, 20th June 1863, para, 18.]</p>
+<p>[(d) Id., paras. 19, 20.]</p>
+<p>f(e) Reg. Ill, of 1802, sect, xvii.]&#160;<a class="footnote-backref" href="#fnref:p374-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-xii.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 22. CHAPTER XII">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+22. CHAPTER XII
+</div>
+</div>
+</a>
+<a href="addendum-to-the-fourth-edition.html" class="md-footer__link md-footer__link--next" aria-label="Next: ADDENDUM TO THE FOURTH EDITION">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+ADDENDUM TO THE FOURTH EDITION
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
