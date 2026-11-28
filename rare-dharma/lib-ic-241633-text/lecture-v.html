@@ -1,0 +1,715 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-ic-241633-text/lecture-v.html">
+<link rel="prev" href="lecture-iv.html">
+<link rel="next" href="lecture-vi.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=62df96ec17"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>5. LECTURE V - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#51-lecture-v" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+5. LECTURE V
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Outlines of an History of the Hindu Law of Partition, Inheritance, and Adoption (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+TABLE OF CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. LECTURE I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. LECTURE II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. LECTURE III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. LECTURE IV
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+5. LECTURE V
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="lecture-v.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+5. LECTURE V
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-lecture-v" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 LECTURE V
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="lecture-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. LECTURE VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. LECTURE VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. LECTURE VIII
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-lecture-v" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 LECTURE V
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-5-lecture-v">Chapter 5: LECTURE V<a class="headerlink" href="#chapter-5-lecture-v" title="Permanent link">&para;</a></h1>
+<h2 id="51-lecture-v">5.1 LECTURE V<a class="headerlink" href="#51-lecture-v" title="Permanent link">&para;</a></h2>
+<p>THE EARLY LAW OF PARTITION.</p>
+<p>— tse i—</p>
+<p>Collective property — Relics of the old village communities in the Indian Law—</p>
+<p>The joint family and the coparcenary—Division of the subject—Partition formerly unknown — Immovable property — Naturally indivisible property</p>
+<p>— Bribaspnti and Katyavana — The two classes of impartible property —</p>
+<p>Separate acquisitions in the Dharmasutras — Gains of science—Other separ­ ate acquisitions — Separate acquisitions of a son—Partible property — Right to demand a partition—Distribution of the property during the life of the father—Division after the father’s death — Minority and absence — Case of pregnant widow — Mode of division—Arbitrary distribution by the father—</p>
+<p>Equal division — The son born after partition—Partition against the father’s wish — Shares of collaterals — Females entitled to a share — The mother —</p>
+<p>Stepmothers and paternal grandmothers — The daughter — Charges on the estate — Evidence of partition — The kindling of the sacred fire — Circum­ stantial evidence — Hidden effects — Progress in the Law of Partition. Collective</p>
+<p>T he evolution of individual out of collective property property, ]ias been a surprisingly slow process all over the world.</p>
+<p>Even in modern Europe the relics of corporate property are singularly abundant, as has been proved by the Re­ searches of the Comparative School of Jurists.1</p>
+<p>The vast</p>
+<p>Continent of India may be said to exhibit an epitome of all possible forms of ownership, from the corporate property of the village community to the absolutely private property of the individual.</p>
+<p>In those parts of India where the Relics of</p>
+<p>Smritis were composed, the common enjoyment by the v in age village community of pasture-ground for cattle appears to cummuni- have been still in vogue,2 but the arable land was already Indiantbe in severalty.</p>
+<p>The owner of a field (Kshetrika, Kshe- Law. t trin) is often referred to in the Smritis, and everything which is said about his position and rights,—e. g., about his<sup id="fnref:p100-1"><a class="footnote-ref" href="#fn:p100-1">1</a></sup></p>
+<p>EARLY LAW OF PARTITION. claim to damages for trespasses on his ground,1 and about L ecture the decision of boundary disputes between two landowners,2 shows him possessed of all the substantial attributes of independent ownership. Many estates were leased out, for half the crop, to farmers or riots (Ardhika or Ardhasirin).3</p>
+<p>It is true that the Smritis refer to quarrels con­ cerning the boundaries of two neighbouring villages.4 * * But these quarrels may have related to pasture land, woods and the like, or else to private fields adjacent to the village boundaries.</p>
+<p>Each villager might claim the assistance of his co-villagers against an encroaching neighbour Irom another village. The coi’porate feeling among the members of a village community was very strong, and the village system has been justly pronounced to have been the basis of an Indian state.</p>
+<p>There exists also a trace of a right of pre-emption among the members of one village in a textJ which declares the assent of townsmen, of kinsmen, of neighbours and of heirs as requisite for any transfer of landed property.</p>
+<p>In the time of the Commentators, how­ ever, this text had become entirely divested of meaning Rnd was explained away by them.0 In Sanskrit Law, then, the lowest unit is the joint-family Thejointov rather the coparcenary.</p>
+<p>Two persons may live to- [01'!ulg)p“'"_ gether in an undivided family, without being coparceners canary, in the strict sense of the term.</p>
+<p>It will be seen from the Law of Inheritance, that the vested right to inherit does not extend beyond the great-grandson, the great-great-grandson coming in as a very remote heir only.</p>
+<p>The same^ rule applies to the Law of Partition.</p>
+<p>A ll members of a joint-family, who are removed more than three degrees from the common ancestor, have a claim to a share on partition. Ori­ ginally, the right to a share would seem to have extended, like the right to inherit,7 to the grandson only. The rules regarding partition may be arranged under Division of lour heads: (1; the property to be divided; (2) the time of the subject.<sup id="fnref:p101-1"><a class="footnote-ref" href="#fn:p101-1">2</a></sup></p>
+<p>EARLY LAW OF PARTITION. Lecture division and the right to demand it; (3) the mode of divisiou and the charges on a divided estate; (4) evidence of partition. Partition</p>
+<p>It ]ias 'been seen jn the last Lecture, that even after the unknown, death of the patriarch, head of a family, the division of the family property was not considered necessary nor even advisable in most families.</p>
+<p>The Smritis make it optional in the sons to remain united in that event or not.</p>
+<p>Separ­ ation, they say, tends to the increase of spiritual merit, because each separated coparcener has to perform religious acts, such as the worship of the Manes, Gods and Brahmans, by himself.1</p>
+<p>In a joint-family, however large, the daily oblations, such as the Vaiijvadeva, as well as the great Crauta sacrifices, used to be offered or paid for by the head of the family alone. This custom continues to obtain in the present day. It appears, however, that partition, though favoured by the priesthood, was even far less common in ancient times than it now is.</p>
+<p>An old author, Cankhalikhita, says the brothers may live together if they like, because being united they will prosper. Considering that there are even now many nations in the world, on which the idea of unrestricted private ownership has never dawned, it may be unhesitatingly set down as a fact that in the earliest period of Indian Law, partition of property immovable ivas an entirely unknown proceeding.</p>
+<p>As regards im­ properly. „,ovable property, there is direct historical evidence to show that it was considered exempt from partition, long after the partition of other kinds of property had come to be an established practice.</p>
+<p>An anonymous text contains an absolute prohibition of the sale of immovable property, and in several of those enumerations of naturally indivisible property, which are to be found in the Smritis, laud, houses and fields are expressly included.</p>
+<p>It is a well-known fact in legal history that the ancient custom of entailing the family estate, wherever it has been pre­ served, applies chiefly to immovable property.</p>
+<p>In the times of the later Smriti-writers even, when the divi­ sibility of land had long since met with general recogni­ tion, the property in land was hemmed in by restrictions.</p>
+<p>Thus it is observed by Brihaspati that a single separate kinsman, like a single united one, can never mortgage or<sup id="fnref:p102-1"><a class="footnote-ref" href="#fn:p102-1">3</a></sup></p>
+<p>EARLY LAW OF PARTITION. sell or alienate liis landed property (without the consent of Lectube the rest.)1 * * Other sorts of naturally indivisible property besides im- Natural lv movables, are the following: water, waterpots, channels, prepared food, clothes, ornaments, beds and seats, female slaves or kept mistresses of one family member, roads, vehicles or riding animals, books, the gains of sacrificing, and property destined for pious uses or sacrifices."</p>
+<p>The variety of reading and of interpretation in the texts on indivisible property is extremely great.'*</p>
+<p>I have followed those readings and interpretations, in drawing up the above list, which seem the most plausible ones and are best supported by authority.</p>
+<p>The uncertainty prevailing on this head is partly due to the ambiguity ot some of the terms used in the old texts.</p>
+<p>But it is also probable that several of the articles in question had gradually ceased to be indivisible, whereas some fresh articles had to be added to the list, and that the tenour or the current interpretation of the texts was altered by those who wished to make them agree with the custom ot their own time.</p>
+<p>Thus the text of Cankhalikhita, which declares the indivisibility of a house (Vastu), was altered by one Commentator by introducing a new reading (C’hasti) of this text, in which every reference to houses has disappeared.4</p>
+<p>Other Commentators got rid ot this yule by explaining that it refers to a house used for religious purposes, or to a house constructed on the common estate by one of the co-heirs, during the father’s lifetime, 01 to fbe forbidden delivery of immovable property to a sou by a Kshatriya wife, or to a division of the value ot a house, instead of a division of it in specie.0 these evasive<sup id="fnref:p103-1"><a class="footnote-ref" href="#fn:p103-1">4</a></sup><sup id="fnref:p103-2"><a class="footnote-ref" href="#fn:p103-2">5</a></sup><sup id="fnref:p103-3"><a class="footnote-ref" href="#fn:p103-3">6</a></sup></p>
+<p>EARLY LAW OF PARTITION. Lecture interpretations make it quite plain that in the time when the Commentators wrote the prohibition to divide a house had become a dead-letter.</p>
+<p>But the division of immovable property had grown into an established practice long before the epoch of the Commentators.</p>
+<p>It is only in the texts of Cankhalikhita, U&lt;janas, and Prajapati on indivisible objects that immovable property makes its appearance.</p>
+<p>All the standard authors of the middle epoch of Indian Law, such as Yajnavalkya, Vishnu, Katyayana, Brihaspati and others, frequently refer to immovable property in. the law of division, without ever questioning its divisible nature. On the other hand, documents and books may serve as an instance of those species of property that were subsequently introduced into the rules about property exempt from parti­ tion.</p>
+<p>Mann, Vishnu, and Lianas mention ‘pattra’ as an indivisible object. This term, according to the best Commen­ taries, denotes a vehicle or riding animal, and it is easy to explain, why vehicles were held exempt from partition. Simplybecause they were exclusively-appropriated to the use of one family member, just like ornaments and other such</p>
+<p>In a subsequent period, however, articles of property. when the use of bonds and other writings had become very common, the term pattra was taken in its other sense of ‘ written document.’</p>
+<p>This is the meaning given to the term pattra by Katyayana and Brihaspati in their texts on indivisible property, and their opinion was adopted by some of the Commentators.1</p>
+<p>Similarly, the modern word pustaka, 'book,’ which is probably of foreign origin, was introduced into the text of Vishnu on indivisible property, which is otherwise identical with the analogous text of Manu. Brihaspati The texts of Brihaspati and Katyayana on impartible y;u!aKat'a" ProPerty represent a far later phase of the law on this subject than any of the texts noticed before.</p>
+<p>The earlier texts, especially the text of Manu or Vishnu, were evidently known to them.</p>
+<p>Brihaspati in particular, in his ample disquisition2 on the subject of indivisible property, uses precisely the same terms as Manu, but<sup id="fnref:p104-1"><a class="footnote-ref" href="#fn:p104-1">7</a></sup><sup id="fnref:p104-2"><a class="footnote-ref" href="#fn:p104-2">8</a></sup></p>
+<p>EARLY LAW OF PARTITION. in substance his opinion is exactly the reverse of that Lectfue stated by the old lawgiver.</p>
+<p>He says plainly that those who have declared the indivisibility of clothes and other such articles, i.e., of all the articles stated by Manu, have not decided properly.</p>
+<p>On the contrary, these articles, if indivisible in specie, shall either be sold and the produce divided, as valuable apparel and ornaments; or enjoyed by turns by the coparceners, as the labour of a single male or female slave, or the water of a well or pool; or recovered and then divided, as a written debt; or used jointly by all, as a pasture ground; or exchanged between the coparceners for other articles of equal value, as prepared food for an equal quantity of unprepared food.</p>
+<p>Property divisible in specie, such as embankments and fields, shall be divided in due shares.</p>
+<p>In short, all the objects deemed indivisible by their nature shall be divided with Yukti, i.e., according to equity.</p>
+<p>Another text of Brihaspati contains the injunction that such clothes, ornaments, vehicles and the like as had been specialty appropriated to the use of the father, should be delivered to him who partakes of his obsequial feast (Craddha).</p>
+<p>As for the three texts of Katyayana on the subject under notice, they will be found, by adopting a perfectly literal interpretation of them, to agree with the views of Brihaspati, who is expressly cited by Katyayana as an authority for his own statements first names a number of articles, which shall be enjoyed according to equity1 by the former coparceners.</p>
+<p>01. this description are,property described in a deed, property assign­ ed lor pious purposes, water, slaves, ft hereditary right or income (Nibandha, Vattan), worn clothes and ornaments and the like.</p>
+<p>Then he goes on to mention seeial other species of property, which, according to Brihaspati, shall also be used (as before)2 and not divided, vi~., a pasture ground for cows, a road, apparel worn on the body and implements of art.<sup id="fnref:p105-1"><a class="footnote-ref" href="#fn:p105-1">9</a></sup></p>
+<p>EARLY LAW OF PARTITION. By the side of propei’ty indivisible from its nature, the Lecture Smritis enumerate and describe another set ot articles exempt from partition, which possess a totally different The two classes of character, though the two classes of indivisible objects are propTriy6 occasionally confounded.</p>
+<p>The naturally indivisible objects ■’ are a relic of the time when partition was unknown, and. declined pari passu with the growth of private property, till in the middle period of Indian Law they had all become partible, except that some of these articles continued to be enjoyed jointly or alternately b}7 the sharers.</p>
+<p>The other impartible objects on the contrary, viz., separate or self­ acquisitions (Svayamarjita), gained successively in import­ ance, and were amongst the most powerful agencies for converting collective into private property. In the Dharmasutras the law regarding separate acqui- Separate sitions is seen in its first germs.</p>
+<p>Baudhayana and Apasacquisi- Dimrma-10 tamba nowhere refer to such acquisitions, which seems to indicate that in the opinion ot these two writers all sutras. acquisitions of a single coparcener had to be thrown into the common stock.</p>
+<p>Vasishtha (XVII. 51) says^ that a brother, who has gained something by his own effort, shall take a double share only (eva) of his acquisition.</p>
+<p>According to Cankha, land formerly lost and recovered by one copar­ cener, shall be divided by all the co-heirs, but lie shall take a fourth part in advance. Ho other special sort of separate acquisitions was noticed Gains of more early or discussed more fully than the^ gains of science. learning, i.&amp;., of sacred knowledge, dust as in the law regarding concerns among partners, the distribution of the sacrificial fees among a company of officiating priests occu­ pies the most prominent place.1 In order to understand the rules of the Smritis on this head it must be remembered that the young Hindus of old, much as the college students of the present day, used to go abroad in order to enjoy the instruction ot a renowned teacher.</p>
+<p>About the mode in which scientific requirements and skill in sacred loie was turned to account for the acquisition of wealth, we possess some in­ teresting statements ot Katyayana.</p>
+<p>thus he mentions as the gains of science, fees received from a pupil or for the performance of a sacuhce (which lattei acquisi­ tions are independently mentioned as sacrificial gain by<sup id="fnref:p106-1"><a class="footnote-ref" href="#fn:p106-1">10</a></sup></p>
+<p>EARLY LAW OF PARTITION. others1), fi reword or prize ohtfiincd fox’ l'ociintion of tho "V6do., L ecture or for superiority in a disputation, or for determining a knotty point of law, etc. It is important to notice that Katyayana includes the acquisitions of an artist or artizan (Silpin) in the gains of science. Acquisitions of this kind no doubt had not been originally contemplated by the priestly lawyers.</p>
+<p>The fact of their recognition illustrates the growing tendency of popular opinion to secuie ioi each family member the results of his own aptitude fox x oxk of a particular kind and to favour the growth ot private pxopextj. The same tendency is maxxifested more clearly still in xe addition of several other kinds of separate acquisitions o apqu,Si_ the gains of science. The metrical Smritis refer to the tiona. following kinds of sepai’ate acquisitions: the gains o science and of valour, gifts received from the father oi mother or paternal grandfather, or from a brother, oi a friend, wedding gifts, presents received at the solemnR ecep­ tion of a guest (Madhuparkika), sacrificial fees and Stndhana. It will be observed that among the divers kinds of gifts heie specified, gifts received from entire strangers are not in­ cluded, and that therefore such gifts are partible. Simi­ larly, in the Law of Strldhana, gifts received from a strangei are not included in the denomination of Stndhana. Ac­ quisitions by valour are defined by Kafyayana as consist­ ing of booty made in a dangerous combat, or of thei levsaic obtained from a lord or military chief lor a gallan ac 1011 performed in war.</p>
+<p>As regards property lost and lecoveiet, of which, according to Canklia, the recoverei s ia on y take one-fourth as his preferential sh are, the la ei mu is ordain that the recoverer shall take it entire ; foi, a.lm (IX. 209), and Vishnu (XVIII. 4 8 ), it was gained by las in­ dividual exertion.</p>
+<p>And all the later writers hold that whatever has been acquired by the individual e tort of a single member, without prejudice to the iamily estate, shall not be given up by him to his co-heirs.</p>
+<p>J ie early<sup id="fnref:p107-1"><a class="footnote-ref" href="#fn:p107-1">11</a></sup><sup id="fnref:p107-2"><a class="footnote-ref" href="#fn:p107-2">12</a></sup></p>
+<p>EARLY LAW OF PARTITION. Lkcture rule, st&lt;ated by Vasishtha, which gave the acquirer a right to a double share only of his self-acquisition was explained away in various ways.</p>
+<p>Thus it was stated by Vyasa that property acquired by valour or any of the other (modes of separate acquisition), was to be divisible, in case the family property had anyhow been turned to account in its acquisition, be it only by using a common vehicle or weapon.1</p>
+<p>In such cases, however, the acquirer would be entitled to a double share.</p>
+<p>Katyayana. restricts the double share of the acquirer to the case of reunited copar­ ceners, which was practically of rare occurrence. Separate</p>
+<p>It. is a singular circumstance that where the person by tioas of"a" whom a separate acquisition has been made is expressly son. referred to in the Smritis, it is generally either the father or one of several brothers. From this it might be infer­ red that the Smriti-writers did not contemplate independ­ ent acquisitions of a son in the lifetime of his father. There exists, however, a text of Katyayana relative to the acquisitions of a son, under which the father is entitled to a double share or to one-half of such acquisitions. This text seems intended to mitigate the harshness of the early law regarding the acquisitions of a son, which directed their junction with the common family property.2 Probably the right of the sons to a peculium came to be</p>
+<p>It would have been strange, for recognized very early. example, if a donation once made by a father could have been resumed by him according to pleasure. PnrHbio It was necessary to discuss the doctrine regarding imprupeitj. partit)]e property with some fulness, because it affords the only safe basis for determining the nature and extent of joint property.</p>
+<p>All that property is joint which is not</p>
+<p>Katyayana seems to expressly mentioned as indivisible.</p>
+<p>He says that lay down the law with greater generality. all property shall be divided which was either acquired by the grandfather, or by the father, or by one of the co-heirs himself.</p>
+<p>But this rule has to be qualified, no doubt, by the special laws regarding the indivisibility of separate acquisitions of a co-heir, which are so elaborately stated by Katyayana himself.</p>
+<p>On the other hand, it must not be thought that, according to the metrical Smritis, all ac-<sup id="fnref:p108-1"><a class="footnote-ref" href="#fn:p108-1">13</a></sup><sup id="fnref:p108-2"><a class="footnote-ref" href="#fn:p108-2">14</a></sup></p>
+<p>EARLY LAW OF PARTITION. quisitions of a single member are indivisible.</p>
+<p>On the con- Lectuue trary, they are very explicit in their statements about the collective nature of such property as has been acquired by the common exertion of all the family members,1 or by a single coparcener with the aid of joint funds or com­ mon implements of husbandry or art.</p>
+<p>It follows from the very nature of the joint-family system that every ordi­ nary acquisition becomes joint, no matter how much or how little each individual member of the family may have contributed to its being made.</p>
+<p>Supposing one co­ parcener to have exerted himself far more than the others in the cultivation of the family estate. Still the oxen and the plough and the field would be joint property, and the produce of his labour must needs be joint as well. As to property inherited from an ancestor, its joint nature, of course, cannot be called into doubt in any case, and this is why the Smritis are so careful to distinguish between ancestral property and fresh acquisitions both in the Law ot Alienation and Partition. This distinction conies out in a very marked way in the Right to second and third parts of my subject, viz., the rules regarding the time and mode of partition.</p>
+<p>It is obvious that1 1 partition in order to become a common and established practice, presupposes the existence of a right to demand it on the part of every one of those who are likely to be benefited by it. The absence of such a right as this in the earliest period of the Hindu Law is among the clearest proofs of the general prevalence of the joint-family system in that period.</p>
+<p>No other single family member than the father was allowed to institute a partition on his own account, and whether he would exercise this right or not depended entirely on his discretion. The female family members could never demand a partition. The sons might divide the property after his death by mutual consent, but not at the instance of one single coparcener.</p>
+<p>V here the welfare and prosperity of the joint-family was endangered by the unwillingness of a lazy member to work, he was liable to be turned out of the coparcenary, after giving<sup id="fnref:p109-1"><a class="footnote-ref" href="#fn:p109-1">15</a></sup></p>
+<p>EAltLY LAW OF PARTITION. L ectuiie contrary a specially able member wished to ensure the fruits of his skill and industry to himself by beginning life on his own. account; he was not, it appears, iree to demand a paitition, and his interests, unless he chose to sever himself entirely from the family without asking for a share, were not protected otherwise than by the laws regarding sepa­ rate acquisitions. The distribution of the family property by the father Distribution of the a p p e a r s to be a very ancient practice in India, as it is</p>
+<p>It was a natural exercise of the du°ringtythe recorded in the Veda.1 fife of ^pcLiria potestas, and is found almost wherever the right to father’ make a will is wanting, which is so characteristic an attribute of the power of a paterfamilias under Roman Law. Apastamba (II. 6, 14 i) mentions no other kind of partition than that which is made by the father.</p>
+<p>From the distribution of the estate by the father it is necessary _ to distinguish another kind of partition, which,though taking place equally in the lifetime of the father, was not insti­ tuted by himself, but by the sons.</p>
+<p>This division by the sons is again twofold with or without Ids consent.</p>
+<p>Parti­ tion with the father’s consent or concurrence might bo undertaken by the sons, when the mother was past child­ bearing and the carnal desires of the father were extin­ guished and the daughters were married.2</p>
+<p>Most Smriti-writers declare the father’s assent to be absolutely necessary to partition, and Cankhalikhita goes the length of abso­ lutely forbidding a partition made in his lifetime by the sons even of wealth subsequently acquired (by themselves). There is one important passage, variously attributed to Canklia, Cankhalikhita and Harita, which declares the estate to '’’be partible by the sons, where the father is stricken in years, perverted in mind or incurably ill. This is the more ordinary reading of this passage, but it must be owned that according to another reading it means the very reverse, viz., that even in such cases the estate must not"be divided against the father’s will.3 An analogous<sup id="fnref:p110-1"><a class="footnote-ref" href="#fn:p110-1">16</a></sup><sup id="fnref:p110-2"><a class="footnote-ref" href="#fn:p110-2">17</a></sup></p>
+<p>EARLY LAW OF PARTITION. text of Narad a (XIII. 16) ordains that a father may forfeit L ecture his power in the distribution of his estate through illness, wrath, absorption in worldly desires or transgression of the law (i. e., probably of the ordinary rules regarding partition),</p>
+<p>Devala says conversely that the sons have no power over the paternal estate while the father is alive and free from defect.</p>
+<p>The texts of Yajnavalkya and others regarding the equal ownership of father and sons in ances­ tral property can hardly be meant to confer on the latter a claim to demand the division of such property at any tune.</p>
+<p>The Dhannasutra of Gautama, while declaring in one place (XXVI11. 2) the assent of the father as absolutely necessary to a partition by the sons, refers in another place (X . 19) to sons who have enforced a division of the family estate against their father’s wish.</p>
+<p>Such sons shall be excluded from funeral repasts, which shows that division against the father’s wish, though not precisely illegal, was leputed contra bonos mores.</p>
+<p>This appears to have been the true feeling in the Smriti epoch about a partition enforced by the sons, and this feeling continued to subsist in spite of the important rights that were gradually accordedfto the sons over ancestral property. the most common period for instituting a partition Division appears to have been the time shortly after the father’s demise.</p>
+<p>Division of the estate was the surest method for tieat,h. obviating all quarrels which might arise in that event in legat'd to the management of the estates and the share of pvofit accruing front it to each member of the coparcenary. In some texts the mother’s death is added to the demise of . ie father as a necessary antecedent to partition.</p>
+<p>But the importance of these texts, which moreover are contradicted by a passage of the Sangralia, must not be over-rated, fmpposing they refer to the management of the estate by the mother during the minority of the sons.</p>
+<p>In that case they would, tend to confirm the rule of Harlta (quoted by paiarka) that partition must not take place till all the iothers have attained majority.</p>
+<p>Baudhayana speaks of Minority the custody over the shares of minors, which seems to ami imply that a legal partition might be instituted event*®8 „ce*<sup id="fnref:p111-1"><a class="footnote-ref" href="#fn:p111-1">18</a></sup> 1 00</p>
+<p>EARLY LAW OF PARTITION. Lecture, during the minority of some of the coparceners, there is also a text of Katyayana to the effect that partition sha come when all the brothers have attained majoiity, ut ic same writer in another text ordains that the wealth ot minors and absent coparceners shall be deposited tree ironi disbursement with relatives and friends. This appears to be the modern opinion about this matter, and similai y</p>
+<p>Brihaspati refers to partition in the absence of one coparce­ ner as to a legal proceeding.</p>
+<p>It may be observed here that Case of the rights of minors were further protected by the rule pregnant which vests guardianship in the sovereign.</p>
+<p>Another Jinntwidowation of the right of brothers to come to a partition is stated by Vasi.shtha, who says (XVII. 41) that it shall be delayed until the delivery of those (widows) who have no offspring but are supposed to be pregnant. Ino other bmpiti contains a similar rule, and the pregnant allusions o other Smriti-writers to the son born after partition, seem to imply that they did not consider the existence of a preg­ nant widow as a bar to partition.</p>
+<p>The mode of division has to be treated next. Aibitrarv distribution division instituted by the father himself, the early Indian</p>
+<p>Law did not place any restriction on the discretional y pow ci father6 of the father in the distribution of his state. According to an old writer (Harita), he was at liberty to retain the greater part of his wealth for himself, and might even take back under pressure of distress what he had g1V(m his sons.</p>
+<p>Such a modern author as Brihaspati ordains that the sons shall be content with such allotments as their father has given to them, whether great or small, because the father has power over the entire property, and the prohibition levelled by the same author against arbi­ trary preference shown to one son over another is m the nature of an advice or moral injunction rather than of a law.</p>
+<p>The same proposition is contained m the analogous texts of Narada (XIII. 15) and Yapiavalkytf<sup id="fnref:p112-1"><a class="footnote-ref" href="#fn:p112-1">19</a></sup></p>
+<p>101</p>
+<p>EARLY LAW OF PARTITION. (II. 11G).1</p>
+<p>Though under no legal restraint, he might Lecture find himself checked to some extent by custom in disposingoi'his property, especially in early times by the Law of Primogeniture.</p>
+<p>Even Apastamba, though opposed otherwise to the Law of Primogeniture, says that the father in dividing his property shall gladden the eldest sou with some choice portion of his wealth (II. 6, 13, 13). All Smritis mention one or several modes of distribution</p>
+<p>They also ordain a decrease in according to seniority. the shares for those sons who are born of a motherbelonging to a lower caste than the other sons.</p>
+<p>The Law of Primogeniture and mixed marriages between different castes have gradually passed away.</p>
+<p>A new dis­ tinction was introduced in regard to the property to be di­ vided. The importance in the Law of Partition of the distinc­ tion between ancestral and self-acquired property appears clearly from the Vishnu-Smritis (XVII. 1,</p>
+<p>2). This work contrasts self-acquired property, which a father may distribute acceding to pleasure among his sons, with ancestral property, over which his right is not greater than that &lt;&gt;f the sons. This means apparently that where such property is divided, the mode of division has to be determined by the father and sons in concert. An equal Kquat elmdistribution of the whole estate among the sons is men­ tioned as one alternative in all Smritis, including the earliest works, and there has always been a strong leaning towards this mode of division. It is energetically ad­ vocated by Apastamba, and there is an important text ot Katyayana to the effect, that a legal partition is effected by the parents and sons taking the whole estate in equal shares.</p>
+<p>Little is to be found elsewhere about the amount of property to be retained by the father in this or indeed i'l any case.</p>
+<p>Narada (XIII. 12) and Brihaspati say that a father when distributing his property may letain two shares for himself.</p>
+<p>Haritft in one place restricts the ap­ plicability of this rule to the case of a father having an only son.</p>
+<p>The other text of Harifea, which authorizes tho lather to retain the greater part oi his wealth for himself,<sup id="fnref:p113-1"><a class="footnote-ref" href="#fn:p113-1">20</a></sup><sup id="fnref:p113-2"><a class="footnote-ref" href="#fn:p113-2">21</a></sup> 102</p>
+<p>EARLY LAW OF PARTITION. Lecture lias been quoted before. Apastamba speaks of the chariot and the furniture in the house as being the father’s share;</p>
+<p>but the reading of this Sutra is not free from doubt.</p>
+<p>order to explain the absolute silence of the other Smritis it might be argued that the father’s absolute power in the distribution of his property implies a fortiori an equal­ ly absolute right to withhold any part of it from partition.</p>
+<p>But this explanation cannot apply to those works which draw the distinction between ancestral and self-acquired property.</p>
+<p>The true solution of the difficulty has to be sought in the fact that under the Law of the Smritis every member of the higher caste was to retire into a forest or to become an ascetic in his old age after having relin­ quished his property.</p>
+<p>In the Law of Inheritance, the entrance of the father into a religious order is therefore placed on a par with his demise.</p>
+<p>In reality, those who, conformably to this rule, retired from worldly concerns in their old age were but few in number.</p>
+<p>Harita makes it optional in the father to retire from the world or to remain at home and give part of his property to his sons.</p>
+<p>Several Smritis contain the rule that a son born after partition shall receive the property of his father only, which shows clearly that the father in making the parti- Tim son bartidonr tion was retj&gt;Sn property for himself.1</p>
+<p>It may be obp.n i ion. gerve(j -n place t]ie ]aw regarding the son bom after partition is differently stated in other works.</p>
+<p>They prescribe2 that he shall receive a share, i. e., that the parti­ tion shall be opened up again on his account.</p>
+<p>What the claim of the father amounted to in those cases Partition uTo funer’- where a partition had been instituted against his will, on account of his dotage, illness, etc., it is not easy to say. ■wish.</p>
+<p>Perhaps he had merely a claim to maintenance in such cases, and certainly he could not claim more than a son’s share.</p>
+<p>In a division after the father’s death the claimant of Shares of collate™is. arbitrary power on the part of one particular family member is absent; and the mode of partition is entirely determined by custom.</p>
+<p>Unequal division, therefore, could only obtain in early times under the Law of Primogeniture,<sup id="fnref:p114-1"><a class="footnote-ref" href="#fn:p114-1">22</a></sup><sup id="fnref:p114-2"><a class="footnote-ref" href="#fn:p114-2">23</a></sup><sup id="fnref:p114-3"><a class="footnote-ref" href="#fn:p114-3">24</a></sup></p>
+<p>EARLY LAW OF PARTITlo^.</p>
+<p>10.S and in the case of sons springing from mothers of different Lectuuk castes.</p>
+<p>Two institutions will have to be discussed in connection with inheritance, and it will be seen that in course of time none but equal divisions come to be consi­ dered as legal.</p>
+<p>Among the common descendants of one ancestor the division is per stirpes.</p>
+<p>How far the Law of Representative extends, will be seen further on. The female members of a joint-family, though they can Females never demand a partition for themselves, and have,general, entitled to ly speaking, a right to maintenance alone, may claim a xi^‘,lrc' share of the property in certain cases. This right, however, '"other, did not belong to them originally, and it is not recognized in any of the old Dharmasutras. Apastamba (II. G, 14 9) mentions with disapproval the rule that the wife at a partition should, keep her ornaments and gifts received from relations.</p>
+<p>Vishnu, however (XVIII. 34, 35), speaks of the shares of a mother and maiden daughter.</p>
+<p>Yajnavalkya says that in a division after the father’s death, the mother shall receive a son’s share, and he lays down the same rule in the case of a division in the father’s lifetime, provided that it is an equal division, and that the wives have not received Stridhana, i. e., property sufficient for their maintenance from the husband or latherin-law ; if they have, they can only claim half a share ot the property.</p>
+<p>Another Smriti states generally, that a wealthless mother should receive an equal share. An ana­ logous rule is equally given by Narada in reference to partition after the father’s death (XIII. 12), and it may be that the double share which he assigns to the lather in a division during his lifetime has a sufficient provision lor the mother for its true object.</p>
+<p>According to a modern writer (Vyasa), the stepmothers and the paternal grand­ mothers small also receive a share each.</p>
+<p>These rules are in accordance with the special consideration showed to mothers mothers</p>
+<p>The rules regarding a"'1 Paterand grandmothers in the Indian Law. the shares of unmarried daughters relate exclusively to the mothers/ case of partition after the father’s death, llius it is ordained The by Manu(IX. 118),Brilmspati and Katyayauathat the sisters daughter, shall receive a quarter of a share from their brothers ; and Yajnavalkya (II. 124) gives the same rule, adding that her marriage expenses shall be defrayed out of such property. Bevala ordains generally that the daughters shall receive a marriage portion from the paternal wealth. Vishnu (XV. 31) directs that they shall be married by their brothers in 104</p>
+<p>EARLY LAW OF PARTITION. Lecture a manner c orespondent with the amount of the paternal property.</p>
+<p>Cankha saj's that on a division of the estate a maiden daughter shall receive ornaments, and Stridhana for her nuptials. As before division the obligation to marry maiden sisters and other unmarried females was among the principal charges on the estate, it was but natural that a certain amount should have been set apart fo’ that purpose when the estate was divided.</p>
+<p>It deserves to be noticed that the rule regarding the fourth share does not make its appearance before the period of the metrical</p>
+<p>Smriti.</p>
+<p>Some of these works go much further than this.</p>
+<p>Narada (XIII. 13) makes her right equal to that of a younger son, when the father distributes the estate. Katyayana awards a son’s share to the maiden daughter when the estate is very small.</p>
+<p>But during the life of the father the provision to be made for the daughter continued to be left entirely to his discretion, and the wives and daughters of disqualified heirs and deceased coparceners have never advanced beyond a claim to be maintained or provided for in marriage by the co-heirs.1 charges on q’he charges on the estate, such as the expenses incurred the estate. pQr j.jie maintenance of females, minors, etc., and the debts, must be distributed among the sharers in due proportion.</p>
+<p>The leading text on this subject is one of Yajnavalkya</p>
+<p>(II. 117).</p>
+<p>It is true that the debts only are referred in this text; but there is no reason why the other charges on the estate should be treated on a different footing.</p>
+<p>Considering the immense importance of partition for Evidence the legal and social status of each member of an Indian family, it cannot but seem surprising that the Hindu Law does not direct the performance of any of those solemn rites on this occasion with which it is so lavish otherwise. S* (nhe Yet the only trace of a ceremony having taken place at Hucred lire, the time of division is to he found in the injunction ot the</p>
+<p>Smriti,2 that the sacred fire, in which each householder had to offer the domestic oblations, may be kindled on the division of the family estate. The kindling of the sacred fire was no doubt considered as one ot the most sacied and important ceremonies, but it appears that the more usual occasions for its performance were the marriage of the<sup id="fnref:p116-1"><a class="footnote-ref" href="#fn:p116-1">25</a></sup><sup id="fnref:p116-2"><a class="footnote-ref" href="#fn:p116-2">26</a></sup></p>
+<p>ISAltLY LAW OF FARTITrON.</p>
+<p>j 05 future householder and the demise of the previous head Lecture ot the family.1</p>
+<p>Nor is the kindling of the sacred fire ever mentioned as necessary to constitute a valid, or as evidence of a contested, partition.</p>
+<p>Written documents recording a division of patrimony are mentioned and des­ cribed in the modern Smriti of Briliaspati, in a list of the divers sorts of writings. He says that where brothers oi their own accord come to a division of their jointestate and record this fact in a document, it is called a deed of division.</p>
+<p>This does not prove of course that a written deed was necessary to constitute a partition.</p>
+<p>Under these circumstances, the question whether an estate Circumras divided or not could not but become a frequent subject9tanlml tor contention, as soon as partition itself had been come to evKlencean established practice.</p>
+<p>The evidence to be resorted to m such cases is discussed with more or less detail in several of the metrical Smritis, such as the works of Yajnavalkya (II. 149,) Narada (XIII. 36—42), Briliaspati and the metrical Smriti of Cankha.</p>
+<p>The following kinds ot evidence are mentioned in'’these works, each preceding lnt being apparently considered as weightier than the 01ie ".^°wing next; 1, witnesses, especially near relatives; on failure of such, distant relatives or neighbours (bandhu, vU a) 5 2, documents ; 3, the separate holding of property, especially of immovable property, and the separate trans­ action of affairs, both secular and religious. Ar for the separate performance of religious ceremonies, r will be lemembered that the religious rites have to be per­ formed by the head of the family for all the members, &lt;md that the multiplication of the ceremonies produced y a division is stated as a reason why division is meritorious from a religious point of view.</p>
+<p>The way in " hicli separate transactions in mundane matters may he psed as a test of partition is carefully examined by Narada and Briliaspati.</p>
+<p>These writers refer in particular to separation in income and expenditure, gift and accept­ ance of gift, and to separate meals, as well as to the mutual performance of such transactions as are not allowed j0 bike place between the members of a joint-family, e0&gt; bearing testimony, bailing, and pecuniary trans­ ition s aiiy kind.</p>
+<p>It is in short by circumstantial evidence or inference (anumana) that the fact of partition,<sup id="fnref:p117-1"><a class="footnote-ref" href="#fn:p117-1">27</a></sup> 106</p>
+<p>EARLY LAW OF PARTITION. L ecture has to be ascertained.</p>
+<p>Brihaspati compares a division in this respect to the contested ownership of immovable property and to an enquiry about the perpetrator of a heavy criminal offence.</p>
+<p>Narad a adds a limitation as to time to his rules about the separate transaction of affairs, viz., this, that such transactions must have gone on for ten years to constitute reliable evidence of partition. Where the examination of circumstantial evidence leads to no result, some of the later Jurists prescribe the ap­ plication of a divine test, i.e., of a solemn oath or ordeal, under a text of Narada.</p>
+<p>It has, however, to be observed that this rule of Narada applies to the Law of Evidence in General, and that there is little to connect it with the special case of a contested partition. Hidden</p>
+<p>The administration of an ordeal, viz., of the ordeal by sacred libation,1 is distinctly prescribed by Katyayana effects. in the case of effects concealed or supposed to have been concealed by one of the coparceners at a partition. Where such articles or, generally speaking, property embezzled by one coparcener, or overlooked at the time of partition, should have actually been discovered, or where lost property has been recovered, it shall be equally divided by the co-heirs.2</p>
+<p>One of Mann’s Commentators (NUrayana) declares the purport of this rule (IX. 218) to be this, that those guilty of such em­ bezzlement shall not be punished by the loss of their share at the time of partition.</p>
+<p>To cheat his younger brothers from avarice is certainly declared as a criminal offence in an elder brother, and as punishable, moreover, bv the forfeiture of his Right of Primogeniture and of his share.3 This harsh law appears to have been mitigated in the time Propress in °f Brihaspati and Katyayana.</p>
+<p>What has been divided Panition°f wron£ty or erroneously shall be subjected to a fresh division. Altogether it, is an unmistakable fact that the Law of Partition is seen in an infinitely more developed state in some of the modern Smritis than in the old Dharmasutras. In the next Lectui e I intend to show how partition has gone on developing in the modern period of the Indian Law.<sup id="fnref:p118-1"><a class="footnote-ref" href="#fn:p118-1">28</a></sup><sup id="fnref:p118-2"><a class="footnote-ref" href="#fn:p118-2">29</a></sup><sup id="fnref:p118-3"><a class="footnote-ref" href="#fn:p118-3">30</a></sup></p>
+<p><em>Scan pages 100–118 of the <a href="https://www.indianculture.gov.in/rare-books/title=Outlines_of_an_History_of_the_Hindu_Law_of_Part.../nid=241633">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p100-1">
+<p>The works of Sir II. Maine are too well known to require mention. As for recent works on Comparative Jurisprudence, see a review by Pro­ fessor Koblcr in the Kritiscbe Vierteljahrssohrift for 1880. - Manu VIII. 237 ; Yajn. II. 160, 107. The ancient ceremony of Vrishotsarga, which is described in the Vishnu-Smriti LXXXVI. and in the Parasicara, Cankhayana and Kathaka Grihyasutras, has been con­ jectured to refer originally to a bull who was kept for impregnating the village cows on the village common. See Professor Stenzler’s note on Parask. III. 9. Private pasture grounds were, however, in existence and are mentioned among the indivisible objects by Mauu IX. 219; Vishnu XVIII. 41; Kiityayana and Bj-ihu.-pati.&#160;<a class="footnote-backref" href="#fnref:p100-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p101-1">
+<p>Gaut. VII. 19; Manu VIII. 241 ; Yiijn. II. 161; Vishnu V. 146; Narad a XI. 29, etc. I Jhnu VIII. 262 ; Yajn. II. 154 ; Narad a XI. 12, etc. Mauu IV. 253 ; Yiiju. I. 106 ; Vishnu LVII 16. . Manu VIII. 245—261 ; Yajn. II 150i-53 ; NaradaXI. 1 -1 - &gt; Vivailaohmt. 120-127, etc. „ Mitfiksh. I. 1. 31, etc. In the Punjab the right of pre-emption is still iu existence and - recognized by Statute.</p>
+<p>See Mayne, [Skt.] 210. r e p o s t. Lecture VIII.&#160;<a class="footnote-backref" href="#fnref:p101-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p102-1">
+<p>Muuu IX. I l l ; Gaut. XXVIII. 4; Brihaspati. Vyiisa,Cakala, Prajapati.&#160;<a class="footnote-backref" href="#fnref:p102-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p103-1">
+<p>The Sanskrit text in the Mitfiksh. 174. Vi ram. 10.h Dajbh. 08. Raghunai.ul. 27, has Sapindah ‘ kinsmen.’ but the Mayukha reads Dayadah coparceners.’ The Mitakshara (omitted in Colebrooke) refers this text to Manu, and the Bengal writers refer it to Vyasa, There is also a differ­ ence of reading as to the clause Na Sarratra, ‘ never,' for which some Thgosts read jYa Sarvaxi/a, ‘ not the whole,’ (landed property.) Uolebrooke has translated the latter reading.</p>
+<p>rm n.</p>
+<p>Gnut. XXVIII. 46, 47 : Manu IX. 219 : Vishnu XVIII. 44 , tankhankhita, Vyasa or Uijanas, Laugakshi, Brajiipati.</p>
+<p>Several curious readings and interpretations are to be nn</p>
+<p>Ihus 11&gt; - the unpublished Commentaries of the Mann-Smriti.</p>
+<p>m ini pads Pat rum, ‘ a vessel,’ for Pattva.ni, • a vehicle,</p>
+<p>and exp a w former term as denoting a waterpot.&#160;<a class="footnote-backref" href="#fnref:p103-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p103-2">
+<p>Kamalakara in the vivadatandava.&#160;<a class="footnote-backref" href="#fnref:p103-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p103-3">
+<p>May. IV. 7, 21 ; Dayahh. Vl. 'i, HO; Kamalakara. -kc.&#160;<a class="footnote-backref" href="#fnref:p103-3" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p104-1">
+<p>Thus Apararka, in commenting on the text of Manu (IX. 21!)), observes that the term (pattra) is by some explained as ‘ vehicle, ’ but that the text of Katyayana shows it must denote a document.&#160;<a class="footnote-backref" href="#fnref:p104-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p104-2">
+<p>This text has not been accurately rendered by Colobrooke (Dig. V. 5, ccclxvi). who has been followed by others. ‘The correct trans­ lation has been given for the first time in Dr, Burnell’s Madhaviya, p. 52.&#160;<a class="footnote-backref" href="#fnref:p104-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p105-1">
+<p>Thus according to Apariirka.</p>
+<p>For different transitions of the term l/»thdk(Uaiii, in the text of Katyiiyana, see Colebrooko, i'nd. V. o, ccelxv, Mandlik. 72.</p>
+<p>which term the Bengal writers explain as denoting “ what is fit for each person's use, as books for a learned man.</p>
+<p>Hiey Like tliiy an independent kind of indivisible property.</p>
+<p>Kamalukara reads What affords pleasure, such as a book ; if it is of little value, it pImII not be taken by unlettered persons; if it is valuable, it sba.l bo to (. the produce divided.&#160;<a class="footnote-backref" href="#fnref:p105-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p106-1">
+<p>Manu VIII. 20G—211.&#160;<a class="footnote-backref" href="#fnref:p106-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p107-1">
+<p>A guest had to be honoured by offering him the</p>
+<p>recoptfoiTof mixture), and other gifts. The rules regarding the solemn a guest are to he found in the Paraskara Gr '^ u tr a I. 3, and other Grihyasutras. Those persons who have a claim to sue i</p>
+<p>spiritual King, an oificiating priest, an absolved student ^m UaU) teacher, a friend, a father-in-law. a son-in-law and am,</p>
+<p>- anda irivefl Manu lit . u s ; Y&amp;jn. I. 110; P&amp;rask. ibid. etc. RaghavaBan ja silver vessels ns an instance of the presents offered to a Manu IX. 20fA.&#160;<a class="footnote-backref" href="#fnref:p107-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p107-2">
+<p>Manu IX. 208 ; Vishnu XVIII. 12 : Yajn. II. 118 ; Vy«rt» Ivatyayana.&#160;<a class="footnote-backref" href="#fnref:p107-2" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p108-1">
+<p>For Vahanavudharo, “ a vehicle or a weapon,” come Digests read Yahanadikam. ‘vehicles, etc.”&#160;<a class="footnote-backref" href="#fnref:p108-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p108-2">
+<p>Mumi VIII. 41G. him a mere trifle instead of his full share.2 Where on the&#160;<a class="footnote-backref" href="#fnref:p108-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p109-1">
+<p>Manu X 215 • Yajn. II. 120.</p>
+<p>I'Uinu IX. 207 ; Yajn. II. 110. These texts have three interpretations</p>
+<p>if.y lei ate to a coparcener who is able to subsist by his own labour and aoes not desire a share : 2, they relate to one able but unwilling: to do work t raku^a); 3, they relate to both classes of persons (Apararka). Though the great majority of the Indian Commentators have adopted the first interpretation I have doeided in favour of the second, because it would be absurd to speak of the bestowal of “ a trifle, sufficient to preserve him from starvation” on one able to subsist by his own labour, and because the root ill is not likely to be used in a different sense—in Manu IX. 207 than in 200, where it means exerting one's-self. . Taittiriva Sanhita « 1 . 1, 9, 4.&#160;<a class="footnote-backref" href="#fnref:p109-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p110-1">
+<p>Narnia XIII. 3.&#160;<a class="footnote-backref" href="#fnref:p110-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p110-2">
+<p>The former reading is found in the Mitakshani. Mayukha, Smritichandrika, Vivudatamlava, Viramitrodaya, Apararka, Vaijuyanti, and other Du villi',' * ho latter reading, with the particle nii. 'not, occurs in the School &lt;lTi Raghuuandana 31. and other works, chiefly of the in-iejal&#160;<a class="footnote-backref" href="#fnref:p110-2" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p111-1">
+<p>previously quoted text, provided that it is really taken from the Bnnm [Skt.] reaoin^01^ 'Vuu^ rather speak in favor of the correctness of the l&gt;en-&#160;<a class="footnote-backref" href="#fnref:p111-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p112-1">
+<p>Vasisbtba XVI. 7 ; Gaut. X. 48 ; Maim VII I. 27 : Vishnu III. G5. The Indian Commentators are not agreed about the interpretation pi tins™ Thus Govindaraja and Knlliika (on Warm 1. c.) doclai« the protection ot heirs against covetous relatives as its true object; but MedhaUthi obse ves tlmf the relatives of a minor may institute a law-suit against the King, S caSe he fails to preserve carefully the property of minors, which is m his keeping.</p>
+<p>In practice, both casbs may have been of common occur­ rence</p>
+<p>It seems very natural in particular that an encroaching ytiw.e should have abused frequently of the minority of the heir-apparent Of. feudal baronetcy or other large estate in order to get possession ot it himself.&#160;<a class="footnote-backref" href="#fnref:p112-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p113-1">
+<p>CFor the StnuknU iae • Appt n lias.-) " If they have received leas or greater allotments from their father, it is the law, because it has been so arranged by the father. They cannot demur to it at a subsequent time. -ulapfini.</p>
+<p>Apararka has the same interpretation, but he says expressly, - that this relates to self-acquired property only- The W&#160;<a class="footnote-backref" href="#fnref:p113-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p113-2">
+<p>ia takes the epithet Dhartnya as denoting that u partition, if ju#t, is valid,</p>
+<p>bee however Yajn. II. ill.&#160;<a class="footnote-backref" href="#fnref:p113-2" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p114-1">
+<p>Manu X. 216 ; Nnrada XIII. 14; Gaut-. XXVIII. 29; Brihaspati. Nfiruyana, in commenting on M. IX. 216, observes (for the Samkrit,scc Appendix)&#160;<a class="footnote-backref" href="#fnref:p114-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p114-2">
+<p>This rule shows that the father also is to take a share at a division of the estate.”&#160;<a class="footnote-backref" href="#fnref:p114-2" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p114-3">
+<p>Vishnu XVII. B; Yaju. II. 122.&#160;<a class="footnote-backref" href="#fnref:p114-3" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p116-1">
+<p>Y ain IT</p>
+<p>141 ; N arada X II. 27.&#160;<a class="footnote-backref" href="#fnref:p116-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p116-2">
+<p>Gaul V 8 ; CfUikhilyana. Gfibysutsra I. 1 ; Medliatitlii seems to allude to a ceremony consisting of kneading a yellow ball at the division of the estate.</p>
+<p>But bis terms are not very clear.&#160;<a class="footnote-backref" href="#fnref:p116-2" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p117-1">
+<p>Gaut. V. 8 ; Manu IV. G7 ; Vishnu [Skt.] 1.&#160;<a class="footnote-backref" href="#fnref:p117-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p118-1">
+<p>See Narada, Part T. Ch. ix.&#160;<a class="footnote-backref" href="#fnref:p118-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p118-2">
+<p>Mann IX. 218 ; Yiiju II. 120 ; Katyayana. Another text attributed to Manu ordains partition to be rc-opened. whenever a common property is brought to light after partition.</p>
+<p>But this text is not found in the Code of Manu, and is contradicted by the rule actually found in that work that division is once fe r all and irrevocable (IX. 17).&#160;<a class="footnote-backref" href="#fnref:p118-2" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p118-3">
+<p>Manu IX. 213.&#160;<a class="footnote-backref" href="#fnref:p118-3" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="lecture-iv.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 4. LECTURE IV">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+4. LECTURE IV
+</div>
+</div>
+</a>
+<a href="lecture-vi.html" class="md-footer__link md-footer__link--next" aria-label="Next: 6. LECTURE VI">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+6. LECTURE VI
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

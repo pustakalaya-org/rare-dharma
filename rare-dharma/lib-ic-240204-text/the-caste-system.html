@@ -1,0 +1,1195 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-ic-240204-text/the-caste-system.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="treatment-of-caste-by-the-book.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=62df96ec17"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. THE CASTE SYSTEM - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-the-caste-system" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. THE CASTE SYSTEM
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">History of Сaste in India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="history-of-caste.html" class="md-nav__link">
+<span class="md-ellipsis">
+HISTORY OF CASTE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. THE CASTE SYSTEM
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-caste-system.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. THE CASTE SYSTEM
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-the-caste-system" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 THE CASTE SYSTEM
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="treatment-of-caste-by-the-book.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. TREATMENT OF CASTE BY THE BOOK
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="discrimination-on-account-of-varna.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. DISCRIMINATION ON ACCOUNT OF VARNA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-the-caste-system" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 THE CASTE SYSTEM
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-the-caste-system">Chapter 1: THE CASTE SYSTEM<a class="headerlink" href="#chapter-1-the-caste-system" title="Permanent link">&para;</a></h1>
+<h2 id="11-the-caste-system">1.1 THE CASTE SYSTEM<a class="headerlink" href="#11-the-caste-system" title="Permanent link">&para;</a></h2>
+<p>there are castes of innumerable gradations, it should be remembered that it is practically impossible for individ­ uals to change their caste. The internal structure of a caste is not quite simple. Castes are again divided into several groups called gotras.</p>
+<p>These gotras are exogamous.</p>
+<p>They are something like the Roman Gens.</p>
+<p>All persons who belong to a cer­ tain gotra, like Kaushika or Garga, are supposed to be persons descended from the mythical ancestor Kaushika or Garga.</p>
+<p>No family may marry with a fam ily of the same gotra.</p>
+<p>In general all the gotras or exogamous groups have the same status in the castes.</p>
+<p>But there are some castes where such is not the case.</p>
+<p>In some parts of India there is hypergamy.</p>
+<p>Certain groups of families in a caste are considered higher than the rest, and it is customary that women in the inferior groups should seek to marry with men in the superior groups, but not vice versa.</p>
+<p>This kind of custom is confined mostly to Northern India, and is found in its worst form in Bengal.</p>
+<p>Castes are to be distinguished in one point from the hereditary classes, like those</p>
+<p>Europe who marry among themselves, that the people who are not born in those classes could rise to that class by their ability, while nobody can go into a higher caste. Am ong classes who marry among' themselves, marriage outside the class is prevented by sentiment and not by hard and fast rules. M arriage outside the class in Europe might be rare or invalid, but in India ’ f it is contracted outside the caste it is a sacrilege. When the word “ caste ” is used as an abstract noun it means either the caste system or any of its supposed peculiarities, like exclusiveness, hierarchy, fixed order of things, greater regard to the ancestry of a person than to his individual merits, pretensions of the purity of blood, feeling of superiority and inferiority or custom­ ary manifestations thereof.</p>
+<p>I have also noticed that many popular writers when they wish to express them­ selves strongly use this word to denote classes or re­ strictions of any kind. “ Origin of caste.”— This phrase has no meaning. As long as we use the abstract noun “ caste ” in a vari­ ety of senses and the words “ caste system” as one expression to denote a group of phenomena, the expres­ sion “ origin of caste” can have no meaning.</p>
+<p>The theory of four classes (varnas) in society has its origin; sharp lines between various layers of society have their origin;ascendency of the priests and their exclusiveness have their origin; association of purity and impurity to various objects also has its origin.</p>
+<p>We can even con­ ceive of the origin of endogamy.</p>
+<p>If historical psychol­ ogy' should ever lx: worked out it may give us the origin of pride and of feelings of superiority and inferiority. Though each of these various phenomena can have an origin, the origin or genesis of caste or caste system cannot be conceived of as' long as these words remain a collective expression. If we cannot control our fondness for the wore' “ origin,” we should better use the plural form, viz., “ origins of caste;” this expression would have some meaning.</p>
+<p>It is the dutjf of the historian of caste to take into account all the complexities which make the caste system, and to go into the origin arid the his­ tory of every one of them.</p>
+<p>THE casxk system.</p>
+<p>Caste and tribe.— When a wild tribe of India got itself adopted into Hindu society by becoming endogamous and by accepting Brahmins as its priests and by worshipping Hindu gods, then it became a caste. When the tribe is in process of transition the rule of endogamy is very lax.</p>
+<p>Caste and occupation.— To-day a man can take to any occupation without changing his caste.</p>
+<p>The only exceptions are that nobody of a good caste would like to take to the occupation of shoemaker or scavenger, and no man who is not born a Brahmin would be accepted as a priest in the community.</p>
+<p>2. Theory of Caste.</p>
+<p>have used this expression so as to include not only the principles on which precedence is based, and which are observed by Hindu society when questions of caste are decided, but also the axioms which are regarded as true. In this chapter I shall try to state those principles and to explain them if necessary, but shall refrain from any comment or criticism. Hindus believe that all men in the world are divided into four castes;</p>
+<p>Brahmauas</p>
+<p>(priests),</p>
+<p>Kshatriyas (warriors), Vaishyas (common people), and Shudras (servants).</p>
+<p>The precedence of these castes is in the</p>
+<p>All other castes are produced by order of enumeration. intermarriage either with pure or the mixed. These dif­ ferences in the castes are innate and can not be obliter­ ated or concealed. If there are any tribes or communities or nations like the old Greeks and English people where caste is not found, it is because those people neglected the rules of</p>
+<p>HISTORY OF CASTE. marriage and conduct, and have consequently merged into barbarism, and caste among them is destroyed by indiscreet intermixture (fusion of varwas). The caste system does not decide the position o f the Hindus only; it decides the position o f non-Hindus in society, e. g., the Mohammedans and Christians have a certain definite status according to Hindu social theory. Caste is due to the occupation which a man’s fore­ fathers were in.</p>
+<p>Nobody can raise his caste in the Kali age, the age of discord, while it was possible to do this in the good old Krita age, the age of virtue. The precedence given to a caste is not given by m an; ii is absolute, and the order is supposed to be known and fixed, and it ought not to be otherwise.</p>
+<p>Though no man can raise his caste, he can degrade it by neglect of the ceremonials or by connection with the “ low and barbarous.”</p>
+<p>In such case he may either degrade himself completely or hold an intermediate position.</p>
+<p>As a man may lose his position in the caste, so a caste may lose its position in the society.</p>
+<p>Taking to low trades is one of the things which may cause such a degradation.</p>
+<p>There are certain occupations considered higher than others.</p>
+<p>Among the occupations assigned to the people, the occupation of a writer is superior to that of a mer­ chant; that o f a goldsmith superior to that of a coppermith, and so on.</p>
+<p>Certain animals also have several degrees of status, varying from sacred and clean to unclean and foul. Anoi trie castes which serve these animals are graded ac­ cordingly. A caste is again degraded by giving up or not having the traditional rules of purity of the surrounding dom­ inant castes and by irregular conduct from their stand­ ard.</p>
+<p>In Western India, some castes are degraded by the use of wine and meat and even b&gt; that of tobacco.</p>
+<p>Many Brahmin castes in certain localities have lost in status by using meat, which is used in those localities only by non-Brahmins.</p>
+<p>Though the use of meat is generally not approved, yet the eating of beef and of pork and of vermin is considered most degrading. Many castes have been lowered in the social scale by the custom of polyg­ amy, and by the custom prevailing among them o f the purchasing the bride.</p>
+<p>They also gain or lose status according to the higher or lower form7 of marriage which they use.</p>
+<p>Moreover, if at the time of the marriage the bride is already of age, that fact is considered as degrad­ ing to the caste.</p>
+<p>It is preferred that a girl should marry before she comes of age.</p>
+<p>The reasons for such a belief will be given later on. These examples of the ceremonial law of purity, which tend to raise or lower the caste, are neither complete nor universal.</p>
+<p>The law differs according to the locality. The principles of ceremonial purity which in some parts form a hard and fast rule may be simply a sentiment elsewhere.</p>
+<p>When a question of precedence between two castes came before the colleges of Pundits in Benares, or Poona, it was decided, not by the observation of actual social conditions, but by the authority of old books.<sup id="fnref:p37-1"><a class="footnote-ref" href="#fn:p37-1">1</a></sup></p>
+<p>HISTORY OF CASTE.</p>
+<p>k J A. J When they did not find any reference to the caste in the old book, they would either identify it with some old caste, or might invent some explanation regarding its origin.</p>
+<p>When they admitted the pretensions to a higher status of a few castes, they depended not on the actual conditions, but on some fiction which was supposed to be misunderstood till then. The underlying theory was that the laws which define caste status are fixed and known.</p>
+<p>They are given by the gods.</p>
+<p>It is the duty of the Pundits to explain the laws. The question referred to the colleges of Pundits was usually this: Is the claim of a certain caste to being Brahmawa or Kshatriya a true claim or a false one? But every caste decides for itself whether certain members who have been guilty of irregular conduct should be allowed to remain in the caste, and also whether another caste is fit for intercourse with them and to what extent it is.</p>
+<p>Consequently, whatever opin­ ion the colleges of the Pundits may give, the actual precedence depends on what a caste can exact.</p>
+<p>The Sarasvat Brahmins in Maharashtra, however, succeeded in proving their claims to Brahminship in the Peshwa’s court; but since public opinion was against them, they did not get the status equal to that of other Brahmin castes. But what does the precedence amount to? This pre­ cedence means simply a public opinion that one caste is better than another.</p>
+<p>It is this public opinion which is fought for even to-day. At present this caste precedence means very little tangible good. But under native rulers it may have been a tangible good.</p>
+<p>The country is now A S S l^ fallen into the hands of “ casteless barbarians,” and only formal precedence has remained. The ways in which this precedence is manifested arc worthy of notice, especially because, if we want to un­ derstand de facto and not de jure precedence, these ways are the only means to understand it. ^ How is the precedence manifested?</p>
+<p>As Brahmin is at the head of society holiness is the standard. A caste is pure or impure as much as it is high or low.</p>
+<p>This purity is. not the outside purity, which is apparent to the “ bodily eye,” but it is some mystic, innate purity. the pure and impure are brought together, the pure be­ come impure.</p>
+<p>For this reason the holy and pure castes should keep as little connection with impure castes as possible.</p>
+<p>The purer the substance, the more easily it is soiled. So a caste should define its relation with another caste, in so far as the latter is pure or impure. It should be remembered that there is a wide range of substances which are polluted by the touch of low castes.</p>
+<p>The higher caste may not take them when pol­ luted.</p>
+<p>What substances are pure and what are impure, what substances are easily polluted and what are not, depends on the local customs.</p>
+<p>In the Maratha country, a Brahmin will regard water touched by any other caste but his own as polluted.</p>
+<p>In Gujarath and Bengal, a Brahmin may take water touched by a Shudra.</p>
+<p>In the Maratha country, it is only the touch of the lower1 castes which pollutes food.</p>
+<p>But soldiers from many northern castes are known to throw away their food simply be­ cause the shadow of an English officer falls on it.</p>
+<p>I he pretensions of Madras Brahmins go farther than that: their food is polluted if a man of low caste looks at it,</p>
+<p>HISTORY OF CASTE.</p>
+<p>I ae theory of purity and oollution would require a whole volume to treat at length; but what I have already said will enable the reader to understand the justice of some of the rules which can be inferred, in order to understand the status of the caste.</p>
+<p>The rules are as follows:</p>
+<p>(a) Where a certain caste cannot eat food cooked by another caste, while the latter permits food to be eaten w hich was cooked by the first caste, then the first caste is superior to the second.</p>
+<p>(b) If a Brahmin or other high-caste Hindu keeps more connection with one caste than another, then the former is superior to the latter.</p>
+<p>For example:</p>
+<p>i. If a Brahmin accepts water from another caste, that caste is considered as clean in Bengal.</p>
+<p>ii. If lie accepts food cooked in oil, then the caste is better.</p>
+<p>iii. If he accepts food cooked in water, then the caste is still better. fc) The amount of pollution that a caste carries with it makes the caste low or high.</p>
+<p>If a caste pollutes some substances, but not the rest., that caste is better than one which pollutes all substances. All three classes of castes stated under (b) are clean castes, which do not pollute water; but below them are castes who pollute water, and below them there ace the following castes in the descend­ ing order of status:</p>
+<p>i. Castes which pollute an earthen vessel.</p>
+<p>ii. Castes which pollute a brass vessel.</p>
+<p>iii- Castes which pollute the courtyard of the temple if they enter.</p>
+<p>The castes which pollute the town if they live in it, and are consequently required to live outside. it i t 1 '</p>
+<p>THE CASTE SYSTEM. There is another shade of distinction regarding the grades of castes whom a Brahmin can touch or from whom he may, as in some parts, accept water without pollution.</p>
+<p>(1 ) If a caste can give water to a Brahmin or touch him, that caste is pretty good.</p>
+<p>(2) If a caste can give water to a Brahmin lady or touch without polluting her, that caste is better still.</p>
+<p>(3) A caste from whom a Brahmin widow may ac­ cept water, or one whose members she can touch without being polluted, is the -best of all.</p>
+<p>know that what I say looks very ridiculous; but if 1 explain the reason for these shades o f distinction, then I. think it will not look so ridiculous. The harder the rules of ceremonial purity, the more easily they are broken.</p>
+<p>The more extravagant the no­ tions of purity are, the more easily is the purity defiled. The castes are good in proportion to the hardness of the ceremonial rules of purity of the people they can touch without polluting them.</p>
+<p>The ceremonial rules of purity of a Brahmin lady are harder than those of men. and of widows harder than the ordinary wom en; and castes could be graded accordingly. The Indian method of excommunicating a man also must be understood in order to understand the propriety of soriie rules regarding the treatment o f the low classes. If a man is excommunicated by his caste-fellows, no­ body in the caste will marry with him or wall accept water from his hands, or will invite him to dinner. Sometimes, if the offense is very bad, as the killing o f a cow, the whole village will outcaste him.</p>
+<p>The priests will not attend any ceremonial in his house.</p>
+<p>The bar­ bers will not shave him, and the washerman will not</p>
+<p>. l i 9 s</p>
+<p>HISTORY OF CASTi:.. wash his clothes.</p>
+<p>These are the methods of bringing pressure on the man.</p>
+<p>These ideas have their influence in manifesting the status of a caste.</p>
+<p>W ith these principles in view, the castes in some parts may be graded as follows:</p>
+<p>The castes served by good priests are superior to the casfflfe served by degraded priests.</p>
+<p>Again, the castes served by a barber and a washerman are superior to those who are not.</p>
+<p>Even among the castes served by a barber, a distinction may be drawn based on the question whether the barber pares the nails or not; among the latter, whether he pares the toe nails or not.</p>
+<p>Nonperformance ° f service on the part of this powerful class implies inferiority in every case.</p>
+<p>3. Psychology of Caste. W hat human feelings lie at the basis o f the mystery oeserve to be considered.</p>
+<p>These social differences of caste have become so firm in the mind of the Hindu that he regards it as a very natural institution.</p>
+<p>An outsider regards it as foolish, harmful, unjust, and artificial. thinks that the constitution of the Hindu’s mind is differ­ ent from that of all other people in the world. How this caste distinction came into existence will be dealt with in the History of Caste.</p>
+<p>A t present confine myself to making a few remarks on whether there are any passions common to all human beings at the root o f the caste system, or whether it is due to cer­ tain abnormal traits of character peculiar to a strange and unspeakable people, the Hindus. 1 do not care to inquire into the reason of all the phenomena that are supposed to be a part or result of the Indian caste system.</p>
+<p>I make a few remarks regard­ ing.those that I consider most important. There are two important elements in the Hindu caste system; for ex­ ample, endogamy and hierarchy.</p>
+<p>The classes, races, and occupations exclude themselves from other groups while there is an understanding that one group is superior to the other.</p>
+<p>O f these two let endogamy be singled for consideration. I think that I should begin the discussion regarding the psychology of endogamy by quoting Westermark. says: "Affection depends in a very high degree upon sympathy.</p>
+<p>Though distinct aptitudes, these two classes of emotions are most intimately connected: Affection is strengthened by sympathy, and sympathy is strengthened by affection.</p>
+<p>Community of interest, opinions, senti­ ment, culture, mode of life, as being essential to dose sympathy, is therefore favorable to warm affection. love is excited by contrasts it is so only within certain limits.</p>
+<p>The contrast cannot be so great as to exclude sympathy.” 8 Human affection is generally restricted to those who are similar to them in these respects.</p>
+<p>People differing in race, religion, civilization and customs are also differ­ ent in those essentials of close sympathy, and human affection is always guided by race and religion, customs or social position. It is not true that these factors always restrict man’s choice.</p>
+<p>Marriages do take place where these factors arc r.ot considered.</p>
+<p>But they are so rare as to be regarded s Westermark's History of Human Marriage (1801), chap, xvi, 362.</p>
+<p>HISTORY OF CASTE. as a romance, and people feel like writing a novel or an invective when such a case may occur.</p>
+<p>The greatest number of castes which do not marry with each other are simply tribes converted into castes. The tribes when they were converted into castes were often fighting with each other in the early days, when the seed of caste distinction was sown.</p>
+<p>A t present the various tribes and castes feel strong repulsion against one another, and this fact is a clear manifestation of our present savagery.</p>
+<p>What I say is very humiliating but it is nevertheless true.</p>
+<p>One subdivision of a caste feels strong repulsion to another subdivision, because among the latter the use of tobacco is customary; two sections o f one caste do not intermarry and feel strong repulsion fpr each other because they use different kinds of shoes; two castes refuse to marry with each other to-day because their forefathers at one time quarreled over the boundaries of the ;village or over certain other ques­ tions, important or foolish. The primitive nations always have a very strong dislike for one another.</p>
+<p>“ Savage nations are subdivided into an infinity of tribes which, bearing a cruel hatred toward each other, form no inter­ marriages, even when their language springs from the same root and only a small arm o f a river, or a group o f hills, separates their habitations.” 9 The castes arc not simply developed tribes.</p>
+<p>Classes are converted into castes by becoming endogamous. Sometimes a section of the society becoming a hereditary class like the Brahmins and desiring to become ex­ clusive does not deign to marry outside the class. 9 Humboldt Personal Narrative, vol. iii, 26, as quoted by Westermark, chap, xvi, 365.</p>
+<p>THE CASTE SYSTEM. Endogamy in this case is due to vanity and want of affection between the different layers of the society. This feeling is coupled with the desire for keeping the blood pure when the pretensions of the upper layer sufficiently increase. Nowhere are the different orders o f society more distinctly separated from each other than in the South Sea Islands.</p>
+<p>In the Mariami group it was the common belief that only the nobles were endowed with an im­ mortal soul and a nobleman who married a girl of the people was punished with death.</p>
+<p>In Polynesia the com­ moners were looked upon by the nobility as a different species of being.</p>
+<p>Hence in the higher ranks the mar­ riage was concluded only with persons of correspond­ ing positions; and if in Tahiti, a woman of condition chose an inferior person as a husband the children he had by her were killed. But let us not take all the instances from barbarous times and barbarous peoples.</p>
+<p>Let us take the case of civilized nations in Europe.</p>
+<p>In Sweden in the seven­ teenth century marriages outside the class were pun­ ished.</p>
+<p>According to the German civil law the marriage of a man belonging to the high nobility with a woman of inferior birth is still regarded as disparaging and the woman is not entitled to the rank of her husband nor is the full right of inheritance possessed by her or Iter children. Another characteristic of the caste system is hierarchy. The feeling of superiority and inferiority either is a cause o f endogamy or even a result thereof.</p>
+<p>A race of people which regards itself as superior to another will not intermarry with one that is thought inferior.</p>
+<p>Con-</p>
+<p>HISTORY OF CASTE. vcrsely it two races of people come together and do not intermarry, one would, have to assume inferiority to the other. When the Chinese first came to the United States they were filled with prejudice against the white people and therefore did not intermarry; the whites and the yellows are two mutually exclusive communities, and. the yellows are compelled to assume an inferior position. In South Africa, when the Hindus migrated there, and on account of their caste notions did not intermarry with the English settlers, a feeling of superiority and in­ feriority of race which did not exist before that time came into existence.</p>
+<p>When two people come together and do not intermarry freely, a feeling of superiority and inferiority is sure to come into existence.</p>
+<p>One interesting feature in the hierarchy of caste is the preeminent position which the priests hold. I intend to write a special treatise on the question as to how the Brahmins attained such a high position in Hindu society and managed to maintain it for so long a time. present I only remind the readers that this supremacy of the priest is not Confined to India.</p>
+<p>The extravagant claims which the priest makes are always coexistent with the primitive character of the people.</p>
+<p>In ancient Persia, as well as ancient Egypt, the priest was always at the top. In Europe, till the nations were emancipated from the temporal control of the Pope the clergy was always superior to temporal authority.</p>
+<p>Even to-day I have known of Christian missionaries in India who are not much behind the Brahmins of olden times in making pretenses to occult superiority and omniscience and ex­ alted position over the ignorant masses that came in contact with them.</p>
+<p>The scholar holds the highest post in the society of China, and this is probably due to the same feeling of respect for learning. The sectarian castes in India owe their existence to the same mental attitude which people of different re­ ligions have regarding intermarriage.</p>
+<p>Mohammedans and Christians do not intermarry.</p>
+<p>Even the adherents of different churches have been prohibited from inter­ marrying.</p>
+<p>In the Roman Catholic Church the prohibi­ tion of marriage with heathens and Jews was soon fol­ lowed by the prohibition of marriage, with Protestants. Protestants also originally forbade such unions. If the psychological reasons for caste are the same for the Hindus as for other peoples, why is it, we may ask, that the people of India have so tenaciously held to those customs and other people have dropped them? We must remember that India, unlike other countries, lias kept the custom of early marriage still in vogue. There is no choice in the marriage arrangements. young men and young women were to marry for them­ selves, the caste restrictions would become much shaken. The feeling of love would have become an incentive to break the rules.</p>
+<p>But as the marriages are arranged by the parents, the force of this feeling is not available. ' The feelings, notions, and calculations of She parents being the controlling factors in the Indiau marriages, the custom of marrying within the caste is retained. Something must be due to the nature of the people themselves.</p>
+<p>The people of India were for many cen­ turies unprogressive and trying to live up to the ideal past.</p>
+<p>For their guidance they do not depend on their own intelligence but on the intelligence of the people</p>
+<p>HISTORY OF CASTE. who are dead and gone.</p>
+<p>They will not break a custom because they see no sense in it as an Englishman 01 an American of strong individuality will do, but will blame their own frail intelligence, that they do not see the sense in it.</p>
+<p>They have almost the same respect for what is old as Christians might have for the words of Jesus. In the theory of caste the reason why certain occupa­ tions should be considered as pure and certain others as impure is very easy to understand; but why certain castes which have early marriage should be preferred to the castes with late marriages is a matter not so very easy. The question of the causes of early marriages is quite different from the question why is the custom of early marriage so much honored.</p>
+<p>Early marriage itself depends on several factors.</p>
+<p>The fact that early mar­ riage is considered sacred is simply one of the factors. That the earlier marriage should be considered holier than the late marriage is due to the hyperbolic notion* of the Brahmins regarding purity.</p>
+<p>Their theory regard­ ing early marriage may be stated as follows:</p>
+<p>A really faithful man or woman ought not to feel affection for a woman or a man other than the one with whom he or she is united.</p>
+<p>Such purity is compulsory not only after marriage, but even before marriage, for that is the only correct ideal of chastity.</p>
+<p>No maiden could be considered pure if she feels love for a man other than the one to whom she might get married. As she does not know whom she is going to get married to, she must not feel affection for any man at all, before marriage. If she does so, it is a sin.</p>
+<p>So it is better for</p>
+<p>T E E CASTE Sy s t e m. \~~ a girl to know whom she lias to love, before any sexual consciousness has been awakened in her.10 10 H istory of the word “ caste” is well treated in the M ur­ ray’s Dictionary on Historical Principles.</p>
+<p>The information on various castes can be found in the different provincial gazetteers and census reports. There are also various private publica­ tions which give important information on various subjects. Discussion regarding theory of caste is made by different offi­ cers ip India in the census volumes, and the method to grade caste by the manifestations of theory of purity and pollution is discussed by Gait in his report on Bengal castes The ques­ tion of endogamy has been well discussed by Westermark in his standard work on the History of Human Marriage.</p>
+<p>U L j</p>
+<p>C H A P T E R III</p>
+<p>HISTORY OF INDIA.</p>
+<p>(250 B. C.-250 A. D.) In order to understand the text before us, it is ad­ visable to review the course of events for the five cen­ turies within which the work must have been written. The political events and other great changes in India which were taking place two hundred and fifty years before and after the beginning of the Christian era deserve our attention. The great emperor Ashoka was dead by 230 B. C. Within fifty years of his death the Maurya dynasty was overthrown.</p>
+<p>The dynasties of Shungas and Kanvas, of whom very little more than a list of kings is known, appeared and disappeared within the next hundred and fi fty years.</p>
+<p>During the rule of these two dynasties, the kingdom or the empire of which Pafaliputra was the capital dwindled into insignificance.</p>
+<p>The empire had lost its hold in the P u n ja b , and the mastery of the prov­ ince was left to be contested for by rival Greek poten­ tates.</p>
+<p>The Andhras of the south, who had once paid tribute to the Mauryas of Pa/aiiputra now raised their heads.</p>
+<p>They followed a career of conquest, pushing themselves farther and farther to the north, overthrew the Kawvas and annexed their territory.</p>
+<p>I he exact du ration of the Andhra’s authority in the north is a matter very uncertain.</p>
+<p>This dynasty terminated its existence about 236 A. D. according to the statements of the Matsya and Vayu Purauas, as interpreted by Vincent S-rxiith.</p>
+<p>The history of the northern as well as the south­ ern divisions of India for one century is almost unknown. The country appears to have been given to anarchy in the third century.1</p>
+<p>More information than this can hardly be given about the Magadha empire, and it is to be greatly regretted, because this empire was the most important part of India from the standpoint o f the growth of -dharma, in which we are specially interested.</p>
+<p>“ For while in the western part of India, the coins have preserved the names of the kings, in Magadha the people continued to use the coinage bearing only private mark or marks of the individual or the guild that issued them.</p>
+<p>None of the ancient sites there, Savatthi or Vesali or Mithila, P&amp;faliputra or Rajagaha, have been excavated, and thirdly the literature of Magadha mostly Jain or later Buddhist lies also still buried in the M SS.” * During the same period the province o f Punjab by no means enjoyed any peace.</p>
+<p>Magadha was under­ going a change of dynasties and was suffering from the attack and rule of another power at home, but the Punjab was suffering from foreign invasion. Seieukos Nikator, the great general o f Alexander, who had become the emperor o f a large part o f Western Asia after the conqueror’s death, was also dead.</p>
+<p>While Antiochus his grandson, a worthless man, was occupy- 1 To this anarchy during the third and fourth centuries in the corruption of the southern</p>
+<p>India,</p>
+<p>Rajavade attributes Maharashfri language, which led to the disappearance thereof, and to the rise of the present</p>
+<p>Marathi.</p>
+<p>(Vishva Vn'tta</p>
+<p>It is not improbable that Magazine, Kolhapur, India, No 3.) a similar proce s was going on all over India and here may be found the origin of the present vernaculars. s Rhys Davids, " Buddhist India" xvi/ '"C-^ing the throne, the empire was split into pieces., by the revolt of the Bactrians and the Parthians, both of which peoples had virtually become independent by 250 B, C.</p>
+<p>The Bactrians had adopted Greek civilization, and were probably fused with the Greeks. They were conse­ quently called Greeks (Yavana.s).</p>
+<p>The hero of the .Bactrian revolution, Diodatus, conquered some parts of India, namely, Kabul,</p>
+<p>Punjab, and Sindh.</p>
+<p>Though victorious in India, he lost his control over Bactria, which was wrested from him by his general Eukratides. Soon after this event, Eukratides was murdered and Bactria fell to pieces and into a number of small prin­ cipalities.</p>
+<p>Menander was the chief of one of them and his invasion is probably referred to by Patanjaii.</p>
+<p>This king was Buddhist and he is identified with King Milinda, so well known in Buddhistic literature. These Greek princes were fighting amongst themselves in Bactria as well as in the northwestern part of India for the mastery of the soil. “ While the Greek princes and princelings were strug­ gling in obscitre wars which history has not condescended to record, a great deluge was preparing in the steppes of Mongolia which was destined to sweep them all into nothingness.” 3</p>
+<p>The Shakas or the Scythians, who were a horde of nomads, broke loose on Bactria in the period between 140 and 130 B. C., and extinguished the Greek monarchies north of Hindu Kush.</p>
+<p>Some o f these tribes entered India and made settlements at Taxila and 3 This quotation from Vincent Smith’s should not be con­ strued as a commitment, at least on my part, that I believe the Shakas or the Scythians to be of Mongolian race.</p>
+<p>See Pro­ ceedings of the Berlin Academy for 1908. —Mathura, and ruled there for more than a century seeming-ly in subordination to the Parthian power.</p>
+<p>Another section of the Shaka horde or the Parthians themselves occupied the peninsula of Surashfra or Kathiawar, and established a dynasty of satraps there, which lasted for centuries.</p>
+<p>Another tribe o f Scythians, cognate with Shakas and called Kushans, entered India by the begin­ ning o f the Christian era, and conquered Punjab and Kabul.</p>
+<p>King Kanishka of this tribe is well known. appears that the Kushan dynasty held its own for a long time, as we hear o f them as late as 360 A. D.</p>
+<p>The Bactriati Greeks were not gone.</p>
+<p>Some o f their tribes remained in India as a fighting element till very late.</p>
+<p>If they did not remain there, some other warlike foreign tribe which passed by their name “ Yavanas " did remain.</p>
+<p>W e find references to them along with Shakas and Pahlavas, in the Andhra inscription of 126 A . D. of the Chaitya cave at Nasik.</p>
+<p>The narration o f these few facts will make it suffi­ ciently clear that during these five centuries the country was infested by foreigners.</p>
+<p>It should also be noted that some of these foreigners were Buddhists, some Rrabminists, while some were observing outlandish beliefs and practices.</p>
+<p>Again for a considerable period the foreigners were dominant, and probably stayed in India permanently.</p>
+<p>Their relation with the Hindu society, or their position in the Hindu social system, must have been in the process o f adjustment: during this period.</p>
+<p>Hindu society, as it appears ultimately, had to assimilate this element. Another peculiarity of this period was closer relations between the North and the. South.</p>
+<p>It is true that some</p>
+<p>HISTORY OF CASTE.</p>
+<p>k y A ^ intercourse did exist between the two parts of the coun­ try before this period.</p>
+<p>Some adventurous princes like Rama of Kosala, and those of the Maurya dynasty, had ventured to the south to Vindhya.</p>
+<p>Brahmanas had already migrated and carried their civilization and influence along with them, but the intercourse was not great enough to make the Northerners adopt a definite sentiment toward people and customs of the South. During the period under consideration, Andhras invaded and conquered a part of the North.</p>
+<p>This probably was the first attempt of the Southerners to rule the North, since the Rig Vedic immigration</p>
+<p>Andhras were waging wars with Kathiawar, and thus exerted a considerable influence in India.</p>
+<p>They made their language Maharashtri a literary tongue and brought it among literary circles, to an importance second to Sanskrit alone. sentiment in the North regarding the South was in the state of formation, and was to find its expression in their code of dharma doctrines.</p>
+<p>Before the beginning of this period Buddhism had already passed the stage o f mere theological doctrine and had grown up to a stage of heresy.</p>
+<p>During the period under consideration it probably was in the way o f becoming an independent religion.</p>
+<p>The inherent weaknesses of the system, which was fated to disappear and deserved to disappear* from the land, were becom­ ing apparent during this period.</p>
+<p>Still it was a factor 4</p>
+<p>I am stating here rather frankly the position I hold, I have in many places noticed some sentiments and opinions, rather timidlv expressed, but which amount to something like this: “ Buddhism was a very noble religion, which the Brahmawa scoundrels selfishly drove out from their land, and the people were big fools to let. this good, noble religion disappear be considered, and the relation of the heresy to the social changes was being made known, and principles were being laid down to deal with this creed</p>
+<p>If the political nistory of the live centuries under con­ sideration is defective, the economic history of the period is still more so.</p>
+<p>In order to throw some light on this period, we should pay some attention to the economic achievements of India in the period that pre­ ceded.</p>
+<p>Apart from agriculture, the people were following various other occupations.</p>
+<p>W e hear of about eighteen guilds of different trades.</p>
+<p>Each guild (puga or seniya) was presided over by an alderman or a president (a je/Miaka or a pamukha). These guilds not only attended to business disputes but also attended to disputes be­ tween members of the guild and their wives.</p>
+<p>There was a president-general (Mahasefthi) who decided dis­ putes between guilds.</p>
+<p>The guilds or private individuals issued coinage, as well as credit instruments.</p>
+<p>There we e no banking facilities and the custom of hoarding was common.</p>
+<p>The trade was done by caravans.</p>
+<p>There Timid scholarship is not so frank in its statements, but the so“ al reformers in India, which does not hold it to be its duty to be critical, has expressed such opinions more can-<sup id="fnref:p55-1"><a class="footnote-ref" href="#fn:p55-1">2</a></sup></p>
+<p>history OF CASTEwere no bridges; the roads were unsafe; and the cara­ vans were protected by companies of volunteers, who i ired themselves out.</p>
+<p>The king levied taxes as well as octroi duties.</p>
+<p>The custom of haggling for the price prevailed.</p>
+<p>In the case of goods ordered for the palace, there was an officer called valuer of goods, who attended to it.</p>
+<p>There were some important roads, for example from Savatthi to Rajagaha. from Videba to Gandhara, from Magadha to Sauvira, we also hear of sea-voyages from Bharukachcha or Broach to Burma and to Baby­ lon (Baveru)5</p>
+<p>The philosophy of the period.— Something is necessan in the way of reviewing the philosophical thought o f this period.</p>
+<p>The history of philosophical literature by dates is in a very rudimentary condition and conseqnrntly a sharp demarcation of the philosophical thought of this period from the thought of the period that pre­ ceded cannot be attempted. But inasmuch as the thought that preceded was in a large measure incorporated into the philosophy of these five centuries, such an attempt is needless.</p>
+<p>To introduce the different mazes of philosophical systems would hardly .be possible or wise even in the case o f those which are most important.</p>
+<p>There are about</p>
+<p>'t hese statements are taken from the article of Mrs. Rhys Davids.</p>
+<p>The learned lady has constructed this article with the taK s as ‘hc X X ' -</p>
+<p>‘X w [t wil1 b&lt;&gt; readily admitted that the tales which Buddha told were very old tales even in fr°m this it may be argued that the civilization which Mrs. Davids describes, belonged to a period much earlier this objection may be partially true; still, one would find that Gautama, while narrating the tales which he told, modified them thus*111 t" e au&lt;llence by intr°d«cing familiar spots and condi-</p>
+<p>HISTORY OF INDIA, sixty-two &lt;iifferent doctrines mentioned in Brahniinical and Buddhistic literature.</p>
+<p>O f these about eight systems are well known.</p>
+<p>O f these eight system • six are called orthodox systems as they all recognized the Vedas as infallible.</p>
+<p>The two remaining systems were those of Charvakas and Buddha.</p>
+<p>The system o f Charvaka« held that there is no god, no soul, and the writers of Vedas are liars, and sacrifice is a big folly, man should avoid pain, try to enjoy the world’s pleasures and should not bother about future life.</p>
+<p>The Buddhists denied the infallibility of Veda, though their denial was not quite as honest as that o f Charvakas.</p>
+<p>They developed an independent line of thought which is well known.</p>
+<p>The six other philosophical systems better known as the six schools of philosophy were; i, Ptirva tnimansa; ii, Uttra mlmansa;</p>
+<p>iii,</p>
+<p>Sankhya;</p>
+<p>iv, .‘Yoga;</p>
+<p>Nyaya, and vi, Vaisheshika.</p>
+<p>A ll these systems believed in the infallibility of the Vedas.</p>
+<p>They differed from each other on the view o f origin of the world.</p>
+<p>Some re­ garded that the world is a product of atomic agglom­ eration through activity.</p>
+<p>Some held that all the world is nothing else but Brahma.</p>
+<p>The fact it looks different to us is an illusion, yet illusion itself is a product of Brahma.</p>
+<p>I he rest of them believed that matter, con­ sisting of threefold essences (Gunas), good, moderate, and bad, was converted into this subjective and ob- v jective world through the stages o f perceiving and self-consciousness.</p>
+<p>These systems again differed from each other on the sources o f true knowledge, like perception, inference, authority, etc.</p>
+<p>They had worked on dif­ ferent lines of though'*; for example Nyaya philosophy was mainly logic, Vaisheshika was metaphysics, Purva rrnmansa was philosophy of the interpretation of dharma from the Vedas. Vedanta and Sankhya are more o f pure philosophy.</p>
+<p>All these schools accepted the work of other schools in so far as it agreed with their own concepts.</p>
+<p>All these different philosophies evolved greatly from the Vcdic literature and Upanishads.</p>
+<p>Their history by periods cannot be written, the dates o f three of the different promulgators are entirely unknown, and the original work o f these promulgators is not extant in all cases. Still it would not be a very bad presumption to say that these different systems were in the process of formation during these five hundred years under con­ sideration.</p>
+<p>The relation o f these systems to Manava dhartna-shastra will be dealt with at the proper occa­ sion. The intellectual activity o f the period was not confined tc- philosophical discussion.</p>
+<p>Pa tan jail's famous work on Grammar appeared during this period.</p>
+<p>Garga’s work on astronomy from which Varaha-mihira has so largely borrowed also appeared during this period. W e have reasons to conjecture that the epic o f Mahabharata was in the process of development during this period.</p>
+<p>Perhaps several of the Puranas also may have been compiled in some form or another.</p>
+<p>A con­ siderable Jain, and Buddhistic literature came into exist­ ence during this period.8 * Materials for the history of the period.</p>
+<p>The political his­ tory of the period has been well worked out by Vincent Smith in his "Early History of India, including Alexander's Cam­ paigns’’ Oxford, 1904. He has written a very good monograph oft the Andhras.</p>
+<p>Some different phases of the history have been touched by Rhys Davids in his "Buddliist India." G. P.</p>
+<p>HISTORY OF INDIA. Putnam's Sons, New York, 1903.</p>
+<p>Some attention to the eco­ nomic history of India has been paid by Zimmer, Kick, and Hop­ kins. I have borrowed my information mainly from the "Notes</p>
+<p>Early Economic Conditions in Northern India.’'</p>
+<p>Article xxxi. ). R. A. S., 1901.</p>
+<p>The most popular work of R. C. Dutt,<sup id="fnref:p59-1"><a class="footnote-ref" href="#fn:p59-1">3</a></sup></p>
+<p>HISTORY OF CASTE.</p>
+<p>O - l ^ J</p>
+<p>C H A P T E R IV. TH E B O O K</p>
+<p>M A N A V A -D H A R M A - SH A ST R A. Textual criticism.— Before turning to the contents of our document, it is but proper to make a few remarks on the texts of Manu on which the following' investiga­ tion is based.</p>
+<p>All European editions but one and all Indian editions1 adopted the text which was used by the commentator KuJluka. It has been found that Kulluka is a very late com­ mentator, and the text which he used is considerably dif­ ferent from those texts which were adopted by earlier commentators.</p>
+<p>O f the extant commentaries, the one by Medhatithi is the oldest.</p>
+<p>Still, the available manuscripts of his work, being defective, cannot be entirely depended</p>
+<p>The commentary o f Govindaraja is in a more satis­ factory condition.</p>
+<p>The latter, though not as ancient a person as Medhatithi, is nevertheless one of considerable antiquity.</p>
+<p>With the aid of Govindaraja and to a certain extent o f Medhatithi and some other commentators, Professor Jolly has attempted to restore the text and produce an edition independent o f Kulluka.</p>
+<p>The first attempt toward the critical study o f the text was made by August Loiseleur Deslongchamps</p>
+<p>(Paris, 1830). But it is safe to say that Jolly’s edition deprives all the preceding ones of their value, as it is the result o f far-reaching. critical studies.</p>
+<p>Both the versions are made use o f in the text.</p>
+<p>I f attention is paid to the various<sup id="fnref:p60-1"><a class="footnote-ref" href="#fn:p60-1">4</a></sup></p>
+<p>THE BOOK OF THE LAWS OF MANU. shades of meanings, the difference between the two edi­ tions is indeed considerable; but for the purposes of this history, as will be presently noticed, the differences are comparatively of small significance, excepting in a few cases where I have considered both the readings.2 Contents of the book.— If viewed rightly, this book presents a very logical arrangement. The law of proper conduct was, according to Sanskrit; writers, twofold. Proper conduct for every order (ashrama) and proper conduct (or every varwa, a word whose meaning we will discuss later.</p>
+<p>Propriety of conduct for a person was supposed to be determined by his origin.</p>
+<p>Every creature was supposed to be endowed with some peculiar nature at the time of creation, and consequently the writer first deals with the creation at the very beginning of the book. That in introducing the account of creation at the beginning the author was influenced by the Puranas, which were becoming popular at this time, is a fact too plain to need further comment.</p>
+<p>Then he turns to duties of the four orders (ashrama).</p>
+<p>The dharma for the four orders (ashramas)' is treated along with the duties for Brahraawas, as the former was likely<sup id="fnref:p61-1"><a class="footnote-ref" href="#fn:p61-1">5</a></sup></p>
+<p>HISTORY OK CASTE. to be followed by Brahmana r only, though it was desir­ able for ali other vamas to do the same.</p>
+<p>T)evot ng the next five chapters to this subject, the writer then turns to the dhartna for the king, wherein he includes all the civil and criminal law.</p>
+<p>This treatment takes up chap­ ters vii and vtii and most of chapter ix.</p>
+<p>H e explains the dharma for Vaishya and Shudra in the few conclud­ ing verses of chapter ix.</p>
+<p>It was a period when a dharma-writer could plainly see that it was not enough to explain dharma for four varnas.</p>
+<p>There were mixed castes to be guided.</p>
+<p>H e had also realized that none of the four varnas could observe their respective dharmas in the times of distress.</p>
+<p>He again knew that people may happen to break the injunctions of dharma, and this problem also demanded treatment.</p>
+<p>For this reason, the writer takes up these three questions; and in the treatment of the last question he includes the theory and practice o f penances, which brings us to the close of chapter xi.</p>
+<p>All this was to be done for the sake of supreme bliss. For the proper comprehension o f the rules governing the supreme bliss, he discusses the law of the transmi­ gration o f souls.</p>
+<p>A fter this is done, he treats doubtful points o f dharma and then concludes the twelfth or last chapter o f his work. The m ethod of presentation.— The examination of the contents o f the book would be inadequate if we did not pay attention to the method o f presentation.</p>
+<p>The method o f presentation has its bearing on interpretation of the meaning o f the author, and therefore the method deserves being known. This book is written in a heroic metre instead of being Written in prose of sutra style, as are the previous works of Baudhayana and others.</p>
+<p>The language also is well suited to an epic, and some verses in this ijook are actu­ ally found in the epics.</p>
+<p>In several places the writer indulges in a play of words.</p>
+<p>He often indulges in im­ moderate language and description, which is in general ill suited for dharma literature (for example, his eulogy of the majesty of the Brahmanas, strictures on women, and so forth). He often makes contradictory statements. When he is talking about the importance of a certain point, he is likely to depreciate other things which he might praise highly at other places.</p>
+<p>The older writers did not try to justify the precepts which they lay down, but our writer does so.</p>
+<p>In such cases he either gives Vedic authority or philosophic reasons.</p>
+<p>Our author endeavors to pass his work off as that of somebody else, namely, Manu, and this motive has had a great deal of influence on the treatment.</p>
+<p>He nearly succeeded in deceiving the readers till the merciless his­ torical criticism of modern times stepped in.</p>
+<p>The method of interpreting the book,— After the textual criticism and general survey of the contents of the book, our next task is to understand the meaning of the author.</p>
+<p>To understand and interpret our author correctly is by no means an easy matter, as one may suppose.</p>
+<p>The book was written in Sanskrit, and con­ tains many words for which there are no proper equiva­ lents in English.</p>
+<p>Again, the meaning of words in the Sanskrit language was by no means stationary and con­ sequently the exact meaning of words must be deter­ mined by careful inspection of the entire work. again have to determine the oblique meaning of the ^ ^ S u th o r , taking fully into account his method o f stating facts or giving precepts.</p>
+<p>Again, as this work shares the nature of a poem with that of a legal treatise, the meaning becomes more difficult to understand, and the facts become more obscure. But before entering into such a criticism ourselves we should first see how the Sanskrit commentaries, of which there are about seven available, interpret the text. The commentators are always people who have great respect for their author, and wish to interpret him in the best light.</p>
+<p>The various commentaries on Manava uharma-shastra generally try to paraphrase the text in easier language, and often give examples to make clear what they say.</p>
+<p>They are constructive.</p>
+<p>If there be any two verses which contradict each other, the commenta­ tors would make one of them applicable in a restricted sense® or they may say that both are valid and any course of conduct may be followed.</p>
+<p>Sometimes they notice the contradiction, point it out and then give it as a reason why the words must be interpreted more lib­ erally.4</p>
+<p>They often warn us not to take the verses too 3 Regarding the efficacy of muttering prayers the text says’ "H e who stands during the morning twilight muttering Savitri, removes the guilt contracted during the previous night.</p>
+<p>But he who recites it seated in the evening destroys the sin com­ mitted during the day.”</p>
+<p>(ii. 102.)</p>
+<p>Here the commentators Medhatithi and Govindaraja point out that only trifling faults can be eplated in this manner, otherwise the chapter on pen­ ances would be useless.<sup id="fnref:p64-1"><a class="footnote-ref" href="#fn:p64-1">6</a></sup> literally, and explain the implied meaning.5 They often compare a statement in the text' with some Vedic text, in order to test the validity of the Manava text.® In order to illustrate a verse, Medhatithi quite often takes instances from the customs around him as he saw them.7</p>
+<p>He again points out at times any redun­ dant words he may find.8 Nor does he shrink from de­ claring many verses as arthvadas, which means that<sup id="fnref:p65-1"><a class="footnote-ref" href="#fn:p65-1">7</a></sup><sup id="fnref:p65-2"><a class="footnote-ref" href="#fn:p65-2">8</a></sup><sup id="fnref:p65-3"><a class="footnote-ref" href="#fn:p65-3">9</a></sup><sup id="fnref:p65-4"><a class="footnote-ref" href="#fn:p65-4">10</a></sup><sup id="fnref:p65-5"><a class="footnote-ref" href="#fn:p65-5">11</a></sup></p>
+<p>What I have said regarding the attitude of the com­ mentators toward the text witl show that they were not, as is often urged, a class entirely wanting in critical spirit.</p>
+<p>Still, it. must be admitted that their method of criticism was considerably defective</p>
+<p>The main defect in their criticism is that it is not historical, nor did they aim to make it so.</p>
+<p>Their aim was not to produce a commentary for academic purposes, which would give the meaning of the text as it was understood by the author himself, but they wanted to explain the text in such a manner as would serve the needs o f the society of their own time and place.</p>
+<p>Their attitude toward the text was the same as that o f the judge toward the law, who really modifies it to suit new conditions under the 2'retense of interpreting it.</p>
+<p>If they want anything ap­ proved or condemned they approve or condemn it, pro­ vided they find any text which can be made to . imply the desired doctrine;10 and for this task they were very a student (celibate), in whatsoever order he may live (i. e., whether he be a householder or a hermit).</p>
+<p>Medhatithi remarks that this is merely an arthavada and refers to no other order but that of householders.</p>
+<p>Govindaraja has turned this verse to account, to justify the return of sannyasin to household duties. He says that this ver-e permits even an ascetic who has lost all his children to approach his wife during two nights in each month. Kulluka ridicules 1 his opinion, not being aware of the probable motives of Govindraja in this interpretation. 101 think this was the attitude of Govindraja (whom I think to be a Marathn Brahmana) when he interpreted i, 50, as a verse which permitted a sannyasin to return to household duty. The event which warranted such an interpretation was I think the return to household duty by ViffU/iala the father of Jhaneshvara at the order of his teacher Ramanuja who initiated Viththala to the order, without knowing exactly the situation under which the young wife of Viththala. gave her consent. When the young wife of Viththala paid her respects to Rama­ nuja, the latter gave her a blessing that she would have illus­ trious sons.</p>
+<p>When he came to know that young lady’s husband .fflrtg x</p>
+<p>THE BOOK OK THE LAWS OK MA MU. well equipped.</p>
+<p>They were learned in Vedas, Mimansa and other philosophies and legal literature.</p>
+<p>Thus it will be noticed that the commentators cannot always be relied upon for the accurate meaning of the text.</p>
+<p>Not only their motive was one different than that of an his­ torical critic, but so also was their method.</p>
+<p>First of all, the very respect which they may have for the author would lead them to give an interpretation much better than the author intended.</p>
+<p>They would try to reconcile contradictions which the author never noticed. While explaining the meaning of the word, the com­ mentators depended not so much upon the text itself, to find out how the author has used the word in Several other places, as on the dictionaries already in use, like Amarakosha. Consequently, the various shades of mean­ ings are not taken into account by the commentators. Evidently what the commentators may explain needs a check from critical scholarship.</p>
+<p>Again, their glosses are inadequate for us.</p>
+<p>Some ideas which are peculiar to the period of the text have disappeared to-day.</p>
+<p>Again, commentators often write in the same kind of language as the text and do not bring to light the oblique meaning.</p>
+<p>Their aim being to guide society, they would be unwilling to have their text<sup id="fnref:p67-1"><a class="footnote-ref" href="#fn:p67-1">12</a></sup> V &gt; S S W</p>
+<p>H ! STORY OF CASTE. lose all its force by explanation of the truth on their pari. They would keep a fiction as it is ; and for this reason, a thorough research should be made to get at the com­ mon stock of ideas.</p>
+<p>The motives which are ;ikely to affect a dharma-writer either of the text or of the com­ mentary, the philosophy by which they were influenced, the social background, ought to he studied; for without the aid of these, the expressions of the writers would be largely unintelligible.</p>
+<p>A t the period of our writer the Vedas had firmly es­ tablished their position, the dharma-writers had come to a definite opinion regarding the eternity and infallibil­ ity of the Vedas.</p>
+<p>The sages who established new sciences and philosophy but who did not join the heresy were received with very great veneration among the public. Sciences like mathematics, astronomy, and medi­ cine had assumed a semisacred character, as they were supposed to be based on the Vedas, and as such could not have been neglected by a dharma-writer.</p>
+<p>People followed not dharma alone, but all Shastras, of which dharma was one.</p>
+<p>A shrewd scholar must have easily noticed that the incorporation of principles of other sciences into dharma would lead naturally to dharma's supremacy.</p>
+<p>The science or philosophy of ritual and sacrifice also had come into existence.</p>
+<p>The different schools of dharma were at variance, Purawas with their characteristic doctrines were coming forth, the doctrine of Buddhism had gained hold on the minds of the peo­ ple.</p>
+<p>The authority of the Vedas and the habit of re­ ferring to the authority of books also was questioned, if not discredited, and consequently the application of the doctrines of philosophy or some kind of reasoning was becoming absolutely necessary.</p>
+<p>THE BOOK OF THE LAWS OF MANU. Not only the condition of literature and development of thought called forth a readjustment of dharma, but new social problems were coming forth which were making such a task peremptory.</p>
+<p>New races and tribes were coming into contact with the standard population of Madhyadesha; the proper relation to be maintained toward them was to be treated by a work on dharma. Customs like Niyoga, or the appointment of widows, which were once valid, were falling into disrepute; new institutions were rising; economic conditions were be* coming more complex; the ideas regarding purity and pollution were becoming more and more extravagant. All these facts were excuse and motive for a new work. The motives of the author.— The motives with which the writer of our text appears to have been affected are mainly ( :) a respect for tradition, which included Vedas, smrttis. and other sacred or semisacred literature; and (2) a sense of inadequacy of the injunctions of the past; and (3) a desire for a more systematic arrange­ ment, with some principles or philosophy in view. But these were not the only motives which influenced our writer.</p>
+<p>The book of this author, as well as those of all other writers of dharma, were influenced by the inherent weakness of the politics of the country.</p>
+<p>The country was divided into numerous tribes, nations, or states; it was only when a powerful monarch would rise that a large part of the country would come under one head.</p>
+<p>Under these conditions, a positive law which would be obeyed by all people could not have been thought of.</p>
+<p>The thankless task of guiding the people and of preventing them from doing wrong fell, to a large extent, on spiritual authority, as the political au­ thority was unfit for their share of the burden.</p>
+<p>More than tins, for the welfare of the people the princes also were to be advised with reference to their own conduct, since they, without proper guidance, would hare mis­ used their authority.</p>
+<p>But with such a huge task before the Brahma was. what power did they have?</p>
+<p>All that they had to rely on was their knowledge of the sacred literature, for which all people had high respect.</p>
+<p>Therefore, all that they could do to prevent improper conduct was to con­ demn it in strong language on the authority o f the Vedas.</p>
+<p>Again, the education o f the people was very poor. Although the sciences and philosophies could develop, and did develop, without the art of writing, or at least without any extensive use o f it, they could by no means be popular.</p>
+<p>Learning was confined to a small class of people who developed their mental powers very highly, while the masses were ignorant</p>
+<p>The masses could not have been guided either by utility or by abstract moral principles.</p>
+<p>They were to be compelled to follow right­ eous conduct, either through the terrors o f the regal sceptre or o f hell.11</p>
+<p>All these facts had a determinate relation with the motives of the writer. W hen a dharrrtawriler tells us that a certain action leads to hell or to</p>
+<p>On the one hand, thought, perfectly free, freer and more lib­ eral than in any other place in the world; and, on the other, gross superstition amounting to savagery, such is the contrast which the faith of the Hindu presents.</p>
+<p>This peculiarity is due to the extreme difference in learning which existed and exists in the various^ grades o f society.</p>
+<p>Even to-day the intellectual classes of India will not compare unfavorably with the intellectual classes of any country, while the masses are still laboring in utter ignorance, and are kept orderly and moral, dot by re­ gard to civil and social ideals, but by beliefs such as the dharma-writings have spread,</p>
+<p>Th e book of th e la w s of m '.vu.</p>
+<p>55 k y such and such torments for the wrongdoer_ or his fore­ fathers, it should by no means be considered that the writer was always a fool to think so, but only that he found it necessary to say so.12</p>
+<p>I have made the motives of the writer a subject of examination, not only to en­ able us to get at the facts more accurately, but also to better understand the personality of the writer.</p>
+<p>The author of a book which enjoyed such universal prestige in India should not suffer condemnation without reason. The facts regarding some of the statements he makes may be gathered from evidence independent of our text and without taking any care to determine the meaning and motive of its statements, but in such a case we are very likely to censure the author very unjustly as a producer of a work full of error, nonsense, contradic­ tion, or fraud. Place of the work in legal literature.— It has been well shown by Dr. Btihler, in his learned introduction to the translation of our text, that this text is a conversion of Manava-dharma-sutra, which itself belonged to the Maitrayamya school of Black Yajns.</p>
+<p>The text oi Manava-dharma-sutra is yet unavailable.</p>
+<p>The manu­ scripts of Grthya and Shrauta sutras of this school are extant.</p>
+<p>Dharma sutras date from 600 to 300 B. C-</p>
+<p>They were manuals of conduct belonging to different branches of Vedas.</p>
+<p>Manava-dharma-sutra must have been a similar book, compiled at some time when other sutras<sup id="fnref:p71-1"><a class="footnote-ref" href="#fn:p71-1">13</a></sup> •■:;X/ were compiled.</p>
+<p>All these sutras were of local validity, sectarian, unsystematic and incomplete.</p>
+<p>With the growth of society, a more comprehensive book, free from the defects mentioned, became necessary. The old and new parts of this work also have been ably deter­ mined by Dr, Biihler.</p>
+<p>He has very carefully gathered passages parallel to those of our text from ritualistic and dharma literature, two Upanishads, Nirukta, Mahabharata and Vishnu Pur ana, and has well discussed the source of additions which our writer must have made to the original Manava-dharma-siitra.</p>
+<p>Dr. Biihler has also discussed the question whether the recensions before us is an immediate offspring of Mattava dharma sfltra or was a gradual growth; and he concludes that it was done at once.</p>
+<p>He has placed the book somewhere between 200 B. C. and 200 A. D.</p>
+<p>Nature of dharma.— It has already been said that Manava-dharma-shastra is a work on dharma.</p>
+<p>In or­ der to interpret the book properly, we should first con­ sider the nature of dharma. The science of Dharma first evolved as a division of Kalpa sciences which dealt with sacrifices and ceremonial, and which were divided into</p>
+<p>Shrauta sutras (aphorisms which treat of the duties of a sacri­ fice!-), Gnhya sutras (sutras teaching the duty of a householder) and Dharma sfltra (which teach the duties o f a citizen).</p>
+<p>The field which should be occupied by Dharma in contrast with those of Shrauta and Grihya was not sharply defined.</p>
+<p>Subjects treated by Dharma sutra of a certain school are treated by GHhya sutras of another school and vice versa.</p>
+<p>Dharma had various shades of meanings. It meant law proper, rule of right, morality religion, innate quality, justice, and above</p>
+<p>TH E BOOK O.E THE LAWS OF MANIJ.</p>
+<p>5 7 O</p>
+<p>J L j \~~ all, duty.</p>
+<p>Later on, the meaning was restricted, and the ideas which were grouped under dharma became more and more definite.</p>
+<p>In Buddhistic literature the word dharma ” (dhamma), besides its common meaning was also used technically in a philosophical sense, the eluci­ dation of which is unnecessary for our present purposes. In Brahminical literature the word dharma prob­ ably kept its field, but the different ideas which were denoted by it came to be better distinguished from one another.</p>
+<p>So dharma was divided into three branches. i. Achara dharma ("usages,” rules of custom and cere­</p>
+<p>Vyavahara dharma, or (law proper), ant mony') • , Prayaschitta dharma (rules regarding atonement and penances).</p>
+<p>During the time of Manava-dharma-sha. tra the threefold division was in the state of incubation, while in Yajnavalkya’s times, these divisions appear to have been already made, as he has adopted this three­ fold division in his well-known smnti.</p>
+<p>The writers like N trada and Brfhaspati expound Vyavahara dharma only, and we have a number of writers treating one or other of the threefold divisions.</p>
+<p>These few facts will enable the reader to unde stand that the word "d h arm a” has a long history of own and one almost entirely different from that of the word “ law,” the use o f which in place of dharma would simply increase the confusion in the science.</p>
+<p>Though the word has undergone various changes meaning one original idea contained m it was nevH lost sight of.</p>
+<p>Dharma never implied an order or co S L d L a morat duty. The * * * * * «&lt; „„« the kins tail the priest</p>
+<p>The t a g or unmake dharma.</p>
+<p>It was absolute, eternal and un</p>
+<p>HISTORY OF CASTI'. changeable, while the priests were simply revealers or expounders.</p>
+<p>Sharing the nature of what we may call law, were the orders of the king of more or less per­ manency, but the king was supposed to issue them in accordance with dharma.</p>
+<p>As we know that the mean­ ing of the word changed quite often, it is necessary for us to understand how the word was used by the writer of this sacred smn'ti.</p>
+<p>Fortunately he has dis­ cussed this subject in his own work. The author has given his own ideas on dharma in the introductory verses of the second chapter. He says: “ Dharrna is something that is followed by learned men and assented to by the virtuous.</p>
+<p>It should be followed with the idea that the observance will bear fruit sometime, though it is preferable to follow it irrespective of reward.</p>
+<p>He who persists in discharg­ ing his duties in the right manner, reaches the deathless state.</p>
+<p>Vedas are the first source of dharma, next come smritis, and then the virtuous conduct of those who know the Veda and customs of the holy men, and finally "self-satisfaction.”</p>
+<p>(This word carries a mean­ ing similar to the word “ conscience.” )</p>
+<p>When two state­ ments of the Vedas contradict each other any course of action may be followed.” 13 This explanation was enough for those who lived in India at the time when our text came to be written, &gt; but modern readers, who have forgotten the ideas and feelings which once prevailed, need some more explanation.<sup id="fnref:p74-1"><a class="footnote-ref" href="#fn:p74-1">14</a></sup></p>
+<p>th e book of th e LAWS of m anu. I have already said that dharma was not what may be called positive law.</p>
+<p>Dharma was not a command of a political superior, but was in practice the advice of a spiritual superior. The expounder of dharma was not merely a jurisprudent but. was primarily a teacher. This notion appears to be quite marked in the book under discussion.</p>
+<p>There we find the writer advising Ins reader what things would bring happiness to the latter and what will not.</p>
+<p>In order to elucidate the rules he often enters into elaborate discussion of the reasons for the respective statements, and shows their rationality.</p>
+<p>Another peculiar feature of dharma is law of preference, c. g.: A dharma writer would first give advice to the effect that everybody should marry in his own varna; and again he would say that marrying a woman of lower varita is permissible, while marrying one of higher varna is never permissible.</p>
+<p>He would moreover urge that no Brahmana should marry a Shudra wo man.</p>
+<p>There is something in the language of the book which will show clearly the fact that the rules given are precepts more than anything else.</p>
+<p>In India it is quite customary for a Brahmin to tell his son that to drink wine or to speak a lie is a greater sin than a mur­ der and he would illustrate what he said by a story from a Puraaa. This should not be construed that the Brahmana does not undo-stand the gravity of murder; it is rather merely a popular way of expressing the gravity of a certain action, by comparing it with actions the gravity of which is well recognized.</p>
+<p>We find state­ ments of this nature and similar other exaggerated statements scattered all over the book. * V S 5 V ,&lt; 5 o</p>
+<p>HISTtWY OF CASTE.</p>
+<p>J l J Maintainance of dharraa.— How was dharma main­ tained?</p>
+<p>The ceremonial part of dharma which was necessarily performed with the aid of Brahmawas was easily maintained, e. g.: The determination of the proper time for initiation of a certain caste.</p>
+<p>Here the Brahimna was the person with whom the decision lay.14</p>
+<p>Again the king was supposed to maintain dharma which the priest may declare to him.</p>
+<p>There was in general understanding among the people, that dharma would be. maintained not only by the kings, but also by the gods.</p>
+<p>The masses thus obeyed a large number of injunctions of dharma to avoid terrors of the future life.</p>
+<p>The transgressor would go to one or more of the twenty-one hells (iv, 87-90).or would be condemned to be born in the womb of lower animals (iii, 104) or barbarians.</p>
+<p>Not only himself but his ancestors (iii, 64-5, 92) or bheir manes (vi, 249) and descendants also would suffer.</p>
+<p>Adversity and diseases (xi, 49) would harass them who adhered to conduct not approved of by dharma as retribution for their sins.<sup id="fnref:p76-1"><a class="footnote-ref" href="#fn:p76-1">15</a></sup></p>
+<p>6 0 - L j</p>
+<p>™E B00K 0F ™K LAWs OK MANtf. A theory was already current that whatever a man en­ joyed or suffered was a result of his own actions.</p>
+<p>His bad actions would bear him bitter fruit, whether they were done openly or concealed either in that birth or in the one next preceding.</p>
+<p>Not only was he dissuaded from bad life by the terrors of possible retribution but he was also persuaded into a meritorious life by prom­ ises of birth in a family of a Brahmana or of a king, promises of absolution, of heaven, of expiation of sins of himself and also of his ancestors.</p>
+<p>So peculiar a system to regulate the conduct would not have been complete without what was called Prayaschitta or penance.</p>
+<p>This was primarily intended to expiate impurity, and to guard against retribution re­ sulting from disapproved conduct.</p>
+<p>Punishments as well as penances had a power to free a man from guilt. When a man suffered a punishment for his wrong act, that wrong act would not affect his future, either in this world or the next, or in this life or the next.</p>
+<p>But punishments were too inadequate for the fulfilment of dharma.</p>
+<p>These penances were a necessary institution, to make amends for bad actions, of which the king did not take any notice, and also for offenses done secretly or remaining unpunished for various reasons. Qosely allied with these penances were austerities (Tapas), which if accumulated would guard a man from the chance o f catching guilt in case he did wrong. These austerities became fruitless if the injunctions of dharma are broken. The terrors of hell, the probability of having low birth, the penances, the likelihood of austerities being exhausted, the punishment by the king, all these were not enough to prevent a man from breaking the in­ junction of dharma.</p>
+<p>More terrible than all these was excommunication, which was intended to compel a man to observe the tribal or scriptural dharma. The method of excommunication did not differ very much in the times of our writer from what it is to-day: “ Excluded from all fellowship at meals, excluded from all sacri­ fices, excluded from instruction and matrimonial alliance, abject and excluded from all religious duties, let him wander over this earth.</p>
+<p>These people should be cast off by their paternal and maternal relations, and would receive neither compassion nor salutation; that is the teaching of Manu ” (ix, 238-9). Date of the author.— Certain facts that can be gathered concerning the personality of the author now deserve our attention.</p>
+<p>The first question is the one regarding the date o f the author.</p>
+<p>Dr. Biihler in his able introduction has given his estimate of the date to be some time between 200 B. C. and 200 A. D., and here I beg to differ from the learned critic.</p>
+<p>After ex­ amining the contents of the work carefully I have come to believe that the author could not have lived before 200 A. D., and am inclined to place him between 227 A. D. and 320 A. D.1</p>
+<p>For the proper treatment of the question I first summarize the reasons which induced Dr. Biihler to date the author when he did. Dr. Biihler admits that his estimate is based not on any direct evidence from the text referring to events whose dates are known, but is based on the relation-<sup id="fnref:p78-1"><a class="footnote-ref" href="#fn:p78-1">16</a></sup> ship of the text to documents whose dates are more or less known.</p>
+<p>Determining the position of our text in the legal literature, he has shown that the text could not have been written earlier than 200 B. C. and this of course is quite reasonable.</p>
+<p>The other terminus he thinks to be 200 A . D. and gives the following reasons:</p>
+<p>(1) Naradas work on law has been referred to in Harsha-charita by Bans who lived at the beginning of the seventh century (A . D.).</p>
+<p>Thus Narada must have lived before Bans, while it is well known that the latter is himself much later than our text.</p>
+<p>(2) Medhatithi, the writer of the oldest available commentary, lived probably in the ninth century,2 knew of commentaries to which he was compelled to assign remote antiquity.</p>
+<p>Biihler thinks it only a moderate estimate if we assume that the earliest among them was about three or four hundred years old, and the glosses which existed in the fifth and sixth centuries show that even the earliest of them were separated by a consid­ erable interval from the compilers of Manu-smn’ti, an interval so great that the real meaning of the text seems to have been forgotten.</p>
+<p>The smn’ti of Bnhaspati which existed in 600 A. D., is found to be a Vartika on Manu. Besides these three principal arguments Dr. Biihler has given four others which, as he admitted, have a flaw of one kind or another. Even a superficial examination of the evidence would 8<sup id="fnref:p79-1"><a class="footnote-ref" href="#fn:p79-1">17</a></sup> 200 A. D. is only problematical.</p>
+<p>Even if we place the ■date of the document between 200 A. D.--300 A . D. these arguments would constitute no objection but would lather be a strong support.</p>
+<p>Dr. Bidder discussed this question in the year 1886 and since then a good deal of lost history of India has been recovered, and consequently we are in a better position to judge the date o f the author.</p>
+<p>In 1887 Pro­ fessor Jolly published the text of Manu, and his edition is of great value to us in either raising 0/ quelling the doubts about the possible interpolations in the book. Thus to-day we are enabled to study the question with greater advantage.</p>
+<p>Argum ents for the date of the author.— In the treatment o f the mixed castes there are references in our text, regarding Andhras, Yavanas, Shakas Pahlavas Lichchivis and Chinas, which prove to be of great im­ portance to us.</p>
+<p>W e are assured that the references are not interpolations in the book, by the very fact that to make some statement about their status was a necessity and an excuse for a new treatise on dharma.</p>
+<p>The verses containing the references these various peoples have been found in the Mahabharata though in a slightly different form.</p>
+<p>Professor Jolly in his critical edition o f the text does not regard them as interpolations.</p>
+<p>For these reasons I think that we can depend on these references to base our t inclusions about the date of the author. Our text describes Andhras as a tribe formed by the intermixture o f Vaidehaka men and Karavara women, and thus gives them a very low place, and says that ^:! CWey stayed outside the village and assigns them slaughter of wild animals as their duty or occupation (x, 36, 48).</p>
+<p>This description is very significant. not only denies them the position of a Kshatriya but tanks them very low. Such a thing could hot have hap­ pened when Andhras were in the ascendent.</p>
+<p>Since the death of Ashoka Andhras were rising steadily, so that in the year 27 B. C. they took control of Pafaliputra. We are not certain as to how long the Andhra power lasted in the North.</p>
+<p>In the year 113 A. D., when Guatamiputra</p>
+<p>Shatakarm, who was an Andhra mon­ arch, describes in his inscriptions his prowess and terri­ tories, the inscriptions show tha: he did not have any possession in the North at that time.</p>
+<p>It is possible that the Andhras may have been a ruling tribe in the South and a writer in the North tnay not have given them a very high place, but even such a thing does not seem piobable as long as the Andhras were very powerful in the South, and well known in the country.</p>
+<p>But only when a dynasty was declining, as this was about 200 A D. (it ended in fact in 227 A. D.), such a thing could be written safely, and a doctrine of this kind regarding the great nation in the South could have re­ ceived currency. We again have Yavanas or the Greeks mentioned as a warrior tribe, which has become Shfidra, by not con­ sulting the Brahrnanas.</p>
+<p>Probability of their mention falls within the period 327 B. C. (the date of Alex­ ander’s invasion) to 330 A. D.</p>
+<p>Vishnu 'Parana testifies the existence of Yavanas along with Shakas as a warrior class, after the fall of the Andhras in the year 227 A. D. But in the year 350 A. D. in the inscription of Samudra x ^C"C:&gt;Q.Upta) we hear of Shakas ami Pahlavas (the reference is regarding Shahis and Shahamwlnihia, whom I regard to be Pahlavas), but we do not hear of Yavanas. Shakas, Yavanas, and Pahlavas8 are mentioned together by Gautamiputra in his inscriptions, as early as 113 A. D .; thus the period of the close association of the names of these foreigners falls within 113-350 A. D. We now come to Lichchivis.</p>
+<p>The Gupta dynasty which prided itself on their descent from Lichchivi on the mother’s side rose into importance in 320 A. D. After that date, to put down Lichchivi as a Vratya tribe was not possible. We want a period when all that our text wrote re­ garding Andhras, Shakas, Yavanas and Pahlavas was possible, and such a period cannot be any other than 227-320 A. I).4 The author’s home.— This is not hard to determine. There is a good deal of evidence to show that the writer was a Brahmawa of Magadha.</p>
+<p>He manifests a good acquaintance with this region, and very little with 8 A confusion hangs over the names Shaka and Pahlava. Whether the dynasty of Western Satraps were Shakas or Pahlavas cannot be very definitely told; but this confusion need not disquiet us for the present.</p>
+<p>We know for certain all wc care to know, that Shakas and Pahlavas existed in India for a long time, side by side, probably since 78 A. D., and the period of this close association falls between 113-350 A. D. * Burnell’s introduction to his translation contains an argu ment on the date and place of our text.</p>
+<p>The faulty character of these arguments is well shown by Hopkins in the foot-notes Hopkins has summed up and criticised the argument of Bur­ nell again in PAOS., May,</p>
+<p>1885.</p>
+<p>He concludes that Bur­ nell brings us not one step nearer the solution of the problem. Hopkins has examined the discussion on 'lie date by Buhler. He thinks Biihler’s conclusions probable but not absolutely proven by the arguments given (PAOS, May, 1887).</p>
+<p>THE BOOK OF THE LAWS OF MANIA others.</p>
+<p>Even a glance at the list of the castes he has given would be enough to convince us of this.</p>
+<p>Either from ignorance or some specific motive, he does not mention any caste or tribe in Southern India, except the Dravidas and Choda (who were too well known to be forgotten or slighted), though such castes or tribes were at least as numerous in the South as they were in the North, tie treats of castes like Khasas and Karawas</p>
+<p>(quite insignificant in the history of the period), and even speaks of Lichchivis who were only a clan.</p>
+<p>There are castes like Mallas® mentioned herein, while castes of those names are found in Bengal; but it is uncertain whether they are the same. He speaks of nationalities like Paum/rakas and Udras® which are but people of two parts of Bengal, the former are identified with modern Pods. Many of the peoples whom he speaks of have not 8 8 There was a clan called by the name of Mallas in the drama of The Little Clay Cart (Mnchchaka/ika) we find Shakara boasting of his descent from a great family like Mallas. Vc have many other references to this clan (Kula) in the Sans­ krit literature. But our author evidently did not mean this clan, for he again speaks of Zatla, Madias and Naias, as men who subsist by despicable occupations, and as men addicted to gamb­ ling and drinking (xii, 45).</p>
+<p>This reference plainly shows that Mallas were a tribe and not a clan.</p>
+<p>Mention of Mallas and Naias and Karatias together also is significant.</p>
+<p>All these three tribes arc found in Bengal and have nearly the same status^<sup id="fnref:p83-1"><a class="footnote-ref" href="#fn:p83-1">18</a></sup></p>
+<p>K J A ^ i</p>
+<p>HISTORY OF CASTE. yet been identified with any present caste, e. g. Pukkasas, Venas, Chunchus.</p>
+<p>Among the peoples he speaks of who were away from his district we find Medas, Avantyas, Vaidehakas, Daradas, but such tribes are too few.</p>
+<p>But if we con­ sider the tribes near Magadha mentioned by him we have Nishadas, Kaivartas, Chawdalas, Lichchivis, Pauwdras, Karanas, Khasas, etc. It is true that he makes a mention of Shakas, Yavanas, and Pahlavas who lived mainly in Western India, far from the place of the writer, but it must be remembered that they were foreign tribes, who were making their existence felt all over India.</p>
+<p>His mention of the Chinese is very significant; it is highly probable that many Chinese had visited the country as pilgrims since the introduction of Buddhism into China, and.the con­ version of the Chinese emperor to Buddhism in 67 A. D. The usual route of these pilgrims was along the side of the river Ganges.</p>
+<p>Those pilgrims who have left records and passed along this way are known to us i. c. Fahien (399 A. D.) Hiouen Thsang (629) I-Tsing (671-695).</p>
+<p>On account o f such pilgrims, the writer must have felt the necessity of laying down a rule, for guidance in the treatment of the representatives of the nation whom he well knew to be adherents of a heresy. He would have been perfectly willing to call these people</p>
+<p>Kshatriyas had they only paid homage to BrShma»as.T 7 7 We hear of Chinas in Mahabharata and in both northern and southern recensions of Ramayana.</p>
+<p>But our object here</p>
+<p>TH E HOOK OF TH E t-AWS OF MANU. For the proper comprehension of what I have just said, it is necessary to make a few comments on the knowledge which the Hindus had c na ming other peoples. There did exist commercial relations between India on one hand and on the other the peoples of W est­ ern Asia and beyond (the Greeks and the Romans), Southern Asia (including Kambodia and Java) and with those of Northern, especially Northeastern Asia.</p>
+<p>But although the Faniyas might have been acquainted with the Javanese, and although the Shakas and people of Ceylon might have known the Romans, it does not follow that the people of Fataliputra were necessarily acquainted with them.</p>
+<p>Not only that, but the different peoples of the continent of India did not necessarily know each other, though one nation might know of their next-door neighbors and the latter again know or know o f peoples dwelling further away. This is not all.</p>
+<p>It was a strange irony of fate that the people who came forth as the expounders dharma were persons who had the least knowledge of the world.</p>
+<p>The Brihmanas with their ideals of purityremained. aloof from the rest, and the difficulties in the transmission of knowledge from one layer of ociety to another were becoming greater and greater.</p>
+<p>These facts account for the nonmention in the caste-lists of many races of Southern India, of Romans, and of people of the islands in the Indian ocean, in a book which had for its object to explain the existence of all castes and to determine their status. Let us now come to a rather vexing question as to whether we should draw any conclusion from the writer’s treatment o f the degree of sacredness of</p>
+<p>HISTORY OF CASTE.</p>
+<p>L a L J different spots in India.</p>
+<p>The land between the divine rivers S rasvati and Dn'shadvatl is according to him the holiest of all and is called Brahmavarta.</p>
+<p>It is a land of the standard castes.</p>
+<p>The land of</p>
+<p>Kurus, Matsyas, Parch alas, Shurasenakas ranks immediately after Brahmavarta and the usages o f t he Brahma was of that place are standard and authoritative.</p>
+<p>He then speaks of Madhyadesba or the midland which contains all the land between Prayaga and the disappeared riv -r Sarasvatf and between Vindhya and Himalaya, a terri­ tory which includes the countries just mentioned (JA O S, x ix ).</p>
+<p>then proceeds define the</p>
+<p>Aryavarta, or the land of the aryas, as the land between Him­ alaya and Vindhya, extending as far'as the eastern and the western oceans; the significance o f this name of the territory being that it is a place fit for the performance of the sacrifices, and that all the twice-born should seek to dwell there.</p>
+<p>He adds (ii, 17-24) that the regions other than this are the country of the Mlechchas or barbarians, where only Shudras distressed for subsistence may dwell.</p>
+<p>Ijct us first realize what all this means.</p>
+<p>First of all he draws a sharp line around the territory of Madhyadesha to separate it from all other territory, and also between the eastern and western divisions of it.</p>
+<p>It is true that he assigns a higher status to the inhabitants of the Western part, but he deems the customs and usages of Brahma»as of the other part just as good or even better to be taken as a standard.</p>
+<p>He thus vir­ tually sets up a doctrine that the regions throughout which the Brahman.is may claim that their conduct, customs, and usages are standard are much more ex-</p>
+<p>THE BOOK 01 THE LAWS OF MANU. tensive than those throughout, which the other castes can do so. What we want to find out is the responsibility and the personal element in these doctrines, and therefore the traditional doctrines should be sharply separated from those of our author.</p>
+<p>Although we ought perhaps to hold an author responsible for the doctrines which he derives from others, and ought to base our conclu­ sions regarding his personality upon them, nevertheless it would be safer to base our conclusions entirely on the innovations which the author has made.</p>
+<p>The only writers who allude to similar doctrines are Vasishfha and Baudhayana.</p>
+<p>Vasishfha no doubt derides the valid­ ity of usages which are opposed to those of Aryavarta, but he feels a doubt as to the exact limits of the region. Whether it is the country situated between Ganges and Jamna or the one between Sarasvati and Black-for­ est (Kala-vana), or whether it is the entire Northern India as our author holds.</p>
+<p>He again does not condemn the Dekkhan as the land of the Mlechchas. Baudhayana as I interpret him gives two sides of the question.</p>
+<p>One school said that the customs and prac­ tices of the North are valid for the North, and those of the South are valid for the South; while others held that the consideration whether a certain conduct is customary in the South or North should be left aside and the question decided according as the practice is approved by men pure and learned in the Vedas. further holds that the rule o f conduct that prevails in Aryavarta is authoritative; but he also expresses two opinions as to the extent of Aryavarta.</p>
+<p>The conserva­ five opinion regarded the small strip of land between h is t o r y o f c a s t e. the Ganges and Jamna as Aryavarta, while others held it to be the land between the disappeared river Saraswati and Black forest, and between Himalaya and Vindhya. The strong antipathy against the Dekkhan which we find in our text cannot be found in the earlier books,6 The doctrine that the Brahmanas can claim for their conduct and usages standard authority over regions much greater than those throughout which other castes can do so cannot be traced in earlier books. A corollary to the above recited doctrines is that a Brahmana who was born in a country which is second best and lives anywhere in Aryavarta should be looked up to, and that all the people should learn right con­ duct from him.</p>
+<p>Thi- is something very significant in determining the location of the author. Expression of so quaint an idea at the very beginning of the book appears like an unconscious apology on the part of a Brahmana who may be living outside the central regions ( Madhyadesba) for presuming to write a work on dharma. The author’s personal character.— The date and the place of our author being determined, we now turn to his personal character.</p>
+<p>If we read the book critically the author, with all his exaggerations and uncouth rules, does not impress us unfavorably.</p>
+<p>The author ap­ parently was a very learned man of his period, who 8<sup id="fnref:p88-1"><a class="footnote-ref" href="#fn:p88-1">19</a></sup></p>
+<p>h o u r or t h e h a w s or m a n u,</p>
+<p>7 3 L / l- i ^ v J a s f ^ V t h e had studied dharma as taught by different schools, Vedas, various systems philosophy,</p>
+<p>UpanishadS, Kaipa literature* epics, rhetoric, and Puranas.</p>
+<p>Though he borrows from other writers, he occasionally tries to find out a Vedic authority for various statements. His knowledge o f various writers is well attested by his statements, which can be identified as virtual quotaitations from certain books.</p>
+<p>Has knowledge of the Puranas (hi, 232) is also to be inferred from his ref­ erences to Pur anas and Puranic characters, like Vena, Manu, Nahusba, Vishvamitra, etc.</p>
+<p>What philosophy he believed in is a very hard question to settle.</p>
+<p>First of all the history of philosophy is not well worked out. Again, it appears that he carefully avoided committing himself to any doctrines of philosophy save those which were accepted by all.</p>
+<p>It is true that he believed in the doctrine of three Gunas, which is essentially a Sankhya doctrine, but inasmuch as this doctrine is discoverable in the Upanisbads, and other schools do not oppose it, I am not inclined to call it a sectarian belief.</p>
+<p>Some of his theories like “ From the union of water and fire arose the glittering gold and silv e r’' (v, 113) are Vedic and belong to no special school.</p>
+<p>Vaisheshikas, for ex­ ample, consider gold and fire to be o f the same element Tejas.</p>
+<p>Such a vague thesis is not to be argued about as if it were a philosophical tenet; it is only a popular belief o f the period.</p>
+<p>He must have had sortie knowl­ edge of astronomy and medicine.</p>
+<p>In his advice he tells what kind of wife should be selected.</p>
+<p>H e also tells about the proper period for approaching the wife. giving such precepts he explains the medical and astronomical reasons.</p>
+<p>He w as well acquainted with</p>
+<p>HISTORY OF CASTE. the nlti literature.</p>
+<p>The relation of dharma and niti will be discussed later. Our author was more than learned, he was a man with good intentions.</p>
+<p>There are many passages in the text which appear to us ridiculous and unjust, but we need not condemn the author hastily for that reason, and should bear in mind that he was bound to respect the tradition.</p>
+<p>He mixes up his own sentiment quite often with the injunctions, and those sentiments indicate that he was a man kind-hearted,9 paying more regard to virtue than to forms,10 lover of moderation, and trying to be fair to other castes.11 More than this.</p>
+<p>We find him a progressive man. Thus there were various antiquated rules which were valid once, but which shock our present ideas of moral­ ity' and equity.</p>
+<p>These he either contradicts or treats as restricted in their application,12 or explains in some novel manner.<sup id="fnref:p90-1"><a class="footnote-ref" href="#fn:p90-1">20</a></sup><sup id="fnref:p90-2"><a class="footnote-ref" href="#fn:p90-2">21</a></sup><sup id="fnref:p90-3"><a class="footnote-ref" href="#fn:p90-3">22</a></sup></p>
+<p>TH E BOOK OF TH E LAWS OF M A N U.</p>
+<p>About his personal views and tastes a good deal can be gathered from the book, but such a task would be unwise as it would lead us into details foreign to our purpose.18 15 By the way f may say that there are two books in Burmese associated with the name of Mann: 1, The Danmthat or the laws of Mcnoo. Translated from the Burmese by D. Richardson, Esq., xiv vols. complete in one. Burmese and English Maulnmin. Burma.</p>
+<p>Amer. Baptist Mis­ sion Press, 1847.</p>
+<p>8vo, pp. 752.</p>
+<p>This hook starts with the story of creation, but involves Buddha in the story. Manu is depicted as a wise man, who would give decision on particular imaginary cases of law, 2. King Wa&amp;uru's Manu-dhammasatthana text and translation. (Edited and translated by Emanuel</p>
+<p>Forchhammer, with preface by Jphn Jardine Rangoon, 1892.) In this book there are various similarities.</p>
+<p>There are even ,;omc rules which we find in our text but do not find in the literature prior to it (like adulterous acts, vii, 358-359).</p>
+<p>But in the present condition of research it would be unsafe to make any conclusion. In this book there is no ritual and the book comes very near what we may call positive law.</p>
+<p>But both the books are of very little use in our work.</p>
+<p>C H A P T E R V.</p>
+<p>TR E A TM E N T OF C A ST E BY TH E BOOK.</p>
+<p>i. Meaning of the Words. We now come to the subject-matter, the treatment of caste in Manava dharma sliastra.</p>
+<p>Before giving the detailed precepts regarding different castes it is important to make every effort to understand the sense of the various terms which the writer used and which arc supposed to have a bearing on caste.®</p>
+<p>W e should also take notice o f certain theories about caste which the writer believed in and without proper knowledge o f which, his detailed instructions would be unintelli­ gible.</p>
+<p>In particular we must understand the two words vara a and jati.</p>
+<p>Our author emphatically says that there are only four varwas and there is no fifth varna (x, 4 )1 while he admits over fifty jatis.</p>
+<p>Thus he uses varna as a comprehensive term which included several jatis. Varna’ according to him are four divisions into which these castes are grouped.</p>
+<p>But he often uses the word<sup id="fnref:p92-1"><a class="footnote-ref" href="#fn:p92-1">23</a></sup> jati ” in a very comprehensive sense.</p>
+<p>For example h'e calls Brahmawa a jati, and Shiidra a jati.</p>
+<p>Thus, though many jatis together form one varua, the whole vama may tie a jati.</p>
+<p>This use clearly shows the fact, that the use of the word “ jati to denote both smaller and larger groups prevailed at the period of mr writer as it prevails now, and I suppose that this confusion existed at a period still more remote. But what did he mean by the word “ jati.” Jati means j/he form o f existence as it is determined b) birth. 'se of the word “ jati ” in a sense very similar to this I on es to a much older date and can be traced in literature.</p>
+<p>In Nyaya and Vaisheshika philosit developed the meaning of “ species.”</p>
+<p>In papu­ la T'sage Brahmawa was a jati, Chaudala was a jati, ho ;w as a jati, and man was a jati. V '^ ther our writer used the word “ varrta ” in that sensed which the Americans use the word “ color,” is a question which must be settled.2</p>
+<p>Our writer used the words “ arya varxa ” and Shiidra varna ” and if we really wish to understand him and not misunderstand him we should try to translate these words, not with<sup id="fnref:p93-1"><a class="footnote-ref" href="#fn:p93-1">24</a></sup><sup id="fnref:p93-2"><a class="footnote-ref" href="#fn:p93-2">25</a></sup><sup id="fnref:p93-3"><a class="footnote-ref" href="#fn:p93-3">26</a></sup> ■"-^/the edic vocabulary or with the semideveloped vocabu­ lary of the modern ethnology, in our minds, but we should try to translate the words in the sense current at the time of our writer.8</p>
+<p>Our writer never defined the term “ arya.” The people for whom he wrote understood perfectly what “ a ry a ” meant.</p>
+<p>What meaning he had in mind — the meaning which was accepted by the people of India for cen­ turies before and after the period of our w riter— must be gathered from the uses o f the word “ arya ” in the text.</p>
+<p>8 The discovery, or rather the invention (for this is what puglit to call it), of racial lines in the present varaa sys* m of Hindu society, made by European scholars on the bast; of Vedi, literature, deserves severe condemnation, not so r ,ch for their unhappy mistakes (which are certainly excusable)</p>
+<p>out for the consequence:.- which they have produced in India. peatis have told us that Aryans and Dravidians are two after­ ent race*.</p>
+<p>The again tell us that races which are udely differentiated should not mix.</p>
+<p>The present Hindus of o dinary English education (which means very poor and distorted educa­ tion) seek justification and maintenance of the caste-system in the application of those principles.</p>
+<p>Modern Hindus have con­ tempt for Brahtnanicai rites and are thus separated from Brahniaaa orthodoxy and BrShmawa ideas.</p>
+<p>-The Brahmana orthodoxy does not know what Aryan or Dravidian means, nor odes it care to inquire into it for its purposes.</p>
+<p>All that the Brahmanas care to inquire about is Sanskara (the sacra­ ments) and Karmnn (the aggregate of a man’s action as deter­ mining his future_ fate-character), to which they attach very high value, but which they will perhaps give up with the growth of liberal sentiment. But the Hindu of English education is quite different.</p>
+<p>Hear­ ing of the conditions in the United States, those Hindus who think themselves to be Aryans, wish to demark themselves sharply from those whom they think to be Dravidians.</p>
+<p>Again, as a great mystery hangs over the consecrated word "Aryan,” almost every caste thinks itself an Aryan caste and tries to remain aloof from the rest:.</p>
+<p>I have noticed the black peoples of the Bengali, with clearly Mongoloid features, who would despise Dravidians (Tamils, for instance), who had developed For centuries, till the arrival of European scholars on Indian soil, the people of India never meant by the word “ arya ” that race of invaders who reduced the natives of the soil to servitude.</p>
+<p>The word indeed prob­ ably had such a meaning, but only for a short period ante­ dating the concrete beginnings of civilization in India. Before the close of the period of the composition o f the jRig-Veda the descendants of the invading tribes had forgotten where they came from, and thought them­ selves to be autochthonous and men of noble qualities high civilization and literature and enjoyed high prestige in the peninsula lung before the English people conquered Bengal, gave it a sort of uniformity and raised the people to some im­ portance in the land.</p>
+<p>In India if there art- any people who are very proud of their pure Aryan blood, it is the black Bentalese of Mongoloid features, and among them especially those who can claim their descent from the five Brahmanas and five Kayasthas who in fact were imported from the upper valley in order to improve the local breed according to the traditions of the Kulina system.</p>
+<p>It is amusing to observe that some educated Bengalese are now, since the Russo-Japanese war, quite willing to admit their racial connection with the Mongo­ lian stock. These phenomena are not peculiar to the Bengais. Some Mafatba Brahtnanas also try to maintain sharp separation from the rest because they are Aryans and the rest of the castes are Dravidians, and if they fuse it would be an unspeakable sacrilege and a disaster.</p>
+<p>Some other castes below them^ who call themselves Brahmawas and are very virulent in their attacks against recognized Brahmanas and talk of the principal of equality when their betters wish to exclude them, try to separate themselves just as sharply from the population belowthem, be­ cause the former are Aryans and the latter are Dravidians. The Dravidians are in fact a fine race and have produced men and women of whom any one in the world may well be proud, and the proudest races need not be ashamed of al.iance with them t snail be very sorry, if a superficial acquaintance with a half-developed and hybrid ethnology, and a wrong in­ terpretation of ancient documents, a n ! an invented tradition, should result in magnifying racial differences and in making the future consolidation and amalgamation of India more diffi­ cult and distant.</p>
+<p>' i isto r y •.</p>
+<p>c a s t e. and culture.</p>
+<p>The word “ arya ” had received some sanctity, and had become rather a title to be applied to properly qualified people, than a word expressive of the recently-born conception of race.</p>
+<p>Occidental scholars, who usually attach more importance to the study of Vedas than to the later Sanskrit literature, revived the. long-forgotten Vedic meaning of the word, and made it once more current, although since the beginning of India’s characteristic civilization (say from the close of Rig Veda) until 1800 A. D. the word had a meaning entirely different.* According to our writer, any man who is not Miechcha, Dasyu, Vratya, Vahya, Shudra, is an arya. The word is used in the sense of honorable man (viii, 395).</p>
+<p>He contrasted arya with Miechcha.</p>
+<p>Mlechchas were barbarians whose country was other than the coun­ try of the aryas and who spoke language different from those which aryas spoke (ii, 22, 23.; x, 45).® Dasyus were persons who were neither Brahma«a% Kshatriyas, Yaishyas, nor ShudrasUx, 45).</p>
+<p>Who these Dasyus were we do not know exactly.</p>
+<p>A t v, 131, the term “ dasyu ” is applied to “ Chawdalas and others.” 0 * I know of a case which occurred about ten years ago in the Marat ha country, in which two young men, returning from England and Japan, submitted to a fine imposed on them by the Brahmins. The former was fined one hundred and fifty<sup id="fnref:p96-1"><a class="footnote-ref" href="#fn:p96-1">27</a></sup><sup id="fnref:p96-2"><a class="footnote-ref" href="#fn:p96-2">28</a></sup><sup id="fnref:p96-3"><a class="footnote-ref" href="#fn:p96-3">29</a></sup></p>
+<p>t r e a t m e n t o f c a s t e b y t h e b o o k. Vratyas were persons of various castesj who did not undergo the sixteen ceremonies.</p>
+<p>Contemptuous treat­ ment of Vratya is seen in almost every chapter of the text.</p>
+<p>He forbids intermarriage with Vratyas, speaks of the descendants of Vratya as Shudras, forbids sacri­ ficing for Vratyas, and prescribes the same penance for sexual intercourse with a Vratya woman as he does for such relation with a Chawdala woman. A Vahya was a person excluded by the community. This class probably differed very slightly from Vratya in the treatment by dharma. We come at last to the Shudras.</p>
+<p>Our writer I think does not regard the ShQdras as arya.</p>
+<p>There are many references which hint this idea indirectly, but he has never committed himself in any of the places. has not contrasted arya with Shudra, but has on various occasions contrasted twice-born and Shudra.</p>
+<p>But he has indirectly hinted that Shudra is not arya by de­ claring that every arya must study Vedas (ii, 165). In the whole boo! there is not a single expression which would indicate that our writer has any conception of what we may call race, and the readers of our text .should take every care not to put into the word " arya ” a meaning which modern philology has attached to the English word “Aryan.” Had the Chinese only respected Brahmanas our writer would have been perfectly willing to call them Kshatriyas and therefore aryas.</p>
+<p>People who may have been born in an Aryan family or trim.*, contempt (e. g., viii, 66', x, 32; xi, 81; xii, 70), Dasyut arc contrasted with aryas in the Vedas, and our writer, who was a Vedic scholar, would probably have regarded his book as in­ complete unless he mad- use of such a term.</p>
+<p>HISTORY OF CASTE. but had been excluded for improper conduct, ceased to be aryas. The question whether a person was Aryan or not had very little to do with his caste.</p>
+<p>Whatever rela­ tion there may have been between race and caste in the Rig Vedic period the race question was not of any significance in the period of our writer. When in the times of our writer, a question arose as to whether a certain family was arva or not, one did not ask whether this family could trace its connection with those invaders who came from the northwest, and slaughtered the natives of the soil by thousands, but only whether the family was descended from the people already regarded as arya.</p>
+<p>The princes of the soil who held their own against the Aryan invaders were by no means excluded from the title “ arya.”</p>
+<p>All the princes whether they belonged to the so-called Aryan race, or the so-called Dravidian race were aryas.</p>
+<p>Whether a tribe or a family was racially Aryan or Dravidian was a question which never troubled the people of India until foreign scholars came in and began to draw the line. The color of the &gt;kin had long ceased to be a matter of importance.7 TThe attitude of the author of the Dharmashastra in this re­ gard is essentially that of the writers of the epic, to whom, arya was rather ethical than ethnic.</p>
+<p>Thus an arya act was a noble act, whoever performed it, and an arya was a gentleman. turally the. slave caste as a whole were not representative gen­ tlemen, though, theoretically, a good Shfldra might be so re­ garded, as a low-born man in the Western world might reluct­ antly he given the same title, if his virtue or heroism raised him above his caste level.</p>
+<p>The attitude toward strangers was also not unlike that of the insular Englishman toward foreigners. They were rather despised because they were foreigners, but it was not denied that some of them, by virtue of their bravery or skill, were noble or gentlemen (arya).</p>
+<p>If they accepted the standard religion their status was unquestioned; otherwise v ^ v * y</p>
+<p>TREATMENT OF CASTE i:Y THE B* OK.</p>
+<p>Types of Castes</p>
+<p>I do not care to reproduce here the dry list of jatis (castes) which our writer has supplied to us.</p>
+<p>Many o f the castes which may have been easily recognizable at the period of our author cannot be recognized now. The castes may have changed names, and some of them may even have ceased to exist.</p>
+<p>We are not again in­ terested in any special caste here, but in the general growth of the system.</p>
+<p>We are interested in the causes which create social differences amounting to caste. The following kinds of castes are distinguished by our writer:</p>
+<p>i. Four original varnas.</p>
+<p>ii. Castes which were supposed to be produced by mixture with pure and mixed caste.</p>
+<p>iii. Castes which have lost their status on account of neglect of sacred rites.</p>
+<p>iv. Castes due to the exclusion of persons from the community.</p>
+<p>v. Slaves and their descendants.</p>
+<p>vi. Peoples excluded from the community of four varnas, as well as their descendants. The question of the origin and development of the four varnas need not be entered upon here.</p>
+<p>I intend five this question a very detailed and independent treatment in another work.</p>
+<p>Suffice it to say that our author- has simply repeated the Vedic theory of the origin of four varnas from the mouth, arms, thighs, and feet of Purusha in a different form.<sup id="fnref:p99-1"><a class="footnote-ref" href="#fn:p99-1">30</a></sup></p>
+<p>h isto r y o f c a s t e. He has given a long list of what he supposed to be mixed castes.</p>
+<p>These mixed castes, which are about thirty in number, resolve themselves into tfiree types: x. Caste produced from two different pure castes; 2. Those produced by the mixture of pure castes on one side and mixed on the other; 3. And those produced from parents of mixed origin on both sides. Let us see the sources of the doctrines given to 11s by our writer.</p>
+<p>The writers before him who have dis­ cussed mixed castes are Faudhayana, Vasishfha, and Gautama.</p>
+<p>Vasish/ha and Gautama have spoken about the mixed castes produced by unequal marriages. such castes, Vasishfha gives ten. Gautama gives two opinions; one opinion gives ten mixed ca-tes while the other gives twelve.</p>
+<p>The writer who gives “ mixed castes ” of all the three types stated above is Baudhayana.</p>
+<p>O f the first type. t. c-, castes born of pure parents of different castes, he enumerates eleven.</p>
+<p>He names two low castes as born of parents, one of whom was pure, Shudra, and the other was mixed; he also gives two castes where both parents were of mixed origin.</p>
+<p>In our text the doctrines already enunciated by earlier writers appear to have been carried much further by our author.</p>
+<p>He has given nearly thirty of these mixed castes, which were arrived at by permutation and com­ bination of those known before. It may also be observed that our writer"did not take notice of certain castes enumerated by bis predecessors.</p>
+<p>They are Ramaka, Ratbakara, Haushyanta, Murdhavasikta, Dhivara and Mahishya. I intend to discuss elsewhere why the writers on castes felt the necessity of explaining the existence</p>
+<p>TBEATMENT OF CASTE BY THE BOOK. of new castes by the indiscriminate intermixture of two already existing, but I must say a few words re­ garding the authorship of such theories of this nature as were invented to explain away the origin of new castes. When we find a writer making a statement regarding the origin of a new caste for the first time we should not make haste to draw a conclusion that the author is the inventor of the theory.</p>
+<p>The doctrine which he re­ cords he may derive either from another author or an authoritative teacher who may have transmitted his doc­ trines by oral instruction.</p>
+<p>It may also happen that a writer should receive such doctrines from popular beliefs. It is possible that a theory may he current among people but may never appear in any book, Again, the writer who may see the growth of such a theory may entirely ignore it, knowing the real facts about the matter.</p>
+<p>But later on the facts may be forgotten, and to a theory which one author may have received with distrust a later author may give some credence.</p>
+<p>For this reason, unless we have any positive evidence, we should not come to any hasty conclusion making an author respon­ sible for the invention of wild theories which he may incorporate in his book; though we may safely regard him as guilty of recording the belief without exam­ ination.8<sup id="fnref:p101-1"><a class="footnote-ref" href="#fn:p101-1">31</a></sup></p>
+<p>Le! tIS »ow come to tile castes o f the third type, the Vrityas, and their descendants.</p>
+<p>Vratyas are those peo­ ple who are born of twice-born castes marrying girls of equal caste, but have fallen in status as a consequence cf neglecting the sac- aments. Our writer has given more than a dozen castes as descendants of Vratya-Brahma was or Vratya-Kshatriyas or Vratya-Vaishyas.</p>
+<p>He makes no mention of their status.</p>
+<p>There is an important pass­ age in which he mentions that several Kshatriya tin: Mahar caste, which is a large but untouchably low caste, m die Mat.uha country.</p>
+<p>The story was told to me in my boyhood.</p>
+<p>I have forgotten the details of the story, but it runs somewhat like this:</p>
+<p>A boy of the Mahar caste who was very fair and handsome attended a Vedic school, called himself a Brahmaua boy.</p>
+<p>In fact his father was only a keeper of dogs. The boy was a very clever arid diligent student and the teacher being, very much pleased with him gave him his daughter in marriage.</p>
+<p>The ill-assorted couple had several children, but the children instead of being desirous of studying Vedas played with bones and showed their fondness for dogs.</p>
+<p>(No one can conceal his real nature; the real nature will be manifest some tune I)</p>
+<p>The Brahmana’s daughter, at once perceived the. awk­ ward and unbrahinanical tendencies of the boys, and suspected that her husband must have cheated her.</p>
+<p>She asktd her husband about the matter and the husband confessed his guilt. The Brahmana woman, extremely agonized for being thus pol­ luted, ascended the funeral pyre.</p>
+<p>While dying she cursed her husband, that his children would be hated in the land o&lt;' the Bharatas<sup id="fnref:p102-1"><a class="footnote-ref" href="#fn:p102-1">32</a></sup></p>
+<p>REATMF-.NT Of CASTE BY THE BOOK. tribes have fallen to the condition of Shudra by neglect of sacred rib s and by disobedience to Brahmanas. O f this kind he gives as examples the Paundrakas (the Pods), the Udras (the people of Orissa), the Dravidas (the people of Southern India), the Kambcvjas (Kabulis), the Yavanas ( Bactrian Greeks), the Shakas (Scythi­ ans), the Paradas, the Paldavas (Persians), the Chinas (Chinese), the Kiratas (Kirantis), the Daradas (Dards, a frontier tribe), and the Khasas (x, 43, 44). It is much more difficult to understand a writer than to brush aside his passage as stupid and nonsensical, and cheap criticism has unnecessarily handled our author very roughly.</p>
+<p>Tc an historian of caste no other pas­ sage in the entire Sanskrit literature is so full of interest and meaning as the above.</p>
+<p>This passage explains why Hindu society could not assimilate the Mohammedans, when they had aready assimilated foreign peoples like Scythians and white Huns.</p>
+<p>It also explains -why the Hindus intermarried with the Greeks of yore whom they called " Yavanas,” but do not intermarry with the Eng­ lishmen now.</p>
+<p>No other passage explains the attitude of the disciples of Brahmanas toward other peoples on earth at a period when Buddhism was but a heresy, Christianity had not made its appearance in India, and the religion of Mo­ hammed was yet to be born. These two verses may well be made the starting point when we wish to estimate the effect of the personal religions on the Hindu social sys­ tem.</p>
+<p>It also supplies us with the key to the process of conversion to a religion which requires no baptism and attempts no conversion; it supplements the evidence</p>
+<p>HISTORY o f c a s t e. to show the error of the doctrine that Hinduism does not admit foreigners to its fold.</p>
+<p>One thing which a reader should notice is that in these verses the writer does not supply us with his doctrine ’ regarding the origin of various castes mentioned above, hut simply gives the reason why these various jatis fell to the position of Shudras.</p>
+<p>Evidently he believed that Kshatriya varwa was composed of various jatis, and it really was.</p>
+<p>Some of these jatis maintained their status, v hile others lost it for the reason he has given us.</p>
+<p>How the different jatis or tribal castes originated, our writer does not pretend to explain.</p>
+<p>He is simply recording phenomena which he observed in his days.</p>
+<p>1 he castes which adopted purer conduct and performed austerities raised their status in the eyes of the world, while the castes neglecting those elevating ceremonies and austerities fell.</p>
+<p>The writer never meant (hat these various tribes and nationalities, like the Chinese and the Greeks, were pieces fallen from one standard caste.</p>
+<p>He was well aware of the fact that there are various tribes in the world who rule and ought to be called Kshatriyas.</p>
+<p>He only explains why these warlike and ruling tribes are not considered as equals by the standard Kshatriyas of Kuru and Kosala. never attempted to derive the entirety of mankind from the Indian population. The Hindus of the period believed that the world is made up of various jatis and every one of these jatis belonged to one or the other of the four vamas.</p>
+<p>They never thought that the system of four varttas was pecu­ liar to their own land.</p>
+<p>TREATMENT Of CASTE BY THE BOOK. Whenever Hindus and foreigners came into contact, if the foreigners accepted the religious ideas of the H in­ dus, the foreigners probably found no difficulty in en­ tering Hindu society.</p>
+<p>If the foreigners did not accept the</p>
+<p>Hindu religious ideas they were treated Mlechchhas.</p>
+<p>When the foreigners accepted the social and religious usages of the Hindus and thus found their way into the Hindu society, their jati received the status which it could exact, as it always does.</p>
+<p>The Yavanas and KirStas could not but be recognized as fighting tribes, but as they did not care to adopt all the ceremonial, they failed to get the status afterward which was connected with the ceremonial. Whenever a family claimed to be of Kshatriya origin one of the easiest ways of determining the truth o f such a claim was to find out whether Brahtnanas performed ceremonies in the family proper for a Kshatriya.</p>
+<p>This evidence was of a very high value because the con­ servative Brahmanas went always by precedent.</p>
+<p>In the earlier days inducing Brahma«a to perform such cere­ monies was not difficult; but it became more and more difficult as time wait on.</p>
+<p>Those who neglected the ceremonial once found it more difficult to establish it again.</p>
+<p>Thus the negligence of ceremonial on the part of Kiratas and Yavanas did them a perpetual harm by lowering their caste in the eyes of the public. Formal conversion to Hinduism was unnecessary. They took it for granted that every man belonged to their religion, which is the only one and is eternal.</p>
+<p>The Initiation or sacraments gave him only status.</p>
+<p>If a man neglected ceremonies or accepted heresies he fell.</p>
+<p>3. The constitution of the four varnas. Let us now inquire into the actual condition and con­ stitution of the four varnas.</p>
+<p>The varna Brahmawa, the sacredotal class, whose traditional occupations were studying', teaching-, receiving and bestowing gifts, etc., was by no means confined to those occupations; it was not possible for them to remain so.</p>
+<p>Our writer recog­ nized this fact, as did some of his predecessors, and prescribed for them a number of occupations which a Brahmawa might follow in time of distress.</p>
+<p>He also 1 condemned as uninvitable to a Shraddha those Brahtnanas who followed about thirty occupations7 which were not proper for their varmi.</p>
+<p>This fact shows that the caste had taken a very wide latitude of occupation. Again, these Brahmawas were not an entirely demo­ cratic body amongst themselves, apart from the degra­ dation that attached to the occupation followed.</p>
+<p>The Brahmawa whose first wife was a Shudra woman was himself looked down upon (iii, 155).</p>
+<p>Sons of adulter­ esses and widows were also considered as lowered (iii, 156, and see the rules regarding inheritances). Our au­ thor again thinks that children in order to be classed in the same varna as that of the father should be begotten of wives wedded as virgins (x, 5). This appears to be 7 Th« occupations which he thus condemned (iii, 151-166) were as follows: Teaching for money, selling of soma and flavors, bards, selling oils, keeping a gambling house and those of physicians and temple-priests and sellers of meat and shop­ keepers, informers, messengers, architects, planters of trees, paid servant of the village, usurer, cattlemen, actors, singers, mem­ bers of a corporation (ga«a), makers of bows and arrows, trainers of elephants, oxen, horses, camels, astrologers, bird fanciers, breeders of sporting dogs, falconers, farmers, shep­ herds, or keepers of buffalos.</p>
+<p><em>Scan pages 33–106 of the <a href="https://www.indianculture.gov.in/rare-books/title=History_of_Сaste_in_India:_Evidence_of_the_Laws.../nid=240204">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p37-1">
+<p>The Hindu Scriptures distinguish eight forms of licit mar­ riage.&#160;<a class="footnote-backref" href="#fnref:p37-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p55-1">
+<p>ls a P11^ that men holding even the highest judicial °&lt; 5f S .j L.</p>
+<p>, are, 80 without knowledge of Brahminism and ot Buddhism that they sometimes express without scruples such opinions as that Shankara made a great mistake in crushing out Buddhism.</p>
+<p>Very often Gautama is hailed as a breaker of caste system, while in fact he was no better than the present social reformers in ability to break it and much worse in his intentions and motives and policy, with reference to this qu.es-</p>
+<p>I do not wish to make a digression he</p>
+<p>on'.this point, but shall do justice to the subject in my monograph on “ Bud­ dhism and Caste,”&#160;<a class="footnote-backref" href="#fnref:p55-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-1">
+<p>"Civilization of Ancient India," vols. i, ii, should always lieconsulted, even though some of its views are out of date. There is a very useful work of reference by Mrs. Rickmers (C. Mable Duff) on "Chronology of India."</p>
+<p>This book is written with great care.</p>
+<p>It gives references to various criticisms, dis­ cussions and dissertations, published in the various magazines or the publications of the government of fndia.</p>
+<p>Max Muller’s work on the " Six Systems of Indian Philosophy," is as yet the best work on Indian philosophy in European languages.&#160;<a class="footnote-backref" href="#fnref:p59-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-1">
+<p>The edition of Mandalika gives the various readings, but the editor has followed no principle rigorously in his attempt to restore the text.&#160;<a class="footnote-backref" href="#fnref:p60-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p61-1">
+<p>While preparing this monograph the various editions of the text, commentaries, and translations, that were available to me were as follows: Texts with or without commentaries: Deslongchamps’s text, Paris, 1830. Jones’s text. Gore’s text and Kuliuka, Bombay, 1887. Judy’s Manutika-sangraha, extracts from six commentaries, Calcutta, 1886. Mandalika text and seven commentaries, Bombay, 1886. Jolly’s critical ed. Trubner, London, 1887. Translations George Biihler, Sacred Books of the East, 1886. Burnell &amp; Hopkins, Trubner &amp; Co., London, 1884.&#160;<a class="footnote-backref" href="#fnref:p61-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p64-1">
+<p>Our text advises the king (vit, 189) "Let him station the commander-in-chief and the adjutant-general in all directions,” Medhatithi, while commenting on this verse, remarks that, as the commander-in-chief and the adjutant-general are but two persons, they cannot be stationed in all directions, therefore their servants also must be meant. the moral only of the verse is to be [Skt.]&#160;<a class="footnote-backref" href="#fnref:p64-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p65-1">
+<p>Our text lays down a rule: “ If a man has a wife, anti with the begged money, weds a second wife, then the child (of the second wife) does not belong to the father, but to the giver of the money” (xi, 5).</p>
+<p>Govindaraja and Kulluk.i here warn us not to take the verse in a literal sense.&#160;<a class="footnote-backref" href="#fnref:p65-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p65-2">
+<p>The object of the verse is to forbid that alms shall be asked or given for such a purpose.” 4When our text says (ix, 65) "that Niyoga or the appoint­ ment of the widows is nowhere mentioned in the Vedas, Medha­ tithi, while commenting on ix, 66, points out that the custom is mentioned in ffig-Veda x, 402.&#160;<a class="footnote-backref" href="#fnref:p65-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p65-3">
+<p>The text says (vii, 13).&#160;<a class="footnote-backref" href="#fnref:p65-3" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p65-4">
+<p>Let no man therefore transgress that law which the king decrees with respect to his favorites, nor his orders which inflict pain on those in disfavor.” In order to illustrate the rule MedhStithi gives the following instances. It a king orders that during the celebration of a wedding T the house of a minister or other favorite, a public festival is to be held in town, that everybody is to appear on the occasion, or, that during so and so many days no animals are to be killed, no birds are to be snared, no debtors are to be im­ prisoned by their creditors, then everybody must obey.</p>
+<p>The san e shall be the case if the king orders with respect to persons in disfavor that they are to be shunned by everybody, that no­ body is to enter their houses.&#160;<a class="footnote-backref" href="#fnref:p65-4" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p65-5">
+<p>In the text we find a precept that the names of women should be easy to pronounce, not imply anything dreadful, pos­ sess a plain meaning, be pleasing and at; picious, end in long vowels and contain a word of benediction (ii, 3^).</p>
+<p>Medhatithi irreverently, but pertinently, remarks that there is no difference between auspiciousness (mangala) and benediction (ashirvada) and the latter word is added merely in order to complete the verse. „8Our text says (iii, 50)</p>
+<p>"H e who avoids women on the six forbidden rights and on eight others, is (equal in chastity to)&#160;<a class="footnote-backref" href="#fnref:p65-5" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p67-1">
+<p>who was no other person that his disciple Vi tA/Aala who had already become a recluse and the tact would prevent the ful­ filment of his blessing, he ordered his disciple VifAf/tala to return to household duty.</p>
+<p>Thus tvhen the couple were reunited they had three sons and a daughter, who won the respect_ and admiration of the whole country by their knowledge and saintli­ ness.</p>
+<p>The Brahmawas had ostracized _ these people for a time, for they were children of a sannyasin.</p>
+<p>It is not improbable that Govtndaraja made out a pecular meaning from the verse in order to remove the taint over the birth of the great man of his country.&#160;<a class="footnote-backref" href="#fnref:p67-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p71-1">
+<p>Sometimes the great ignorance which Western writers dis­ play in inieri reting the rules given in our text, becomes simply vexing, especially when they attribute false motives to the In­ dian priesthood,&#160;<a class="footnote-backref" href="#fnref:p71-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p74-1">
+<p>Note the very great similarity of the description of dharma by Mimansakas,&#160;<a class="footnote-backref" href="#fnref:p74-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p76-1">
+<p>It should not be supposed that the people for whom the ceremonies may be performed by the Brahmawas were always content with the decision which the Brahmawa might give. They often had aspirations of adopting a ceremonial belonging to a superior varwa.</p>
+<p>Nor should it be supposed that the Brahmanas with the fear of losing the patronage would always do what their patrons would say. When a certain caste called itself Kshatriya or Vaishya, the question must have been referred to a council of BrShmanas, and what that council decided must have been accepted.</p>
+<p>If a Brahmawa did not abide by the decision he was ostracized. It is a mistake to suppose that the Brahmawas were always easily influenced by money to perform any kind of ceremony.</p>
+<p>Even to-day I know of a Brahmawa of character sufficiently independent to give up all his Jahagir of 40,000 rupees a year and refuse to perfom Vedokta ceremonies in the family of Shivaji.&#160;<a class="footnote-backref" href="#fnref:p76-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p78-1">
+<p>R. Pischel places our text in the second or third century A. D., but gives no reasons therefor.</p>
+<p>Die Kuitur dee Cegenwart (Berlin, 1906), part i, division vi, page 184.&#160;<a class="footnote-backref" href="#fnref:p78-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p79-1">
+<p>The lower 3’rnit of Medhatithi’s work is fixed by refer­ ences to him made by Vijfianeshvara who lived in the eleventh century, and the remoter limit is determined by the reference to Kumar da Bhat/a, in the Bhashya.&#160;<a class="footnote-backref" href="#fnref:p79-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p83-1">
+<p>In Jolly’s critical edition he gives an important variation of r&lt; tiding for x, 44.</p>
+<p>Instead of Urfras he give; Chotfas and he does not make any mention of Khasas.</p>
+<p>But our author men­ tions Khasas elsewhere according to Jolly’s text, and that too as a degraded tribe of Kshatriyas (x, 22).</p>
+<p>The mention of Chotfas in the place of Utfras does weaken the argument to a certain extent.</p>
+<p>At the same time the reading chosen by Jolly is not to be entirely relied upon. Out of nine manuscripts which he collated, only two give the reading he has given; while there are two which give Urfras, and three give a reading nearer to Udras than to Chorfas. is not to find out the date of contact or acquaintance of the two countries, but the probable reason of their mention by Manava-dharnui-shastra.&#160;<a class="footnote-backref" href="#fnref:p83-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p88-1">
+<p>it is true that Batidhayana prescribes a penance for those who would migrate to the country of the Karask&amp;ras which is a part of Dekkhan, but he prescribes it also even for those who lived in almost all parts of Northern India excepting Madhyadesha.&#160;<a class="footnote-backref" href="#fnref:p88-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p90-1">
+<p>See his treatment of theft, adultery, and treatment of other castes by the Brahmanas 10He says: “ Neither the study of the Veda, nor liberality, nor any (self-imposed) restraint, ever bring rewards to a man whose heart is contaminated by sensuality.”&#160;<a class="footnote-backref" href="#fnref:p90-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p90-2">
+<p>If one wishes to find out the moderation of our writer we should only compare his views on adultery and rape with those of Vasishfha. Our writer prescribed death only in one extreme case, while Vasish/ha prescribes death at almost every imagin­ able place. Compare also the rules given by our author regard­ ing the disposition of treasure-trove.</p>
+<p>Perhaps in the advocacy of moderation Buddhism had influence on him, or the age may have become more hum.me through the teaching of Buddha, and our author might have unconsciously caught the spirit of the age.</p>
+<p>He condemns for example the slaughter of animals, advises abstinence from meat of any kind.</p>
+<p>Even in the matter of sacrifices he regards slaughter as unnecessary.&#160;<a class="footnote-backref" href="#fnref:p90-2" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p90-3">
+<p>A good example is afforded by his treatment of the matter of the Levitical marriage or appointment of the brother-in-law to *' raise up seed ” to his deceased brother’s widow, the Niyoga ix, 64-70.&#160;<a class="footnote-backref" href="#fnref:p90-3" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p92-1">
+<p>In this chapter and in several others, Western scholars are likely to think that i am answering some imaginary arguments. But I am not.</p>
+<p>On account of some unhappy mistakes by some Western scholars, and on account of their words passing as au­ thority, a host of beliefs have sprung up in the minds of In­ dians educated in English, who often display a lack of judg­ ment in their estimate of the work of European scholars.</p>
+<p>And these beliefs often find their expression in the vernacular Ik ra ture or through the English newspapers conducted by educated Hindus, which have their influence on the masses. h Our writer has misused the word varna in one place. speaks of fifteen varna in x, 31, where he simply meant fifteen jatis.</p>
+<p>The commentators have noticed this incongruity and have given the readers the proper warning.&#160;<a class="footnote-backref" href="#fnref:p92-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p93-1">
+<p>Great confusion has been created by vain analogies,</p>
+<p>White races came in contact with dark races in America as they did four thousand years ago in India, and attempts are made to discover the “ color prejudice ” in every document of this an­ cient land.</p>
+<p>Still more confusion is created by the various mean­ ings which the word “ iry a ” acquired in India and which the word “Aryan” acquired in the Western World.</p>
+<p>The word&#160;<a class="footnote-backref" href="#fnref:p93-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p93-2">
+<p>arya ” was never used in Tndia in the sense of the word&#160;<a class="footnote-backref" href="#fnref:p93-2" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p93-3">
+<p>race” (if we take the word "ra ce” in its larger sense).</p>
+<p>The conception of race is a very modern one if it exists in any definite form at all.</p>
+<p>Ethnologists with all their labor do not yet know what the word really means, and if we interpret the Indian documents with modern or foreign ideas iri our minds, the result will be a mischief to science and social institutions.&#160;<a class="footnote-backref" href="#fnref:p93-3" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p96-1">
+<p>rupees because he went to a Mlcchcbha country, and the latter was fitted one hundred and twenty rupees because he went to an arya country, but crossed the sea, and did not observe proper ceremonial on the way.&#160;<a class="footnote-backref" href="#fnref:p96-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p96-2">
+<p>do not think that the words of these passages mean lanfuages of the Turanian or the Dravidian group.</p>
+<p>They cannot e so interpreted, unless we add a good deal of modern fancy to the statements of the original.&#160;<a class="footnote-backref" href="#fnref:p96-2" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p96-3">
+<p>am of the opinion that at this time there was no such caste as Dasyus, but the word had become a classical term of&#160;<a class="footnote-backref" href="#fnref:p96-3" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p99-1">
+<p>they were looked upon unfavorably, much as natives who were heretics were ret arded, or, again, much as Englishmen of the last century regarded Dissenters.&#160;<a class="footnote-backref" href="#fnref:p99-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p101-1">
+<p>The phenomena of springing up of new theories have not entirely disappeared from India yet</p>
+<p>For the amusement of my readers. I may well record some theories, regarding the origin of some new nationalities or tribes which have made their ap­ pearance in the Maratha country, and which arc still current among the folks there,</p>
+<p>t have heard of a theory o; the origin of the Parsis from a Brahman a woman who married a man of&#160;<a class="footnote-backref" href="#fnref:p101-1" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p102-1">
+<p>hey shall be treacherous, worshippers of the rising; sun, flatterers, and liars</p>
+<p>(I think 1 am correct in recalling all the malicious adjectives.)</p>
+<p>They will worship dogs, their corpse's will receive no cremation, but he devoured bv vultures.</p>
+<p>But inasmuch as these children were progeny of hers they will take to trade, hut will never get the rank of Vaishyas, but will be regarded perpetually as Mleehcbhas. In the Maratha country there are still more fanciful theories about Englishmen, which need not be repeated here. Aiberuni in his work on India speaks of the habit of telling a tale among the Pundits, when they do not have any satis­ factory explanation.</p>
+<p>He lias given the Indian thcorv of the causes of difference of dress and manners between Arabs and Hindus.&#160;<a class="footnote-backref" href="#fnref:p102-1" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="treatment-of-caste-by-the-book.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. TREATMENT OF CASTE BY THE BOOK">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. TREATMENT OF CASTE BY THE BOOK
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

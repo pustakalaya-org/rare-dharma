@@ -1,0 +1,622 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-ic-240769-text/of-written-proof.html">
+<link rel="prev" href="of-witnesses.html">
+<link rel="next" href="of-evidence-by-divine-test.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=62df96ec17"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>15. OF WRITTEN PROOF - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#151-of-written-proof" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+15. OF WRITTEN PROOF
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Principles and Precedents of Hindu Law (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="principles-and-precedents-of-hindu-law.html" class="md-nav__link">
+<span class="md-ellipsis">
+PRINCIPLES AND PRECEDENTS OF HINDU LAW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preliminary-remarks.html" class="md-nav__link">
+<span class="md-ellipsis">
+PRELIMINARY REMARKS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-inheritance.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. OF INHERITANCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-stridhun-or-womans-separate-property.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. OF STRIDHUN, OR WOMAN’S SEPARATE PROPERTY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-partition.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. OF PARTITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-marriage.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. OF MARRIAGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-adoption.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. OF ADOPTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-minority.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. OF MINORITY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-slavery.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. OF SLAVERY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-contracts.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. OF CONTRACTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-the-declaration.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. OF THE DECLARATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-retort-or-recrimination.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. OF RETORT OR RECRIMINATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-the-general-nature-of-evidence.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. OF THE GENERAL NATURE OF EVIDENCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-appeals-and-other-matters.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. OF APPEALS AND OTHER MATTERS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="digression-concerning-trove-and-plundered-property.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. DIGRESSION CONCERNING TROVE AND PLUNDERED PROPERTY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-witnesses.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. OF WITNESSES
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+15. OF WRITTEN PROOF
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="of-written-proof.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+15. OF WRITTEN PROOF
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#151-of-written-proof" class="md-nav__link">
+<span class="md-ellipsis">
+15.1 OF WRITTEN PROOF
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="of-evidence-by-divine-test.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. OF EVIDENCE BY DIVINE TEST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#151-of-written-proof" class="md-nav__link">
+<span class="md-ellipsis">
+15.1 OF WRITTEN PROOF
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-15-of-written-proof">Chapter 15: OF WRITTEN PROOF<a class="headerlink" href="#chapter-15-of-written-proof" title="Permanent link">&para;</a></h1>
+<h2 id="151-of-written-proof">15.1 OF WRITTEN PROOF<a class="headerlink" href="#151-of-written-proof" title="Permanent link">&para;</a></h2>
+<p>CHAPTER m</p>
+<p>OF WRITTEN PROOF.</p>
+<p>S e c t io n I,</p>
+<p>Having treated of possession ami witnesses, written</p>
+<p>Genera? Re­ proof is next propounded ; but a writing is o f two descrip- ten proof, tionS, public and private.</p>
+<p>The nature of a public writing lias already been explained ; a: private writing is now treated of: this is of two descriptions,—prepared by the party hintself, and prepared by others.</p>
+<p>That which is prepared by the party himself requires no witnesses : that which is pre­ pared by others requires witnesses.</p>
+<p>The mode of proving these two depends on local and peculiar usages,, as Nare.da has declared: “ Written evidence is declared to be of two sorts; the first, in the handwriting of theparty himself, which need not have subscribing witnesses j and the second, in that of another person, which ought to be attested: the validity of both depends on the usage established in the countryf.”</p>
+<p>Next is propounded the rule regarding a writing pre-</p>
+<p>Rulareapectpared by others: “ When any matter is mutually agreed meat prepared by others.<sup id="fnref:p286-1"><a class="footnote-ref" href="#fn:p286-1">1</a></sup></p>
+<p>Mitacihara. upon voluntarily, a writing must be drawn out with respect to it, with the insertion [of the name] of the obligor, and duly attested*.” When any agreement is voluntarily entered into, or stipulation made mutually between the creditor and debtor, whether relating to gold or other valuables, then a writing must be executed, fixing the period of payment and the monthly rate of interest, for the purpose of establishing the fact on the expiration of such period; and it must be attested by witnesses of the description already mentioned * W ith the insertion of the obligor,”— in which file obligor is men­ tioned, or in which the name of the obligor is mentioned in writing. am bedSh!</p>
+<p>Or else witnesses of the .description before mentioned ” ^ out 8 may be employed, as appears from the following text of the Smriti: “ For the purpose of proving any act done by the party transacting it, witnesses may be relied upon in judicial proceedings.</p>
+<p>The act of a: party may be good without a writing-}-.'” 'Distinguish.</p>
+<p>Moreover, “ The year, month, fortnight, day, name, ing trmrlts tin he inserted in a tribe, family, -scholastic title, the pames of the parties’ fawriting. thers, &amp; c. must be specified</p>
+<p>The year,— twelvemonth. The month,—as (Jlieyt and the like.</p>
+<p>The fortnight,—-the light or dark half of the month, The day,— the first or other day of the moon’s age.</p>
+<p>The name,— the name of the creditor and of the debtor.<sup id="fnref:p287-1"><a class="footnote-ref" href="#fn:p287-1">2</a></sup><sup id="fnref:p287-2"><a class="footnote-ref" href="#fn:p287-2">3</a></sup></p>
+<p>Of written Proof. familyj— descended from Fctshistha or other stock : with these, that is. to say, with the year, &amp;c. it must be distin­ guished ; also with the scholastic titles, as the title of Buhohrickha or Kutha, assigned as the mark of distinction for reading's portion of the Vedas.</p>
+<p>The names of the parties’ fathers,..-that is, the names of the fathers of the creditor and debtor.</p>
+<p>By the term “ &amp; c.” is intended the nature of the subject matter, the occupation [of the parties].</p>
+<p>The meaning, connected with what went before , is, that the writing should be distinguished by these characteristics.:</p>
+<p>An agreement having been executed, the debtor should obUtf* sign his name with Ids own hand, and should add, 14 what is jertl* A® writabove written is agreed to by me the son of-such a one. matter having been stipulated between the creditor and deb­ tor, and the -agreement having been determined and executed, the debtor, that is to say, the obligor, should subscribe his name with his own hand, and should moreover add or insert in the instrument, that what is above written is agreed to or approved by him the son of such a one. 6 “ The witnesses also, being equal, should write with</p>
+<p>The witnesses also should their own hawds^ specifying the names of their 'lathers, ‘ l&gt; subscribe, being such a one, am witness to this matter|v’ * Those per­ sons who are specified in the instrument as being witnesses should each, having specified his own and his father s name, individually write with his own hand, that be, such a one, ,Oevadutta or the like, is a witness in the matter in question.<sup id="fnref:p288-1"><a class="footnote-ref" href="#fn:p288-1">4</a></sup></p>
+<p>Being equal, signifies equality in point of number and quali­ fications. curved w4b™</p>
+<p>7. If the debtor or the witnesses be ignorant of the art of the parties and writing, then the debtor and each of the witnesses by means are ignorant of of others, in presence of all the witnesses, must cause to be the art of writwritten their assent, as Nareda lias declared: * That, deb­ tor who is ignorant of the art of writing, shall cause to be written his assent; or if the witness is ignorant, by means of another witness, in presence of all the witnesses*.” More­ over : “ The scribe must enter this: being solicited by both parties, by me the son of such a one, this has been writtenf."</p>
+<p>The scribe, being solicited by both parties, that is to say, by the obligor and obligee, should write at the foot of the instru­ ment : By me Bevadutla,, or other name, the son of Vishnamitra, or other name, the above has been written. Of » writ,</p>
+<p>A writing prepared by the party lumself is now treated ing- executed by thaparty him- ot.</p>
+<p>But every document, which is in the handwriting of the party himself, is considered as sufficient evidence even without witnesses, unless obtained by force or fraud J,”</p>
+<p>That instrument which has been executed by the obligor with his own hand, has been declared by Menu and other sages to constitute proof without witnesses, provided it were<sup id="fnref:p289-1"><a class="footnote-ref" href="#fn:p289-1">5</a></sup><sup id="fnref:p289-2"><a class="footnote-ref" href="#fn:p289-2">6</a></sup> not obtained- by means of force and lesion*. By force,—vio­ lence. By lesion,—that which is effected under the influence of fraud, avarice, anger, fear, intoxication, &amp;e— provided it was not obtained by these means. 1Vanda also has de­ clared: «* That writing is not proof, which is.executed by a person intoxicated, by. one under duress, by a female, by. a minor, and that which is effected-by force, and by intimida­ tion, and lesion j-.” 9. And a writing executed by the party himself, or by means'of another, should, specify whether it is accompanied be drawn out, or;unaccompanied. by a pledge, should be drawn out accor­ ding to peculiar local usages, and should not be .deficient with respect to the import and language. Tins is all that is re­ quisite. It is not necessary that its conditions should be expressed in classical - or provincial language; a.s .JSdreda has said: “ That which is 'not. adverse to peculiar local usages, and declaratory of the nature ot the transaction of a pledge. That instrument is termed-proof, which is .connect­ ed -in import and language!..*</p>
+<p>Transaction signifies.mak­ ing ; the transaction of a pledge, the making a pledge; its nature,- whether a simple deposit, or usufructuary, or for a specified, period-. Declaratory,-—making manifest.</p>
+<p>Such<sup id="fnref:p290-1"><a class="footnote-ref" href="#fn:p290-1">7</a></sup> is the meaning of the tennis: declaratory of the nature of the transaction of a pledge. Connected in import and language the import and the language—the terms in which these are preserved in due order. By this is meant " connected in import; and language*.” Such a writing is proof. Here it is not requisite, as in the case of a public and royal instru­ ment, that it should be expressed in classical language. A bonded 10. In treating of the instrument, it may be mentioned, debt claimable from the son that the debt specified therein should be discharged by three and grandson of the obligor, persons</p>
+<p>A debt specified in writing must be paid by three persons alone ( - as in the case of a debt contracted in the presence of witnesses, it must be paid by three persons, so in the case of a bonded debt, it, must be paid by the obligor, his son, and grandson, but not by the fourth in descent, or those after him. This is ordained.</p>
+<p>Should it be objected, that a text has already declar - Objection answered. ed universally: K By sons and grandsons, a debt must be discharged^,” by which it is already provided, that a debt must be paid by three persons, it is admitted: but the above text has been propounded to preclude the supposition, that in the case of bonded debts, there is, in another text,, any exception to the precept. Thus, having treated of the nature of a bond, it. has been declared by Caty ay ana: “ Such con­ tracted by the ancestors must be discharged after the lapse<sup id="fnref:p291-1"><a class="footnote-ref" href="#fn:p291-1">8</a></sup> of time* * * §.” S?«c/t alludes to the bonded debts.</p>
+<p>The debts of the ancestors must be discharged by their representatives, even though a long time may have elapsed.</p>
+<p>Here by the</p>
+<p>Thetexthas been recited to use of the plural number “ ancestors f and the mention of the exonerate the fourth in. «ielap&#36;e of time, it might be inferred that the debts must be scent; discharged by the fourth in descent, and those after them. Moreover, the text of Hareeta, “ He will ebtain payment who holds a bondfHere also il might be inferred, from the general mention respecting the payment of the debt to any person holding a bond, that by the fourth in descent, and those after them, payment should be made. To obviate such a supposition, the above text has been properly recited. The two last-mentioned texts must be reconciled to the in - junction of Yogeeshwara,</p>
+<p>He states an exception: “ A pledge may be enjoyed</p>
+<p>Case in until the debt is repaid}:.”</p>
+<p>This text has been recited, lest fourth and it should be supposed, from the number being limited to three, wut may ad. that in the case of a bonded debt, accompanied by a pledge, be J'ust tlledebti’ who is exempt from the payment is also not entitled to re­ deem the pledge; arid it implies, that until the debt is dis­ charged by the fourth or fifth in descent, the pledge may be enjoyed: it follows, that the fourth, or those after him in de­ scent, are entitled to. adjust a debt accompanied by a pledge. Should it be objected, that this exception is superfluous, from the occurrence of a former text," An usufructuary pledge§<sup id="fnref:p292-1"><a class="footnote-ref" href="#fn:p292-1">9</a></sup><sup id="fnref:p292-2"><a class="footnote-ref" href="#fn:p292-2">10</a></sup> 'ff&amp;it-</p>
+<p>Mitacshara.</p>
+<p>is not forfeited*,* it is replied, that were it not for this ex­ ception, that text might be considered to extend to three persons only.</p>
+<p>All this is irrefragable. A new in-</p>
+<p>Having disposed of incidental topics, the original be'"xeeut^Tn subject is now reverted to.</p>
+<p>“ An instrument being in anobwtbe intent tber country, or badly written, or destroyed, or effaced, or of the parties.</p>
+<p>sj-0]en or torn, or burnt, or divided, he shall cause another to be executed*}*.”</p>
+<p>By this text it is directed, that he shall execute another when 'the original instrument is insufficient to prove the transaction ; and its insufficiency to prove the transaction consists, as declared, in its being in another country, or in its being badly written, See. Badly written, signifies, when the writing is had, inconsequence of the words or characters being written in a corrupt, equivocal, or unin­ telligible manner. Destroyed,—by lapse of time. Effaced,— in consequence of the ink having become pale, or by other means, when the writing is rubbed out.</p>
+<p>Stolen,—by thieves or others. Torn,—-pulled to pieces.</p>
+<p>Burnt,— by fire.</p>
+<p>vided,— split into tw o; and this holds good by the consent of the plaintiff and defendant. Mode Of pro.</p>
+<p>“ But if they disagree, and the instrument be in a S'partoob- country remote from the scene of litigation, a period of time ject to the me- cajou]ate(j wjth reference to the distance must be allowed for ClltlOH. 01 ft new iiistru-</p>
+<p>^ pro(j uction: or if the instrument be in a distant, country, or destroyed, the case may be decided by having recourse to witnesses, as Ndreda has declared: “ In the case of an in -<sup id="fnref:p293-1"><a class="footnote-ref" href="#fn:p293-1">11</a></sup><sup id="fnref:p293-2"><a class="footnote-ref" href="#fn:p293-2">12</a></sup> strument being deposited .in-another country, or destroyed, or badly written, or stolen.</p>
+<p>Should it be in existence, time must be allowed: slionid it not be in existence, ocular evi­ dence must be resorted to* * * §, ” A period of time must be allowed for the purpose of producing an instrument which is in ano­ ther country, in existence, and forthcoming. But should it not be in existence, and not 'forthcoming, the ease must be de­ cided by having recourse to the ocular evidence of such wit­ nesses as have formerly seen it.</p>
+<p>But where there are no such witnesses, the decision must be&gt;according to a divine test j as appears f rom the text, “ Recourse must be had to a divine test, in a case where there is no writing orwitnesscsf.”</p>
+<p>And this relates to a private document; the same what Is term, rule is applicable to an official documffiSt, but there is this distinction</p>
+<p>“ In all cases, that is termed an official docu­ ment, which is signed with the king’s hand, and sealed with his seal in witness -thereof</p>
+<p>Another species of official document has been de-</p>
+<p>Ofafiwntrfkied by Vriddha. Vasistka: “ That is termed a decree, sWt which comprises the matter adduced to be proved, 1 he an­ swer, the pleadings, and the decision, sealed wit!) the royal seal, and signed by the chief judge and others.</p>
+<p>The sub­ ject matter being proved, he shall give the decree to the<sup id="fnref:p294-1"><a class="footnote-ref" href="#fn:p294-1">13</a></sup> 278</p>
+<p>Mitacshara. hands, that they* being sons of such and such persons, ap­ prove the judgment; from the following text of Menu: “ Those assessors who are there present, conversant in the holy texts, shall give their signature under their own hands, according to the rule for writings4.” The case is not. dives­ ted of embarrassment, unless all the assessors are unani­ mous, as Nareda has declared: “ Where all the assessors are unanimous in opinion that [such a decision] is right, the case is divested of embarrassment; otherwise, it remains embarrassed]-.*</p>
+<p>This applies to a suit consisting of four divisions, from the text:</p>
+<p>“ That which establishes the thing to be proved, which consists of four divisions, and which bears the royal seal, is termed a decree pro}-” Of an unfa-</p>
+<p>But where there is a loss [of the suit], “ as in the vourable five cases, One who contradicts, a prevaricator, one who does not attend, one who stands mute, and one who being summoned absconds^;” in such cases there is not a favou­ rable decree, but a decree contra.</p>
+<p>This is [awarded] for the purpose of adjudging amercement at a future period|J.<sup id="fnref:p295-1"><a class="footnote-ref" href="#fn:p295-1">14</a></sup> But a decree pro is for the purpose of establishing a plea of former judgment This is the distinction.</p>
+<p>He next treats o f the means of clearing up doubt from a document.</p>
+<p>“ In a disputed case, the document must doubt front a be proved by the band writing of the party or the like, by cument. reasonable inference, by evidence of the contract which the instrument records, by a peculiar mark, by connexion and dealings of the party, by the contents of the document, or by previous recourse to measures for recovery*.”</p>
+<p>The ascertainment of the fact, whether a document is genuine or fabricated, may be by those who wrote it.</p>
+<p>The meaning is, that a document may be proved by means of another docu­ ment written by the same person, and if the writing assimi­ lates, this is one method of [clearing up.] From the term &lt;f or the like” must be understood the comparison of the handwriting of the attesting witnesses and the scribe, by means of other documents.</p>
+<p>Reconcilement to means of pro­ bability, is the meaning of the term “ reasonable ini ference reconcilement of the relation between the proper­ ty, and the time, place, and persons, that at such a time, and in such a place, such a person is likely to have possessed so much property.</p>
+<p>This is what constitutes reasonable, inference.</p>
+<p>B y evidence, means, that of the attesting witnesses. B y apeeuliar mark, some distinguishing mark, such as sri, &amp;c, B y connexion,— that is, the former relation of money transactions between the parties on account o f mutual<sup id="fnref:p296-1"><a class="footnote-ref" href="#fn:p296-1">15</a></sup></p>
+<p>Mitaeshara. winning party §.” The assessors also shall give it under their confidence; and by inference is also.implied the considera­ tion as to the probability o f the receipt of so much property from such p person.</p>
+<p>These are the means, and the import is, that by these means doubt attaching to a document may be cleared up.</p>
+<p>But where the doubt as to a writing cannot be cleared up, there recourse must he had to witnesses for the purpose of decision, as Catyayana has declared " Where a document is impugned, the claimant must adduce the witnesses named therein’ .”</p>
+<p>This text relates to a case where the witnesses are forthcoming.</p>
+<p>But where they are not forthcoming, the text of II'areeta applies: “ Having im­ pugned a document, by saying, This document was not exe­ cuted by me, but has been fabricated by him, the decision must be by divine testf M od e o f p ro- SSefuorir8 answer to the question, what is to be done after the XT’-pe the” * 4oabt h®8 been cleared up, and payment caused to be made of whole debt at tjie jf the debtor should not be able to discharge the oncewhole debt, he replies; “ The debtor, having- paid by degrees, shall record [the payments] on the back: of the document, and the creditor shall write with his own hand the amount of the receipts &#36;.* If the debtor is unable to discharge the whole amount of the debt, then, having paid by degrees, accord­ ing- to his ability, lie shall record on the back of the original document, So much has been paid by me ; or the creditor<sup id="fnref:p297-1"><a class="footnote-ref" href="#fn:p297-1">16</a></sup><sup id="fnref:p297-2"><a class="footnote-ref" href="#fn:p297-2">17</a></sup> shall account, on the back of the original document, for the sums realized or received by him, and record that so much has been repaid to him.</p>
+<p>In what manner? By a record of his own hand, or under his own handwriting ; or the credi­ tor should give to the debtor a written receipt for what has been repaid, drawn up in his own handwriting. 20. He next proceeds to declare how the document should be disposed of, the whole debt being discharged. “ Having £ £ « * • * * • discharged the whole debt, he should tear up the writing, or cause another to he executed for acquittance*.”</p>
+<p>Having discharged the debt, whether by degrees or all at once, he should tear up the original writing.</p>
+<p>But if such writing be in an inaccessible country, or be destroyed, then, for acquit­ tance or putting an end to the debtorship, the debtor should cause the creditor to execute another writing, and in Hke manner the creditor should give to the debtor a deed of ac­ quittance.</p>
+<p>This is the meaning.</p>
+<p>He. next declares what is to be done on the discharge of a debt attested by witnesses, loan should * T h e repayment of an attested debt should be attested"}" * mm also. One should repay an attested debt in the presence of its for­ mer witnesses.</p>
+<p>Thus ends the chapter oi documentary evi­ dence.<sup id="fnref:p298-1"><a class="footnote-ref" href="#fn:p298-1">18</a></sup></p>
+<p>CHAPTER YI1I O F EVIDENCE BY DIVINE TEST</p>
+<p>S e c t io n 1.</p>
+<p>The threefold description of human evidence, writ-</p>
+<p><em>Scan pages 286–298 of the <a href="https://www.indianculture.gov.in/rare-books/title=Principles_and_Precedents_of_Hindu_Law:_Being_a.../nid=240769">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p286-1">
+<p>Fivddatandava, SmrUiekmdrki, and Vyavrti&amp;ramiyiic'ha. The tribe,— B r ah m in kal or other. The&#160;<a class="footnote-backref" href="#fnref:p286-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p287-1">
+<p>Yajnyawatcya, cited in the above authorities.&#160;<a class="footnote-backref" href="#fnref:p287-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p287-2">
+<p>Vivadatandava. J Ydjnyawalcya, cited in the Smritrichandricd and Vyavahdramaya-- cha, but uncertain m the Vivadatandava.&#160;<a class="footnote-backref" href="#fnref:p287-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p288-1">
+<p>Alluding to the text cited in verse S. t VMdv.tandam.&#160;<a class="footnote-backref" href="#fnref:p288-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p289-1">
+<p>Vivadatandava,&#160;<a class="footnote-backref" href="#fnref:p289-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p289-2">
+<p>m jnyam ikyd ,. cited in the Vivddatandam , SinritwhandrirA, and Vyavahuramaytidha. t Ydjnyam alcya, cited in the rivddabhangdrnava, Fivddatandava, Sm ritichandrica, and Vyavaharam ayticha.&#160;<a class="footnote-backref" href="#fnref:p289-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p290-1">
+<p>Compulsion by illegal distraint of liberty, or by intimidation of threats and penance o f bodily harm, is duress.</p>
+<p>It vitiates a contract or obligation extorted by its means.— Colebtooke on Obligations and Contracts, Part I. p. 235.</p>
+<p>Lesion, presumptive of imposition Or op­ pression, is a ground of rescinding any contract, executory or executed. — Ibid. p. 234. t Vivadatandam, but Hareeta cited in the Smritiehan'tried. &#36; Vivadatandaoa and Smrttichiiridried.&#160;<a class="footnote-backref" href="#fnref:p290-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p291-1">
+<p>It is not practicable to render a faithful translation of the original in this place, the disquisition being intended to exemplify the rule for forming the Sanscrit compound designated Buhobrihi. t Catydytma, cited in the Fivadatandava. [Skt.] Itatnamra.&#160;<a class="footnote-backref" href="#fnref:p291-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p292-1">
+<p>Vivadatandnva. f Vmramilrodayu.&#160;<a class="footnote-backref" href="#fnref:p292-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p292-2">
+<p>CatyAymm, cited in the VivMataniuva. [Skt.] Cited in the chapter on pledges.</p>
+<p>N S 2&#160;<a class="footnote-backref" href="#fnref:p292-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p293-1">
+<p>A part of the last stanza of the above text.&#160;<a class="footnote-backref" href="#fnref:p293-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p293-2">
+<p>Yajnyawalcya, cited in the Smritichandricd, but Catyayana in the Viv&amp;dutandava.&#160;<a class="footnote-backref" href="#fnref:p293-2" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p294-1">
+<p>Viv&amp;datandava and Vyavuhdrarmyad'ha. t Vied'lalmdam, but Catyaymm cited, in the Vyuvahdramay'ile’ha. &#36; Vasistha, cited in the Vivculatandava, but N&amp;teda in the SmrUichandried, [Skt.] Yivadatandava and SmriCiehandricd.&#160;<a class="footnote-backref" href="#fnref:p294-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p295-1">
+<p>Cited as the text of Catyayana in the Feeramitroduya and Smritkhandrica. f Viv&amp;datandava. X Viv&amp;daiandava, but cited as the text of Vnlmpali in the Smritichandriea. [Skt.] Vivddatandmxi. [Skt.] It was before laid down in Chap. ii. Sec. I. [Skt.] 8, that one who is nonsuited is to he fined; but he does not therefore forfeit all claim to the subject matter, and the text here merely means that a judgment of' nonsuit is to he recorded, with the view of amercing the party in default.&#160;<a class="footnote-backref" href="#fnref:p295-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p296-1">
+<p>Uncertain in the Fivddatandava, but Ydjmjawa/cya cited in the Vte&amp;dabhang&amp;mava, Smritichandrica, and Vyawakaramuyae'ha.&#160;<a class="footnote-backref" href="#fnref:p296-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p297-1">
+<p>Vivadntandava.&#160;<a class="footnote-backref" href="#fnref:p297-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p297-2">
+<p>Ibid.</p>
+<p>J Ibid.&#160;<a class="footnote-backref" href="#fnref:p297-2" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p298-1">
+<p>Yajnyamleya, cited in the Vividatandava, t The Inst stanza of the above text.&#160;<a class="footnote-backref" href="#fnref:p298-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="of-witnesses.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 14. OF WITNESSES">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+14. OF WITNESSES
+</div>
+</div>
+</a>
+<a href="of-evidence-by-divine-test.html" class="md-footer__link md-footer__link--next" aria-label="Next: 16. OF EVIDENCE BY DIVINE TEST">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+16. OF EVIDENCE BY DIVINE TEST
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

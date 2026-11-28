@@ -1,0 +1,788 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-ic-240218-text/index-2.html">
+<link rel="prev" href="book-v-appendix-3.html">
+<link rel="next" href="../lib-ic-241344-text/index.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=62df96ec17"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INDEX - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#index_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INDEX
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Kautilya or an Exposition of his Social Ideal and Political Theory (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-ii-ideas-about-society-state.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. BOOK II / IDEAS ABOUT SOCIETY, STATE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Book III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Book IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. BOOK V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-v-appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+BOOK V · APPENDIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-v-appendix-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+BOOK V · APPENDIX (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-v-appendix-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+BOOK V · APPENDIX (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INDEX
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="index-2.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#index_1" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#index_1" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="index">INDEX<a class="headerlink" href="#index" title="Permanent link">&para;</a></h1>
+<h2 id="index_1">INDEX<a class="headerlink" href="#index_1" title="Permanent link">&para;</a></h2>
+<p>INDEX Abduction— of women, with</p>
+<p>Amatyas - form a bureaucracy ornaments;<sup id="fnref:p329-1"><a class="footnote-ref" href="#fn:p329-1">1</a></sup><sup id="fnref:p329-2"><a class="footnote-ref" href="#fn:p329-2">2</a></sup></p>
+<p>sutra made by Kautilya unces his unmoral policy</p>
+<p>1— 16. Arthasastras—their origin dis-</p>
+<p>Beggary—laws against (ablecussed;</p>
+<p>parts of XJpabodied) beggars —266 67.<sup id="fnref:p330-1"><a class="footnote-ref" href="#fn:p330-1">3</a></sup></p>
+<p>jii Coercion—its place in nature the diplomacy of Canakya and its necessity For the appears from his commenestablishment of political tary of the Mudra-raksasa authority—44-45</p>
+<p>— 8-10<sup id="fnref:p331-1"><a class="footnote-ref" href="#fn:p331-1">4</a></sup><sup id="fnref:p331-2"><a class="footnote-ref" href="#fn:p331-2">5</a></sup> xyv-? .■s^^ y</p>
+<p>[ iv -j Famine relief—measures for</p>
+<p>Heretical propaganda- cheok-</p>
+<p>246-248 ed by the king—269-71 Fines in lieu of mutilations</p>
+<p>Interest—on loans to husbandmen—loan of money F.re regulations compulsory or corn-172 ; interest put possession of implements down at ^ by the Sabh5.</p>
+<p>for putting down fires parva— 173</p>
+<p>—245 Forced labour—161</p>
+<p>Immunities from punishment rorgery of Royal writs—230 of the Brahmana—235-36. Gopas-in charge of revenue</p>
+<p>Judges-appointed the collection and preservation king in all ceiUres_ 2j8.</p>
+<p>of peace</p>
+<p>137-139 ;keep a r9 , their liabilities and detailed census-recordpunishments for miscarriage of Justice—224 Gramxka-his duties and his</p>
+<p>Justice - administration criminal jurisdiction-</p>
+<p>2,8-225 . classes of kw.</p>
+<p>25,' 5° courts—218-9 ; king’s duty Grants-for times of distress of administering Justice-</p>
+<p>2 22-23 Guilds—various kinds existing—regulated by the</p>
+<p>Pradesta—201 ; formation tvantakasodhana commisof—202 ; types of 204-5; Kantakasodhana</p>
+<p>Courts—</p>
+<p>The king—concepts about his their origin, duties and person—80-81 ; his priviconstitution------ 226-229;</p>
+<p>leges—81-85 ; the growth their jurisdiction and funcof his power—86-89 ; the tions—226-234 daily life of the king—- Kantakasodhana laws—their</p>
+<p>90-93 j daily duties 93"94 1 character and administradangers to his life 95-96;</p>
+<p>tion— 73-76;</p>
+<p>their main assasination kings heads— 76-77</p>
+<p>96-97 ; duties of the king Kathasaritsagara—its version</p>
+<p>— 107-8 of the services of Canakya</p>
+<p>Kingly ideals— the vital importance of royalty— 63-54; Katyayana</p>
+<p>Srnrti—its consolidation regal debtedness to the Arthaauthority and measures sastra proved the for it— 300-304 present author— 6</p>
+<p>Kosthagaradhyaksa—his main Kau&#36;ilya—traditions about duties— .64 him ; his work and his</p>
+<p>Kupyadhyaksa—his duties</p>
+<p>Arthasastra ; his aims of</p>
+<p>— 163 life ; his faith in the past</p>
+<p>-4 6 -7 ; his social outlook</p>
+<p>Lobour-regulalion the</p>
+<p>- 4 7 ; his humanity-4 7 5 duties and wag?</p>
+<p>identifies the king’s interlabourers-free and ests with those the free-20 7-J i £ ee labpu"</p>
+<p>p e o p le -6 5 ; his concept ers-com pelled work of law—67-68 ; his idea of according terms justice-68.69;</p>
+<p>,08-9 ; entitled to a share venue collection-141-4° 5<sup id="fnref:p333-1"><a class="footnote-ref" href="#fn:p333-1">6</a></sup> kjv ,«yy.</p>
+<p>evidence and procedurethe trusted advisers of the</p>
+<p>220-31 kin g-104 Law Courts—two classes of;</p>
+<p>Mantri-parisat its constitu-<sup id="fnref:p334-1"><a class="footnote-ref" href="#fn:p334-1">7</a></sup><sup id="fnref:p334-2"><a class="footnote-ref" href="#fn:p334-2">8</a></sup> Nayaka— his duties—119</p>
+<p>Preferance given to kings merchandise— 161</p>
+<p>Prices commodities Paficatantra—refers the</p>
+<p>1 lc science</p>
+<p>Polity</p>
+<p>M gulated-19*<sup id="fnref:p335-1"><a class="footnote-ref" href="#fn:p335-1">9</a></sup><sup id="fnref:p335-2"><a class="footnote-ref" href="#fn:p335-2">10</a></sup><sup id="fnref:p335-3"><a class="footnote-ref" href="#fn:p335-3">11</a></sup><sup id="fnref:p335-4"><a class="footnote-ref" href="#fn:p335-4">12</a></sup></p>
+<p>viii</p>
+<p>Death mutilation and</p>
+<p>Sanitation and sanitary slavery— 234-238 arrangements — 261-263; Purohita—functions of 115-116 appointment of medical men in ordinary times 261;</p>
+<p>m times of epidemic—262; Receipts and Audit— 163-166 adulteration food Kegal authority—its supreme stopped— 262 importance — 58-59;</p>
+<p>its</p>
+<p>Sanr.idhata—1 1 ; : in charge limitations—59-fio;</p>
+<p>rio of receipts— 163 transgrassion of the pri-</p>
+<p>Senapati—his duties— 117 mary institutions and laws</p>
+<p>Severity punishments common to all countriesreligion — interferences</p>
+<p>237-8 ; in India was</p>
+<p>—claimed by the kingmore theoritical than real</p>
+<p>268-71 Relief of distress—174</p>
+<p>Shamasastry—Dr.</p>
+<p>R.—edits Responsibility of officials in the Kautiliya ; his tranpolice matters— 181 slation of the book ; his Revenue collection—controllvaluable introduction dised by the Samaharta and cussing the date of the the Sthanikas, Gopas and book— 1-8,</p>
+<p>Chapter I.</p>
+<p>the</p>
+<p>Pradesta— 137-39 •</p>
+<p>01 oj »</p>
+<p>—discovers the manusfrom land—144.146 cript the</p>
+<p>Artha- Revenue—sources o f — 130sastra and translates the</p>
+<p>M3 ; history of the main works discusges th d sources 01—138-39<sup id="fnref:p336-1"><a class="footnote-ref" href="#fn:p336-1">13</a></sup> ideas as to the origin of state—49 ; its economic society and government foundations — 50-52 ; the —41-43 state not mere police—50;<sup id="fnref:p337-1"><a class="footnote-ref" href="#fn:p337-1">14</a></sup> VJs^vryX Taxes and tolls— 147-162;</p>
+<p>The same mentioned by earliest taxes—148 ; new the Kaniandaka -3 taxes— &gt;'49-50</p>
+<p>Vyavahara—its importance Theft arms—a serious and meaning—67-70<sup id="fnref:p338-1"><a class="footnote-ref" href="#fn:p338-1">15</a></sup></p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0339.jpg" alt="Page 339 of the scan: a picture, a plate or a page with little text." loading="lazy" width="488" height="820">
+<figcaption><strong>Scan page 339.</strong> Page 339 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 329–339 of the <a href="https://www.indianculture.gov.in/rare-books/title=Kautilya_or_an_Exposition_of_his_Social_Ideal_a.../nid=240218">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p329-1">
+<p>3 2 ; abduc-</p>
+<p>130 ; existingin the Jatakas tion</p>
+<p>in the absence</p>
+<p>-—130 ; their qualifications husband, 232.</p>
+<p>and office— 130-31 ; their Accidental income— 162.</p>
+<p>qualities examined— 13 1. Adhyaksas— 121.</p>
+<p>Antaivamsika — duties Administration— its end and</p>
+<p>— 118. aim 279-80 ; king’s active</p>
+<p>Arms—restrictions as to their functions— 281. Contribu-</p>
+<p>carrying— 18 1;</p>
+<p>trade tion to the arts and iudus-</p>
+<p>arms forbidden— i8 i tries 282*84.</p>
+<p>Protection</p>
+<p>Army—constitution</p>
+<p>the</p>
+<p>all</p>
+<p>sections 284-86.</p>
+<p>army, its recruitment and Education— 284-85. AUen-</p>
+<p>auxiliary</p>
+<p>branches— 190* tion to material progress—</p>
+<ol>
+<li>285 86.</li>
+</ol>
+<p>The social good</p>
+<p>Army— its importance— 183 — 286. State and its gradual</p>
+<p>its importants limbs and evolution— 289-95.</p>
+<p>departments— 183;</p>
+<p>the Departments of administration</p>
+<p>armoury and arsenal— iSs; enumerated— 13**35-</p>
+<p>Elephants and weapons for Administrative</p>
+<p>machinery—</p>
+<p>assailing forts 01 defend* its evolution— r ir - i2 ,d e s -</p>
+<p>ing then— 184-85,</p>
+<p>wcacribed. in the Arthasastfa</p>
+<p>pons</p>
+<p>marked</p>
+<p>with</p>
+<p>the</p>
+<p>king’s mark— 185; Infantry Adultery— main items of— 23a;</p>
+<p>— 185-86.</p>
+<p>cavalry— 186; Tape</p>
+<p>women—232;</p>
+<p>chariots— 186;</p>
+<p>Naval violation of the modesty</p>
+<p>elephants—</p>
+<p>force— 187; of minor girls— 232;</p>
+<p>180, Agriculture—efforts for the en-</p>
+<p>ArthasSstia— its discovery, the</p>
+<p>plan coiiTagement</p>
+<p>172—</p>
+<p>of the-</p>
+<p>woik ; the&#160;<a class="footnote-backref" href="#fnref:p329-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p329-2">
+<p>; grants and loans to</p>
+<p>book attubutes</p>
+<p>itseh to Agricultural classes— 172-73.</p>
+<p>Kautilya ; its bhasya ami vedas attached the Branding—of Brahmana Athaiva-veda ; scope and offenders—236 contents of these books; Bureaucracy—in India, its older Arthasastra writers origin and influence— 130schools of teachers and 13T. writers socio-elhical discipline ; some of them Canakya nlti—the literature mentioned in the Viitsyaattributed Canakya, yana Kamastitra— i6-2r, otherwise known as isnucircumstances tending to gupta or Kautilya ; tradi the rise of the Arthasastra tions about him; traditachers— 22—25; the tional origin of the nltis of doctrine of sorrows ; rigothe world. Canakya re-rism in conflict with puted the destroyer hedonism—23-25; pessiof the Nandas, according in ism and its reaction—25to the Puranas.— 1-3 newer teachings, Canakya katha—b y R a v i - Kautilya and his ideas as nartaka, edited and tranto the aims of life—25-28. slated by I)r. N. Lav; ; its Artisans—their guilds, work, account Canakya s wages and disputes—201-6 diplomacy causing the scale of wages—217. downfall of the Nandas Art Government—by —9-12 Kautilya referred&#160;<a class="footnote-backref" href="#fnref:p329-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p330-1">
+<p>by</p>
+<p>Central Executive—its constivarious authors— 1-5.</p>
+<p>tution— x 14 -12 1; itsposi- Alicara—offences constituting</p>
+<p>tion in the administrative —232.</p>
+<p>machinary—i2 i Auditing—very</p>
+<p>regular</p>
+<p>and</p>
+<p>Civil law—the Kautilyian—Hs stringent—165-166.</p>
+<p>origin and character—272-</p>
+<p>its rationalism and Buna—mentions Kautilya and</p>
+<p>broad principles 273 ; the</p>
+<p>claims of women 273 ; 175 his</p>
+<p>A nlv 'aslra—deno- Commerce and Industry— Discipline—its importance to regulation of— 193-200; man and his success in restrictions on— 194 ; openlife—37-39 ing of shops regulated— Disclosure of royal secrets— 195 ; regulation of profits— 232 195 ; cornering checked— Duties of village officials— 196-7; adulteration checked&#160;<a class="footnote-backref" href="#fnref:p330-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p331-1">
+<p>5 7 -9 197 ; weights and measures</p>
+<p>Dvauvarika— 118 — 197-8;</p>
+<p>foreign</p>
+<p>trade — 198-200</p>
+<p>Education—efforts</p>
+<p>the foreign commerce—encourag-</p>
+<p>cause o f ; pensions to the ed ; markets</p>
+<p>for</p>
+<p>home</p>
+<p>learned as well as to those manufactures found out—</p>
+<p>skilled in arts and crafts— 198-200 Cooperation</p>
+<p>enforced</p>
+<p>Emergency measures-2 4 4 ' 4 9 village-life—259-60.</p>
+<p>Emigration—encouraged Criminal</p>
+<p>law—the</p>
+<p>older—</p>
+<p>times of famine—247 222 ; the newer</p>
+<p>code—</p>
+<p>Ethical concepts—ofthehedo- 230-236</p>
+<p>nists and the Lokayatas;</p>
+<p>those</p>
+<p>Kautilya—his Dandi—mentions the Art of</p>
+<p>middle path—35-38 Government—4</p>
+<p>Equitable</p>
+<p>interpretation Defamation of the king re-</p>
+<p>laws and administration of garded as treason— 203</p>
+<p>Justice</p>
+<p>223 Devatadhyaksa—and&#160;<a class="footnote-backref" href="#fnref:p331-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p331-2">
+<p>his</p>
+<p>Expenditure-principles</p>
+<p>and</p>
+<p>raam heads [Skt.] ,6 7-l6« J duties and functions-*? 1 Dharma-concept of-67-68;</p>
+<p>Ro?al Household, Keligithe Dharma-laws—73-75;</p>
+<p>ous establishment, Army important branches of the</p>
+<p>and</p>
+<p>Navy,</p>
+<p>Poor-relief. sam e -74-76.</p>
+<p>PubUc Works'</p>
+<p>Pa&gt;' and Dhuudhirhja—h;s account of</p>
+<p>pensions— 167-175 sioners—their duties and their wages and duties enfunctions—78-70 forced—205-6 Kalidasa—his concepts about the ideal king described in Hedonism—in India; the the Sakuntala—66 basic ideas of hedonists; Kalidasa—familiar with the hedonism identified with principles of the Arthaanti-spiritual teachings; sastra—5 their denial of God and Kamandaka Nitisara—mentheir extremely material tions the great doings of aims—23-28 KLautilya— 3&#160;<a class="footnote-backref" href="#fnref:p331-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p333-1">
+<p>f Profits ”! “ “</p>
+<p>■l - i i</p>
+<p>mntra.ct“^*2o8"io ; Labourhis aims and ideals— 296;</p>
+<p>contrac his definition of the func-</p>
+<p>classes tions of the state— 297</p>
+<p>condition— 2 15 -17 his</p>
+<p>faith</p>
+<p>royalty-</p>
+<p>Land revenue and land policy 297-98 , his dream of a</p>
+<p>-14 4 -4 6 i</p>
+<p>varieties national</p>
+<p>king 298;</p>
+<p>his</p>
+<p>land [Skt.] * 4 5 liberalism 298 5 his place</p>
+<p>Law-Dharma law arm</p>
+<p>its in history-298-99</p>
+<p>division</p>
+<p>219-20 ; law of those for ordinary law and t*on anc‘ functions ioo, the New Tribunalssecrecy of its deliberations&#160;<a class="footnote-backref" href="#fnref:p333-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p334-1">
+<p>l8 . 223</p>
+<p>— io 3-io4 ;its duties and Law—the Hindu conception</p>
+<p>104-109,</p>
+<p>position of-6y-68; sources of laws</p>
+<p>the king not</p>
+<p>bound -6 9 .7 0 ; origin of la w -</p>
+<p>follow</p>
+<p>their</p>
+<p>opinion&#160;<a class="footnote-backref" href="#fnref:p334-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p334-2">
+<p>; legal administration in</p>
+<p>107-109, it had a Presi early times—71-70;</p>
+<p>laws</p>
+<p>dent—100 in the Arthasastra— 71-73;</p>
+<p>Medical department</p>
+<p>of the their character-73-74</p>
+<p>army its organisation and Life—a</p>
+<p>source</p>
+<p>sorrows</p>
+<p>duties</p>
+<p>191 according</p>
+<p>the</p>
+<p>pre-</p>
+<p>Mines-their ownership Arthasastra</p>
+<p>writers—</p>
+<p>the king rS 157 ’ 20'25</p>
+<p>must not be with*</p>
+<p>working— 257 o out joys according to the</p>
+<p>Monopolies and Royal lan d s- Kamasutra and Kautilya</p>
+<p>154-150 , mines</p>
+<p>-56-157 25-28;</p>
+<p>the</p>
+<p>objective of</p>
+<p>Mricchakat.ka-mentions</p>
+<p>_Canakya as a great hero— 1 Loans—of corn and money to</p>
+<p>Mudra-raksasa—gives an agriculturists— 170-3</p>
+<p>account of the downfall of Lokayatas—their views</p>
+<p>and</p>
+<p>Nandas</p>
+<p>and</p>
+<p>the their</p>
+<p>concept of life—</p>
+<p>accession</p>
+<p>Candra-</p>
+<p>gupta—7; T4&gt; l5 28-30 ; they denounce the Vedas and Vedic rites and deny G od-38-30</p>
+<p>Nagaraka-duties o f - 2 S4-5</p>
+<p>Nandas—their downfall attri­</p>
+<p>buted to the diplomacy of Mallinatha—famliiar with the</p>
+<p>Kaufilya—3, 6 principles of the</p>
+<p>Artha-</p>
+<p>Navy—organisation of naval sastra—6</p>
+<p>force ; duty of the Mari- Mantrin— 115;</p>
+<p>Mantrmah</p>
+<p>time officials and taxesexist</p>
+<p>apart</p>
+<p>from ’ the</p>
+<p>187-89 ; regulaticn of ports General Council ; they are</p>
+<p>and harbours— 188. Kautilya—4 Princes - protection against Paternalism—the king as the their rebellious conduct father of his people;&#160;<a class="footnote-backref" href="#fnref:p334-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p335-1">
+<p>9 - 0 ; need</p>
+<p>for</p>
+<p>bar growth of such ideals in</p>
+<p>good education India—64-65;</p>
+<p>Kautilya’s</p>
+<p>Kauti1^</p>
+<p>Prison—regulation of and Uie paternalism — 6-;;</p>
+<p>the&#160;<a class="footnote-backref" href="#fnref:p335-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p335-2">
+<p>nso</p>
+<p>duties of prison-officials paternal ideals of Asoka —</p>
+<p>225-</p>
+<p>Profits of merchants—regu- Pensions—to officials or their</p>
+<p>110 family, and to</p>
+<p>educated</p>
+<p>lated</p>
+<p>195° m en-173</p>
+<p>Provincial</p>
+<p>government - Police - .rrm rgem em r- « r</p>
+<p>p ^ f u e f - J S 1 i" -■»»»• efficient— 176 ; history of</p>
+<p>; in times the evolution of the ,„t«m</p>
+<p>, , 4 ; the k.ng to&#160;<a class="footnote-backref" href="#fnref:p335-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p335-3">
+<p>3 ; local police, frontier</p>
+<p>, ith0„ , means of police</p>
+<p>and</p>
+<p>regular out-</p>
+<p>livelihood, e.g. the widow, posts—177;</p>
+<p>out-posts</p>
+<p>the orphan and the garrisoned by troops 177; city-police</p>
+<p>and</p>
+<p>village</p>
+<p>diitent</p>
+<p>&gt;7 3 n</p>
+<p>Public works—regular departpolice—178 ; policing of the waste and uninhabited</p>
+<p>ment</p>
+<p>and 178;</p>
+<p>pass-port</p>
+<p>system—</p>
+<p>260-63. 179 , spy — 180 ; carrying of</p>
+<p>public works— 17 4 i regular arms checked —181 ; con-</p>
+<p>organisation ; do</p>
+<p>under fiscation of</p>
+<p>arms— 182;</p>
+<p>Asoka— 17-t</p>
+<p>Greek</p>
+<p>eviwandering about</p>
+<p>in night</p>
+<p>dence—175 forbidden</p>
+<p>112;</p>
+<p>wine-</p>
+<p>q( higher castes mainhouses and hotels watched</p>
+<p>tajned</p>
+<p>and</p>
+<p>enforced— — 180&#160;<a class="footnote-backref" href="#fnref:p335-3" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p335-4">
+<p>0 -7 * rest-mortem examinalions--240 Pradesta-his duties— 119</p>
+<p>Punishments-varieties of and Prasasta—his duties—118</p>
+<p>cruei nature of—234-238 &gt; of the work in his intro- Rural administration—in the duction to the English Arthasatra—256-200; its translation— 1-8 autonomous character— Slaves—210-215 ; slave labour discouraged — 211-12; emancipation compulsory Salt monopoly —161 — 212-13; slave trade dis Samaharta—his duties—1 1 9; couraged—212; their right in charge revenue —210-214 collection and police— Social concepts of Kautilya&#160;<a class="footnote-backref" href="#fnref:p335-4" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p336-1">
+<p>37-3</p>
+<p>detailed;</p>
+<p>his</p>
+<p>primary Social evils—eradication it was more social but also —239-241 paternal—53 , seven consti- Suicide—examination of cases tuen elements of the state of—241 andttheir relative impor- Social order — preservation tance—54 57 jconsolidation vested in the king— 268 69; of the prosperity of—300king to maintain rules of 304 orthohoxy— 269. Opposi- State of Nature—a state of tion to heterodoxy— 269-70 war, prior to the origin of lOCial privileges oi Brahmana society ; views of older guarded—270 writers—42-43 ocial service—maintenance Study of the sastras—the and care of widows, the aged results attainable by man and orphans—264-65 through it—39-40 social duties enforced—265; Succession—to 'he throne to neglect family-duties carefully regulated punished—265-66 ; monaswicked princes tic propaganda checkedremoved— 100-102; usur- 2'j 5-6 pations by ministers de- Jornadeva suri—refers to the nounced—102-103; the work Kautilya and duty of ministers— 102-104; derives his principles from types 0i regal authoritythe same book—6 105-6; adoption and SPy system—spies in various Niyoga — 105-6; Kulaguises— 180 sarigha—-106. rotriyas — grants them 173; special privileges enjoyed by them , their fiscal privileges-173 I,ldirect taxati0" “ ,SC&gt;l61 5 State—its origin according to taxes on commeice, Kautilya-47 : the king in »rtisi*ns workmenrelation to the state—49&#160;<a class="footnote-backref" href="#fnref:p336-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p337-1">
+<p>5° " 1 5 -</p>
+<p>w*ne requisites of a prosperous</p>
+<p>gambling— 153 offence—232 Torture — judicial employ- Wages—regulated by govern-&#160;<a class="footnote-backref" href="#fnref:p337-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p338-1">
+<p>ment of— 221</p>
+<p>meiit—</p>
+<p>205;</p>
+<p>disputes Town government— 252-254;</p>
+<p>settled by experts—205-6; totyn regulations— 253-4</p>
+<p>laws against lowering of— Treason—law</p>
+<p>of—its</p>
+<p>origin</p>
+<p>2f)g.6 and stringency</p>
+<p>253; 23^ j</p>
+<p>Weights</p>
+<p>and .measures—re chief offences—232</p>
+<p>gulated</p>
+<p>officials-</p>
+<p>197-98 Visnugupta, an asironomer— Var'amihira—refers to one.</p>
+<p>Yajdavalkya smrti—its</p>
+<p>debtedriess to the Artha Visnu Parana -records tradi-</p>
+<p>; astra</p>
+<p>proved tion</p>
+<p>about</p>
+<p>Canakya’s</p>
+<p>Shamasiistry— 5 destruction of the Nandus</p>
+<p>YuvaiTijr— 117.&#160;<a class="footnote-backref" href="#fnref:p338-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="book-v-appendix-3.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: BOOK V · APPENDIX (3)">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+BOOK V · APPENDIX (3)
+</div>
+</div>
+</a>
+<a href="../lib-ic-241344-text/index.html" class="md-footer__link md-footer__link--next" aria-label="Next: Overview and preface">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Overview and preface
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

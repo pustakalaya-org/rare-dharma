@@ -1,0 +1,923 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-ic-241344-text/manusmrti-discourse-ii-7.html">
+<link rel="prev" href="manusmrti-discourse-ii-6.html">
+<link rel="next" href="manusmrti-discourse-ii-8.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=62df96ec17"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>7. MANUSMRTI: DISCOURSE II (7) - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#71-manusmrti-discourse-ii-7" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+7. MANUSMRTI: DISCOURSE II (7)
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Manu-Smrti: The Laws of Manu with the Bhasya of Medhatithi Vol. I, Part II (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="manusmrti-discourse-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. MANUSMRTI: DISCOURSE II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="manusmrti-discourse-ii-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. MANUSMRTI: DISCOURSE II (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="manusmrti-discourse-ii-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. MANUSMRTI: DISCOURSE II (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="manusmrti-discourse-ii-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. MANUSMRTI: DISCOURSE II (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="manusmrti-discourse-ii-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. MANUSMRTI: DISCOURSE II (5)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="manusmrti-discourse-ii-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. MANUSMRTI: DISCOURSE II (6)
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+7. MANUSMRTI: DISCOURSE II (7)
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="manusmrti-discourse-ii-7.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+7. MANUSMRTI: DISCOURSE II (7)
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#71-manusmrti-discourse-ii-7" class="md-nav__link">
+<span class="md-ellipsis">
+7.1 MANUSMRTI: DISCOURSE II (7)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="manusmrti-discourse-ii-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. MANUSMRTI: DISCOURSE II (8)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#71-manusmrti-discourse-ii-7" class="md-nav__link">
+<span class="md-ellipsis">
+7.1 MANUSMRTI: DISCOURSE II (7)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-7-manusmrti-discourse-ii-7">Chapter 7: MANUSMRTI: DISCOURSE II (7)<a class="headerlink" href="#chapter-7-manusmrti-discourse-ii-7" title="Permanent link">&para;</a></h1>
+<h2 id="71-manusmrti-discourse-ii-7">7.1 MANUSMRTI: DISCOURSE II (7)<a class="headerlink" href="#71-manusmrti-discourse-ii-7" title="Permanent link">&para;</a></h2>
+<p>VERSE CLXLIV. I n the presence op his Teacher, he should alw ays have</p>
+<p>INFERIOR FOOD, DRESS AND APPAREL; HE SHOULD RISE</p>
+<p>BEFORE HIM, AND GO TO SLEEP LATER.— (194)</p>
+<p>Bhasya.</p>
+<p>‘In the presence of his Teacher’—he should eat— 1 inferior’— i.e., less</p>
+<p>‘food.’</p>
+<p>This ‘ inferiority ’ of the food may be some­ times in quantity, and sometimes in quality ; that is to say, if he happen to obtain as alms such food as is richly cooked and mixed with butter, milk and vegetables, then he should not eat it,—if his Teacher has already eaten food of not the same quality, or when he is eating with his Teacher, or if equally rich food has not been prepared in the Teacher’s house. If similar food has been got ready for the Teacher, then he should reduce the food he himself eats.</p>
+<p>As regards dress, if the Teacher’s happens to be woolen, the pupil should wear cotton.</p>
+<p>This also should be</p>
+<p>‘ Apparel ’—ornaments, toilette, etc. inferior.</p>
+<p>‘ Always i.e., even after the period of studentship.</p>
+<p>It is in ^ iew of this that ‘ apparel ’ has been added; for the Religious Student there could be no adornment, etc.</p>
+<p>‘ He should rise before him ’—i.e., from the bed, at the end of night; or from the seat, after he has understood that it is time for the Teacher to rise ; he should rise before his Teacher.</p>
+<p>‘ He should go to sleep ’—retire to bed, or take his seat__ * later ’—i.e., after the Teacher has gone to sleep.—(19i)</p>
+<p>VERSE CLXLV</p>
+<p>SHOULD</p>
+<p>NOT LISTEN TO AND</p>
+<p>CONVERSE WITH (HIS</p>
+<p>Teacher), w hile lying down;</p>
+<p>nor while seated, nor</p>
+<p>WHILE EATING, NOR While STANDING, nor WITH his face turned away.— (195) VERSE CLXLVT : RULES OBSERVED T5T RELIG IOUS STUDENT</p>
+<p>Bhasya.</p>
+<p>‘ Listen to ’—i.e., listening to the words of the Teacher, when the latter calls him and directs him to do some work.</p>
+<p>‘ Converse with ’—i.e., holding conversation with the teacher.</p>
+<p>‘ Listening ’ and ‘ conversing ’ form the copulative compound ‘ pratishravanasambhdse.’</p>
+<p>‘ While lying clown ’ ;—i.e., with his body reclining upon his own bed.</p>
+<p>‘ Na samacharet ’—should not do.</p>
+<p>‘ Nor while seated '—upon a seat.</p>
+<p>‘ Nor while eating, nor while standing,’—i.e., standing up­ right in one place, without moving.</p>
+<p>‘ Nor with face turned away ’—i.e., with face averted from the direction in which the Teacher may he looking.—(195)</p>
+<p>VERSE OLX'LVT H e should do (these) standing, w hen the teacher is</p>
+<p>SEATED ; ADVANCING TOWARDS HTVt, WHEN HE IS STANDING</p>
+<p>GOING FORWARD TO HIM, WHEN HE ADVANCES; AND RUNNING</p>
+<p>AFTER HIM, WHEN HE RUNS;— (1 9 6 )</p>
+<p>Bhasya.</p>
+<p>[The question arising ]—“ How then is he to listen to and converse with the Teacher r"—the Text answers:</p>
+<p>V hen (lie Teacher gives hi&gt; directions seated, then the pupil should rise from his seat, and do the ‘ listening and conversing while standing.</p>
+<p>‘ Advancing towai'ds him, when he is standing ’;</p>
+<p>when the Teacher gives his orders standing, the pupil should advance towards him a few steps.</p>
+<p>‘Going forward to him. when he advances —i.e., going up to the teacher.</p>
+<p>The prefix ‘ prati ’ 1ms the sense of being lace to face.</p>
+<p>‘ When he runs’—moves ydth force; he should run behind him. 4 9 S</p>
+<p>MANUSMRTI : DISCOURSE II</p>
+<p>VERSE CLXLVII Racing h im, when the teacher has his pace averted;</p>
+<p>GOING NEAR HIM, WHEN THE TEACHER IS AT A DISTANCE;</p>
+<p>BOWING LOW, WHEN THE TEACHER IS LYING DOWN, AS ALSO</p>
+<p>IF HE IS STANDING CLOSE BY.— (197)</p>
+<p>JShasya.</p>
+<p>‘ 77 hen the teacher has his face averted—the pupil should sit lacing him ; that is, it the Teacher happen to have his face turned the other way when he gives his directions, the pupil should go over to the side facing the teacher and then do the aforesaid (listening and conversing).</p>
+<p>‘ When the teacher is at a distance,’—the pupil should go near him, approach him.</p>
+<p>When the teacher is seated, as also when he is lying down, the pupil should how down—humbly bend his body low.</p>
+<p>‘ Nideshe’ means ‘ close by’; when he is sitting close by, then the aforesaid acts should he done after bowing low.—(197)</p>
+<p>VERSE CLXLVII I W hen near nis rJ eaciier, his bed or seat should always</p>
+<p>BE LOW ; AND WITHIN SIGHT OF HIS TEACHER, HE SHOULD</p>
+<p>NOT SIT AT EASE.— (198)</p>
+<p>Hhasija.</p>
+<p>‘Low’—not high ; i.e., low in comparison with theTeacher’s.<sup id="fnref:p247-1"><a class="footnote-ref" href="#fn:p247-1">1</a></sup><sup id="fnref:p247-2"><a class="footnote-ref" href="#fn:p247-2">2</a></sup><sup id="fnref:p247-3"><a class="footnote-ref" href="#fn:p247-3">3</a></sup><sup id="fnref:p247-4"><a class="footnote-ref" href="#fn:p247-4">4</a></sup> V vS f^ /, V VERSE CC : RULES OBSERVED BY RELIGIOUS STUDENT</p>
+<p>AVERSE CLXLIX E ven b e h in d the T eacher’s back, he should not pronounce</p>
+<p>HIS MERE NAME ; NOR SHOULD HE MIMIC HIS GAIT, SPEECH</p>
+<p>OR DEPORTMENT.— (199)</p>
+<p>Bhasya.</p>
+<p>‘H e should not pronounce ’—should not utter—‘ the teacher's name'</p>
+<p>‘ Mere ’— i.e., bereft of such honorific titles as ‘ TJpadhyaya,' " Achdrya,’ ‘ B h a tta ’ and the like ;—‘ even behind, his back.'</p>
+<p>' Nor should, he mimic ’—should not imitate him, like an actor;</p>
+<p>‘ g a it’— (saying) ‘ thus does my teacher ivalk ’;— '■speech'</p>
+<p>i.e., swiftly, slowly, at a medium pace and so forth;— ‘ deportment ’— ‘ thus he eats,’ ‘ thus he binds liis turban,’ ‘ thus he roams about,’ and so forth.</p>
+<p>hat is prohibited here is imitating the teacher in a joking spirit.— (199)</p>
+<p>VERSE CC W here the censuring or defam ing of his Teacher is</p>
+<p>GOING ON, THERE HE SHOULD EITHER CLOSE HIS EARS, OR GO</p>
+<p>AWAY THENCE TO ANOTHER PLACE.— (200)</p>
+<p>Bhasya.</p>
+<p>‘ ft here'—in whatever place, in the assembly of wicked people,—his teacher’s censuring—setting forth of wrongs really committed by him,—or defaming—attributing to him of evils not present in him—‘ is going on,'—' there ' ‘ he should close his ears'— cover them up with his finger, etc.</p>
+<p>‘ Thence ’—from that place,— ‘he should go away to another place.'—(200)</p>
+<p>VERSE CCI T h'r6i;&lt;ih censure one becomes an ass, and the deeamer BECOMES A DOG ; HE WHO LIVES ON HIM BECOMES A WORM,</p>
+<p>AND HE WHO IS JEALOUS BECOMES AN INSECT.— (2 0 1 )</p>
+<p>Bhasya.</p>
+<p>Tlxis is a statement commendatory of what has been enjoined in the foregoing verses.</p>
+<p>Hence it has to be explained as follows:—</p>
+<p>‘ Through censure ’;—i.e., by listening to the censuring of his Teacher—‘ one becomes an ass the ablative being taken either as denoting cause, or as having the force of the parti­ ciple; parlcadat being construed as ‘ parlvadam shrutva ‘ having listened to censuring.’</p>
+<p>‘ iJefamcr,'—the person listening to defamation is figura­ tively called £ detainer just as one preparing meat has been called the ‘ Killer ’ of the animal.</p>
+<p>As for the act of defaming itself, the prohibition of this becomes naturally implied by the prohibition of hearing it.</p>
+<p>* One who Vices upon’-,—he who supports himself on what he receives from his Teacher ; or one who behaves ill-mannerlv towards him.</p>
+<p>‘ One who is jealous';—who does not brook the rise and advancement of his Teacher and burns within (at its sight).</p>
+<p>The two latter have not been spoken of before this; hence what is said in regard to these is to be regarded as direct injunction.</p>
+<p>‘ Paricada ’ and ‘ parivada,’ both forms—with long as well as with the short l—are correct, according to Panini, 0. 3. 1 2 2 .— (2 0 1 )</p>
+<p>VERSE CCII H e should not offer iun worship to the teacher while</p>
+<p>AT A DISTANCE J KOM HIM; NOR WHEN ANGRY, NOR NEAR A</p>
+<p>If SEATED UPON A CONVEYANCE OR A SEAT, HE</p>
+<p>WOMAN.</p>
+<p>SHOULD COME DOWN AND THEN SALUTE HIM .— (2 0 2 ) ^ &gt; 7 VERSE CCII : RULES OBSERVED BY RELIGIOUS STUDENT</p>
+<p>’ JBhasya.</p>
+<p>What is prohibited here is the act of sending sandal-paint, garlands and other articles of worship through a messenger. It being found possible that one might be prompted to offer such worship by the consideration that ‘ whether one does an act himself or gets it done by another, he is equally the doer in both cases, since the prompter also has been regarded as the agent,’— the present verse prohibits such offering of worship through other persons.</p>
+<p>There is no harm in doing this, either when one is himself incapacitated, or when he happens to be in a different village; for we find people adopting such usage as—when the Teacher has gone to another village, the pupil tells some one who happens to be going to the same village ‘please offer my salutations to my Teacher,’ and this other person goes and salutes him.</p>
+<p>‘ Nor when angry ’ ;—it being impossible for any one to be angry with his Teacher, the meaning is that if one happens to be angry with some one, he should, at the time of offering his obeisance, give up the anger and keep his mind calm. Some people read ‘ kruddham,’ (making ‘angry’ qualify the Teacher).</p>
+<p>‘Nor near ’—in proximity to—‘ a woman ’—his loving w ife; l.e., not while the Teacher is seated near her.</p>
+<p>The entire process of service of the Teacher being meant for winning his favour, anything likely to displease him has been prohi­ bited.</p>
+<p>It is in view of this that the term ‘ woman ’ has been explained as above.</p>
+<p>‘ Conveyance ’—such as the cart and the rest.</p>
+<p>‘ Seal ’—small or large wooden platforms.</p>
+<p>From these one should come down and then salute the Teacher.</p>
+<p>Under verse 119 what was laid down was simply rising from the seat; while here it incoming down from it that is enjoined.</p>
+<p>When one is seated upon a wooden platform, it is possible for him to rise without coming down from it.</p>
+<p>But coming down from the seat is not possible without rising; so that the rising being already implied in the present injunction, what is laid down in 119 becomes superfluous.”</p>
+<p>It is not superfluous; what is meant by it is that when it so happens that the pupil is seated with his face towards one side, and the Teacher approaches from behind him,—as soon as the pupil becomes cognisant of bis approach, he should turn his face towards the Teacher and then rise; and he should not rise and then turn round ; as in so doing the act of turning towards the Teacher becomes intervened by that of rising; and this might displease the Teacher, who would think that ‘ he was rising for some other reason, not for honouring me.’</p>
+<p>Thus the mention of the ‘ seat ’ has its use in both places (here and in 119).—(202)</p>
+<p>VERSE CCIII W hen sitting in the company op his teacher, he should</p>
+<p>NOT SIT EITHER TO THE LEE-AVARD OR TO THE WIND-WARD 01’</p>
+<p>HIM ; NOR SHOULIJ HE SAY ANYTHING IiEYOND THE HEARING</p>
+<p>OP IIIS TEACHER.—(203)</p>
+<p>Bhasya.</p>
+<p>When the wind comes from the side on Avhich the Teacher is sitting to where the pupil sits,—and when it comes from where the pupil sits to when the Teacher is,- these are called ‘ lee-ward ’ and ‘ wind-imrd ’; one being ‘ lee-ward ’ and the other ‘ wind-ward.’</p>
+<p>In either of these fashions one should not sit in the Teacher’s company ; he should sit in such a fashion that he gets the wind sideways.</p>
+<p>‘Beyond Ids hearing ’ ;—i.e., what he cannot hear.</p>
+<p>‘ N othing—with reference either to the Teac her or to other persons.</p>
+<p>‘ He should say ’—nothing, what the Teacher cannot hear, but can see from the moving of the lips that the pupil is saying something.—(203)</p>
+<p>VERSE CCIV H e h ay sit w ith the teacher on carts draw n by oxen,</p>
+<p>HORSES AND CAMELS, ON TERRACES AND ON GRASS-MATS; AS</p>
+<p>ALSO ON REEDMATS, ROCKS, BENCHES AND BOATS.— (204)</p>
+<p>Bhasya.</p>
+<p>The term ‘cart’ is connected with each of the foregoing terms; and the cart yoked with, drawn by, oxen (go), ‘hoi’ses5 0 oshi'ct ) and ‘ camels</p>
+<p>(ustra) is called ‘ gosh rostray a na &gt;n ’; the term ‘ yakta ’ (‘yoked,5 ‘ drawn b y5) being dropped, as in the word ‘ dadhighata (‘ curd-jar’).</p>
+<p>That this is so is clear Irom the fact that it is not possible for two men to ride together on the bare back of the ox, etc.</p>
+<p>If we had the word ‘yana standing by itself, then we might have taken the verse itself as permitting the riding along with the teacher on the bare back of the ox, etc.</p>
+<p>In some places we do find this to be permitted by usage.</p>
+<p>‘ Terrace’—the surface on the top of houses; and in such places sitting with the Teacher is as possible as on the floor of houses.</p>
+<p>‘ &lt; trass-mats '— beds made of grass and leaves, etc.</p>
+<p>‘ Meed-mats ’—beds made of reeds and sticks.</p>
+<p>‘B ocks’—stone-slabs either on the top of hills or else­ where.</p>
+<p>‘ Benches ’—seats made of wood, called ‘ pota,’ ‘ carta,’ etc.</p>
+<p>‘ Boats’ ;—l.e., contrivances for floating on water, which would include rafts and other similar things,—(&amp;04)</p>
+<p>VERSE CCV W hen the T eacher’s teacher haptens to be close by,</p>
+<p>HE SHOULD ADOPT TOWARDS HIM THE SAME BEHAVIOUR</p>
+<p>TOWARDS HIS OWN TEACHER ; BUT UNTIL PERMITTED BY his Teacher, he should n*ot pay respects to his own</p>
+<p>ELDERS.— (205)</p>
+<p>Bhtisya.</p>
+<p>The present verse permits the afore-mentioned behaviour towards one’s Teacher to be adopted in certain other cases.</p>
+<p>Since the whole of the present deals with study, the term &lt; guru ’ should throughout be taken in the sense of ‘ teacher. If the teacher of one’s Teacher happens to be near, he should behave towards him as towards his own teacher.</p>
+<p>‘ When he happens to ho. close by.’—This implies that it is not incumbent upon the pupil to go over to the house of his teacher’s teacher for the purpose of paying respects to him.</p>
+<p>While living in the Teacher’s house,— ‘ until he is perm itted by his Teacher ’—allowed by him to do so,—he should not go to nav respects to his own ‘ elders ’ ;—to his father, mother, Ptc</p>
+<p>This does not mean that when these elders come to his Teacher’s house, he shall wait for the Teacher’s permission before he offers obeisance to them.</p>
+<p>&lt;« Whence do von get this meaning r</p>
+<p>It follows from the fact that one’s parents are the highest obieets of veneration; and as regards the paternal uncle, maternal uncle and other relations, if one salutes them, this does not stand in the way of his proper behaviour towards the Teacher.</p>
+<p>Tor after all, all his efforts are meant to win the Teacher’s favour.</p>
+<p>As regards the order to be observed in saluting the mother, the father and the Teacher, when all these happen to be together —it has already been declared that the Mother is superior'to all’*, and as between the Father and the Teacher, there is option</p>
+<p>In as much as the respect due to the Teacher is by reason of the position of the ‘ Father’ having been imposed upon him, the Father should be regarded as superior;</p>
+<p>but since it has been declared (in H 6) that ‘ the father import­ ing the Veda is superior,’ it would follow that the Teacher is superior.</p>
+<p>It is for this reason that there is o p tio n .-(205) • ■ I ^ ^ e r s b c c v i r : BULBS o b s e r v e d b y r e l ig io u s s t u d e n t</p>
+<p>VERSE CCVI T h is same shall be h is constant b eh a v io u r tow ards h is</p>
+<p>INTELLECTUAL TEACHERS, TOWARDS HIS BLOOD-RELATIONS,</p>
+<p>TOWARDS PERSONS RESTRAINING HIM FROM SIN AND TOWARDS</p>
+<p>'L’nOSE WHO GIVE HIM SALUTARY ADVICE.— (206)</p>
+<p>Bliasya.</p>
+<p>This also is an instance of ‘Transference.’</p>
+<p>Teachers other than the Preceptor are called here ‘ intellec­ tual teacher ’—such as the Sub-Teacher and the rest.</p>
+<p>One should behave towards these just as it has been detailed above (under 192 et seq.).</p>
+<p>‘ 'towards blood-relations ’—i.e., towards the elder brother, the paternal uncle, etc towards the</p>
+<p>‘ Constant behaviour ’—i.e., behaviour Preceptor.</p>
+<p>As distinguished from the * Preceptor,’ the other * Intel­ lectual Teachers ’ are to be so honoured only during the period of one’s learning under them.</p>
+<p>‘ Towards persons ’—friends and others—‘ restraining him from sin ’—i.e., from evils, such as connection with other women</p>
+<p>It has been said that when one is found to be and so forth. thinking within himself of doing some evil deed, then his friends and others ‘ should restrain him from sin, even to the extent of dragging him by his hairs ; and towards one who restrains him in this nay, he should behave as towards his Teacher,—-even if he happens to be of equal or inferior age.</p>
+<p>Also toward® those who give salutary advice, independent­ ly of hooks.</p>
+<p>Or. ‘ giver of salutary advice ’ may be taken as standing for noble-minded persons in general.—(206)</p>
+<p>VERSE CCVII Towards superiors he should always behave as towards the T eacher, as also towards the</p>
+<p>T eacher's son who has acquired the position of the T eacher, and</p>
+<p>TOWARDS THE T eacHBR’s OWN BLOOD-RELATIONS.</p>
+<p>Bhdsya.</p>
+<p>‘ Superiors ’ ;—those possessed of greater amount of wealth and learning.</p>
+<p>Towards these ‘ he should heliave always as towards the Teacher’ -,—i.e., he should offer him obeisance, welcome and so forth.</p>
+<p>In this verse many such words have been used as are super­ fluous ; but in as much as this is a metrical work, such usage is not objectionable.</p>
+<p>‘ Towards superiors ’ was all that should have been said here ; ‘ as towards the Teacher ’ would he already implied ; ‘ behaviour ’ has already been mentioned in the preceding verse.</p>
+<p>Many such instances can be found in this work.</p>
+<p>‘ Towards the Teacher’s son who has acquired the position of the Teacher ’ ;—the addition of the word ‘ dcharya ’ is meant to show that the son should have obtained the position of the Teacher.</p>
+<p>The sense is that, if during the Teacher’s absence, his son teaches his pupils for a few days, he should be treated as a Teacher</p>
+<p>Another reading is ‘ guruputresvatharyesu.',</p>
+<p>The term ‘ dry a ’ in this case would mean ‘ one belonging to the highly q u a lifie d Brahraana-caste,3 as we find in such instances as £shadrachcharyo jyavan.’</p>
+<p>This verse does not enjoin that such treatment should be accorded to all the sons of the Teacher.</p>
+<p>‘ Towards the Teacher’s own blood-relations’—The epithet ‘ ow n’ has been added for the purpose of restricting the statement to members of the Teacher’s family ; the mere fact of being a member of the Teacher’s family is the sole ground for the treatment being accorded to him,—irrespectively of age, learning, etc.— (207)</p>
+<p>VERSE CCVITT W hether he be younger, or oe equal age, or a student</p>
+<p>Of SACRIFICIAL RITUAL,—TllE TEACHER’S RON, IMPARTING</p>
+<p>INSTRUCTION,</p>
+<p>DFSERVES</p>
+<p>TUE</p>
+<p>SAME</p>
+<p>HONOUR</p>
+<p>IHK</p>
+<p>Teacher.— (208) .INVERSE CCVIII : -RULES OBSERVED BY RELIGIOUS STUDENT OUt</p>
+<p>Bhasya.</p>
+<p>For those persons who do not adopt the reading whereby the term ‘ acharya ’ (teacher) is made the qualification of the ‘Teacher’s son ’ in the preceding verse,—it would follow that the entire treatment of the Teacher is to he accorded to the Teacher’s son who is qualified and belongs to the same caste, even though he may not have done any teaching.</p>
+<p>And it is this wide rule that is restricted by the present verse.—It is only the Teacher’s son imparting instruction that deserves the same honour as the Teacher.—and not he who does not impart instruction.</p>
+<p>“ That the Teacher’s son who imparts instruction should be honoured like the teacher follows from the mere tact of instruction having been received from him ; and from what we read in connection with the story relating to the infant (vide l 51 above) the propriety of similar treatment of the junior is already known; so that even for the mention of the ‘younger or of equal age’ the present verse would not be required.’</p>
+<p>True; what has been said before is the treatment to be accorded to one who teaches the Veda, or even a portion of the Veda,—even though he be not the regular preceptor; while the person referred to here is not one who has made one get up the Veda; it is only one who teaches for a few days or even for a part of the day.</p>
+<p>And since such a person would not be either a ‘Preceptor’ or a ‘sub-teacher, his honouring would not be included under what lias gone before ; so it becomes necessary to enjoin it in the present connection.</p>
+<p>It is from this verse that we understand that the entire treatment of the Teacher is not to be accorded to one w ho teaches only broken parts of a mantra.</p>
+<p>For those however who read 'acharya,' ‘who does the work of teaching’ in the preceding verse,—the present verse would be a mere reference to what has been enjoined before, for the<sup id="fnref:p256-1"><a class="footnote-ref" href="#fn:p256-1">5</a></sup><sup id="fnref:p256-2"><a class="footnote-ref" href="#fn:p256-2">6</a></sup> is that even though he be a mere student of a subsidiary science, or of a portion of the Yeda—Mantra portion or the Brahamana portion,—yet he deserves to be honoured like the teacher; only if he happens to be the teacher’s son and imparts instruction in some science, he should be honoured like the teacher. Though this has been already said (in the preced­ ing verse) yet that does not matter, as the present verse is meant to be merely re-iterative.</p>
+<p>Some people offer the following explanation :—“ The phrase ‘ imparting instruction ’ stands for the capacity of teaching; the sense being that if the teacher’s son has learnt the Vedas and is capable of teaching it, he should be honoured like the teacher;—whether he actually does the work of teaching or not.”</p>
+<p>This explanation is verbally quite correct.</p>
+<p>The Present Participal affix (in ‘ adhyapayan,' imparting instruction’) has the sense of characterisation ; and this characterisation is that of an a ct; so that the use is in accordance with Panini 3.2.126; and the act is directly mentioned as that ‘ deserving the same honour as the teacher.’—(208)</p>
+<p>VERSE CCIX H e shall not shampoo the limbs of his teacher’s son,</p>
+<p>NOR ASSIST HIM IN BATHING, NOR EAT OF THE FOOD LEFT</p>
+<p>BY HIM; NOR SHOULD HE WASH HIS FEET.— (209)</p>
+<p>Bhasya.</p>
+<p>1 Shampooing ’—rubbing after oiling—he shall not do.</p>
+<p>‘ Washing of his fe e t’ also he shall not do;—for the teacher’s son.</p>
+<p>It is from this prohibition that it follows that, even though not directly enjoined, these acts should be done for the teacher. When however the teacher’s son himself becomes the teacher, by becoming fully equipped to teach the entire Veda,—then the eating of the food left by him, etc., come to be done for his own sake ; and the present prohibition does not apply to the acts under such circumstances.</p>
+<p>For their prohibition refers to what is due to the son, through the injunction transferring to him the treatment accorded to the teacher,—and not to what would he due to him by direct injunction.— (209)</p>
+<p>VERSE CCX T he teacher’s ladies belonging to the same caste should</p>
+<p>HONOURED</p>
+<p>LIKE THE TEACHER HIMSELF; THOSE NOT</p>
+<p>BELONGING TO THE SAME CASTE SHOULD BE HONOURED WITH</p>
+<p>RISING AND SALUTATIONS.— (210)</p>
+<p>Bhasya.</p>
+<p>4 The teacher’s ladies ’—wives—4 belonging to the same caste’—of the same caste as the teacher,—4should be honoured like the teacher ’—bv earning out their orders and so forth.</p>
+<p>4 Those not belonging to the same caste' are to be honoured only 4 with rising and salutations.’</p>
+<p>The plural number in 4 salutations ’ has the sense of 4 ct cetera ’; hence the doing of what is agreeable and beneficial, the non-mimicking of gait, etc., also become included.— (210)</p>
+<p>VERSE CCXI</p>
+<p>OF LIMBS AND ANNOINTING, ASSISTING AT BATH,</p>
+<p>SHAMPOOING</p>
+<p>DMESSING OF THE</p>
+<p>HAIR</p>
+<p>SHOULD NOT BE DONE</p>
+<p>FOR THE teacher’s WIFE.—(211)</p>
+<p>Bhasya.</p>
+<p>4 Annointing ’—rubbing of the head and body with oil, butter, and such things.</p>
+<p>4 Shampooing ’—rubbing—4 o f limbs this includes the washing of feet also.</p>
+<p>What is prohibited here is every service that involves the touching of the body; and the reason for this the author is going to explain below (in 213).</p>
+<p>‘ Dressing of the hair ’;—arranging the hair into various shapes, and adorning the frontal hair with Kunkuma, Sindian and other things.</p>
+<p>This lias been mentioned only by way of illustration ; hence the adorning of the body also with sandal-paint, etc., becomes interdicted.— (211)</p>
+<p>VERSE CCXII T he teacher’s w ife, when young, shall not be saluted</p>
+<p>AT HER FEET BY A PUPIL WHO IS FULL TWENTY YEARS OLD,</p>
+<p>AND WHO IS CONSCIOUS OF WHAT IS GOOD AND WHAT IS</p>
+<p>BAD.— (212)</p>
+<p>Bhasya.</p>
+<p>1 One who is fu ll twenty years o ld ';—i.e., fully grown up. There is no harm in the case of the pupil who is still a ‘ child,’ not having passed his sixteenth year.</p>
+<p>What is meant is one who has completed his twenty years.</p>
+<p>To the same effect we have the next qualification—* who is conscious of what is good and what is bad.’ The ‘ good ’ and ‘ bad ’ meant here are the pleasures and pains arising from sexual love, also the beauty and ugliness of women, as also their fidelity and infidelity.</p>
+<p>In any case stress is not meant to be laid upon the number ‘ tw en ty—(212)</p>
+<p>VERSE CCXI1I IT IS THE VERY NATURE OF WOMEN TO CORRUPT MEN.</p>
+<p>I t IS</p>
+<p>FOR THIS REASON THAT THE WISE ARE NEVER UNGUARDED</p>
+<p>REGARDING WOMEN.— (213)</p>
+<p>Bhasya.</p>
+<p>It is the nature of women that they make men fall off from their fidelity: by associating with nun, women would make them deviate from their vow. ^ ^ V E R S B CCXIV : I JULES OBSERVED BY RELIGIOUS STUDENT</p>
+<p>For this reason the wise are never ‘ unguarded’; i.e., they shnn women from a distance;—‘unguardedness ’ would consist in touching her and so forth.</p>
+<p>It is in fch3 very nature of things that a young woman, when touched, produces a disturbance in the mind; and this mental disturbance itself has been interdicted, to say nothing of other vulgarities.</p>
+<p>‘ Pramada ’ means woman.— (213)</p>
+<p>VERSE CCXIYr I n t h is w o r ld w o m en a r e c a p a b l e of l e a d i n g a s t r a y</p>
+<p>THE IGNORANT, AS WELL AS THE LEARNED, WHO BECOMES A</p>
+<p>SERVILE FOLLOWER OF DESIRE AND PASSION.— (211)</p>
+<p>Bhasya.</p>
+<p>It should not be thought that the person who has full control over his organs and who is fully aware that even lock­ ing at the Teacher’s wife with impure motives is a heinous offence, incurs no danger by touching her feet.</p>
+<p>Because so far as women are concerned, the person cognisant of the grievousness of the sin, as well as the person not so cognisant, both are equal; for no amount of learning is any use in this matter; women are capable of leading astray—on the wrong path, contrary to usage and scriptures—all men.</p>
+<p>‘ Who becomes a senile follower of desire and passion.’— who becomes contaminated with desire and passion.</p>
+<p>This epithet only serves to indicate a particular condition of man. Barring the too young and too old, and one who has reached the highest stage of Yoga, there is no one, with the exception of one who has entirely destroyed his human susceptibilities, who is not attracted by women, just as iron is attracted by the magnet.</p>
+<p>This is not due to any powerful influence inten­ tion all v exercised : it is in the very nature of things that at the sight of a young woman, the ipind of man becomes upset, specially that of young students.—(21.t)</p>
+<p>VERSE CCXV O n e s h o u l d n o t s i t a l o n e w i t h h i s m o t h e r, s i s t e r</p>
+<p>DAUGHTER.</p>
+<p>THE POWERFUL HOST OF SENSE-ORGANS OVER­</p>
+<p>POWERS EVEN THE LEARNED.— (215)</p>
+<p>Bhasya.</p>
+<p>P ur reasons aljove described ‘ one should not sit alone ’— in a solitary room, etc., cne should not sit; nor should he touch the body, etc.</p>
+<p>Because the host of sense-organs is extremely fickle; and it ‘ overpowers ’—draws, makes helpless —‘even the learned ’— i.e., the person who has his mind fully controlled by wisdom acquired from the scriptures.— (215)</p>
+<p>VERSE CCXVI T h e YOUNG MAN m a y p e r f o r m t h e p r o p e r s a l u t a t i o n</p>
+<p>THE GROUND TO THE YOUNG WIVES OF HIS TEACHER,—SAY­</p>
+<p>ING “ HERE T AM.” —(216)</p>
+<p>Bhasya.</p>
+<p>‘ May ' signifies dis-satisfaction on the part of the author; or, it may be construed with the next verse.</p>
+<p>‘ On the ground'—the clasping of the feet is not neces­ sarily meant to he done.<sup id="fnref:p261-1"><a class="footnote-ref" href="#fn:p261-1">7</a></sup><sup id="fnref:p261-2"><a class="footnote-ref" href="#fn:p261-2">8</a></sup><sup id="fnref:p261-3"><a class="footnote-ref" href="#fn:p261-3">9</a></sup></p>
+<p>513</p>
+<p>VERSE CCXIX: RULES OBSERVED BY RELIGIOUS STUDENT</p>
+<p>VERSE CCXVII H a v i n g r e t u r n e d f r o m a j o u r n e y, h e s h o u l d c l a s p t h e</p>
+<p>FEET OF HIS TEACHER’S WIFE, AND DAILY HE SHOULD</p>
+<p>SALUTE HER, BEARING IN MIND THE DUTY OF THE RIGHTEOUS.</p>
+<p>-(2 1 7 )</p>
+<p>Bhdsya.</p>
+<p>Having returned from a journey, he should clasp her feet — ‘the left foot by the left hand, etc.’ (Verse 72).</p>
+<p>‘ Bally ’—every day.</p>
+<p>‘ Salute her ’—on the ground.</p>
+<p>Bearing in mind that such is this</p>
+<p>4 Righteous ’—Cultured. duty of cultured men.—(217)</p>
+<p>VERSE CCXVIII J ust as a m a n d i g g i n g w it h t h e s p a d e o b t a i n s w a t e r ,—</p>
+<p>EVEN SO ONE WHO IS EAGER TO SERVE ACQUIRES THE LEARN­</p>
+<p>ING THAT IS IN THE TEACHER. — (218)</p>
+<p>Bhdsya.</p>
+<p>This describes the reward in connection with the entire body of injunctions bearing upon service; and it is commenda­ tory of learning the Veda by means of serving the Teacher.</p>
+<p>Just as a certain man digging the earth by a spade, or some such implement, obtains water, -and he does not obtain it without trouble; similarly the pupil who is eager to serve —and attends upon him—acquires the learning that is in the Teacher.—(218)</p>
+<p>VERSE CCXIX 11e may have h is head shaved, or wear his hair</p>
+<p>BRAIDS, OR HANK ONLY THE TOP-HAIR BRAIDED.</p>
+<p>TlIE SEN</p>
+<p>SHOULD NEVER SET. NOR SHOULD IT RISE, WHILE HE IS •011.1,</p>
+<p>IN THE VILLAGE.</p>
+<p>(21'J)</p>
+<p>Bhdsya.</p>
+<p>'Munclah ’</p>
+<p>means that he should shave the whole of his head.</p>
+<p>one who has hairs braided, i.e., inextricably</p>
+<p>£ Jatilah sticking to one another.</p>
+<p>Or one whose skikha ' ‘ top-hair,’ only is braided ; and the rest of the head is shaven.</p>
+<p>And he should so behave himself that the sun does not set while he is still in the village; ‘ village’ here includes the town also.</p>
+<p>The meaning is that at the time of sun-set he should betake himself to the forest.</p>
+<p>Similarly the sun should not rise while he is in the village ; that is, for the Religious Student, sun-rise also should take place while he is in the forest.</p>
+<p>c Enam, ’—refers to the Religious Student.</p>
+<p>Others have explained this to mean that 4 the Sun should not set while he is still addicted to the vulgar acts of sleeping and the like.’</p>
+<p>To this same effect we have the term ‘ sleep­ in g ’ in the next verse.</p>
+<p>Under this explanation what the verse prohibits is sleeping during the two tw ilights; and il does not mean that he should he actually in the forest at t hose times , for the Student would he still too young and would</p>
+<p>In fact be frightened (by being in the forest at twilight). Oautama (9.10) has declared that the twilights should be spent outside the village after the £Godcma’ ceremony; and this ceremony is laid down as to be performed in the sixteenth veai , and arrived at that age, the student can, if he reaches the forest, offer his twilight prayers there.— (219)</p>
+<p>VERSE CCXX li' THE SUN SHOULD RISE OR SET WHILE HE IS STILL SLEEPING.</p>
+<p>EITHER INTENTIONALLY Oil UNINTENTIONALLY, HE SHOULD</p>
+<p>EAST DURING THE DAY, RECITING (THE SaVITRI).—(220)</p>
+<p>Bit Titiy a.</p>
+<p>In connection with what has gone before one should per­ form the following expiatory rite.</p>
+<p>VERSE CCXX : RULES OBSERVED BY RELIGIOUS STUDENT</p>
+<p>If while the student is still sleeping, the. sun should rise and thereby make him incur sin.— ‘A bh i' is a preposition according to Panini’s Sutra ‘ abhitabhage ’; and lienee we have the accusative ending in : sliayanam.’—The meaning is that if while the student is sleeping,' the sun should rise, then he should fast during the day.</p>
+<p>Some people offer the following explanation:— “ If the offence is committed in the morning, the reciting and fasting are to he done during the day, food being taken at night; while if the offence is committed in the evening, the reciting and fasting are to he done during the night, food being taken next morning.</p>
+<p>So that the term ‘ day ’ is purely illustrative.” And in support of their view they quote the words of Gautama (23.21)—* He should go without food during the day, and if the sun sets before him he should fast during the night, re­ citing the Savitrl.’</p>
+<p>This however is not right.</p>
+<p>In both cases the expiatory rite should he performed during the day; specially as there is no authority for regarding the term ‘day’ of the text as illustrative; as the term ‘day does not have its denotation dependent upon that of the term ‘ night! ; it is entirely inde­ pendent.</p>
+<p>Hence the right meaning appears to he that there should he option ; that is, if the person is one who will not fail ill by keeping up the whole night, he might do it during the night; while others would do it during the day.</p>
+<p>That the ‘ reciting ’ is of the Sdritrl, we gather from the words of Gautama (quoted above).</p>
+<p>“ How can Gautama he quoted as authority on this point ? ”</p>
+<p>As a matter of fact, the verb 'should recite ’ is incomplete, since it is not mentioned what is to he recited.</p>
+<p>And when there is such incompleteness, it is only right that the missing detail should he tilled in from other scriptural sources.</p>
+<p>But what the term ‘ day ' mentions is the tim e; and this does not stand in need of any other time, so that there is no need for calling in the help of Gautama.</p>
+<p>Or, the right explanation rpay he that, since the present verse prescribes the expiatory rite to he performed on the '^ m ission of the twilight prayers, the reciting of the Saoitrl comes in naturally; it has been declared above (2.83) that ‘ there is nothing higher than the Sapitrl.’</p>
+<p>‘ Intentionally ;’—i.e., who knowingly sleeps in the evening.</p>
+<p>‘ Unintentionally, ’—when he has been sleeping for a long time and fails lo perceive the advent of evening; this is what is meant by ‘absence of intention.’</p>
+<p>The sense of all this is as follows:—When the omission is intentional and due to careless­ ness, it is necessary to perform the expiatory rite here prescribed ; he who omits the prayers at sun-set and sun-rise, for him the expiatory rite has been prescribed as ‘ fasting,’ which has to he done at the neglect of all compulsory duties.</p>
+<p>Or, he who intentionally transgresses the scriptural ordinance, this also is ‘ ignorance ’ on his part.— (220)</p>
+<p>VERSE CCXXI I f d u r in g one’s sl ee p th e sun has set, and if d u rin g o ne’s</p>
+<p>SLEEP THE SUN HAS RISEN,—IF HE DOES NOT PERFORM THE</p>
+<p>E x pia to ry R it e, h e becomes ta in ted by grievous s in .—-</p>
+<p>(221)</p>
+<p>Bhasya.</p>
+<p>This is a commendatory statement pertaining to the aforesaid injunction of the expiatory rite.</p>
+<p>He who becomes tainted hv the setting of the sun,— similarly who becomes tainted by the rising of the sun;—and he does not perform the expiatory rite prescribed above,—then he becomes tainted by ‘ grievous ’—not minor—‘ sin.’</p>
+<p>‘ Sin ’ is the name of that unseen force which leads one to suffer pain in the form of living in hell and so forth.—(221)</p>
+<p>VERSE CCXXII H aving sipped w ater, w ith calm and collected m in d , he</p>
+<p>SHALL DAILY ATTEND UPON THE TWO TWILIGHTS, IN A CLEAN</p>
+<p>PLACE, R EC IT IN G THE MANTRAS TO BE RECITED, ACCORDING</p>
+<p>TO RULE.—(222) ^ ^ ^ V B R S E CCXXTTI : RULES OBSERVED BY RELIGIOUS STUDENT</p>
+<p>Dhdsya.</p>
+<p>In as much as there is great sin accruing from sleeping at sun-set and sun-rise,—therefore ‘ having sipped water ’—‘ with mind calm ’—intent upon the purpose—‘and collected’— bavin0, set aside all distractions ;—‘ in a dean place, reciting the mantras to he recited,’— i. e., the Pranaoa, the Vydhrtis and the Savitri;—‘ one should attend upon the two twilights.' The two twilights are the objects to be attended upon ; and ‘ attendance ’ in this case can only be in the form of a parti­ cular disposition of the mind.</p>
+<p>Or, the construction may be—‘ During the tire ticilights he shall attend upon—the Sun.’</p>
+<p>Since the mantra (Savitri) is one sacred to the Sun, it is the Sun that should be the object of attendance ; i. e., having given up all distraction, he should iix his mind upon the Sun.</p>
+<p>The rest of the verse is a descriptive commendation of the foregoing injunction ; the attending alone being the object of the injunction.</p>
+<p>Others explain that the verse is meant to be the injunction of the ‘ clean place.’</p>
+<p>But in this case there would be a needless repetition. connection with all acts it has been laid down that ' it should he done by one who is clean ’ ; and if one were to sit in an unclean place, how could he lie regarded as ‘ clean -—(222)</p>
+<p>VERSE CCXXITI I r either a woman, or a ju n io r person, do something good.</p>
+<p>HE SHOULD FAITHFULLY PERFORM ALL THAT; AS ALSO THAI'</p>
+<p>IN WHICH HIS MIND FINDS SATISFACTION.---(22tt'</p>
+<p>Bhasya.<sup id="fnref:p266-1"><a class="footnote-ref" href="#fn:p266-1">10</a></sup><sup id="fnref:p266-2"><a class="footnote-ref" href="#fn:p266-2">11</a></sup> merit, worldly prosperity and pleasure]—* all that one should perform ' It is possible that by reason of their association with the teacher they may have obtained the requisite knowledge.</p>
+<p>Or ‘ junior person ’ may stand for the Shudra employed in the Teacher’s service ; and if he should offer such advice as two excretory organs are to be washed in this manner,— w-ash your hands thoroughly, you have forgotten the right order of applying mud and water;— when giving him water I have often seen your Teacher washing his posterior parts in this way that he cleans it first with mud, then with water,’ __i.e., if being fully cognisant of the right usage he should offer such advice;—similarly if the Teacher’s wife should teach him the right way to sip water; ‘ all that he should p erfo rm faithfully'— with full faith; and should not disregard the advice as coming from a Shudra or a woman.</p>
+<p>&lt; j)0 &gt;__What is meant, is practice following the precept. It is going to be declared later on that ‘ one should derive knowledge of his duty and cleanliness from all sources.’</p>
+<p>It is quite possible that the Teacher himself might have told his wife to help the boy, who is like a son to him, to sip water in the right manner ; or he might tell (the servant)— « you should give him mud and water foi cleaning his excretory organs ’ ;—and under all these circumstances, the pupil should follow the advice as to the using of the mud and the pouring of water.</p>
+<p>Or, the meaning may be that, in the matter of the purity of metal, stone, and water, etc., he should accept as authoritative the method adopted in the Teacher’s house by his wife and servants.</p>
+<p>In this way the present verse would be laying down the extent to which the usage of women and Shudras should be relied upon.</p>
+<p>u j n this way then, the practice of all persons ignorant of the Veda becomes authoritative; and this is not right; because as a matter of fact, not even the slightest practice of persons ignorant of the Veda should be authoritative.</p>
+<p>The very root (of the authority of practices) consists of connection with persons learned in the Veda.</p>
+<p>If this root, in the shape VERSE CCXXj;v ; RULES OBSERVED BY RELIGIOUS STUDENT</p>
+<p>5 1 9 of connection with persons learned in the Veda, is present, then thaj would supply the requisite authority ; where would be the qSe of mentioning the woman ? Specially as in matters like this, no authority can he intended, to rest in the Practices of women and Shadras.</p>
+<p>If such had been the intention of the Author, he would have said this under the section dealing with the ‘ sources of knowledge of Dharma.’ ”</p>
+<p>From all this it is clear that the truth of the matter is that the present verse is meant to introduce the explanation of what is ‘ good ’ (coming in the next verse).</p>
+<p>Or, it may be regarded as re-iterating the trustworthiness of the words of the Teacher ; the sense being—‘ Even when the woman or the Shadm state the words of the Teacher, it is right to act up to them,—what to say of what is told directly by the Teacher himself !’</p>
+<p>‘ As also that in ■,which, his mind finds satisfaction.’—The purport of this has been explained under the term ‘ Self-satisfaction’ (2.6).</p>
+<p>In every way it is clear that there is not much useful purpose served by this verse.— (223)</p>
+<p>VERSE CCXXIV S p i r i t u a l m e kit a n d w e a l t h a u k c a l l e d “ g o o d ”;</p>
+<p>PLEASURE AND</p>
+<p>WEALTH ; OR SPIRITUAL MERIT ALONE, OR</p>
+<p>WEALTH ALONE IS “ GOOD</p>
+<p>BUT THE TRUTH IS THAT IT</p>
+<p>IS THE AGGREGATE OP THE THREE. — (221)</p>
+<p>Bhasya.</p>
+<p>In a friendly spirit, the Author now proceeds to explain what it is that is praiseworthy, which, when carried into practice, does no harm either visible or invisible, and w hich is called ‘ good ’ in ordinary parlance.</p>
+<p>What is stated here is not t founded on the Veda, nor is it an explanation of the denotation of words, as w e have had before in the case of such words as ‘ preception and the rest.</p>
+<p>The fact of the matter is that when a man acts he seeks to obtain something ‘ good ’ ; and the Author is going to explain that such and such a thing is the ‘ good ’ fof the sake of which man acts.</p>
+<p>On this point he puts forward the different opinions that have been held.</p>
+<p>Some people have held that spiritual merit and wealth are “ good.”</p>
+<p>‘Spiritual merit’ consists in the due observance of the Injunctions and Interdictions contained in the scriptures.</p>
+<p>‘ Wealth ’ consists in cattle, lands, gold and so forth.</p>
+<p>These alone constitute “ good since man’s happiness depends upon them.</p>
+<p>Another opinion is that ‘ pleasure and wealth' con­ stitute the “ good.”</p>
+<p>Pleasure is the one thing desired by men ; hence pleasure is the “ good and wealth also, since it is conducive to pleasure.</p>
+<p>The Charvakas (Atheists) have declared that “ Pleasure is the one end of man, and wealth is the means to it, as also is ‘ Spiritual Merit,’ if there is such a thing.”</p>
+<p>[The third opinion is that] Spiritual Merit is the highest ‘ good ’ of all,—all this being based upon that.</p>
+<p>To this end it has been declared that ‘ from Spiritual Merit proceed Wealth and Pleasure.’</p>
+<p>That Wealth is the sole 1 good ’ is held by tradesmen and professionals.</p>
+<p>The real truth is that it consists in ' the aggregate of the three.’</p>
+<p>Hence it follows that one should attend to Wealth are compatible with and Pleasure also, but only such as Spiritual Merit, and not such as are contrary to it.</p>
+<p>So says Gautama (9.46)—‘ One should, as far as lies in his power, make his mornings, middays and evenings fruitful with Spiritual Merit, Wealth and Pleasure.’</p>
+<p>1Aggregate of three ’;—/&gt;., a group consisting of three</p>
+<p>That is, the name ‘ good ’ is applied by convention factors. to tin* three taken together.—(224) ; VERSB CCXXVI : RULES o b s e r v e d b y r e l i g i o u s s t u d e n t 5 2 1</p>
+<p>YE USE COXXV T he pr ec epto r, th e fa th er, the mother and th e eld er</p>
+<p>BROTHER</p>
+<p>SHOULD NOT</p>
+<p>TREATED</p>
+<p>WITH DISRESPECT,</p>
+<p>ESPECIALLY</p>
+<p>BY A</p>
+<p>B rAHMANA,— EVEN</p>
+<p>THOUGH</p>
+<p>HE BE</p>
+<p>DISTRESSED—(225)</p>
+<p>Blues 1/a.</p>
+<p>In fact no one should be treated with disrospeot; specially these.</p>
+<p>That is to say, the disrespect of these entails a heavier expiation.</p>
+<p>‘ Distressed ’—injured by them.</p>
+<p>‘ Treating with disrespect ' consists in disregard; the omitting of honour due ; as also insulting, which is called ‘ want of respect.’</p>
+<p>The term ‘ Bralimana ’ has been added only for filling up the metre.— (225)</p>
+<p>VERSE CCXXVI T he PRECEPTOR IS THE</p>
+<p>EMBODIMENT</p>
+<p>BRAHMAN;</p>
+<p>THE</p>
+<p>FATHER IS THE EMBODIMENT OF P kAJAPATI ; THE MOTHER IS</p>
+<p>THE EMBODIMENT OF THE EARTH, AND On e’s OWN BROTHER</p>
+<p>IS THE EMBODIMENT OF THE SELF. — (220)</p>
+<p>Bhetsya.</p>
+<p>This verse is commendatory of what has gone above.</p>
+<p>That supreme Brahman which is described in the Vedantic Upanisads—of that the Preceptor is the ‘embodiment';—i.e., he is as it were the very image of Brahman.</p>
+<p>‘ The f ether is the embodiment of Prajdputi’—i.e., Hiranyagarblm.</p>
+<p>The mother is the same as this earth, -both being equally capable of bearing burdens.</p>
+<p>‘ One's own ’—i.e., uterine—‘ brother is within the embodiment of the self'</p>
+<p>tlw conscious entity the body. 5 2 2</p>
+<p>MANIJSMRTI. : DISCOURSE II xlll the gods here named are possessed of majestic great­ ness, and destroy one, if they are treated with disrespect, while if propitiated, they endow one with all desirable things; and similar to these are the preceptor and the rest; who thus become eulogised by this verse.—(220)</p>
+<p>VERSE CCXXVII Tun TROUBLE THAT THE PARENTS UNDERGO IN THE BIRTH OE</p>
+<p>CHILDREN,— FOR THAT THERE CAN BE NO COMPENSATION</p>
+<p>EVEN IN A HUNDRED YEARS.— (227)</p>
+<p>Bhasya.</p>
+<p>This is another commendatory statement describing a past event.</p>
+<p>‘ Trouble’—pain ;—‘ Parents father and mother’ ;—‘of children'’—of their offsprings. ‘ A t the birth ’—from conception up to the tenth year of their age.</p>
+<p>The ‘ trouble ’ of the mother consists in the bearing of the child in the womb; then again, parturition endangers the very life of women.</p>
+<p>After the birth of the child, there follows the trouble of rearing him ; all this is known by all persons in their own experience, bor the father also there is ‘ trouble’ beginning with TJpanayana and ending in the explanation of the meaning of Vedic texts.</p>
+<p>The term ‘ birth ’ here cannot mean conception ; as this act entails no trouble at all ; what are meant are all the acts that follow the act of conceiving, all which are troublesome.</p>
+<p>* For th a t5—trouble—* there cnn be no compensation’—pay­ merit of the debt ; the repayment of the benefits conferred; this cannot be done ‘ even in a hundred yea) * ’—i,e., even during several lives ; what to sav of a single life !</p>
+<p>There may be some compensation for parents if one presents them with innumerable wealth or saves them from a very great calamity.—(227) . * V ' / V E R S E CCXXIX : RULES OBSERVED BY RELIGIOUS STUDENTU e L j</p>
+<p>VERSE CCXXVIII TTe SHOULD ALWAYS DO WHAT IS PLEASING TO THOSE TWO AND</p>
+<p>TO THE PRECEPTOR; ON THESE THREE BEING SATISFIED, ALL</p>
+<p>AUSTERITY BECOMES COMPLETED. — (228)</p>
+<p>Bhasya.</p>
+<p>For reasons stated above,—‘o f those two’— of the father and the mother,—4 and of the preceptor,’— 4 always ’—as long as one lives,—4he should do what Is pleasing to them. ; and one should not be satisfied with acting agreeably to them once, twice or thrice only.</p>
+<p>4 On these three'—preceptor and the rest— 4 being satisfied ’ —i.e., when they have been propitiated by devoted service,— ‘all austerity ; i.e., the rewards that are obtained by the performance of the 4 Chan dray ana' and other penances for several years are obtained from the satisfaction of these three.— (228)</p>
+<p>VERSE CCXXIX T ice service of these th r ee is d eclarer to be the h ig h est</p>
+<p>AUSTERITY ; UNTIL PERMITTED BY THEM, ONE SHOULD NOT</p>
+<p>PERFORM AN1 OTHER MERITORIOUS ACT.—(229)</p>
+<p>Bhasya.</p>
+<p>Question.—44 How can the reward of austerities be obtained by means of serving the mother, etc., which is not austerity at ail ? ”</p>
+<p>Answer.—Because attending upon the feet of those persons is the best form of austerity.</p>
+<p>4 Until he is permitted by them,'—the pupil—4should not perform any other meritorious act, that may stand in the wav ot his serving of the three persons ; e.g., bathing at sacred places, keeping of vows and fasts, which, by reason of their leading to the boy’s body being emaciated, causes anxiety in their minds.</p>
+<p>Even for the performing of the -Jyotistoma and other sacrifices, it is necessary to / obtain their permission; because the disregarding of these persons has been interdicted; and if the boy were not to consult them regarding the per­ formance of acts involving much effort and expenditure of wealth, they would feel bewildered and would feel as if they were disregarded.</p>
+<p>There is no use in taking permission for the performing of such acts as are compulsory.— (229)</p>
+<p>VERSE CCXXX T hese have been declared be the th r ee reg io ns,</p>
+<p>THESE THE THREE LIFE-STAGES, THESE THE THREE</p>
+<p>VEDAS</p>
+<p>AND THESE THE THREE FIRES.— (230)</p>
+<p>Bhcisya.</p>
+<p>What is stated here is on the understanding that there is no difference between the cause and its effects.</p>
+<p>‘These have been declared to be the three regions'— because they are the means by which one is enabled to reach the three regions.</p>
+<p>‘These the three life-stages’— i.e., with the exception of the first, that of the Rel igious Student.</p>
+<p>The meaning is that the reward obtained by means of the three life-stages beginning with that of the Householder is obtained if these three persons are satisfied.</p>
+<p>‘ These the three Vedas';—because service of them brings the same reward that is obtained by recit ing the three Vedas.</p>
+<p>* These the three Fires ’;—because the serving these brings the rewards that are obtained by the performance of acts done with the help of the three sacrificial fires.</p>
+<p>This also is purely eulogistic.— (230)</p>
+<p>VERSE CCXXXI T he F ather has been declared to be the G arhapatya</p>
+<p>F ir e , the M other the D aksina F ir e , and the P recep­ tor the A havanI jta F ir e ; and th is T riad of fires is ih oh lv im portant.—(231) l! fi&amp;ERSE CCXXXIII : RULES OBSERVED BY RELIGIOUS STUDENT T &amp; j j J,</p>
+<p>Bhasya.</p>
+<p>Tlie father, etc., have been called c garhapatya ’ and the rest by reason of some sort of resemblance.</p>
+<p>‘ This Triad of Fires ’—i.e., the three sacrificial Tires— ‘ is highly important,'—i.e., conducive to great results.</p>
+<p>The word ‘ treta ' ( Triad) is etymologically analysed as ‘ trdnam it a ' which means ‘ got up for the purposes of protec­ tion.’— (231)</p>
+<p>VEKSE CCXXXIT T h e H o u s e h o l d e r w h o f a i l s n o t t o w a r d s t h e s e t h r e e</p>
+<p>WOULD WIN THE THREE REGIONS, AND REJOICE IN HEAVEN,</p>
+<p>RADIANT IN BODY, LIKE A GOD.— (2 3 2 )</p>
+<p>Bhasya.</p>
+<p>‘ Wlw fails not '—who does not omit the servi3e ; i.e., by serving these ‘ he wins,’— makes his own, obtains mastery over —* the three regions'</p>
+<p>* The householder.'—It is when the son has reached the householder’s stage that his service becomes of great value to his parents and others; as by that time they become old.</p>
+<p>£ Radiant.'— Shining, resplendent with his own effulgence.</p>
+<p>' Like a Lad,'—i.e., like the Sun.</p>
+<p>‘ Rejoices in heaven ’—in the heavenly regions.— (232)</p>
+<p>VERSE CCXXXJII H e a c q u i r e s t h i s r e g i o n b y d e v o t i o n to h i s</p>
+<p>M o t h e r , t h e</p>
+<p>MIDDLE REGION BY DEVOTION</p>
+<p>TO HIS</p>
+<p>FATHER, AND THE r e g i o n o f B r a h m a n b y s e r v i n g h i s P r e c e p t o r .— (2 3 3 )</p>
+<p>Bhasya.</p>
+<p>‘ This region ; ’—i.e., the Earth; the Mother being equal to the Earth, on account of both of them being capable of bearing burdens.<sup id="fnref:p274-1"><a class="footnote-ref" href="#fn:p274-1">12</a></sup></p>
+<p><em>Scan pages 245–274 of the <a href="https://www.indianculture.gov.in/rare-books/title=Manu-Smrti:_The_Laws_of_Manu_with_the_Bhasya_of.../nid=241344">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p247-1">
+<p>Always ’—'i.e., also after the period of studentship.&#160;<a class="footnote-backref" href="#fnref:p247-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p247-2">
+<p>Within sight of his Teacher ’—i.e., where the Teacher sees_&#160;<a class="footnote-backref" href="#fnref:p247-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p247-3">
+<p>he should not sit at ease5 ; i.e., he should not spread his legs or throw about his limbs, and so forth.&#160;<a class="footnote-backref" href="#fnref:p247-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p247-4">
+<p>Sit ’ stands for action in general; the sense being that he should not do whatever he likes.—(198)&#160;<a class="footnote-backref" href="#fnref:p247-4" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p256-1">
+<p>purpose of adding the injunction occurring in the next verst*.&#160;<a class="footnote-backref" href="#fnref:p256-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p256-2">
+<p>()r a, student of mcriji&lt;‘&gt;" ritual ’ : -the mention of ‘sacrificial ritual’ is only by way of illustration ; the meaning&#160;<a class="footnote-backref" href="#fnref:p256-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p261-1">
+<p>The young man ..... to the young w ires';—i.e.. what is here laid down pertains to cases where both parties are young. the student is a child, or the Teacher’s wife is old, then the clasping of the feet is unobjectionable.&#160;<a class="footnote-backref" href="#fnref:p261-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p261-2">
+<p>Here Jam ' ;—this refers to the rule prescribed before (in 123).&#160;<a class="footnote-backref" href="#fnref:p261-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p261-3">
+<p>Proper'</p>
+<p>i.e., with upturned hands, etc. (see 72).— (216)&#160;<a class="footnote-backref" href="#fnref:p261-3" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p266-1">
+<p>If either a woman,’</p>
+<p>i.e., the teacher’s wife,—'or a junior person ’—a younger boy,—having learnt from the teacher&#160;<a class="footnote-backref" href="#fnref:p266-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p266-2">
+<p>do something good,’—i.e., perform acts conducive to the triad beginning with ‘ dharnur [V. e., acts conducive to religious&#160;<a class="footnote-backref" href="#fnref:p266-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p274-1">
+<p>By devotion to his Father, the middle region ; ’—i.e.. the sky. The Father has been described as Pra japati; and aecoding to&#160;<a class="footnote-backref" href="#fnref:p274-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="manusmrti-discourse-ii-6.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 6. MANUSMRTI: DISCOURSE II (6)">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+6. MANUSMRTI: DISCOURSE II (6)
+</div>
+</div>
+</a>
+<a href="manusmrti-discourse-ii-8.html" class="md-footer__link md-footer__link--next" aria-label="Next: 8. MANUSMRTI: DISCOURSE II (8)">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+8. MANUSMRTI: DISCOURSE II (8)
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

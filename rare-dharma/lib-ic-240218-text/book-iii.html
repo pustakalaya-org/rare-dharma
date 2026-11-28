@@ -1,0 +1,883 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-ic-240218-text/book-iii.html">
+<link rel="prev" href="book-ii-ideas-about-society-state.html">
+<link rel="next" href="book-iv.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=62df96ec17"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>2. Book III - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#21-book-iii" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+2. Book III
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Kautilya or an Exposition of his Social Ideal and Political Theory (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-ii-ideas-about-society-state.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. BOOK II / IDEAS ABOUT SOCIETY, STATE
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+2. Book III
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="book-iii.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+2. Book III
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-book-iii" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 Book III
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="book-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Book IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. BOOK V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-v-appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+BOOK V · APPENDIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-v-appendix-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+BOOK V · APPENDIX (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-v-appendix-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+BOOK V · APPENDIX (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-book-iii" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 Book III
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-2-book-iii">Chapter 2: Book III<a class="headerlink" href="#chapter-2-book-iii" title="Permanent link">&para;</a></h1>
+<h2 id="21-book-iii">2.1 Book III<a class="headerlink" href="#21-book-iii" title="Permanent link">&para;</a></h2>
+<p>THE KING, HIS DUTIES AND RELATION</p>
+<p>TO THE STATE. x^? . f y ^ y</p>
+<p>KINGLY IDEAL IN THE</p>
+<p>ARTHASASTRA.</p>
+<p>We have discussed the place of Royalty in the body politic, together with its functions, and the limitations on the irresponsible exercise of its authority.</p>
+<p>We shall, in this chapter, discuss the legal and personal relations in which the king stood to his subjects, the theoritical origin of his power and his duties to those who acknow-. ledged his authority.</p>
+<p>Kautilya as we have seen, was a firm believer in kingship.</p>
+<p>He regarded Royalty as being of vital importance to the body-politic.</p>
+<p>To sum up his views, it was the main-spring of all national ex­ ertions for the common good. It was further-more the embodiment of the unity of the interests of the various sections of the community.</p>
+<p>It was moreover the guiding authority which regulated all personal or political relations and thereby smoothened the life of the individual, and gave each a chance.</p>
+<p>In this respect the importance of kingship, could hardly be minimised.</p>
+<p>Next, we proceed to discuss Kautilya’s views as to how the king should act and the relations which should subsist between him and his subjects.</p>
+<p>In regard to his relations with his subjects, the king according to Kautilya, was to act as a father to his children.</p>
+<p>This paternal ideal was not new in India.</p>
+<p>It had already found expression in the writing of the past. It is found in many places of the Raiadharma-parvadhyaya.</p>
+<p>Even, we find this idea among the Brahmanical writers.</p>
+<p>In the borderland of Videha it had got a strong-hold in the remote past on the minds both of the people and of rulers.</p>
+<p>A long line of Videha kings had taken the significant title of janaka or the father oi their people-</p>
+<p>This paternal ideal had a great significance in the history of Indian political development. marked the growth of a distinctly higher stage of idealism in politics, though accompanied by a cor­ responding decay of popular sovereignty ovei the body politic.</p>
+<p>In truth, kings had become irres­ ponsible, but in lieu of this irresponsibility they regarded themselves bound to protect the people like the father of children.</p>
+<p>Like many of his predicessors, Kautilya was a believer in royal paternalism.</p>
+<p>The idea finds ex­ pression in numerous places. Thus, in the chapter on Jana-pada-nivesa, the king is instructed to pro­ tect the newly settled as if they were his children a similar idea and an almost similar expression occurs in the chapter on superhuman calamities befalling a kingdom (A.iT.</p>
+<p>) where we are told that during famines, the king must protect his subjects as if they were his children ( fqqq ^^WfaTcf ),</p>
+<p>Beyond this, the paternal ideal is not more de­ veloped in the Arthasastra.</p>
+<p>For its further deve­ lopment and its boldest enunciation, India had to wait for two more generations, when it found in the person of the Emperor Asoka its noblest and most veracious exponent.</p>
+<p>The latter pronounced in his edicts the noble ideal that all men were his children and he owed to them duties, similar to those to his own progeny. ( tf5fT 3WT” ' W* qsnt w ffT ^ fe'ffT i gfa%fq w fw -?qf i</p>
+<p>To Kautilya the type of the father represented the functions of the benevolent despot—irrespon­ sible, accountable to none, like the father in the management children, but guided by his affections and the duties which affection implanted in the paternal heart.</p>
+<p>Asoka went a step further. Strung with remorse for Tie sins of an iniquitous and bloody youth, he devoted his efforts to make the paternal ideal a reality and thereby paved the way to the attainment of immortality.</p>
+<p>Kautilya’s idealism found further expression in identifying the king’s own interest with those of his subjects.</p>
+<p>They were to have everything through him as the sole custodian of their interests; at the same time, it was his duty to identify himself with his people.</p>
+<p>His was a life of duty and not of enjoyment.</p>
+<p>Its aim and purpose was but to live for others— to make himself happy by ensur ing his subjects’ happiness.</p>
+<p>Verily says he</p>
+<p>!^rP5% w i tot: w s&amp; m t w r i</p>
+<p>^noRfug ^</p>
+<p>Trarerg 1 % W &#36; *{11</p>
+<p>This noble idealism characterised all through­ out its existence, the Hindu idea of royalty and the concept of regal duty.</p>
+<p>Centuries later, it found its noblest exponent in India’s greatest poet, when he attempted to describe the king, through the idealistic vision of two youthful recluses addressing the king as follows.</p>
+<p>?g^§fgT,fvprng:</p>
+<p>g Eif-uVdfavg i</p>
+<p>/nnrfh qfeiTti 3rra*n u rn fagw jfa fgw«i u ppjnqgfh tcjfg ^ qftr^wH’ aR§«ar mr*im H XsX^^? .vS*^s' ROYAL AUTHORITY ; LAW AND THE</p>
+<p>ADMINISTRATIVE MACHINERY.</p>
+<p>The king, according to Kautilya, was the embodiment of all authority.</p>
+<p>This authority he derived from “ Law” —law which was the em­ bodiment of all order, law which was the essence of the regulative maxims of the cosnv.cal order, law, the eternal and the universal.</p>
+<p>The Hindu idea of Law was also peculiar.</p>
+<p>It was neither the will of the multitude nor merely the expression of social will.</p>
+<p>Itself regulating everything, it was above the reach of all human regulative agencies.</p>
+<p>With no parallels elsewhere in the world, it approached perhaps the Greek idea.</p>
+<p>Law and law then was the final ruler of this universe.</p>
+<p>A counter-part of this was the law guiding the relations of men.</p>
+<p>The king, the master of all men was equally subject to it along with his subjects, and so Kautilya assigned to it the highest place.</p>
+<p>The king’s business was neither to make, nor to alter the law, but to carry out its maxims</p>
+<p>That was his principal duty and thence he derived his sole authority. *• Dharma, self-existent and self-emanent, was the soul of being.</p>
+<p>If the wheel of Dharma stopped moving, the Varnas and Asramas were sure to perish.</p>
+<p>It was the king who, by ensuring the continuance of Dharma, contributed to the safety of the world.</p>
+<p>stssrcri *HbmF3T *.t5u</p>
+<p>Though practically silent on the abstract con­ ception of law, Kautilya was a believer in the older sacerdotal theory of Dharma and its excell­ ence over the body-politic.</p>
+<p>According to him, as the god Varuna was the moral Judge p a r excel­ lence, even so was the king on earth.</p>
+<p>He was, according to the sacerdotal theory, the counter-part of Varuna, and Kautilya enjoins on kings the duty of impartially administering law.</p>
+<p>this royal duty of adjudicating points of dispute between indivi­ duals, was not merely political but a higher and moral one.</p>
+<p>Kautilya points out that by virtue of his being the custodian of law, the king was to confer punishment and reward on the guilty or the worthy and thereby absolve himself from his moral liability.</p>
+<p>I n cases of failure to punish wrong-doers, the king was liable to a fine thirty-six times the amount to be paid by the guilty. Says Kautilyaw r a</p>
+<p>II (Kau. p. 234.</p>
+<p>Similarly, in cases where a culprit robbing others could not be detected, the king was also to make go &gt;d the loss from his own coffers.</p>
+<p>justice, then, was the first duty of the king, and in doing justice he was not to be guided by his own likes and dislikes.</p>
+<p>Impartiality was the first criterion of justice, and this opened to the king the way not only to the mastery of the world but also of the realm of Heaven, eg.</p>
+<p>'SPCfWrjgT tjr % r ^ rf^T gw ^ Yiwt ^</p>
+<p>Next to impartiality, reason was the chief factor in judicial administration.</p>
+<p>Without reason, law could not be properly administered, since law, ac­ cording to Kautilya, revealed itself to men through human reason.</p>
+<p>Thus reason itself must be the guide in points of difficulty or doubt. Kautilya, thus assigns the highest place to Ny&amp;yaor reason. As he himself saysfap^WI WWISI cipr mst fz unwor iTHT’ir'</p>
+<p>n fp- 150.</p>
+<p>We pass on, next, to the king’s control over Law.</p>
+<p>All disputes* according to Kautilya, could be settled in four ways, e g through</p>
+<p>Dharma- or truthful acknowledgment of the disputed claim by the other party.</p>
+<p>(2) Vyavahara— or through the agency of witnesses to the transaction.</p>
+<p>(3) Caritra— or by following the time-honour­ ed customs.</p>
+<p>(4) Rajasasana— or by royal adjudication. Cf.</p>
+<p>ttsw tw t i</p>
+<p>=st&lt;* w fe r a t sFnrtFg</p>
+<p>^Nri TOTORn 3</p>
+<p>Of all these various ways of settling disputes, royal adjudication had the highest place.</p>
+<p>Theoretically, the king had no legislative authority, since Law seemed to have a rigid character.</p>
+<p>Yet, in practice, it was hardly so. The king indirectly exercised considerable influence over the laws.</p>
+<p>For, though no new law could be made or altered, the king had ample opportunities of modifying it, c.g-</p>
+<p>(1) Firstly, he could repeal, modify or intro­ duce customary laws.</p>
+<p>(2) Secondly, so far as the administration was concerned, he could, by edict, issue regulations and ordinances, which had the force of laws and which were stringently enforced by royal officials.</p>
+<p>The old Dharma-code was silent on many points and defective in many respects.</p>
+<p>There was no pro­ vision for the punishment of certain crimes at all. This was remedied by the regulations issued by the king.</p>
+<p>Character of the Arthasastra laws :— the character of the Arthasastra laws calls for con­ sideration.</p>
+<p>As it is, the Arthasastra was the first attempt at codification of laws in India.</p>
+<p>Prior to that, the king or the judges were mainly guided by customs.</p>
+<p>W e have no history of the evolution of law in ancient India, and our knowledge does not go beyond the Dharma-sutras.</p>
+<p>These contain for the most part customary laws and seem to be hopelessly deficient in most branches. In these, the law of crimes does not exist at all. Murder or other offences are regarded more or less as torts and could be expiated by fines, which had the same nature as the weregilds in the early Saxon or Teuton laws.</p>
+<p>Fines were levied on persons accused of theft, though a house-breaking thief was punished with death. Adultery and unchastity was similarly punished.</p>
+<p>Originally, civil and criminal jurisdiction was exercised by the king in person, when he was no more than a mere clan-head or a tribal chief. Later on, officers with judicial function ■ came to be appointed. The evidence of the Jatakas shows two or three classes of such officials, £.£'■</p>
+<p>(1) the royal Amatyas</p>
+<p>(2) the Codakas</p>
+<p>(3) the Viniscaya-mahamatyas.</p>
+<p>They tried all sorts of cases and awarded sentence according to customary, laws, which kautilva included fines, and various forms capital punishment, e.g. by impaling, burning or mutilations.</p>
+<p>matters of disputes relating to succession or inheritance, the old law was administered by the Elders or Judges.</p>
+<p>As the Imperial administrative system came into existence and kingly prerogative was strengthened, the royal edicts and ordinances multiplied.</p>
+<p>The sources of taxation multiplied, new offences were created by royal order and a considerable body of such edicts hardened into a code which we find in the</p>
+<p>Kantaka-sodhana chapter of the Arthasastra.</p>
+<p>The chief objects for promulgating these laws were</p>
+<p>(1) the preservation of the king’s person. this connection the law of</p>
+<p>Treason requires our attention.)</p>
+<p>(2) and of the king’s rights -i.e. to preserve the regal incomes from various departments and to check theft or defalcation.</p>
+<p>(3) to ensure the benefits of good government to the people by checking the economic tyranny of classes, eg. by regulating prices, wages, profits, and by the :hecking of criminals and wrong­ doers.</p>
+<p>(4) to punish crimes not included in the old law.</p>
+<p>Now, when we come to summarise our view, we find the following characteristics of these laws.</p>
+<p>&lt;f.^. (1) their stringency.— This would appear from the nature of punishments meted out to the culprits.</p>
+<p>All sorts of horrible punishments appear in the Kautilyan statute book c.q., simple death; death by burning ; by impaling ; by throwing to dogs and wild animals ; by burning off the limbs ; by drowning.</p>
+<p>The severity of the code was, however, modified by the practice of levying heavy fines in lieu of mutilation.</p>
+<p>their comprehensive and all embracing character.</p>
+<p>No part of the body politic was free from their jurisdiction.</p>
+<p>' Not only was the punishment heavy, but the law gave little chance of escape.</p>
+<p>Thus, in cases of sale of children as slaves, not only were the seller and buyer punished, but even those who happened to hear of the transaction or wit­ nessed it.</p>
+<p>Furthermore, the stringent law did not in all cases respect traditional privileges.</p>
+<p>Thus, the Brahmin’s immunity from capital punishment vanished when he was accused of treason.</p>
+<p>The only privilege he got was that he was drowned instead of being burnt alive.</p>
+<p>Lastly, so far as their interpretation was con­ cerned, these laws recognised no higher authority above the king.</p>
+<p>W e find, indeed, a mention of the old Dbarmasutra theory of all laws emanating from the Sruti, but there is hardly any room for .WX^-' 7 4 the interpretation of these laws by the Dharmajhas or the Sistas.</p>
+<p>The law knew no higher authority than the King and no interpretation except that of the Royal Judges.</p>
+<p>As we pass on from the Jatakas to the Arthasastra, we find in that book a code of laws which falls under two great divisions</p>
+<p>(1) The Dharma Laws— occuring in the III rd book, based mainly on the old customary laws.</p>
+<p>(2) The Regal or Kantaka-sodhana laws in the IVth book of the Arthasastra.</p>
+<p>The chief divisions of the Dharmasthiya laws are</p>
+<p>(1) Vyavahara— or agreements in general.</p>
+<p>(a) Vivaha and</p>
+<p>Stridhana—marriage and the laws relating to main­ tenance and woman’s property.</p>
+<p>(b) Laws regulating the relation between husband and wife ; divorce or separation.</p>
+<p>(&lt;) Enforcement of marital privileges;</p>
+<p>absence desertion the husband.</p>
+<p>(3) (a) Inheritance and succession (^TSlfWFt</p>
+<p>U&gt;) Division of heritable property—•</p>
+<p>( tfvtfawrn: and</p>
+<p>(4) Laws relating to house-hold property</p>
+<p>) and sale of house-property (</p>
+<p>(3) Non-performance of Agreements ( 1T«T3-</p>
+<p>WR9 ROT ).</p>
+<p>(6) Law of Debt ( ^Ewr^Fm )•</p>
+<p>(7) Law of pledges and deposits ( ^tqf^- f e s i ).</p>
+<p>(8) Law of slaves and servants (</p>
+<p>(9) Laws relating to agreements for service</p>
+<p>(10) Laws of co-operative undertakings ( ?5*W£f-</p>
+<p>(11) Recission of sales (</p>
+<p>( 12) Sale without ownership (</p>
+<p>(13) Laws regarding Sahasa or heinous and violent crimes (</p>
+<p>(14) Laws regarding defamation and slander</p>
+<p>(15) Laws regarding bodily injury, battery and assault ( ^ jcn ^ J T ).</p>
+<p>(16) Law of Adultery (</p>
+<p>(17) Miscellaneous ( RRiWqnf ).</p>
+<p>(18) Law of Gambling (</p>
+<p>These laws were administered by the Dhai masthas, whose status we shall discuss later on, assisted by three Amatyas</p>
+<p>It is apparent that out of these divisions arose the eighteen titles of law in the later Smrtis.</p>
+<p>This law was mainly the X^, .W^X 76 old cuStomaty law, and seems to have been in­ violable, except by a process of legal fiction or through the agency the commentators. Many legal schools existed, and Kautilya express­ ly mentions two of them viz., the Ausanasah and the Manavah.</p>
+<p>The other division of law was administered the Ivantaka-sodhana Commissioners.</p>
+<p>The growth of this law is interesting from the social and constitutional point of view, though, unfortu­ nately, we are not in a position to trace its deve­ lopment, owing to the lack of earlier material. Probably, this law arose out of royal ordinances, which as in medieval England had the force of law, until and unless they were declared illegal. For the administration of these laws, which regulated many social and economic problem:;, there were royal ministers and Commissioners.</p>
+<p>and</p>
+<p>The business of these men were manifold, viz.,</p>
+<p>(1) To regulate the guilds, their work and wages (</p>
+<p>(2) Protection of merchants, price-regulation and regulation of profits (</p>
+<p>(3) Protection and preservation of the rights of the state (</p>
+<p>), *■£■&gt; prevention of theft from royal stores, mines, or other govern­ ment departments, detection of forgery of royal writs, punishment of Judges for misdemean­ ours, of dishonest clerks, or those who break prisons or lock-ups, and punishment for the cruelty of prison officials,</p>
+<p>(4) Suppression of theft of all descriptions (not contemplated in old law), dishonesty in dice-playing ; violation game laws, insult to superiors;</p>
+<p>impersonation as a</p>
+<p>Brahmana or injuring them ; false use of royal writs, sale of adulterated meat or of human flesh ; various descriptions of murder (c.g. in quarrel), carrying out the administration of the laws of 1 reason, punishment for breaking of dams and embank­ ments, punishment of poisoners, incendiaries, slanderers of the king, of those who steal weapons and armours, or those who destroy the virility of men;</p>
+<p>(5) Suppression of rapes and outrages on women various descriptions. e.g. punishment of adulterous women, or those forming liaison with low-class people, general regulation of relations of men or women.</p>
+<p>(6) Suppression of offences known as which comprised forcing a Brahmin to eat unclean food, house-breaking, violation of his moral liabili­ ties on the part of a responsible officer, destruction of houses, rash-driving and causing death thereby, theft or slaughter of sacred animals, witchcraft, incest or incestuous adultery, intercourse with low class women, violation of nuns, forcible k a u t i l v a intercourse with prostitutes, homo-sexual vice, intercourse with lowclass women, and many other heinous crimes.</p>
+<p>All these comprised offences not all included or contemplated in the old codes of Dharma law. As time went on, as society became complex, the royal authority increased, and as the administrative body extended its jurisdiction, the necessity of new laws became evident. there was no legislative agency, the right of issuing ordinances or of making laws, devolved on the king and his ministers, who worked with the object of protecting the people— by “eradicat­ ing and destroying the thorns which imperilled the life of the people”.</p>
+<p>W e shall discuss merely the importance of some of these laws and do nothing more, since it would be out of place here to go into details about their nature or character.</p>
+<p>1 he Kantaka-sodhana Commissioners, more­ over, exercised the authority and jurisdiction of Police Officials and Criminal Investigators. They acted with the object of preventing crimes, and also of saving the country from epidemics, famines or pests injurious to the community. addition to their duties mentioned above, they had the authorityto employ spies for the detection of crimes and criminal tendccies in men ; for examining the conduct of government officials suspected of bribery or perverse intention, for detecting the making of counterfeit coins, poisoners, and abet­ tors of thieves, robbers, and adulterers;</p>
+<p>(■-') ^ apprehend criminals in the very act of committing wrongs, i.c. while engaged in enticingwomen, house-breaking, or committing theft etc.;</p>
+<p>(3) to enquire into the cause of the sudden death of subjects and to hold postmortem ex­ aminations;</p>
+<p>(4) to apply judicial torture to make suspects confess their guilt.</p>
+<p>bheir jurisdiction thus appears to be very comprehensive.</p>
+<p>In their functions and summary jurisdiction, the commissioners nearly approached the officers of the</p>
+<p>Star</p>
+<p>Chamber, the High Commission Court or the Eccleciastical courts of medieval England.</p>
+<p>III</p>
+<p>LEGAL THEORY OF THE ROYAL</p>
+<p>PERSON.</p>
+<p>If such were the extensive powers of the king, d growing legal theory had stepped in to make the regal powers more and more comprehensive. As the result of the influence of this theory the idea of the royal person became finer everyday, and it was freed from all obstacles or encum­ brances.</p>
+<p>The king was in theory bound by no shackles or legal disabilities.</p>
+<p>Ibis' legal theory clothed the royal person with a number of privileges, which had their germs in the sacerdotal theories and ideals of the Brahmanic period.</p>
+<p>Some of these we find mentioned in the Brahmanas, while others find expression in the</p>
+<p>Dharma-sutras.</p>
+<p>Prominent among the privileges of the king were the following—</p>
+<p>( 1) He was adandya or immume from the jurisdiction of any one else in the kingdom.</p>
+<p>(2) He was free from ferry-dues and all other taxes.</p>
+<p>(3) His property did not lapse with ad­ verse possession, cf. .vX&amp;y'</p>
+<p>^tlTT ^T^repf fjl%qtaf%fe; f%fg: I</p>
+<p>TI3^</p>
+<p>^ ^ W N JTWSgfa ii</p>
+<p>TTCcrm sjofaftroifd s ta R Tns-</p>
+<p>Cf. the D. S of Vasistha. (4) lie nad the escheat to ali property without any heir</p>
+<p>Vasistha,</p>
+<p>&lt;i£k«iir ttjjt wtct i s*i:gj:w * ch. XVI II 62 ; also Kautilya III. V,</p>
+<p>T?5iT thti i ). (s) All treasure-troves went him</p>
+<p>?ts!t</p>
+<p>“jr?ra w i^ f</p>
+<p>?P3*mTt fafq: — Kautilya IV. Ch. I.</p>
+<p>All lost articles without owner went to hint ( •nf%gr ^</p>
+<p>^53 3T?TOT7 f^q^fT^lf^TSIT Tftcf )—</p>
+<p>Kautilya Bk III ch. XVI. (?) He could not be cited as witness in a law-court. (Cf.</p>
+<p>etc.</p>
+<p>*n%?qfH: qn??i ^</p>
+<p>Kautilya III. ch. IV and Vasistha. (8) He had privileges of social eminence and was regarded the first gentleman of the realm.</p>
+<p>Every­ one including even Brahmanas and</p>
+<p>Srotriyas were to honour him when he came as a guest.</p>
+<p>These were the traditional privileges of the king in ancient India, which grew out gradually. W e find the growth of similar ideas in the history of other nations.</p>
+<p>Some of these added to the social position of the king, some freed him from obligations otherwise imposed on com­ mon subjects, while others added to his source of revenue</p>
+<p>The law of freedom from prescription even now holds good in England, where, in the eighteenth century, the crown, lawyers invented the theory of “ Nullum tempus” , in the crown duchies.</p>
+<p>The other privileges still attach to the royal person, and are recognized by the English legal system.</p>
+<p>No one can sue the Crown, but instead, the minister in charge is sued.</p>
+<p>The pre­ sent law of England also recognizes the king as the ultimate heir to all properties without owner.</p>
+<p>If these traditional privileges of the king added but to his security or to the safety of the exercise of his royal authority, there were other causes and circumstances which further consoli­ date’ the regal position itself and contribute ! ultimately to its irresponsible exercise.</p>
+<p>For the safety of the Royal person, wc see in the Arthasastn the promulgadon of a Law of Treason which bears a curious similarity and a close resemblance to that English law which arose in the reign of the Plantagenets.</p>
+<p>It is interesting to compare the details and provisions of the Law of Treason in England with that we find in the k a u t i l y a Arthasastra.</p>
+<p>The English Law may be sum­ marised in the following offences which constituted, treason, and for which it inflicted the highest punishment (25 Edward III. St. 5). e.g.</p>
+<p>(1) Waging war against the King in his realm or adhering to his foes.</p>
+<p>(2) Compassing the death of the King, queen or their eldest son.</p>
+<p>(3) Violating the Queen, the King's eldest unmarried daughter, or his eldest son’s wife.</p>
+<p>(4) Counterfeiting the King’s seal or money or importing false money.</p>
+<p>(5) Slaying the Chancellor, Treasurer or</p>
+<p>Judges in the discharge of their duty.</p>
+<p>These are the chief offences which the law of Edward made punishable with death.</p>
+<p>When we turn to India, we find in the Arthas&amp;stra almost all these offences made capital, and heavy sentences imposed on the culprit which were executed with rigour.</p>
+<p>The section of the</p>
+<p>Arthasastra law bearing on treason runs thus : e.g.</p>
+<p>snips’ sw i:</p>
+<p>Thus according to Kautilya, the following offences were primarily regarded treasonable eg.</p>
+<p>ft) Coveting the royal domains (TTsTTirwpi)</p>
+<p>k a u t i l y a</p>
+<p>(2) Inciting enemies or forest tribes, joining or inviting foreign enemies.</p>
+<p>(3) Inciting revolt or tampering with the defensive forces, or exciting revolt among subjects, or in the Army.</p>
+<p>(4) Violating the sanctity of the harem c.g.</p>
+<p>outraging the chastity of the queen or the female members of the royal house-hold.</p>
+<p>Curiously enough, these sections are almost parallel and bear the closest possible resemblence to the English law.</p>
+<p>In addition to these, the forging of royal seals and edicts is, in the Arthasastra punished with death, though not attended with so great cruelty. For, in the chapter on the protection of depart­ ments we find the following section</p>
+<p>11 P. 222.</p>
+<p>«lhFTTi*ruT</p>
+<p>Next to these, we have in the Arthasastra a section on slander on the king, which was punished with the loss of the tongue.</p>
+<p>The chief offences under this head were—</p>
+<p>(11 slander on the king;</p>
+<p>(2) divulging his secrets.</p>
+<p>il Kau. p. 228.</p>
+<p>The operation of the law of treason did not end here.</p>
+<p>It did over-ride even the Brahmana’s privilege of immunity from capital punishment</p>
+<p>KAUT1I.YA ( W q X T ^ ^ ^ q t sCT^: ) and made him liable to be drowned cTSfq; qifsnqcT ). This law even suspended or abrogated civil rights arising out of the old traditional laws (p. 154).</p>
+<p>Thus, through the operation of the law of treason, a wife could renounce her husband if he proved a traitor to the king.</p>
+<p>c?T nfemt trpTrfarprn qfcTcr^n^rr. wratsfo qfa; h</p>
+<p>Women also lost all rights to their Strldbana if they incurred the royal displeasure. Cf. x^&gt;? .wyx OTHER CIRCUMSTANCES AND CAUSES</p>
+<p>CONTRIBUTING TO THE DEVELOP­</p>
+<p>MENT OF ROYAL POWER.</p>
+<p>The development of royal prerogatives and the subsequent growth of irresponsibility was not the work of a single day or of a single individual. It was a long continuous process which had begun centuries ago and was fostered by favourable circumstances.</p>
+<p>As is evident to all students of Indian history, popular participation in politics almost came to an end with the dost; of the period which saw the decay of the tribal states. Buddhism arose, and with it the cause of abso lutism and of Imperialism indirectly got a strong impetus.</p>
+<p>Ihe • idea of an universal religion loosened the cohesion of the clan.</p>
+<p>Humanity in some respects, was freed from old world dogma, but the cause of democracy suffered, inasmuch as the religious upheaval diverted the attention of men from politics to religion.</p>
+<p>Far from religion influencing politics, the influence was just the reverse.</p>
+<p>Those who stood in opposition to tyranny became weakened and the feared loss of privilege made the priest an ally of despotic power..</p>
+<p>In the trail of these, came the rise of the Arthasastra school. Its expounders advocated the extension of' royal authority.</p>
+<p>Politics became un­ moral.</p>
+<p>Neither force nor fraud were condemned. Force became the sole criterion of success in poli­ tics ; fraud was rather welcomed as a surer means of success, since it smoothed all other obstacles. Militarism became the order of the day ; standing armies came into being;</p>
+<p>conquest expanded the realm of the king, and with conquests the king’s coffers became filled and the conqueror became irresponsible.</p>
+<p>New territories, more numerous subjects, vast acquisition of wealth all made princes no longer depend on the will of the people,.as in the past.</p>
+<p>Such was the history of India from the sixth century to the fourth.</p>
+<p>Graduaily, the whole of Northern</p>
+<p>India came under the sway of the Nandas and, later on, of the Mauryas.</p>
+<p>All the other monarchies— Kosala, Avanti and Kaus&amp;mbi, became parts of the great Empire. Not only were these the only acquisitions but all the intervening forest area fell into the hands of the conqueror. Hitherto these were but “no man’s land” ,— no one’s property.</p>
+<p>Under the Mauryas, these became practically the imperial domains of the sovereign. If we compare the. state of affairs described in the Arthasastra with that in the Dharmasutras, wo .ire in a position to note tin great changes which had taken place.</p>
+<p>The Dharmasutras recognize these areas as belonging to nobody.</p>
+<p>the words of the Roman jurists they were “ Res communes” and everybody had the right to enjoy them.</p>
+<p>The pictures in the jatakas confirm the above idea, and one of the authors of the Dharmasutras, Vasistha, expressly says that “those deriving in­ come from these are to be free from taxation”</p>
+<p>The picture in the Arthasastra, on the contrary shows quite a different state of affairs.</p>
+<p>The forests are king’s property-</p>
+<p>They are under the jurisdiction of the royal forest officers—not only the trees, shrubs, and plants, but also the animals __elephants, ferocious beasts, and the deer. 1 hese latter, again, are protected by the most stringent game-laws ever promulgated in the</p>
+<p>East. They bear a close resemblance to those intro­ duced in medieval England under the Normans and Plantagenets, who shrank not from inflicting capital punishment accompanied by the most brutal tortures on those who violated the king’s rights in the forest.</p>
+<p>Next to the forests, the waste lands and, as we shall sec later on, the mines were claimed in the name of the king.</p>
+<p>The waste came under the jurisdiction of the</p>
+<p>Sunyapala, wnile the mine.-' were worked or let on hire under the supervision of the Akuradhyaksa.</p>
+<p>The forest, the mine, or the waste land, thus became new sources of income to the king, over Xx;:5^ which the people had no right to claim any control. They could cite no authority, no custom, no law, to restrict the king’s ownership over these.</p>
+<p>From these, flowed to the king’s coffers a regular supply of silver and gold and other accoutrements of war e g materials for the bow and arrow, the lance or the javelin or the greater implements of war.</p>
+<p>The horse and the elephant strengthened the army.</p>
+<p>Once financial independence was ensured and a regular money-supply guaranteed, the king was irresponsible and could rule by the sword.</p>
+<p>THE KING'S DAILY LIFE</p>
+<p>The king was the centre of political life and the pivot of the whole constitution.</p>
+<p>All power remained concentrated in him and from him emanated authority which was delegated to the agents of administration.</p>
+<p>Everything therefore depended on his exertions and he had to work hard for the discharge of the onerous duties which were imposed on him.</p>
+<p>As such, he was no mere figure-head.</p>
+<p>The king's life, consequently, was not one of enjoyment or pleasure. It was one hard routine of work.</p>
+<p>Desire for supremacy, hankering after the safety of the vast fabric, mistrust of officials, who might turn the royal confidence reposed in them to their own advantage and to the detriment of their sovereign master the king, all made the king remain constantly on the alert.</p>
+<p>Consequently, the king’s life as described in the Arthaiastra was one of hard labour and constant worries.</p>
+<p>Under similar circumstances, the burden on the king naturally becomes heavy.</p>
+<p>The Maurya king had his counterparts In the ancient world and also in later times- Not to speak of ancient kings, Phillip II and Aurungzeb were also hard workers.</p>
+<p>Kautilya constantly inculates the necessity oi exertion.</p>
+<p>Since, with it, the king imparted his energy to his servants and made them work for the common good.</p>
+<p>Otherwise, they shirked their duty and neglected the affairs of state. Kautilya says : —</p>
+<p>U?TI SJArt U «5«TrnsrfnT I</p>
+<p>^TBtfar xHBI MWqfaiT •</p>
+<p>After pointing out the evils of lethergy, he further observes :— ciwfcrcglfsrfft ttot</p>
+<p>TmrwtFm^i nraa w^?g7Ti?nw^</p>
+<p>Exertion on the part of the king was thus the first consideration.</p>
+<p>With it, the king attained all his desires, without it everything was reversed. With active supervision, he could make new acquisitions, preserve both the old and the new, and then distribute his favours among the worthy.</p>
+<p>In the chapter on Pfakrti-sampat, where the virtues of a good monarch are enumerated, energy and absence of indolence are therefore mentioned by Kautilya as the foremost qualities of the king. Daily routine.</p>
+<p>T o enable the king to carry on the work of administration and supervision, Kautilya calls</p>
+<p>KAU TILVA upon him to follow a hard routine of working hours, for the proper performance of the multiferious work concentrated in his hands.</p>
+<p>The king was to divide the day and the night into sixteen equal parts (either with the help of hour glasses or by marking the hours of the day by noting the daily shadow variations.</p>
+<p>^ fw t c f)</p>
+<p>The first Yamardha was to be devoted to the consideration of measures for defence and of income and expenditure. (</p>
+<p>The second was to be spent in judging the complaints of the Paura-janapadas.</p>
+<p>( qfaWRtl^FTT q w t )</p>
+<p>The third and the fourth were to be spent in ablution, eating and in rest or with study.</p>
+<p>During the fifth, he was to receive money from the ofncers and consult the Superintendents. ( W qT O )</p>
+<p>During the fourth, he was to exchange letters with the members of the Council and to consider the information supplied by spies.</p>
+<p>1 he sixth was to be spent in consultation or in rest (</p>
+<p>TfafTT</p>
+<p>The seventh and the eighth parts of the day were to be reserved for the inspection of the various branches of the army or in discussing affairs relating to it, along with the commander-in-chief.</p>
+<p>After performing his prayers at the end ox the day, the king was to receive his spies again, during the earliest part of the night.</p>
+<p>Then, after performing his ablutions and taking his dinner he was to retire to rest.</p>
+<p>After spending three hours, he was to rise from bed and to spend the sixth part of the night in meditating on the duties of the coming day.</p>
+<p>During the next period, he was again to deliberate with his ministers and to send and direct his spies.</p>
+<p>During the closing hours of the night, he was to receive the benediction of the priests, sacrificers and the royal chaplains, and having consulted the Physician, the Master of the kitchen, and the Sooth-sayer, he was to enter the Public Hall, after passing round a cow with its calf and bull.</p>
+<p>The most important of the daily duties of the king was his consultation with ministers and the holding or a daily Durbar to hear the complaints of his subjects.</p>
+<p>This last practice held its ground under the Pathan Sultans of Delhi and the Mogul Emperors</p>
+<p>Kautilya dwells upon its importance in the strongest possible terms. king according to him must co ne in contact with his subjects and earn their gratitude by dealing out even-handed justice to all.</p>
+<p>Any monarch who failed to do this, and any king who was out of the reach of his subjects, made himself liable to their anger and was thus sure to bring ruin on himself.</p>
+<p>As Kautilya himself says X X , ,„,r*|x94,</p>
+<p>'SCTOFTJlcj: Sh'Tmfww^TfW’ J5nw? I ^Tsrr giitm i fw ngrfa^t?- WfeW =IT</p>
+<p>In discharging this duty of redressing the grievances of his people, the king was bound to give preference and precedence to the business of gods, hermits, sectaries. Srotriyas and mem­ bers of religious orders.</p>
+<p>Similarly ’the cases of weak-lings, children, the sick, or women without protection, received the prior attention of the monarch.</p>
+<p>T o state in brief, urgent attention was paid to the those business which pleaded emer­ gency.</p>
+<p>( ^T^lTrnn^TrttfqgptfR m )</p>
+<p>As everything depended on the safety of the king, his personal protection engages the attention of the author of the Arthasastra.</p>
+<p>With all his characteristic wisdom of men and matters, he details all those safe-guards, which were calculated to ensure the personal safety of the king.</p>
+<p>The dangers in those days, in India as in all countries and in all ages, which beset the life of despotic kings, arose from the following e.g.</p>
+<p>( 1) secret assasins ready to poison the king or to encompass his death, in alliance with his concubines and mistresses, or by setting the palace on fire.</p>
+<p>(2) the rebellious hands of the king’s own relatives, queens and sons, both legitimate or illegitimate, acting on their own initiative or in league with powerful subjects.</p>
+<p>The details of precautions against these are to be found in the four following chapters of the book eg.</p>
+<p>fJTJTRTtrfiirfg:</p>
+<p>■srnwrfwsw</p>
+<p>The chapter on royal harem begins with the description of the requisites of a properly construct­ ed palace and details its concealed underground chambers</p>
+<p>3 T W ?</p>
+<p>m ), its numerous doors and subterranean passages</p>
+<p>POT ), its pillars containing concealed ways escape, and numerous such other contrivances. Next, we have mention of the precautions against fire or lighten­ ing or snakes.</p>
+<p>For exterminating snakes mon­ goose and other animals were directed to be kept. While, for the two other dangers, the construction of the palace was to be modified.</p>
+<p>As precaution against poison, certain kind of birds and animals, as well as experts in healing the effects of snake­ bite or poisoning by other means, ( were to be kept.</p>
+<p>Within the harem itself, separate quarters were allotted to the Princes and</p>
+<p>Princesses, while harem-guards were stationed at different places under the Antarvamsika.</p>
+<p>The queens and royal concubines were not to be regarded as objects of trust.</p>
+<p>Spies in various guises were to watch their quarters. Eunuchs were to exercise supervision.</p>
+<p>Maids in the harem were liable to examination and courtesans were to watch their doings.</p>
+<p>Their own relations, too, were not to be allowed to enter their quarters</p>
+<p>Men over 80 years or women over 50 were to be employed to watch them,</p>
+<p>Everything coming for them or despatch­ ed out by them was to be examined, and nothing was to be allowed to go unexamined or without pass-ports.</p>
+<p>1 his was not all.</p>
+<p>The king was not to visit any of the women until and unless their purity was vouch-safed for by the elderly ladies or men who acted as the guardians of the harem.</p>
+<p>This might appear rather too huminating to the women or too mean of the king, but, trust or faith in one, especially in women, was no part of the political life of those days. Kings were not to be guided by love, affection or sentiment.</p>
+<p>They were to be guided by the example of the past and Kautilya here cites a list of those kings who had been murdered in the harem, with a view to remind them of the consequences of good faith or carelessness in dealing with women. 1 he list he gives, occurs in the works of many subsequent writers and became a sojt of stock-list always to be remembered with horroi.</p>
+<p>It contains the names of princes who met death even in the asylum of love, either through the hand of the queen professing loyalty to her lord or of the son or brother in league with such rebellious women.</p>
+<p>We find thus, the names of Bhadrasena murdered by his brother-in-law concealed in the queen s room, of the Karusa king murdered by uis son concealed in the bed of his mother, of the king of Kasi murdered by his queen who mixed poison in his food, of Vairanty, the king of Sauvira, of king Jaludha or of king Vidurathaall murdered by their queens with weapons con­ cealed under their garments, in the braid of their hair, or with poison in their ornaments.</p>
+<p>f% *3fc(T</p>
+<p>3TSrFT I q ^ T t i l</p>
+<p>?tt5T^T?rfrrrfw;</p>
+<p>t i l</p>
+<p>For further precautions, the king was to pro­ tect his person by surrounding himself with armed females, men armed and covered with mail, or with foreign mercinaries like the Kirata guards. All these were selected after the most careful examination of their temperament and a thorough test of their loyalty.</p>
+<p>More often, these men were the descendants of the most trusted hereditary servants of the royal family (</p>
+<p>-jrlfW II )</p>
+<p>Food for the royal table was also directed to be cooked by the most trusted culinary experts, and before being offered to the king, was to be carefully tested.</p>
+<p>Part of it was to be thrown in to the fire and its purity was tested by noting any chemical effect on the plates, or by being given first of all, to chickens or other birds and animals. In every action precautions were to be taken. The King was not to take medicine, unless it was tasted by others ; he was not to take a walk in the garden until and unless the same was cleared of enemies or was declared free from snakes.</p>
+<p>He was not to dip in water unless it was declared free from dangerous aquatic animals. In his excursions, in his hunting expeditions, in his river trips, he was to be protected by spies accompanied by trusted guards.</p>
+<p>If he was out on walk, or went on elephant, guards were to line the route of his journey.</p>
+<p>If he were to be present in festivities, or witnessed any theatrical representations, or appeared in assemblies, the “ len Kinds” of spies and guards were to protect him.</p>
+<p>The same measures were to be taken, even if the king went to visit a hermitage or anv holy men* ( W W W lfa f e c f:<sup id="fnref:p110-1"><a class="footnote-ref" href="#fn:p110-1">1</a></sup></p>
+<p>ROYAL CHILDREN.</p>
+<p>In all despotic systems,these who stand nearest to the throne, often prove the most dangerous enemies to royalty. What is true everywhere, was true also in India.</p>
+<p>Even as early as the Vedic period, the King always prayed for safety from the enmity of his kinsmen.</p>
+<p>Inspite of the deve­ lopment of hereditary kingship and of royal authority, that danger continued subsist. Kings found their greatest enemies in their own sons, who impatient of waiting, always aspired to the throne to the detriment of their royal father. T o royalty, progeny was thus more a source of danger than of relief</p>
+<p>The popularity of a son often caused vexation in the mind of the father while his debasement, depravity or cruelty was also a cause of anxiety for his future.</p>
+<p>the Jatakas, we have more than one instance of a royal father exiling or imprisoning a prince, if he happened to be popular with the people or proved tyrannical.</p>
+<p>(Cf. J&amp;takas nos. 181, 193, 234, 320, etc.)</p>
+<p>In that age of mistrust and suspision, princes came to be regarded as the natural enemies of their fathers.</p>
+<p>“ They are like the brood of the crab ’ says one politician “who devour their own parent” . ( qTqFi£qi^tmT»ft sTSfsftSTSn: TRTpn tpr I )</p>
+<p>All the predecessors of Kautilya had recog­ nized this danger and consequently most of them like Bharadvaja,</p>
+<p>Visalaksa, Parasara,</p>
+<p>Pisuna, Kaunapadanta and Vatavyadhi, regarded princes as a necessary evil to their parents.</p>
+<p>In try­ ing to devise means for getting rid of them they advocated their chastisement or suppression. Some suggested their death as soon as they were born, some suggested banishment to the frontier, while some advocated exile to a foreign land. Others went so far as to advise the king to tempt his sons in the company of young women or to bring m their moral and intellectual depravity, by making them drunk or addicted to women, gambling or the chase.</p>
+<p>Kautilya herein differs and shows his own ex­ cellence.</p>
+<p>Tnlike his predecessors and contem­ poraries, he recognises the folly of such measures. He point out that the dynasty and with it the state was to suffer thereby.</p>
+<p>Consequently, he calls upon kings to perform religious ceremonies to impart noble qualities when the princes were in the womb, and to give them the right train­ ing in childhood.</p>
+<p>They are to be reared virtuous, honest and educated in all sciences.</p>
+<p>( ^n^fTTof f% Tnrsrrt*’</p>
+<p>i &lt;ron- ■€?J*r&lt;3rt etc., and-” ?ren**ira</p>
+<p>T O q )</p>
+<p>101</p>
+<p>Far from allowing them to indulge in wine, women, gambling or the chase,</p>
+<p>Kautilya calls upon kings to rectify their manners and charac­ ter and suggests methods of right training for them.</p>
+<p>In case of many sons fighting with each other, he advises kings to banish them to the frontier posts,— not all of them but the unruly. As for the well-disposed, steady and loyal son, he was to be associated with the father in the government.</p>
+<p>Fie could be made a Yuvarfija or Heir-apparent or made the Commander-in chief.</p>
+<p>m w i i f a i )</p>
+<p>An wicked prince on the other hand, even if he were the only son, was to be exiled, and the king was to ensure the safety of his line, either by adopting his daughter’s son as heir, or even by raising a son on the wife’ by a virtuous relative.</p>
+<p>In no case the throne was to be allowed to be occupied by a worthless prince.</p>
+<p>Kautilya’s observations as to the king’s duties towards the princes are indeed important from more than one point of view.</p>
+<p>First of all, they show, the originality of his views and point out boldly the fact that far from slavishly following the teachings of his predecessors, he was a real re-</p>
+<p>*The Jiitakas seem to refer to such adoptions, and even to the practice of raising issue by niyogii (.see Kusa J a taka No. 53.)</p>
+<p>For banishment of princes, see Jaiaka.. No. 181. •93. *34. 3zo- V jy . ^ y 102 former. '.•’ They prove moreover that he was a firm believ'er in royalty— royalty as an institution beneficial to the subject and not a mere despotic regime.</p>
+<p>The traditions of a hereditary monarchy descending in the heirs male, subsisting on popular loyalty and continuing the highly organised ad­ ministrative system—was his goal.'* In his eyes, as in the eyes of prosterity, hereditary monarchy backed by a system, had undoubtedly an advantage over short-lived usurpations.</p>
+<p>His views on the comparative merits of hereditary monarchy and usurpations backed by force, are to be foun ! in the chapter on the ‘Calamities befalling the King and the</p>
+<p>Kingdom’ (</p>
+<p>In that chapter, he discusses the relative merits of a diseased or sick king with a hereditary title and a new one with no hereditary title but who is a strong usurper.' In course of a discussion in which he cites the views of his predecessors, he shows his reasons first of all for preferring a blind but wise king to one not guided by the Sastras. Then, he discusses the merits of a discarded prince and a new-comer and cites older authors who preferred a new king, since, being a new comer he was sure to please his people by cor.fering privileges and immunities (</p>
+<p>TT5H</p>
+<p>«n'*rafc)i</p>
+<p>To these, Kautilya raises objections which are worthy of note as showing us his mind. points out that a new king is sure to regard</p>
+<p>103 monarchy as solely acquired by his strength and thereby work without restraint.</p>
+<p>This may give rise to a combination which may easily remove him. (e.g. 7 ^ TP5U SPSirafshr “*[¥p?</p>
+<p>etc.</p>
+<p>Kau. VIII. cli. 2)</p>
+<p>Next, in regard to the comparative merits of a weak hereditary monarch and a new usurper, Kautilya points out that though the former may be weak, the ‘'elements” easily bow down to a hereditary ruler and as loyalty is the basis of permanence, the hereditary rule of a weak king is to be preferred. ZTWlfiT5i!TrotlT3fTti</p>
+<p>This faith in hereditary royalty leads Kautilya to devote one more section of his great work to the consideration of measures to be employed in case the king died all on a sudden, or in a foreign land leaving no competent heir. * The crafty and unscruplous politicians of that Onscruplous age regarded it as merely affording a fine opportunity for the minister to usurp the throne.</p>
+<p>Indeed, one of them —the crafty Bharadvaja, not only advo­ cated it but justified such a usurpation as an act (illustrating the rule of might in nature) fre­ quently happening in nature.<sup id="fnref:p115-1"><a class="footnote-ref" href="#fn:p115-1">2</a></sup> V I O 4</p>
+<p>KAUTII.YA e.g. TffegiTPT ^ rpsfa W T«i: ^r^TJTTT^gWJT tJl^T f^^IflircT feniT^rf ’SfTfft&lt;!</p>
+<p>?s#3nci 1</p>
+<p>TT5ii^TT^nf% fqrn gar* gar* fanT- *fwr^irf*T I etc. (Kau. V. ch. 6)</p>
+<p>Kautilya’s views on the contrary are just the reverse.</p>
+<p>Far from approving this usurpation, points out the iniquity such act which would surely bring the revolt of subjects. In his own terse way he points it out that— it was</p>
+<p>According to him, to prevent anarchy and dis­ content among subjects, it was the sacred duty of the minister to set up the real heir on the throne, or m his absence any other prince 01 princess or even the queen if she were pregnant, and to conduct the affairs himself. At the same time, he should try his best to gain the good will of the Magnates by constantly harping on the topic that the prince on the throne was but a symbol and a phantom and they— the great dignitaries were the real sover­ eigns.</p>
+<p>With these declarations, the usurpers are to be cajoled and thereby the minister should defer violence on their part.</p>
+<p>Biding his time, he should do his best to give the prince a sound education or in the case of the princess find a suitable bridegroom, who will present her with a son.</p>
+<p>When favourable opppr tonityyoccured, the regency was to be terminated and the prince placed secure on the throne.</p>
+<p>These were but measures to be taken in cases arising out of emergency.</p>
+<p>On the other hand, the question of succession when there were many claimants to the throne proved often a more diffi­ cult problem which presented itself to the legislator. The more so, since, as regards state-succession, it is doubtful as to whether as yet there was any fixed rule about primogeniture.</p>
+<p>The evidence of the Mahabharata shows that primogeniture v as hardly an accepted principle and Princes often made it a point to deviate from the normal line of succession if the eldest proved incompetent, per­ verse or devoid of manly qualities. As in the case of Yaj&amp;ti, who chose the youngest, and in the case of Pratipa who was prevented from choosing the eldest suffering from leprosy,</p>
+<p>Princes often selected younger sons in preference to the eldest. Custom had given such deviations a moral sanc­ tion.</p>
+<p>Kautilya recognised the validity of primo­ geniture, but with reservations.</p>
+<p>As he himself says :— fq m g a fw t ifcrewqt g &lt;£srrh 11 i.c. Except in ca^ps of incompetency, the eldest is to be preferred. Other alternatives have already been mentioned, c.g., procreation of children on the Queen or adoption of an heir. When all these 106 k a u t i l y a become impracticable, Kautilya recommends even the custom of vesting regal authority in the whole royal family as was the case in the time of the Nandas, who according to tradition ruled conjointly.<sup id="fnref:p118-1"><a class="footnote-ref" href="#fn:p118-1">3</a></sup></p>
+<p>CONCEPT OF REGAL DUTIES AND</p>
+<p>GOVERNMENTAL FUNCTIONS.</p>
+<p>Great as the concentration of powers was in royal hands, it was compensated and balanced by a loftier conception of royal duties.</p>
+<p>In India, Government never signified mere police work. As I have shown elsewhere, (Government Ideals in Ancient India.</p>
+<p>Calcutta Review, 1922) the Hindu conceived uf the government’s functions as comprising in its entirety the whole of protective and disciplinary measures, in addition to active duties necessary for ensuring the subject a pro­ per realisation of his material ideals in human existence.</p>
+<p>According to the views expressed in the Arthas&amp;stra, the king’s duties may be summarised as follows ;—</p>
+<p>(1) T o protect life and property, by putting down violence and thus enable the subject to pursue freely his independent efforts in life.</p>
+<p>(2) T o deal out justice with impartiality and to administer the laws with a view to redress wrongs whenever there was any cause of trouble.</p>
+<p>(.1) T o promote agriculture and industry by active help.</p>
+<p>These will be described in detail later on. 108</p>
+<p>(4) To promote the prosperity of all indus­ trial and productive classes.</p>
+<p>(5) 1 o protect hermits, Srotriyas and students and to help them and to encourage education.</p>
+<p>(6) To protect the people from the tyranny of capitalists and to regulate the means of liveli­ hood in the case labourers and artisans.</p>
+<p>(7) To maintain the widow, the orphan, the sick, and the indigent and to save people in times of emergency.</p>
+<p>[(8) The king as a rule has no right to interfere in social and religious matters or to change the law : but even there the prerogative was stretched by the lawyers, as we shall see very soon.]</p>
+<p>The conception of these duties vested in the king was the result of a natural process of which we have parrallels in the histroy of other countries.</p>
+<p>Thus, we see that in England, the icing who was the feudal overlord of the country, became by virtue of feudal custom the natural guardian of widows and orphans. The law of the church entrusted him with poor-relief. He became die highest Judge in his realm and gradually his prerogative was exercised to grant reliefs, even when the law was silent, and this led to the growth of the body of rules known as Equity adminstered in the Chancery court by the Chancellor of the kingdom who came to be regarded as the keeper of the Royal Conscience.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0074.jpg" alt="Page 74 of the scan: a picture, a plate or a page with little text." loading="lazy" width="488" height="820">
+<figcaption><strong>Scan page 74.</strong> Page 74 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 74–120 of the <a href="https://www.indianculture.gov.in/rare-books/title=Kautilya_or_an_Exposition_of_his_Social_Ideal_a.../nid=240218">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p110-1">
+<p>W o I ) ♦The Buddhist literature gives us many moru instances of royal assassination or deposition.</p>
+<p>For such, see Jatakas nos. 150 461, 338, 373, 46s.</p>
+<p>The deposition and death of Bimbisara by Ajatasatru points to the disloyalty of sons, while the story of Pasendi’s expulsion from the capital while on a visit to Buddha shows the necessity of protection even while the king visited holy men.&#160;<a class="footnote-backref" href="#fnref:p110-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p115-1">
+<p>*Hyder Ali’s death was also not made public by his minister I’ unniar who waitea for Tippu’s return.&#160;<a class="footnote-backref" href="#fnref:p115-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p118-1">
+<p>1 life absence of a hereditary title stood in lie way 7,7 a superlatively great man like Napoleon, while the Bourbons returned simply because they “ represented the principle of legitimacy”.</p>
+<p>The Spaniards also experimented in the XIXth century with an</p>
+<p>elected prince</p>
+<p>to the exclusion of the Bourbons,</p>
+<p>but</p>
+<p>they failed.</p>
+<p>Hereditary limited monarchy holds its own against revolutions or chronic disorders as is proved by the case of England.&#160;<a class="footnote-backref" href="#fnref:p118-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="book-ii-ideas-about-society-state.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. BOOK II / IDEAS ABOUT SOCIETY, STATE">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. BOOK II / IDEAS ABOUT SOCIETY, STATE
+</div>
+</div>
+</a>
+<a href="book-iv.html" class="md-footer__link md-footer__link--next" aria-label="Next: 3. Book IV">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+3. Book IV
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

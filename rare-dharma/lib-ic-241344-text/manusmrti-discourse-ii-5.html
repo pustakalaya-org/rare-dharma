@@ -1,0 +1,862 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-ic-241344-text/manusmrti-discourse-ii-5.html">
+<link rel="prev" href="manusmrti-discourse-ii-4.html">
+<link rel="next" href="manusmrti-discourse-ii-6.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=62df96ec17"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>5. MANUSMRTI: DISCOURSE II (5) - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#51-manusmrti-discourse-ii-5" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+5. MANUSMRTI: DISCOURSE II (5)
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Manu-Smrti: The Laws of Manu with the Bhasya of Medhatithi Vol. I, Part II (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="manusmrti-discourse-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. MANUSMRTI: DISCOURSE II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="manusmrti-discourse-ii-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. MANUSMRTI: DISCOURSE II (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="manusmrti-discourse-ii-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. MANUSMRTI: DISCOURSE II (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="manusmrti-discourse-ii-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. MANUSMRTI: DISCOURSE II (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+5. MANUSMRTI: DISCOURSE II (5)
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="manusmrti-discourse-ii-5.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+5. MANUSMRTI: DISCOURSE II (5)
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-manusmrti-discourse-ii-5" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 MANUSMRTI: DISCOURSE II (5)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="manusmrti-discourse-ii-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. MANUSMRTI: DISCOURSE II (6)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="manusmrti-discourse-ii-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. MANUSMRTI: DISCOURSE II (7)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="manusmrti-discourse-ii-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. MANUSMRTI: DISCOURSE II (8)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-manusmrti-discourse-ii-5" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 MANUSMRTI: DISCOURSE II (5)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-5-manusmrti-discourse-ii-5">Chapter 5: MANUSMRTI: DISCOURSE II (5)<a class="headerlink" href="#chapter-5-manusmrti-discourse-ii-5" title="Permanent link">&para;</a></h1>
+<h2 id="51-manusmrti-discourse-ii-5">5.1 MANUSMRTI: DISCOURSE II (5)<a class="headerlink" href="#51-manusmrti-discourse-ii-5" title="Permanent link">&para;</a></h2>
+<p>.erm ‘ rcda da' therefore stands for the : canons ’—estab­ lished doctrines—contained in the Vedic texts—wherein it has been ‘recognised’ that ‘ such and such results proceed from such and such an act ’—-a fact that is accepted by all persons learned in the Veda ;—the whole of such results ‘ lie obtains.'</p>
+<p>By the present statement the author has made it clear that the proper control of speech and mind is helpful in the ordinary life of man, as also in sacrificial performances.</p>
+<p>For, if it were meant to be helpful only in ordinary life, then its transgression would involve the omission of only what is helpful to man in his ordinary life; and in that ease the transgression not causing any deficiency in any sacrificial performance, why should not the man with unguarded speech and mind obtain the full reward of these latter ?</p>
+<p>And yet what the text says is that ‘ it is the self-controlled man that obtains the whole reward.’</p>
+<p>Others have explained the term ‘ vedanta' to mean the. .Esoteric Brahmanas (Upanisads).</p>
+<p>And by this explanation the passage means that the man obtains the whole of that reward which consists in the ‘ attaining of Brahman,’ which lias been postulated, in the said esoteric treatises, as proceeding from the performance of the compulsory duties, and also from that of those restraints and observances which have been laid down without reference to any rewards.</p>
+<p>If it he asked -“ how can the compulsory acts be held to bring about a result in the shape of attaining Brahman ? ”— our answer is simply that such an opinion has been held by some persons.</p>
+<p>Or again, the term ‘ nedaata ’ may he explained as the ‘ end’ of the teaching 1 of the Veda ’ ; and the result obtained is that which proceeds from this teaching;—i.e., the result in the form of having fulfilled the injunction of ‘ becoming a leacher.’</p>
+<p>By this explanation, what is laid down in the text would become entirely subservient to the ‘injunction of teaching,’—(160)</p>
+<p>VERSE CLXI E ven though pained, one should not (use such words as)</p>
+<p>CUT TO THE QUICK ; HE SHOULD NOT DO, OR T H IN K OP, IN JU R Y</p>
+<p>TO OTH ER S; HE SHOULD NOT U TTER WORDS BY W HICH 01 HERS</p>
+<p>A RE P A IN E D , A N D</p>
+<p>W HICH ( t H E R EPO R E ) W ILL OBSTRUCT HIS</p>
+<p>PASSAGE TO (H IG H E R ) REGIONS. — (161)</p>
+<p>Bhasya.</p>
+<p>This is another duty laid down for man in relation to ordinary life.</p>
+<p>‘Aruntudah’ means that which cuts—‘ tudati ’—the rta ls —‘ aruhsi ’; i.e., affecting the vitals;—he who utters such words—i.e., such words of chiding as are extremely painful, is called ‘ aruntudah.’</p>
+<p>‘Pained’;—even though pain may have been inflicted on him by the other person, he should not utter unpleasant words.</p>
+<p>Similarly ‘ injury to others’ is harming others ; and one should not do an act conducive to it ; nor should he think of it.</p>
+<p>Or, ‘ paradrohakarmadhlh ’ may be taken to mean ‘ think of doing injury to others.’</p>
+<p>Such words by which—even though uttered in joke—other persons are pained—one should not utter.</p>
+<p>Even a part of the sentence uttered by one should not be so disagreeable ; for even portions of sentences may become indicative of unpleasant notions, through the force of their meaning, the particular context (occasion) and so forth.</p>
+<p>One should not utter such words as they are ‘ alokya’—i.e., obstructing his passage to the heavenly regions.</p>
+<p>XXVII.</p>
+<p>Equanimity under Ill-Treatment</p>
+<p>VERSE CLXIT The B rahmana should ever shrink from reverence, as prom poison; and he should aiavays seek for disres­ pect, as for nectar.—(162)</p>
+<p>Bhdsya.</p>
+<p>"When the student goes to beg for food, or when the teacher is teaching at home for livelihood,—if he fails to win reverence, he should not allow his mind to be perturbed by it ; on the other hand, ‘ he should shrink front reverence ; i.e , if what is given to him is given with due respect, he should uot<sup id="fnref:p189-1"><a class="footnote-ref" href="#fn:p189-1">1</a></sup><sup id="fnref:p189-2"><a class="footnote-ref" href="#fn:p189-2">2</a></sup><sup id="fnref:p189-3"><a class="footnote-ref" href="#fn:p189-3">3</a></sup><sup id="fnref:p189-4"><a class="footnote-ref" href="#fn:p189-4">4</a></sup></p>
+<p>VERSE CLXIII One who is scorned sleeps in comport and wakes up</p>
+<p>IN COMFORT AND GOES ABOUT IN THE WORLD IN COMFORT;</p>
+<p>IT IS THE SCORNER THAT PERISHES.—(163)</p>
+<p>Bhasya.</p>
+<p>The present verse is commendatory of the injunction contained in the preceding verse, and it serves the purpose of indicating the result proceeding from what has been enjoined.</p>
+<p>He who is not perturbed by dishonour or scorn 'sleeps in c o m fo r totherwise he would be burning with resentment and would not get any sleep; and on waking up, he would still be thinking of the dishonour, and would find no comfort. On rising from sleep, he moves about his business in comfort.</p>
+<p>That person however who has done the scorning perishes by that very sin.—(163)</p>
+<p>XXVIBS. Course and Method of Study</p>
+<p>VERSE CLXIV Sanctified in self, the twice-born man, w hile dw elling with his Teacher, should, by the adoption of this</p>
+<p>COURSE,</p>
+<p>GENERALLY</p>
+<p>ACCUMULATE</p>
+<p>SANCTITY</p>
+<p>FOR</p>
+<p>THE</p>
+<p>LEARNING OF THE VEDA.— (164)</p>
+<p>Bhasycl.</p>
+<p>‘ Sanctified in self ’—i.e., duly initiated,—‘ the twice-born man should, by the adoption of this course, accumulate sanctity ' * This’ refers to all those duties that have been laid down for the Religious Student, from verse 70 onwards.</p>
+<p>The meaning is that anena kramayogena—by the orderly carrying out of the host of injunctions, one should accumulate ‘sanctity'—self-purification, consisting in freedom from sin ; just as freedom from sin is attained by means of the Ghandrayana and other austerities, so also is it attained by means of the course of restraints and observances prescribed in connection with the study of the Veda.</p>
+<p>For this reason one should accumulate it, ‘ gradually,'—without haste, he should acquire it and go on enhancing it.</p>
+<p>‘ Course ’ is ‘ process’;— ‘this should be done after having done that, and so forth’; e.g., ‘Preceded by the uttering of the syllable om, etc.’ (as laid down in verse 81); and the<sup id="fnref:p191-1"><a class="footnote-ref" href="#fn:p191-1">5</a></sup></p>
+<p>VERSE CEXV T he en tire Veda, along w ith the E soteric T reatises,</p>
+<p>SHOULD BE LEARNT BY THE TWICE-BORN PERSON,—BY MEANS</p>
+<p>OF VARIOUS</p>
+<p>KINDS</p>
+<p>AUSTERTIES</p>
+<p>AND OBSERVANCES</p>
+<p>PRESCRIBED BY RULE.— (165)</p>
+<p>Bhasya.</p>
+<p>* By me ms of austerities ’—such as the Chandrayana and the like ;—‘ of var ious kinds ’—of such diverse forms as eating only once, eating during the fourth part of the day and so forth ; but without injuring the body.</p>
+<p>‘ Observances’—such as the ‘Upanisad,’ (?) the ‘Malmnidmniha ’ and so forth.</p>
+<p>‘ Prescribed by rule ’—laid down in the Smytis dealing with domestic riles.</p>
+<p>By means of the above, duly performed, one should learn the entire Veda.</p>
+<p>Some people have held that—“ in the preceding verse the term ‘ tapas ’ stood for the duties of the Religious Student, and those same are meant by the term tapovishesa in the present verse.”</p>
+<p>But this is not right; because all those are included under the term * vrata,’ ‘observances.’</p>
+<p>The term ‘ vrata’ stands for those restrictions that are based upon scriptures ; and thus * vrata ’ being a generic term, the Mahanamnika and the rest also become included under it.</p>
+<p>Hence by ‘ observances ’ here are meant fasting and the rest.</p>
+<p>In connection with this verse some people have held that significance is meant to be attached to the singular number in<sup id="fnref:p192-1"><a class="footnote-ref" href="#fn:p192-1">6</a></sup><sup id="fnref:p192-2"><a class="footnote-ref" href="#fn:p192-2">7</a></sup> to be the predoramant factor ; hut in view of the injunction and its subject-matter, it is clear that the Veda is really subservient to the ‘ learning of its meaning ’; and the subserviency of the Veda being accepted as meant, the proper examination of the injunction leads to the conclusion that the function of the pupil in regard to the Veda extends up to the learning of the meaning.</p>
+<p>The sense of the injunction thus comes to be this— ‘ By means of the Veda duly studied one should learn its mean­ ing.’</p>
+<p>If the injunction did not mean this, the Veda could not be regarded as something to be cultivated; anything that is cultivated or refined, is so done only as subservient to, and aiding in, something else ; and as regards the Veda, it has been already found that its use lies in bringing about the knowledge of what is contained in it.</p>
+<p>If this were not so, the predomi­ nance (of the Veda), even if directly expressed, would be abandoned; just as in the case of the injunction ‘ salctun juhoti,’ the predominance of saktu is relinquished and the text is construed as ‘ saktubhih,’ (thus making the saktu subordinate to the Libation). Further, the verbal root actually used in the text denotes understanding: ‘ adhigamana,’ ‘learning’ (which is what is expressed by the root in ‘ udhigantavyah ’), means knowledge, in accordance with the dictum that ‘ all roots denoting motion denote knowledge ’ ; and as for the getting up of the verbal text of the Veda, this has been already laid down before, under verse 71; so that what the pi’esent injunction does is to lay down that the said getting up of the text is to be carried on till the meaning becomes duly comprehended.</p>
+<p>“ Then again, it is just because the singular number in • vedah ’ in this passage is regarded to be significant that the injunction herein contained is not recognised as laying down the study of several Vedas, and hence its scope is going to be extended with a view to include such study by what is going to be said later on, under 3 2.</p>
+<p>“ If then, there is to be a study of several Vedas, where would be the use of significance being attached to the singular number in the present verse ?<sup id="fnref:p193-1"><a class="footnote-ref" href="#fn:p193-1">8</a></sup> the study of a single rescensional text one is to be regarded as having fulfilled the injunction of ‘ Yedic study,’ and that the study of several Vedas is purely optional.</p>
+<p>“ If the study of several Vedas is not actually prescribed by injunction, what lunatic would he there who would torture himself by the tattering of teeth (involved in the learning of several Vedas) ?</p>
+<p>“ But there is the other injunction—‘ Having learnt the Vedas, etc.’ (3.2) ; this learning is for one who desires a parti­</p>
+<p>Or, if we have some cular reward, and this reward is Heaven. assertions made in continuation of the said injunction, referring to * streams of butter ’ or some such thing,-—then these may be regarded as the reward (of learning several Vedas).</p>
+<p>“ As for the injunction of the study (of one Veda) by the Religious Student, it pertains to the learning of the meaning, and serves a perceptibly useful purpose ; e.g., the knowledge of what the Veda says is found to be of use in the actual perform­ ance of religious acts; and in fact it is only the man so learned that is entitled to their performance.</p>
+<p>The learning of several Vedas, on the other hand, serves a purely imperceptible purpose.</p>
+<p>If this were not so, then, the injunction of ‘ Vedic Study ’ having been fulfilled by the study of a single Veda, the assertion of ‘ having studied the Vedas ’ (3.2) would be entirely superfluous,—if it were not an injunction of learning several Vedas for the purpose of acquiring merit (an impercep­ tible reward).”</p>
+<p>Our answer to the above is as follows :—How can the view here put forward be acceptable?—since there is the single injunction—‘ the Veda should be learnt’;</p>
+<p>and if this be regarded as not pertaining to an imperceptible transcendental result,—on the ground (I) that it is an injunction of sanctifi­ cation, and (2) that it is of use only in the performance of perceptible acts—then the saAie can be said in regard to the study of several Vedas also ; for the same.conditions are present there also.</p>
+<p>And further, according to the view in question, there would be a diversity (in regard to the Veda) : in one case (that of the single Veda) it would, like the injunction of firelaving, be related to all compulsory and optional acts, through the comprehension of its meaning; while in the other (that of several Vedas), it would be directly conducive to a desirable result.</p>
+<p>It might be argued that “ the injunction of the learning of several Vedas is a distinct injunction, and it is not based upon the injunction of ‘ becoming a teacher ’ (as the injunction of learning one Veda is); so that it is only one who desires a particular reward that is entitled to the former.</p>
+<p>But this is not right; as a matter of fact, it is not a distinct injunction at a ll; there is only one injunction bearing upon the question,—viz., ‘The entire Veda should be learnt’ ; and what the other passage—‘ Having learnt the Vedas, etc.’ (3.2) - d o es is to restrict the number of Vedas learnt to three only, in view of the possibility of the idea being entertained that the singular number (in the injunction ‘ the Veda should be learnt ’) not being meant to be significant, one might study as many recensional texts as he could,—five, six, even seven, then again, in the passage under question (3.2) we do not find the in junction in the form ‘ one should learn,’ the actual words of the injunction being ‘One should enter the stale of the House-holder:</p>
+<p>Then again, what has been said above in regard to signi­ ficance being attached to the singular number in ‘ Vedah ’ is absolutely incoherent. Such significance should be based upon direct injunction, and not merely upon argument and reasonin- and in the case in question what the Injunction lays down isa&lt; learning for the acquiring of the Vedic text,’ and the predominance of this ‘ learning of the text,’ indicated by means of the two words ending with the Accusative ending, does not cease merely on the ground of its subserviency to the ‘compre­ hension of the meaning.’</p>
+<p>If such reasoning were accepted, significance would have to be attached to the singular number in ‘graham’ (in the passage ‘graham aamm&amp;rifc' ‘ was cup,’); for the cup, even though the predominant factor, does become subservient to the ‘ washing ’ ; but no such subserviency is directly expressed by word,—as there is in the case of the passage ‘ grahair-juhoti,’ where the words directly express the subserviency of the : cups ’ to the ‘Roma.’ Thus it is clear that the predominance o f ‘ Yedic Study ’ is distinctly indicated by the direct denotation (of the Accusative ending), and also by Injunction; and the predominance being thus expressed, no significance can be attached to the singular number.</p>
+<p>“ Well, if the purposes of the injunction of ‘Yedic Study’ are accomplished by the getting up of a single Yeda, it behoves you to point out the use of learning several Vedas.”</p>
+<p>This we shall explain under Chapter III.</p>
+<p>“ If the Injunction of Vedic Study extends up to the learn­ ing of the meaning also, then, even after the text of the Veda has been got up, so long as the meaning has not been learnt, there would be no cessation of the performance of such Restraints and Observances as the avoiding of honey, meat, etc.—‘ What harm is there in that ?’—It would be contrary to the usage of cultured persons: cultured persons do not avoid the eating of honey, meat, etc., after they have got up the Vedic text, even though they continue to listen to the expounding of its meaning.”</p>
+<p>There is no force in this objection.</p>
+<p>For there is another law which says—‘ Having learnt the Veda, one should bathe and here 'hating leasnjt ’ refers to the mere reading of the text, and ‘ should bathe ’ indicates the abandoning of all those Restraints and Observances that constitute the auxiliaries to ‘ Vedic Study ; for Bathing is as much prohibited (for the Vedic Student) as Honey and Meat; so that when Bathing is permitted by the said law, it permits the use of Honey and the rest also, by reason of their association, and also on account of the prohibition of all these occurring in the same context. As for intercourse with women (which also is prohibited along with Bathing, etc., for the Vedic Student), this forms the subject of a separate prohibition—c With his life of conti­ nence unperturbed, etc.’, (Manu, 3-2); and the transgression of this during the time that one is learning the meaning of Yedic texts would do no violation to the Injunction of Yedic Study; for during the said time, ‘ continence ’ does not form a necessary factor of ‘ study ’; as all Restraints and Observances cease after the getting up of the text.</p>
+<p>Then again, this prohibition (of intercourse with women) is meant to fulfil some purpose for the man (and hence not compulsory); it is for this reason that in the event of transgression occurring in some way or the other, there is the expiation laid down (in 11.118) for the Vedic Student eommiting adultery; and what the prescribing of this special expiation indicates is that the emission of semen being a delinquency on the part of the person who is still keeping the Restraints and Observances (as is clear from 11.120),—this case would not be met by the ordinary expiatory rites of the * Chanclrayana ’ and the ■ rest, laid down in connection with ! minor sins.’</p>
+<p>“ What are the grounds for taking the expression ‘ should bathe ’ as figurative (and indicative of the discontinuance of Restraints and Observances)?”</p>
+<p>Our answer is as follows:—The ‘ bathing ’ herein laid down could not consist of the mere washing of the body with water; for if it were so, then what is enjoined would have to he regarded as serving some transcendental purpose; on the other hand, the Restraints imposed upon the Vedic Student stand, in need of the mention of some time at which they amid he discontinued; so that if the Injunction is taken as indi­ cating this limit of time, it comes to supply a much-needed information.</p>
+<p>“ But. these' Restraints do not stand in need of any other lim it; they are meant to subserve the injunction of Yedic Study; so that the fulfilment of that injunction would be their natural lim it; the fulfilment of the injunction consists in the accomplishment of its object; its object is study; and the accomplishment of study is something that is easily pression ‘should bathe’ as indicative of the limit of the Restraints and Observances.]”</p>
+<p>This would be quite true, if the injunction of Vedic Study rested merely on what is directly expressed by it. As a matter of fact, however, its object embraces things not so expressed; for instance, the comprehension of the meaning of Yedic texts resulting from the said study is also included in the object of the said Injunction; because if it were not so, then the Injunc­ tion would fail to he sanctificatory in character.</p>
+<p>In fact, if the Injunction rested entirely in what is directly expressed by it, it would lose its injunctive character itself; for the injunctiveness of the Injunction consists in its urging the agent to accomplish what it denotes ; and ‘ what it denotes consists of {a) the result to be accomplished, (b) the means of accomplishing it and (a) the procedure adopted; and in as much as all these three are expressed by a single word, none of them can he regarded as beyond what is denoted by the Injunction.</p>
+<p>Thus then, in the injunctive verb ‘ adhlylta ’ ‘ should study,’ the thing to he accomplished is what is deter­ mined by the verbal root ‘ to study,’—and the ‘ procedure ’ consists of the keeping of Restraints and Observances.</p>
+<p>As a matter of fact, this injunction, by itself, is not capable of bringing about the fulfilment of what it denotes; because in the case of every Injunction the full accomplishment of what it denotes is obtained through the execution of an object; and the execution of the object of the injunction in question is already accomplished by the force of another Injunction, For instance, for the Teacher, there is the Injunction— ‘ Having initiated the pupil, he should teach him the Veda and as the work of ‘ teaching ’ cannot be accomplished without the work of ‘ learning,’ the Teacher, with a view to the accomplishing of the injunction of his own duty, urges the boy to the work of ‘ learning ; and it is not possible for the boy, without being urged by the Teacher, to accomplish the act, merely on the strength of, his own knowledge of the injunction. From all this it follows that the act of ‘ learning the Veda ’ should he regarded as prompted by the injunction addressed to the Teacher.</p>
+<p>And when the act is accomplished by being prompted by that injunction, there is no need for any other injunction prescribing the pupil’s act of ‘learning.’ Thus then, being devoid of prompting force, what sort of injunctive character could belong to the Injunction in question (.‘ the entire Veda should be learnt’)?</p>
+<p>In face of this possi­ bility of the Injunction losing its character, we have to look out for some such method whereby it would acquire the requisite</p>
+<p>And the only sure way of doing this is to prompting force. regard it as an injunction of embellishment.</p>
+<p>Nor would the embellishment in question be entirely useless; for it is only when the learning (of the Vedic text) has been accomplished, that the pupil derives knowledge of some sort of meaning, which latter knowledge becomes useful in the performance of all those acts (that are laid down in the Veda).</p>
+<p>From this it is clearly perceived that the Injunction in question lays down the necessity of acquiring the knowledge of the meaning of the texts that have been learnt in the coarse of ‘ Vedic Study.’ Though from the very nature of things, the meaning of the texts becomes comprehended as soon as the texts have been heard,—yet such a comprehension is never definite and sure. Hence the prompting done by the Injunction is towards which the said knowledge may become that method definitively certain.</p>
+<p>This certainly comes about when one has pondered over the subject and succeeded in setting aside all doubts; and the doing of thispondering is not found to be indicated by any other means of knowledge; it is certainly not prescribed by the injunction of ‘ becoming a Teacher,’ —as this latter is accomplished by the learning (by the pupil) of the mere verbal text.</p>
+<p>Nor is it indicated by any visible purpose to be served by it ; for what purpose of man is there which could not be fulfilled without the said pondering,—and for the fulfilling of which one would undertake it?<sup id="fnref:p199-1"><a class="footnote-ref" href="#fn:p199-1">9</a></sup> up by chance (or whim),—the same might be the case with the pondering in question also.”</p>
+<p>But in that case, there being no certainty regarding the whims and desires of men ; it is just possible that some one might not do the pondering at a ll; or even if he did do it, he might not do it immediately after the learning of the Yedic text.</p>
+<p>Thus then, this part (of study) not being indicated by any other means, it comes to be regarded as falling within the province of the Injunction in question, in accordance with the principle that that alone forms the subject-matter of an Injunc­ tion which is not got at by any other means.</p>
+<p>Since then, (a) the * learning of the text ’ is already got at by other means,— (b) since the comprehension of the meaning which follows, by the very nature of things, upon the mere reading is uncertain and indefinite,—(c) since such comprehension serves no useful purpose,— (d) since even after the sanetificatory learning of the text has been accomplished, it is only the definite know­ ledge of its meaning that serves the useful purpose of helping the performance of acts,—and (&lt;?) since the said definite knowledge is obtained only by means of pondering,—it follows that it is necessary to do this pondering during a well-defined time ; and for the due accomplishment of this ponder­ ing, the Injunction in question comes to be one pointing to it as its ultimate purpose.</p>
+<p>It is for this reason that in regard to the Restraints therr arises the doubt as to whether they arc to end with the learn­ ing of the words heard from the mouth of the Teacher, or they are to go on with the enquiry into the meaning of these texts, till this is definitely ascertained,—the necessity of learning this meaning being indirectly implied.</p>
+<p>Such being the doubt, the direction that, * One should bathe after having learnt the Veda,’ serves to indicate the limit of the observance f the said Restraints; and since the indirect indication of this direction is equally helpful to the subject-matter in question, and to the settling of the doubtful point, it is only right to accept the said indication.</p>
+<p>“ Why is it said that the comprehending of the meaning is not directly laid down ? As a matter of fact, the words used are that ‘ the Veda should he learnt,’ which directly speaks of the said comprehension.</p>
+<p>In the Yeda as well as in other Smrtis, we find such directions as ‘ Learns the Yeda,’ and</p>
+<p>And since the rule laid down ‘ The Veda should be studied.’ by Maim also is based upon those directions, its meaning must be the same as that of these directions.”</p>
+<p>The ‘ learning ’ spoken of in the directions (‘ veclodhigantavyah ’) refers to that comprehension of meaning which js only indirectly implied.</p>
+<p>Or, ‘ learning ’ may stand for the getting up of the verbal text only ; and the necessity of learning the meaning would be deduced from the reasoning expounded above.</p>
+<p>Nor is there any incongruity in the conclusion that, though the Injunction in question is one only, yet one part of it—that pertaining to its subject-matter—is prompted by the Injunction of ‘ becoming a teacher,’ and another portion of it is prompted by itself.</p>
+<p>Though this involves a diversity, there is nothing wrong in this,—representing as it does, what is a /ipere fact.</p>
+<p>It has been urged that “ it is only right that several Vedas should be learnt for the purpose of accomplishing a transcendental result.”</p>
+<p>We shall answer this under 3.1.</p>
+<p>The term ‘ veda.’ denotes that textual rescension which consists of the collection of Mantra and Bi'ahmana passages. But in actual usage the term ‘ veda ’ is applied to portions of that collection also.</p>
+<p>Hence, in order to remove all doubts on the point, the text has added the qualification ■ entire.’ As a matter of fact, the learning of a single sentence cannot be regarded as fulfilling the ‘ learning of the Veda,’ for the simple reason that the other sentences also are ‘ Veda,’ and<sup id="fnref:p201-1"><a class="footnote-ref" href="#fn:p201-1">10</a></sup> cup is not regarded as fulfilling the ‘ cup-washing,’ which has been prescribed as a sanctificatory act].</p>
+<p>Still, with a view to make this quite clear, the text has added the word ‘ entire.’</p>
+<p>Others explain the term ‘ entire ’ as meant to include the Subsidiary Sciences.</p>
+<p>The term ‘ veda’ itself stands for the entire collection of sentences above referred to ; so that if one were to learn a single verse less than that, he would not be regarded as having ‘ learnt the Veda.’</p>
+<p>Thus (the learning of the whole Veda being implied in the term ‘Veda 5 itself), the addition of the epithet ‘ entire ’ could only be for the purpose of including the Subsidiary Sciences. ' This is what has been declared in another Smrti also—‘ That the Veda along with its six subsidiaries shall be learnt is the duty of the Brahmana.’</p>
+<p>“ All that the present verse says is that what is called Veda should be learnt entire ; and certainly the Subsidiary Sciences are not called by the name ‘ Veda ’; what then is there which signifies that the Veda should be learnt along with the Sciences P</p>
+<p>As for the law —‘ the Veda with its six subsi­ diaries should be learnt,’—here we find the Subsidiary Sciences mentioned by their own name ; while in the present verse the the adjective ‘ entire’ qualifying the ‘Veda,’—how could Subsidiaries be included ?”</p>
+<p>Our answer is as follows :—As a matter of fact, the present verse is based upon the Shm ti—*' the Veda shall be learnt ’; and it has been established that this ‘ learning ’ is meant to extend up to the full comprehension of the meaning; this comprehension is not possible without the help of the Subsi­ diary Sciences.</p>
+<p>It is thus that these sciences become included by implication; and thus the learning of Elucidations, Etvmo- , logies. Grammar and Exigetics also becomes implied by the same Injunction. Eor these reasons, the inclusion of the Subsi­ diary Sciences being admitted, it is only right that the term entire be taken as indicating the same fact.</p>
+<p>the Nirukta (Etymological Explanations) and the rest are<sup id="fnref:p202-1"><a class="footnote-ref" href="#fn:p202-1">11</a></sup> hands and feet are £ limbs ’ of man’s body, being its component parts; the Subsidiary Sciences are not components of the Yeda ; in fact they are called ‘ limbs,’ ‘ any as,’ of the Yeda only figuratively ; the sense being that without these the Veda is not able to accomplish its purposes ; and hence they are as if they were ‘ limbs ’ of it.</p>
+<p>It is in view of this figurative signi­ fication of the term 4 Vecla/ that the adjective £ entire ’ should he explained.</p>
+<p>‘ Along with the Esoteric treatises’—The Upanisads are the 4 esoteric treatises.’</p>
+<p>Though these also are 4 Veda ’ they. have been mentioned separately, on account of their great importance.—(165)</p>
+<p>VERSE CLXVI T h e best of B r a h m a n a s, d e sik in g a c q u ir e p ie t y,</p>
+<p>SHOULD CONSTANTLY REPEAT I HE VEDA ; BECAUSE FOR THE</p>
+<p>B r AHMANA, V eDA-KEPEATING IS</p>
+<p>DECLARED</p>
+<p>TO BE THE</p>
+<p>HIGHEST PENANCE ON EARTH.— (166)</p>
+<p>Bhasya.</p>
+<p>The repeating of the Text for the purpose of getting it up, which comes up as supplementary to the subject-matter of the context, is here re-iterated for the purpose of eulogising it, and not for enjoining it again.</p>
+<p>The term 4 constantly ’ refers to the time of study only.</p>
+<p>The term 41 upas’ 4 p ie ty ’ stands for fasting and such other bodily mortifications; but in the present context it denotes figuratively that spiritual faculty produced by the mortifica­ tions which consists in the capacity to grant boons and pronounce curses.—4 Tapasyan ’ stands for 4 desiring to acquire ’ the said piety by means of bodily mortifications; the root (in 4 tapasyan ’) denoting the bodily sufferings undergone in the process of acquiring.</p>
+<p>The Parasmaipoda ending (in 4 tapa­ syan ’) is justified on the ground that the participle is not intended to have the force of the reflexive-passive (in which case alone the Afcmanepada ending would be necessary, by Panini’s Sutra 3.1.88).</p>
+<p>The second half of the verse is a recommendatory reitera­ tion, supplying the reason for what has been asserted in the first half.</p>
+<p>Whatever ‘ penance ’ there is on the Earth, the ‘ repeating of Veda ’ is superior to all.</p>
+<p>This is meant to eulogise the act as leading to results similar to those brought about by all the austerities.—(160)</p>
+<p>VE11SE CLXVII. I t IS SAID THAT THAT TWICE-BORN MAN, WHO, EVEN THOUGH</p>
+<p>GARLANDED, RECITES THE V E D A D AILY TO THE BEST OF HIS</p>
+<p>CAPACITY, UNDERGOES THE HIGHEST PENANCE TO HIS VERY</p>
+<p>NAIL-TIPS.—(167)</p>
+<p>Bkasya.</p>
+<p>This is another commendatory statement pertaining to the injunction of Vedic Study contained in the Vajasaneya- Brahmana.</p>
+<p>The construction is—* a nakhagrebhya eoa.’</p>
+<p>‘ Ha ’ denotes hearsay.</p>
+<p>The term ‘ highest ’ having already signified the high character of the penance, the phrase ‘ to his very nail-tips ’ has been added with a view to expressing the fact that the penance intended is higher oven than the highest; the sense being that even though the nail-tips are insensible, yet they also are affected by the penance; the Kpchchhra and other penances, not pervading over the nail-tips, are not productive of all that is desirable ; but the penance in question reaches even those tips.</p>
+<p>This is the special praise bestowed upon the penance.</p>
+<p>‘ Tapyate tapah. ’;—the augment ‘ yah ' and the Atmanepada ending are in accordance with Panini 3.1.88, by which the root * ta p ' takes the said augment and ending, wdien<sup id="fnref:p204-1"><a class="footnote-ref" href="#fn:p204-1">12</a></sup><sup id="fnref:p204-2"><a class="footnote-ref" href="#fn:p204-2">13</a></sup> This epithet indicates the renouncing of the restraints imposed upon the Religious Student.</p>
+<p>The meaning is that, even if one were to renounce the duties of the Religious Student, and yet recite the Veda * to the best of his capacity,'-—as much as he can do,even though that be little,—‘ daily '—every day,—he becomes endowed with excellent success.</p>
+<p>This is mere praise; it does not mean that one should read the Veda after renouncing the restraints.—(107)</p>
+<p>VERSE CLXVIII T h e t w ic e-b o r n m a n , w h o, not h a v i n g l e a r n t t h e V e d a,</p>
+<p>LABOURS OVER OTHER THINGS, SOON PALLS, ALONG WITH</p>
+<p>HIS DESCENDANTS, EVEN WHILE LIVING, TO THE STATE OF t h e S h u d r a .— (168)</p>
+<p>B hastym.</p>
+<p>Some persons (as noted above) h ave explained the term ‘ entire ' (of the preceding verse) to include the Subsidiary Sciences; and according to this viewT, ' might be thought that the study of these might be taken up in any order one might choose, without any restriction ; hence the present verse pro­ ceeds to lay down a definite order,—viz., the Veda should be learnt first, then the Subsidiary Sciences.</p>
+<p>Others have how­ ever taken the term ‘ entire’ to preclude the possibility of men being content with the learning of parts only of the Veda; and according to these, the ‘ learning of the Veda ’ naturally comes up first, after the completion of the ‘ Traividya' observances (of the Upunayana) ; so that (what the present verse means is that) until the Veda has been learnt, the learn­ ing of the Sciences cannot be permitted.<sup id="fnref:p205-1"><a class="footnote-ref" href="#fn:p205-1">14</a></sup><sup id="fnref:p205-2"><a class="footnote-ref" href="#fn:p205-2">15</a></sup></p>
+<p>‘ Labour ’—is great effort.</p>
+<p>Since the absolute prohibition of labour over the study of the Sciences cannot be intended, all that is meant is that these latter are to be studied during the time available, after the Yeda has been learnt.</p>
+<p>The mention of ‘ falling to the state of the Shudra is meant to express excessive deprecation.</p>
+<p>The use of the term ‘ tioice-bom ’ implies that the restric­ tion herein laid down regarding the rules of study applies to only one who has gone through the Initiatory Kites; and before Initiation, the study of such Subsidiary Sciences as of Phonetics, Grammar, and the rest as are not interspersed with quotations from the Yeda, is not prohibited.</p>
+<p>“ The study of the Subsidiary Sciences is implied by the Injunction of Vedic Study; and this injunction is acted up to by the boy prompted by his Teacher ; so that before Initiation, there being no Teacher, hoAV can there be a study of the Subsidiary Sciences ?’*</p>
+<p>There is no force in this objection.</p>
+<p>According to the assertion—‘ the child who is taught by his father they call efficient’—the Initiatory sanctification might be performed by the father; who, before the Initiation, will teach him the Science of Grammar and the rest.—(168)</p>
+<p>XXIX.</p>
+<p>Meaning of Term ‘ Twice=born’</p>
+<p>In several places, the duties of the ‘ twice-born person ’ have been described; and the Author now proceeds to provide the exact meaning of the term ‘ twice-born,’ in the same friendly spirit in which he has supplied the explanation of the terms ‘Acjiarya ’ and the rest.</p>
+<p>YEllSE CLXIX A ccording to the directions of the R evealed W ord, the</p>
+<p>FIRST BIRTH OF THE TWICE-BORN MAN IS FROM THE MOTHER,</p>
+<p>THE SECOND, AFTER THE GlRDLE-TYING CEREMONY, AND THE</p>
+<p>THIRD, AFTER SACRIFICIAL INITIATION.— (169)</p>
+<p>Bhdsya.</p>
+<p>‘ Matuh—from the mother ;—* agre ’—first—‘ adhijanammi,'—birth, of man.</p>
+<p>' The second, after the girdle-tying ceremony —i.e., after the Upanayana.</p>
+<p>The short vowel ‘ i ’ in the term l mauhjibandhane ’ is according to Panioi 6-3-63, by which there is much latitude given in regard to vowels contained in proper names.</p>
+<p>‘The third, after sacrificial initiation,'—such as the Jyotistoma and the rest.</p>
+<p>This initiation also has been described as ‘birth’ in such passages as—‘ when the priests initiate the sacrifice!’, they bring about a repetition of birth.’</p>
+<p>These are the three births of twice-born men, described in the Veda.</p>
+<p>“ In that case the man becomes thrice-born."</p>
+<p>Let that be so ; as a matter of fact, the Upanayana is the basis of the name * twice-born —and it is on this name that the man’s title to the performance'of Shrauta, Smarta and conventional rites is based.</p>
+<p>The mention of the first and third ‘ births 5 is simply for the purpose of eulogising the second</p>
+<p>[As regards the third one, which is the best of all births. birth] it is only the performance of sacrifices to which the uninitiated man is not entitled; while the one who has not undergone the Upanayana ceremony is not entitled to any religious act at all.</p>
+<p>Others hold that it is ‘ hire-kindling ’ that is here spoken of as c sacrificial initiation,’ on the ground of its Leing the forerunner of all sacrifices.</p>
+<p>That Fire-kindling also is regarded as a ‘ birth ’ is shown by such passages as—‘ he who does not kindle the fire is as good as unborn.’— (169)</p>
+<p>VERSE CLXX Among these, at that B raiimic rirth which is marked</p>
+<p>By THE TYING OF the UrlRDLE, THE SaVITRI HAS REEK</p>
+<p>DECLARED 10 BE HIS “ MOTHER,” AND THE TEACHER HIS</p>
+<p>“ F ather. ”— (170)</p>
+<p>Bhasya.</p>
+<p>‘Among these'—above-mentioned births that.which is ‘ Brahmie birth,'—i.e., Upanayana—‘which is marked by the tying of the girdle,'—which is symbolised by the tying of the girdle made of Manya-grass&gt; at this ‘ Saritrt is his mother,' \~im ., it becomes accomplished by the expounding of the Savitrl-mantra,</p>
+<p>This shows that in the whole Upanayana ceremony, the expounding of the Savitrl is the most important<sup id="fnref:p208-1"><a class="footnote-ref" href="#fn:p208-1">16</a></sup><sup id="fnref:p208-2"><a class="footnote-ref" href="#fn:p208-2">17</a></sup> it is on account of.tying the girdle that the Teacher is to be honoured like the father; hence the next verse is added :—</p>
+<p>VERSE CLXXI They caul the T eacher “ father,” oh account of his</p>
+<p>IMPARTING THE VEDA. BEFORE 'J HE TYING OF THE GIRDLE,</p>
+<p>THE PERFORMANCE OF NO RELIGIOUS ACT IS PROPER FOR</p>
+<p>HIM.—(171)</p>
+<p>JBhasya.</p>
+<p>‘ They call the teacher “ Father,” on account of his impartiny the 7 eda, i,e., on account of his teaching the entire Veda, not merely of expounding the Savitrl.</p>
+<p>‘ Im parting’ stands for making the boy agree to pronounce the words of the Veda.</p>
+<p>“ If it he as described here, then, until the teacher has acquired the position of the father, the boy cannot obtain his second birth ; and until he has become ‘ twice-born,’ he would be as unrestrained in his conduct as he is prior to the Upanayana.”</p>
+<p>In view of this difficulty the text adds—‘before the tying of the girdle fo r him ’—no religions act—any act, Skrauta, or Smarla or conventional, for the acquiring of - transcendental results, is performed i.e., he is not entitled to perform any such act.</p>
+<p>In fact it is only after his Upanayana that the boy becomes entitled to the performance of the duties of his caste and of humanity.</p>
+<p>“ How could there be any question of the hoy being entitled to the performance of any such acts, when he is lack­ ing in the requisite knowledge (prior to initiation and Vedic Study)?”</p>
+<p>It is in view of this that it has been declared that “ the pupil is to his teacher both pupil to be taught and person to be helped in the performance of sacrifices</p>
+<p>[anj wj,.ile he is himself lacking in the requisite knowledge] he should be taught by his teacher (how to perform the acts) ; as it has been said above (2.09)—‘ The teacher should teach him the rules of cleanliness and right conduct.’</p>
+<p>Says Gautama also (2.6)—‘The restraints begin with the Upanayana.’</p>
+<p>The business of the teacher extends up to the completion of Vedic Study.- (171)</p>
+<p>VERSE CLXXII H e snouEii not pronounce V edic tex^ ^ ^ v.</p>
+<p>..,v ^ ..U iT FROM THE</p>
+<p>SVADHA-OFFERING ; BECauv,, so BONG AS HE IS NOT BORN</p>
+<p>IN TI1E EDC Sfi-ig EQUAL TO A SHUDRA.—(172)</p>
+<p>Bhasya.</p>
+<p>The phrase ‘ till the tying of the girdle ’ has to be con­ strued with this verse ; or the intended limit may be taken as supplied by the commendatory statement contained in the second half—-‘so long as he is not born in the Veda:</p>
+<p>Brahma’—Vedic text—‘ he should not pronounce?</p>
+<p>This is an instruction to the father of the boy ; the sense being that he should guard.the child from pronouncing Vedic texts in the same manner as he guards him from the drinking of wine and such other acts.</p>
+<p>Some people interpret this prohibition of pronouncing Vedic texts to indicate the propriety of learning the Subsidiary Sciences before Upanayana.</p>
+<p>They further explain the causal affix (in ‘ abhivyaharayZd ’) to mean that the child should not be made by his father to pronouce Vedic texts, there is no harm done if the child himself pronounces a few indistinct words of the Veda.’</p>
+<p>But this is not right; as we read in another Sntr/i—' He should not pronounce Vedic texts ’ (Gautama, 2.5).</p>
+<p>And in the following commendatory statement also it is stated that ‘ he is equal to a Shudra,’ which means that the child pro­ nouncing Vedic texts is just as reprehensible as the Shudra.</p>
+<p>the teim svadha ’ stands for the food offered to Bitrs ■ or, the term may stand for the 1 rites performed in honour of Pitrs ; and the term ‘svadhaninaya/nti ’ means ‘that mantra by means of which the said fcjnd js 0ffererl or given’; e.g.. such mantras as ‘shundhantam pitarah’ and so forth.</p>
+<p>With the exception of such mantras, the hoy should not pronounce any Vedic texts.</p>
+<p>It is from this that we deduce the fact that the uninitiated hoy should offer to his father libations of water, the £ navashraddha ’; etc.</p>
+<p>That he is not entitled to the Pdrvana and</p>
+<p>" ohrdddhas follows from the fact of his still being without the ‘ Tire ’</p>
+<p>iu’ohL shall bo described under the section on' ‘ PiuddncC/Cryaka.’</p>
+<p>explain all this in full detail in Adhydya III.—(112)</p>
+<p>VERSE CLXXIII EOII T H E BOY</p>
+<p>W HOSE IN IT IA T O R Y H IT E</p>
+<p>HAS B E E N P E R F O R M E D,</p>
+<p>INSTRUCTION</p>
+<p>REGARDING</p>
+<p>OBSERVANCES IS CONSIDERED d e s i r a b l e ; a s a l s o t h e g e t t i n g u p o f t h e V e d a , i n d u e</p>
+<p>COURSE, ACCORDING TO THE PRESCRIBED RULE.—(173)</p>
+<p>Bhdsya.</p>
+<p>Verse 2.69 has laid down the order of sequence among Cleanliness, Right Conduct and Vedic Study; and hence the Veda should be read in that same order.</p>
+<p>The learning of the Veda having become possible after the Initiatory Rite, the present verse serves to lay down the order in which it is to be done.</p>
+<p>The boy, on being initiated, should keep the ‘ Traividya ’ and other observances ; and then proceed to study the Veda.</p>
+<p>‘For the boy whose Initiatory rite has been performed,’-ri.e.. for the Religious Student— instruction reyarding obser­ vances is considered desirable,’—and is actually done by teachers. As a matter of fact, it is on the strength of the scriptores that the said instruction is ‘considered desirable ’ ; hence the ‘desirability’ spoken of sta n d s for the ‘necessity of doing ’ it.</p>
+<p>After this instruction follows the getting up of the Fe(]​(t &gt;__&lt; in (iue order’—as here described,— According to the prescribed rule’—This is a reiteration, for the purpose of filling up the metro.—(173)</p>
+<p>VERSE CLXXIV T hat sk in, that sacred th r ea d, that g ir d le, that staff</p>
+<p>AND THAT GARMENT, WHICH UAS BEEN PRESCRIBED FOR ONE,</p>
+<p>STAND DURING THE OBSERVANCES ALSO.—(174)</p>
+<p>Bhasya.</p>
+<p>The authors of Gffhyasutras have laid down certain acts called ‘ observances ’ ; such for instance as, ‘ for one year one desires to get up the Veda ora part of it, —in which connection there are observances and vows and restraints prescribed; when one of these observances has been completed, and another is taken up, then all the rules and regulations that have been prescribed in connection with the Upanayana have to be followed.</p>
+<p>“ In that case how are the skin, etc., previously taken up to be disposed of ? ” They are to be thrown into the water.</p>
+<p>“That has been declared to be the method of disposing of tliinsgs previously taken up; but of what form would be the disposal of such of those things as might have been destroyed (or lo:st) P”</p>
+<p>A s regards cases of loss, in as much as each of the things has its use definitely prescribed in the descriptions, it naturally follows that when one is lost, it is replaced by another; and this taking up of the latter would constitute the ‘ disposal ’ of the former.</p>
+<p>( That skin ’ which has been prescribed for a particular Reli­ gious Student, e. y., ‘ the skin of the Krsria deer for the Brfthmana, that of the Burn deer for the Ksattriya and so forth. Similarly with the staff and other things.</p>
+<p>All this stands ‘ during the observances also.’</p>
+<p>In view of the context, ‘observances’ here must be taken as standing lor ‘instruction regarding observances.’—(171) XXX. R ules to be observed by the R eligious S tud en t</p>
+<p>VERSE CLXXV W ith a view to enhancing his own piety, the R eligious</p>
+<p>Student should, w hile living w ith his Teachek,</p>
+<p>OBSERVE ALL THESE RULES,— HAVING FULLY SUBJUGATED</p>
+<p>All his organs.— (175)</p>
+<p>JBhasya.</p>
+<p>The Author is going to set forth a set of restraints and observances, in a section by themselves ; and the present verse is intended to emphasise the importance of these; the sense being that what has been said before must he done, hut what i.s coming next is even more important and conducive to superior results.</p>
+<p>The term ‘ Religious Student’ has been added in order to preclude the suspicion that a fresh section having begun here, the duties that are going to be described are not meant for the student.</p>
+<p>“ If the text is continuing to describe the duties of the Religious Student, why should this be regarded as a different section ?”</p>
+<p>Even though what are going to be described are similar in character to those that have gone before, yet there is a cer­ tain superiority attaching to them ; and it is purely on the ground of this slight distinction that their treatment has been regarded as forming a differ on ( section.</p>
+<p>The remaining words of the Text are explained as added for (he purpose of making up the verse.</p>
+<p>‘ Should observe,'- Should follow</p>
+<p>‘ These'—Those going to be described.</p>
+<p>The pronoun‘this’ always refers to what happens to be uppermost in the mind.</p>
+<p>clxxvi : rules observed by religious student A S il</p>
+<p>‘Living with his Teacher'—for the purpose of acquiring learning.</p>
+<p>The participle 'living' indicates permanent proxi­ mity.</p>
+<p>‘ Having fu lly controlled his organs’—in the manner des­ cribed above.</p>
+<p>(Verses 88</p>
+<p>100.)</p>
+<p>‘ With a view to enhancing piety —i.e., for the purpose of that embellishment of himself which is brought about by the proper observance of the Injunction of Vedic Study.—(175)</p>
+<p>The Author proceeds to describe the rules spoken of in the preceding verse.</p>
+<p>VERSE CLXXVI E v e r y d a y , h a v i n g b a t h e d a n d b e c o m e c l e a n , h e s h o u l d</p>
+<p>MAKE OFFERINGS TO DEITIES, SAGES AND E aTHEBS, AND DO</p>
+<p>THE WORSHIPPING OF THE DEITIES AND THE PLACING OF</p>
+<p>FUEL.— (176)</p>
+<p>Bhasya.</p>
+<p>Everyday, ‘ having bathed and become p u re ’—i.e., having his uncleanliness removed by bath,—‘ he should rhake offer­ ings to Deities, Sages and Fathers’</p>
+<p>If he is already clean, he need not bathe; as the adding of the term * clean ’ clearly shows that the ‘ bathing ’ here laid down is only for the pur­ pose of cleanliness, and hence its performance is absolutely compulsory, like the ‘ bathing ’ to be done by the Snataka, Ac­ complished Student. It is for this reason that in another Smrti bathing has been prohibited (for the Religious Student); though this prohibition refers to bathing with clay, for purposes of personal adornment.</p>
+<p>Gautama however has proscribed actual bathing.</p>
+<p>Hence what is meant is that one should plunge into water like a stick, and he should remove dirt, etc., by rubbing</p>
+<p>Unless there is touching of an the body with his hands. unclean thing, such dirt as arises from perspiration, or from contact, with the dust contained in the clothing, etc., does not make one ‘unclean’ ; for the presence of such dirt is inevitable. Says the Brahmunn—‘ What is dirt r</p>
+<p>Is it the skin, or hairs b fth e beard or penance ?’—which shows that the presence of such ‘ dirt ’ is conducive to spiritual merit.</p>
+<p>“ H oav is it known that the bathing (here laid down) is for the purposes of cleanliness ? ”</p>
+<p>The present injunction cannot be taken as prompting, to the performance of divine service, a person who fulfills the two distinct qualifications of ‘having bathed’ and ‘become clean’; (1) because as a matter of fact, one who has bathed can never remain unclean ; (2) because even fora person who has adopted cleanliness by having sipped water, etc., bathing is found to be enjoined; (3) because we meet with such passages as ‘having bathed, sipped water, one should sip water again,’ where even for the person who has bathed a method of further cleanliness is enjoined.</p>
+<p>From all this it is clear that what the present verse enjoins is that whenever occasion fin the shape of the contact of unclean things, etc.) arises, one should bathe, even though there be already present the * cleanliness * that is generally understood as such.</p>
+<p>Or, the present verse may be regarded as a totally indepen­ dent rule, intended to prohibit bathing without special occa­ sion arising in the shape of uncleanliness; and it is in view of this prohibition that we have the counter-exception—‘ one should bathe after having learnt the Veda,’—which enjoins bathing at the end of Vedic Study (even in the absence of any uncleanliness).</p>
+<p>“ Re should make offerings to Deities, Sages and Fathers.”. By reason of the mention of 1 torpaim' the ‘offering5 here meant appears to be that offering of water to the Deities and others which has been prescribed among the duties of the house-holder, under 3.283.</p>
+<p>The authors of GfhgasTitras also have declared this act as to he done with water only ; e.rj., says .Vshvalayana ( 3 .1 .3 ) - He satisfies the Deities.’</p>
+<p>In ordinary life also this act is known ;s llm 4 offering of water.’</p>
+<p>The Deities to whom this offering is to he made have been enumerated by the writers on Grhya—ch., Agni, Prajapati, Brahma and so forth.</p>
+<p>The ‘ larpana,' ‘offering,’ to these does not. consist of producing in them the feeling of satisfaction (which is the etymological meaning of the term ‘ tai-pana ’); it consists only in the pouring, on their behalf, of water with joined hands.</p>
+<p>Hence what is here laid down comes to be only a sacrificial offering, in which water is the substance offered. Specially as the character of ‘ deity ’ could not otherwise have belonged to those to whom the offering is made; for that alone has been called ‘ deity ’ to whom a sacrifice is offered; it is not one who been »es satisfied.</p>
+<p>The only definition of ‘ deity ’ t hat we have is—‘ Deities are recipients of hymns and recipients of offerings’; they become ‘recipients of hym ns’ by becoming the objects of eulogy, and they become ‘recipients of offerings’ by becoming those to whom offerings are made. When therefore our author speaks of them as ‘tarpya,’ ‘ to be satisfied,’ he uses the term in its figurative sense of ‘ being recipients of the offering of water.’</p>
+<p>The teacher and such other persons are recognised as ‘ recipients ’ when the cow and such things are transferred to their ownership; and the Deities also are ‘ reci­ pients.’</p>
+<p>Thus both having the common character of ‘ being recipients,’ they are described as ‘being satisfied.’</p>
+<p>If what is laid down here meant actual ‘satisfying ’ of the Deities, then this ‘ water-offering ’ would become a purely sanctificatory a c t; and vet no ‘ sanctification’ is possible in the case of Deities: for the simple reason that they have not been, nor are they ever likely to be, employed ; and what has never been employed, or is not likely to be employed, cannot rightly be regarded as an object of sanctification.</p>
+<p>1 Sages'__i.e., those sages that happen to be one’s ‘ Gotmrsis ’ • e.g., for those belonging to the ‘ Parashara-gotra,’ Vashi’stha/shakti and Purasharya would be the ‘ sages ’ (to whom the offering is to be made).</p>
+<p>The author of Gj-hgasetens have however spoken of the ‘seers of ^ edic Mantras</p>
+<p>(and nor the Gotra-vfs) as the ‘sages’ to whom the offering is to l&gt;e made; i.e., the sages Madhuchchhandas, Grtsamada and ishvamtira. Since the text speaks of ‘ sagos’ wjthout any qualification, it is open to us to take it as standing for both kinds of sages; hut in view of the fact that the GrhyasCttras have specified them (as being the ‘ seers of mantras ’), it is only right to take these latter as meant.</p>
+<p>‘ Fathers.’</p>
+<p>One’s dead ancestors,—-father, grandfather, etc., all Sa2&gt;in&lt;1«s and Sarnunodakas.</p>
+<p>In the case of the ‘ Fathers,’ the ‘offering is to he the actual ‘ Tarpana ’ itself.</p>
+<p>This is going to he distinctly laid down under the rules hearing upon Shraddfia.</p>
+<p>II orshipiny of the Deities.—In connection with this some ancient writers have made the following observations :—“ Who are these deities, Avhose ‘ worship ’ is here laid down ? they are meant to he those painted in picture-books—figures Avith four arms, with a thunderbolt in the hand and so forth,—then, since ordinary men regard these as ‘ images ’ (which connotes unreality), they can called ‘ Deity,’ only figuratively.</p>
+<p>If, on the other hand, they are meant to be those related to hymns and offerings,—which are indicated by Yedic injunctions, and also by the words of mantras, and which are called so by persons versed in the use of words and their denotations,—such as ‘Agni,’ ‘ Agni* and so forth— Soma,’</p>
+<p>* Mitra-Varuna,’ 1 Indra,’ ‘ Visnu,’ then, in that case, their character of ‘ D eity/ would be depen­ dent upon the said acts (of offering, etc.), and not upon the fact of their having any connection with the denotation (of the term ‘ D eity’) ; and further, a particular (Deity) would be the ‘ Deity ’ for only that offering which is enjoined as to be offered to him ; e.y., when the ‘ Cake baked upon eight pans,’ is called ‘ ayneya ’ (dedicated to Agni), Agni becomes the ‘ deity ’ only of that cake, and not of that which is called 1 saury a ’ (dedicated to Surya).”</p>
+<p>From the above considerations the conclusion that the ancient writers have deduced is as follows</p>
+<p>In cases where the term cannot he taken in its direct denotation, it is only right to take it in the, figurative sense; specially as such is the actual usage.</p>
+<p>Ilen'ce the ‘ worship joined in the present verse is that of hntigrs.</p>
+<p>What i he truth on this point is we shall explain below, under verse 189, v b i i s b c l x x y i i : r u l e s o b s e r v e d b y r e l i g i o u s s t u d e n t 109</p>
+<p>‘ Placing of fu e l’— t h r o w in g in to t h e fire piece* o f w ood, e v e r y m o r n in g a n d e v e n i n g .— (1 7 0 )</p>
+<p>VERSE CLXXYII. H e should abstain from honey, m ea t, scent, garland,</p>
+<p>FLAVOURS, WOMEN, ALL FERMENTED ACIDS AND ALSO THE</p>
+<p>KILLING OF LIVING CREATURES.— (1 7 7 )</p>
+<p>R h a s g o.</p>
+<p>‘ Madkii ’— sta n d s for th e honey p ro d u ced h y b ees.</p>
+<p>A s for wine ( w h ic h a ls o is ca lled</p>
+<p>‘ m a d h u ’), it is an in to x ic a n t ; a n d h e n c e its u se is p ro h ib ite d e v e n b efo re th e V p a n a y a n a</p>
+<p>‘ T h e B r a h m a n a sh o u ld e v e r a b sta in from in to x ic a n ts s a y s G a u ta m a (2 .2 0 ). • ‘ Meal '— e v e n</p>
+<p>(to d eitie s and su c h as h a s b een offered fa th er s).</p>
+<p>T h e term ‘ seed ’ sta n d s for ca m p h o r and s u c h o th er th in g s as are o f e x t r e m e ly s w e e t s c e n t,— th e n a m e o f th e q u a lity (s c e n t)</p>
+<p>b e in g u sed fig u r a tiv e ly for th in g s p o ssessed o f it. A ll h ig h ly p e r fu m e d s u b s ta n c e s are p ro h ib ite d , a n d w h a t is p ro h ib ited is th e a p p ly in g of th e s e p e r fu m e s to th e b o d y; as for th e s c e n t its e lf, w h e n it p ro ceed s fro m th e fragrant •s u b s ta n c e , it c a n n o t be c h ec k e d.</p>
+<p>N o r d o es th e p ro h ib itio n a p p ly to th e ca se w h ere th e p e r fu m e r e a ch es th e stu d e n t b v ch a n ce.</p>
+<p>W h a t is re p r e h e n sib le th e r e fo r e is th e i n t e n ­ tio n a l u s in g o f fragran t in c e n s e a n d su ch th in g s as lu x u r y. It is for this reason that there is nothing reprehensible in the case where the pupil is told by his Teacher to cut a Sandal-tree and the sweet smell of the wood reaches him it. its natural way.</p>
+<p>It is by reason of its being mentioned along with ‘ garland ' that we take it to mean n tr o n g s c e o L That which is not strong enough to exhilarate the mind.— e .g ., the. smell of such things ;ys K n tifh a, Ght'la, P n f itla r n , etc.— is not prohibited.<sup id="fnref:p218-1"><a class="footnote-ref" href="#fn:p218-1">18</a></sup></p>
+<p>‘ Flnronrft ’— Sweet, acid and the rest.</p>
+<p>“ Since things absolutely devoid of flavour could not he eaten, living itself would be impossible (if one were to avoid all flavours).”</p>
+<p>True ; hut what are prohibited are highly tasty things, like sugar.</p>
+<p>This prohibition applies also to such substances as are mixed with other things, by way of condiments.</p>
+<p>Or, the pro­ hibition may apply to too much indulgence in too richly cooked and tasty food.</p>
+<p>To the same end we have the follow­ ing saying— ‘He alone acquires learning who shuns wealth like serpent, sweets like poison and women like demonesses.’</p>
+<p>Others explain ‘ rasa,’ ‘flavour,’ to stand for the poetic emotions, Erotic and the rest; the sense being that one should not arouse his emotions by witnessing dramatic performances or listening to poetical recitations.</p>
+<p>Others again have held the view that the prohibition applies to the pieces of sugar-cane, Dhatri and such other sub­ stances, when extracted and separated from them,—and not as contained within them.</p>
+<p>This however is not right ; the term • rasa ’ is not known as svmonvmous with ‘ fluid.’</p>
+<p>As a matter of fact, what is prohibited with regard to each of the things named is its enjoyment, in whatever form this may he possible.</p>
+<p>For instance, of honey and meat, what is prohibited is the eating, and not the seeing or touching ; of scent and garland, what is prohibited is using them with the idea of adorning the body, and not merely holding them by the hand ; similarly in the case of women, it is sexual intercourse that is prohibited; and it is by reason of there being a fear of such intercourse following that the author is going to prohibit later on, the looking at, and touching of, women. As says Gautama ( 2 .1 6 ) - -‘ The looking at, and touching of women (are reprehensible), for fear of its leading to actual intercourse.’</p>
+<p>* te mealed arids,'</p>
+<p>such things as turn acid ; that is those that turn acid either by being kept overnight, or by being mixed with other substances.</p>
+<p>Such substances are prohibi* #3 V e r s e c l x x v i i : r u l e s o b s e r v e d b u r e l i g i o u s s t u d e n t V S i l by reason of the avoiding of these being among the duties of all twice-born persons; and yet it has been re-iterated here for the purpose of including all those things that are named ‘ acid ’ only figuratively ; it is thus that 4 harsh words ’ become prohibited.</p>
+<p>Says Gautama—4 Acid words (should be avoided). It is for the purpose of including all this that the author has added the epithet 4 all.’</p>
+<p>This epithet 4 all ’ is meant to refer to 4 flavours ’ and 4 acids.’</p>
+<p>It is thus that the figurative use becomes established.</p>
+<p>Some people offer the following explanation :—44 The term 4 acid ’ prohibits the acid flavours, and the term 4 all ’ prohibits unpleasant words.”</p>
+<p>These people should be asked the following question :— Why cannot the epithet 4 all ’ be taken as prohibiting those things that are prohibited only by implication r</p>
+<p>In this way we could obtain the prohibition of curds and like things which have turned acid.</p>
+<p>If however the prohibition (by * all ’) be explained as referring to things whose use is possible, then there can be no objection to it.</p>
+<p>4 Of l i v i n g creatures,’—such as insects and fleas; the killing of these is done through childishness ; hence we have the present prohibition with a view to emphasise the necessity of making special efforts to avoid it.</p>
+<p>Or, the ro-iteratiou of the prohibition may be meant to be indicative of the fact that the avoidance of killing is auxiliary to 4 Vedic Study. that the k i l l i n g would involve the transgression, not only of the prohibition calculated for the benefit of the agent, but also that of the due observance of the injunction of Vedic Study.</p>
+<p>“ Why is not the same assumption made regarding the fermented acids and other tilings also ?</p>
+<p>T h e p ro h ib itio n of th e acids, etc., is su c h as h a s room for it in o th e r cases also [e.ff-</p>
+<p>H a r s h w ords a re p ro h ib ite d fyr o th e r p e o p 'e a n d u n d e r o th e r c irc u m s ta n c e s a ls o ; th e p ro h ib itio n of k illin g has no s u c h ro o m for a p p lic a tio n , sin c e it is n ecessary d u r in g sacrificial p e rfo rm a n c e s ].</p>
+<p>A n d w h e n b e tw e e n tw o tilings it is fo u n d th a t one b eco m es absolutely null and void, while there is still room for the other, then preference is given to the former.— (177)</p>
+<p>VERSE CLXXVIII F rom a n o in t in g , a ppl y in g co lly r iu m to t h e eyes, shoes,</p>
+<p>HOLDING THE UMBRELLA, ATTACHMENT, ANGER, AVARICE,</p>
+<p>DANCING, SINGING AND PLAYING ON MUSICAL INSTRUMENTS.</p>
+<p>-(1 7 8 )</p>
+<p>Bhasya.</p>
+<p>‘ Anointing ’—rubbing of the head and body with butter, oil or such other oily substances.</p>
+<p>‘ Applying collyrium to the eye a the addition of the word ‘ eyes ’ is only for the purpose of filling up the metre.</p>
+<p>What is prohibited in regard to these two is the having recourse to them by way of ornamentation ; and not their use as medicine.</p>
+<p>That this is so is clear from their being mentioned along with ‘ scents and garlands.’</p>
+<p>‘ Shoes—foot-covers made o f leather; not all kinds of foot-cover.</p>
+<p>* Holding of the umbrella ’—either by one’s own hand or by the hand of another person ; both are prohibited.</p>
+<p>‘ Kama ’ here stands for attachment ; the preclusion of sexual desire being already included under the prohibition of association with women (in 177).</p>
+<p>‘ Anger ’—rage.</p>
+<p>‘ Avarice ’—selfishness.</p>
+<p>Notions of ‘ I ’ and ‘ mine ’ are the characteristics of the mind.</p>
+<p>‘ Dancing.’—The throwing about of one’s limbs for the delectation of ordinary people, as also the acting of dramas according to the rules laid down by Bharata and others.</p>
+<p>‘ Singing —the exhibition of the ' *&gt;adja and other musical notes.</p>
+<p>producing of</p>
+<p>‘ Playing upon, musical instruments, —the musical sounds by means of the lute, the flute and so forth, as also the striking, to time, of such instruments as the drum, mrdayna and the like.</p>
+<p>(17b) ^ M a E CLXXIX : RULES OBSERVED BY RELIGIOUS STUDENT</p>
+<p>VERSE CLXXIX F rom gam bling, quarreling w ith people, c j t stating,</p>
+<p>AND ALSO LYING ; FROM GAZING AT ANT</p>
+<p>G OF</p>
+<p>WOMEN, AND FROM THE INJURING OF OTn’</p>
+<p>Hhasya.</p>
+<p>‘Gambling; ’— playing with dice.</p>
+<p>Cock-fighting, etc., are also prohibited by this,—the term ‘ gambling ’ being used in its most general sense,</p>
+<p>‘Quayfilling with p e o p le — wordy dispute, without any reason, on common matters; or asking people at random for news.</p>
+<p>‘ Calumniating .’— Recounting the defects of other people through sheer ill-will.</p>
+<p>‘ Ly ng ’—describing things otherwise than what is actually seen or heard.</p>
+<p>Every one of these words has the Accusative ending, on account of its being governed by the verb ■ should abstain from ’ (in the preceding verse).</p>
+<p>‘The. gazing at ami touching of women —‘gazing at ’ means looking intently with a view to observe the shape of limbs; 1 this part of her body is beautiful—that is not so/ and so forth. ' Touching’ stands for embracing.</p>
+<p>These two are prohibited for fear of their leading up to sexual intercourse; and this is to be applied to the case of the young boy in sonie way or other.</p>
+<p>‘ Injuring of others’—/. e., doing harm; obstructing the fulfilment of some purpose.</p>
+<p>For instance, if he is questioned on matters relating to the marriage of girls, he should not say that a certain bridegroom is unlit, even if he be really so; he should remain quiet</p>
+<p>(say nothing), lying has been prohibited.—(1751)</p>
+<p><em>Scan pages 187–222 of the <a href="https://www.indianculture.gov.in/rare-books/title=Manu-Smrti:_The_Laws_of_Manu_with_the_Bhasya_of.../nid=241344">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p189-1">
+<p>regard it as sufficient (simply on that account).&#160;<a class="footnote-backref" href="#fnref:p189-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p189-2">
+<p>Like nectar,’ ‘ he should always seek for disrespect,'—ill-treatment. The genitive ending has been used (in 'avamanasya') by imposing upon the root ‘ akaitlsa' the sense of the root ‘in' with the preface ‘ ad hi,' i.e., the sense of thinking of • and thus bringing it under Panini’s sutra 2.3.52, by Avhich the root&#160;<a class="footnote-backref" href="#fnref:p189-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p189-3">
+<p>in ’ with ‘ ad hi,' governs the genitive. It is on the basis of this similarity that ‘ anxiety ’ is present in both (desire and thought),&#160;<a class="footnote-backref" href="#fnref:p189-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p189-4">
+<p>But what is not offered with respect should not be eaten.”</p>
+<p>True : but what the present verse does is to prohibit the perturbation of mind ; and it does not mean that food offered with disrespect should he eaten.</p>
+<p>The sense of all this is that one should look equally upon respect and disrespect ; and not that he should actually hanker after disrespect.</p>
+<p>Further, the Religious Student may accept even such food as is offered with disrespect; for it is not a regular gift, and hence, does not come under 1.285, where the receiving of gifts offered without respect is decried,—(163)&#160;<a class="footnote-backref" href="#fnref:p189-4" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p191-1">
+<p>adoption ’ of this is taking up of the performance.</p>
+<p>; For the learning of the Feda,'—for the purpose of learning it ; learning stands for the getting i'P ° f the text and under­ standing of the meaning.—(164)&#160;<a class="footnote-backref" href="#fnref:p191-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p192-1">
+<p>vedah ’ ; and they argue thus:—•&#160;<a class="footnote-backref" href="#fnref:p192-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p192-2">
+<p>It is true that the affix ‘ tavyh ’ (in the word ' adhigantavyah ’) already indicates that the injunction intends the Veda&#160;<a class="footnote-backref" href="#fnref:p192-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p193-1">
+<p>It is certainly &lt;,f usi ; it serves to indicate that even by&#160;<a class="footnote-backref" href="#fnref:p193-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p199-1">
+<p>Just as for one who desires to acquire landed property, the performance of the act conducive to it is likely to be taken&#160;<a class="footnote-backref" href="#fnref:p199-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p201-1">
+<p>the said ‘ learning of the Veda ’ is a sanctifieatory act; just as in the case of the 1 sacrificial cups ’ [the ‘ washing ’ of a single&#160;<a class="footnote-backref" href="#fnref:p201-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p202-1">
+<p>ahgas, * parts,’ of the Veda, fjut not in the sense in which the&#160;<a class="footnote-backref" href="#fnref:p202-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p204-1">
+<p>governing the noun ‘ tapas.’&#160;<a class="footnote-backref" href="#fnref:p204-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p204-2">
+<p>Even though garlanded,.’—One who wears a garland is called ‘ garlanded,’ i.e,, the nian who wears a string of flowers.&#160;<a class="footnote-backref" href="#fnref:p204-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p205-1">
+<p>The</p>
+<p>twice-born man ’—Brahmann—'‘ who,</p>
+<p>not</p>
+<p>having teamt the Veda, labours'',—devotes attention—i over other subjects' i.e.,—the Subsidiary Sciences, or treatises on Reason­ ings—‘falls, even while living, to the state of the Shudra' —&#160;<a class="footnote-backref" href="#fnref:p205-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p205-2">
+<p>s o o n ’—quickly,—‘ along with his descendants —i.e., accom­ panied by his son, grandson and other descendants.&#160;<a class="footnote-backref" href="#fnref:p205-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p208-1">
+<p>factor; it is for this purpose that the child is ‘ brought near ’ (upa-nlyate).&#160;<a class="footnote-backref" href="#fnref:p208-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p208-2">
+<p>The Teacher is his father.’</p>
+<p>Birth is always brought about by the Father and Mother; hence metaphorically the Teacher and the Savitrl have been described as ‘ father ’ and ‘ mother.’—(170)</p>
+<p>The Upanayana has been described as ‘ marked by the tying of the Girdle ; and this might be understood to mean that&#160;<a class="footnote-backref" href="#fnref:p208-2" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p218-1">
+<p>« Q(tr/aii(l ’— flow ers str u n g to g eth er.&#160;<a class="footnote-backref" href="#fnref:p218-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="manusmrti-discourse-ii-4.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 4. MANUSMRTI: DISCOURSE II (4)">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+4. MANUSMRTI: DISCOURSE II (4)
+</div>
+</div>
+</a>
+<a href="manusmrti-discourse-ii-6.html" class="md-footer__link md-footer__link--next" aria-label="Next: 6. MANUSMRTI: DISCOURSE II (6)">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+6. MANUSMRTI: DISCOURSE II (6)
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

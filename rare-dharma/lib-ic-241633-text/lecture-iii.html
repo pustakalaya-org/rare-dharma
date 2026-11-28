@@ -1,0 +1,672 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-ic-241633-text/lecture-iii.html">
+<link rel="prev" href="lecture-ii.html">
+<link rel="next" href="lecture-iv.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=62df96ec17"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. LECTURE III - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31-lecture-iii" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. LECTURE III
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Outlines of an History of the Hindu Law of Partition, Inheritance, and Adoption (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+TABLE OF CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. LECTURE I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. LECTURE II
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. LECTURE III
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="lecture-iii.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. LECTURE III
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-lecture-iii" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 LECTURE III
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. LECTURE IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. LECTURE V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. LECTURE VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. LECTURE VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. LECTURE VIII
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-lecture-iii" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 LECTURE III
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3-lecture-iii">Chapter 3: LECTURE III<a class="headerlink" href="#chapter-3-lecture-iii" title="Permanent link">&para;</a></h1>
+<h2 id="31-lecture-iii">3.1 LECTURE III<a class="headerlink" href="#31-lecture-iii" title="Permanent link">&para;</a></h2>
+<p>LECTURE I I I, new m aterials fo r a HISTORICAL STUDY OF . HINDU</p>
+<p>LAW. s 3-—THE MINOR SMRITIS AND THE SMRITI</p>
+<p>FRAGMENTS. Number of the Smrkis— Minor Smritis— Work? in the Sutra Style —Metrical</p>
+<p>Smritis— IRtrita— Sectarian works— Lost works on Civil Law—The recently discovered fragment of Narada— Date of the Narada-srariti—</p>
+<p>Introduction to Narada — The quotations — The lost Smritis — Fragments of Dharmaautras — Hants, — Cankhalikhita. — Cankba, — Ufanas .juid</p>
+<p>Paijhfnaai — Brihaspati and Katvayana — Brihaspati— Katyayana—Com­ parison of these two authors with Yajnavalkya and Narada—Fragment's .of minor works — 1. Independent, works — Vvasn — Devala— Pitamahu —</p>
+<p>Miscellaneous fragments— 2. The several redactions of divers Smritis —</p>
+<p>3. Metrical fragments attributed to the authors of Dharmasturas and to Mann and Yajnavalkya — 4. Anonymous texts—Date of the Metrical Smriti fragments—'Legal rules in the Sanskrit play Mricchakntika — Importance of the Smriti fragments.</p>
+<p>Numbers of, T he important Smriti works noticed in the last Lecture the Smritis represent merely a few select specimens picked out of the vast and almost immense field of Smriti literature.</p>
+<p>The Introductions to the Yajnavalkya and Paracara Smritis name t'ventyr teachers of the Sacred Law.</p>
+<p>A well-known metrical Smriti, the Chaturvim^ati-smriti, owes its name to its being based on the teaching of the twenty-four earlier authors who are enumerated in the Introduction to that work, and another metrical Smriti is similarly called the Slmttrimejanmata as recording “ the opinions of 36 authors.”</p>
+<p>The figure 3G represents the number of the Smritis according to the how current tradition, which, distinguishes between eighteen Smritis and 18 ITpa-snnitis or secondary Smritis. The same statement occurs in some of the Smritis them-<sup id="fnref:p63-1"><a class="footnote-ref" href="#fn:p63-1">1</a></sup><sup id="fnref:p63-2"><a class="footnote-ref" href="#fn:p63-2">2</a></sup> NEW MATERIALS FOR HISTORICAL STUDY OF HINDU LAW. L ecture the Padma Parana. The Smriti attributed to Vriddha Gautama enumerates 56 or 57 teachers of the Law.1 Nandapandita, in the Vaijayanti (LXXXIII.^ 8), gives^ 57 as</p>
+<p>The same figure is given in the number of the Smritis. Mitramitp'a’s Viramitrodaya, where it is received by add­ ing ‘ 21 other Smritis” to the 18 principal and 18 second­ ary Smritis.2 An examination of the Indian Libraries, as well as of the quotations contained in the Digests and Commentaries, has shown that, in reality, the number of Smriti works must have been far greater even than this, and must have amounted to far more than a hundred, includ­ in'''the several recensions which appear to have existed of each work.3</p>
+<p>I will first offer some remarks on the works that have been preserved complete in MS., and then pass on to those Smritis of which we possess fragments only. A number of minor complete Smritis has been printed in Minor Calcutta ill Pandit Jibananda’s collection of 27 Smritis,4 * Smritis. and a great many others have been accessible to me in MSS.</p>
+<p>A careful perusal of all these works has made me inclined to assent to the judgment passed on these Smritis long ago by Professor Max Muller, after he had read the then accessible works of this class, to the effect that they are utterly worthless.</p>
+<p>They certainly possess hardly any value to the student of law, as with a very few excep­ tions concerning chiefly the Law of Marriage and Adoption, the whole subject of Civil Law is not even touched in them.'' Works in Some of these works, such as the Smritis attributed to tiie Slura Atri,6 Baihaspati,7 Budha, Bribat, or Vriddha, Cankha, Ka- (jyapa, Kanvayana, Uyanas and Catatapa,8 are written in mixed prose and verse or entirely in prose.</p>
+<p>But part of<sup id="fnref:p64-1"><a class="footnote-ref" href="#fn:p64-1">3</a></sup><sup id="fnref:p64-2"><a class="footnote-ref" href="#fn:p64-2">4</a></sup><sup id="fnref:p64-3"><a class="footnote-ref" href="#fn:p64-3">5</a></sup><sup id="fnref:p64-4"><a class="footnote-ref" href="#fn:p64-4">6</a></sup><sup id="fnref:p64-5"><a class="footnote-ref" href="#fn:p64-5">7</a></sup><sup id="fnref:p64-6"><a class="footnote-ref" href="#fn:p64-6">8</a></sup><sup id="fnref:p64-7"><a class="footnote-ref" href="#fn:p64-7">9</a></sup><sup id="fnref:p64-8"><a class="footnote-ref" href="#fn:p64-8">10</a></sup></p>
+<p>MINOR SMRITIS. these works contain distinct indications o f having been Lecture composed or remodelled in recent times, and the rest are at best extracts from lost Dharmasutras.1</p>
+<p>Thus the prose oinriti attributed to Brihaspati seems to be of sectarian origin.</p>
+<p>Tlie fourth chapter of the Uganas-smriti contains several prose rules on the consequences of a marriage union with a Cudra woman, which may perhaps be viewed as the source ot the corresponding Cloka of Manu (III. 16). In the same work, however, *Vasishtha is quoted as an authority for the statement that a Brahman may take wives of any of the four castes, while exactly the reverse ■of this doctrine is taught in the genuine Dharmasutra of . asishtha.</p>
+<p>Budha is hardly ever quoted as an authority Jn the later compilations on law.</p>
+<p>The other authors are cited a great deal, but very few of the numerous law-texts quoted of these authors can be traced in the Smritis passing under, their names, excepting perhaps the Smriti attributed to Cankha, in which nearly all the verses, lough not the Sutras quoted of that author, can be actualy found."</p>
+<p>i he prose texts of Baudhayana on Adoption, "" nch are sometimes quoted, are taken from a Sutra work, but not from a Dharmasutra.</p>
+<p>They are contained in a supplement (Parigishta) tacked on to Baudhayaua’s Driliyasufra.3</p>
+<p>Ihe great majority of the minor Smritis consist ofMetnca Anushtubh Clokas, interspersed in some cases with verses fcmptlscomposed in different metres. Some of these works,e. g. the waunaka, 1 Paragara and Daksha Smritis, cannot be altoge­ ther recent productions, because they actually exhibit nearly all those passages which are quoted from them in the authoritative Digests.</p>
+<p>But the Paragara-smriti certainly cannot be an ancient work either, as it styles itself a production of the present (Kali) age of sin, which has Jcen preceded in three former ages of the world by the Laws of Manu, Gautama and° Cankhalikhita.</p>
+<p>The fji'eat Paragara (Brillat Paragara) is ‘an even more mop* 1 n work than the Paragara-smriti, also called Laghu- 1 uracara, “ the short Paragara.”</p>
+<p>It appears to be, like ether works, designed by the epithet Brihat “ great,” an enlarged version of some older work of the same class. 1 "long the l i l Clokas of which one of the divers Haiita- Hints.<sup id="fnref:p65-1"><a class="footnote-ref" href="#fn:p65-1">11</a></sup><sup id="fnref:p65-2"><a class="footnote-ref" href="#fn:p65-2">12</a></sup></p>
+<p>NEW MATERIALS FOR HISTORICAL STUDY OF HINDU LAW. Lectukk smritis1 consists, there are some (61-64, 107-111) treating of the Law of Inheritance.</p>
+<p>One of these is quoted from</p>
+<p>Harita in such an early work as the Mitakshara ;2 all the others except one are variously attri buted to yasa,</p>
+<p>Yajnavalkya, TJ&#36;anas, Narad a iu the Digests, or quoted without naming the source.</p>
+<p>It appears, therefore,^ that they were originally common to the Harita-smiiti and other Smritis, and that this Harlta-smriti, insignificant and abrupt as it is, is probably an old composition.</p>
+<p>A number Sectarian of other Smritis bear evident marks of having been com- Works.</p>
+<p>posed for sectarian purposes, and must be^ quite recent productions therefore. Among the compositions of this kind, as noticed by Dr. Buhler, it is necessary to include further the ample Smriti attributed to Vriddha Gau­ tama,3 and perhaps some other works.</p>
+<p>The numerous Lost, work texts on all parts of the law, and especially on Civil Law, on Civil</p>
+<p>-which are attributed to Vyasa, Brihaspati, U^anas, Yama, Luw&gt;</p>
+<p>Atri, Angiras, Prajapati, Devala, Cankhalikhita and other authors, in the authoritative Digests and Commentaries, cannot be found in the metrical Smritis now passing under their names. The student of Hindu Law, whom the study of the Mitakshara and Dayabhaga has made thoroughly familiar with the names of Brihaspati, Vyasa and the rest as belonging to eminent authorities on law, cannot but feel grievously disappointed on becoming acquainted with the uninteresting treatises on penance, religious rites, pious gifts and other religious subjects which now pass under the names of these authors. Tiie l n turning now to the Smriti fragments, I may begin by discovered stating that they are vastly superior in importance to any fragment of the works hitherto noticed in this Lecture.</p>
+<p>I he large cf Narnia, fra&lt;yment reCently discovered by Professor Buhler of a different recension of the Narada-smriti than the one known before and translated by myself has first to be^ considered.</p>
+<p>The importance of the ancient gloss of</p>
+<p>Asahaya, by which this version of Naradas Code is accom­ panied, has been pointed out in the first Lecture.</p>
+<p>The remote antiquity of this Commentary is an important, but by no means the only, piece of evidence in favoui of the superior authority of this recently discovered version,<sup id="fnref:p66-1"><a class="footnote-ref" href="#fn:p66-1">13</a></sup><sup id="fnref:p66-2"><a class="footnote-ref" href="#fn:p66-2">14</a></sup></p>
+<p>SMllITI FRAGMENTS. tt / ar as ^ o0ec,&gt; as compared, to the current mvoio,-. t T n fortunately, it is a mere fragment, and doe* X end « ther than to the middle of the fifth head of dispute thi’rf 9 ’ ^ iei? ^ breaks oft abruptly* omitting entirely the th rteen heads of dispute or titles of law that wefe to</p>
+<p>But those parts which have been preserved espe cially the whole chapter on the Law of Evidence and the</p>
+<p>1 0 ,1 on fche mutual obligations of teacher and pupil are • more ample than, and contain nearly twice as many</p>
+<p>*be corresponding parts of the current version. -a n y of these Ciokas may be traced in the oldest compl­ ete i°U la7 l sue, as ^ e Mitakshara; Smritichandrika, etc and must have belonged therefore to that version of w o r lf .w t T ^ V whlCV .he aufchors of these mediaeval statinJft? f fore them-</p>
+<p>1 hus&gt; a certain Cloka of Narad a receivll f mfy disPose at pleasure of gifts consHo l- ° m V T ”® i USbT d) excePting immoveables, is author it ft' &lt;!ll?f'ed ln the chapters on Inheritance in all aiUhontative Digests from the Mitakshara downwards; but,</p>
+<p>C'olebrookc, it does not o cu</p>
+<p>C°rref y St-ated &gt; occi 1 in the current version of the Narada-smriti.</p>
+<p>This Clcka is found word for word in the other version in the itrison of h Ct°bVeiy °f Deb1fc l</p>
+<p>Th° result of a careful comf both _verf ons has been this, that the current ?ereinn covofo i f the ^arada-smriti stands to the recently discorei ed fragment in the relation of an abridgment. 2 There</p>
+<p>( 0 ,1 ^ °f the genuineness of the current version, as nearly everything it contains occurs in the other ver- 01ok'^Tin|Ufl.G11^.'C1S/&lt;i11</p>
+<p>I-'*'i ’ w'1 con^ ns the first hemistich of this Uoka, but the second hennstmh has been replaced by a different prop* be moiitiniwHi' 1 im"13’</p>
+<p>8Peak in favour of this supposition, might tried l,u ti, .'</p>
+<p>. Iuis’ aceonliinr to the current version, a person to be hot iroX uii • 11 e.°*',)eal shall step through seven circles with the rodui3 the piruiflo • •</p>
+<p>According to the other version, the number of tained in the same reading is found in a quotation eon- (V fv tram it rod aya and other Digests. The whole treatment of the subject of ordeals in the Digests is in a ^rent measure h-, !</p>
+<p>quoted from the Narada-smriti.</p>
+<p>F eV o f‘£ 2 t e X a u be t ^ d a c t m d lJ T ^ ' C1li°n °i that work, but the great majority of them is smriS fnfiT ! U. thep0th,0r version-. The distribution of the N iS a - version slu m q ^ 1.8 1Si fr°“ clear in the current version.</p>
+<p>The other izssr17 ie“*t“"ea ^ proceedings at klw ! ! t Z ° V t0 v°-nsifiii of a general introduction on NEW MATERIALS FOR HISTORICAL STUDY OF HINDU LAW. Lecture sion as well as far as ifc goes, and as upwards of half of the Jl1, 850 Clokas of which it consists are quoted in the Digests. On the other hand, should a complete manuscript of the older version of the Narada-smriti, as we may term it, ever turn up (of which, unfortunately, there is very little hope), it may be expected to contain all those numer­ ous texts on every part of Civil Law that are quoted in the Digests.</p>
+<p>This result is not without some practical importance, as it proves the authority of those texts of Narada on Inheritance which are quoted in the Digests without being traceable in the current version of this work.</p>
+<p>The treatment of the Law of Inheritance in the lost part of the older version must have been very copious, as the chapter on Inheritance is said to have consisted of nineteen sections.1 Date of the The older version is important in this respect also that it Kuirit!.11" furnishes some new data for determining the age of the Narada-smriti.</p>
+<p>Thus it contains a rule concernin'? forgery of precious objects, in which “ dvnaras and other objects made of gold are referred to.2 Now, the word dluara is derived from the latin denarius, which could hardly have been introduced into India till several centuries A. D.3 Further, the traditional eighteen titles of law are divided into a great number of smaller sections in this work. Thus the Law of Debt has 25 divisions, the law concerning Boundary Disputes has 12, the Marriage Law has 20, the Law of Inheritance has 19, the law regarding Robbery and other Violence has 12.</p>
+<p>The total number of these divi­ sions amounts to 132.</p>
+<p>The necessity of introducing them could not have been felt till the progress of Jurisprudence had outgrown the rude classification of an earlier age. Altogether, the older version of Narada exhibits even more evident marks of recent composition than the current version, and can certainly not be referred to an earlier date than the fifth or sixth century A. D.<sup id="fnref:p68-1"><a class="footnote-ref" href="#fn:p68-1">15</a></sup><sup id="fnref:p68-2"><a class="footnote-ref" href="#fn:p68-2">16</a></sup></p>
+<p>SMRITI FRAGMENTS.</p>
+<p>It should also be mentioned that the introduction to Lectuke Tsarada, which was first translated from the current ver- «ion in Sir W. Jones’s Preface to his translation of Manu, ail&lt;: has since been quoted very frequently on . account I"'rodu0_ °1 its bearing on the history of the Code of Mauu, can Ndrada. now be studied in its authentic form in the older versum.</p>
+<p>Its contents may be summarized as follows:1—- ilanu composed an ample code treating of all possible subjects, human and divine, and consisting of 1 0 0 , 0 0 0 arranged in 1,080 chapters.</p>
+<p>This work he delivered &lt;&gt; Aarada, who, for the convenience of mankind, reduced it o 1 2 , 0 0 0 Clokas.</p>
+<p>It was afterwards successively reduced and 4,000 Clokas by Markandaya and Sumati, the son of Blirigu.</p>
+<p>The original code is now read by the gods only, but the abridgment made by Narada of the umt i chapter, treating of Civil Law, is preserved in the aiada-smriti.</p>
+<p>The first Cloka of the original code, winch is quoted, corresponds to the 5 th and 6 th Clokas of no i lanu-smriti.</p>
+<p>Nevertheless, it is that version which is mie attributed to Sumati, the son of Blirigu, which must &lt;&lt;u 0 been in the main identical with the now current version, ie latter being attributed to Blirigu and containing 2,685 ^lokas,— not much less than the 4,000 of Sumati.</p>
+<p>lethcr this whole account, as far as it concerns Narada, is nioie than a fiction got up for the purpose of enhancing the Rai lonty of the Narad a-smriti, appears very doubtful; but it 18 certainly interesting for the history of theManu-smriti. those Smriti fragments which will now be noticed have The quotanot been preserved complete in any one MS. each; but tio»sley may be put together from the immense number of quotations dispersed throughout the Digests and Commenaries.</p>
+<p>In order to give you an adequate idea of the extent. and importance of these quotations, I may mention that . iey include about 2 0 0 Clokas from Brihaspati, and as many 'om Ivatyayana, on the Law of Inheritance alone.</p>
+<p>The ajnavalky a-srpriti, which has acquired so much celebrity, uis not more than ob Clokas on the subject of Inheritance. P ^ 10 correctness of the above translation is vouched for by the ; mimeut-nry of Asahaya. Professor Weber, in a Review of the author's lanslaUon oi the Narada-smriti (see Ind. Streifen III, 491-494), takes the li/'in1 j*? be ctesex-ibeci as an extract from Bluigu's recension of</p>
+<p>, QJ7.“ ,S view, though admissible with regard to the current e . loii</p>
+<p>Narada, cannot be upheld with reference to the more copious version now discovered. NEW MATERIALS FUR HISTORICAL S'flJDY OF HINDU LAW. Lecture Most other parts of the Jaw appear to have been treated IIL with equal detail in the lost Smritis of Brihaspati and Katyayana, and many other lost Smritis are quoted a great deal now on this and then on that subject. After having collected all quotations of this kind as far as they relate to Civil Law, from as many Commentaries and Digests as I could get hold of, I may say that these quotations do not only give a very good general idea of the nature and contents of the lost Smritis, but are so extensive as to enable one to reconstruct large sections of these works in their entirety. This is notably the case as regards the Law of Inheritance ; and even the order in which the texts must have followed one another in the lost originals can be ascertained to a certain extent by observing the arrange­ ment followed in the completely preserved works, and putting together the long continuous passages that are sometimes quoted. The variation of reading is, of course, considerable ; but in most cases the difference is merely verbal, and does not affect the sense at all or very little. The lost A number of Smriti texts are quoted without their Smritis. authors being named, and several other texts are attributed to some one author in one place, and to a different author in another place. This uncertainty was apparently caused by the early loss of these Smritis. It is highly probable that none but the earliest Commentators and Digest-writers possessed complete copies of them, and that the later writers were content to make second-hand quotations. This, with some of them, is an avowed practice. Thus Kamalakara, in the Vivadatandava, when quoting a text of the Brihaspati, Devala, Prajapati, Katyayana or other now lost Smritis, adds very commonly that the text in question has been taken by him from the Kalpataru, Madanaratna, Parijata, Apararka or some other noted Digest. He seldom or never makes a remark of this kind in the case of such works as the Manu, Yajnavalkya or Gautama Smritis, and it may be inferred from this that, in his time, i.e. in the 1 7 th century, just as now-a-days, the latter works existed in MSS., but not the former. Moreover, an examination of the various readings in the quotations shows, that all the writers of one province generally follow the same reading, and that the modern writers beginning with the 15th and 16th centuries or so quote few texts that cannot be traced to some earlier Digest or Commentary.</p>
+<p>This goes far to show, that these writers, as a rule, did not consult the</p>
+<p>SMRITI FRAGMENTS. Snintis at all,1 but merely the standard Commentaries and Lectuke Digests, and accounts thus for the gradual loss of nearly all those works, which were not accompanied by an authoritative Commentary.</p>
+<p>It is not altogether impossible that a complete copy of the Brihaspati, Katyayana or some other lost Smriti may hereafter be discovered in a forgotten nook of an Indian Library, just as a complete copy of Vasishtha’s Dharmasutra and the fragment of the older Narada-smriti has not turned up till quite recently. But it is more pro­ bable that the Smritis of Katyayana, Brihaspati and the rest had been embodied so completely in the early Digests, that they gradually ceased to be studied, and even to be copied, as independent works. Turning from these general remarks2 to those among Fragments the lost Smritis that are specially important for Civil Law, I will first notice those works which, judging from the fragments, were written in prose or in mixed prose and verse, and may therefore be referred among the earliest class of law-books, the Dharmasutras.</p>
+<p>Such works are the Harita, Cankhalikhita, Canklia, Ucjanas and Paithinasi Smritis.</p>
+<p>The claim of^the Haiitasmriti to the title of Harita. a Dharmasutra is supported by conclusive evidence of two other kinds. First, there is one prose text attributed to Harita, in which “ the holy Maitrayani ” is referred to as an authority.3</p>
+<p>This makes it probable that Harita was the authoritative teacher of a school studying the Maitrayani Cakha of the Yajurveda.</p>
+<p>Secondly, the prose texts attributed to Harita show the same archaic language and compact style as the Dharmasutras. Some of the Clokas ascribed to Harita may also have belonged to his Dharmasutra, which cannot have been entirely in prose, as such an early work as the Dharmasutra of Vasislitha quotes from a metrical Smriti of Harita.</p>
+<p>But the<sup id="fnref:p71-1"><a class="footnote-ref" href="#fn:p71-1">17</a></sup><sup id="fnref:p71-2"><a class="footnote-ref" href="#fn:p71-2">18</a></sup> NEW MATERIALS FOR HISTORICAL STUDY OF HINDU LAW. Lecture majority of the numerous' Clokas attributed to Harita fIi~ in. the Digests cannot have formed part of his Dharmasutra, as they exhibit a full acquaintance with the technical terms used by the Indian jurists to denote the divers kinds of an answer in a judicial proceeding, with the mode of testing the disputed authenticity of a document, and other suc^ m°dem institutions. The prose texts attributed to Lthlta4" iUa' Cankhalikhita are similar in character, to those quoted of Marita, and some of these texts appear to have been common to both authors. The few Clokas attributed to the former do not contain anything that could not have occurred in any Dharmasutra, and may have belonged to the same work as'the prose passages:</p>
+<p>What has been Cankha. said of Cankhalikhita applies equally to Cankha.</p>
+<p>Both authors are frequently confounded.</p>
+<p>The 'Yew texts attrit Ufanas and buted to Ucanas and Paithinasi are likewise partly in prose Faithiiiasi. anc| partly in verse, but they are too scanty to admit of forming a definite estimate of the character of these two Smritis.</p>
+<p>Cankhalikhita quotes a prose rule of IJ^anas, which is not found among the fragments of this author. rnfaRdfi-</p>
+<p>Among fche fragments of meti'ical Smritis, the texts yana. attributed to Brihaspati and Katyayana occupy by far the most conspicuous place. Both authors are frequently con­ founded in the quotations; they mutually quote one another, and agree so closely in their treatment of the law and in the use of technical terms, that they may be supposed to have been quite or nearly contemporaneous.1 As for the date of these two authors, it is important to observe first of all the relation in which the Smritis composed by them stand to the Code of Manu. Brihaspati. Brihaspati propounds the maxim that any Smriti text militating against an enunciation of Manu has no validity. That this maxim refers to a work much like the now extant Manu-smriti is proved by many of the fragments attributed to Brihaspati, which show a thorough acquaintance with the contents of the Code of Manu.</p>
+<p>Several of these passages have the appearance of a Commentary on that work.</p>
+<p>Thus in discussing the means of recovering an outstanding debt, Manu makes use of several curious technical terms (VIII. 49). Brihaspati devotes one special</p>
+<p>SMRITI FRAGMENTS. pati distinguishes substantially the same eighteen titles of Lecture law as Manu, though he distributes them into fourteen titles</p>
+<p>IIJrelating to property and four titles relating to the causing of injuries (Hirasodbhavani), and adds an appendix treating of Sundries (Prahlmaham).</p>
+<p>One of the eighteen titles of law in the Code of Manu is called sale of a commodity bv a person not its owner (Asvamin).</p>
+<p>The term Asvamin being somewhat uncommon is accurately defined in a Cloka of Brihaspati.</p>
+<p>In other places, not content with the-* task of a mere Commentator, Brihaspati, by means of an ingenious method of interpretation, has explained away such rules in the Code of Manu as were not in accordance with the prac­ tice of his own age.</p>
+<p>The most instructive instance of this kind occurs in three Clokas of Brihaspati on the subject of the Niyoga, i.e., the custom of raising offspring to a child­ less widow.</p>
+<p>This custom, he says, is ordained and described by Manu, and again prohibited by the same.</p>
+<p>This is because the Nigoya is no longer admissible now on ac- * count of the successive deterioration of mankind in the four ages of the world.</p>
+<p>In the former ages, men were eminently virtuous and wise, but in the present age of the world, their capacity is weak.</p>
+<p>Therefore the divers kinds of adoption which were practised by the ancient sages cannot be practised by the people of the present day. On the subject of gambling, Brihaspati states correctly that it is forbidden by Manu (IX. 221-228), but permitted b}r others, in case a shai’e of the profit be given to the King.</p>
+<p>He endeavours to remove this contradiction by laying down the rule that gambling shall be practised under the superintendence of public officials for the purpose of detecting thieves.</p>
+<p>In speaking of certain objects declared indivisible by Manu, he goes the length of taxing Manu with error, though he does not refer to him by name, no doubt because lie would not seem to differ from so high an authority.</p>
+<p>I am referring to the six verses in which Brihaspati states his views regarding indivisible objects. He commences his exposition by stating that those who laid down the indivisibility of clothes and the rest have not</p>
+<p>That the expression “ clothes and the decided properly. rest” relates to the objects mentioned as indivisible by Manu (IX. 219), is shown by the following verses, in which Brihaspati discusses the other indivisible objects in the same order as they are enumerated by Manu.</p>
+<p>Under these circumstances the tradition recorded in the Skauda- NEW MATERIALS FOR HISTORICAL STUDY OF HINDU LAW. LECTirEE purana, 1 which makes Brihaspati the author of the third of four versions of the Code of Manu, acquires some importance. It certainly deserves more credit than the statement con­ tained in the same text that the second version of Manu is due to Narada. This may he seen by comparing, e. g., Narada’s and Brihaspati’s versions of the eighteen titles of law Narada differs considerably from Manu as to the names and arrangement of several titles, and subdivides them altogether into 132 sections.</p>
+<p>Brihaspati’s eighteen titles, as pointed out before, are substantially identical with Manu s. Kdtyayana. Katyayana’s texts also have in several cases the appealance of "losses on the now extant Manu-smriti. ^ A clear instance of this from the section on Inheritance is furnished by Katyayana’s treatment of the Law of Stridhana. ^ After givin" an enumeration of the six kinds of Stridhana,, which is word for word the same as Manu’s, he proceeds to explain them in several Cl okas, and he adds some ^ other Clokas intended to, define the meaning of_ other kinds ot‘ Stridhana besides those six.</p>
+<p>One of these kindsthe gift subsequent to marriage—is specially mentioned in the Code of Manu (IX. 195) as well, and this may be viewed as the reason why Brihaspati thought it necessary to explain the term.</p>
+<p>It is true, on the other hand that certain statements which Brihaspati attributes to Manu do not occur in his code, and are even directly opposed to liis teaching.</p>
+<p>Thus, e. g., he quotes Manu or Bhrigu as the authority for the doctrine that the ordeal by sacred libation shall be administered where effects belonging to the family property are suspected to have been concealed at the time of partition.</p>
+<p>The Code of Manu contains no rule of this kind, nor does it refer to any other ordeal except the water and fire ordeals.</p>
+<p>However this may be explained, whether as showing that Katy'ayana knew more than one version of the Code of Manu, or that the Code of Manu has been considerably altered since his epoch, or that he quoted from memory only, or in some other manner, a comparison of the rules of Manu and Katyayana on written documents, on the administration o ordeals, on the proprietary rights of females, on self-acquired . property, in fact almost on every part of the law, shows that, the latter author must be referred to a far later period in the history of Indian Law than the former. In some cases s</p>
+<p>1 See above* p, 46,</p>
+<p>SMRITI FRAGMENTS. Katyayana supplies explanations to difficult technical terms L ectubb used by Brihaspati.</p>
+<p>Thus the latter refers occasionally to</p>
+<p>11 1 • debts contracted from love or anger.</p>
+<p>Katyayana explains what sort of debts are referred to by these terms. In several other cases however Brihaspati in his turn is more explicit than Katyayana, and the composition of both works, as pointed out before, must belong very nearly to the same epoch. As for their relation to the Yaj navalkya and Narada Compari- Smritis, it is quite clear that they must be posterior to tne former work.</p>
+<p>I bus in comparing Yaj navalkya s rules authors on the Law of Strldhana with those of Manu on the ^ikvuand one hand, and those of Katyayana on the other hand, Niraiia. it will be found that Yajnavalkya’s treatment of this part ot the law occupies an intermediate position between the extremely detailed rules of Katyayana and the scanty provisions of Manu.</p>
+<p>Both Katyayana and Brihaspati refer to several other kind of ordeals, besides the five sorts mentioned by Yajnavalkya.</p>
+<p>Brihaspati speaks of four and Katyayana of five sorts of sureties instead of the three ■sorts ot Yaj nay alky a.</p>
+<p>Both authors give a great many detailed provisions regarding every part of a Judicial Proceeding, of which the Yaj navalky a-smr iti does not</p>
+<p>The case is not equally exhibit the slightest trace, etc. clear as regards the priority of the fragments of Brihaspati and Katyayana to the Narada-smriti. The older version ot that work in particular contains so many technical details on proceedings at law, which correspond precisely to Brihaspati’s and lvatyayana’s rules on the same subjects, that it is necessary to refer its composition to nearly the same modern epoch.</p>
+<p>Moreover, the Narada-smriti agrees with these works in the use of the term Dinara.</p>
+<p>On the other side of the question, it may be argued that Brihaspati and Katyayana define the value of a Dinara ( = 1 Suvarna,) which shows that they arc acquainted with its use as a coin, whereas Narada seems to refer to Dinaras used as orna­ ment’s only. 1</p>
+<p>There are some points, too, such as e. g. the enumeration of twelve sorts of witnesses and of seven sorts of private and three sorts of royal documents by Brihaspati, and the enumeration of a host of incompetent<sup id="fnref:p75-1"><a class="footnote-ref" href="#fn:p75-1">19</a></sup> NISW MATERIALS FOR HISTORICAL STUDY OF HINDU LAW. L ecture sureties by Katyayana, in regard to which even the older and more copious version of Narada cannot vie in completeness and systematic treatment with those two authors, who cannot be placed earlier than the 6 th or 7 th century, if Narada has been rightly referred to the 5th Fragments or 6 th century.</p>
+<p>The remaining Smritis which are quoted as wks!°r authorities on Civil Law may be divided into four classes, the first of which comprises the independent works of Vyasa, Devala, Pitamaha, Yama, Atri, Prajapati, Ka9yapa, i indepen- Bharadvaja, Risliya^ringa, Samvarta, Angiras, Prachetas, dent works. g un]ai.yu' an({ SOme other authors.</p>
+<p>All these writers are very much inferior in importance to Brihaspati and Katvayana, and the fragments attributed to them are for the most part so scanty, that it is impossible to fix their dates with any thing amounting to precision. Vyas Yyasa shows himself acquainted with most of those technicalities, which had been introduced into Judicial Pro­ cedure by the Schools of Law, and lie occasionally goes even beyond Narada,</p>
+<p>Katyayana and</p>
+<p>Brihaspati detailed treatment of this subject.</p>
+<p>Thus, e. g., his rules on documents, especially on forged documents, are very minute.</p>
+<p>In the Law of Debt he enumerates seven sorts of sureties, i. e. two more than Katyayana, and three more than Brihaspati.</p>
+<p>In treating of Stridhana he mentions and defines the species of Stridhana, called Sauday ika, and fixes the maximum amount of Stridhana to be given to a</p>
+<p>Both rules occur in no woman at two thousand Panas. other Smriti except Katyayana’s. Devaia. Devala’s definition of the meaning and extent of the term Stridhana is more wide than that of any other author.</p>
+<p>On the other hand, he assigns to the widow the last place in the order of heirs to one deceased without male issue, which is contrary to the ruling even of such comparatively early authors as Vishnu and Ya.jnavalk.ya. Piiarmili.’i. Pitamaha is quoted as an authority particularly on the Law of Evidence, and no other author has left us such detailed descriptions of all the nine soi’ts of ordeals aS he. Besides lie refers to the eight parts of a Judicial Proceed­ ing much in the same way as Narada, and mentions 22 law cases to b&lt;J brought before the King, which appear to cor­ respond to the eighteen old titles of law.</p>
+<p>He also refers to the Bhils and other low castes which are never men­ tioned in the oldest law-books. Regarding the other writers of this class it is hardly safe</p>
+<p>SMPJTI FRAGMENTS. tor the present to venture a more definite statement than Lecture this that they belong more probably to the latest than to the earlier phases in the growth of Indian Law.</p>
+<p>Thus Mis^iknethe Angiras-smriti ordains the performance of Satl, which ous Frngis also recommended in the Smritis of Vishnu, Brihaspati, nieats- Vyasa, Harita and in some others, but in none of the oldest ■works. 1 Bharadvaja speaks of two sorts of pledges that ■are not mentioned anywhere else.</p>
+<p>That the author of the Smriti-sangraha (Sangrahakara) cannot be an early writer is shown by the meaning of Sangraha, i.e. col­ lection, this collection being no doubt made up of the sayings of earlier sages; and this supposition is fully borne out by the contents of the fragments quoted from the Sangraha.2</p>
+<p>7 he works attributed to Vriddha or Brihan-Manu, V. or 2. The Bn had A'ajnavalkya, V. or B. Vasishtha, V. or B. Vyasa, V. Several Gautama, V. Katyayana, V. or B. Brihaspati, Laghu and V. or o^dfvers'13 ; -Harita, etc., ai’e, by the addition of such epithets as these, Smritis. distinguished from Manu, Yiijnavalkya, etc., themselves. It has been sometimes supposed that the addition of the epimt Vriddha “ old,” e. g., to the name of Manu, proves that us “ old Manu ” must have lived in an earlier epoch than ie author of the Code of Manu. But an examination of the tacts shows that no genuine historical tradition is embodied in these epithets. Thus the metrical Smriti of Vriddha Gau­ tama, “ the old Gautama,” as published in Calcutta, is clearly a modern production, of sectarian origin, and separated by thousands of years from the Dharmasutra of Gautama. differs likewise from that metrical Smriti of Vriddha Gautama, which is occasionally quoted in the authoritative Digests, and this work also, though older than the one printed in Calcutta, must be more recent than the Dhar­ masutra.</p>
+<p>Among the few Clokas attributed to V. or B. Manu are three on the transport of commodities and the hire of vehicles, which are similar to the corresponding imles of Yajnavalkya and Narad,a, and show that the Law</p>
+<p>Commerce and Trade must have been comparatively developed at tire time of their composition.</p>
+<p>They also contain two words which have a modern appearance, the<sup id="fnref:p77-1"><a class="footnote-ref" href="#fn:p77-1">20</a></sup> NEW MATERIALS FQR HISTORICAL STUDY OF HINDU LAW. Lecture noun bhata, hire, and the verb bhatayati, be hires.</p>
+<p>Profes- JIT~ sor Max Muller lias shown, in his recent Cambridge Lectures, that Vriddha-Manu was acquainted with that kind of Astro­ logy which seems to have been derived from a Greek source. ■ What is even more significant, a verse of Vriddha-Manu, which is frequently quoted in the Digests, contains the rule that a chaste widow, who has no son,shall succeed to lierhusband. The Code of Manu, on the contrary, doesnot recognize the widow’s claim.to the Inheritance in any case, and this is evidently the older opinion of the two, as will be shown in another Lecture.</p>
+<p>These facts tend to show that the author ‘ of the Vriddha-Manu-Smriti, whoever he may have been, was a recent writer. He wTas acquainted probably with the Code of Manu, and chose that appellation in order to ensure to his production the authority of a work composed by the first of legislators, while distinguishing it at the same time from the current version of the Code of Manu. It has been argued that the epithets Vriddha, Brihat, &amp;c., may have been coined in order to distinguish the several metrical redactions existing of each early Sutra work.1 is, indeed, quite possible, and even probable, that several of these epithets did not spring up before the epoch of the</p>
+<p>Such epithets as Brihat, “ great,” Laghu, Commentators. “ small,’ Cloka, “metrical,” apply to works rather than to authors, and the two terms Brihat, “great,” and Vriddha, “ old,” are frequently interchanged. • But it is obvious that the opinion of the Commentators has very little weight for determining the age of any such composition, especially as the Commentators are very careless in using these epithets, and are not even agreed about their meaning. Thus the Mitakshara (II. 1 . 6 ), in quoting a passage from Vishnu’s Dharmasutra, denotes that author, or rather his work, Brihad-Vishnu, “ the great Vishnu,” probably in order to distinguish this work from the metrical Sinriti of Vishnu, which is quoted in other parts of the Mitakshara.</p>
+<p>other Commentaries, however, the author of the Dharmasutra is generally called Vishnu simply.</p>
+<p>The term Vriddha means “ old,” and is frequently used by the</p>
+<p>Some Commentators to denote the date of an author. Commentators, however, are of opinion that such epithets as Vriddha, “ old,” imply different periods in the lives<sup id="fnref:p78-1"><a class="footnote-ref" href="#fn:p78-1">21</a></sup></p>
+<p>SMRITI FRAGMENTS. of the same authors.</p>
+<p>Under these circumstances Ave are Lecture left to ascertain the comparative age of the supposed several recensions of each Smriti through internal evidence alone, and internal evidence certainly points to their being in reality entirely independent from each other, and com­ posed at different times by different authors.</p>
+<p>The authors to whose name an epithet is added are, however, generally more recent than those without an epithet. In some cases, these names may never have belonged to com­ plete works.</p>
+<p>Thus when the Smritichandrika, Vivadatandava and other Digests attribute to Yridda-Yg,jnavalkya a verse which corresponds very nearly to a passage of the current version of Yajnavalkya (II. 149), it may be pre­ sumed that it was precisely the existing slight difference of reading which caused them to qualify the name of Yajnavalkya in this case by adding the epithet Vriddha. The number of quotations from Vriddha or Brihad Yajna­ valkya is so small that the former existence of a complete work attributed to that author is more than doubtful.</p>
+<p>Apastamba, Gautama, Vasishtha, Baudhayana and Metrical Vishnu are quoted as the writers of metrical texts not attribrTtecf found in those works. This might be taken to prove to the that their Dharmasutras have not been preserved entire, Dtoma-* But the thoroughly modern appearance of most of those sutras metrical passages renders it highly improbable that they should ever have formed part of a Dharmasutra.</p>
+<p>The limited number of Clokas which, though attributed to Manu And to and Yajnavalkya J in some Digests, do not occur in the ^dYqna- Smritis composed by these authors, are either spurious, or valkyn. have been attributed to these authors by mistake.</p>
+<p>The origin of the rather numerous texts, which are 4 . Anoquoted as Smritis without the names of their authors " ^</p>
+<p>S0U3 being given, is difficult to determine. In some cases the author’s name is missing in one Digest, but supplied in another.</p>
+<p>The loss of the author’s name might be equally attributed to carelesness in the other cases.</p>
+<p>But it is more probable that most of the anonymous Smritis represent sayings current in the more recent law-schools of India and comparable to the law proverbs of other nations. an instance of an anonymous Smriti exhibiting specially clear marks of recent composition, I may refer to the long text concerning obsolete laws, which has been trans­ lated in the General Note to Sir W. Jones’s version of Manu. The immense number and variety of the fragments</p>
+<p>NEW MATERIALS FOR HISTORICAL STUDY OF HINDU LAW. Lecture noticed in this Lecture shows how vast the extent of Smriti IIL literature must have been, and how intensely its partial loss Dateof"the has to be deplored by the student of Hindu Law.</p>
+<p>Schools of law were spread, no doubt, over the whole Continent of metrical fragments! India, and it is impossible to tell how much of the diver­ sity of doctrine observable in the Smriti fragments has to be attributed to the different times, and how much to the different countries in which their authors may be supposed to have lived.</p>
+<p>Thus much however is certain, that the most recent metrical Smriti fragments even must be older than the ,1 1 th and</p>
+<p>1 2 th centuries in which most of them are quoted as, inspired writers by Yijnanetyvara and</p>
+<p>Apararka, and older for the most part even than the 8 th or 9 th century, in which many of them are quoted by</p>
+<p>Medhatithi.</p>
+<p>By referring Brihaspati and Katyayana to the 6 th or 7th Lcjai rules Sanskrit century, as has been done before, these two writers are play Mrie- made nearly contemporary1 with the author of the well-chakatika. known drama Mricchakatika, and as that drama contains a full description of a Judicial Proceeding, which is pro­ bably pourtrayed from life, it is interesting to compare that description with the rules given by Brihaspati and</p>
+<p>Katyayana.</p>
+<p>One of the most curious features in the</p>
+<p>Judicial Proceeding described in the Mricchakatika, viz., this, that all the statements of the parties and witnesses are written down on the floor by the scribe, corres­ ponds actually to the rules of Brihaspati, Katyayana and Vyasa on the subject.</p>
+<p>Thus it is ordained by</p>
+<p>Brihaspati that the Judge shall cause the plaint to be written2 and re-written on the floor, till everything in it is quite clear, and though he refers to other modes of committing the depositions of the parties and witnesses to writing besides this, it appears to have been a very common proceeding to use the floor of the judgment-hall for that purpose.</p>
+<p>The Judge in the Mricchakatika is assisted by the chief of a guild of merchants, by a scribe and by a beadle.</p>
+<p>Katyayana says that a few vir­ tuous merchants shall be present at every Judicial assembly.</p>
+<p>Brihaspati, Narada and others name the scribe and the<sup id="fnref:p80-1"><a class="footnote-ref" href="#fn:p80-1">22</a></sup></p>
+<p>SMRITI FRAGMENTS. beadle among the eight or ten regular members of a L ecture Court.</p>
+<p>The sentence passed by the Judges in the Mricchakatika is supported by them with a quotation from the Code of Mauu, to the effect that a Brahman is not liable to capital punishment, and can only be banished, taking with him his entire property.</p>
+<p>This rule is actually found in the Code of Manu (IX. 241), and as for the con­ sultation of that work by the Judges, it has been shown in the last Lecture that Brihaspati ordains the law-book to be consulted in every Judicial proceeding.</p>
+<p>The Mricchakatika enumerates the qualities required in a Judge, among which a thorough knowledge of the law­ books ranks first., Similar statements may be found in most Smritis.</p>
+<p>Charudatta, the hero of the Mricchakatika, after having been innocently sentenced to death, complains that none of the customary ordeals by poison, water, balance, or fire has' been administered to him. Katyayana and Brihaspati, as well as Yajnavalkyd, Narada and others, describe the mode of performing these and other ordeals. Katyayana says, moreover, that an ordeal must be admi­ nistered to any one, who by its performance wishes to clear himself from suspicion, and Yajnavalkya states (II. 90, 99) that an ordeal shall be performed in all heavy cases. I have dwelt thus long on these analogies between importone of the most celebrated Sanskrit plays and the teaching ^e^mriti of (he later Smritis, because they contain most valuable fragments, evidence in favour of the practical character of these works.</p>
+<p>It has been seen in the first Lecture that the Commentaries and Digests, which form the basis of the modern law of India, are by no means free from unpro­ fitable speculations and learned pedantry.</p>
+<p>Besides, the task of reconciling all the discordant texts of the.Smriti-writers must have been simply appalling. It is important to notice that, in acquitting themselves of this task, the later jurists have generally stuck to the rules embodied in the more recent Smritis, such as the. works of Brihaspati and Katyayana.</p>
+<p>This circumstance'furnishes a further argu­ ment in favour of the practical value of the Commentaries and Digests compiled by them.</p>
+<p><em>Scan pages 63–81 of the <a href="https://www.indianculture.gov.in/rare-books/title=Outlines_of_an_History_of_the_Hindu_Law_of_Part.../nid=241633">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p63-1">
+<p>selves, notably in the Paithinasi and Angiras-srnritis,1 and in&#160;<a class="footnote-backref" href="#fnref:p63-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p63-2">
+<p>Heinailri, Danakluuula. pp. 527—529.&#160;<a class="footnote-backref" href="#fnref:p63-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p64-1">
+<p>Jibananda’s Dharmashastrasangraha, I, PP- 498-499 ; Weber, Ind. Streifen, l i t p. 513.&#160;<a class="footnote-backref" href="#fnref:p64-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p64-2">
+<p>Mandlik, p. xiv.&#160;<a class="footnote-backref" href="#fnref:p64-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p64-3">
+<p>For a comprehensive list of these works, see West k Burner. 27-28.&#160;<a class="footnote-backref" href="#fnref:p64-3" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p64-4">
+<p>Nineteen of these had been printed before in Calcutta, in Lhavauicharana’s Collection.&#160;<a class="footnote-backref" href="#fnref:p64-4" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p64-5">
+<p>See the author’s paper on the Smriti texts in Dr. Hang s Collection of [Skt.] Journ. Germ. O. S. for 1877. These texts are for the most part identical with those Smritis which exist in the Elphinstone College Col­ lection of [Skt.] Bombay, and have since been noticed in V. N. Mandlik’* recent work on Hindu Law.&#160;<a class="footnote-backref" href="#fnref:p64-5" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p64-6">
+<p>A recension in uino Adhyayas, four of which are almost entirely in prose (Cod. Hang 127). See Op. cit., and Mandlik. pp. 276-77.&#160;<a class="footnote-backref" href="#fnref:p64-6" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p64-7">
+<p>A. prose recension in the It. As. Society’s Library. London. I know it from a transcript made by Dr. Fiihrer and kindly communicated to me.&#160;<a class="footnote-backref" href="#fnref:p64-7" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p64-8">
+<p>See Loc. cit., 128 ; Mandlik, p. 325.&#160;<a class="footnote-backref" href="#fnref:p64-8" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p65-1">
+<p>West &amp; Biihler. 36.</p>
+<p>- Jhid, 10. bee Sacred Books, XIV. 334-336.&#160;<a class="footnote-backref" href="#fnref:p65-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p65-2">
+<p>Wept.ic Buliler, 51&#160;<a class="footnote-backref" href="#fnref:p65-2" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p66-1">
+<p>This is another Harita-smriti than the two Hiirltas printed in the Calcutta edition.</p>
+<p>See Jolly Lc 129 ; Mandlik l.c. 288.&#160;<a class="footnote-backref" href="#fnref:p66-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p66-2">
+<p>It'll as been printed in Jibannnda’s Dharmasliantrasangraha.&#160;<a class="footnote-backref" href="#fnref:p66-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p68-1">
+<p>AH these nineteen sections, however, as described in the Commentary, may be traced in the same order in the current version as well though each is treated very briefly.&#160;<a class="footnote-backref" href="#fnref:p68-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p68-2">
+<p>See West &amp; Biihler. 48. Though golden denarii were first coined in Rome as early as 207 B.C., the change of vowel from e to i in the first syllable shows this term to have been imported into India by the Greeks in the time of the Emperors, when the pronunciation of the Greek vowel ,j had passed from e into i.&#160;<a class="footnote-backref" href="#fnref:p68-2" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p71-1">
+<p>That they were consulted occasionally in important cases may be seen from a passage of the Mayukka (IV. 5, 10), where a certain text quoted from the Kalikapura.ua is said to possess no authority, because on looking it up in two or three [Skt.] of that work it has not been found in them.</p>
+<p>However this observation is common to several Digest-writers, and they can hardly be supposed to have consulted the KaliTcapurana each independently of the rest.</p>
+<p>It may he observed here that the rather numerous and curious texts, which are quoted in the Sarasvativilasa but nowhere else, have not boon extracted from that work, because their authenticity is more than doubtful.&#160;<a class="footnote-backref" href="#fnref:p71-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p71-2">
+<p>Biihler, Sacred Books. XIV, p. xxi. explanatory Clolca to each of these .terms in order. Brihas- &lt; 1 Dr. Burnell supposes that two different recensions existed of both Katyayana and Brihaspati.&#160;<a class="footnote-backref" href="#fnref:p71-2" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p75-1">
+<p>West &amp; Biihler, 47-48 ; Fiihrer, Lehre von den Schrifteu in Bribaspafci s Dharmapiistra.</p>
+<p>It may be mentioned in connection with this sub-loot that Brihaspati refers* to the Persians by the name of Purayikas. which term docs not occur iu early Sanskrit Literature.&#160;<a class="footnote-backref" href="#fnref:p75-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p77-1">
+<p>See below, p. 80. -Ibus the Sangraha contains some curious speculations about the a 1110 01 Property and of Inheritance.</p>
+<p>Several customs, the performuce of which is cujoined in the other works, axe declared obsolete iu the Sangraha,&#160;<a class="footnote-backref" href="#fnref:p77-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p78-1">
+<p>.See Dr. Rajendralala Mifcro’s remarks, quoted in Itajkumar Sarvadhikari'B Lectures, 169 note.&#160;<a class="footnote-backref" href="#fnref:p78-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p80-1">
+<p>This drama must have been composed before the time of King Criharsha, 000 A.D.. but it is probably not much older. - Jn the law-snit described in the well-known farce Dhurtasamagama, the plaint is likewise written on the floor</p>
+<p>f^ ferar). See Fiihrer, Lehre von den ►bcliriften, p. 30.&#160;<a class="footnote-backref" href="#fnref:p80-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="lecture-ii.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. LECTURE II">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. LECTURE II
+</div>
+</div>
+</a>
+<a href="lecture-iv.html" class="md-footer__link md-footer__link--next" aria-label="Next: 4. LECTURE IV">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+4. LECTURE IV
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
