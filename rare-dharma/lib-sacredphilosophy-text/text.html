@@ -1,0 +1,822 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-sacredphilosophy-text/text.html">
+<link rel="prev" href="a-note-on-this-edition.html">
+<link rel="next" href="../lib-textsfrombuddhis00bealuoft-text/index.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=62df96ec17"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. Text - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#ladies-and-gentlemen-the-subject-of-my-discourse-before-you-to-day" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. Text
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Sacred Philosophy (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. Text
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="text.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. Text
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#ladies-and-gentlemen-the-subject-of-my-discourse-before-you-to-day" class="md-nav__link">
+<span class="md-ellipsis">
+Ladies and -Gentlemen, / The subject of my discourse before you to-day
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#11-text" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 Text
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#ladies-and-gentlemen-the-subject-of-my-discourse-before-you-to-day" class="md-nav__link">
+<span class="md-ellipsis">
+Ladies and -Gentlemen, / The subject of my discourse before you to-day
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#11-text" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 Text
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-text">Chapter 1: Text<a class="headerlink" href="#chapter-1-text" title="Permanent link">&para;</a></h1>
+<h2 id="ladies-and-gentlemen-the-subject-of-my-discourse-before-you-to-day">Ladies and -Gentlemen, / The subject of my discourse before you to-day<a class="headerlink" href="#ladies-and-gentlemen-the-subject-of-my-discourse-before-you-to-day" title="Permanent link">&para;</a></h2>
+<p>e. r. Jam.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0001.jpg" alt="Page 1 of the scan: a picture, a plate or a page with little text." loading="lazy" width="503" height="789">
+<figcaption><strong>Scan page 1.</strong> Page 1 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0002.jpg" alt="Page 2 of the scan: a picture, a plate or a page with little text." loading="lazy" width="503" height="789">
+<figcaption><strong>Scan page 2.</strong> Page 2 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 1–2 of the <a href="https://archive.org/details/SacredPhilosophy">original scan</a>.</em>
+<em>Scan pages 3–3 of the <a href="https://archive.org/details/SacredPhilosophy">original scan</a>.</em></p>
+<h2 id="11-text">1.1 Text<a class="headerlink" href="#11-text" title="Permanent link">&para;</a></h2>
+<p>Ladies and -Gentlemen,</p>
+<p>The subject of my discourse before you to-day is the Jaina Siddhdnta.</p>
+<p>The term Jaina Siddhanta is expressive of the Jaina view of things, and stands for the ultimate conclusions that have been accepted by my co-religionists, the Jainas.</p>
+<p>According to</p>
+<p>Jainas, philosophy and rational thought are wedded together indissolubly, so that the divorcing of the one from the other would be fatal to both.</p>
+<p>For rational thought must tend towards the comprehensive consistency of a systematic science to rise above the petty trivialities of the world, -and philosophy must adhere rigid rationalism geneclosely secure the rally neglected harmony between imagination and</p>
+<p>This is destructive of the work of actuality or fact. those who solely to build up employ their reason for- their own metaphysical props views well i those who allow, themselves to be exclusively as of argumentative support engaged devising for their individual bias scripture*.</p>
+<p>For, the from, the very start, to sway allowed, the reason in favour of one particular system, and, therefore, rest, how against all the choice necessarily shall be made between the scripture or system of troth and that which is corrupt and false.</p>
+<p>For the same reason intuition has to be left out account, till least such time as a teacher is discovered whose intuitive wisdom can be relied upon as sound’ and free from error and flaws of</p>
+<p>• any' kind whatsoever. It is obvious that if private intuitions be allowed to sway philosophical* investigation, every 'lunatic will have a right to fill th'e chair of philosophy and every morbid Subject of hysteria and hallucination to rank as a patron of science and metaphysics.</p>
+<p>We may, then, define philosophy as the; process or expression of reflection on the facts of experience,</p>
+<p>\: in an culminating all-comprehensive consistent of » thought system is: explanatory that the of our nature surroundings, and, therefore, capbeing harnessed into, our able, of service for the</p>
+<p>Here we may be obtainment of the highest good.</p>
+<p>company from who seen part would those dabble in -metaphysics as a mere scholarly 'pastime or for its own</p>
+<p>- sake, they well put'.it. known to scholars, this practical utility of. philosophy has not been kept in view in the. .western systems, and one cannot<sup id="fnref:p4-1"><a class="footnote-ref" href="#fn:p4-1">1</a></sup> tone for the opposite view in the'following passage the Encydo. Religion and</p>
+<p>Ethics (Yd. from pp. 846-S47, under the heading ‘‘Philosophy ”)</p>
+<p>“ Philosophical enquiry was not a purely scientific matter</p>
+<p>The knowledge of the nature of things was aimed at, in India not for Its own sake, but for a praotical purpose.</p>
+<p>It was re-in’ the great work of deliverance from garded as a factor Transmigration.”</p>
+<p>Curiously enough, another writer defines philosophy in the earlier part of the same article (p. 846) as “ the process or expression of rational reflexion upon experience,” thus recognising its close affinity actuality and observation, hence' with experiwith</p>
+<p>But if philosophy is so ment and science.</p>
+<p>closely never be it can impractical, affiliated to science, since the hall-mark of every true science consists in hence, nothing other than practicability.</p>
+<p>utility, To put the same words, since thing different is deflned as the process or expression philosophy of rational reflexion upon experience, it must always closest touch with experience, and, remain 'in the life, what is with side the practical therefore reality, nothing but termed experience being, in the actual knowledge gained by personal test,- trial or proof.- of Jainism 'with respect</p>
+<p>Such- is</p>
+<p>. the position</p>
+<p>The very -first slilolta of to philosophy.</p>
+<p>' the</p>
+<p>\:Jaina Bible, otherwise known -as the</p>
+<p>Tattv&amp;rtlia</p>
+<p>Sftim, insists on the harnessing of Right Knowledge -along with Eight Faith and Eight Conduct for the attainment of what I have described here bs the highest</p>
+<p>Our conclusion, that "philosophy good.</p>
+<p>then, when divorced from practicability is like a rotting carcass, inert, insensible and useless.</p>
+<p>We must now actually set out on. a philosophical enquiry.</p>
+<p>Of course, the one burning what question this world we perceive and live in ?</p>
+<p>But the form that it. generally takes with the non-Jainas is the world? by whom was it made? whence and when ?</p>
+<p>The Jainas object to these questions, as they are liable to cause confusion of thought and to</p>
+<p>The proper confound the real point.</p>
+<p>question</p>
+<p>The investigator only : what is this world ? truly</p>
+<p>* about a beginning in putting the question parts company from actuality, and starts from a point experienced by himself or which has never been by any one else; for no one has ever seen the beginning of the world, nor is it even- a possibility of mental conception, since he who will conceive will have to get rid of the existing actuality, namely, concrete nature, before he can place himself point in the current of time in the past when the world had</p>
+<p>Let a man tiy to do to be born.</p>
+<p>Btill this in thought and he will soon perceive 'that it simply impossible to conceive, of any rational method with which to effect the" total disappearance'</p>
+<p>that which or destruction of is a reality of exist-,</p>
+<p>And ence if it is impossible to think .that to-day. this world can ever be destroyed the totally it must .be future, think equally impossible it could ever have been destroyed in the past. that In different language, the world we in and live perceive must have existed yesterday as fully it exists to-day, and also, and in the same manner, and for the same reasons, the day before yesterday, the day before that, and so on and forth, till find ourselves plunged the bewildering into domain of what is implied in the infinity of time is known</p>
+<p>The conclusion we that the pa6t.</p>
+<p>then, is that there never was a moment arrive of time in the past when the world might be said to have had no existence that is to say, in different words, that the universe we live in is eternal.'</p>
+<p>* Who made it ?,’ then, is one which The question never can arise in rational metaphysics.</p>
+<p>The next question is, what does this eternity of the world signify, since we perceive changes' going on all round</p>
+<p>It was aspect this things which led Buddha to .regard all things,* without an ‘exception, as evanescent and impermanent.</p>
+<p>this mm</p>
+<p>But it is obvious that a notion like never find 'support in science philosophy, asmuch as .the low of conservation of matter and energy which has been very accurately determined</p>
+<p>' 'modern</p>
+<p>• demonstrate</p>
+<p>Physics there its to be has reason</p>
+<p>.Substance falsehood, for this defined' as a permanent subject of changing acci-</p>
+<p>{See “ The Science</p>
+<p>1 of Thought,” dents or modes Footnote, page 11). The Imperial Dictionary defines it in the foliovving words<sup id="fnref:p8-1"><a class="footnote-ref" href="#fn:p8-1">2</a></sup><sup id="fnref:p8-2"><a class="footnote-ref" href="#fn:p8-2">3</a></sup><sup id="fnref:p8-3"><a class="footnote-ref" href="#fn:p8-3">4</a></sup> characterised by origination, destruction and continuance at one and the same time. For instance, when we melt a bar of gold there is the origination of the</p>
+<p>“ bar-ness,” molten the destruction the state, and, underlying them both, the continuity of gold</p>
+<p>Nor can regard gold.</p>
+<p>the destruction the bar and the origination the resultant molten liquidity as being successive events in time, for no substance can be imagined without a form, and yet the piece of gold in the crucible can have no form, on the supposition, in the interval after the destruction of the solid form and before the mani-</p>
+<p>To put festation or assumption of the liquid state.</p>
+<p>same argument the form, if the different</p>
+<p>* bar-ness</p>
+<p>’ is not simultaneous with destruction of the liquid state, the bar will be the origination destroyed first and its melting, i.e., the assumption</p>
+<p>But of the liquid form, will take place afterwards. this jb absurd, for gold must exist in some* form in the interval and the supposition leaves it altogether</p>
+<p>This shows that liquefaction without one.</p>
+<p>the very form of the destruction of ‘bar-ness,’ so that the destruction of an existing state and the origination of the immediately succeeding one cannot but occur * at .one and the same</p>
+<p>This time.</p>
+<p>sufficient dispose of Kshanifcvada, Le. t the philosophy which denies the permanence of substances.</p>
+<p>With reference to the notion that the world was made by a creator, will be observed that sub-i stances are only bundles of qualities by means which alone we are conscious their existence: For gold has instance,</p>
+<p>. materiality,, brightness, softness, yellowness, etc., etc., for its attributes, and all our knowledge concerning its nature is simply the sum-total of all its attributes.</p>
+<p>This amounts tosaying that qualities inhere in substances, which,' as stated above, are but bundles of attributes.</p>
+<p>Now, with of. creation, we reference to the hypothesis have already seen that substances are eternal and so that no one uncreate, can be to be said</p>
+<p>• their</p>
+<p>This narrows down the field of enquiry to author. the question</p>
+<p>\: whether any one does ever did manufacture the world from these substances ? But before we hold that a living being is the maker of this world, it is necessary to establish the physical contact between him and, the material which he may be said to have moulded into /a cosmos.</p>
+<p>It must also be shown that the substances in nature did not perform their appropriate</p>
+<p>&gt; function prior the making of the world.</p>
+<p>The physical contact between the maker and the raw material of the world necessary, because nowhere nature observe a potter succeeding the. making</p>
+<p>, of a pot i unless he can operate upon physically</p>
+<p>.the lump of clay which is to assume the desired shape</p>
+<p>1 according to all the systems in his hand.</p>
+<p>Now, " theology prevalent in our midst to-day, the supposed maker is pure having of our world</p>
+<p>Effulgence, neither hands nor feet, so that it is impossible for such a being to directly operate upon any material.</p>
+<p>This should ordinarily sufficient disbut pose of. the prejudice not matter,'</p>
+<p>now easily that shall told satisfied. at a word of command-—a sort of creative fiat—of this world-architect things began to shape themselves and assumed the forms he, desired them to however,</p>
+<p>Observation, even take.</p>
+<p>belies this nature do we assumption for nowhere in find a unintelligent raw obeying the case material command of a manufacturer.</p>
+<p>I may fret and foam and command as loudly as I am capable of doing, but it is certain that the papers lying before me on the table will not budge a hair’s breadth from their places unless I put myself in a position to deal with them directly by physically in some way, whether hands, or indirectly through some visible or invisible mechanism.</p>
+<p>It is thus dear that no one could have ever made the world by a mere word of command.</p>
+<p>As for the second’ point, t.c., the non-functioning of substances prior to the making- of the world, it is obvious that things cannot be imagined as lying the commencement altogether functionless prior to the process of manufacturing.</p>
+<p>in, the said Practical Path (pp. 6 and 1, Footnote)</p>
+<p>“ Theology, no doubt, .holds.that the world-process is maintained by the word of its god without whoso command nothing can ever take place whatsoever in the universe ; but then to 'the question: why should theology has 'no* reply to give things bo endowed with different attributes if they oan function</p>
+<p>If we do not deceive only in obedience to the word of a god ? ourselveswith false conclusions,wo shouldobserve that different substances exercise different functions, so that nono of them</p>
+<p>If it were otherwise, oan perform the function of another. wator might bo imagined to porform the function of lire, fire of air, air of consciousness, and so forth.</p>
+<p>But the supposition is so highly absurd that no sane mind has ever considered it</p>
+<p>'Wo must, then, assume that each substhneo has its possible. own special funotion which cannot bo performed by anything</p>
+<p>But what is function, if not flic particular mode of exist• else. cnce of a substance ? This amounts to saying that no snbstanco can exist it its function bo annihilated oven for a moment, c.g.t fire would cease to bo fire the moment it ceased to perform its of horning and production of heat.</p>
+<p>Now, specific function the supposition that the substances of nature stand in need of the command of a god to porform their function is possible only on the assumption that they do not funotion oxcept when ordered to'do so by him,, is a dear case of impossi-</p>
+<p>But'this bility, for a substance cannot, both exist and not exist at the same time, its fnnotion boing only the particular mode or manner of</p>
+<p>It follows, therefore, that no one existence.</p>
+<p>its can possibly interior?with the 'functicnoi existing substances."</p>
+<p>' W'e-thue</p>
+<p>• conclude that the functioning of</p>
+<p>- substances is due- to- their own nature and not the out-</p>
+<p>If we do not of-' any one’s come</p>
+<p>' order or decree.</p>
+<p>shut us</p>
+<p>- our preconceived notions to out' of allow 'truthi we shouWrobserve that, natural law,-by which, ib." meant the unvarying ^orderliness and- •'term of '‘causation of - natural events’ arising regularity properties and functions -from' the attributes, so that suffices for the world-process, substances, supposition of a to explain the the creative 'fiat starting point of an imaginary beginning of things</p>
+<p>The clearly a purely gratuitous assumption.</p>
+<p>general harmony of argument observed that the and especially of organs e.g., the limbs, nature, co-ordination between functions of the mouth</p>
+<p>« the and mastication and digestion the stomach in the design and food, furnish evidence of prove the easily met ; for, a world-maker, is existence of of hands the absence in the supposed author of things, the things must have had to form themselves/ This tantamount to saying that the substances of nature are endowed with to assume a capacity appropriate forms inherent virtue their chemical food the clear that properties.', which converted bones, into blood, flesh, not transformed into saliva,, faeces etc., etc., the human these forms by a god getting into animal stomach and changing its contents there so many different things, but in consequence into of the chemical action of the secretions of the organs</p>
+<p>The of digestion on the ingredients of the meal.</p>
+<p>god, dignity, of</p>
+<p>- will be further seen, is not enhanced by being regarded as the maker all such unsightly sorts things, including filthy faeces 'and ones as saliva, the that like, nothing short of blasphemy to ascribe .the authorship of the world to one whom we are ready to ackas, a living embodiment of pure, perfect nowledge left with thus' find ourselves the holiness.</p>
+<p>with which, eternal substances nature, their account the properties, suffice for difierent world-process. As regards the enumeration of these substances, JTainism has it that there are two main jiva and kinds ajiva, the former substance, 'signifying that which is endowed with life and the</p>
+<p>In modern opposite, the non-living. latter, its thought, spirit and non-spirit would be fair equivalents of these terms.</p>
+<p>itself comprises these, the class non-spirit than namely, difierent .substances, dess five in the Jaina terminology). matter (termed pudgala Space, Time and two -special kinds of ether, the functions of which are to be helpful in the motion respectively, of moving and cessation of motion,</p>
+<p>We thus have substances six nature, things.</p>
+<p>spirit, matter, Time, -Space, and the two namely,</p>
+<p>As for the proof of their existence, modern ethers. science recognises matter and one kind of ether, but has no definite notion about Time and Space, and is still, on the whole, inclined' .to deny,</p>
+<p>- to acknowledge as a kind of reluctant jiva least not my purpose substance by here,</p>
+<p>It is itself.</p>
+<p>time permit me at present, to enter into nor does all these substances, and examination of the work of great Jaina refer you content atharyas who have dealt with the subject</p>
+<p>Those of you who know English will also length.</p>
+<p>in my work dealt with comparative find religion entitled the Key of Knowledge.</p>
+<p>I, howto examine hero the nature of spirit propose ever, and shall also briefly deal with matter, since these the two main things the knowledge of whose are properties is essential to a thorough understanding</p>
+<p>Jaina Siddhanta, which, become the will clear by and by, is but another term for lleligion proper.</p>
+<p>To begin with, living substance spirit, the that which is characterised by jiva (lit alive), awareness, that is, knowledge and perception.</p>
+<p>It is •different from matter and is not matter, though under certain conditions it is liable to becoming mixed</p>
+<p>When or fused with that existing substance. combination with matter it is regarded as ashuddha (impure), and this is the condition of all the souls that have not yet attained nirvana, that say, those that are still involved in transmigration.</p>
+<p>that when This tantamount saying souls become separated from they matter, pure,</p>
+<p>Pure obtain nirvana.</p>
+<p>is omniscient, blissful spirit</p>
+<p>As such, it and termed immortal by. nature. Paramatinan (God)</p>
+<p>; and every soul has the capacity to .become purifying itself. aim of Religion is to enable the soul to attain Godhood and obtain ever-lasting bliss.</p>
+<p>This, of spirit in the Jaina the description briefly, Siddhanta.</p>
+<p>Modem science, however, denies the very existsubstance, holding knowledge ence spirit as a and perception to be the outcome of special group-</p>
+<p>The very first question of atoms of matter. ings whether before us now, conscioustherefore, of knowledge and percepness, that is, the faculty is something different tion, appertains to matter or from it ?</p>
+<p>Mow, a great deal has been written the all sorts of writers in modem times, but subject by unfortunately most of it is not to the point.</p>
+<p>So far as materialistic writers are concerned, they seem to hold that consciousness -is either produced by the brain of man and other highly developed certain primitive animals, is- the intensification of form of sensation with which they regard matter</p>
+<p>But neither of these views is Bound to be endowed.</p>
+<p>as &gt;will appear from an analysis of philosophically,</p>
+<p>The first hypothe functions' of consciousness.</p>
+<p>contradicted by thesis the fact of logical inference which is impossible on the supposition consciousness- being a., simple not function, entity but of a composite substance,' consisting</p>
+<p>'.It. will be seen brain.</p>
+<p>-. .that . logical inference; is possible., only where the conclusion is to be drawn by the same mind or conscious unit .as iain possession of the premises from which it is to be drawn not otherwise;</p>
+<p>for if one “consciousness” .be only aware of one premise and different one of the other premise, then neither of them nor any other can draw any inference whatsoever.'' . Similarly, if one part Of the. brain be^possessed</p>
+<p>,one premise and another of .the other one, it will be impossible for a conclusion to be drawn from them.</p>
+<p>Now, since the physical brain is concerned with the drawing of a conclusion, it must be that there' is a conscious unit somewhere in it or in association with it. But as the brain is.only composed of atomB of matter, on the materialistic', .hypothesis, the idea of a ponscious unit with</p>
+<p>- to it cannot be reference extended beyond the four comers of&gt;a solitary atom,; for nothing but an .atom is capable of‘ being described as not consisting of parts in the domain, of matter.</p>
+<p>Consciousness thus ceases to be a function of the brain, and becomes, the property pf atomic mat-</p>
+<p>Butfthis is really the second of the two. hypoter. theses advanced : by<sup id="fnref:p17-1"><a class="footnote-ref" href="#fn:p17-1">5</a></sup> absolutely nothing in the facts of observation support it, beyond, two things, namely, firstly, that matter is known to affect the manifestation of consciousness, and, secondly, that all beings are not- en-</p>
+<p>These dowed with the same kind of mental powers.</p>
+<p>anything more however,' establish not, facts than this that the degree of conscious manifestation in unemancipated souls depends on the quality or quantity or both.-of matter which may be existing</p>
+<p>The in combination with the soul.</p>
+<p>materialist’s conclusion—that the dependence of consciousnesson matter demonstrates the non-existence of the soulcould be reached only if it were postulated as a fact that the soul was not liable to be affected by matter. As Jainism points out, the differences in the degree of conscious manifestation among different orders of beings as well the liability of an unemancipated bouI affected by to be matter is due to the force known’ as Jn&amp;n&amp;varniya Karma, which means definite curtail the knowing group tend to of forces that</p>
+<p>Jainism also points out that faculties of the soul.-</p>
+<p>* forces are these knowledge-obstructing generated by the fusion of -spirit and matter both of which are real 'substances, as stated before.</p>
+<p>-The supposition' that there can be no soul unless it remain in one and the;same condition under all childish and has never been. ad-* circumstances</p>
+<p>We thus find nothing vanced by. true philosophy. in these facts of observation which may be said to be inconsistent with the spiritual hypothesis. On the •contrary, it is evident that materialism has failed to understand the nature of consciousness which it has fundamental property of hastily declared to be the</p>
+<p>. For neither the phenomena of anatom of matter. higher consciousness nor the supernormal faculties of •clairvoyance and the like can be conceived as having -sprung from a primitive nucleus in an atom of mat-</p>
+<p>"We cannot regard these higher manifestations ter. as purely magnified versions of the supposed atomic •consciousness. They differ bothwith respect to quality as well as quantity ; and the differences are such as cannot possibly be regarded as due to augmenta-</p>
+<p>The tion or intensification of the original nucleus. most pronounced materialists have not associated'</p>
+<p>smell or sight or sensitiveness with either •atomic hearing, and the wildest conjecture fails to-guess how these faculties could arise by mere augmentstion or magnifying of the barest susceptibility touch which the that ato- -sensations all mic consciousness is supposed to be capable of.</p>
+<p>is not an evidence to support the There iota can qualitative changes that internal •proposition mere be wrought intensity increase even by arrangeexternal quantitative bulk, individuals units ments regroupings</p>
+<p>To bring about such- quali* •of a given substance.</p>
+<p>, two. or, more substances</p>
+<p>• or- things tative with different* properties will have -to be combined and’compounded together, or those existing in combinations separated.</p>
+<p>But- it is not stated that- the primitive conscious nucleus or soul bound up in one. atom of matter is different from that in</p>
+<p>. another, so that on the supposition of the groupings of atoms wehave a simple .case of augmentation, which-, as stated before, is insufficient and inadequate to account .for the facts and functions of the higher, forms of con-, of a drop of water is not.</p>
+<p>. As, the nature sciousness. altered by. its being merged, in a large mass of other similar drops, so is not the alteration of nature and</p>
+<p>‘ souls for crude atomic function conceivable</p>
+<p>This is sufficient to dispose of theintensification.</p>
+<p>souls are. produced from atomsabsurd thesis that</p>
+<p>The independence of the soul of matter.<sup id="fnref:p20-1"><a class="footnote-ref" href="#fn:p20-1">6</a></sup><sup id="fnref:p20-2"><a class="footnote-ref" href="#fn:p20-2">7</a></sup> supposed manner of our consciousness arising from of a changing perishable brain.</p>
+<p>secretions the substratum of individuality* which, endures in</p>
+<p>• timeis absolutely essential for recollection, and no amount of secretions from learned or primitive brains can ever take the place of such an individuality.</p>
+<p>shall advanco only one more argument show that the soul cannot be an attribute or specific property of an atom of matter or the secretion</p>
+<p>This argument the physical matter of the brain. is furnished by the fact that the" soul pervades the physical body in its entirety.</p>
+<p>Now, if the soul did not pervade its body entirety, it would be in its confined to some specific place ; but in that case it<sup id="fnref:p21-1"><a class="footnote-ref" href="#fn:p21-1">8</a></sup><sup id="fnref:p21-2"><a class="footnote-ref" href="#fn:p21-2">9</a></sup> would not be</p>
+<p>• pleasant and unpleasant able to feel parts* and limbs of bodily in those affections its' physical incasement which were not pervaded by</p>
+<p>The</p>
+<p>'sensory message that a supposition received by the soul from trouble the seat of the there can be no untrue, inasmuch feeling</p>
+<p>For just aB of pleasure or pain in that case.</p>
+<p>it iB impossible for a man, who hears that his house is set on experience the actual sensation fire, burning, however distressing the piece of information might otherwise prove to be, so is it not possible for the soul to experience aught but purely mental of pain from distress on the receipt of a message</p>
+<p>And, lastly, even assuming a place where it is not. that physical pain could be caused by the message received, then the painful feeling would be confined itself, and, to the substance of the 60ul therefore, the heart or wherever necessarily to the cavity of</p>
+<p>But since else the soul might be located.</p>
+<p>this not the case, we must assume that the soul pervades its body in its</p>
+<p>It hardly needs auy arguentirety. ment from me to convince you that a soul which is confined within the four comers of a tiny microscopical atom of matter or to the physical matter of the brain cannot be regarded as pervading</p>
+<p>‘ the</p>
+<p>The whole body.</p>
+<p>fact is that spirit is a substance by itself, though of a different hind from matter. Observation shows how affected by matter tilings as musk and coffee), and the use of such, its own how, in is ^capable affecting turn, matter and conditions .dependent on it, as the curing of disease by purely mental suggestion or will power.</p>
+<p>is an</p>
+<p>As for inalienable proconsciousness, it affected by to be though perty liable spirit,</p>
+<p>This is tantamount observed. matter, as already that knowledge is the very nature to saying</p>
+<p>If any one will put to himself the spirit</p>
+<p>(jiva).</p>
+<p>is knowledge?</p>
+<p>what simple question:</p>
+<p>will Teadily agree with me that there can be no knowapart from or independently of a knowing ledge</p>
+<p>For knowledge is not a being.</p>
+<p>reflection of object in consciousness, like a reflection in a mirror, nor anything other than a sense of awareness, which may be occasioned by of an the instrumentality external object, but which is totally different from all objects of knowledge or their reflections in the</p>
+<p>Reflection will show ordinary sense of the term.</p>
+<p>of awareness which we term conthe</p>
+<p>Bense that sciousness is an inner, subjective, psychic state that is best described by the term feeling of awareness, so that my knowledge of a thing is my feeling of aware-</p>
+<p>As such, my conness of its presence or existence. sciousness of an object implies .the simultaneous awareness of my.own being as well as that of the object of my knowledge.</p>
+<p>Tliis will be clear to any one who has understood the nature</p>
+<p>' of knowledge •consist in a sense or feeling of awareness, for one can but feel one’s own being and the states or conditions or modified by that being as occasioned the influence of another being or thing.</p>
+<p>These states or conditions, it should be farther noticed, are not pure imaginary abstractions;</p>
+<p>they inhere in the •soul-substance and are actually modifications.</p>
+<p>its They are felt by the soul as such, and not as something different from or independent of its own being. Hence it is wrong to think that in knowing an object of knowledge the soul is only aware of the object,</p>
+<p>The fact is that only that which but not of itself. has a concrete existence can be felt by the soul, and of the us the states of consciousness, that is to Say, have no existence apart from the uoul-substance, they can only be felt along soul-substance itself, with and simultaneously with the soul’s own being itself.</p>
+<p>This is so even with reference to the feelings * -of pleasure .and pain with which of us are all</p>
+<p>When I</p>
+<p>* I am feeling pain*, or familiar.</p>
+<p>say, feel pleasure,’ .1 do not mean that pleasure and pain are concrete things outside my own being which I have ' alighted upon in some mysterious way.</p>
+<p>is that I am aware of a state or What ! do mean modificatioh of my being which is pleasant in one</p>
+<p>Pleasure and pain are thus only conditions of my own being and are felt by me as states of my consciousness, that is of the general feeling of awareness which say, have</p>
+<p>The same base with of myself.</p>
+<p>the knowledge.</p>
+<p>We conclude, then, that spirit is a unique kind of substance which is characterised by conscious-</p>
+<p>' 'and</p>
+<p>As such, it is the subject of knowness life. ledge and is quite independent of the brain and of the matter of which the brain is composed.</p>
+<p>The cause of the' error fhto which materialism has fallen seems in the erroneous notion lie that spirit could not be affected by matter nor could influence it in its own turn.</p>
+<p>Obsessed with such . notion as this, the investigators could not but go astray, and no one need wonder if their investigations have not led them to a soul that is unchanging’ or to a consciousness that does not ’inhere in some kind of substance or other.</p>
+<p>We must now proceed to investigate the nature of spirit ourselves to understand its destiny.</p>
+<p>The most striking feature spirit, of course, is consciousness, though life is the real synonymn</p>
+<p>This is for so because, while consciousness is latent and not always observable in certain condieven rational animals and men, tions as for instance when they are is. a sure indiasleep, life presence of spirit, 'an&lt;T easily distinof the cation</p>
+<p>For this a non-living substance. guishable from reason the term jiva (living substance) is employed spirit, and ajiva (notthe Jaina SiddMnta for spirit) for the remaining substances.</p>
+<p>every soul is omniscient</p>
+<p>As a conscious entity, nature, however much that omniscience may</p>
+<p>The arguremain rmmanifest in ordinary cases. ment which proves the omniscient nature of the two following propositions, the consists soul namely all things are Icnowable</p>
+<p>; .and soul is a substance whose the function is to know.</p>
+<p>The firet of these propositions—all things</p>
+<p>\:are knowable—means that that .which can .never0 be known by any one is non-existent ; for what nobody can ever know will never be proved to exist, and what will never be proved to exist can never have<sup id="fnref:p26-1"><a class="footnote-ref" href="#fn:p26-1">10</a></sup></p>
+<p>put the claim remotest existence. the same argument in different words, before we concede existence in favour of a thing some one will have its existence ; but he who will prove to prove its</p>
+<p>Now least know himself. existence will conclusion and we have scope extend the the be proved thing can it that every that ever least one being—which exist must be known to at is our first proposition.</p>
+<p>proposition—that the</p>
+<p>The soul second substance whose function it is to know—‘has already needs no pages and these been established</p>
+<p>• now.</p>
+<p>Now, since the soul is sub-further proof stance and since the properties of a substance are the it may</p>
+<p>- it follows that same wherever found,</p>
+<p>- respect attributes alike of their souls are all can know, what and function.</p>
+<p>Hence, one soul</p>
+<p>• Thus every soul has can knowothers also. all to know other that every soul the capacity all past, knows now, or will ever know knew the the other words, every- soul is future.</p>
+<p>The omniscient by* nature, that potency.</p>
+<p>is, in the way of the which cause causes stand will be realisation this potential omniscience into later when we come enquired to investigate</p>
+<p>"karma.</p>
+<p>Meanwhile we shall study the doctrine of of happiness which every living' being nature the is anxious to secure for himself.</p>
+<p>Observation, shows .that happiness,, like knowonjy a state or condition of Life ledge, itself.</p>
+<p>is no such .thing as jhappiness in Certainly there</p>
+<p>? world,. and [even the outside if there! were,;it is not. easy to imagine how it could confer happiness</p>
+<p>The truth happiness another.</p>
+<p>that only arises from within, and generally only when the soul is freed from the load of anxiety or worry in some</p>
+<p>The feeling of .joy which form or other.</p>
+<p>. school hoy. feels on success in an examination his only arises from -within, and is clearly occasioned, by the .assurance, that never again need ordeal that</p>
+<p>The- sense of freedom from future be undergone.</p>
+<p>the immediate straining and’</p>
+<p>striving thus,- which, as ’stated before, -arises from cause of joyj within. Life’s own mysterious being..</p>
+<p>Life or Soul,</p>
+<p>. is the very Fountain-spring of joy. then,</p>
+<p>-.Passing on now to a consideration of Eternal it is easy to see that every..soul is immortal by Life, as .already noted,. devoid of parts nature, being,, which might</p>
+<p>Bodily disintegrate apart.</p>
+<p>fall death, it will be seen, is due to the soul’s association or ensoulment in a physical body which with liable to decompose and disintegrate, being made is not made of atoms of .matter ; but that which of atoms in any way.</p>
+<p>or .parts not</p>
+<p>-liable Pure is immortal then, in addispirit, well, to being omniscient . and</p>
+<p>But omtion blissful.</p>
+<p>bliss and very immortality are the nisciehce, things which we with onr most exalted associate conceptions of</p>
+<p>It follows, therefore, that</p>
+<p>Divinity. every soul is a God in embryo, and only needs full is why to Godhood. unfoldment to</p>
+<p>This attain concurring the ancient religions find all man know</p>
+<p>'Mahomed injunction also thyself.</p>
+<p>* He who knoweth himself, knoweth God.’ The said Bible, too, exhorts us to attain the perfection of God in the following remarkable words (Matt. V. 48)*</p>
+<p>” Bo ye therefore perfect oven as the Father In Heaven is perfect.”</p>
+<p>It was certainly meant that the perfection of God could be accomplished by the human soul, for otherit would be monstrous to wise ask one to do</p>
+<p>A Mahothing which it impossible to attain. medan poet puts the case even more clearly when he says ism.| utji. ^</p>
+<p>^5l«5 y H</p>
+<p>^Lti y G</p>
+<p>The use of the word here very significant, -the translation being</p>
+<p>\: so long as the egotistical T in- thee is* in evidence, a God asleep when shall wake upl thou be, he</p>
+<p>Bhalt cease •Shams Tabrez also said ffi</p>
+<p>[Tr,—What a wonderful being am I, Shams when</p>
+<p>I came to look into myself, I found Tabrez none but God in the self.]</p>
+<p>also we</p>
+<p>In Hinduism that the Atman have (the individual soul) and Paramfitman (God) are the</p>
+<p>Thus all concur in the dictum of the Jains same. Siddhdnta that the soul is a divinity in embryo*^ but the question is, how is the potential to be translatother words, how ore we into the actual?</p>
+<p>The; answer to attain to the status of a God ?</p>
+<p>simple, and consists these questions quite the removal of the causes which debar us from the of our natural properties, omniscience, enjoyment</p>
+<p>For it is but common sense bliss and immortality.</p>
+<p>the removal of the cause must lead say that</p>
+<p>The disappearance problem, the the effect.</p>
+<p>reduces itself to the simple question, what is then, the force which prevents us from enjoyment the of our natural attributes, and how is it generated ?</p>
+<p>How, it is obvious that the functions of a subscannot be limited, tance modified curtailed, except by some other substance.</p>
+<p>It follows, therefore, that if the soul is unable exercise its its inability to do so must be duo functions, tural to the harmful influence, of some other substance with which it must he</p>
+<p>The Jaina Sidassociated. dhdnta points out that matter is the substance-which combination with and gets into thereby spirit gives</p>
+<p>-to' various kinds rise of forces, restricting and curtailing the natural properties and functions of the soul.</p>
+<p>The rule is that with every movement or action whether physical, mental or vocal—there is an influx the soul, which of material particles towards combines with the incoming material under the influence</p>
+<p>This is not the place to enter into a of its desires.</p>
+<p>if any minute subject, but one of the analysis will try to find out the reason why the relish enjoyed when food not attention is directed elsewhere, ho will not he long in perceiving that an interest in the object of attention at all-abBorbing the time and the want of attentiveness towards the food actually on the tongue prevent the relish-particles from reaching and affecting the soul.</p>
+<p>This is tantamount to .saying that there is an influx the mouth to relish-particles from the food in the soul and that the latter is affected by and becomes cognisant of them only when they combine with it, which combining is effected through attention and prevented by the mind being deeply interested in</p>
+<p>But interest something else at the time.</p>
+<p>is merely another word for. desire in</p>
+<p>Hence this sense.</p>
+<p>the between and the fusion matter rule that spirit</p>
+<p>The consequence place takes desire. struction of desire, then, is .the means to the salvation</p>
+<p>It is for this reason that every rational of the* soul.<sup id="fnref:p31-1"><a class="footnote-ref" href="#fn:p31-1">11</a></sup><sup id="fnref:p31-2"><a class="footnote-ref" href="#fn:p31-2">12</a></sup></p>
+<p>&gt; in an impure</p>
+<p>• with combination</p>
+<p>• matter, it exists condition and and percannot attain to the'status repeated fection of divinity.</p>
+<p>It is also subject to births and deaths, i.e., transmigration, in' that con-</p>
+<p>The the somatic death does idea that dition.</p>
+<p>signify a .complete separation between not spirit and matter, for -if that were so every soul would the moment a -God become breathed its last,</p>
+<p>The material impurities which would be absurd. adhere to the ego in the form of two subtle invisible known the. hdrmava</p>
+<p>(the body bodies, Ttarmas) and the taijasa saHras (thetbody of electric matter), .. and consequence the .forces magnetism and chemical affinity .which are set in motion by-and through them the soul is attracted and drawn into a new womb immediately on its being released from its gross physical body in consequence</p>
+<p>As for the circumstances and conditions of death.</p>
+<p>is that the soul being the rule the future life, its own body and liable to be affected the maker of its surroundings, impressions, tendencies and the two the, organizing forces .residing beliefs, inner bodies referred to above are modified at the end each incarnation, giving rise to differences and..bodily limbs .from bodies life life. Hence,*:.whether an .individual is born 'in pleasant, surroundings or those that are disagreeable,-whether he incarnates among men ,or brutes; whether he is endowed with strong conmonsense or is devoid of it, and other such temperaments, differences environments and surroundings, the like, are all due' to the "different tendencies evolved out him.</p>
+<p>Thus* and death birth followed death by attained, when nirvdna re-birth till all'kinds and forms the sou! is rid of of. material for all and continues impurities once live for ever in its own pure Effulgence natural purity as</p>
+<p>' immortal and all-happiness.</p>
+<p>Spirit, omniscient,</p>
+<p>• and</p>
+<p>Such, gentlemen, ladies is the goal of</p>
+<p>Siddh&amp;nta—it philosophy of the Jaina aspires raise puny-miserable mortals to the status and. dignity of Gods.</p>
+<p>for me</p>
+<p>It only remains to say that it has not possible for me been aught more than to do touch the bare fringe of the subject, though we have devoted so much time to</p>
+<p>But if any one feel interested in the further study of the subject, there are books now available which may be obtained from the Central Jaina Publishing House,' Arrah, as well as elsewhere; and which will- b'e found to be</p>
+<p>I must not forget to thank, helpful for' thS'purpose.</p>
+<p>\: your .attentiveness throughout you for</p>
+<p>, this long discourse before* I resume:my</p>
+<p>Such interest seat.' in a subject.matter of this kind is certainly expect-</p>
+<p>What 1 partied to be productive ef good results. cularly wish you-to note to-day is that the soul js animmortal substance which survives physical death, passing into fresh surroundings and environments there and</p>
+<p>Whether conditions are then.</p>
+<p>these with your agreeable or undesirable rests entirely own in improving yourself, by</p>
+<p>If you exert self. curbing your desires and animal proclivities and you will obtain pleasant agreeable propensities, conditions and surroundings and ultimately also nirv&amp;na , that is Godhood ; but otherwise there can be nothing but brambles and tborns for your lot in your future</p>
+<p>Indifference</p>
+<p>Religion rebirths. would be justiGed if there were to be no future life but egg is no the that supposition for foolish longer possible for you.</p>
+<p>It is certain that the soul is immortal and will find itself in environfresh ments when life shall have come to an end.</p>
+<p>this Will you not, therefore, now take the shaping of your destiny in your own hands, instead of allowing it to be marred and ruined by your indifference</p>
+<p>The secret and wrong living?</p>
+<p>of success lies Renunciation, i.e., the eradictaion of desires.</p>
+<p>Will you not now justify your to be claim considered a rational being by giving up from this moment the worst form of .desire—the tearing off and eating the flesh of your innocent fellow-beings ?</p>
+<p>At least, not. make a beginning now by giving up will you shikar (sport) which is sure to lead the soul to the very worst conditions of life in hell?</p>
+<p>If you understood the language of the mute appeal of the innoof your sporting lust, you would find cent victim words—ahimsa of but</p>
+<p>'paramo three it to consist dharmah (non-injury is the highest religion). appeals to you, not only so that you may spare his life, which you hold so lightly through ignorance, but also that you may have pity on your own soul that is in imminent danger of descending into hell when the oil of life here runs short. And it is to be this highly humane appeal from dumb hoped that animal lips does not fall on entirely deaf ears.</p>
+<p>Sri Jaina Dharma ki Jai.</p>
+<p>Printed by Apurra Krishna Bose, at the Indian Press, Allahabad.</p>
+<p><em>Scan pages 3–35 of the <a href="https://archive.org/details/SacredPhilosophy">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p4-1">
+<p>but. notice’ the</p>
+<p>deprecatory&#160;<a class="footnote-backref" href="#fnref:p4-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p8-1">
+<p>In philosophy that which underlies or</p>
+<p>is the permanent subject or cause of all phenomena,.whether material or</p>
+<p>spirit-</p>
+<p>the, subject which we imagine to underlie the attributes ual; or qualities by which alone we are conscious of existences, that which exists independently and unchangeably,</p>
+<p>contradis-</p>
+<p>accident, which denotes any tinction to</p>
+<p>of the</p>
+<p>changeable phenomena in substance, whether these phenomena are neces-</p>
+<p>in which latter case they are called accidents sary or</p>
+<p>causal,</p>
+<p>The relation of accident to substance in &amp; narrower sense. is called the relation of inherence, and corresponds to the logical&#160;<a class="footnote-backref" href="#fnref:p8-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p8-2">
+<p>is</p>
+<p>of subject and predicates, because the substance relation the subject to which are assigned the qualities,</p>
+<p>states and</p>
+<p>predicates;</p>
+<p>substance</p>
+<p>the</p>
+<p>essence relations</p>
+<p>itself which</p>
+<p>is capable of these phenomena, and. in</p>
+<p>spite of these</p>
+<p>is, with 'respect to the changes, remains the same.</p>
+<p>Substance</p>
+<p>its attributes. We mindja, merely</p>
+<p>distinction from</p>
+<p>logical can. never imagine</p>
+<p>it, but ,we are compelled to assume We cannot conceive substance shorn of its attributes, because those attributes are the sole. Staple of our conceptions ; -bat we must assume&#160;<a class="footnote-backref" href="#fnref:p8-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p8-3">
+<p>that- substance</p>
+<p>is something different 'from</p>
+<p>, Substance is the unknown,. -unknowable “sub-its attributes, traturn 'oh which rests all that we experience of the external world.**</p>
+<p>i , This is alihost word for word the view of the Jaina Siddh&amp;nta, .which defines substance as thatiwbicb.is&#160;<a class="footnote-backref" href="#fnref:p8-3" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p17-1">
+<p>the modern</p>
+<p>. materialist -to . account: for consciousness. . As .for</p>
+<p>. the.imerit of</p>
+<p>this ; hypothesis,</p>
+<p>there&#160;<a class="footnote-backref" href="#fnref:p17-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-1">
+<p>from. matter is evident from the nature of memory, which</p>
+<p>of what</p>
+<p>cannot be</p>
+<p>a function certainly</p>
+<p>itself</p>
+<p>secreted afresh, every moment, after the created or&#160;<a class="footnote-backref" href="#fnref:p20-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-2">
+<p>It is not to be supposed that the, case of the four natural</p>
+<p>fire, water and the like, constitutes an exception to elements, this rule, for while it is true that all atoms are alike in respect of their general qualities as matter, they are not alike with respect to, their chemical and other kinds, of specific, proper*</p>
+<p>The elements are thus ties—colour and the like—as atoms. composed of different kinds of atoms and cannot be said to be the resultant 'of a pure process of augmentation or intensification of a single property or attribute*&#160;<a class="footnote-backref" href="#fnref:p20-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-1">
+<p>fcho individuality of the soul</p>
+<p>is not affected by the fact that there are to bo found more living beings than one in certain organisms</p>
+<p>As Jainism</p>
+<p>nature.</p>
+<p>points out, there are two kinds of organisms, namely, firstly, those that are inhabitedby one soul each, and, secondly, those that'.resemble a colony of souls. Tho characteristic of the latter is that they generally have a common month and share certain other organs of their bodies in common, but are otherwise separate and distinct from</p>
+<p>They certainly do not combine to form one soul each other. by intensification or any other process</p>
+<p>or method;</p>
+<p>and thedestruction of one or more of thorn does not mean the destruction of them all.&#160;<a class="footnote-backref" href="#fnref:p21-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-2">
+<p>They arc like the Hungarian twins, one of whom died without in any way affecting the. individuality the surviving sister, although the latter must have suffered grievously, in mind and body both, from the demise of one so-closely and literally</p>
+<p>to her as</p>
+<p>to share her lower-</p>
+<p>affiliated limbs.&#160;<a class="footnote-backref" href="#fnref:p21-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-1">
+<p>The nrgumont that if living beings come to an end before the completion of scientific -enquiry things must remain un-</p>
+<p>is not to the point, for that would not make .them known,</p>
+<p>That term, it will be</p>
+<p>is not a synonymn</p>
+<p>seen, unknoioable,</p>
+<p>is termed unknown, bnt possesses the additional tor what attribute of never being known to any one, although capable enquiring minds exist and become engaged in the exploration of nature and the investigation</p>
+<p>Hence,</p>
+<p>of truth.</p>
+<p>if radium, wireless telegraphy, gramophone and-the like 'disooveri6s and indentions ,of. the nineteenth century A.D. had remained for Over unknown because of the total disappearance’ of knowing beings at the</p>
+<p>qnd-.of. the, eighteenth centniy, it would only have been a case of knowable things remaining unknown, bnt notiof any of the unknowable sort.&#160;<a class="footnote-backref" href="#fnref:p26-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-1">
+<p>the</p>
+<p>religion enjoins</p>
+<p>practising of</p>
+<p>renunciation</p>
+<p>its followers.&#160;<a class="footnote-backref" href="#fnref:p31-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-2">
+<p>remains</p>
+<p>So long</p>
+<p>as the</p>
+<p>soul</p>
+<p>association or&#160;<a class="footnote-backref" href="#fnref:p31-2" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="a-note-on-this-edition.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: A Note on This Edition">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+A Note on This Edition
+</div>
+</div>
+</a>
+<a href="../lib-textsfrombuddhis00bealuoft-text/index.html" class="md-footer__link md-footer__link--next" aria-label="Next: Overview and preface">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Overview and preface
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
