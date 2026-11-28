@@ -1,0 +1,772 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-dli-ministry-16395-text/part-i-multiplicity.html">
+<link rel="prev" href="introduction.html">
+<link rel="next" href="part-ii-unity.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=62df96ec17"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. PART I—" Multiplicity" - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-part-i-multiplicity" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. PART I—" Multiplicity"
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">As light on the Anand-Yog (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="light-on-the-anand-yog.html" class="md-nav__link">
+<span class="md-ellipsis">
+LIGHT ON THE ANAND-YOG
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="foreword.html" class="md-nav__link">
+<span class="md-ellipsis">
+FOREWORD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. PART I—" Multiplicity"
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="part-i-multiplicity.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. PART I—" Multiplicity"
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-part-i-multiplicity" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 PART I—" Multiplicity"
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="part-ii-unity.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. PART II—" Unity"
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-iii-methed-of-unity.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. PART III—"Methed of Unity."
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="glossary.html" class="md-nav__link">
+<span class="md-ellipsis">
+GLOSSARY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bibliography-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+BIBLIOGRAPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="errata-of-serious-mistakes.html" class="md-nav__link">
+<span class="md-ellipsis">
+ERRATA OF SERIOUS MISTAKES
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-part-i-multiplicity" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 PART I—" Multiplicity"
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-part-i-multiplicity">Chapter 1: PART I—" Multiplicity"<a class="headerlink" href="#chapter-1-part-i-multiplicity" title="Permanent link">&para;</a></h1>
+<h2 id="11-part-i-multiplicity">1.1 PART I—" Multiplicity"<a class="headerlink" href="#11-part-i-multiplicity" title="Permanent link">&para;</a></h2>
+<p>The Three zones in the Economy of Creation.</p>
+<p>The economy of Creation is three-aspected.</p>
+<p>Its three Dimensions are described from “relative point of view".</p>
+<p>Without relativity there could not be possibility either construction or destruction.</p>
+<p>The first aspect is that where there is polarisxtion of Energy.</p>
+<p>Energy means Life or Living Force and polarisation is the intense concentration of it in that zone.</p>
+<p>When one has the conception of one, he cannot avoid the conc ption of two. The one creates the two.</p>
+<p>Uuless there be two, the terms one and two, could not be conceived of, or uttered.</p>
+<p>Therefore, there are two aspects: the first you may tegard as something real, and the other as something shadowy or its reflection.</p>
+<p>In the first zone there is the intense polarization of Energy while in the second there is its meagreness.</p>
+<p>This zone too, is not bereft of Energy altogether, for this is impossible. The only difference is that the second zone has got a very poor amount of it.</p>
+<p>In the presence of the one, the presence of the other is needed.</p>
+<p>From the latter point of view, the presence of a third factor also becomes a necessity.</p>
+<p>This is the third zone in the Economy of Creation.</p>
+<p>It partakes of the prop.rties of both, and both the elements referred to above, find a sort of combination in this third zone.</p>
+<p>In Sanskrit terminology ; the first zone is called ‘Sit’, the second is called ‘Tam’, and the third or the intermediate link between the two is called ‘Raj’.</p>
+<p>GLIMPSE II. One-in-Three and Three-in-One or Diversity in</p>
+<p>Unity and Unity in Diversity.</p>
+<p>Cast a glance at any object in Nature and you will see that it has three parts, all jomed together.</p>
+<p>Take the case of your finger.</p>
+<p>You will find it has three parts.</p>
+<p>Similarly, your palm also threejointed.</p>
+<p>Consider your hand.</p>
+<p>It is also divided into three parts: the first part is the palm, the second the fore-arm, and the third the arm Your leg also is three-jointed: foot, shin, and thigh.</p>
+<p>The same could be said of your whole body which is: head, trunk and i So on and soon.</p>
+<p>ff you ponder a little over this subject, every limb in your body—be it eyes, tongue, ears, or any other you may name off, is three-jointed.</p>
+<p>There is no exception to this rule.</p>
+<p>Similarly, the</p>
+<p>Universe itself is hreehinged: the Heaven, the</p>
+<p>Earth, and the Inter-nedium (‘Div’,</p>
+<p>‘Prithvi,’ and ‘ Anta riksh’).</p>
+<p>This is Trinity-in-Unity, and Unity-in-Triuity or One-in Three and Three-in-One, ‘Neither One can be separated from the Three nor the Three from the One.</p>
+<p>GLIMPSE III.</p>
+<p>Life,- Light, and Love.</p>
+<p>Where there</p>
+<p>Life there</p>
+<p>Light md Love also.</p>
+<p>Life is imbued with Light aad Love.</p>
+<p>Life without Love and Light, 8 a misnomer and an ambiguous term, You cannot divorce</p>
+<p>Life from</p>
+<p>Light snd Love.</p>
+<p>Light is inseparable from either Life or</p>
+<p>Light imbibes Love and Life,</p>
+<p>You vannot isolate Life and Love from Light, 3uch isolation is an impossibility.</p>
+<p>Light without Life and Love, is again a pseudonym .md an equivocal term.</p>
+<p>Love is another form of Life and Light. There can exist no Love where there is no Life or Light.</p>
+<p>Love without Life and Light, baffles comprehension.</p>
+<p>Life, Love, and Light, all three are not only united together, but in reality, they are one and the same thing.</p>
+<p>The Essence is the same; only the mode of expression or manifestation is three-aspected,</p>
+<p>One-in-Three and Three-in-One, ie., the Unity-in-Trinity and Trinity-in-Unity has been the ideal standpoint of several religious ,denominations the world, but incomprehensible to all.</p>
+<p>In Sanskrit there is one compound term used for expressing this</p>
+<p>Tri-une. ‘Sachidanand’ (Sat-Chit-Anand)*.</p>
+<p>‘Sat’ is Life, ‘Chit? is Light.‘ Anand’ is Bliss. ‘Sachidénand ° is Life, Light, and Love. Itshows that the idea of Trinity-in-Unity and Unity-in-Trinity was borrowed from the ‘VEDAS,</p>
+<p>‘Sit?</p>
+<p>is inseparatle from ‘Chit ‘and ‘Anand’ ; ‘Chit’ is inser rable from</p>
+<p>‘Anand’ and ‘Sat’;</p>
+<p>and ‘Anand’ in its turn, is inseparable from ‘Sit’? and ‘Chit’.<sup id="fnref:p140-1"><a class="footnote-ref" href="#fn:p140-1">1</a></sup><sup id="fnref:p140-2"><a class="footnote-ref" href="#fn:p140-2">2</a></sup></p>
+<p>GLIMPSE IV.</p>
+<p>Description of the Three Entities, ~</p>
+<p>As the Single Entity tin ls expression: in three aspects, so the thre:</p>
+<p>Phases the One Great Idea could be descrids1 in the form of three zones, as given below :—</p>
+<p>1. Sat</p>
+<p>8. Anand:</p>
+<p>“Aum ig, another expression of the same significant Tri-une Hand therefore, itis thename</p>
+<p>105 of the Deity presiding over and controlling the Economy of Creation of the three regions gencrated.</p>
+<p>™ there is the polirisation Energy: where Force, Vigour, anything you mean call it, is in its Sntensive degree; while in “M", it is of the meagrest furm.</p>
+<p>In “uU ™, the combining link of “al and</p>
+<p>"™, there is both the teusity and the meagreness, as it borrows from both the spheres, that of Energy and that of Inertness.</p>
+<p>The joining link partikes of the properties of both.</p>
+<p>This is why itis in the condition of agitation or co-agitation. the firss sphere or in its reflexive image, (i.e. the third sphere) there is no activity. All activity comes from the intermediate link and it is this principle that has given birth to all the “ pairs of opposites ” observable unobservable, thinkable thinkable, imaginable unimaginable, in the Universe.</p>
+<p>What ever is said, is said from relative point of view, and therefore it is necessary</p>
+<p>106 shat one who reads these lines, should be sareful to keep his mind concentrated on she point of “ relativity *.</p>
+<p>The first sphere is of Positivity for there is Posititivity in it.</p>
+<p>The second or ts reciprocal is of Negativity, for there is the negation the</p>
+<p>Positive-principle. Positivity and</p>
+<p>Negativity are two terms “opposed "</p>
+<p>toeach other, just as, you your reflected image the niror are literally facing and confronteach other.</p>
+<p>But it is not ‘ yourself” hat the reflected image ofthe minor re-oregents, although it resembles you.</p>
+<p>Is the ame way the</p>
+<p>Positive region naturally asts its reflection in the Negative region shough in:reality this is the negation of the Gssence in it. This region is bereft of it, out apparently it appears to possess every ‘hing that is there, or that can be dreamt of, there, in the former.</p>
+<p>As between you and your reflected image in the miror there Saspace, so in the Universe also between ositive and</p>
+<p>Negative spheres there isa pace, and that “space” in a way, represents she hemispherically globular form of both,</p>
+<p>Positivity is Life,</p>
+<p>Negativity is Death; and the hemispherical combination of the joinining link necessarily combines in it the properties of both the principles Life and Death in it.</p>
+<p>Light is opposed</p>
+<p>Darkness.</p>
+<p>Life is opposed</p>
+<p>Death.</p>
+<p>Love is opposed Pain.</p>
+<p>The term opposition implies negation. Darknesss, in reality, is absence of Light. Death in reality means in-existence of Life. Pain actually means want of Bliss. In absence there is no existence.</p>
+<p>In the terms of the prevailing religious systems, God is nothingbut Positivity—Life, Light, and Love all combined in It their intensest form, while,</p>
+<p>Its opposite, Satan, is nothing but the entire absence of Divinity, complete negation of Positivity and perfect annihilation of Reality.</p>
+<p>Those who believe in the existence of Satan, are quite in the dark.</p>
+<p>They are not only groping in the dark, but they are the midst darkness itself, surrounded by their whims caprices, for, Satan has no existence what-so-ever kind.</p>
+<p>To believe in the non-existence or absence of anything is foolishness.</p>
+<p>Satan means “which is not,’ and one who believes in “ whichis not’, is nothing but nonentity oneself.</p>
+<p>There is no Satan, there is no sin, there is no death and no pain.</p>
+<p>For all these terms ignore the existence of the</p>
+<p>Essencé them.</p>
+<p>Those who ignore the Reality indirectly or directly, are given to Ignorance and ‘this Ignorance like other seeds, breeds its own progeny, spreading its influence all around, enveloping those who come under its clutches of darkness.</p>
+<p>Sin is absence of Virtue.</p>
+<p>Death is absence of Life.</p>
+<p>Darkness is absence of Light. And Pain is absence of Happiness.</p>
+<p>Why do you believe in “ absence * and why not in the “presence”</p>
+<p>itself.</p>
+<p>Presence is to be believed in, relied on, and pondered over.</p>
+<p>GLIMPSE V.</p>
+<p>Further Explanations of the Entities.</p>
+<p>In the universal terminology of religions,</p>
+<p>Positivity,</p>
+<p>Energy, etc., are called Spirit; and the reflexive aspect or reflec-</p>
+<p>109 tion of the Spirit is termed Matter; while, the hemispherically-formed object is called Mind or Mentality.</p>
+<p>In Spirit or Matter there is cenception.</p>
+<p>All ccnception that formed, comes into existence repeats itself in the realm of Mentality only.</p>
+<p>Tf the World exists at all, it exists in your</p>
+<p>Mentality only.</p>
+<p>Beyond Mentality there is no Worldin its real term.</p>
+<p>The World is only Mental.</p>
+<p>Al! elements, all ingredients, everything that is or that is not, belongs to the domain of Mentality. And it is Mind only that gives name and form to all, and creates its own Mental- World for itself.</p>
+<p>As you are, so is your World.</p>
+<p>As you see.</p>
+<p>so is your sight spectacle.</p>
+<p>As you hear, so your sound or vocal-world.</p>
+<p>All depends one’s own Mentality.</p>
+<p>To a disturbed mind, the World is nothing but a pendemonium of distur bances; to a quiet mind there is quietess and calmness everywhere,</p>
+<p>They say God created the World around. This may be true or untrue according to the conception the man who utters these words.</p>
+<p>But the real fact is this: every man has created a world of his own around himself.</p>
+<p>‘The surroundings are according to his own Ideal that pervades his ideas.</p>
+<p>His wife what he had had the conception</p>
+<p>His children are what he had bred in his brain.</p>
+<p>His house is what his mind had designed in the innermost depths of his mentality.</p>
+<p>In reality, every man is what he is, was what he was, and will be what he will be.</p>
+<p>‘ Will” implies wish, and therefore the term “ will” implies what one wishes to be.</p>
+<p>There is the duration of time:</p>
+<p>past, present, and future;</p>
+<p>and therefore, man is the creitor his own destiny.</p>
+<p>He believes that he is the creature of circumstances, whereas reality, is the creator circumstances.</p>
+<p>For instance, you believe that man is a creature of God.</p>
+<p>Very good.</p>
+<p>Does he not create his off-spring in his own turn?</p>
+<p>So, it follows that the creature is the creator also, and every one’s creation coms out of himself, as he wishes it to be.</p>
+<p>It may take time and it may not take time.</p>
+<p>Both the conditions depend upon the will-power and the intensity of his desire.</p>
+<p>GLIMPSE VI.</p>
+<p>Conditions of Mentality.</p>
+<p>When the Mind awakens, then comes the condition of wakefulness.</p>
+<p>When the Mind dream-, it creates dreams around itself just like the cocoon or c»bweb-envelope of a silkworm.</p>
+<p>When the</p>
+<p>Mind sleeps, there the stoppage of everything and its Mental world comes to an end abruptly or accidently or incidently,</p>
+<p>When</p>
+<p>Mind creates the condition of wakefulness, it assumes innumerable forms and innumerable names.</p>
+<p>The lotus flower, before blooming, was concentred - in itself; but when it bloomed out, you see there ure various petals spreading around, and its scent being wafted.: diffused, and spread far and away.</p>
+<p>Such is the case with human beings also.</p>
+<p>With the awakening of Mind all his “senses” come into play, and it acts as if it were the chief ‘controller, chief worker ant chief agent in-and-out of all.</p>
+<p>“112</p>
+<p>Seating itself in the centre of vision, it sweeps the eyes as the instrument, controls their faculty, and is unknown to them, while forsooth, it is the chief se-er.</p>
+<p>Locating itself in the midst of ears, it treats them its instrament, controls their faculty, and is unknown them-, while itself performs the function the hearer.</p>
+<p>When it lodges itself on the tongue it makes the tongue its instrament, con trols its faculty, and his unknown to it itself being the chief talkie.</p>
+<p>In this way from the topmost pinnacle of his head to the bottommost bottom of his body is immanent.</p>
+<p>making one’s whole physical system its vehicle, yet lives unknown it and acts as the Supreme Actor on the body-stage.</p>
+<p>It pervades all.</p>
+<p>is present in every pore, in every joint, every tissue, every nerve, and every hair.</p>
+<p>No physical cell which baffles scrutiny, is bereft of its presence. It is all-in-all, of all, and within all. And f you call it thousand-bodied embodied in millions of frames, playing its part all, and within all, just like a juggler, it will not be an exaggeration.</p>
+<p>This Mind is to be read, studied, and pondered over.</p>
+<p>One who knows this, knows all.</p>
+<p>One who does not know this, does nit know anything at all.</p>
+<p>Try to know thy ‘self’.</p>
+<p>Thy</p>
+<p>‘self’</p>
+<p>is something which is be revealed and realised within this Mind-faculty.</p>
+<p>In the realm of Physicality, the Mind-principle though one, is of million forms and names.</p>
+<p>The limbs, the orrans, and the particles of the body are living as long as the Mind plays in and out ofthem; but soon as it _ retizes or retreats inside into the cavity of the heart, the scenes are changed altogether.</p>
+<p>This much for the Physical-plane or plane of action.</p>
+<p>In the Mental-plane, there are no eyes to see with, no ears to hear with, no nose to smell with, no tongue to talk with, etc. They all become lifeless, innert, dull, and inactive. When the Mind has gone to its own centre, the centre of Mentality, that centre has</p>
+<p>114 been galvanised so-to-say,and has been made its vehicle, though it knows not that it is being controlled by the Mental-juggler at its own place.</p>
+<p>In the gross physical-body its powers were limited, for everything in that plane has limitations; while in the mental state not only its centre or the seat of activity is unlimited but it itself becomes free from limitations, for it is all in all.</p>
+<p>creates its mental surroundings, manifests itself in its mental form.</p>
+<p>Nothing is impossible or impracticablefor it.</p>
+<p>It is the creator in the true sense of the word. creates parents, friends, relations, gods, god-desses, oceans, deserts, hells, and heavens, etc.</p>
+<p>Of it, was said that “it walks without legs, hears without ears, tastes without tongue, and acts without hands, and that too, in a number of ways. Ithas no organs of taste but it relishus all that is relishable, and enjoys all that is enjoyable; has tongue but isa great orator; does nothing bub isa ‘Y¥6zi’</p>
+<p>at the same time”.</p>
+<p>This is its dreamland where it dreams and dreams, and realises the possibilities and impossibilities of its mental dreams wherein everything is possible. One who has developed. his will-power at the seat of mentality, he attains all the Powers that were latent and dor mantin him.</p>
+<p>The so-many attainments of the Yégies are the result of their mental concentration and nothing else.</p>
+<p>This much for the mental-plane.</p>
+<p>The third condition is the state of sleep or rather sound sleep wherein the mind gets itself absorbed in the fountain of Life.</p>
+<p>It is as if it were its resting place.</p>
+<p>In this region there is neither limitation nor unlimitation, there is neither the conception of one nor two nor three. Itis what it is.</p>
+<p>“Indescribable, unimaginable, unfathomable, unknowable, unrealisable”, it has been called by the Seers of yore.</p>
+<p>Limitation the characteristic and chief f-.iure of the wakeful condition of the Physic! Universe.</p>
+<p>Unlimitation is the characterisiic and main feature of the Mental Universe.</p>
+<p>The</p>
+<p>Spiritual universe which borders On the dreamless region, is vcyond limitation and unlimitaion.</p>
+<p>116</p>
+<p>For Physical manthere is limitation in - everything. Everything has its limit in his conception. For Dreamers, Seers, Prophets or Mental-men, limitation and unlimitation ‘ both are only mental conceptions.</p>
+<p>For, these two find room in man’s mentality only.</p>
+<p>GLIMPSE VII.</p>
+<p>Matter, Mind and Soul.</p>
+<p>Matter is not Mind, Mind is not Matter. Soul is neither Matter nor Mind.</p>
+<p>Matter in its grossform, is the object of man’s senses.</p>
+<p>In its subtle-form it is something invisible, unrecognisable, and unfeelable.</p>
+<p>The gross-form is the vibratory current that gets condensed and becomes visible tous.</p>
+<p>The same may he said about the Soul which is perfectly im-Material.</p>
+<p>What it is, is not the subject of either Mentality or Intellectuality, for it is beyond the reach of them both.</p>
+<p>Before these faculties approach it, they are either entirely worn out, benumbed, absorbed or lost. Hence, the analysis and synthesis of Soul with the help of Intellect is not only improbable but altogether impossible:</p>
+<p>There is however process which helps an approach toit,</p>
+<p>It i8 called Intuition. It is something like infusion of everything into the Soul. Like a flash of. lightning it works, like transient vision it comes into view and then it disappears. But. it is a “fact,” and those who have gone yond the borders of dreamland to the region of vision, and have become “visionaries,” they and they alone can have some sort of con ception.</p>
+<p>Life, Light, and Love—they have their own form.</p>
+<p>In Matter there is Life, Mind there is Light, and in Soul there Love.</p>
+<p>Every creature is a combination of Soul, Mind, and Matter.</p>
+<p>Matter is body. Soul is akin to Spirit, and Mind as has been said above, is a combination of re-flexivities of both the objects, and it is why discretion and discrimination proceed from it.</p>
+<p>It is through bodies that our existences are felt, known, perceived or thought of. Had there been nobody, no-body would have seen, heard, known, felt, perceived, or thought of anybody. _ Body is the seat of outer consciousness rather</p>
+<p>Subconsciousness.</p>
+<p>Mind on _ the other hand, is the centre of Consciousness and the seat of inner-consciousness. The Soul on the other hand, being the seat innermost-consciousness, has com sciousness of its own.</p>
+<p>Mind-consciousness is Mentality;</p>
+<p>its area of work is limited. For instance when you eat, you are conscious, tasting and relishing your food, and cognizant of speaking about the variety, quality and quantity of your food. The Conscious</p>
+<p>Mind is and can be aware of this much only.</p>
+<p>When the food has been properly chewed, it is transferred to the region of</p>
+<p>Subconscious Mind which is Physical.</p>
+<p>Its area of work is unlimited.</p>
+<p>It digcsts and transforms food into blood, fat, semen, ‘ Oujas’® and distributes them from top toe without asserting as to what it is doing and without giving any sort of expression of its function.</p>
+<p>It is subject to. the Conscious</p>
+<p>Mind, and therefore it is called Sub-conscious,</p>
+<p>Beyond these two, is the realm of Super-conscious Mind which also like the region of Subconscious</p>
+<p>Mind is limitless and its area of work is extensive.</p>
+<p>When any. man or woman falls subject to his Super-conscious Mind, heor she becomes “visionary”.</p>
+<p>The vision before the mental eye.</p>
+<p>The person speaks of it, believes it, puts reliance over it, trusts and confides in it——somethirg so amazing and incomprehensible others not concerned with it.</p>
+<p>On such occasions, people think that the man or woman has been obsessed and is under the influence of some evil genie or mischievous goblin,</p>
+<p>For, it is in this visionary-condition</p>
+<p>Super. conscious</p>
+<p>Mind that ignorant and illiterate man</p>
+<p>Or woman speaks languages which he or she did not know in the wakeful condition. Ignorant the person is even now, for the personal-Soul is ignorant. ignores all, but its ignorance quite different from the ignorance of a pariialiy cultured man.</p>
+<p>GLIMPSE VIII.</p>
+<p>Three Functions of the Three Entities.</p>
+<p>Body works;</p>
+<p>Mind thinks; and Soul enjoys.</p>
+<p>One endowed with Physicality should work, ie., he should use his physical organs and keep them employed to serve certain objects of Nature.</p>
+<p>One who is thus omployed ought to have complaint of the failure of Life, but his work should be accompanied with thought and love, as work without thought and love is ruinous the physical tabernacle.</p>
+<p>The function of Mind is to think, but thinking should be accompanied by work. Thought without work is destructive the mental tabernacle of the human Soul.</p>
+<p>Love is the function of Soul;</p>
+<p>love happiness and happiness love.</p>
+<p>Love has no misery to complain against.</p>
+<p>Love is the characteristic of a Spiritual man but it should be attended by work and thought.</p>
+<p>These ought in unison with, and then the Life will be pleasant to oneself and pleasing to all.</p>
+<p>Just man awakes, dreams, and sleeps (soundly), so he must work, think and enjoy.</p>
+<p>To such a man the goal of Life’ will not prove far to reach if he has a Mind to attain it.</p>
+<p>A perfected Life is an embodiment of constant work, deep thought, ‘and bliss.</p>
+<p>It is only the imperfect ones that waste their time in murmuring for nothing. Complaints and murmurings lead to worries, and worries breed ill health, il health puts an end to an immature Life, and the goal is not attained.</p>
+<p>Man has been called the greatest product</p>
+<p>Nature, and as such, be is not expected to waste his Energy, in thoughts and pleasures.</p>
+<p>He has been created work, to think, and to enjoy.</p>
+<p>These should go side by side as Soul, Mind, and Body are combined and allied to each other.</p>
+<p>Work without thought and relish, isa body without</p>
+<p>Mind and Soul.</p>
+<p>Similarly, thought without relish and work, isa dis embodied</p>
+<p>Soul wandering in wilderness without any apparent mission of its own. Enjoyment without thought and work, like a delicious food for a being who has no Body and no Mind.</p>
+<p>GLIMPSE IX.</p>
+<p>The Virtue of Life.</p>
+<p>Work, thought, and enjoyment are not the goal of one’s Life.</p>
+<p>The goal of Life is something else and it is worthy of knowing and attaining.</p>
+<p>Work as long as you have 1 sound body and sound limbs.</p>
+<p>Think as long as you have a sound mind and sound mentality. Enjoy as long as you are in a_ position of sound consciousness.</p>
+<p>But always bear in mind that your work, your relish and your thcught are as much for the use and help of others as they are for yourself. If you continue working, thinking and enjoying, it is</p>
+<p>Virtue, otherwise it is the reverse of it.</p>
+<p>Selfishness has been spoken of in the holy Scriptures as the greatest sin this age.</p>
+<p>Individuals, nations, communities, are all selfish.</p>
+<p>Professionals bare grudge and ill feeling towards co-professionixts.</p>
+<p>Two of a train never agree.</p>
+<p>This is why this age must needs be an age of misery and mishaps. Unre st, disquietitude, uneasiness are thing but negativity of the Real Self. tellect becomes an instrument of destruction and Mind serves as the weapon of ruin. As long as this condition continues to exist s0 long the tribe of man will be unhappy.</p>
+<p>You are not alone in the world. limb, of your body is independent of another limb; likewise, every individual linked to the other and it is proper then to. work, think and enjoy in unison.</p>
+<p>No amount of admonitions, sermons and lecturings will bring the fact serving humanity home to one’s mind better than one’s own personal experiences.</p>
+<p>Experience dear schoo]</p>
+<p>and very few are apt to learn from it.</p>
+<p>But learn they must, today or tomorrow.</p>
+<p>For Life means extension and manifestation.</p>
+<p>This extension and’ manifestation goes a long way off to make the Life beautiful and pleasant. Man is born to gain experiences and make observations, for these have to mend his Life; and so he must extend his helping hand those who are needy or who look towards him for help.</p>
+<p>A man says “Ido not care for others.” I think of my own personal happiness. This man should not be condemned for his selfish expression.</p>
+<p>These views are held by almosi all cultured men of to-day. They say “Every man for himself and God for all”.</p>
+<p>But they forget that they cannot be happy if their neighbour is ailing, wailing or bewailing his lot.</p>
+<p>Unless one makes” one’s surroundings pleasant, one can never either make one’s life happy or look happy; and therefore, it is the most necessary that we should have care for others well as for ourselves.</p>
+<p>Life means extension.</p>
+<p>You come into this World as single personality.</p>
+<p>You get yourself married in time and become two; children are born;and your con cern with the world isincreased.</p>
+<p>This is nothing but extension; and extension nothing but one’s own action.</p>
+<p>Assertions, actions etc., are nothing but manifestations of Life.</p>
+<p>Life without manifestation is meaningless.</p>
+<p>How will you call Life an existence unless it asserts itself until]</p>
+<p>it manifests words, deeds etc.</p>
+<p>These ‘words and deeds should tend to increase the happiness of those surrounding,</p>
+<p>This idea will appear utopian, but it is practical and should be reduced into regular practice.</p>
+<p>Eat, drink and be merry; there is no harm init. But this epicurean mode of life should have an ideal of serving Humanity in one way or another, and then this life will bea Life of Virtue.</p>
+<p>A beggar who begs for the good of others, is far better than the man who hoards wealth for his own use.</p>
+<p>The beggar is enjoying his life in his begging, but the man bent on amassing wealth has no enjoyment and consequently his Life is empty.</p>
+<p>GLIMPSE X.</p>
+<p>Life, Light and Love again.</p>
+<p>Rivers,</p>
+<p>Trees,</p>
+<p>Sun, and Moon, all the Forces in Nature enliven others and live themselves. This is Life.</p>
+<p>A trea does not produce its fruit for. ita ‘own self, but its fruits are consumed by others,</p>
+<p>And while it stands suffering from the inclemency of weather, it stands protecting others from it this is Life.</p>
+<p>The Sun, the Moon, and the stars shine not for themselves but for others: this is Light.</p>
+<p>The river flows meandering through deserts and dry lands, quenching thirst, watering fields and gardens, giving life to all and taking nothing in return: this is Love.</p>
+<p>Love is not taking or grasping but it is giving ; for, there is no selfishness in Love; nothing is so holy, so pious and so good, and at the same time so relishable and sweet as Love.</p>
+<p>God is Love, because, he gives and does not ask fora return.</p>
+<p>Husband is Love, because he gives his all to his wife. Parents are Love, because they support their children with affection and without any idea of return from them.</p>
+<p>Ina certain cottage people were suffering from</p>
+<p>Malaria fever.</p>
+<p>A man passing through the street, heard their cries, entered their house, and gave them milk to ‘drink, without being asked.</p>
+<p>They felt re-freshed, blessed him, and there was mirth and happiness among them.</p>
+<p>They forgot their disease for the time being.</p>
+<p>This Life.</p>
+<p>Where Life enters, Death departs.</p>
+<p>Several men sitting in darkness were discussing on the utility of Life and could not come t) any definite decision.</p>
+<p>A man, with a lamp in his hand, entered their cottage. Darkness auitted the place, and all was light and bright.</p>
+<p>He addressed, “Brethren,</p>
+<p>Life does nut mean lip-talks.</p>
+<p>It is something live and t. shine.</p>
+<p>Burn yourself like this lam»; when you are lighted, you will give light to others.</p>
+<p>Unless you have burnt yourself and there is heart-burning in you, how will you be able to enlighten others.</p>
+<p>Light knowledge and wisdom.</p>
+<p>Knowlenge and wisdom both are articles to be utilized, to be acted upon, and to be absorbed.</p>
+<p>Those given to lip-talks,are wise in name and not in action.</p>
+<p>Wise-in-name is an empty sack which will not stand on its own legs. If you are wise, learn this lesson from my lamp, become enlightened first yourselves, and then spread Light far and near.”</p>
+<p>In Love there are deeds and thoughts both.</p>
+<p>Love w rks but its work is a master’s work not a slave’s work. Lover's thoughts are _ the chasta-t.</p>
+<p>There is no profanity in them.</p>
+<p>Three girls sitting on the side of a brook were praising their lovely cups.</p>
+<p>There was hot discussion among them and no one could decide as to which was the best.</p>
+<p>A poor beggar woman reached the spot.</p>
+<p>They requested her to decide their dispute.</p>
+<p>The woman replied “I am extremely thirsty, you better let me drink water from your cups, and then I will act asa judge.</p>
+<p>Two of the girls refused to let her drink from their cups, while the third, first of all cleaned her cup and then filled it with water and presented it to the woman.</p>
+<p>She drank out of it and made them understand that the cup which quenched her thirst by handing over the water to her, was the best of all; others were worthless, there was no beauty in them”.</p>
+<p>One, who loves one, loves all.</p>
+<p>One, who does not love one, cannot love any. [If Love has entered one’s mind, there is room in his house; but where there is no Love in the mind, there is no room in the house.</p>
+<p>Love ig beauty and Love is art. Love, lover, and beloved, are 1.0t three, but they are one and the same thing;</p>
+<p>Three-in-One and One-in-Three;</p>
+<p>one single Soul in three bodies concentrating them all at the same time.</p>
+<p>Theysay, “Love is unselfish” and it is even so, for, where there is Love, there is no duality.</p>
+<p>They say ‘Love is blind’’, and it is quite so, for, where there is Love, there is no reasoning and no wrangling of words.</p>
+<p>Love is its own proof.</p>
+<p>It requires no proof for its presence or existence.</p>
+<p>Love is a pervading-principle.</p>
+<p>Had not been present every-where, the World would not have come into existence.</p>
+<p>It is Love that creates, it is</p>
+<p>Love that multiplies, and it is Love that finds room for every body.</p>
+<p>We are born, we live, and die, and are absorbed in Love, for God is nothing but Love.</p>
+<p>Had there been no Love, there would havebeenno God. Had there been no God. there would have been no Love. Love and God are the same thing.</p>
+<p>End of Past 1, “Multiplicity. PART I]—" Unity”</p>
+<p>GLIMPSE f Diversity in Unity.</p>
+<p><em>Scan pages 136–167 of the <a href="https://archive.org/details/dli.ministry.16395">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p140-1">
+<p>Similar to this Hindu Trinity, are:— Christian</p>
+<p>Trinity:—God The Son, God the Father, and God the Holy Ghost. Mohammedan Trinity [Skt.] Alla, and La, as given in their</p>
+<p>religeous</p>
+<p>aphorisms,</p>
+<p>and</p>
+<p>their “Kalma “La-Ila, Il-Lilla, Mohammedan rasul-illa.” Budhist Trinity :—Buddh, Dharm and sang.</p>
+<p>etc. ete ete,&#160;<a class="footnote-backref" href="#fnref:p140-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p140-2">
+<p>“VEDAS” The Hindu Sciiptures, are established}, to bethe oldest recorded books of the world.&#160;<a class="footnote-backref" href="#fnref:p140-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="introduction.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: INTRODUCTION">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+INTRODUCTION
+</div>
+</div>
+</a>
+<a href="part-ii-unity.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. PART II—&#34; Unity&#34;">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. PART II—" Unity"
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

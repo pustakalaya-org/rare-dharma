@@ -1,0 +1,776 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-epitomeofjainism00naha-text/epistemology-and-logic.html">
+<link rel="prev" href="knowledge-and-its-forms.html">
+<link rel="next" href="pratyaksha-is-really-paroksha.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=62df96ec17"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>4. Epistemology and Logic - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#41-epistemology-and-logic" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+4. Epistemology and Logic
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">An epitome of Jainism (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="epitome-of-jainism.html" class="md-nav__link">
+<span class="md-ellipsis">
+Epitome of Jainism
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Table of Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+Preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+Introduction
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="jainism-its-philosophy-and-religion.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Jainism-Its Philosophy and Religion
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="predicaments-by-pre-eminence.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Predicaments by Pre-eminence
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="knowledge-and-its-forms.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Knowledge and Its Forms
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+4. Epistemology and Logic
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="epistemology-and-logic.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+4. Epistemology and Logic
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-epistemology-and-logic" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 Epistemology and Logic
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="pratyaksha-is-really-paroksha.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Pratyaksha is Really Paroksha
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-jain-theory-of-formal-logic.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. The Jain Theory of Formal Logic
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-jain-logic-and-the-nayas.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. The Jain Logic and the "Nayas"
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-doctrine-of-syadvad.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. The Doctrine of Syadvad
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="shankar-and-syadvad.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Shankar and Syadvad
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="examination-of-shankar.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Examination of Shankar
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-doctrine-of-unity-in-difference.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. The Doctrine of Unity in Difference
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-universe-as-a-self-existent-unit.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. The Universe as a Self-Existent Unit
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="theories-of-evolution.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. Theories of Evolution
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sankhya-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. The Sankhya Philosophy
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="causation-and-compound-evolution.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. Causation and Compound Evolution
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="god.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. God
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="soul.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. Soul
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-karma-phenomenology.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. The Karma Phenomenology
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="churchianity-and-the-law-of-karma.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. Churchianity and the Law of Karma
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="belief-in-re-birth.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. Belief in Re-birth
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="re-birth-and-karma-sarira.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. Re-birth and Karma-Sarira
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="karma-sarira-and-oudariika-sarira.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. Karma-Sarira and Oudariika-Sarira
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="free-will-and-fatalism.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. Free-Will and Fatalism
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="will-and-individuality.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. Will and Individuality
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="causality-in-the-moral-world.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. Causality in the Moral World
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="classification-of-karmas.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. Classification of Karmas
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="from-metaphysics-to-ethics.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. From Metaphysics to Ethics
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-conception-of-virtue-and-vice.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. The Conception of Virtue and Vice
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-punya-and-its-fruitions.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. On Punya and Its Fruitions
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="papa-vice-or-sin.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. Papa. Vice or Sin
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="asrava-or-the-influx.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. Asrava or the Influx
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bandha-or-bondage.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. Bandha or Bondage
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="samvara-or-stoppage.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. Samvara or Stoppage
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nirjara-or-dissipation.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. Nirjara or Dissipation
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="moksha-or-emancipation.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. Moksha or Emancipation
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="gunasthanas.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. Gunasthanas
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="jain-church.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. Jain Church
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="jain-festivals.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. Jain Festivals
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="jain-places-of-pilgrimage.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. Jain Places of Pilgrimage
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="jain-literature.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. Jain Literature
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="jain-art-and-architecture.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. Jain Art and Architecture
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-a.html" class="md-nav__link">
+<span class="md-ellipsis">
+Appendix A
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-b.html" class="md-nav__link">
+<span class="md-ellipsis">
+Appendix B
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-c.html" class="md-nav__link">
+<span class="md-ellipsis">
+Appendix C
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-d.html" class="md-nav__link">
+<span class="md-ellipsis">
+Appendix D
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-e.html" class="md-nav__link">
+<span class="md-ellipsis">
+Appendix E
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-epistemology-and-logic" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 Epistemology and Logic
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-4-epistemology-and-logic">Chapter 4: Epistemology and Logic<a class="headerlink" href="#chapter-4-epistemology-and-logic" title="Permanent link">&para;</a></h1>
+<h2 id="41-epistemology-and-logic">4.1 Epistemology and Logic<a class="headerlink" href="#41-epistemology-and-logic" title="Permanent link">&para;</a></h2>
+<p>CHAPTER IV.</p>
+<p>EPISTEMOLOGY AND LOGIC.</p>
+<p>F urtker constderatton o^ the Processes o£ Knowledge. — Juclgment and its TKree [Elements — Rules and Canons 'wnten a Judgment skould obey.— Insumctency ox tne Perce|&gt;tual Source of Knowledge— Hence otker Source! of Knowledge.</p>
+<p>In the preceding pages we have discussed Re-capitu- that Knowledge implies a Subject or a thinklation. ing principle which knows and an Object on which it exercises its knowing power. We have seen also that to know an object is to know the relations it bears to Self and other surrounding things as well. We have also seen the particular forms of knowledge which the Jain savants teach in their own peculiar way. We have seen further that the last form or the Keval jndna is not only a form of knowledge but a source of knowledge as well, free from all mediate processes. It now behoves us to enquire as to what other possible sources of knowledge we are ordinarily aware of.</p>
+<p>It is but a truism to say that you and I depend upon our mind to know the world. This implies that we are dependent upon our organs of perception and upon our ability sources ^o^f</p>
+<p>1 1 r .' • . . 1 Knowle d ^ e to re-organize the data ot perception into the _the Sensesystem we call Knowledge. To know, we are indriyas, neccesarily dependent on our sense organs; for, without them the world would be to us a perfect blank. Rob us of our eyes, of our ears, touch and the like, how little should we know of the world in which we live, move and have our being ! But inspite of such a bold and an undeniable piece of evidence in this matter-of-fact world, there crops up a question as to the trustworthiness of . -J f ^u Reliability these our evidences ot the sense organs — of Sense-evithe channels of our perception. We all tioned. know how the sages and philosophers of yore differed widely from one another in placing their reliance on these channels of perception in their quest of truth. Some went even so far as to urge all manner of evidence to bring in question the absolute trustworthiness of the senses ; others held it to be the only authoritative source of knowledge. In these days of modern culture and refinement we can have indeed little patience with those who seriously urge such evidence to be absolutely reliable. A little reflection, however, will be sufificient to convince anyone that, really speaking, we are not wholly justified in having such attitude of mind as just referred to. For in this are involved grave questions of vital issues and far-reaching consequences in all forms of philosophical specu- Sense-evi- lation. If we remember aright, experide n ce not wholly reli- ence shows on many an occasion that the able. evidences of the senses are not wholly and entirely reliable. We have not only illusions and dreams but some of us are colour blind even. Besides, there are many things in heaven and earth which escape our visions — sense perceptions. There are many things which lie hidden from our view either by being too big or too small to come within the range of our direct perception. We have iplp'i riot seen the globe as a whole nor have we visualised the chemical atoms. Now if these be the things whose existence we never per-<sup id="fnref:p102-1"><a class="footnote-ref" href="#fn:p102-1">1</a></sup><sup id="fnref:p102-2"><a class="footnote-ref" href="#fn:p102-2">2</a></sup> and so we know them. But how do we know tionsofjudgthem ? Clearly because they make impressions onourbrains through the senses and thus give rise to certain processes and states in our mind ; and the question is whether we have only mental processes and states and not the real objects with which they do not correspond at all like an image in a mirror and the real object imaged. This world of ours gives rise to perceptions with which they cannot be identified. The image of the book is evidently not the book itself. If you shut your eyes, the image of the book vanishes, but the book existing objectively in space does not. Supposing, again, that you go away to a certain distance from where - the book lies and look back from there at it, surely the image of the book will be smaller and smaller as you go away from it farther and still farther and look back at it from time to time. Clearly you see the book as it does appear to you and not the book as it really is. And thus the whole thing grows at once perplexing and irritating ; and you are irresistibly led to the question — what how do we come to it ?</p>
+<p>It would be well to state at the very Knowledge cutset that this our knowledge is not and Ju dg- • ^ i . • ^ i ment. perception only as such : it consists also of 'Judgment.' It is true that, speaking psychologically, knowledge exists in the form of perception and this may indeed seem to involve a contradiction. But on a little reflection it is found to involve no such thing. For, all instances of knowledge perform the same office as a</p>
+<p>Judgment does. To take, for example, the case of a baby. When the baby stretches forth its tiny arm towards some object</p>
+<p>— say, a red ball hanging at a distance before its eyes, — we have something very much akin, to be sure, to an adults request that the given object be brought to him. Here the baby does not, by words of mouth, ask us to get it the red ball ; but for its intellectual companion it has said something fully. So in fact though no request is expressed in words, still the attitude of the baby does not fail to be construed as a request, and in fact it is In other words, we may say, as we have done before, that all knowledge would take some form of Judgment, be it expressed in words or by implication.</p>
+<p>Thus the question as to the nature of „„</p>
+<p>^ What constiknowledge ultimately resolves into the ^em^"^"^^' question with regard to the nature of Judgment, and a final answer can be given by analysing it into its component elements. By an element of Judgment is meant whatever is necessary to its being a Judgment from our point of view as an interpreter. There are three such elements in a Judgment. A Judgment to be as such must have an object to be interpreted; for, an interpretation of nothing whatsoever is no interpretation at all. So, one of the ele- itsthreeEie-</p>
+<p>^ ments, — ments involved in interpretation is the object to be interpreted. This must be given to us. It must stand there revealed to us. This object of knowledge is termed as the given. The second element is the actual interpretation itself. To deny this would involve self-contradiction. Thirdly, we have, as the final element of Judgment, those laws or canons that a Judgment must obey in order anceofvvhidi ^^^ ^^ might be true. A good and correct to the Judgment has some responsibility, and this formation of mm. i r r i a correct responsibility takes on the form of rules, Judgment.</p>
+<p>laws and canons that a Judgment must obey, or else be an untrue or false claimant of the respective demands. To disobey these rules would, therefore, be tantamount to treason to knowledge itself.</p>
+<p>We have already dwelt on the first two elements of Judgment. We are now to deal with the third one, or the laws and canons for the formation of correct Judgment.</p>
+<p>Students of Indian systems of thought Etymolo- ^ji know that the word pramdna (V(ViV^^ gical signi- ^ ^ ' ficanceof originally meant an instrument of measurement— from m&amp;n'X.o measure and pra'{oxt}c.</p>
+<p>It may be translated as a measured, standard authority.</p>
+<p>But the pramdna which serves as a Function of means ( ^^^ ) of determination produces pramth' {xnVRm) which means accurate or right knowledge, just as s&amp;dhan (means)</p>
+<p>produces siddhi (truth or certainty).</p>
+<p>This pram&amp;na is a means of infermation and determination and has variously been admitted, divided and defined from differ- '^ ^ « ^^^^r vdka Cr 1 tient points of view by different sages and ^'^"}j°^ scholars of different ages and climes to suit their respective systems of thought.<sup id="fnref:p107-1"><a class="footnote-ref" href="#fn:p107-1">3</a></sup> requires on the bank of the liver, he runs to the place and plucks fruits. Thus, Inferernce and Testimony along with others have all along been held to be valid sources of knowledge. But, curiously enough, the Chirvikas question the validity of these. And so far we could gather from the fragments of this philosophy, scattered here and there in the different systems of thought and as collated by M^dhavich^rya in his Sarvadarshana Samgraha, he begins his enquiries into Epistemology with such startling questions as, what is the value of Inference ? How can ever its conclusions be certain ?</p>
+<p>The most elementary form of conclusion must invariably have three terms — two extremes and a reason, mark or middle term I n7ere^nce (^ 3&gt; ^%1( or ^T^Tr). To give a conclusion, the "" ' middle-term or mark (§g, f^^ or 5gT&gt;^*fr) must be universally and unconditionlly connected with the major-S^dhya ( 3[iitt^, ^i5r) on one side i.e., according to the phraseology of European logic must be distributed, and on the other side with the minor termpaksha ( TT^). But what evidence can we major ( ^1^ ) and the middle or sign (ogfig, §g or ^) is necessary and universal ? For, —</p>
+<p>(a) Sense-perception ( U&lt;5IW ) cannot prove it in as much as universal connection dence^cannot is not a fact of experience. Experience ^inference.^ can give only one particular fact and that only of the present moment and not of the long past nor of the distant future. The eye by fact of its exercising its functional activity only in the present reveals the objectivity of a particular thing here and now. But a universal truth goes infinitely beyond what the eye can give. Hence sense-perception cannot prove any necessary connection between the major (^1^) and the minor (q^) — any universal proposition or Pratijnd — (^SflfH ^f?T^T) !</p>
+<p>(b) But here a prima facie objection might be raised to the effect that perception ^acul'^fttbeing both internal and external it includes andset aside, intuition of reason which gives necessary and universal truth. 'Not even that,' thunders forth the thorough-going materialist ; *there is no such thing as intuition or internal perception. For mind has no perception except throupfh the senses and c. f. Reld, ^ ^ ^ S MnTlTd therefore external. It is interesting to • °"^ ^' compare the Chirv^kas with Reid and</p>
+<p>Hamilton, who on the one hand deny the possibility of internal intuition of universal truths, and Mill and Comte on the other hand who reject all 'Introspective knowledge'</p>
+<p>as ever possible.</p>
+<p>(c) Then again, ''Inference,'' says the</p>
+<p>Indian materialist, "cannot give it ; for</p>
+<p>Inference (^RiTlTT'T) itself always requires Inference ^5 / ^ -i cannot give, universal proposition affirming^ the connecfor It IS only ^ ^ ^ assumed ^-jqj^ between the major and the middle as universally true." For example when we say that a man is mortal : Socrates is a man and therefore mortal, we are assuming a necessary connection between humanity and mortality. But the possibility of such a connection, at least of our knowing such a connection, even if it existed, is just what we require to prove. Thus we can see that mere</p>
+<p>Inference cannot prove it ; for it is only assumed. To say that the connection, though assumed yet makes inference possible is to argue in a circle. And hence we cannot arrive at universal truths by means of Inference ('^liTRT^). It is important note to here</p>
+<p>^ ^ ^ ^ c. J, Mill's that T. S. Mill bases his theory of reason- Theory of</p>
+<p>•^ ^ Reasoning. ing on universal propositions. But are these axioms themselves proved ? No, reasoning assumes them — they being mere generalisations from facts of experience. But this cannot yield absolute certainty.</p>
+<p>(d) Nor Testimony can prove it. For the validity and truth of Testimony depends Nor can</p>
+<p>T e s t i mony on Inference. Moveover Testimony itself establish it, depends on a middle term ( f%-^ or §g ) in another sense viz. the language used; in as much as the meaning of the language used and its correspondence with reality is always uncertain. To illustrate the import, we have the communication of the old man with the child, neither understanding m°ony'as the other's language. Hence absolute depend on certainty can never be founded on authority, we cannot accept the ipse dexit of Manu even. And if Testimony could convey universal truth, yet there could be no knowledge of universals to one who had not himself received the testimony of one already in the know of them. But where is such a person to be found ? To say that any one already knows universal truths and Hence Per- ' -' tlfe^on/^ can bear Testimony io i, is but begging the Knowiedy/ question. Hence sense-perception ( ^cST^ )</p>
+<p>is the only form of valid knowledge ( T{W% ).</p>
+<p>So argue the Ch^rvakas in defiance of Still has the the usas^e of all, times. There was never use of other means of a time when the acts of seeinp" and inferringf K n o wledge been f rom etc. were not performed. The use of these time immemorial.</p>
+<p>acts are well known ; for it is through them that we can choose one thing and reject another, and though the use of the Pramdnas are well-known to all, coming as it does from time immemorial, yet it is imperative that we should make a sifting enquiry into the truth and validity of the materialistic and sensationistic arguments as put forth by such thinkers as Charv^kas so that it might And therefore require serve as an warning to the foolish people a searching enquiry into from taking" false knowledge for true : for it the truth and ^ ^ valid i t y o f Jo cairl • theChirvaka ^^ saiQ, attachment. nftl^T^ Hm^T'f ^^^^^t TT^5!iT^ I</p>
+<p>— The N&amp;ydvatdra,</p>
+<p>Such is the trend of the Ch^rvslkas* argument who admit only one pram&amp;na, And while the Buddhists and the Vaisheshikas admit of only two Pramdnas viz. ofKno^edge 7-1 , t ' 17-/- / 1— _as admitted Perception and Inference ( I7c^w and ^gi?l«! ), b y o t h e r the Sdnkhya School acknowledges three Indian thoui. e. Testimony ( Ti^ ) in addition to the previous two. The School of the JVydya Philosophy adds Analogy ( ^trFrT*^ ) to the above three and thus admits of four only. The Prabhdkar School accepts Implication (^^jmfTf) as an additional means and thus agrees to five Pramdnas. The two Mimdnsakas, Purva and Uttara (^oir and ^Tf?:) grant six, adding Non-existence ( ^W^ ) ; and finally, the Pourdnikas taking Tradition (j^w^) and Probability ( ^'lisj ) into consideration, acknowledge that the sources of knowledge are after all eight in number.</p>
+<p>The scholiasts have, however, defined these means of knowledge variously. But they all agree substantially to the following :—</p>
+<p>(i) Sense-perception ( TT?55rw ) — Know-</p>
+<p>J . . Sen s e-p c rledge derived directly from the peripheral ception. contact of the sense-organs with their corres ponding objects.</p>
+<p>(2) Inference ( ^gm^ )— Knowledge born of the apprehension of an unseen mem- Inference.</p>
+<p>ber from an invariable association (cgflfn) by the perception of another known member.</p>
+<p>(3) Analogy (^(^^i?!)— Knowledge from the recognition of likeness based on resem- Analogy.</p>
+<p>blance i.e. from the detection of the points of identity and difference through the process of comparison and recognition of similarity with something well-known before.</p>
+<p>(4) Verbal Testimony (sji^) — Knowledge derived from the pronouncements of Testimony, authoritative persons who have sensed truths as it were.</p>
+<p>(5) Implication ( ^g[T^f% ) — Such knowledge as can be determined of a thing not Implication.</p>
+<p>itself perceived, but implied by another.</p>
+<p>(6) Non-entity (^vri^) — Knowledge arising from the cognition of absence or Nega- N o n-e X i stence.</p>
+<p>tion or Non-being as we conclude from the fact that Deva Datta is not in the house, that he must have gone out.</p>
+<p>(7) Tradition (^fh"^) — Knowledge gained from such accounts, legendary or otherwise, Tradition.</p>
+<p>which have been handed down to generation to generation from time immemorial.</p>
+<p>(8) Probability ( ^^% ) — Knowledge accruing from the perception of equivalence</p>
+<p>, . r ^ 1 • Probability. as in the instance or twelve pences making up a shilling</p>
+<p>The above are the eight classified sources of information by means of which they gener- The Jain</p>
+<p>View of the ally determine the accuracy of knowledg^e. means of</p>
+<p>' &gt; o Knowle age And it is interesting to note that Tain teach- — Sense-per-</p>
+<p>^ -^ cepti on in ers do neither admit them all, nor do they ^^^ i^direc^ agree to these definitions. They admit of only two pramdnas : one is Direct or Immediate Perception ( TT^^ '^T«T ) which has been discussed at length under Keval (^^^ ^T^t) as a form of knowledge ; and the other is Indirect or Mediate Perception (crft^ ^T^) which is generally explained by the peripheral contact of the senses with their respecfive objects ( f figm^ ^f^^ll ).</p>
+<p>The reason why knowledge born of the contact of the senses with their respective The reason</p>
+<p>^ ^ w h y t h e objects ( ^fj^m'^^f^^'SfTT '^R ) which is ad- ^e n s e-p e r- ■' &gt;^ -«/ ceptionis mitted on all hands to be derived through ^''ediate o r</p>
+<p>^ Indirect. the Direct means ( tr^rf TWT^ ) has been considered by the Jain Sages to be Indirect ox Mediate (TTf^) is best explained when we take into our analytic consideration of the states and processes of the psychology of cognition of extra-mental realities.</p>
+<p>Knowledge born of the contact of the Intermed ia- • i i • i* i • tory Stages senses With their corresponding objects of the forma- / r- _« &lt;v &lt;^ . i. tory of such ( ^t^m^ ^T if^i^if =^1^ ) IS not direct.</p>
+<p>There are, remark the Jain Psychologists, five intermediatory stages from sense to thought : viz. (a) VanjyanAvagraha</p>
+<p>( sg^^T^^f ), (b) Artkdvagraha ( 'q^lk^^ ),</p>
+<p>(c) Ihd ( ^ ), (d) Avaya ( ^An ) and</p>
+<p>(e) Dhdrand ( ^tt^^t ) as will be presently explained.^</p>
+<p><em>Scan pages 100–116 of the <a href="https://archive.org/details/epitomeofjainism00naha">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p102-1">
+<p>ceive but infer, how many — perhaps infinitely&#160;<a class="footnote-backref" href="#fnref:p102-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p102-2">
+<p>many — are there whose existences escape our notice and knowledge and thus keep clear for fresh inquiries and discoveries !&#160;<a class="footnote-backref" href="#fnref:p102-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p107-1">
+<p>Whoever has a little acquaintance with the different Indian systems of thought knows full well that the followers of the Chdrv^ka School admit of but one source of knowledge, viz. Experience, i. e. sense- There is but</p>
+<p>one Source perception (tT^w), contemptuously rejecting of Know-</p>
+<p>ledge and the other sources, viz. Inference, (^^hr), ^^^ *? ^^^'</p>
+<p>^ "- tyaksha. Testimony (sj^^;), Tradition (^fklfX Iinpli* cation [Skt.] Probability {^'^^) and Non-</p>
+<p>entity (^RT^), which are warranted in drawing from facts of experience. Little indeed do we know what is really taught by the Sage Brihaspati, the oldest propounder of the most uncompromising materialism and thorough going Kpicuranism or whence he drew his inspiration to rely solely on sense perception or facts of actual experience and to overlook other logical inferences and the like which have been in vogue from time immemorial; for, where we perceive smoke we infer at once the fire there, or, when a reliable per-</p>
+<p>son informs any one that there are fruits he&#160;<a class="footnote-backref" href="#fnref:p107-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="knowledge-and-its-forms.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. Knowledge and Its Forms">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. Knowledge and Its Forms
+</div>
+</div>
+</a>
+<a href="pratyaksha-is-really-paroksha.html" class="md-footer__link md-footer__link--next" aria-label="Next: 5. Pratyaksha is Really Paroksha">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+5. Pratyaksha is Really Paroksha
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

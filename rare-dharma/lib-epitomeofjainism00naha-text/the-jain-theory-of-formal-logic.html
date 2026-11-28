@@ -1,0 +1,762 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-epitomeofjainism00naha-text/the-jain-theory-of-formal-logic.html">
+<link rel="prev" href="pratyaksha-is-really-paroksha.html">
+<link rel="next" href="the-jain-logic-and-the-nayas.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=62df96ec17"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>6. The Jain Theory of Formal Logic - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#61-the-jain-theory-of-formal-logic" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+6. The Jain Theory of Formal Logic
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">An epitome of Jainism (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="epitome-of-jainism.html" class="md-nav__link">
+<span class="md-ellipsis">
+Epitome of Jainism
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Table of Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+Preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+Introduction
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="jainism-its-philosophy-and-religion.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Jainism-Its Philosophy and Religion
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="predicaments-by-pre-eminence.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Predicaments by Pre-eminence
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="knowledge-and-its-forms.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Knowledge and Its Forms
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="epistemology-and-logic.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Epistemology and Logic
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pratyaksha-is-really-paroksha.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Pratyaksha is Really Paroksha
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+6. The Jain Theory of Formal Logic
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-jain-theory-of-formal-logic.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+6. The Jain Theory of Formal Logic
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-the-jain-theory-of-formal-logic" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 The Jain Theory of Formal Logic
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-jain-logic-and-the-nayas.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. The Jain Logic and the "Nayas"
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-doctrine-of-syadvad.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. The Doctrine of Syadvad
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="shankar-and-syadvad.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Shankar and Syadvad
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="examination-of-shankar.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Examination of Shankar
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-doctrine-of-unity-in-difference.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. The Doctrine of Unity in Difference
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-universe-as-a-self-existent-unit.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. The Universe as a Self-Existent Unit
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="theories-of-evolution.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. Theories of Evolution
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sankhya-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. The Sankhya Philosophy
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="causation-and-compound-evolution.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. Causation and Compound Evolution
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="god.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. God
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="soul.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. Soul
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-karma-phenomenology.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. The Karma Phenomenology
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="churchianity-and-the-law-of-karma.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. Churchianity and the Law of Karma
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="belief-in-re-birth.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. Belief in Re-birth
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="re-birth-and-karma-sarira.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. Re-birth and Karma-Sarira
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="karma-sarira-and-oudariika-sarira.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. Karma-Sarira and Oudariika-Sarira
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="free-will-and-fatalism.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. Free-Will and Fatalism
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="will-and-individuality.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. Will and Individuality
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="causality-in-the-moral-world.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. Causality in the Moral World
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="classification-of-karmas.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. Classification of Karmas
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="from-metaphysics-to-ethics.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. From Metaphysics to Ethics
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-conception-of-virtue-and-vice.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. The Conception of Virtue and Vice
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-punya-and-its-fruitions.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. On Punya and Its Fruitions
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="papa-vice-or-sin.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. Papa. Vice or Sin
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="asrava-or-the-influx.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. Asrava or the Influx
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bandha-or-bondage.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. Bandha or Bondage
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="samvara-or-stoppage.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. Samvara or Stoppage
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nirjara-or-dissipation.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. Nirjara or Dissipation
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="moksha-or-emancipation.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. Moksha or Emancipation
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="gunasthanas.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. Gunasthanas
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="jain-church.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. Jain Church
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="jain-festivals.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. Jain Festivals
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="jain-places-of-pilgrimage.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. Jain Places of Pilgrimage
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="jain-literature.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. Jain Literature
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="jain-art-and-architecture.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. Jain Art and Architecture
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-a.html" class="md-nav__link">
+<span class="md-ellipsis">
+Appendix A
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-b.html" class="md-nav__link">
+<span class="md-ellipsis">
+Appendix B
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-c.html" class="md-nav__link">
+<span class="md-ellipsis">
+Appendix C
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-d.html" class="md-nav__link">
+<span class="md-ellipsis">
+Appendix D
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-e.html" class="md-nav__link">
+<span class="md-ellipsis">
+Appendix E
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-the-jain-theory-of-formal-logic" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 The Jain Theory of Formal Logic
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-6-the-jain-theory-of-formal-logic">Chapter 6: The Jain Theory of Formal Logic<a class="headerlink" href="#chapter-6-the-jain-theory-of-formal-logic" title="Permanent link">&para;</a></h1>
+<h2 id="61-the-jain-theory-of-formal-logic">6.1 The Jain Theory of Formal Logic<a class="headerlink" href="#61-the-jain-theory-of-formal-logic" title="Permanent link">&para;</a></h2>
+<p>CHAPTER VI.</p>
+<p>THE JAIN THEORY OF FORMAL LOGIC.</p>
+<p>Aaeettng tkc CKarvakas on tneir own grounds. — Refutatton oi tltetr ky^otkests and Demonstratton oi tke legitimacy oi Inierenttal-knowlcage — Tke Jaxn Tkeory of Formal Logtc and definitions oi "Pratyakska . — "Parokska includes Inierence and Testimony — Dennition or Inierence and Forms or Syllogisms —Testimony or tke AA^ord - Oefinition oi Praman or Valid knowledge— tke W^orld of Reals and not of Pkantoms as kold tke Buddkists.</p>
+<p>So we see how in addition to Direct Perception (IT^?^ WT'n), Inference (^gWM )</p>
+<p>Prima- facie is also admissible as an Indirect means</p>
+<p>Obj e c t i o n against the {^fm Will) according to the [ain TxhTV^ epistemology. But then the Purva Pakshin, ^^^^ ^^^' Ch^rv^k, will, indeed, remark that our classification of the means of knowledge — Pramdnas and our definition and interpretation of the logical terms — Pratyaksha and Paroksha — are in clear contravention to the common acceptation and interpretation of the same and as such should be rejected; for where is the person so insane as to accept this our view, the import and uses of the logical vocabularies of which, are The suppos- 1 ,..--. r 1 ed abandon- accepted sense and signihcation ot the ment of ori- . • -^ i-» • i i . 11 ginai posi- terms in question: Besides, this would tion by the Jains. be construed as an abandonment on our part of the original position ( nfhWT ^sEJl^ )</p>
+<p>taken up by us in the demonstration of the logical possibility and validity of inferential knowledge (t[ft^ '^I'T) in addition to the perceptual and yielding as well to the view held by our adversary, in so far, indeed, as the epistimological side of the question is concerned, simply by a cunning display of pun upon words and terms from their etymological significations. Specially such is your position when we, Charv^kas, do not admit of Pure Intuitions or Transcendental</p>
+<p>Perceptions which are impossible on your own statement to the ordinary mortals living, moving and having their being in the empirical world of ideas and ideals.</p>
+<p>Indeed ! we, the Jains, reply. There is ,,. ,. much of sense in your argfument. But that Vindication ^ ^ of the Jain- j^ ^j-jj^ apparently in as much as they vanish onhT'cMr" altogether like cob-webs on searching thesis. ^^°" analysis, as we shall see presently. True it is that our definition and interpretation of the logical terms in question are in contravention to the too common acceptation and uses of the same. But common is the common place and being too common would not diminish the weight and gravity of our philosophy. We walk straight along the lines of Rijti-sutra (^^ ^(p|) and interpret and explain things both as they are and appear instead of wrangling and beating about the bush. In our empirical life and thought, we indeed admit Perception as the direct and Inference as the indirect means of knowledge. But, however, to meet you on your grounds; —</p>
+<p>First ^ — You hold that direct Perception ( TKW^ ) in the common acceptation of the fh^'^Hypoterm is the one and only means of knowledge and that the so-called Inference (^gRT*!) being not possible according to your view is not to be recognised as valid knowledge.</p>
+<p>Now, do you or do you not adduce any proof in support of your contention ? If you ^ ^ e Chirdo not, your assertions would be but ipse Dilemma. dixit and none will care to listen to you. On the other hand, if you adduce proof, yours would be a suicidal procedure making yourself the original position ( nfh^T ^W(^ ) already taken up by you in some form or other.</p>
+<p>Secondly, — Again when you maintain that Unconcious excepting Perception all other forms of admission of ri r n • j i induction in evidence are alike fallacious and as such sensuous perception, homogeneous, you admit yourself the legitimacy of induction which is but a form of inference.</p>
+<p>Thirdly — Then again you reject every Vindication kind of inference ; but how do you carry on of inferential , . • c^ ^ r i i • i knowledge. your debate r burely by means of words which are but symbols of thought : and when you attack your antagonists for their mistaken faith in inference without which you could not so much as surmise that your antagonists held erroneous opinions, such erroneous opinions being never brought into contact with your organs of sense but are only supposed to exist on the strength of inference</p>
+<p>(^gjTH) from the symbolic movement of thought. And,</p>
+<p>Finally y — you can not but admit of inference being another means of knowledge as will be evident from the following. To take for example, I have been very often into the kitchen room as well as in other places and I have invariably observed that where Demonstra-</p>
+<p>^ tionVof the there was smoke there was fire. Having^ legitimacy of</p>
+<p>° Inference. met with not a single exception to the rule, I become convinced of the fact that there is an universal antecedence of fire in respect of smoke. Afterwards I ^o to a hill for a trip. I see smoke there and I doubt somehow whether or not there is fire in the hill and the moment I observe smoke on it, I recall to my mind the invariable concommitance between fire and smoke of which I had become pretty well convinced before, and I conclude that the hill has fire in it as there is smoke on it. Surely this is a case of inference to the point and and you cannot but admit the legitimacy of the issue in question.</p>
+<p>Having thus refuted the Ch^rv4ka hypothesis so far their means of knowledge is ,, . ^</p>
+<p>^ Necsesity of concerned and bavins: demonstrated as well ^ ^"^^ f?-^'</p>
+<p>^ vey of t h e the legitimate possibility oi Inference{^'^'^) i7"fo[^m°a^ beyond all shadow of doubt according to the °^'^* general acceptation of the logical term in question, it is imperative that we shall, ere we enter on any other topics bearing upon our subject-matter, here set forth in brief, our own view of the means of knowledge —</p>
+<p>Pramdnas (y(^m).</p>
+<p>The question, therefore to begin with, The Jain IS, What is Pramdua, from our point man as dis- of view. Pvamdiia, we define, is the valid from other knowledge which reveals itself as well as s c h o o 1 s of thought. its knowable. It is worthy of note that by this we, first, put aside the Buddhist view that there being nothing external, knowledge only reveals itself and secondly, we contradict as well the Naiydyika and the Mimdnsaka schools of thought who teach that knowledge does not reveal itself but reveals external relations. We hold, however, that just as colour reveals itself as well as the object to which it belongs, so knowledge revealing itself reveals the knowable as well.</p>
+<p>Now such being the characteristic indi cation (^^^u) of Pramdna or Valid knowledge as we hold it, our sages have,</p>
+<p>(apart from Immediate Intuition or Transcendental Perception which is the truest indication of what is meant by Real Direct</p>
+<p>Knowledge), for the sake of convenience of the ordinary mortals breathing in the world wise to classify it into two kinds, viz. (i) Direct and (ii) Indirect (iToSl^and q^t^), Inference (^^llfT), Testimony (aia^f) and the like all coming within the purview of the latter.</p>
+<p>To take the first, the Pratyaksha or the Direct knowledge is such that it reveals The Jain di-</p>
+<p>. finitionof the objects as lying within the range of the formal Pratyaksha senses; while the other is called Paroksha or Indirect only in reference to the procedure of its revealing the objects of knowledge such as Inference (qgirif) which is not object of direct perception.</p>
+<p>Inference, again, is that kind of valid knowledge which is determinant of what ^^^^ ^^^' is to be proved, technically called Sddhya, arising from the sign or insignia called Linga standing in the relation of invariable concommitance (smfn) with the same.</p>
+<p>Such being the characteristic indication of Inference according to our logic, we J.^wfudes</p>
+<p>Buddhist and thereby set aside first the view which maintains that (i) non-perception (=qgq^fer), (ii) Identity ( ^^^ ) and (iii) Causality (^T%^) are but grounds of inference ; and secondly, also the view which declares that effect ('^T^), cause (sffi^^), conjunction (^^tf ), Naiyayika co-existence (^^TcJUT), opposition (f^^w) or grounds of Inference. such forms of ratiocinations as are known by the names of a-priori ( ^^^^ ) or a-postiriori</p>
+<p>( ^^^ ) or analogy (^]?n*^^I^), as grounds of inference.</p>
+<p>Now this Inference, we divide into two tion of Infer- ki^ds, {o) Svdr^Mmimd7i{^^'[^q]^) i.e. Inference.</p>
+<p>ence for ones own self ?idi (b) Pardrthdnuman</p>
+<p>(^TT^%RI*f)i.e. Ini^YtncQ/orthesake of others.</p>
+<p>{a) Svdrthdmimdn (^I^^gi?T«T) or Infer- (i) Inference ence for oue s owH Self is the valid knowfor one's own self, illustra- jedge arising in one's own mind from repeated of observations of facts as in the case of having been in the kitchen many times and having invariably seen that where there was fire there was smoke, one concludes within himself that the hill must have fire in it in as much as it has smoke on it.</p>
+<p>It is worthy of note here that this inference for one's own self, corresponds totidem verbis to the first form of Aristotle's syllogism : —</p>
+<p>All that smokes is fiery,</p>
+<p>The mountain smokes;</p>
+<p>Therefore the mountain is fiery.</p>
+<p>Such is the process when we reason for ourselves. But if we have to convince some forVthersbody else of what we by inference know to be valid, the case is different. We then start with the assertion, the hill is fiery. We are asked, why ? and we answer, because it smokes. We then give our reason or the major premise, that all that smokes is fiery as you may see, for instance, on a kitchen hearth and the like. Now you perceive the hill does smoke and hence you will admit that I was right when I said the hill is fiery. Such being the processes of reasoning we generally adopt when we try to convince any one of the truth and validity of our statement, it is called Pardrthdnumdn.</p>
+<p>(d) Pardrthdnumdn ( TT^imgjlT^ ) is a statement expressive of reason (fg)or middle ^X'oeffned term standing in relation of invariable concommitance with what is {.oh^ proved (^V^ or major term having been composed of the minor term (tr^).<sup id="fnref:p133-1"><a class="footnote-ref" href="#fn:p133-1">1</a></sup> that with which the reason, Hetu (fg) or the middle term is related and whose relation with the major term has got to be demonstrated. The major term stands for Sddkya or what is to be proved, while Hetu (f g), Linga (f^g') or Sddhan (^T^f) can be exchanged for the middle term or reason which cannot stand without being in relation with the Sddhya or the major term.</p>
+<p>In language a sentence must have a Formulation Subject and a predicate. In a proposition ogis . ^^^_^^^j which is but a form of sentence, the subject is the Paksha or the minor and the predicate is the Sdddkya or the major term. To illustrate, let us take the proposition ; —</p>
+<p>(i) The A/7/ (minor term) is full o{ fire (major term).</p>
+<p>(2) Since it is full of smoke (middle term).</p>
+<p>(3) Whatever is full of smoke is full fire, just as the kitchen (example)</p>
+<p>(4) So is this hill full of smoke (application)</p>
+<p>(5) Therefore this hill is full of fire (conclusion).</p>
+<p>Now the exposition of this form of inference for the benefit of others is more rhetorical ^ ^^ ^ ^l in language, persuasive in its elaboration and members, more useful therefore in controversy. When this form of exposition takes on five members in which it usually expresses itself as in the above, it is called Madhyama or mediocre type and when it takes on less than five members it is called Jaghanya or the worst type. But the Uttama or the best type of exposition consists of the following ten members — Daskdvayava (i) Pratijnd ( trf^T'^T ) or Proposition, (2) Pratijnd Suddhi ( nfh^r^f^ ) or Correction of the Proposition, (3) Hetu (fg) Reason or the middle term, (4) Hetu- suddhi ( W g^^ ) or Correction of the reason or the middle term (5) Drishtanta (?^|5fC) or Example, (6) Drishtanta-suddhi (igST^t^igff) or Correction of the example, (7) Upanaya i^^^ii) or Application (8) Upanaya-suddhi (^xxin%S,'^ox Correction of the application (9) Nigaman (fifiiqiT) or Conclusion and (10) Nigaman- suddhi (Of^fTfsjf^) or Correction of the conclusion.</p>
+<p>Testi m o n y,</p>
+<p>II. Testimony ii^^ is the valid knowledge arising from words which being taken in their proper significance and acceptance express real objects not inconsistent with what is established by perception, and its This Testimony is of two kinds — {a)</p>
+<p>Loiikika (^f^oft) and {b) Shastraja {i{^'^.</p>
+<p>- (a) Loiikika sabda (^f^^ 11^5;) is the</p>
+<p>Verbal Testimony from reliable persons having authority to speak.</p>
+<p>[b) Sastraja sabda (jjI'^tt) is the Scriptural Testimony. By scripture is meant that which was invented by self-realized persons who have seen truths and whose pronouncements in consequence are not incompatible with truths derived from perception.</p>
+<p>Now the Jain sages hold the Scriptural</p>
+<p>Knowledge to be of three different kinds, viz ; —</p>
+<p>(i) Knowledge derived from the teachciassifica- ings, recorded or otherwise, of ku devas or tion of the Shastraja bad spititual teachers. Testimony.</p>
+<p>(2) Knowledge derived from the Naya</p>
+<p>Sruta or that part of the Jain scripture which teaches us as to the ways of comprehending things and realities in one or the other of the many aspects they are possessed of.</p>
+<p>(3) Knowledge derived from Syadvdd sruta or that part of the Jain scripture which teaches us how to test and comprehend things and realities in all their aspects for which reason it is also called Anekdntavdd or the doctrine of the versatality of aspects.</p>
+<p>Of these three kinds of scriptural knowledge, we shall deal with the Nayavdd and the Syddvdd in the subsequent chapters and leave the first to be dealt with later on for the sake of our arrangement and convenience.</p>
+<p><em>Scan pages 125–137 of the <a href="https://archive.org/details/epitomeofjainism00naha">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p133-1">
+<p>It is important to note that Paksha {t^) ^</p>
+<p>^ v -' Comparative which corresponds with the minor te7'm syUo^^luc of the European logic is defined to be ^^^^^^^^^^^^^&#160;<a class="footnote-backref" href="#fnref:p133-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="pratyaksha-is-really-paroksha.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 5. Pratyaksha is Really Paroksha">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+5. Pratyaksha is Really Paroksha
+</div>
+</div>
+</a>
+<a href="the-jain-logic-and-the-nayas.html" class="md-footer__link md-footer__link--next" aria-label="Next: 7. The Jain Logic and the &#34;Nayas&#34;">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+7. The Jain Logic and the "Nayas"
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

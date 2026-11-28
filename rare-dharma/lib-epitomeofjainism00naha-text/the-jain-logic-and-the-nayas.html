@@ -1,0 +1,814 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-epitomeofjainism00naha-text/the-jain-logic-and-the-nayas.html">
+<link rel="prev" href="the-jain-theory-of-formal-logic.html">
+<link rel="next" href="the-doctrine-of-syadvad.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=62df96ec17"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>7. The Jain Logic and the "Nayas" - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#71-the-jain-logic-and-the-nayas" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+7. The Jain Logic and the "Nayas"
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">An epitome of Jainism (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="epitome-of-jainism.html" class="md-nav__link">
+<span class="md-ellipsis">
+Epitome of Jainism
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Table of Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+Preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+Introduction
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="jainism-its-philosophy-and-religion.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Jainism-Its Philosophy and Religion
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="predicaments-by-pre-eminence.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Predicaments by Pre-eminence
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="knowledge-and-its-forms.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Knowledge and Its Forms
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="epistemology-and-logic.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Epistemology and Logic
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pratyaksha-is-really-paroksha.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Pratyaksha is Really Paroksha
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-jain-theory-of-formal-logic.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. The Jain Theory of Formal Logic
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+7. The Jain Logic and the "Nayas"
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-jain-logic-and-the-nayas.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+7. The Jain Logic and the "Nayas"
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#71-the-jain-logic-and-the-nayas" class="md-nav__link">
+<span class="md-ellipsis">
+7.1 The Jain Logic and the "Nayas"
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-doctrine-of-syadvad.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. The Doctrine of Syadvad
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="shankar-and-syadvad.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Shankar and Syadvad
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="examination-of-shankar.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Examination of Shankar
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-doctrine-of-unity-in-difference.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. The Doctrine of Unity in Difference
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-universe-as-a-self-existent-unit.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. The Universe as a Self-Existent Unit
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="theories-of-evolution.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. Theories of Evolution
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sankhya-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. The Sankhya Philosophy
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="causation-and-compound-evolution.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. Causation and Compound Evolution
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="god.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. God
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="soul.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. Soul
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-karma-phenomenology.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. The Karma Phenomenology
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="churchianity-and-the-law-of-karma.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. Churchianity and the Law of Karma
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="belief-in-re-birth.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. Belief in Re-birth
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="re-birth-and-karma-sarira.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. Re-birth and Karma-Sarira
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="karma-sarira-and-oudariika-sarira.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. Karma-Sarira and Oudariika-Sarira
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="free-will-and-fatalism.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. Free-Will and Fatalism
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="will-and-individuality.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. Will and Individuality
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="causality-in-the-moral-world.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. Causality in the Moral World
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="classification-of-karmas.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. Classification of Karmas
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="from-metaphysics-to-ethics.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. From Metaphysics to Ethics
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-conception-of-virtue-and-vice.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. The Conception of Virtue and Vice
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-punya-and-its-fruitions.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. On Punya and Its Fruitions
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="papa-vice-or-sin.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. Papa. Vice or Sin
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="asrava-or-the-influx.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. Asrava or the Influx
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bandha-or-bondage.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. Bandha or Bondage
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="samvara-or-stoppage.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. Samvara or Stoppage
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nirjara-or-dissipation.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. Nirjara or Dissipation
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="moksha-or-emancipation.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. Moksha or Emancipation
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="gunasthanas.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. Gunasthanas
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="jain-church.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. Jain Church
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="jain-festivals.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. Jain Festivals
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="jain-places-of-pilgrimage.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. Jain Places of Pilgrimage
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="jain-literature.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. Jain Literature
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="jain-art-and-architecture.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. Jain Art and Architecture
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-a.html" class="md-nav__link">
+<span class="md-ellipsis">
+Appendix A
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-b.html" class="md-nav__link">
+<span class="md-ellipsis">
+Appendix B
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-c.html" class="md-nav__link">
+<span class="md-ellipsis">
+Appendix C
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-d.html" class="md-nav__link">
+<span class="md-ellipsis">
+Appendix D
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-e.html" class="md-nav__link">
+<span class="md-ellipsis">
+Appendix E
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#71-the-jain-logic-and-the-nayas" class="md-nav__link">
+<span class="md-ellipsis">
+7.1 The Jain Logic and the "Nayas"
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-7-the-jain-logic-and-the-nayas">Chapter 7: The Jain Logic and the "Nayas"<a class="headerlink" href="#chapter-7-the-jain-logic-and-the-nayas" title="Permanent link">&para;</a></h1>
+<h2 id="71-the-jain-logic-and-the-nayas">7.1 The Jain Logic and the "Nayas"<a class="headerlink" href="#71-the-jain-logic-and-the-nayas" title="Permanent link">&para;</a></h2>
+<p>CHAPTER VII.</p>
+<p>THE JAIN LOGIC AND THE "NAYAS."</p>
+<p>Otner lines of Logical or Ontologtcat Inquiry —</p>
+<p>Analysis and Synthesis -tkc Nayas anJ tke Sa|&gt;tal&gt;kangi</p>
+<p>— tlic two IcinJs of Nay a— (i) tkc Noumenal anJ (ii)</p>
+<p>tke Pkenomenal — Oonsiaeration of tkc Ten SukJivisions of tke Noumenal Nay a or tke Analytic Metkod of</p>
+<p>Inquiry into tkc Ontology of Tkougkt and Form.</p>
+<p>In the forgoing discussion on the means Importance ^^ knowledge, we have seen how the Formal of the^"iV^°" Logic of the Jain philosophers differs from ^S^ptabhangi the systems of Logic belonging to other schools of thought and culture. But what we have stated in brief is not all that we know of the Jain Logic. In addition to this, it has other means of logical enquiry into the ontology of things identifying thereby logic with ontology which is of vital importance to deal with in the correct estimation of thought, form and being — a general conception of which is only attained by sense perception and the like ordinary means of knowledge. But to enter into a more detailed and complete apprehension of the actual realities which we come to conceive of through the ordinary channels in more or less indefinite forms, there are two other lines of ontological investigation which owe their origin and development to the empirical knowledge of things ; and these are (/) The Nayas and (2) The Sapta-</p>
+<p>Nay a is the bhafiH. The yf/^/ is the analytical dyoc^^s oi analytic and the Saptaontoloeical enquiry and the second is the syn- bhangisit,</p>
+<p>^ ^ ^ -^ synthetic thetical treatment of thing^s in their v^erse- "^^thod o f</p>
+<p>** study. tality of aspects for which reason this latter is called the Anekdntavdd or the Doctrine (teaching) of the Versatality of Aspects. It is these two — the Nayavdd and the Anekdntavdd — which form, as it were, the very ground-work on which the whole structure of the Jain metaphysics is safely and securely built up.</p>
+<p>To deal with Nayavdd first, Nay a is the analytical process of ontological investiga- Definition and ^function tion helping us to dive deep into the net- work ^^ ^he iVaya. of inter-related parts of the thing known through the ordinary means of knowledge and select, as well, one or the other attribute from the innumerable attributes, the aggregate of which makes up the being and expression of the said known thing with a view of interpreting and understanding the selected attribute for a correct and complete conception of the ontology of the same. Thus a Naya^ it is clear, predicates one of the innumerable attributes of a thing Whatconsti- without denvinof the rest ; for, wherever it tutes t h e j ^ fallacy in does SO inolvingf a denial of the rest of the attributes, it is no longer a naya proper but a naydbkAsa {^^^^^) or fallacy involved in the analytical reasoning.</p>
+<p>Now there are two kinds of this analytical reasoning. One is the Dravydrthika Naya or Noumenal Naya, and the other is the</p>
+<p>Parydydrthika Naya or the Phenomenal</p>
+<p>Naya.</p>
+<p>I. THE NOUMENAL NAFA.</p>
+<p>The Dravydrthika or Noumenal Naya is ThcNoume- |.|^^j. pj-ocess of the analytical enquiry which nal Naya. ^ / i / which has for its subject-matter the substratum or the noumenon of a thing.</p>
+<p>But what is Dravya or Noumenon ?</p>
+<p>Dravya is what persists in and through its qualities and changes (^^ and xkm) which are but outward appearances of the same.</p>
+<p>We can well take Dravya, therefore, for the substantial entity or reality {^), which is Noumenon thus discernible by the eye of reason to is the Object of Reason and exist behind its appearances or phenomena. Phenomenon, of Sense. Hence, while ^phenomena or parydyas enter into experience in the form of sensation and feeling, the substantial reality (fli^or^sn) has to be filled in by rational thought, so to speak, as neccessary to explain and understand them. Thus Dravya or Noumenon is the object of reason in contra-distinction with parydyas or phenomena which are but objects of sense.</p>
+<p>Such being the subtle difference and distinction between Dravya (Noumenon)</p>
+<p>Ten kinds and Parydyas (Phenomena) according to ofNoumenal</p>
+<p>Nay a viz; — the Jain philosophy, there are various ways of analytically enquiring into the metaphysics of a thing which have been for convenience' sake classified under ten different forms, viz, —</p>
+<p>(i) Anvaya dravydrthika — deals directly with referenceto that feature of thething which ... jinvava constitutes the universal characteristic indica- thika-^ tion of the same. We cannot, for instance, know a substance without knowing its qualities or modalities at the same time; nor qualities or modalities without an underlying substance : lor a substance without quality or modality is as unthinkable as the quality or modality without a substance.</p>
+<p>(ii) Svadravyddi grdhaka — has for its (//) Svadra- Subject matter those particularising aspects vyd di ^ r a- ^ , . . , , , i • i • haka-- of a thuig HI and through which it asserts its existing individuality as distinct and separate from what it is not. A particular thing does not assert itself as such simply by the virtue of its substance, the abode of its many qualities and modalities ; but it asserts its own individuality as such equally through its own locality of existence, ih^ period its of coming into existence and the 7node of its existence. For instance, when we know that 'there is the jar,' we do not simply know that the jar of clay or of any other particular substance whereof it has been manufactured is there ; but we know as w^ell xX^e particular locality (^^of) where the jar stands, the particular period of time (^%^ when the jar is said to have come into existence and the particular mode (^*TI^), capacity, colour and the like in and through which the jar has been asserting its own existence and individuality as distinct and separate from all others that lie around it. Thus it is evident that a finite thing asserts its own individuality in and through (i) its own substance (^?c5i); (ii) its own period of existence in time (^^[^); (iii) its own locality of existence in space (^^^) ; and (iv) its own mode of existence (^&gt;n^). And these are the four particularising elements which the sadravyddi grAhaka nay a deals with.</p>
+<p>(iii) Parodravyddi grAhaka — is the negative method of studying the metaphi- {iii) Paralira V y a di cal aspect of a finite thing with the light of grdkaka — what is other than itself. Every finite thing, because it is finite, must stand in relation to what gives limit to it by reason of which the distinction, determination and finitude of the thing is marked out from its surroundings contributing to the individuality of the same. To amplify the import, a particular thing surely stands in relation to other things in its neighbourhood in sharp contrast to the four particularising elements of which the individuality of the thincr in question is marked out. Now when the particularising elements of these others which surround the thing in question, predominate in our minds and give tone and colouration to our consciousness, the entity as well as the individuality of the latter is lost sight of by certain psychological processes, making the same sink into subconscious regions for the time being. And it is thus clear that when we say, 'there the jar exists', the jar, we mean to say, exists only as such in so far its own particularising elements are concerned ; but it enters into a nullity, as it were, the moment our minds, by a movement of thought, become occupied with the four particularising elements of those other things which surround the jar for which reason they are said to be but negations of the jar.</p>
+<p>(iv) Parama bkdva grdhaka — is the ontobkdva%T7- logical enquiry taking into consideration the supremely outstanding feature of a thing which is singular and unique in its characteristic indcation. For instance, consciousness is the supremely outstanding and unique quality of the soul in as much as it is not to be found in anything else but soul.</p>
+<p>(v) Kramopddki nirapeksha suddka etc. — means the consideration of a thing purely in regard to its noumenal aspect in quite dis- (v) Karmorerard of the changes and variations it under- P e k s h a pddki nirasuddha etcgoes by the virtue of its own karma. From this point of view all living beings are, spiritually speaking, pure souls constitutionally free from all taint or blemishes.</p>
+<p>(vi ' Utpdda vyaya gotmatve sattd grdhaka suddha etc. — takes into consideration the ^^^ Uipa(i&lt;^ vyaya goupersisting element of a thing. A thing '^Ta/a"t</p>
+<p>, '^ri T ^^ s V d d h a undergoes a variety ot changes. Ice melts etcdown into water ; water evaporates up into vapour. Nevertheless, we know that inspite of all these changes, nothing is lost. Whatever form it may take, still the substance maintains itself through and through. Thus all through these transformations there is an element which persists, and it is this persisting reality which forms the subject matter of the present form of enquiry.</p>
+<p>(vii) Bheda kalpand nirapeksha — treats substance as non-different from its qualities ^^^a l fa^n^d and variations in and through which it '^'^^^^ ^^^~ manifests itself.</p>
+<p>(viii) Kramopddhi sdpekska asudha — means taking the thing into consideration under the immediately present external mode (viii) Kraino- r . . , r i • pddhi sapek- ^^ ^^s appearance as ni the case of taknig a shaasiidha--— .. . . r r • ir redhot piece iron for hre itself ; or taking a man to be insane for the temporary fit of insanity he has displayed for the moment.</p>
+<p>(ix) UtpMa vydya sdpekska sat id (ix) Utpdaa- orhaka asuddha — implies takinp- a thingvyaya sapek- * r &amp; &amp; sha sattd jj^ j^g tripartite aspects of oripination, desg r h d k a- ^ ^ ^ ' asuddha— truction and permanence at one and the same time ; as in the case of casting a gold necklace into the mould of a bracelet, the substance remaining the same substance all through the time, involving, as it does, in it the idea of the origination of the bracelet from the destruction of the necklace, gold remaining essentially the same all through.</p>
+<p>Bheda kalpand sdpekska asuddha — is the Bheda kal- consideration of the thing after resolving it pand sdpekska asuddha. tl;ii-ough the processes of mental abstraction into substance and quality, though the two are really non-different and inseparable from each other: for instance, consciousness is the essential quality of the soul ; but we often draw a line of distinction between consciousness and soul in our ordinary parlance when we say, ''the soul's consciousness," or ''conciousness of the soul", though soul is non different from consciousness or the latter from the former.</p>
+<p>ON FAR FA FAS.</p>
+<p>Before we come to the discussion of the second class of Naya known as the Parydydrthika, it is imperative that we must have a clear understanding of what we mean by a parydya.</p>
+<p>A parydya is but a mood or state of Definition of being. Or whatever has origin and end P^ ry dy 2, or destruction in time is parydya. The ripples in waters or the surging waves ruffling the vast expanse of the ocean are but typical illustrations of what is really meant by parydya.</p>
+<p>Such being the nature of Parydyas, they are but phenomena or appearances and -as Classification</p>
+<p>*■ *■ ^ of Paryayas such they must be appearances of something with which they stand in certain relations. Following up the character of these relations, the Jain sages have classified parydyas primarily into (i) Sahabhdvi and (ii) Kranmbhdbi.</p>
+<p>Of these two kinds of parydya, the first, {^)Sahabhavi Sakabkdvi refers to the quality which is co-existent with what it reveals ; as for example, consciousness ( ft'^i^r ) is the SahablMi parydya which is co-existent with soul, and the second, Kramabhdbi stands for the (ii) Krama- parydya proper. Kramabkdvi parydyas bhahi may be described as contingent in the sense that their presence depends on the variable circumstances so that they may differ in the same thing at different times just as happiness and misery or joy and grief which are not co-existent with the mind like consciousness but are moods which depend on the environment, the mind finds itself placed in by the virtue of its own karma.</p>
+<p>It is also interesting to note, by the way, how the Jain philosophers have otherwise classified /^rj/^y^i" as in the following : —</p>
+<p>(a) Svabhva dmvya vydnjana parydya</p>
+<p>— means substantive variation in the ultimate S V abhav a dravyavyan- constitution (^TR ^f^?:) which a thing undergoes in the course of its adaptation to the environment as we find in the cases of siddha souls whose nature differ only slightly from the ultimate and real nature of the soul which is essentially free and full of bliss.</p>
+<p>(b) Svabhdva gtma vydnjana paryAya — means variations in the natural quality (b) Svabhdva of a thing as we hnd m the case oi the janaparydva finitude of vision and imperfection of the embodied soul whose real and essential quality consists in the infinitude of vision and perfection which become manifest of themselves in the pure and disembodied state of beinor on the attainment of Freedom.</p>
+<p>(c) Bibkdva dravya vydnjana paryAya — is an accidental variation in the general (c) Bibhdva</p>
+<p>, dravyavydnconstitution of a substance as is observed in janaparpaya the soul's transmigrations through various kinds of organic beings.</p>
+<p>(d) Bibhdvx guna vydnjana. paryAya — means an accidental variation in the form of</p>
+<p>. (d) Bibhdva knowledge which is but a quality of soul, gunavydnjanaparydya as in the case of matijndn and the like as distinguished from the immediate intuitive knowledge possible to the kevalms only.<sup id="fnref:p149-1"><a class="footnote-ref" href="#fn:p149-1">1</a></sup></p>
+<p>fication is also applicable with equal logic to the inorganic world of pudgal-rndXitr,</p>
+<p>(a) Indivisible atoms or electrons are examples of the first kind of classifications as applied in the non-living world.</p>
+<p>(b) Each kind of colour, smell, taste and two non-conflicting sensations of touch are but instances of the second class of variation in the non-living.</p>
+<p>(c) The binary and tertiary compounds of the /x/^*^/- matter are illustrations of the third kind of variation.</p>
+<p>(d) Chemical compounds stand for the fourth.</p>
+<p>In fine, it is also to be noted that Unity Unity, Varie- (^^&lt;3) and Variety (i^Tcr^) are but modes of tv etc are but Other dippQ'drdLncc— Pal ydy a. [/nity is complete modes or . i rr • • • r^ '^ Parydyas. I deittity dino. Variety consists in Differences ox feature. Combination (^^t^). Configuration</p>
+<p>(WT'fX Division (f^4Tm), Number (^|FTT).</p>
+<p>Newness and Oldness under the influence of time are but other characteristic indications of parydya or phenomenon. For it is said, —</p>
+<p>SUBSTANCE AND QUALITY.</p>
+<p>From the above classification of Parydyas into Sahabhdvi and Kramabhdvi, we are constrained to discuss, in brief, qualities and attributes as distinguished from substances. For without having made our ideas and notions about quality and substance pretty clear, it would be difficult for us to understand and appreciate the utility and importance of Naya as applied in the study of the phenomenology of thought and being.</p>
+<p>Substance, as we have seen, is what has some degree of independent existence of</p>
+<p>. . Substan'ce its own, preserving itself as it does by and quality distinguished reacting on and resisting other things. This power of self-preservation constitutes the essence or reality (^BtTT) of the thing and. manifests itself in the different effects which it produces by re-acting on other things. And the powers of re-action which thus manifest themselves in producing effects in other things are known as qualities or properties of the thing and are represented in terms of the effects they produce. To illustrate, when a thing has the powers of occasioning in us the sensations of colour, taste, smell, weight, we say that it has the qualities of colour, smell etc., for which reason qualities are understood to be inherent in or to constitute the nature of the thing in as much as they are but different ways in which the self-preservative power which is the real essence of the thing manifests itself outwardly.</p>
+<p>But qualities of things appear to us (i) Generic ^s being of two kinds, so different that one may be described as essential and the other as non-essential. For, some of the qualities which perception reveals appear to constitute the very essence of things — qualities without which there cannot be any conception whatsoever of things as extra-mental realities and these are called generic (^1T?T*^) qualities which are common to all things and beings.</p>
+<p>The Jain sages hold that the generic qualities without which a thing becomes wholly inconcivable to us are ten in number viz ; —</p>
+<p>(i) Entity (^f^csr) — which may be described as having the characteristics of reality (^Tfl) and permanence (^^) in and through the principle of which it manifests itself as the ground for the phenomena of both the UniversaKT^XTW^ and P articular {^^^.</p>
+<p>(2) Thinghood (^g^) — may be described as the property revealed in and through the relations of the universal and particular in which objects subsist (^T?TT5?I f^^cfT^cff ^^).</p>
+<p>(3) Substantiality ( ^sg^ ) — means the power of self-preservation constituting the essence or reality (^c[) which is characteristic indication of Dravya.</p>
+<p>(4) Knowability (JT^JTc^) — may be described as the capacity of being known or measured by the means of Valid-knowledge.</p>
+<p>(5) Subtlety (^5^^^^) — may be described as the capacity of being in the state of irriducible minimum with a maximum intensity (of vibration) defying thought and speech.</p>
+<p>(6) Extension (lH^JJc^) — may be described as the property of occupying space.</p>
+<p>(7) Sensibility (^cTiTccr) — may be described as the capacity of responding to stimuli.</p>
+<p>(8) Insensibility (^^rT«Tc^) — may be described as the property incapable of giving any response to a stimulus.</p>
+<p>(9) Ponderableness ( i^TfccT ) — may be described as the quality of existing in some form or other.</p>
+<p>(10) Imponderabletiess (''^I^tTc^) — may be described as the power of existing without having any par iiculsir /orm.</p>
+<p>These are, then, the ten generic qualities of things or substances in general.</p>
+<p>But there are certain other qualities which do not appear to constitute either (ii) Specific qualities. the essence of or common to all things.</p>
+<p>Because the things may have them or be without them and yet remain essentially the same in kind for which reason these are understood to be but modifications of our consciousness and are termed as specific qualities.</p>
+<p>(i) Consciousness (^h), (ii) Vision (^aiT), Enumeration (iii) Pleasure (^^), (iv) Vigour (^^), (v) o f Specific 1 / ^ / 'x «-T^ / , •' c- 11 / Qualities a s Touch (^aj), (vi) 1 aste {^^), (vn) Smell {^^), bel onging /^» •• r^^ particular (viii) Colour (^^), (ix) Mobility (^kT^^ccT), substances. . /^ r^ 'n</p>
+<p>(x) Inertia ( fern ^^fccf ), (xi) Volumeness</p>
+<p>(^^iTT^i^f gc^), (xii) Becomingness (^iTlVf gc^),</p>
+<p>(xiii) Sensibility (^?T5TcSr), (xiv) Insensibility</p>
+<p>(^'^'tccf), (xv) Ponderableness (ij;=6^),</p>
+<p>(xvi) Imponderableness (^^?jTc8l). Of these sixteen specific properties, the ist, 2nd, 3rd, 4th, 13th, and the i6th belong to the Jivasoul ; the 5th, 6th, 7th, 8th 14th and the 15th belong the Ptidgal-^-ioms] the 9th, 14th and the 1 6th belong to the Dharmdstikdya ; the loth, 14th and the i6th belong to Adharnid stiksdya the nth, 14th and i6th ioih^Akdsh and finally the 1 2th, 14th and the i6th to K&amp;la.</p>
+<p>II. THE PHENOMENAL NAVA.</p>
+<p>Having seen what is implied by 2,pary6&gt;ya, it would be easy now to comprehend the process of analytical enquiry into parydyas or Phenomena which form the subject-matter of the Parydyarthika or Phenomenal Naya. Of these nayas the first is, —</p>
+<p>{a) Anddi nitya suddha &amp;c — is what deals with that kind of poudzalic variations,</p>
+<p>^ * {a) Anddi the series of which remaining^ unbroken from nitya suddha time without begining puts on, in consequence, the appearance of permanence, inspite of the ravages of time upon the same. As for example, the Himalayas, though time has wrought havoc on the same, yet the high mountain ranges appear ever the same from time immemorial.</p>
+<p>(IS) Sddi nitya suddhaparydrthtka &amp;c. s udTh^- — ^^^ f^** ^^^ subject such particular class of Parydrthika . . , ...... &amp;c.-r- variations as have origination in time but undergoes no subsequent transformation : as for instance, when the embodied soul enters on a liberated state of existence, it attains to a state of variation which has, as a matter of fact, a begining in time but knows no subsequent change ; because a soul once liberated cannot enter into any bondage again.</p>
+<p>(c) Sattd gounatvena utpdda vyaya ic) s at ta grdhaka nitya suddha &amp;c. — enquires into that gounatve n a utpddavyaya kind of variations which flow in rapid succesg r d h a k a nitya suddha sions of destruction and origination consisting as it does in the ever-changing character of the phenomena without looking into its permanent feature underlying the same.</p>
+<p>(d) Sattd sdpekska nitya asuddha — {d) Satta ^"^^^ ^^"''^y investigates into the origination and nitya distruction of variations but takes also into asuddha-^ • i • i • • i consideration the persisting element underlying them as well. The word parydya — variation — usually means variations in quality, modality and configuration, a thing undergoes without any reference to the substance itself which persists all through the changes and which on that account is generally left out of consideration. But here, as the persisting element is taken into consideration along with the changes in its appearances, it is called asuddha i.e. improper.</p>
+<p>(e) Kramopddki nirapeksha nitya</p>
+<p>J J, 1 1 • I 11 1 Karmopddhi suadka etc. — deals with regard only to the nirapeksha essential and real nature ot the noumenon dhaetc.</p>
+<p>nitty a s u dirrespective of the phenomenal variations it undergoes. It consists in looking into things with reference to its real nature as apart from the temporal variations which the thing might happen to undergo.</p>
+<p>(f) Kramopddki sdpeksha anitya</p>
+<p>. . . Kafmopddhi asuddha &amp;c. — is an enquiry into the tern- sdpeksha poral and perishable aspect of variations in dhaetc anitya asudso far only as they are subject to causality of karma,</p>
+<p>THE SEVEN NAYAS.</p>
+<p>It is now clear how the two nayaSy Noumenal and Phenomenal, differ from each</p>
+<p>The Seven other. The one enquires into the very</p>
+<p>Nayas. substance of a thing under consideration and the other investigates into the phenomena in and through which the substance makes its appearance to us.</p>
+<p>A Naya, as we have seen, is the standfh e^^'sund^ point of the knower. A thing can be viewed Knower. ^^ from different stand-points. And the Jain sages are of opinion that there are as many moods of statements, so many are the nayas or view-points of the knower and there are as many nayas, so many are the number of doctrines. The Jain philosophers have thought it wise, therefore, to classify these view-points into seven kinds of which the first is, —</p>
+<p>(i) Naigam — is the stand -point whence (i) Naigam. the knower takes the most general view of the thing under consideration without drawing any hard and fast line of distinction between the generic (^T^l-'cr) qualities and the specific (ftf^cf) qualities of the thing. To amplify the import, when by the word mangoe, we understand not only certain properties which specifically belong to that fruit only, but we understand as well the other qualities or properties which the mangoe has in common with fruits in general.</p>
+<p>The Ndya and the Vaisheshika schools of the east and the Realists of the west survey things from this Naigam stand -point.</p>
+<p>(2) Sangraha — is the stand-point from which only the generic qualities are taken ^ angrainto account. And though these are generally accompanied by specific qualities, yet the enquiry from this stand-point keeps in view the generic qualities only. As for instance, when by the term man, we understand not the human kind only but the whole range animal world. The S&amp;nkkya and the Adwaita schools explain things from this point of view.</p>
+<p>(3) Vydvahdra — is knowing things by the cash value. It is the pragmatical point of ^^'^^ Vydvaview from which only the specific qualities of a thing are taken into consideration without any reference to their generic qualities, independent of which the former cannot stand. It consists in taking cognizance of things only in their such effects as are most prominent, acute and hence pretty well-known. Thus by Vydvahdra naya we know things only as they affect and appear to us. The Chdrvdkas of the east and the Positivists and the Pragmatists of the west speak from this" point of view. They both measure things by their Cask Value.</p>
+<p>(4) Riju Sutra — is the position taken (vi) R i ju- , I • 1 • 11' •/ y T. Sutra. to look Straight HI to the thnig as it ts. It is important to note here that Riju-sutra does not refer to the past or future of the thing. It concerns itself only with the /r^.y^;^/ state of things and affairs. As when we know a thing, we mean thereby to know it only with reference to its present substantive state ( ■g;o5r), name</p>
+<p>(•fT^), and form (or image — ^tcc«T) without concerning ourselves as to how came it to be as such or what will it be afterwards, holding these equiries to be but wild goose chase. The Buddhists of the east and Subjective Idealists of the west take this as their stand-point.</p>
+<p>(5) Sabda — is the terminological stand- {y) Sabda. point whence the knower is in a position to recognise a thing simply by hearing the name of the same, though the etymological significance of the name might be in reference to something other than the thing referred to by the terminology used.</p>
+<p>For instance, Jiva, Atma, Soul, and Prani are synonymous terms and though these differ from one another in their etymological bearings, yet they all refer</p>
+<p>100 to the one and the same thing conventionally. Certain Conventionalists of the grammarian school in the east and the Empiricist of the west hold their own from this stand-point.</p>
+<p>(6) Sanbiruddha — is the position from which one is able to draw a hard and ruddha. fast line of distinction between the words of synonymous character and to follow up the line of enquiry in strict conformity with the niecity of distinction thus drawn. The Sabda-vddi philosophers of the east who propound the doctrine of eternal relation ( fif&lt;?l WSi"^ ) between words and their objects and the Objective Idealists of the west study from this stand-point.</p>
+<p>(7) Evambhuta — is the view-point of the knower from which one is able to bhuta. ^^^ designate a thing in strict conformity with the nature and quality as displayed by the thing to be designated ; as in the case of calling a man by the name of 'Victor for having qualified himself as such by conquering his enemies. The grammarians in general hold this point of view.</p>
+<p>lOI</p>
+<p>These are the seven famous Nayas or metaphysical view-points of looking into the nature of things. Of these, the first three, Naigam, Samgraha and Vydvahdra have for their subject-matter dravya or substance, and the remaining four beginning with Riju-sutra have for their subject-matter Parydi,yas-Y^viOvatr2L, It is important to note here that like quality (gm), mood (^HT^) also comes within the perview of Parydya with this difference only that while quality inheres in substance, mood (^41T^) inheres in both, — substance and quality.</p>
+<p>With Nayavdd ends the second part the Jain Logic, the Logic of Consistency being the first part.</p>
+<p>102</p>
+<p><em>Scan pages 138–162 of the <a href="https://archive.org/details/epitomeofjainism00naha">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p149-1">
+<p>The above is but a kind of classification of paryAyas as applied to living beings. But the As applied</p>
+<p>to Inorganic Jain philosophers hold that the same classi- world.&#160;<a class="footnote-backref" href="#fnref:p149-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-jain-theory-of-formal-logic.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 6. The Jain Theory of Formal Logic">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+6. The Jain Theory of Formal Logic
+</div>
+</div>
+</a>
+<a href="the-doctrine-of-syadvad.html" class="md-footer__link md-footer__link--next" aria-label="Next: 8. The Doctrine of Syadvad">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+8. The Doctrine of Syadvad
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
