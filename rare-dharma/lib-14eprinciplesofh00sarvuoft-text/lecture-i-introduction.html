@@ -1,0 +1,607 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-14eprinciplesofh00sarvuoft-text/lecture-i-introduction.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="lecture-ii-origin-and-growth-of-ancestor-worship.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=62df96ec17"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>LECTURE I. INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#lecture-i-introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+LECTURE I. INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">14e principles of the Hindu law of inheritance (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-principles-of-the-hindu-law-of-inheritance.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE PRINCIPLES OF THE HINDU LAW OF INHERITANCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+LECTURE I. INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="lecture-i-introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+LECTURE I. INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#lecture-i-introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+LECTURE I. INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="lecture-ii-origin-and-growth-of-ancestor-worship.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. LECTURE II. ORIGIN AND GROWTH OF ANCESTOR-WORSHIP
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iii-nature-of-sraddha-rites-persons-competent-to.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. LECTURE III. NATURE OF SRADDHA RITES. PERSONS COMPETENT TO PERFORM SRADDHA RITES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iv-sources-of-hindu-law.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. LECTURE IV. SOURCES OF HINDU LAW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-v-principles-of-succession-in-the-middle-ages.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. LECTURE V. PRINCIPLES OF SUCCESSION IN THE MIDDLE AGES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-vi-principles-of-succession-in-the-middle-ages-contd.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. LECTURE VI. PRINCIPLES OF SUCCESSION IN THE MIDDLE AGES— Contd.-
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-vii-the-modern-schools-of-hindu-law.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. LECTURE VII. THE MODERN SCHOOLS OF HINDU LAW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-viii-modern-text-writers.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. LECTURE VIII. MODERN TEXT-WRITERS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-ix-development-of-the-principles-of-succession-from.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. LECTURE IX. DEVELOPMENT OF THE PRINCIPLES OF SUCCESSION FROM THE ELEVENTH TO THE FIFTEENTH CENTURY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. LECTURE X.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xi-the-succession-of-an-adopted-son.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. LECTURE XI. THE SUCCESSION OF AN ADOPTED SON
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xii-principles-of-succession-under-the-mitakshara.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. LECTURE XII. PRINCIPLES OF SUCCESSION UNDER THE MITAKSHARA LAW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xiii-order-of-succession-under-the-mitakshara-law.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. LECTURE XIII. ORDER OF SUCCESSION UNDER THE MITAKSHARA LAW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xiv-i-under-the-dayabhaga-law.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. LECTURE XIV. I. UNDER THE DAYABHAGA LAW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xv-principles-of-succession-under-the-dayabhaga-law.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. LECTURE XV. PRINCIPLES OF SUCCESSION UNDER THE DAYABHAGA LAW.—
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xvi-law-of-succession-in-a-divided-family.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. LECTURE XVI. LAW OF SUCCESSION IN A DIVIDED FAMILY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#lecture-i-introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+LECTURE I. INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="lecture-i-introduction">LECTURE I. INTRODUCTION<a class="headerlink" href="#lecture-i-introduction" title="Permanent link">&para;</a></h1>
+<h2 id="lecture-i-introduction_1">LECTURE I. INTRODUCTION<a class="headerlink" href="#lecture-i-introduction_1" title="Permanent link">&para;</a></h2>
+<p>LECTURE I.</p>
+<p>INTRODUCTION. Scope of the ■work — Obsequial offerings and their legal bearing — Kamya</p>
+<p>SraddAa — Ancestor -worship : Its general prevalence and various symbolizatioDS — Its development among the Roman Catholics — In the form of feeding the spirits on All Souls' day — Soul-cakes— Tiieir identity with the pindas — Severance of the legal and religious aspects of obsequial offerings — Illustrated by franhalmoigne land tenure in Saxon</p>
+<p>England — The principle of which underlies the tenure of land among the Hindus — Lands originally held for spiritual services — The laws relating to funeral expenses in England and Scotland are traceable to the connection between spiritual service and rights of inheritance —</p>
+<p>This connection is still recognized by the Hindus — The Greek view of sepulchral duties — Roman sacra — Provision for obsequial expenses indispensable in Rome — Analogous Hindu custom — With the Hindus the right of inheritance is co-extensive with the obligation of performing obsequies — Failing competent heir, this obligation extends even to the king — Funeral rites — In Greece — Obolus — A similar Hindu custom mentioned in the Yayur-Yeda — Grecian rites described — Choai, or tomb-offerings — Genesia, or birthday offerings — Nekitsia, or mortuary offerings</p>
+<p>— Roman ceremonies — Silicerniutn, or funeral feast — Public feast on the anniversary of death — Worship of the manes of the departed —</p>
+<p>Persia — Peculiarity of the Parsee custom — Exposure of dead bodies —</p>
+<p>Five sacrifices — The last of these has affinity with Hindu Sraddha —</p>
+<p>Chinese funerals — Their descriptions — Their pre-eminent importance —</p>
+<p>Death rendered happy with the assurance of posthumous ceremonies —</p>
+<p>Medhurst's account — Egyptian ceremonies — Mummies — Post mortem trial</p>
+<p>— The Hindu form of ancestor-worship quite distinct from the Egyptian</p>
+<p>— Hebrews — They had nothing akin to the Hindu mode of worship</p>
+<p>— Ancestor-worship an Aryan usage — Inferred from the similarity of cereniouies performed by different nations. The subject of the present course of lectures is — Scope of</p>
+<p>^ the work. " The Xature and Origin of the S raddha Ceremonies, and the Gradual Development of the Principles of Inlieritance in the diiferent Schools of Hindu Law." 2 ANCESTOR-WORSHIP. Lectttee The first part of the subject does not at first sight — seem to be very attractive. Death and mourning, Obsequial obscquial offerings, and funeral ceremonies are seldom and their calculated to cxcitc plcasaut feelings. To the lawyer, Jesiil beari"s- however, they have a melancholy interest of their own. It will be our object to show that this interest is founded on reason, and that obsequial offerings and funeral rites are intimately connected with one of the most important branches of Hindu law. Kamya It is usual with dcvout Hindus to perform, before undertaking any important task, some mystic rites in honor of their departed ancestors. These rites are known by the rather cacophonic name of Mmya s'raddha. The spirits of the dead are solemnly invoked to bless the work which is about to be undertaken, and to give strength to the performers to accomplish the object desired. Let us follow this time-honored practice, and begin our lectures with ancestor-worship — the keystone, as it were, of the</p>
+<p>Hindu Law of Inheritance. Ancestor- Great Importaucc has been attached by almost ■worship. . . r&gt; 1 1 1 T 1 every nation to the obsequies oi the dead, dictated in the first instance by love and affection, sanctioned afterwards by religious conviction, and moulded into various forms by stubborn social necessity. Funeral customs are associated with a wide variety of sentiments, from gentle and rational sorrow, up to deification of the departed ; and we owe to these customs some of the most mao-nificent fruits of architectural</p>
+<p>ITS GENERAL PREVALENCE 0 genius and labour. The Pyramids of Egypt, the Lecture Castle of St. Angelo, and the Taj of Agra speak of — undying affection, gratitude, and veneration for those we loved and revered. The temples dedicated to patron saints also bear testimony to the religious care and reverence with which the hallowed memories of the dead were preserved in every part of the world. These tombs and temples are now the honored heirlooms of humanity, and form an essential part of the necessary conditions of civilized existence. They are the visible representations of the inner sentiments of love and respect for those who have left us never to return. Are these not symbols of ancestor- worship ? Strictly speaking, they are not so. These orrand and maojiificent buildino^s were not in every instance erected by descendants to perpetuate the memory of their beloved ancestors ; but the central elements of ancestor-worship can be clearly discerned in the feelings which dictated the erection of these standing monuments of affectionate remembrance. Abundant evidence can be gathered from historical its jrenerai prevaleace, records to show that ancestor-worship has existed from a very remote period. It existed among the Greeks and the Eomans, the ancient Persians and the Egyptians, as well as among the Teutons and the Celts ; and it is practised to this day by the modern Chinese and by all pious Hindus. Even the and various repressive influence of Christianity has not been tious.'' '^^ 4 AND VARIOUS SYMBOLIZATIONS. Lecture able to stamp it out in civilized Europe. What are — the offerings of flowers upon the graves of friends and relatives and parents, but an indication of the sentiments which originated the solemn institution of ancestor- worship. The decorations of graves and tombstones also point in the same direction. The portraits of dead parents are calculated to excite feelings akin to those which are associated with the worship of ancestors. The dead parents are often figured in the minds as real beings who exercise a beneficial influence over the conduct of their living descendants. The dying injunctions of these parents acquire all the force of sacred obligations, and the shades of the departed are fancied as following their descendants wherever they go, and however they may be engaged in the various occupations of life.</p>
+<p>The dead ancestors are considered as guardian angels, who warn their descendants of dano-ers to come, and rescue them from perils in which they are involved.</p>
+<p>The manes among Protestants do not receive divine honors, it is true, but the sentiments with which they are regarded are allied in every respect to those connected with ancestor-worship. The souls of the departed are with them actual spirits, who take a deep interest in all the transactions in which their descendants may be concerned. In short, this belief is nothing more or less than that which is at the root of ancestor-worship.^<sup id="fnref:p36-1"><a class="footnote-ref" href="#fn:p36-1">1</a></sup></p>
+<p>ITS DEVELOPMENT 5</p>
+<p>This is the feeling in Protestant Europe. It lecture takes a much more developed form amonsf Roman —</p>
+<p>^ ° Its tlevel- Catholics. The chapels over the dead, and the ^p'^^"'.</p>
+<p>*^ ' anioiij; the prayers to the dead, are only different shapes ofcatiloHcs. ancestor-worship. When a dead ancestor is thought not to be in purgator}% prayers, we are told, are offered up to them for intercession. A Hindu, or a Chinese, does nothing more. The chapels over the dead constantly remind the worshippers of the souls of the departed for whose benefit they have been erected. *' If erecting a chapel to the virgin," says Herbert Spencer, "is an act of worship, then the sentiment of worship cannot be wholly absent if the erected chapel is over a dead parent." The sanctified remains are there rousing religious sentiments closely related to ancestor-worship/ But this is not all. The custom of feeding the in tiie form . , . of feeiliiiij spu-its, both annually and at other times, affords an ^^e spirita indisputable proof of the existence of ancestor-worship among the Gathohcs of EurojDe. We refer to the feasts held on All Souls' day in various parts on au of Eurojje, both among Teutons and Celts. The ^ayobject of the festival, it is stated, is to alleviate the sufferings of the souls in purgatory, by prayers and almsgiving. The origin of this festival is thus related: " A pilgrim returning from the Holy Land, was compelled by a storm to land on a rocky island somewhere between Sicily and Thessalonica. Here<sup id="fnref:p37-1"><a class="footnote-ref" href="#fn:p37-1">2</a></sup> 6 AMOXG ROMAN CATHOLICS. lectube he found a hermit, who told him that, amon&lt;T the — chfFs of the island, was situated the opening into the under-world through which huge flames ascended, and the groans and cries of souls tormented by evil ano-els were audible. The hermit had also frequently heard the complaints and imprecations of the devils at the number of souls that were torn from them by the prayers and alms of the pious. The pilgrim acquainted his Abbot with the facts which had come to his knowledge, and the</p>
+<p>Abbot thereupon appointed the day after 'All-Saints'</p>
+<p>to be kept in his monastery as an annual festival for ' All Souls.' " This observance is adopted by the whole Catholic world ; but the theological account of the oris^in of the festival cannot conceal the fact that the feast of All Souls, in which the spirits of the dead are annually fed, is a relic of an earlier institution, and is now incorporated with Christian rites, and is sanctioned by the canons of the Catholic church. We may remark by the way that the festival of All Souls corresponds to the 'pitri pinda yajna of the Hindus. Soul-cakes. In some parts of the west of England, it is still the custom, we read, for the village children to go round to all their neighbours soulmg, as they call it, collecting small contributions, and singing the following verses</p>
+<p>SOUL-CAKES. 7</p>
+<p>One for Peter, two for Paul, Lectube</p>
+<p>Three for them who made ns all. I.</p>
+<p>Soul ! soul I for an apple or two;</p>
+<p>If you have got no apples, pears will do.</p>
+<p>Up with your kettle, and down with your pan;</p>
+<p>Give me a good big one, and I'll be gone.</p>
+<p>We do not ^o beyond the limits of reason, if we Their iden-</p>
+<p>^ -^ ' tity with affirm that the soul-cakes referred to in the verses ttie/&gt;»»das. quoted above are jpindas, which are still presented by the Hindus to the souls of the deceased. The ceremonies attending the presentation of the soul-cakes have been discontinued by the edicts of the Christian church, but the original pinda remains to remind us of the original institution which was universally adopted by the Aryan world, and carried by the Aryan immigrants to different parts of the world from their common home in the plains of Central Asia. In Christian countries the legal obligation and the Severance of the legal reliorious duty of performing; the obsequies of deceased and reiirelatives have ceased to be blended. The point ofPf^'^***</p>
+<p>■i obsequial development at which law breaks away from religion *^*^""°^- has been passed, but we are not quite prepared to admit that every trace of the intimate relation which once existed between them has entirely disappeared from the jurisprudence of modern Europe. We still find signs which lead us to suppose that at one time the connection was inseparable, and that it is only the spirit of utility, guided by reformed religious faith, which has loosened the bonds which once subsisted between the legal obligation and the 8 FRANKALMOIGNE. Lecture religious duty of celebrating the obsequial rites of — deceased ancestors. Illustrated Qne of the land tenures in Saxon Eno-land was by/raii- •-' laiZteuare^^'^^'^^ by the uamc of frankalmoigne. It was a EngS tenure by which a religious corporation held lands on condition of praying for the souls of the grantor and his heirs. " By the ancient common law of</p>
+<p>England, a man could not alienate lands which came to him by descent without the consent of his heir, but he might give a part to God in free alms."</p>
+<p>The condition, as we said above, on which lands were held in frankalmoigne of the superior lord was that masses and divine services should be said for the donor and his heirs, but no other particular service was insisted upon. It was an understood thing that divine service should be performed for the deceased;</p>
+<p>but if the tenant in frankalmoigne failed to comply with this condition, the lands could not be taken away from him. They were given to him and his heirs for ever. The tenure by divine service was also of this nature ; the difference being that in the latter case the tenant was bound to render fealty, and the lord was entitled to distrain, in the event of failure to perform the service. Theprin- Amoug Hiudus all immovable property may ^vhicl^un- be said to be held in frankalmoigne. The Hindu dcilics the , t t nil' tenure of heir, or the tenant in Indian frankalmoigne, is iiiad"?''^ bound by law and religion to present soul-cakes to the relative from whom he inherits the pro-</p>
+<p>FRANKALMOIGNE. 9 perty. As in frankalmoigne lands could not be Lecturb taken away from the donees once they were vested — in them, so the Hindu heir cannot be deprived of the inherited property, even on failure of the original condition upon which it descended to him. Once the title is created, it is indubitable, and no subsequent act or omission of the heir can divest him of the property to which he is now lawfully entitled.</p>
+<p>The tenure in frankalmoiqne then furnishes a clear Lands ori-</p>
+<p>■^ ^ ^ gi.ially proof of the fact that there was a time when lands ^^]' f^f ^ spiritual were held on condition of rendering spiritual services ^^»*^*=^ to the donor. This was not a feudal tenure ; it might be called a spiritual tenure of land. Spuitual tenures are not the exception, but the rule in India.</p>
+<p>The law reojulatinsf funeral expenses in Eno-land The laws</p>
+<p>° ° ^ ° relating to and Scotland shows that the connection between the ^"nerai expenses duty of performing the obsequies, and the right of {"nJ^afid inheriting the property of a deceased relative, has not arTtraceyet been entirely severed. It does not, of course, exist connectioa between in that victor in which it is met with in India ; but spiritual</p>
+<p>*-• -' service a ad nevertheless connection does exist, and the heir is ^eiu^ce. bound by law to comply with certain conditions which are inseparable from his tenure of the inherited property. " Funeral expenses are a privileged debt, allowed before all other debts and charges, both in England and in Scotland. If the parties primaiily liable neglect the duty of giving decent burial to the dead, a stranger may do so, and claim reimbursement out of his effects, before all others having rights, 10 GREEK SEPULCHRAL DUTIES. Lecture whether heirs or executors." Reformed notions of — religion and spiritual duty have changed the primitive ideas about spiritual benefits, and produced an order of thino;s foreim to the reliorious Government</p>
+<p>CD CD O of the ancient world. This con- ]3ut tiie central element found in the theory of nection is &gt;' «Vze/by ^' spiritual benefits, which regulates the devolution of dus. '"" property among Hindus, forms an essential part of the law relating to funeral expenses in England and</p>
+<p>Scotland. The Greek i' Sepulcliral duties," says Grote, " were sacred beview 01 se- &gt;- ' J ^ duties?^ yond all others in the eyes of a Greek." The dead had, as it were, a legal and a moral claim to obsequial rites.</p>
+<p>If these were not rightly performed, the souls of the dead wandered disconsolate, and could not taste the joys of the Elysian abode. By one of the laws of</p>
+<p>Solon, children who were released from all other obligations to unworthy parents, were nevertheless bound to perform their funeral rites. Those who neglected to perform this last act of duty, were condemned to eternal infamy. It was a grave charge against the moral character of a man that he failed to celebrate the obsequies of his relatives. Children could be prosecuted for neglecting this solemn duty, just as they were liable to criminal prosecution, if they neglected to support their parents who were incapable of earning a livelihood. The first obligation of an heir was to perform the customary funeral rites. If no money was left, the relatives were still bound to</p>
+<p>ROMAN SACRA. 11 celebrate the obsequies. K they failed to do so, the Lecture Government could, after jrivino: wamino:, cause the — ftineral rites to be duly performed, and then compel the nearest of kin to pay double the expenses. When a rich man died, his nearest relatives hastened to pay respect to his remains, probably to raise a presumption of then* being the rightful heirs. The obsequial rites among the Greeks, as we will show, were held periodically, and the heirs were bound to duly perform them at the appointed times. The due performance of the ceremonies was an incident of property and the claim of the dead upon their heirs was sanctioned by the law of the country. Great care was taken by the civQ law to make Roman sacra, due provision for the performance of the sacra of the Romans. These sacra were sacrifices and ceremonies held iu honor of deceased ancestors. They were famUy rites, which every member of the family was obHged to perform in honor of the dead. Xo adoption in the family could take place, unless proper arrangements were made for the celebration of the sacra of the family, from which the adoptive son was taken, and no testament was allowed to distribute an inheritance unless the different co-heirs aofreed to share in due proportions the expenses of the sacra of the family. It was the custom in Rome to reser^'e a certain sum Provision for obseof money for the obsequial rites of the deceased. IfquiaUx-</p>
+<p>•' ^ penses inno such provision was made by the deceased himself "^^^^^^</p>
+<p>HERITABLE RIGHT Lecture d-uring his lifetime, the duty of paying the expenses ^^^— — and of celebrating the rites devolved upon the heir, ^'*'"®' to whom the property was left ; and in the event of his dying without a will, this duty devolved upon his relatives, according to their order of succession to the property.^ Analogous Thcrc docs Hot sccm to have been much difference Hindu custom. j[jj^ ]^[^ respect between the Roman and the Hindu system. " He who inherits the property," says</p>
+<p>Yishnu, " shall also offer the funeral cake. A son must present this cake, even if he does not get any portion of his father's property." By the law of the</p>
+<p>Romans also a son was compelled to pay homage to his deceased father, in the shape of certain funeral ceremonies, even if he did not obtain any property from him. The Hindu system went further, and laid it down as an imperative rule, that the right to in- With the herit a dead man's property is exactly co-extensive Hindus the x l j j hfritanU"" ^^^^ the duty of performing his obsequies. The ten'l'ive'^' dcvolutioH of property depends upon the competence obligation to perform the obsequial rites of the deceased. They of performing obse- cannot be separated. He who is entitled to celebrate quies. ^ these rites, is also entitled to inherit the property;</p>
+<p>and he who gets the property must perform the funeral rites of the last owner. If there are no relatives who are legally competent to perform them, the Failing law of succcssioH does not apply, and the property hei^ftws escheats to the Crown. The king takes the property obligation<sup id="fnref:p44-1"><a class="footnote-ref" href="#fn:p44-1">3</a></sup></p>
+<p>AJIONG mXDUS. ISr as an heir, and as such, is also bound to discharge all Lectcbe the oblio:ations of an heir. He must cause the last — -- o extends rites to be performed for the deceased, and must also I'i^g/® '^® see that they are periodically celebrated on the appointed days. The '• water " and "the cake " are essentially necessary for the lasting peace of the soul of the deceased, and he who inherits his property must perform ceremonies which would conduce to his spiritual welfare. Hindu law has thus inseparably connected the duty of presenting the " water " and •' the cake " with the right of inheritance, and this makes it absolutely necessary that a clear conception should be gained of the sraddha rites which form the basis of the Hindu law of inheritance. Before we come, however, to the description of the Funeral funeral ceremonies as they exist among the Hiudus, let us take a rapid survey of funeral rites as they existed among the different nations of the ancient world. We first come to the classic fields of ancient in Greece. Greece. The Greeks either buried or burnt their dead. It was common to anoint the body, to croYm it with flowers, and then to layit on a bed of state, before performing the holy rites of cremation. On the third day after death, it was taken outside the town before sunrise by the fi-iends of the deceased, and there those rites were performed, without the due performance of which the soul of the departed would 1 4 FUNERAL RITES IN GREECE. Lecture not be allowed to dwell with the blessed, and live at — ease and in abundance among innocent pleasures in the fields of Elysium. Oboius. Before consigning the dead body to the purifying flames, an oboius was put into its mouth for Charon, and a honey-cake for Cerberus, All those who took part in these ceremonies were considered as polluted, and had to perform rites of purification before they could again be admitted into the temple of the gods. A similar Puttius^ the obolus into the mouth of the corpse, Hindu cus- ^ ' SeTin" corresponded, it should be remarked, to the Hindu cus- Veda.''^ "'^' torn mentioned in the Yayur-Veda of placing a piece of gold in the open mouth of the deceased, with what object it is difficult to imagine. When a man undertakes a long journey, he supplies himself with ample funds to meet his travelling expenses. When the deceased was about to start upon a journey to that distant land, " from whose bourne no traveller returns," it was but natural for his aficctionate relatives to provide for his comforts on the way, and as gold can command all the comforts we require, what could be more reasonable than to place a piece of gold in the hands of the traveller. Grecian Xo rctum from this diocression. On the third day rites de- ^ *' scribed, after death, the Greeks offered a sacrifice to the dead called trita. The other sacrifices^ and ceremonies which followed the funeral were known as trita, ennata, triakades, enagismata, and choai. The principal sacri-<sup id="fnref:p46-1"><a class="footnote-ref" href="#fn:p46-1">4</a></sup></p>
+<p>MORTUARY OFFERINGS. 15 fice to the dead was on the ninth day, called ennata. Lecture The mourning for the dead appears to have lasted till — the thirteenth day after the funeral, on which day sacrifices were again offered. At Sparta the time of mourning was limited to eleven days. During the time of mourning it was considered indecorous for the relatives of the deceased to apj^ear in public; they were accustomed to wear a black dress, and in ancient times cut oft' their hair as a sisTi of srrief. The tombs were preserved by the family to which ^'&gt;^^ "^ they belonged with the greatest care, and were re- &lt;&gt;ff«""s*- garded as among the strongest ties which attached a man to his native land. On certain days the tombs were crowned with flowers, and offerings were made to the dead, consisting of garlands of flowers and various other things. The act of offering these presents was called enagizein, and the offerings tli emselves enagismata, or more commonly choai. The genesia, we quote Dr. Smith, mentioned by Genista, or Herodotus, appear to have consisted of offerings of °^^""°*- the same kind which were presented on the anniversary of the birthday of the deceased. The neJcusia yei-usia, or</p>
+<p>•' . •' mortuary were, probably, the offei-ings on the anniversary of the offerings, day of death, when meals were presented to the dead and burnt. The Roman ceremonies were analogous. Inhumation was practised in the earlier aaes ; but R^man lie:i.</p>
+<p>ceremotowards the close of the Republic, and during the "" first four centuries of the Empire, the body was 16 ROMAN CEREMONIES. Lecture usually consumed by fire and the ashes consigned to — the tomb in an urn. When the whole was consumed, the glowing embers were extinguished with wine, the charred bones were collected*, sprinkled first with wine, then with milk, dried with a linen cloth, mixed with costly perfumes, and enclosed in an urn, which was deposited in one of the niches arranged in regular rows in the interior of the family tomb/</p>
+<p>The preparation of the body for burial or cremation was performed by a hired body of men. The corpse was dressed in its best attire : if a magistrate, in official robes ; and if he had, while alive, been crowned, then wearing the crown. In early times the burial took place at night, but in later times this was the practice only of the poor, who could not aff*ord a funeral display. On the eighth day the body was carried to the grave in a stone coffin on a wooden, or in some cases a golden bier, amid music and lamentation, and sometimes mimic representations of the life and merits of the deceased by professional players. The sons of the deceased went with their heads veiled, and the women beat their breasts and lacerated their cheeks. When the body was burnt, oil, perfumes, ornaments, and everything supposed to be agreeable to the deceased were thrown into the fire. On returning from the funeral, friends were purified by sprinkling themselves with holy water, or stepping over a fire. There were days set apart<sup id="fnref:p48-1"><a class="footnote-ref" href="#fn:p48-1">5</a></sup></p>
+<p>PARENTALIA. 17 for the purification of the family. The mourning Lecture and the solemnities connected with the dead lasted for — niue days after the funeral; at the end of which time a sacrifice was perfonned called novendiale; and we also read that nine days after cremation a repast called coena feralis was placed beside the tomb, and of this the manes were supposed to partake. A feast was given in honor of the dead, but it is uncertain on what day. It sometimes appears to have been given at the time of the funeral, sometimes on the novendiale, and sometimes later. The suicernium, or name of silicemium was given to this feast. funeral After the fimeral of sreat men, there was, in addi- Public feast on the tion to the feast for the friends of the deceased, a*""'^"- sarj- of distribution of raw meat to the people, and sometimes '^^^^ a public banquet. Public feasts and ftmeral games were sometimes given on the anniversary of funerals. At all banquets iu honor of the dead, the guests were dressed in white.</p>
+<p>The Romans, like the Greeks, were accustomed to worship of the visit the tombs of their relatives at certain periods, ^^^^^ &lt;&gt;*</p>
+<p>^ ' thedeand to offer them sacrifices and various gifts. Xhe^*^'^ manes were regarded as gods, and were worshipped with divine honors. At certain seasons which were looked upon as sacred days, sacrifices were offered to the spirits of the departed. An annual festival, which belonged to all the manes m. general, was celebrated on the 19th of February, under the name o^feralia or parentalia, because it was the duty of children and 18 PARSEE CEREMONIES. Lectuee heirs to offer sacrifices to the shades of their parents — and benefactors/ Persia. Anccstor-worship existed in ancient Persia, and is practised to this day by the Parsees of Bombay. The</p>
+<p>Parsees are descendants of the ancient Persians, who were expelled from Persia by the Mahomedan conquerors. Their religion, says an eminent scholar as delivered in its original purity by their Prophet</p>
+<p>Zoroaster, and as propounded in the Zend-Avesta, is monotheistic, or perhaps rather pantheistic, in spite of its philosophical dualism, and in spite of its apparent worship of fire and the elements, regarded as visible representations of the deity. Its morality, we are told, is summed up in three precepts of two words each — "good thoughts," "good words," "good deeds;" of which the Parsee is constantly reminded by the triple coil of his white cotton girdle. In its origin the Parsee system is allied to that of the Hindu</p>
+<p>Aryans, as represented in the Veda, and has much in common with the more recent Brahmanism. Peo.iiiiuity One notable peculiarity distinguishes Parseeism. Parsee Notlilug similar to its funeral rites prevails among custom.</p>
+<p>other nations. Before the Parsees remove the body from the house where the relatives are assembled, funeral prayers are recited, and the corpse is exposed to the gaze of a dog, regarded by the Parsees as a sacred Exposure animal. The dead bodies are not buried, but exposed of (lead bodies,<sup id="fnref:p50-1"><a class="footnote-ref" href="#fn:p50-1">6</a></sup></p>
+<p>FIVE SACRIFICES. 19 on an iron grating in the dakhmas, or towers of silence, lectukb to the fowls of the air, to the dew, and to the sun, — until the flesh has disappeared, and the bleaching bones fall through into a pit beneath, from which they are afterwards removed to a subterranean cavern. The mourners repeat certain gathas, and pray that the spirit of the deceased may be safely transported on the fourth day after death to its final resting-place/ fices.</p>
+<p>The sacred books of the Parsees prescribe five F'^e sacrisacrifices, which ever}^ faithful worshipper of fire is bound to perform. These are : the slaus^hterino- of animals for public or private solemnities ; prayers; the daruns sacrament, with its consecrated bread and wine, in honor of the founder of the law ; the sacrifice of expiation, consisting either of flagellation, or gifts to the priest ; and lastly, the sacrijice far the souls of the dead. The sacrifices for the dead resem- n.e last ble the sraddhas of the Hindus. On reading the hlsaai^- sraddha. prayers calling upon the spirits of deceased ancestors, """'« we are struck by the resemblance they bear to the Vaidic mantras recited by Hindu priests on those solemn occasions when funeral oblations are presented to the souls of the dead. It is but natural that there should be greater resemblance between the Zoroastrian and the Vaidic ceremonies, than between the Hindu and the Greek funeral rites. The ancestors of the ancient Persians and those of the Vedic Aryans dwelt for a long time together, before a reliijious<sup id="fnref:p51-1"><a class="footnote-ref" href="#fn:p51-1">7</a></sup> 20 CHINESE FUNERALS. Lecture schism separated them from each other. They shared — common beliefs and common traditions, and it is reasonable to expect that the two religious systems should have much in common. The Parsees have apparently the same respect for the spirits of the departed, who were also called pitaras, as the Hindus have for their ancestors. Sraddhas were as familiar to the ancient Persians as they are to the</p>
+<p>Hindus of the present day. SieS. I^ ^^^ been supposed that the Chinese and the</p>
+<p>Hindus are the only two nations of the present age which celebrate Sraddha ceremonies in honor of their departed ancestors. We have seen that the Parsees also perform ceremonies which are analogous to the</p>
+<p>Sraddha rites. The Chinese funeral sacrifices have many points in common with those prescribed by the</p>
+<p>Hindu S'astras. It is difficult to imagine from what sources the Chinese could have borrowed these rites.</p>
+<p>The Budhists show an aversion to these rites, and it was not possible, therefore, that the Budhist missionaries could have imported them from India. They must, therefore, have been of indigenous growth. Their de- " As soon as a Cliinesc has expired, some relation scriptiou.</p>
+<p>or friend immediately takes his coat, goes to the top of the house, and turning his face towards the north, calls as loudly as possible upon the soul of the deceased three times successively. After which, he folds up the coat and turns his face towards the south ; and then unfolds his coat again, and spreads</p>
+<p>CHINESE FUNERALS. 21 it over the deceased, there to remain three days un- Lecture touched, in expectation that his soul will resume its — former state. " There is no husiness in the life of a Chinese so Their pre-eminent important to him as his funeral; and no object of art importance or science iu which he is so interested as his coffin* A wealthy man, we are told, will spend 1,000 crowns upon this piece of vanity; a poor man will give all he is worth ; and a son is frequently known to sell himself for a slave, that he may purchase a rich coffin for his father."^</p>
+<p>" The patriarchal system of life is dear to the heart ^^^^^ ""^"^ of every Chinaman, and when his time comes to die, f|fe'),"s^r. death loses to him half its terrors if he is assured pllstVunious cerethat his sons will be present at his tomb to perform monies. the customary rites, and to offer the prescribed sacrifices. It is the firm belief of every Chinaman that the peace of his soul entirely dej^ends on the due celebration of these posthumous observances."</p>
+<p>The followins^ curious particulars related by the Me.ihurst's eminent missionary Medhurst will be read with in-</p>
+<p>^ _ account.</p>
+<p>terest : —</p>
+<p>" According to the precepts of Confucius, children are bound to sacrifice to their deceased ancestors; and at the anniversary of their parents' death, as well as at the feast of the tombs, all persons must present offerings to the manes of their progenitors.<sup id="fnref:p53-1"><a class="footnote-ref" href="#fn:p53-1">8</a></sup><sup id="fnref:p53-2"><a class="footnote-ref" href="#fn:p53-2">9</a></sup> 22 CHINESE FUNERALS. Lkcture propitiation, but merely for the support of the departed — individual. The ghosts are supposed to feed upon the provisions offered up, and, in consequence, forbear to annoy their descendants ; or, it may be, exert some influence in their favor. As the food, however, does not decrease in bulk after being feasted on by the spirits, the Chinese imagine that the flavour only is taken away, while the substance remains. Thus those who leave children and grandchildren are well provided for by their descendants ; but alas ! for those who happen to die without posterity. Deprived of all sustenance, they wander about in the invisible regions, cold, hungry, and destitute. The Budhists have grounded on this prevailing sentiment many super-stitious services. They induce survivors to call in their aid at almost every funeral, that the souls of their deceased relatives may be released out of purgatory. They have also got up public services for the wretched ghosts who have no posterity to provide for them. This they put forth as an entirely benevolent undertaking, and a committee is appointed to collect the funds, and lay in the necessary provisions. On the day fixed for the ceremony, stages are erected, one for the priests, and the other for the provisions. Flags and lanterns are displa37'ed near; gongs and drums beaten to give notice to the forlorn ghosts that a rich feast is provided for them ; and then the priests set to work to repeat their prayers, and move their fingers in a peculiar way, by which means they</p>
+<p>EGYPTIAN FUNERALS. 23 believe the gates of hell are opened and the hungry Lecture ghosts come forth to receive the boon. Some of the — spectators profess to be able to see through the open portals, and the scampering demons, pale and wan, with hair standing on end, and every rib discernible, hurrying up to the high table, and shouldering away the baskets of fruit and pots of rice, or whole hogs and goats, as the case may be, and returning with satisfied looks, as if they had enough to last them till the next anniversary. When the priests have gone through the service, the rabble come foi-ward, and scramble for what the spirits have left."</p>
+<p>•^ cereiuouies, The funeral ceremonies of ancient Egypt require Kirrptian only a passing notice : '"When any of their relations died, the whole Egyptian family quitted their jjlace of abode, and during sixty or seventy days, according to the rank or quality of the deceased, abstained from all the comforts of life, excepting such as were necessary to support nature."^ It is ■worthy of notice that the embalming of the body and the judgment of the dead were peculiar to the Egyptian system. Bodies were embalmed to preserve them from decay, and placed in prominent positions in dwelling-houses, or entombed in stupendous structures called pyramids. The mummies were dressed Mummies. in the habiliments of the living, and received marked respect from their descendants. They were guarded as sacred treasures ; nay more, they were often wor-</p>
+<p>' Burder. 24 POST MORTEM TRIAL, Lecture shipped as embodiments of the spirits of the dead. — For full twelve months the embalmed bodies were kept in the house, and feasts were held in their honor.</p>
+<p>After the year was over, they were taken out, and carried to the margin of a lake, where forty-two judges sat in solemn judgment upon the departed Post mor- individual. The question to be decided was, whether tern trial. ^ the merits of the individual during his lifetime were such that his remains deserved the honors of burial.</p>
+<p>All persons who brought any accusations against the dead were patiently heard, and judgment was pronounced after deliberate consideration. There were wailing and lamentation if the judgment was unfavorable; but shouts of applause rent the sky if the judges thought that the remains were worthy of the honors of burial. The body was then carried over to the other side of the lake in a boat by a ferryman called</p>
+<p>Charon. All the legends about this distinguished personage that are related in Greek and Roman mythologies had probably their origin on the banks of the Nile. The Hindu It is' to bc remarked that although the mummies form of ancestor- -^^erc oftcu treated in Eo-ypt as idols are in Hindu ■worship '-'■' '■ ?inctfrom households, they were not looked upon as gods, and tLaf^"'^' no periodical sacrifices were offered to them. Ancestors were certainly worshipped, but 7iot in such a form as in India, Greece, or Rome. The similarity between the Egyptian forms and those of India was but slight, and we have no hesitation in saying that</p>
+<p>HEBREW FUNfiBAL CEREMONIES. 25 Sraddhas. at least in the form in which we have them Lecttieb in India, were utterly unknown in Egj^t. It has — been often thought that the social and religious systems of ancient Egypt and India had many points in common, and people have even gone so far as to say that the Vedic Rishis borrowed their reUgious tenets and social customs from the priests of Isis and Osiris. We need not enter into this vexed question at present. It is enough for our purpose to say that one of the most solemn of religious sacraments, the Sraddhas of the Hindus, was not sanctioned by the spiritual regime of Egypt. India and Egypt, in this instance at least, did not meet upon conunon ground, and assist each other in framing their social and religious laws. The care which was taken of the dead, plainly showed that the gratitude of the Egyptians to their deceased relations was immortal. " Children, by seeing the preserved bodies of their ancestors, recalled to mind those virtues for which the public had honored them ; and were excited to a love of those laws which such excellent persons had left for their security." We thus see that ancestor- worship in Egypt took a shape quite distinct from that in vogue in India. Ancestor- worship did prevail in Egypt, but it was worship of a peculiar type, and we cannot institute any comparison between the Indian and the Egyptian modes of such worship. I have been often asked whether the Hindu Srad- nebrewi. dhas had any counterpart in the Hebrew funeral 26 ANCESTOR- WORSHIP Lecture ceremonies. We search in vain in the sacred books „ — of the Hebrews for any indication of ancestor-wor- They had ^ akin'uf the ^^^P ^^ ^^ same form in which we meet with it in mode^of India. Elaborate ceremonies were performed at the time of burial, but they were not of the same nature as those observed in India. The Hebrew books prescribed innumerable feasts and sacrifices, but none of them were like the Sraddhas of the Vaidic</p>
+<p>Aryans. There were burnt offerings, and peace offerings, and sin-offerings, but there were no obsequial offerings similar to those of the Hindus. The ceremonies performed in connection with the funeral honors paid to Joseph in Egypt merely followed</p>
+<p>Egyptian observances, and were not Jewish in their nature. Even these ceremonies had very little in common with the Indian rites. Whatever, therefore, might be said to the contrary, and however plausible the arguments against the theory, we are strongly disposed to think that ancestor-worship was an Aryan institution, and its outward forms Ancestor- wcrc of a pccuharly Aryan character. Ancestor-worship an Aryan worship must have arisen from the natural instinct usage. -■■ of man, and must have been developed in different forms according to the varied circumstances of the countries in which it originated. That ancestor-worship did exist in some shape or other among all the nations of the earth cannot admit of a doubt.</p>
+<p>What we simply contend for is, that the form in which ViQ meet with it in Hindustan is characteristic of</p>
+<p>AN ARYAN USAGE. 27 the Aryan race, and the Semitic modes of such worship Lectcbb had not the faintest resemblance to the obsequial offer- — ings presented by us to our departed ancestors.</p>
+<p>You will thus see that ancestor- worship was a very inferred common form of primitive worship. It was a tn- similarity</p>
+<p>■*• of cerebute of respect paid to the memory of departed ances- ™°|Jj'^^'"* tors, and was a pleasing expression of the sentiments JaSs? of love and affection which their descendants bore towards them. The lawgivers and the philosophers of ancient Greece and Rome enjoined it as a sacred duty totherisLnororeneration, and the faithful followers of the Zendavesta and the Veda practise it as a solemn rite of religion to this day. The ceremonies performed by the Aryan nations bear a striking resemblance to each other, and it is a natural inference, therefore, that the common ancestors of the Greeks and the Romans, Zoroastrians and Hindus, honored and worshipped their departed forefathers before they left their original seat at the source of the Oxus and Jaxartes. "K we find," says Cox, " that in the traditions of different Aryan tribes the same characters reappear with no other difference than that of title and local colouring, the inference is justified that a search into the mythical stores of all the Aryan tribes would disclose the same phenomenon. If our conjectures are verified here, it wiU be impossible to withstand the conclusion that these tribes must have started fi-om a common centre, and that from their ancient home<sup id="fnref:p59-1"><a class="footnote-ref" href="#fn:p59-1">10</a></sup> 28 ANCESTOE- WORSHIP AN ARYAN USAGE. Lectuee they must have carried away, if not the developed — myth, yet the quickened germ from which might spring leaves and fruits, varying in form and hue according to the soil to which it should be committed and the climate under which the plant might reach maturity."^<sup id="fnref:p60-1"><a class="footnote-ref" href="#fn:p60-1">11</a></sup></p>
+<p><em>Scan pages 33–60 of the <a href="https://archive.org/details/14eprinciplesofh00sarvuoft">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p36-1">
+<p>Spencer's Principles of Sociology.&#160;<a class="footnote-backref" href="#fnref:p36-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-1">
+<p>Spencer's Principles of Sociolog-y. Soul ! soul ! for a soul -cake; Pray good mistress, for a soul-cake.&#160;<a class="footnote-backref" href="#fnref:p37-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-1">
+<p>Smith's Greek and Roman Antiquities.&#160;<a class="footnote-backref" href="#fnref:p44-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-1">
+<p>Smith's Greek and Ilomau Antiquities.&#160;<a class="footnote-backref" href="#fnref:p46-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-1">
+<p>Ramsay's Roman Antiquities.&#160;<a class="footnote-backref" href="#fnref:p48-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-1">
+<p>Smith's Greek and Roman Antiquities, Classical Dictionary, Ency-</p>
+<p>clopaedia Britaunica, Chambers's EnoyclopaBdia, Tegg's Last Act, kc, &amp;iv.&#160;<a class="footnote-backref" href="#fnref:p50-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p51-1">
+<p>Professor Moiiier Williams.&#160;<a class="footnote-backref" href="#fnref:p51-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p53-1">
+<p>These sacrifices are not offered as an atonement or&#160;<a class="footnote-backref" href="#fnref:p53-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p53-2">
+<p>Tegg's Last Act.&#160;<a class="footnote-backref" href="#fnref:p53-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-1">
+<p>Spencer's Principles of Sociology.&#160;<a class="footnote-backref" href="#fnref:p59-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-1">
+<p>Myth. Aryan Nations, Vol. I, p, 99.&#160;<a class="footnote-backref" href="#fnref:p60-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="lecture-ii-origin-and-growth-of-ancestor-worship.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. LECTURE II. ORIGIN AND GROWTH OF ANCESTOR-WORSHIP">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. LECTURE II. ORIGIN AND GROWTH OF ANCESTOR-WORSHIP
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
