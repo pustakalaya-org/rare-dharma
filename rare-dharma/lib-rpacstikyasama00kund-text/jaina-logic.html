@@ -1,0 +1,449 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-rpacstikyasama00kund-text/jaina-logic.html">
+<link rel="prev" href="a-philosophical-introduction.html">
+<link rel="next" href="saptabhangi.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=62df96ec17"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>JAINA LOGIC - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#jaina-logic_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+JAINA LOGIC
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">rpañcstikyasamayasra (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-historical-introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE HISTORICAL INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-philosophical-introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+A PHILOSOPHICAL INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+JAINA LOGIC
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="jaina-logic.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+JAINA LOGIC
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#jaina-logic_1" class="md-nav__link">
+<span class="md-ellipsis">
+JAINA LOGIC
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="saptabhangi.html" class="md-nav__link">
+<span class="md-ellipsis">
+SAPTABHANGI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="panchastikayasama-yasara.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. paNchAstikAyasama yasAra
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii-pudgalastikaya.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER II. PUDGALASTIKAYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-on-akasa-or-space.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER ON AKASA OR SPACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nine-padarthas.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. NINE PADARTHAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-on-samvara-padartha.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER ON SAMVARA PADArTHA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#jaina-logic_1" class="md-nav__link">
+<span class="md-ellipsis">
+JAINA LOGIC
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="jaina-logic">JAINA LOGIC<a class="headerlink" href="#jaina-logic" title="Permanent link">&para;</a></h1>
+<h2 id="jaina-logic_1">JAINA LOGIC<a class="headerlink" href="#jaina-logic_1" title="Permanent link">&para;</a></h2>
+<p>JAINA LOGIC.</p>
+<p>NAYAS.</p>
+<p>The next topic relating to Jaina Logic is about "Nayas" This is the second means of understanding things, the first being "Pramdnas". All concrete things are extremely complex ; they have innumerable qualities and relations. The Reals being such complex entities, they may be examined from different aspects. This apprehension x)f a thing from a particular point of view is known as naya — an opinion or an assertion from some one aspect. Every aspect of a thing in its own way reveals the nature of that thing. Hence Naya is a means of insight into the nature of Reality. Theoretically the possible Nayas are infinite in number since the Reals have infinite qualities and relations. But writers on Jaina Logic generally speak of seven (7i dffferent Nayas. These are Naigama, Samgraha, Vyavahdra Rijitsutra, Sabda, Samabhirndha and Evambhuta. Let us try to explain these in order.</p>
+<p>NAIGAMA NAYA.</p>
+<p>This Naya seems to be somewhat obscure and is therefore differently interpreted by the Scholars. Pujyapdda in his commentary on Sutra 33 of Bk 1 Tattvdrtha Sutra, explains the Naya thus: Naigama is that which relates to the purpose or end of a course of activity. The illustrations given are: —</p>
+<p>(1) You see a person carrying water, firewood and other necessaries for cooking meals and ask him "what are you doing?" "I am cooking meals" he replies. This answer refers to the purpose or end of a series of activity. The person is not actually in the act of cooking at the time of the answer.</p>
+<p>(2) The Second illustration refers to a person who goes with an axe. When he is asked what he is about, he replies "I am to bring a wooden measure (Prastha)" He is to cut a piece of bamboo perhaps and make a prastha out of it. Here again this measure is only the purpose or end to be realised.</p>
+<p>(3) In each of the two examples "Odana" and "Prastha" "food"</p>
+<p>"measure" there is a central purpose which gives meaning to a course of conduct of some duration. The course of conduct is represented by different modes of activity at different stages. In 9pite of this difference, the whole series and also every individual item tend towards the ideal aimed at. So far therefore the general purpose or aim may be said to be present in all the different stages of the course of conduct. It is the general purpose that gives meaning to the different items nf the series and connects them into a whole. This emphasis on the teleological element which is immanent in a course of purposive activity sterns to be Naigama naya point of view.</p>
+<p>The same interpretation, with the same two illustrations of 'cooking' and making a 'measure' is adopted by SrutaScigara, the authors of a Vritti on " Tattvdrtha " called after him Srutasagareyam. The same illustrations are again found in Prameya Kamala Mdrtanda a treatise on Logic.</p>
+<p>This Naigama Naya is further sub-divided into three according to the true relations of the teleological and interpreting idea. The two illustrations refer to some present course ; hence they come under —</p>
+<p>(1) Vartamana Naigama. But there may be looking back to a past event. On the morning of Deepavali day, you may say " To-day is the Parinirvdna Kdla of Lord Mahavira." But Lord Mahavira does not attain Nirvana on that day which you are actually speaking about. The event took place several centuries ago. Yet it was on a corresponding day of that year. Because of this correspondence an event true of the day centuries ago is also associated with all such corresponding days of the subsequent years. Thus we speak, of the King's birth-day, the Darbar day every year. The assertion has meaning only because of a past event. This characteristic attribute of the present— the genuinely belonging to the past yet transferred to the present, because of an identical relation between the two is pertaining to</p>
+<p>(2) Bhuta Naigama. (Past Naigama.) Instead of looking back to the past you may look forward to a remote future. Instead of detecting in the concrete present some element which was once associated with it, you may discover in it something which is yet to he. At the sight of a prince you may hail '' Here comes His Royal Highness," The Prince is but Lion of the Royal family. He is not yet King, but is going to be one. Similarly you may speak of every Bhavyd Jiva a good soul as Siddha Jfva, a perfect soul. For somehow in the far off future Perfection will be the goal of all ; for every one is Qod in the germ.</p>
+<p>Such an assertion is true according to Bhdva Naigama— lututt Naigama.</p>
+<p>The other way of interpreting this Naigama Naya is associated with Siddhasena who is quoted by Hermann Jacobi under his translation of the Sutra 33 (referred to above) of Umasvdti's Tattvdrtha. Sri Deva Suri who is quoted by Mallishena in his' Syadvada Manjari also adopts this second view. But curiously, this is not so very prominent in Umasvdtis own Bhdshya, any how this method of interpreting the Hay* -tarts with the examination of the relation between the universal and the particular, Sdtndnya and Vishesha. For this Nyaya and Vaiseshika systems are referred to as adopting this Naigama Naya in an ekdnta manner (i e.). These two system adopt this Naya so far as they go, but push it to an unwarranted length. Sankhya and Vsddnta deny altogether Viseshas— particulars. Buddhism denies— Sdmanya universal outright. Against these two extremes the above systems recognise the importance of both. The universal by itself or the particular by self will not be able to account for a concrete thing. These will be empty abstractions. Again one cannot be derivative from and secondary to the other. The thing is an organic unity of both Sdmanya and Visesha, universal and particular. There can be no (Sdmanya) universal apart from the particular and no particular (Visesha) apart from the universal and there can be no real thing apart from either. This seems to be the fundamental Jaina view of the Real.</p>
+<p>The very same view is said to be adopted by the Nayyayikds and the Veseshikds. Therefore both the Jainas and the others adopt the Naigama point of view. But wherein the Jainas differ from the others ? It is here. No doubt Nayyayikds and Veseshikas adopt the Naigama view by maintaining that the concrete thing is the complex made up of the unversal and the particular {Sdmdnyas and Visheshds). No doubt they maintain that these two are different and therefore distinguishable. No doubt they believe each is in itself primary and not derivative. So far they agree with the Jainas. But while the Jainas believe that the distinction between Sdmanyauniversal and Visesha— particular, is true only in a relative way the Naiyaythds and the Vistshikds maintain that it is absolutely true. Sdmdnya is quite different and distinct from Visesha. It is because of this absolute difference between the two that in their hands this Naya becomes Naigamabhdsa. They are kathanchit bhinnah and not atyanta bhinnah.</p>
+<p>After explaining thus the Naigama Naya, Sri Deva Suri enumerates three species of this Naigama distinction.</p>
+<p>1.— Differentiating two qualities one from the other, e. g. existence and thought are in soul Sat chaitanyam atmani" Here Thought is differentiated from existence.</p>
+<p>2.— Differentiating two substances, e. g. Dravya is that which manifests through things and their modes,</p>
+<p>Vasttt paryayayah Dravyam"</p>
+<p>3.— Differentiating a thing from its attribute., e. g. a sensual person has only a momentary pleasure. " Kshavarnekam Sukhi Vishayasaktajiva"</p>
+<p>Thus (1) existence is spoken to be separate from Thought, (2) a thing from its mode and (3) a person as different from his pleasure. Contrast in all these cases is true only in a relative way. As we saw above the very same illustrations are reproduced by H. Jacobi in his translation.</p>
+<p>But when we attend to Mallishena, we find evidently both the interpretations given in his Syadvada Manjari. He begins by explaining Naigama Naya in the same way as Deva Suri or Siddhasena does. He refers the readers to an earlier portion of his book. When there is a discussion of the relation between Sdmdnya and Visesha. Hence he does not want to add anything further under this Naya and ends the passage by mentioning two well-known examples given in Pravachana the Divine word. What are the two examples ? He just mentions two names ; and they appear to be cryptic. But this need not be altogether helpless. His words are Pravachana Prasiddha Nilayana Prastha dristantadvya, etc., Nilayana and Prastha— are the words here. In Pujyapada we have Odana and Prastha. Instead of food and a measure we have a house and a measure. The rest is quite clear. The illustrations leave us in no doubt as to the meaning of the Naya. House-building or making a measure refers to the purpose or the ideal. It relates to "Samkalpa rndtra" as Pujyapada says.</p>
+<p>The next question we have to face is '"How does Mallishena manage to give one explanation and to bring in the illustrations pertaining to the other interpretation ? Here we must confess we are driven to conjecture. We do not know wherefrom he is quoting the examples. It may refer to an another from whom both Pujyapdda and Mallishena draw their inspiration. What justification is there for Mallishena' s attempt to bring the two views together ? The teleological element or purpose may be taken to be the common basis for both the views. In the case of house-building or measure-constructing the thing which is to be the Goal is indicated by the purpose of the individual. This purpose embodies the ideal nature of the thing which is the concrete realisation of the same. Similary the distinction between the universal and particular is purely teleological. What is particular from one point of view may be universal from another. In fact the particular is drawn out of the universal. It is through the medium of the particular that the universal expresses its nature. If you remember this point then it is clear to us that the distinction entirely depends upon the purpose in view. It is this purposive nature that brings the two views together. What are apparently divergent have this common foundation. Perhaps Mallishena had this in his mind when he interpreted the Naigama one way and illustrated it in the other way. This compromise is offered as a provisional suggestion.</p>
+<p>(ii.) Samgraha Saya : The next Naya is the class point of view. The nature of things as understood by the Jaina System is such that there is a similarity and identity among a number of individuals.</p>
+<p>These individuals naturally fall into appropriate classes. When we consider them as individuals belonging to a class, our attention is directed to the underlying similarity to the exclusion of their individual and proper characteristics. From this underlying principle of classification we may consider the individuals as a whole and a Unity. Here again the unity is only relatively true. The unity here rests on the underlying similarity among the number of individuals brought under the same class. But there is a great danger in forgetting the elementary fact of this class point of view The individuals forming the class though spoken of as a whole and unitary class are really distinct from one another and may be really differentiated by not only their intrinsic natures but also by intervals of Space and Time. To emphasise the unity at the cost of the plurality and difference would be a distinct metaphysical error. It is this erroneous application of Samgraha Naya that accounts for the system of Advaita Veddnta Too much emphasis on the unity and the complete ignoring of the diversity is the characristic of this system. A similar mistake is found in its western counterpart of Hegelian Idealism. Both agree in condemning the differences as appearances and Naya and in accepting the ultimate absolute as the one reality.</p>
+<p>But Jaina thinkers noticed very early both the utility as well as the danger of this Samgraha Naya. This class point of view is quite useful and rational in its own way. It contributes to economy of thought by enabling us to deal with a number of things as one.</p>
+<p>This is not merely justified by practical convenience but also by the philosophical principle of the common nature. The common nature by itself is but an abstraction. Hence to set it up as the reality and the only reality is doubly erroneous, So long as its relative nature is remembered the Naya has its own uses. But in the hands of the Samkhyas and m/mansikds it becomes absolute and thus a Nayabhdsa.</p>
+<p>This Samgraha Naya is of two kinds. Para Samgraha or the ultimate class- view and Apara Samgraha or the inferior class-view. Every existing thing partakes of the nature of Reality. Hence we may spea kof all things as one in the Ultimate Reality or Existence. But the different classes of things living and non-living included in this ultimate Reality may themselves be spoken of as different classes. This is Apara Samgraha or the inferior clnss view.</p>
+<p>(iii) VYAVAHARA : Vyavahdra Naya means the popular and conventional point of view, which rests on sense-perception of the concrete present. This is the basis of the ancient materialistic systems of the Chdrvdkds and Brahaspatyds. The whole Criterion of Reality is the Concrete present. The forgotten past and the far off future are unwarranted myths not justified by the only pramdna of sense-perception. Looking back into the past through memory and keeping into the future through ideal forecast are philosophical uucertainties. The same applies to the categories obtained by Intellectual analysis such as Samdnya and Visesha Universal and particular.</p>
+<p>Sense-perception reveals to us a tree or a stone or a pot or a cloth. These are the real things supported by the Pramdnds and sanctioned by Vyavahdra or convention. Whoever has perceived at any time either Samdnya or Visesha ? Why should philosophers trouble themselves about these metaphysical abstractions. The concrete reality of things is sufficient for our practical life and what is justified by this pragmatic criterion is so far theoritically true.</p>
+<p>Here again the Jaina thinker recognises the partial truth of the principle. The tree in the compound, the stone on the path way, the pot with water and the cloth you wear are all real things. They are not appearance, or illusions of Naya. Their reality is corroborated by our concrete experience. To say this much is certainly acceptable and true. But to go beyond to condemn everything that is not included in the concrete present to deny the past and the future and to reject the philosophical categories in toto is to surrender reason to sense-perception is the apotheosis of convention. Hence Jaina thought rightly rejects the unwarranted exaggeration of this Vyavahdra Naya though it recognises in it the soul of goodness, and an element of partial truth.</p>
+<p>(iv) Riju SUTRA. This Riju Sutra is the extreme opposite of the Samgraha Naya, The latter denies all difference whereas Riju Sutra denies all continuity and identity. Reality is concentrated to mathematical present. It is purely momentary. In this respect it is still narrower than the vyavahdric present. At least for vyavahdra view there is. a tolerable duration ; for, the present and the conventional things are real so far. But according to this Riju Sutra Naya a thing is what it is in the present mathematical moment. To speak of duration of a thing is rejected by this view as an unwarranted assumption. What we are absolutely sure of is just the present moment. The past moment is no more and the next moment is not yet. Hence a thing as being in the no more or in the not yet is sheer contradiction. If it is real at all it must be in the present moment. We at once recognise the identity between this Riju Sutra view and Buddhistic metaphysics. Its aim is as that of Buddhism to expose the pretensions of an unchanging mataphysical substratum of things. As a corrective to such a conception of changeless substratum Buidhist metaphysics adopts Riju Sutra view and brings the centre of gravity to the present moment. Thus it enables to secure the balance between change and permanence. Change partakes of the nature of time duration. It shares with it the ephemerality. There is some truth in maintaining the reality of change and in concentrating it to one moment. To over emphasise the neglected element of change as a set off against Veddnta and to ?ecure a habitation for. it in the camp of Rea'ity is certainly a commendable metaphysical venture. But to identify reality with mathematical moment, to emphasise change as the only real and to make it live in a metaphysical void is to overshoot one's mark It is this erron eons and uncalled for accent on change to the detriment of the relating and the unifying principle of Reality without which, change will have no meaning. It is this Riju Sutrabhaslm that the Jaina system asks m to beware of. If this principle is the s &gt;le criterion of Reality, then reality would end itself by committing suicide to employ a suggestive phrase of Bradley's.</p>
+<p>(v.) Sabda-Naya or the implication of Terms or names. The name has the function of calling to our mind, the particular object which is referred to or implied by the name. Of course the implication need not neces-arily be an individu il object. An attribute, ;i relation and action may be referred to by appropriat: words in the language. Thus the grammatical distinction of terms into parts of speech h ,s an underlying logical foundation. The particular kind of meaning is associated with a particu'ar part of speech. Thus the difference in meaning corresponds to the difference among the terms. Thus a sort of intimate relation exists between a term and its meaning. Variation in the term may introduce a corresponding variation in the meaning. Thus not only the difference of the parts of speech implies a broad difference among the meanings but also the inflexional variations in the same part of speech may be said to have corresponding variations, however, slight they be. This principle of correspondence between the terms and their meanings is the foundation of the science of grammar. We have already mentioned that there is a relation to logic implicitly present in this grammatical principle. Indian grammarians in their discussion of verbal implications very often pass beyond their legitimate sphere and enter into logical and quasi-metaphysical discussions. Such an exaggerated notion about the verbal implication would be not only illogical but also conflicting with common sense and convention. Jaina logicians therefore raise a note of warning against such an unwarranted application of this principle and point out the logical danger in that one-sided emphasis of the relation between Sabda and Artha.</p>
+<p>Their contention is this. No doubt generally speaking the grammatical principle or Sabda Naya adopted by the Vayakaranls is sanctioned by usage. But to assume it to be an universal principle without an exception would be neglecting the difference between the relative and the absolute and identifying the partial truth with the whole and the complete one. Ordinarily each name has its own meaning. The term 'cow' is different from 'king' not merely in word but also in meaning. But this is also true. Words which are different in nature and origin may nevertheless refer to the same identical object. Exaggerated and universal application of the Sabda Naya of the grammarians cannot conveniently accommodate synonyms in the vocabulary. That there are synonyms and that they are distinct from one another literally no grammarian can afford to deny. Yet unswerving loyalty to his principle of sabda naya would constrain him to accept such an absurdity, The only way out of the difficulty is to accept the Jaina interpretation of sabda naya, according to which the relation between terms and meanings is a relative principle. The illustrations generally offered are the synonyms, India, Saftra, and purandhara, names referring to the one and the same individual, the Lord of the Devds. Similarly terms differing not merely in origin as theabove but also in number, gender, person, case, etc., may still refer to the same individual fact. Thus pushyaha (masculne) Tara (feminine) Nakshatram (Neuter), in spite of difference of gender do refer to the same object,— Star. Again in a sentence, terms referring to the same individual object may appear in different cases ; and if a verb, in different sense and person may refer to the same activity. This subordination of grammatical differences of inflexion to the logical implication of terms seems to be the essential principle of sabda naya as understood by the Jainas. It is not necessary to repeat that the naya in the hands of the grammarians because of ekdnta application degenerates into a false naya — {Sabdabhd sa).</p>
+<p>vi. Samabbirudah naya — The derivative difference of names. This samabhirudah nayas is the differentiation of terms according to their roots. Thus it is only a special application of Sabda naya. In. becoming specialised it becomes narrower and more exaggerated than the above naya. As a general rule the terms in a language have their own special radical signification. This radical signification is the reason for the particular nomenclature. The first appearance of the word was evidently suggested by such an implication of the root. Of course this does not mean the connotation of the name. Connotation is the ground of the application of the name whereas the significance of the root accounts for the origin of the name. The former is logical and universal whereas the latter may be purely subjective and even accidental. The science of history of language may discover various principles subserving the origin of names in a vocabulary. To the historian of language this is certainly animportant principle. To detect radical difference in the vocabulary and to trace the history of different terms from this original seed-difVerence is certainly a commendable pursuit. But this nuclear difference interesting to the historian of language is not so very important as to swallow up all the other grammatical and logical principles of implication. Here again the naya is discovered to be a relative one by Jaina Logic which enjoins a necessary circumscription to the above claims put forward by the historian of language. For example, it is true that the terms 'gait' (cow) is different from ' India.1 This difference can be traced to their respective roots. Hence the difference in the roots must mean a corresponding difference in the terms and therefore in their meanings. Accurately speaking says this naya, the terms ' Indra,' ' Sakra ' and 'Purandhara' respectively imply the 'all prosperous,' 'the all powerful' and 'the destroyer of enemies.' These are the direct and legitimate signification sanctioned by their origin. To emphasise the original and the radical implication of a term is one thing and to suggest that the term in its ordinary application must necessarily and always mean the same original radical sense is quite a different thing. The passage from the radical and immediate difference to the current application and the general accepted sense is an unwarranted jump taken by this naya.</p>
+<p>(vii) Evambhuta naya. — The last of the nayas is a further specialisation of the previous one. This is merely the historical principle run mad. According to this principle the radical sense in general is not the appropriate implication of a term. Even the root signification must have different gradations and aspects. Of these various aspects and gradations in the manifestation of the thing, only one particular aspect is contemplated by the root of a term and it is this contemplated aspect that is the legitimate meaning of the term in its current usage. The very same thing in a different attitude must be designated by a different term altogether. Thus for example, the t-rm 'gati' implies an animal in motion. That which moves is a 'gatf or 'cow.' The same term therefore should not be applied when the animal is at rest or lying d&gt;wn. Movement is fundamentally different from lying down and°therefore the same term 'cow" should not be applied to an animal at two such fundamentally different attitudes. Fundamental difference in the logical implication must necessarily be indicated by. literal difference on the term-. This is the contention of evambhuia naya. The term must just designate the particular asnert or attitude in the object referre to. If the term goes beyond that it will be a source of confusion and ambiguity. Language instead of revealing things as they are would only c mceal them.</p>
+<p>This grammatico-logical contention may be conceeded partially. In a perfect vocabulary this ought to be the principle but the language that we use is not so evolved under the guidance of such a rigorous logical principle. Hence it would be an egregious blunder to identify, shat actually exists, with what ought to be, logically. Therefore this evambhnta naya interpreted without reference to concrete usage and. conventional meaning would only end in meaningless veibiage.</p>
+<p>These are the Seven nay as referred to in Jaina logic. The first four are called attha nayas inasmuch as they deal with objects of knowledge, whereas the other three are called Sabda nayas inasmuch as they pertain to terms and their meanings. The same seven are sometimes otherwise grouped. The first three come under Diavya naya whereas the other four come under paryaya naya. The former means the substantive aspect whereas the latter means the aspect of change or manifestation.</p>
+<p>These nayas have an important place m the Anekinta Vdda of the Jaina system. All human descriptions and predications are relative and circumscribed inasmuch as they issue forth from the limited and partial nature of the intellect. Not only in our every day speech but also in the language of the metaphysical statements have their own context and relation universalising their meaning apart from their setting in the background would result in practical inconvenience and philosophical confusion. Jaina thinkers recognising the extreme complexity of reality are never wearied of emphasising the anekdnta aspect. Multifaced reality may lead to "multitude of descriptions," Every one of them may be partially true but not one of them is really true. Philosophy is but the fable of the seven blind men and the elephant. Each one perceives a certain aspect of the real and congratulates himself that that is the only reality. When reality would not fit in with his own petty framework then there is the ruthless pruning and chopping to make it convenient. Then there is the denial of certain inconvenient things as appearance and illusion. System building in philosophy has always been the process of providing reality with a procrustean bed. But one who knows, smiles at the simplicity of human philosophising. The critical caution that there are more things in heaven and earth than are dreamt of in your philosophy was sounded several centuries before the Chrtstian era by the Anekdntacddins Our account of the nayas will be incomplete without a mention of the six nayas which are generally employed in the examination of the nature of souls. According to Jaina Metaphysics Jlva or soul has the nature of consciousness or chetand. When it is viewed in its pure state unlimited by extraneous conditions, it has its thought characteristics fully and perfectly developed. This state of its existence represents the Ideal of Perfection or Siddhahood. But even in this ideal state, the nature of the self does not lose its complexity. Even in its infinite radiance, the self does not lose its Dravya nature or dynamic constitution. It is not distinct and separable from its own infinite qualities. It is the richness of content that marks the Jaina conception of Perfection as against the nihilistic attitude of Veddnta which speaks of quality. less existence as the ultimate Reality. Existence apart from qualities would be an empty abstraction and is therefore ail the more unfit to stand for the ultimate reality. It is this unalienable unity that exists between the Real and its qualities that may be said to be the central doctrine of the Jaina metaphysics. This pure and perfect state of the self is a thing to be achieved. Ordinarily the existence of the self is somewhat different. Its infinitude is limited, its glory abated and radiance dimmed by alien conditions and limitations. By its own general weakness and disposition it weaves round itself material sheaths some subtle and some gross. These material sheaths form the encumbrances and limitations which make the cycle of births and deaths possible for the Jivds. In this state jiva is generally an embodied consciousness or an organism. In its normal state it may be evident to the senses through its gross organic body. In its subtle state of interval for death to ano-her birth ev.-n though it casts off its grosser sheath it is still endowed with a subtle kdrmic body which serves as the nucleus for b aiding up its appropriate body of the next generation. Jiva in these states is said to be the conditional one Sofrddhi Jiva as differentiated from the unconditioned perfect self Nirupddhi Jiva.</p>
+<p>Jiva in its samsdric state is not only associated with a body of its own but with several other things living and non-living. The environment in which it lives, moves and has its being is generally wider than its own corporeal frame. Even in the case of animals and birds there is such a wider interest than the mere instinct of self-preservation. Tne parental instinct of helping and preserving the young ones and filial instinct of falling back upon the support of the parents from the prehuman biological foundation of the institution of family among human beings. When we come to human society this widening of the environmental horizon of the self becomes all the more marked. Several economical and soci-il institutions such as owning property or belonging to a particular social order or a nation all these contribute to extending the personality so as to coincide with its environments. There is a personal pride and pleasure in extending one's own property. There is a sympathetic feeling of joy or sorrow with the prosperity or adversity of the family or the nation to which the individual belongs. The nature of the personality therefore is determined by the extent and diversity of interest. We feel offended when any injury is done to our possessions. We feel it a personal insult if any one who is near and dear to us is unfairly treated. The self which is by its own intrinsic nature a complex entity becomes all the more complex by identyfying itself through its interest with its environment of things and persons. Under such circumstances it is an extremely difficult problem to define the exact nature of the soul and to point out its own appropriate boundary. Hence the necessity of the application of Nayas or points of view. These Naya» as already mentioned are specially designed for the purpose of explaining the nature and defining the limits of the self.</p>
+<p>To start with there are two main aspects or Nayas-Nischaya and Vyavahdra. The former represents the true and complete point of view. There is no distinction between Dravya and its gunas. The self is looked at as a whole with al! the wealth of its attributes. The latter represents the partial point of view. The complex nature of the self is analysed into its divers? qualities and our attention may be .directed to any particular attribute with which the self may be identified at the moment. Further the former Nischaya Naya is divided into Suddha Nischaya and Asiiddha Nischya Naya, Siiddha Nischaya Naya holds the self in its pure and unconditioned Nirupddhi state. Disentangled from all its material evironment and limitation the self radiates in its pristine glory through all its wealth of infinite qualities. This aspect where the self is in its qualities and its qualities are pure and unalloyed expression of the nature of this self is the topic of Suddha Nischaya Naya. The second Asiiddha Nischaya Naya contemplatas the self as caught in the meshes of the material evironment the Sopddhi state. The presence of Upadhi makes it impure or Asiiddha. Its intrinsic glory is dimmed but still it is viewed as a whole with' its complete nature as expressed in its attributes though somewhat warped by alien influences. This is the self according to Asiidha. Nischaya Naya. Similarly the vyavahdra point of view is divided into two main heads- Satbhuta Vyavahdra and Asatbhuta Vyavahdra. The term SatbhiUa implies the intrinsic nature of the thing. Here the question is not about the purity or the impurity of the thing. The term Vyavahdra as already explained implies the analysis and differentiation of attributes from the underlying Dravya. Jndna or thought is certainly an attribute of the self. To speak of Jndna as identical with self is to adopt Satbhuta Vyavahdra Naya, The term Asatbhuta implies the importation of alien qualities into the self. Some of the organic instincts and emotions are distinctly due to the physical constitution. Nevertheless such instincts and emotions are associated with the self from the point of view of Asatbhuta Vyavahdra Naya. Similarly the kdrmic constituents which are intrinsically physical may be said to belong to the self and modify its manifestations. Each of these two again is divided into two other minor kinds Upachdrita and Anupachdrita. Upachdrita is usage sanctified by convention but having no other intrinsic justification. It is a sort of metaphorical application ; whereas Anupachdrita is just the opposite of the above. It stands on its own intrinsic merit and has no metaphorical and transferred import. Thus finally we have 4 kinds of Vyavahdra Naya 1. Anupachdrita Satbhuta Vyavahdra Naya 2. Upachdrita Satbhuta Vyavahdra Naya 3. Anupachdrita Asatbhtita Vyavahdra Naya 4. Upachdrita Asatbhftta Vyavahdra Naya.</p>
+<p>Now the first is mainly Vyavahdra inasmuch as it analyses the attributes from the thing is Satbhuta inasmuch as it emphasises the genuine and intrinsic attributes and i? Anupachdrita inasmuch as it is free from figurative and transferred implication. The illustration of this is the self is of the nature of Jndna or knowledge. The second Naya is Vyavahdra for the reason stated above and Satbhuta for the same and Upachdrita because the epithet is figurative and transferred. When we speak of Jndna or knowledge as Pramdna or the criterion of truth we are thinking of the objects of knowledge or Artha. Artha itself may bespoken of as a manifestation of knowledge or Jndna Vikalpa. To speak of artha or the object as a modification of knowledge is only figuratively true in the case of external objects. These being physical in nature are achetand and yet as object of knowledge may be spoken of as modification of Jndna. What intrinsically belongs to the self is transferred to its object because cf the relation brought about by the process of knowledge. The third Naya is Anupachdrita Asatbhuta Vyavahdra. The only term that demands explanation is Asatbhuta here. It refers to the identification of the Self with some alien properties. For example to consider one's own body as oneself which is generally done in ordinary life is Asatbhuta Vyavahdra. This is not merely figurative as the statement is sanctioned by the intimate interrelation that exists between the soul and the body. Hence 'this body is mine,' or 'I am this,' pointing to the body is a statement which is justified according to Anupachdrita Asatbhuta Vyavahdra Naya. The last Naya is the Upachdrita form of the same. Here the alien quality or the thing with which the self is identified lack that intimate relation that exists between the soul and its own body. To cell the ornaments as one's own, to claim certain individuals as one'* relating to possess certain things as one's own property in shor': to identify one's personality with alien things and persons is possible only in a figurative sense. Each personality is distinct from and alien to the others .hough all by co-existing together may partake of common environment and enter into definite relations. Still from the metaphysical point of view one's destiny is in one's own hands. Therefore the popular identification of the self with the other things said to be owned by it is a figurative and transferred predication or Upcvhdrita Asatbhuta Vyavahdra Naya. These four kinds of Vyavahdra Naya together with the two Nischaya Nayas constitute the six Nayas which are specially employed to fathom the depth of human personality.</p>
+<p>The object of these Nayas generally of the former seven and specially of the latter six is to reveal the intrinsic nature of personality in its comic environment. It is not merely a matter of theoretical interest that underlies these Nayas. Apprehension and understanding of the nature of reality must be a useful means in the hands of the self to reach the safe haven of Beatitude from which there is ne return. But besides this practical aspect there is another aspect to the question. The truth that is apprehended by the Pramdnas and the Nayas must be available for the general public. Ever growing under the weight of sorrow and yearning to have that Bliss which they know only by faith and hope. Hence is the necessity for expressing the truth through Scripture. This Revealation of the truth through language is the WORD or Syadvdda. This pertains to the principle of conditional predication which is sevenfold. This seven-fold predication is known as Saptabhangi.</p>
+<p><em>Scan pages 56–71 of the <a href="https://archive.org/details/rpacstikyasama00kund">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="a-philosophical-introduction.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: A PHILOSOPHICAL INTRODUCTION">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+A PHILOSOPHICAL INTRODUCTION
+</div>
+</div>
+</a>
+<a href="saptabhangi.html" class="md-footer__link md-footer__link--next" aria-label="Next: SAPTABHANGI">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+SAPTABHANGI
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,575 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-sacredbooksearly09hornuoft-text/the-rig-veda-introduction.html">
+<link rel="prev" href="india-and-brahmanism.html">
+<link rel="next" href="the-atharva-veda-and-brlhmatfas-introduction.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=62df96ec17"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. THE RIG-VEDA (INTRODUCTION) - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-the-rig-veda-introduction" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. THE RIG-VEDA (INTRODUCTION)
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The sacred books and early literature of the East (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="india-and-brahmanism.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDIA AND BRAHMANISM
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. THE RIG-VEDA (INTRODUCTION)
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-rig-veda-introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. THE RIG-VEDA (INTRODUCTION)
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-the-rig-veda-introduction" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 THE RIG-VEDA (INTRODUCTION)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-atharva-veda-and-brlhmatfas-introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE ATHARVA VEDA AND BRlHMAtfAS (INTRODUCTION)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-upanishads-introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE UPANISHADS (INTRODUCTION)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-mahabharata-introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE MAHABHARATA (INTRODUCTION)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-hitopadesa-introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE HITOPADESA INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tfakuntala-benediction.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. tfAKUNTALA BENEDICTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bibliography-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+BIBLIOGRAPHY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-the-rig-veda-introduction" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 THE RIG-VEDA (INTRODUCTION)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-the-rig-veda-introduction">Chapter 1: THE RIG-VEDA (INTRODUCTION)<a class="headerlink" href="#chapter-1-the-rig-veda-introduction" title="Permanent link">&para;</a></h1>
+<h2 id="11-the-rig-veda-introduction">1.1 THE RIG-VEDA (INTRODUCTION)<a class="headerlink" href="#11-the-rig-veda-introduction" title="Permanent link">&para;</a></h2>
+<p>THE EIG-VEDA THE name "Kig" means a song of praise, "Veda"</p>
+<p>means holy knowledge ; so we have here a book of holy knowledge, made up of hymns. There are three other Hymn Vedas made up of similar songs, but they are of later date than the Rig, and their hymns are to some extent borrowed from it. Hence the Rig stands out as both the oldest and the most important. A Hindu tradition represents the Vedas as being as old as creation ; and in accordance with this the reputed author of each hymn is not said to have composed it, but to have first " seen " it ; that is, had it revealed to him. The Hindus have no records of ancient chronology whatever, yet even their modern scholars still gravely claim for the Rig- Veda an antiquity of from eight to twelve thousand years! European scholars smile at this. They can trace the Rig back to about 1200 B.C., and they are inclined to set its earliest possible beginnings at about 2000 B.C. The Rig consists of over a thousand hymns, divided into ten Mandalas, or books. The first of these Mandalas is the longest and seemingly the oldest. Its hymns address only the very primitive gods: Indra, the god of the sky; Agni, the god of fire; and their immediate attendants, such as the sun-god, the wind-god, and those extremely interesting old heroes, the Maruts, or storm-gods. Professor Muller has made a special study of the Maruts as being perhaps the most primitive gods of all. In the hymns to them the growth and change of the religious spirit can be sharply traced. So our volume gives many of the Marut hymns. The earliest Aryan conception that there were outside powers to fear and to appease may well have been connected with the menace of the gathering thunder-storm. But if the Maruts came first, in the primeval Aryan worship, then before the Rig was formed they had been already outranked by the broader conception of Indra, a general god of the weather, commanding the heavens in all their various moods toward man. Between Indra and the Maruts there is almost a clash of powers ; and the doubt as to which should be addressed and placated shows often in the mind of the priestly singers. Indeed the favorite of the priests was neither of these warlike forces, but that other and more pacific deity, Agni. They have placed his hymns first in each of the ten Mandalas. After the first and oldest Mandala, the Rig presents seven Mandalas containing the hymns preserved, and perhaps composed, by seven priestly families. Each of these books received the family name. The ninth Mandala contains only hymns to Soma. Soma was the intoxicating drink of the early Hindus, a milk-like, fermented liquor, which, because of its inspiring effect upon its devotees, seems to have been elevated to the full rank of a god. Not only did the Hindus use the beverage in their religious sacrifices, not only did they offer it to the gods, but they made it the subject of sacrifice and worship. The tenth Mandala of the Rig seems, like the first, a collection from many sources. But it is a collection of later days. Long after the first nine books had become holy, there must have arisen new poems which seemed worthy to rank with them. Moreover, an effort may have been made to save such older songs as before had not been included in the holy books; and in rescuing these the priests were less particular than before as to the religious spirit of the poem. At any rate, there are in the tenth Mandala several poems which we would scarcely rank as hymns. They seem survivals of a looser verse. Yet the tenth Mandala contains also some of the most celebrated hymns of the entire Rig. Among these are the Creation Hymn, interesting in its resemblance to the Biblical account, and the hymn which we print last as perhaps the most impressive and profound of all, the Address to the Unknown God. One other point of rather striking interest about these ancient poems is that several of them are attributed to woman authors. In this they are unique among the sacred books of the Farther East. Our Bible knows of the song of Miriam and of the prophetess Deborah; but no other Eastern literature presents the names or works of female writers of anything like a similar antiquity. Woman's position among these earliest Aryans seems to have been one of trust and honor. The following translations include two of these women's poems. The first of these may well hold our attention as being apparently the oldest piece of feminine literature that has survived the ages. Legend represents its opening stanzas as being actually composed by the princess Lopamudra, who wedded a brahmin sage and clung to him " like a shadow " through all his abstraction and self -mortification. As the poem appears in the first Mandala, we may roughly assign it to about the year 2000 B.C. Other poetesses of the Rig are the princess Visvavara, the goddess, or rather wife of a god, Idrani, and the mystic Vac, woman, goddess, or the personification of the power of words. Vac's noble hymn, which we give here, has been at least as much translated and discussed as even the Address to the Unknown God.</p>
+<p>THE BIG- VEDA</p>
+<p>BOOK L— HYMN I1 1. I worship by hymns Agni, the high-priest of the sacrifice, the deity, the sacrificial priest who presents oblations to the deities and is the possessor of great riches. 2. May Agni, lauded by the ancient and modern Eishis, conduct the deities hither (i.e., in this sacrifice). 3. Through Agni, the worshiper comes by wealth which multiplies daily, which is the source of fame and which secures heroes. 4. O Agni, the sacrifice, around which thou residest, is unimpeded and reaches the celestials in heaven. 5. May Agni, the presenter of oblations, the attainer of success in works, ever truthful, highly illustrious for many noble deeds, divine, come hither with the celestials. 6. Whatever good, O Agni, thou mayest confer upon the giver of oblations, that, indeed, O Angiras, belongs to thee. 7. Bowing unto thee mentally, O Agni, we approach thee daily, both morning and evening. 8. Thee, the radiant, the protector of sacrifices unobstructed by Rakshasas, the perpetual illuminator of truth and increasing in thine own room. 9. Like unto a father to his son, O Agni, be easily accessible unto us; be ever present with us for our well-being.2</p>
+<p>BOOK L— HYMN 23</p>
+<p>1. Come hither, O Vayu, thou beautiful one! These Somas are ready ; drink of them ; hear our call !​<sup id="fnref:p30-1"><a class="footnote-ref" href="#fn:p30-1">1</a></sup><sup id="fnref:p30-2"><a class="footnote-ref" href="#fn:p30-2">2</a></sup><sup id="fnref:p30-3"><a class="footnote-ref" href="#fn:p30-3">3</a></sup> 2. O Vayu, the praisers celebrate thee with hymns, they who know the feast-days, and have prepared the Soma. 3. O Vayu, thy satisfying stream goes to the worshiper, wide-reaching, to the Soma-draught. 4. O Indra and Vayu, these libations of Soma are poured out ; come hither for the sake of our offerings, for the drops of Soma long for you. 5. O Indra and Vayu, you perceive the libations, you. who are rich in booty; come then quickly hither! 6. O Vayu and Indra, come near to the work of the sacrificer quick; thus is my prayer, O ye men! 7. I call Mitra, endowed with holy strength, and Varuna, who destroys all enemies; who both fulfil a prayer accompanied by fat offerings. 8. On the right way, O Mitra and Varuna, you have obtained great wisdom, you who increase the right and adhere to the right; 9. These two sages, Mitra and Varuna, the mighty, wideruling, give us efficient strength.4</p>
+<p>BOOK L— HYMN 35 1. Aswins, cherishers of pious deeds, having outstretched hands for accepting the oblation, long-armed, desire for sacrificial viands. 2. Aswins, of many acts, guides of devotion, endowed with intellect, accept our eulogistic words with unaverted minds. 3. Aswins, destroyers of diseases, shorn of falsehood, leaders in the van of heroes, come to the mixed libations of Soma, extracted and placed on lopped Kus'a-grass. Varuna seem special forms of fire, forms more fierce than Agni, the hearth-fire. Later they become day and night.<sup id="fnref:p31-1"><a class="footnote-ref" href="#fn:p31-1">4</a></sup><sup id="fnref:p31-2"><a class="footnote-ref" href="#fn:p31-2">5</a></sup> 4. India of variegated splendor, come hither; these libations, ever pure and extracted by fingers, are seeking thee. 5. Iiidra, drawn by the devotion of the sacrificer and inyoked by the intelligent priest, come hither and accept the prayers of the priest as he offers the libation. 6. Indra, having tawny horses, come hither speedily, to accept the prayers of the priest ; in this sacrifice of extracted Soma-juice, accept our proffered food. 7. Viswadevas, protectors, supporters of men, granters of sacrificial rewards, come to the extracted Soma-juice of the worshiper. 8. May Viswadevas, the bestowers of rain, come speedily to the libation, as the rays of the sun come diligently to the days. 9. May Viswadevas, who are exempt from deterioration, omniscient, shorn of malice, givers of wealth, partake of this sacrifice. 10. May Saraswati, the purifier, the giver of food, the bestower of wealth in the shape of sacrificial fruits, seek viands in our sacrificial rite. 11. Saraswati, the inspirer of truthful words, the instructress of the right-minded, has accepted our sacrifice. 12. Saraswati makes manifest by her deeds a huge river, and in her own form enlightens all her undertakings.6</p>
+<p>BOOK L— HYMN 67</p>
+<p>To INDRA AND THE MABUTS (THE STORM-GODS) 8 1. Those who stand around him while he moves on, harness the bright red steed ; the lights in heaven shine forth.<sup id="fnref:p32-1"><a class="footnote-ref" href="#fn:p32-1">6</a></sup><sup id="fnref:p32-2"><a class="footnote-ref" href="#fn:p32-2">7</a></sup> 2. They harness to the chariot on each side his (India's) two favorite bays, the brown, the bold, who can carry the hero. 3. Thou who Greatest light where there was no light, and form, O men! where there was no form, hast been born together with the dawns. 4. Thereupon they (the Maruts), according to their wont, assumed again the form of new-born babes, taking their sacred name. 5. Thou, O Indra, with the swift Maruts who break even through the stronghold hast found even in their hiding-place the bright ones (days or clouds). 6. The pious singers (the Maruts) have, after their own mind, shouted toward the giver of wealth, the great, the glorious Indra. 7. Mayest thou, host of the Maruts, be verily seen coming together with Indra, the fearless: you are both happy-making, and of equal splendor. 8. With the beloved hosts of Indra, with the blameless, hasting Maruts, the sacrificer cries aloud. 9. From yonder, O traveler (Indra), come hither, or from the light of heaven ; the singers all yearn for it; 10. Or we ask Indra for help from here, or from heaven, or from above the earth, or from the great sky.</p>
+<p>BOOK L— HYMN 19</p>
+<p>To AGNI AND THE MARUTS 1. Thou art called forth to this fair sacrifice for a draught of milk ; with the Maruts come hither, O Agni ! light. In our passage, Arushd, a substantive, meaning the " red of the morning," has taken bradhnd as an adjective, bradhnd meaning, as far as can be made out, " bright " in general, though, as it is especially applied to the Soma-juice, perhaps " bright-brown " or " yellow." Names of color are difficult to translate from one language into another, for their shades vary, and withdraw themselves from sharp definition. We meet with this difficulty again and again in the Veda. 2. No god indeed, no mortal, is beyond the might of thee, the mighty one ; with the Maruts come hither, O Agni ! 3. They who know of the great sky, the Visve Devas without guile; with those Maruts come hither, O Agni! 4. The strong ones who sing their song, unconquerable by force ; with the Maruts come hither, O Agni ! 5. They who are brilliant, of terrible designs, powerful, and devourers of foes ; with the Maruts come hither, O Agni ! 6. They who in heaven are enthroned as gods, in the light of the firmament ; with the Maruts come hither, O Agni ! 7. They who toss the clouds across the surging sea; with the Maruts come hither, O Agni! 8. They who shoot with their darts (lightnings) across the sea with might ; with the Maruts come hither, O Agni ! 9. I pour out to thee for the early draught the sweet juice of Soma; with the Maruts come hither, O Agni!</p>
+<p>BOOK L— HYMN 37</p>
+<p>To THE MARUTS 1. Sing forth, O Kanvas, to the sportive host of your Maruts, brilliant on their chariots, and unscathed — 2. They who were born together, self-luminous, with the spotted deer (the clouds), the spears, the daggers, the glittering ornaments. 3. I hear their whips, almost close by, when they crack them in their hands ; they gain splendor on their way. 4. Sing forth the god-given prayer to the wild host of your Maruts, endowed with terrible vigor and strength. 5. Celebrate the bull among the cows (the storm among the clouds), for it is the sportive host of the Maruts ; he grew as he tasted the rain. 6. Who, O ye men, is the strongest among you here, ye shakers of heaven and earth, when you shake them like the hem of a garment ? 7. At your approach the son of man holds himself down; the gnarled cloud fled at your fierce anger. 8. They at whose racings the earth, like a hoary king, trembles for fear on their ways, 9. Their birth is strong indeed: there is strength to come forth from their mother; nay, there is vigor twice enough for it. 10. And these sons, the singers, stretched out the fences in their racings ; the cows had to walk knee-deep. 11. They cause this long and broad unceasing rain to fall on their ways. 12. O Maruts, with such strength as yours, you have caused men to tremble, you have caused the mountains to tremble. 13. As the Maruts pass along, they talk together on the way : does any one hear them ? 14. Come fast on your quick steeds ! there are worshipers for you among the Kaiivas: may you well rejoice among them. 15. Truly there is enough for your rejoicing. We always are their servants, that we may live even the whole of life.</p>
+<p>BOOK I.— HYMN 38</p>
+<p>To THE MARUTS 1. What then now? When will you take us as a dear father takes his son by both hands, O ye gods, for whom the sacred grass has been trimmed? 2. Where now ? On what errand of yours are you going, in heaven, not on earth? Where are your cows sporting? 3. Where are your newest favors, O Maruts ? Where the blessings? Where all delights? 4. If you, sons of Prisni, were mortals, and your praiser an immortal — 5. Then never should your praiser be unwelcome, like a deer in pasture grass, nor should he go on the path of Yama. 6. Let not one sin after another, difficult to be conquered, overcome us; may it depart together with greed. 7. Truly they are terrible and powerful ; even to the desert the Eudriyas bring rain that is never dried up. 8. The lightning lows like a cow ; it follows as a mother follows after her young, when the shower of the Maruts has been let loose. 9. Even by day the Maruts create darkness with the waterbearing cloud, when they drench the earth. 10. Then from the shouting of the Maruts over the whole space of the earth, men reeled forward. 11. Maruts on your strong-hoofed, never-wearying steeds go after those bright ones (the clouds), which are still locked 12. May your fellies be strong, the chariots, and their horses ; may your reins be well-fashioned. 13. Speak forth forever with thy voice to praise the Lord of prayer, Agni, who is like a friend, the bright one. 14. Fashion a hymn in thy mouth! Expand like the cloud! Sing a song of praise. 15. Worship the host of the Maruts, the terrible, the glorious, the musical. May they be magnified here among us.</p>
+<p>BOOK L— HYMN 39</p>
+<p>To THE MARUTS 1. When you thus from afar cast forward your measure, like a- blast of fire, through whose wisdom is it, through whose design? To whom do you go, to whom, ye shakers of the earth ? 2. May your weapons be firm to attack, strong also to withstand. May yours be the more glorious power, nor that of the deceitful mortal. 3. When you overthrow what is firm, O ye men, and whirl about what is heavy, you pass through the trees of the earth, through the clefts of the rocks. 4. No real foe of yours is known in heaven, nor on earth, ye devourers of foes! May power be yours, together with your race ! O Rudras, can it be defied ? 5. They make the rocks tremble, they tear asunder the kings of the forest. Come on, Maruts, like madmen, ye gods, with your whole tribe. 6. You have harnessed the spotted deer to your chariots, a red one draws as leader; even the earth listened at your approach, and men were frightened. 7. O Rudras, we quickly desire your help for our race. Come now to us with help, as of yore ; thus now for the sake of the frightened Kanva. 8. Whatever fiend, roused by you or roused by men, attacks us, deprive him of power, of strength, and of your favors. 9. For you, chasing and wise Maruts, have wholly protected Kanva. Come to us, Maruts, with your whole favors, as lightnings go in quest of the rain. 10. Bounteous givers, you carry whole strength, whole power, ye shakers of the world. Send, O Maruts, against the wrathful enemy of the poets an enemy, like an arrow.</p>
+<p>BOOK L— HYMN 64</p>
+<p>To THE MARUTS 1. For the manly host, the joyful, the wise, for the Maruts bring thou, O Nodhas,9 a pure offering. I prepare songs, like as a handy priest, wise in his mind, prepares the water, mighty at sacrifices. 2. They are born, the tall bulls of Dyu (heaven), the manly youths of Rudra, the divine, the blameless, pure, and bright like suns; scattering raindrops, full of terrible designs, like giants. 3. The youthful Rudras, they who never grow old, the slayers of the demon, have grown irresistible like mountains. They throw down with their strength all beings, even the strongest, on earth and in heaven. 4. They deck themselves with glittering ornaments for a marvelous show; on their chests they fastened gold chains<sup id="fnref:p37-1"><a class="footnote-ref" href="#fn:p37-1">8</a></sup> for beauty; the spears on their shoulders pound to pieces; they were born together by themselves, the men of Dyu. 5. They who confer power, the roarers, the devourers of foes, they made winds and lightnings by their powers. The shakers milk the heavenly udders (clouds), they sprinkle the earth all round with milk (rain). 6. The bounteous Maruts pour forth water, mighty at sacrifices, the fat milk of the clouds. They seem to lead about the powerful horse, the cloud, to make it rain; they milk the thundering, unceasing spring. 7. Mighty they are, powerful, of beautiful splendor, strong in themselves like mountains, yet swiftly gliding along; you chew up forests, like wild elephants, when you have assumed your powers among the red flames. 8. Like lions they roar, the wise Maruts; they are handsome like gazelles, the all-knowing. By night with their spotted deer (rain-clouds) and with their spears (lightnings) they rouse the companions together, they whose ire through strength is like the ire of serpents. 9. You who march in companies, the friends of man, heroes, whose ire through strength is like the ire of serpents, salute heaven and earth ! On the seats on your chariots, O Maruts, the lightning stands, visible like light. 10. All-knowing, surrounded with wealth, endowed with powers, singers, men of endless prowess, armed with strong rings, they, the archers, have taken the arrow in their fists. 11. The Maruts who with the golden tires of their wheels increase the rain, stir up the clouds like wanderers on the road. They are brisk, indefatigable, they move by themselves ; they throw down what is firm, the Maruts with their brilliant spears make everything to reel.</p>
+<p>12. We invoke with prayer the offspring of Rudra, the brisk, the pure, the worshipful, the active. Cling for happiness-sake to the strong company of the Maruts, the chasers of the sky, the powerful, the impetuous.</p>
+<p>13. The mortal whom ye, Maruts, protected, he indeed surpasses people in strength through your protection. He carries off booty with his horses, treasures with his men ; he acquires honorable wisdom, and he prospers. 14. Give, O Maruts, to our lords strength glorious, invincible in battle, brilliant, wealth-acquiring, praiseworthy, known to all men. Let us foster our kith and kin during a hundred winters. 15. Will you then, O Maruts, grant unto us wealth, durable, rich in men, defying all onslaughts ? — wealth a hundred and a thousandfold, always increasing ? — May he who is rich in prayers (the host of the Maruts) come early and soon!</p>
+<p>BOOK I.— HYMN 86</p>
+<p>To THE MARUTS 1. O Maruts, that man in whose dwelling you drink the Soma, ye mighty sons of heaven, he indeed has the best guardians. 2. You who are propitiated either by sacrifices or from the prayers of the sage, hear the call, O Maruts ! 3. Aye, the powerful man to whom you have granted a sage, he will live in a stable rich in cattle. 4. On the altar of this strong man here, Soma is poured out in daily sacrifices; praise and joy are sung. 5. To him let the mighty Maruts listen, to him who surpasses all men, as the flowing rain-clouds pass over the sun. 6. For we, O Maruts, have sacrificed at many harvests, through the mercies of the swift gods (the storm-gods). 7. May that mortal be blessed, O chasing Maruts, whose offerings you carry off. 8. You take notice either of the sweat of him who praises you, ye men of true strength, or of the desire of the suppliant. 9. O ye of true strength, make this manifest with might ! strike the fiend with your lightning ! 10. Hide the hideous darkness, destroy every tusky fiend. Make the light which we long for!</p>
+<p>BOOK I.— HYMN 87</p>
+<p>To THE MAKUTS 1. Endowed with exceeding vigor and power, the singers, the never-flinching, the immovable, the impetuous, the most beloved and most manly, have decked themselves with their glittering ornaments, a few only, like the heavens with the stars. 2. When you have seen your way through the clefts, like birds, O Maruts, on whatever road it be, then the casks (clouds) on your chariots trickle everywhere, and you pour out the honey-like fatness (the rain) for him who praises you. 3. At their racings the earth shakes, as if broken, when on the heavenly paths they harness their deer for victory. They the sportive, the roaring, with bright spears, the shakers of the clouds have themselves glorified their greatness. 4. That youthful company of the Maruts, with their spotted horses, moves by itself; hence it exercises lordship, invested with powers. Thou indeed art true ; thou searchest out sin; thou art without blemish. Therefore the manly host will help this prayer. 5. We speak after the kind of our old father, our tongue goes forth at the sight of the Soma: when the singers (the Maruts) had joined Indra in deed, then only they took their holy names; 6. These Maruts, armed with beautiful rings, obtained splendors for their glory, they obtained rays, and men to celebrate them; nay, armed with daggers, speeding along, and fearless, they found the beloved domain of the Maruts.</p>
+<p>BOOK I.— HYMN 88</p>
+<p>To THE MARUTS 1. Come hither, Maruts, on your chariots charged with lightning, resounding with beautiful songs, stored with spears, and winged with horses ! Fly to us like birds, with your best food, you mighty ones ! 2. They come gloriously on their red, or, it may be, on their tawny horses which hasten their chariots. He who holds the axe is brilliant like gold ; with the tire of the chariot they have struck the earth. 3. On your bodies there are daggers for beauty ; may they stir up our minds as they stir up the forests. For yourselves, O well-born Maruts, the vigorous among you shake the stone for distilling Soma. 4. Days went round you and came back, O hawks, back to this prayer, and to this sacred rite; the Gotamas making prayer with songs, pushed up the lid of the well (the cloud) for to drink. 5. No such hymn was ever known as this which Gotama sounded for you, O Maruts, when he saw you on golden wheels, wild boars rushing about with iron tusks. 6. This comforting speech rushes sounding toward you, like the speech of a suppliant: it rushed freely from our hands as our speeches are wont to do.</p>
+<p>BOOK L— HYMN 165</p>
+<p>To THE MARUTS AND INDBA 10</p>
+<p>The Prologue The sacrificer speaks: 1. To what splendor do the Maruts all equally cling, they who are of the same age, and dwell in the same nest ? With<sup id="fnref:p41-1"><a class="footnote-ref" href="#fn:p41-1">9</a></sup> what thoughts ? — from whence are they come ? Do these heroes sing forth their own strength, wishing for wealth ? 2. Whose prayers have the youths accepted? Who has turned the Maruts to his own sacrifice? By what strong desire may we arrest them, they who float through the air like hawks ?</p>
+<p>The Dialogue The Maruts speak 3. From whence, O Indra, dost thou come alone, thou who art mighty? O lord of men, what has thus happened to thee ? Thou greetest us when thou comest together with us, the bright Maruts. Tell us then, thou with thy bay horses, what thou hast against us ! 4. The sacred songs are mine ; mine are the prayers ; sweet are the libations! My strength rises; my thunderbolt is hurled forth. They call for me; the hymns yearn for me. Here are my horses; they carry me hither. The Maruts speak: 5. From thence, in company with our strong friends, having adorned our bodies, we now harness our fallow deer with all our might ; for, Indra, according to custom, thou hast come to be with us. Indra speaks 6. Where, O Maruts, was that custom with you, when you left me alone in the killing of Ahi ? I indeed am terrible, powerful, strong; I escaped from the blows of every enemy. The Maruts speak 7. Thou hast achieved much with us as companions. With equal valor, O hero ! let us achieve then many things, O thou most powerful, O Indra! whatever we, O Maruts, wish with our mind. Indra speaks: 8. I slew Vritra, O Maruts, with Indra's might, having grown powerful through my own vigor ; I, who hold the thunderbolt in my arms, have made these all-brilliant waters to flow freely for man. The Maruts speak: 9. Nothing, O mighty lord, is strong before thee : no one is known among the gods like unto thee. No one who is now born comes near, no one who has been born. Do what thou wilt do, thou who art grown so strong. Indra speaks: 10. Almighty strength be mine alone, whatever I may do, daring in miy heart; for I indeed, O Maruts, am known as terrible: of all that I threw down, I, Indra, am the lord. Indra speaks: 11. O Maruts, now your praise has pleased me, the glorious hymn which you have made for me, ye men ! — for me, for Indra, for the joyful hero, as friends for a friend, for your own sake, and by your own efforts. Indra speaks: 12. Truly, there they are, shining toward me, bringing blameless glory, bringing food. O Maruts, wherever I have looked for you, you have appeared to me in bright splendor appear to me also now!</p>
+<p>The Epilogue The sacrificer speaks: 13. Who has magnified you here, O Maruts? Come hither, O friends, toward your friends. Ye brilliant Maruts, welcoming these prayers, be mindful of these my rites. 14. The wisdom of Manya has brought us hither, that he should help as the poet helps the performer of a sacrifice: turn hither quickly ! Maruts, on to the sage ! the singer has recited these prayers for you. 15. May this your praise, O Maruts, this song of Mandarya, the son of Mana, the poet, bring offspring for ourselves with food. May we have an invigorating autumn, with quickening rain.</p>
+<p>BOOK L— HYMN 166</p>
+<p>To THE MAEUTS 1. Let us now proclaim for the robust host, for the herald of the powerful Indra, their ancient greatness ! O ye strongvoiced Maruts, you heroes, prove your powers on your march, as with a torch, as with a sword ! 2. Like parents bringing a dainty to their own son, the wild Maruts play playfully at the sacrifices. The Rudras reach the worshiper with their protection; strong in themselves, they do not fail the sacrificer. 3. For him to whom the immortal guardians have given fulness of wealth, and who is himself a giver of oblations, the Maruts, who gladden men with the milk of rain, pour out, like friends, many clouds. 4. You who have stirred up the clouds with might, your horses rushed forth, self-guided. All beings who dwell in houses are afraid of you ; your march is brilliant with your spears thrust forth. 5. When they whose march is terrible have caused the rocks to tremble, or when the manly Maruts have shaken the back of heaven, then every lord of the forest fears at your racing, each shrub flies out of your way, whirling like chariot-wheels.</p>
+<p>6. You, O terrible Maruts, whose ranks are never broken, favorably fulfil our prayer! Wherever your glory-toothed lightning bites, it crunches cattle, like a well-aimed bolt.</p>
+<p>7. The Maruts whose gifts are firm, whose bounties are never ceasing, who do not revile, and who are highly praised at the sacrifices, they sing their song for to drink the sweet juice : they know the first manly deeds of the hero Indra.</p>
+<p>8. The man whom you have guarded, O Maruts, shield him with hundredfold strongholds from injury and mischief — the man whom you, O fearful, powerful singers, protect ' from reproach in the prosperity of his children. 9. On your chariots, O Maruts, there are all good things, strong weapons are piled up clashing against each other. When you are 011 your journeys, you carry the rings on your shoulders, and your axle turns the two wheels at once. 10. In their manly arms there are many good things, on their chests golden chains, flaring ornaments, on their shoulders speckled deer-skins, on their fellies sharp edges ; as birds spread their wings, they spread out splendors behind. 11. They, mighty by might, all-powerful powers, visible from afar like the heavens with the stars, sweet-toned, softtongued singers with their mouths, the Maruts, united with Indra, shout all around. 12. This is your greatness, 0 well-born Maruts ! — your bounty extends far, as the sway of Aditi. Not even Indra in his scorn can injure that bounty, on whatever man you have bestowed it for his good deeds. 13. This is your kinship with us, O Maruts, that you, immortals, in former years have often protected the singer. Having through this prayer granted a hearing to man, all these heroes together have become well known by their valiant deeds. 14. That we may long flourish, O Maruts, with your wealth, O ye racers, that our men may spread in the camp, therefore let me achieve the rite with these offerings. 15. May this praise, O Maruts, this song of Mandarya, the son of Mana, the poet, ask you with food for offspring for ourselves! May we have an invigorating autumn, with quickening rain !</p>
+<p>BOOK I.— .HYMN 167</p>
+<p>To THE MARUTS 1. O Indra, a thousand have been thy helps accorded to us, a thousand, O driver of the bays, have been thy most delightful viands. May thousands of treasures richly to enjoy, may goods come to us a thousandfold. 2. May the Maruts come toward us with their aids, the mighty ones, or with their best aids from the great heaven, now that their furthest steeds have rushed forth on the distant shore of the sea; 3. There clings to the Maruts one who moves in secret, like a man's wife (the lightning), and who is like a spear carried behind, well grasped, resplendent, gold-adorned; there is also with them Vac (the voice of thunder), like unto a courtly, eloquent woman. 4. Far away the brilliant, untiring Maruts cling to their young maid, as if she belonged to them all ; but the terrible ones did not drive away Rodasi (the lightning), for they wished her to grow their friend.11 5. When the divine Rodasi with disheveled locks, the manly minded, wished to follow them, she went, like Surya (the Dawn), to the chariot of her servant, with terrible look, as with the pace of a cloud. 6. As soon as the poet with the libations, O Maruts, had sung his song at the sacrifice, pouring out Soma, the youthful men (the Maruts) placed the young maid in their chariot as their companion for victory, mighty in assemblies. 7. I praise what is the praiseworthy true greatness of those Maruts, that the manly minded, proud, and strong one (Rodasi) drives with them toward the blessed mothers. 8. They protect Mitra and Varuna from the unspeakable, and Aryaman also finds out the infamous. Even what is firm and unshakable is being shaken ; but he who dispenses treasures, O Maruts, has grown in strength. 9. No people indeed, whether near to us, or from afar, have ever found the end of your strength, O Maruts! The<sup id="fnref:p46-1"><a class="footnote-ref" href="#fn:p46-1">10</a></sup> Maruts, strong in daring strength, have, like the sea, boldly surrounded their haters. 10. May we to-day, may we to-morrow in battle be called the most beloved of Indra. We were so formerly, may we truly be so day by day, and may the lord of the Maruts be with us. 11. May this praise, O Maruts, this song of Mandarya, the son of Mana, the poet, ask you with food for offspring for ourselves! May we have an invigorating autumn, with quickening rain!</p>
+<p>BOOK I.— HYMN 170 DIALOGUE BETWEEN INDRA AND HIS WORSHIPER, AGASTYA 12 1. INDRA: There is no such thing to-day, nor will it be so to-morrow. Who knows what strange thing this is ? We must consult the thought of another, for even what we once knew seems to vanish. 2. AGASTYA: Why dost thou wish to kill us, O Indra? the Maruts are thy brothers ; fare kindly with them, and do not strike us in battle. 3. THE MARUTS: O brother Agastya, why, being a<sup id="fnref:p47-1"><a class="footnote-ref" href="#fn:p47-1">11</a></sup> friend, dost thou despise us ? We know quite well what thy mind was. Dost thou not wish to give to us ?</p>
+<p>4. AGASTYA: Let them prepare the altar; let them light the fire in front! Here we two will spread for thee the sacrifice, to be seen by the immortal.</p>
+<p>5. AGASTYA : Thou rulest, O lord of treasures ; thou, lord of friends, art the most generous. Indra, speak again with the Maruts, and then consume our offerings at the right season.</p>
+<p>BOOK V.— HYMN 61 13</p>
+<p>To THE MARUTS 1. Who are you, O men, the very best, who have approached one by one, from the farthest distance ? 2. Where are your horses, where the bridles ? How could you, how did you come ? — the seat on the back, the rein in the nostrils? 3. Their goad is on the croup, the heroes stretched their<sup id="fnref:p48-1"><a class="footnote-ref" href="#fn:p48-1">12</a></sup><sup id="fnref:p48-2"><a class="footnote-ref" href="#fn:p48-2">13</a></sup> 4. Move along, heroes, young men, the sons of an excellent mother, so that you may warm yourselves at our fire.14 5. May the woman, if she stretched out her arm as a rest for the hero, praised by &#36;yavasva, gain cattle consisting of horses, cows, and a hundred sheep. 6. Many a woman is even more often kindlier than a godless and miserly man, 7. A woman who finds out the weak, the thirsty, the needy, and is mindful of the gods. 8. Even though many an unpraiseworthy miser (Pawi) is called a man, she is worth as much in weregild. 9. Also the young woman joyfully whispered to me, to &#36;yava, the road — and the two bays went straight to Puramilha, the wise, the far-famed, 10. Who gave me a hundred cows, like Vaidadasvi, like Taranta, in magnificence. 11. The Maruts, who drive on their quick horses, drinking the delightful mead, have gained glory here; 12. They on whose chariots Rodasi glitters in glory, like the golden disk above in heaven; 13. That youthful company of the Maruts, with blazing chariots, blameless, triumphant, irresistible. 14. Who now knows of them where the strikers rejoice, the well-born, the faultless? 15. You who are fond of praise, become the leaders of the mortal, listening to his imploring invocations; thus is my thought. 16. Bring then to us delightful and resplendent treasures, ye worshipful Maruts, destroyers of enemies. 17. O night, like a charioteer, carry away this hymn to Darbhya, and these songs, O goddess. 18. And then tell him thus from me, "When Rathaviti offers Soma, my desire never goes away from me." 19. That mighty Rathaviti dwells among people rich in cattle, retired among the mountains. i* Evidently the sacrificial fire.</p>
+<p>BOOK VI.— HYMN 66</p>
+<p>To THE MABUTS 1. This may well be a marvel, even to an intelligent man, that anything should have taken the same name dhenu, cow: the one is always brimming to give milk among men, but Prisni (the cloud, the mother of the Maruts) poured out her bright udder once only.15 2. The Maruts who shone like kindled fires, as they grew stronger twice and thrice — their golden, dustless chariots became full of manly courage and strength. 3. They who are the sons of the bounteous Rudra, and whom she indeed was strong enough to bear; for she, the great, is known as the mother of the great, that very Prisni conceived the germ for the strong one (Rudra). 4. They who do not shrink from being born in this way, and who within the womb clean themselves from all impurity, when they have been brought forth brilliant, according to their pleasure, they sprinkle their bodies with splendor. 5. Among them there is no one who does not strive to be brought forth quickly; and they assume the defiant name of Maruts. They who are not unkind never tiring in strength, will the generous sacrificer be able to bring down these fierce ones? 6. Fierce in strength, followed by daring armies, these Maruts have brought together heaven and earth, both firmly established; then the self-shining Eodasi stood among the impetuous Maruts, like a light. 7. Even though your carriage, O Maruts, be without your deer, without horses, and not driven by any charioteer, without drag, and without reins, yet, crossing the air, it passes between heaven and earth, finishing its courses. i5 The meaning seems to be that it is strange that two things, namely, a real cow and the cloud, i.e., Prisni, the mother of the Maruts, should both be called dhenu, cow; that the one should always yield milk to men, while the other has her bright udder milked but once. This may mean that dhenu, a cow, yields her milk always, that dhenu, a cloud, yields rain but once, or, that Prisni gave birth but once to the Maruts. 8. No one can stop, no one can overcome him whom you, O Maruts, protect in battle. He whom you protect in his kith, his cattle, his kin, and his waters, he breaks the stronghold at the close of the day. 9. Offer a beautiful song to the host of the Maruts, the singers, the quick, the strong, who resist violence with violence; O Agni, the earth trembles before the champions. 10. Blazing like the flame of the sacrifices, flickering like the tongues of the fire, shouters, like roaring fighters, the flame-born Maruts are unassailable. 11. I invite with my call this strong and Marut-like son of Rudra, armed with flaming spears. Bright thoughts, like wild waters from the mountain, strove to reach the host of heaven.</p>
+<p>BOOK VII.— HYMN 56</p>
+<p>To THE MAKUTS 1. Who are these resplendent men, dwelling together, the boys of Rudra, also with good horses ? 2. No one indeed knows their births; they alone know each other's birthplace. 3. They plucked each other with their beaks; the hawks, rushing like the wind, strove together. 4. A wise man understands these secrets, that Prisni, the great, bore an udder. 5. May that clan be rich in heroes by the Maruts, always victorious, rich in manhood!</p>
+<p>6. They are quickest to go, most splendid with splendor, endowed with beauty, strong with strength.</p>
+<p>7. Strong is your strength, steadfast your powers, and thus by the Maruts is this clan mighty.</p>
+<p>8. Resplendent is your breath, furious are the minds of the wild host, like a shouting maniac.</p>
+<p>9. Keep from us entirely your flame; let not your hatred reach us here.</p>
+<p>10. I call on the dear names of your swift ones, so that the greedy should be satisfied, O Maruts, 11. The well-armed, the swift, decked with beautiful chains, who themselves adorn their bodies. 12. Bright are the libations for you, the bright ones, O Maruts; a bright sacrifice I prepare for the bright. In proper order came those who truly follow the order, the bright born, the bright, the pure. 13. On your shoulders, O Maruts, are the rings, on your chests the golden chains are fastened; far-shining like lightnings with showers, you wield your weapons, according to your wont. 14. Your hidden splendors come forth; spread out your powers (names), O racers! Accept, O Maruts, this thousandfold, domestic share, as an offering for the housegods. 15. If you thus listen, O Maruts, to this praise, at the invocation of the powerful sage, give him quickly a share of wealth in plentiful offspring, which no selfish enemy shall be able to hurt. 16. The Maruts, who are fleet like racers, the manly youths, shone like Yakshas; they are beautiful like boya standing round the hearth; they play about like calves who are still sucking. 17. May the bounteous Maruts be gracious to us, opening up to us the firm heaven and earth. May that bolt of yours, which kills cattle and men, be far from us! Incline to us, O Vasus, with your favors.</p>
+<p>18. The Hotri priest calls on you again and again, sitting down and praising your common gift, O Maruts. O strong ones, he who is the guardian of so much wealth, he calls on you with praises, free from guile.</p>
+<p>19. These Maruts stop the swift, they bend strength .by strength, they ward off the curse of the plotter, and turn their heavy hatred on the enemy.</p>
+<p>20. These Maruts stir up even the sluggard, even the vagrant, as the gods pleased. O strong ones, drive away the darkness, and grant us all our kith and kin.</p>
+<p>21. May we not fall away from your bounty, O Maruts; may we not stay behind, O charioteers, in the distribution of your gifts. Let us share in the brilliant wealth, the well-acquired, that belongs to you, O strong ones. 22. When valiant men fiercely fight together, for rivers, plants, and houses, then, O Maruts, sons of Rudra, be in battles our protectors from the enemy. 23. O Maruts, you have valued the praises which our fathers have formerly recited to you; with the Maruts the victor is terrible in battle, with the Maruts alone the racer wins the prize. 24. O Maruts, may we have a strong son, who is lord among men, a ruler, through whom we may cross the waters to dwell in safety, and then obtain our own home for you. 25. May Indra then, Varuna, Mitra, Agni, the waters, the plants, the trees of the forest be pleased with us. Let us be in the keeping, in the lap of the Maruts; protect us always with your favors.</p>
+<p>BOOK VII.— HYMN 59</p>
+<p>To THE MARUTS AND RUDRA 1. Whom you protect again and again, O gods, and whom you lead, to him, O Agni, Varuna, Mitra, Aryaman, and Maruts, yield your protection. 2. He who sacrifices, O gods, overcomes his enemies by your protection on a happy day. He who gives to your delight spreads forth his dwelling, spreads out much food.</p>
+<p>3. This Vasishtha will not despise even the last among you, O Maruts ; drink all of you, to-day, at my libation here, full of desire.</p>
+<p>4. Your help does not indeed fail that man in battle to whom you granted it, O men ! Your newest favor has turned hither; come quick then, ye who wish to drink.</p>
+<p>5. O ye whose gifts are cheering, come to drink the juice of the Soma-flowers : these are your libations, O Maruts, for I gave them to you ; do not go elsewhere !</p>
+<p>6. Sit down on our altar and protect us, to give us brilliant riches. O Maruts, who never miss the Soma-mead, hail to you here to enjoy yourselves. 7. Having adorned their bodies, the swans with dark blue backs came flying in secret — the whole flock sat down all around me, like gay men, delighting in the Soma offering. 8. O Maruts, that hateful man who beyond our thoughts tries to hurt us, O Vasus, may he catch the snares of Druh; kill him with your hottest bolt ! 9. O you Maruts, full of heat, here is the libation; be pleased to accept it, O you who destroy the enemies by your help. 10. O you who accept the domestic sacrifices, come hither, O Maruts ; do not keep away, you who are bounteous by your help. 11. O Maruts, strong and wise, with sun-bright skins, I choose the sacrifice for you here and there. 12. We sacrifice to Tryambaka, the sweet-scented, wealthincreasing Rudra. May I be detached from death, like a gourd from its stem, but not from the immortal.</p>
+<p>BOOK II.— HYMN 33</p>
+<p>To RUDRA, THE FATHER OF THE MARUTS 1. O father of the Maruts, let thy favor come near, and do not deprive us of the sight of the sun ; may the hero Rudra be gracious to our horse, and may we increase in offspring, O Rudra ! 2. May I attain to a hundred winters through the most blissful medicines which thou hast given! Put away far from us all hatred; put away anguish; put away sicknesses in all directions! 3. In beauty thou art the most beautiful of all that exists, O Rudra, the strongest of the strong, thou wielder of the thunderbolt! Carry us happily to the other shore of our anguish, and ward off all assaults of mischief. 4. Let us not incense thee, O Rudra, by our worship, not by bad praise, O hero, and not by divided praise ! Raise up our men by thy medicines, for I hear thou art the best of all physicians. 5. He who is invoked by invocations and libations, may I pay off that Rudra with my hymns of praise. Let not him who is kind-hearted, who readily hears our call, the tawny, with beautiful cheeks, deliver us to this wrath! 6. The manly hero with the Maruts has gladdened me, the suppliant, with more vigorous health. May I without mischief find shade, as if from sunshine; may I gain the favor of Rudra! 7. O Rudra, where is thy softly stroking hand which cures and relieves ? Thou, the remover of all heaven-sent mischief, wilt thou, O strong hero, bear with me? 8. I send forth a great, great hymn of praise to the bright tawny bull. Let me reverence the fiery god with prostrations ; we celebrate the flaring name of Rudra. 9. He, the fierce god, with strong limbs, assuming many forms, the tawny Rudra, decked himself with brilliant golden ornaments. From Rudra, who is lord of this wide world, divine power will never depart. 10. Worthily thou bearest arrows and bow, worthily, O worshipful, the golden, variegated chain; worthily thou cuttest every fiend here to pieces, for there is nothing indeed stronger than thou, O Rudra. 11. Praise him, the famous, sitting in his chariot, the youthful, who is fierce and attacks like a terrible wild beast (the lion). And when thou hast been praised, O Rudra, be gracious to him who magnifies thee, and let thy armies mow down others than us !</p>
+<p>12. O Rudra, a boy indeed makes obeisance to his father who comes to greet him: I praise the lord of brave men, the giver of many gifts, and thou, when thou hast been praised, wilt give us thy medicines.</p>
+<p>13. O Maruts, those pure medicines of yours, the most beneficent and delightful, O heroes, those which Manu, our father, chose — those I crave from Rudra, as health and wealth.</p>
+<p>14. May the weapon of Rudra avoid us; may the great anger of the flaring one pass us by. Unstring thy strong bows for the sake of our liberal lords, O bounteous Rudra; be gracious to our kith and kin. 15. Thus, O tawny and manly god, showing thyself, so as neither to be angry nor to kill, be mindful of our invocations, and, rich in brave sons, we shall magnify thee in the congregation.</p>
+<p>BOOK VI.— HYMN 74</p>
+<p>To SOMA AND RUDRA 1. Soma and Rudra, may you maintain your divine dominion, and may the oblations reach you properly. Bringing the seven treasures to every house, be kind to our children and our cattle. 2. Soma and Rudra, draw far away in every direction the disease which has entered our house. Drive far away Nirriti, and may auspicious glories belong to us ! 3. Soma and Rudra, bestow all these remedies on our bodies. Tear away and remove from us whatever evil we have committed, which clings to our bodies. 4. Soma and Rudra, wielding sharp weapons and sharp bolts, kind friends, be gracious unto us here! Deliver us from the snare of Varuna, and guard us, as kind-hearted gods!</p>
+<p>BOOK VII.— HYMN 46</p>
+<p>To RUDRA 1. Offer ye these songs to Rudra whose bow is strong, whose arrows are swift, the self-dependent god, the unconquered conqueror, the intelligent, whose weapons are sharp — may he hear us ! 2. For, being the lord, he looks after what is born on earth ; being the universal ruler, he looks after what is born in heaven. Protecting us, come to our protecting doors, be without illness among our people, O Rudra ! heaven, traverses the earth, pass us by! A thousand medicines are thine, O thou who art freely accessible; do not hurt us in our kith and kin ! 4. Do not strike us, O Rudra; do not forsake us! May we not be in thy way when thou rushest forth furiously. Let us have our altar and a good report among men — protect us always with your favors!</p>
+<p>BOOK I.— HYMN 134</p>
+<p>TO VAYU16 1. O Vayu, may the quick racers bring thee toward the offerings, to the early drink here, to the early drink of Soma ! May Sunrita (the Dawn) stand erect, approving thy mind! Come near on thy harnessed chariot to share, O Vayu, to share in the sacrifice! 2. May the delightful drops of Soma delight thee, the drops made by us, well-made, and heaven-directed, yes, made with milk, and heaven-directed. When his performed aids assume strength for achievement, our prayers implore the assembled steeds for gifts; yes, the prayers implore them. 3. Vayu yokes the two ruddy, Vayu yokes the two red horses, Vayu yokes to the chariot the two swift horses to draw in the yoke, the strongest to draw in the yoke. Awake Purandhi (the Morning) as a lover wakes a sleeping maid, reveal heaven and earth, brighten the dawn, yes, for glory brighten the dawn. 4. For thee the bright dawns spread out in the distance beautiful garments, in their houses, in their rays, beautiful in their new rays. To thee the juice-yielding cow pours out all treasures. Thou hast brought forth the Maruts from the flanks, yes, from the flanks of heaven. 5. For thee the white, bright, rushing Somas, strong in raptures, have rushed to the whirl, they have rushed to the whirl of the waters. The tired hunter asks luck of thee in IB Vayu is the wind; he is also in the next hymn addressed as Vata. the chase; thou shieldest by thy power from every being, yes, thou shieldest by thy power from powerful spirits. 6. Thou, O Vayu, art worthy as the first before all others to drink these our Somas; thou art worthy to drink these poured-out Somas. Among the people also who invoke thee and have turned to thee, all the cows pour out the milk ; they pour out butter and milk for the Soma.</p>
+<p>BOOK X.— HYMN 168</p>
+<p>To VATA 1. Now for the greatness of the chariot of Vata! Its roar goes crashing and thundering. It moves touching the sky, and creating red sheens, or it goes scattering the dust of the earth. 2. Afterward there rise the gusts of Vata ; they go toward him, like women to a feast. The god goes with them on the same chariot, he, the king of the whole of this world. 3. When he moves on his paths along the sky, he rests not even a single day, the friend of the waters, the first-born, the holy, where was he born, whence did he spring? 4. The breath of the gods, the germ of the world, that god moves wherever he listeth ; his roars indeed are heard, not his form — let us offer sacrifice to that Vata !</p>
+<p>HYMNS BY WOMEN</p>
+<p>BOOK L— HYMN 179 * 1. LOPAMUDRA: Many years have I been serving thee diligently, both day and night, and through mornings, bringing on old age : decay now impairs the beauty of my limbs what, therefore, is now to be done ? Let husbands approach their wives. 2. The ancient sages, disseminators of truth, who, verily, conversed of truths with the gods, begot progeny, nor thereby violated their vow of continence; therefore should wives be approached by their husbands. 3. AGASTYA: Penance has not been practised in vain: since the gods protect us, we may indulge all our desires: in this world we may triumph in many conflicts, if we exert ourselves mutually together. 4. Desire, either from this cause or from that, has come upon me while engaged in prayer and suppressing passion: Let Lopamudra approach her husband: the unsteady female beguiles the firm and resolute man. 5. PUPIL: I beseech the Soma- juice, which has been drunk in my heart, that it may fully expiate the sin we have committed ; man is subject to many desires. 6. Agastya, a venerable sage, working with prayer and sacrifice, desiring progeny, offspring, and strength, prac-<sup id="fnref:p59-1"><a class="footnote-ref" href="#fn:p59-1">14</a></sup> tised both classes of obligations, and received true benedictions from the gods.</p>
+<p>BOOK X.— HYMN 125 2 1. I travel with the Kudras and the Vasus, with the Adityas and All-Gods I wander.</p>
+<p>I hold aloft both Varuna and Mitra, Indra, and Agni, and the pair of Asvins. 2. I cherish and sustain high-swelling Soma, and Tvashtar I support, Pushan and Bhaga.</p>
+<p>I load with wealth the zealous sacrificer who pours the juice and offers the oblation. 3. I am the Queen, the gatherer-up of treasures, most thoughtful, first of those who merit worship.</p>
+<p>Thus Gods have established me in many places with many homes to enter and abide in. 4. Through me alone all eat the food that feeds them — each man who sees, breathes, hears the word outspoken.</p>
+<p>They know it not, but yet they dwell beside me. Hear, one and all, the truth as I declare it. 5. I, verily, myself announce and utter the word that Gods and men alike shall welcome.</p>
+<p>I make the man I love exceedingly mighty, make him a sage, a Rishi, and a brahmin. 6. I bend the bow for Rudra that his arrow may strike and slay the hater of devotion.</p>
+<p>I rouse and order battle for the people, and I have penetrated earth and heaven. 7. On the world's summit I bring forth the Father : my home is in the waters, in the ocean.<sup id="fnref:p60-1"><a class="footnote-ref" href="#fn:p60-1">15</a></sup></p>
+<p>Thence I extend o'er all existing creatures, and touch even yonder heaven with my forehead. 8. I breathe a strong breath like the wind and tempest, the while I hold together all existence.</p>
+<p>Beyond this wide earth and beyond the heavens I have become so mighty in my grandeur.</p>
+<p>THE CEEATION HYMN</p>
+<p>BOOK X.— HYMN 129 3 1. Then was not non-existent nor existent: there was no realm of air, no sky beyond it.</p>
+<p>What covered in, and where and what gave shelter ? Was water there, unf athomed depth of water ? 2. Death was not then, nor was there aught immortal: no sign was there, the day's and night's divider.</p>
+<p>That One Thing, breathless, breathed by its own nature apart from it was nothing whatsoever. 3. Darkness there was : at first concealed in darkness this All was indiscriminated chaos.</p>
+<p>All that existed then was void and formless : by the great power of Warmth was born that Unit. 4. Thereafter rose Desire in the beginning — Desire, the primal seed and germ of Spirit.</p>
+<p>Sages who searched with their heart's thought discovered the existent's kinship in the non-existent. 5. Transversely was their severing line extended: what was above it then, and what below it ?</p>
+<p>There were begetters, there were mighty forces, free action here and energy up yonder. 6. Who verily knows and who can here declare it, whence it was born and whence comes this creation ?</p>
+<p>The Gods are later than this world's production. Who knows then whence it first came into being ? 7. He, the first origin of this creation, whether he formed it all or did not form it,</p>
+<p>Whose eye controls this world in highest heaven, he verily knows it, or perhaps he knows not.<sup id="fnref:p62-1"><a class="footnote-ref" href="#fn:p62-1">16</a></sup><sup id="fnref:p62-2"><a class="footnote-ref" href="#fn:p62-2">17</a></sup></p>
+<p>TO THE UNKNOWN GOD</p>
+<p>BOOK X.— HYMN 121 4 1. In the beginning there arose the Golden Child (Hirawya-garbha) ; as soon as born, he alone was the lord of all that is. He established the earth and this heaven: Who is the God to whom we shall offer sacrifice ? 2. He who gives breath, he who gives strength, whose command all the bright gods revere, whose shadow is immortality, whose shadow is death : Who is the God to whom we shall offer sacrifice? 3. He who through his might became the sole king of the breathing and twinkling world, who governs all this, man and beast : Who is the God to whom we shall offer sacrifice ? 4. He through whose might these snowy mountains are, and the sea, they say, with the distant river (the Rasa), he of whom these regions are indeed the two arms : Who is the God to whom we shall offer sacrifice ? 5. He through whom the awful heaven and the earth were made fast, he through whom the ether was established, and the firmament ; he who measured the air in the sky : Who is<sup id="fnref:p63-1"><a class="footnote-ref" href="#fn:p63-1">18</a></sup> 6. He to whom heaven and earth, standing firm by his will, look up, trembling in their mind ; he over whom the risen sun shines forth: Who is the God to whom we shall offer sacrifice ? 7. When the great waters went everywhere, holding the germ (Hiranya-garbha), and generating light, then there arose from them the sole breath of the gods : Who is the God to whom we shall offer sacrifice ? 8. He who by his might looked even over the waters which held power (the germ) and generated the sacrifice (light), he who alone is God above all gods : Who is the God to whom we shall offer sacrifice ? 9. May he not hurt us, he who is the begetter of the earth, or he, the righteous, who begat the heaven ; he who also begat the bright and mighty waters : Who is the God to whom we shall offer sacrifice? 10. Pragapati, no other than thou embraces all these created things. May that be ours which we desire when<sup id="fnref:p64-1"><a class="footnote-ref" href="#fn:p64-1">19</a></sup></p>
+<p>THE ATHARVA VEDA</p>
+<p>AND</p>
+<p>BRlHMAVAS "At the Up of my tongue honey, at the root of my tongue honeyednessj mayest thou be altogether in my power, mayest thou come unto my intent" — A CHARM OF THE ATHARVA VEDA.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0066.jpg" alt="Page 66 of the scan: a picture, a plate or a page with little text." loading="lazy" width="646" height="1083">
+<figcaption><strong>Scan page 66.</strong> Page 66 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 27–66 of the <a href="https://archive.org/details/sacredbooksearly09hornuoft">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p30-1">
+<p>The " Rishi," or holy sage who composed the first three hymns, is said to be Madhuehhandas, a descendant of the most ancient and cele-</p>
+<p>brated teacher or god, Vaisvamitrft.&#160;<a class="footnote-backref" href="#fnref:p30-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-2">
+<p>This translation is by the modern Hindu poet, Manmutha Dutt.&#160;<a class="footnote-backref" href="#fnref:p30-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-3">
+<p>Vayu is the wind, a sort of attendant deity of Indra. Mitra and&#160;<a class="footnote-backref" href="#fnref:p30-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-1">
+<p>Translated by Max Muller.&#160;<a class="footnote-backref" href="#fnref:p31-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-2">
+<p>The Aswins are two sons of the sun. They are warlike heroes and are also healing gods, or physicians. The Viswadevas are specifically a class of lesser gods, somewhat like guardian-spirits of men; but the term is often used collectively to include all gods. Saraswati is the goddess of speech, a truly feminine deity.</p>
+<p>VOL. IX.— 2.&#160;<a class="footnote-backref" href="#fnref:p31-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-1">
+<p>Translated by Manmutha Dutt. i The hymns that follow are all translated by Prof. Muller.&#160;<a class="footnote-backref" href="#fnref:p32-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-2">
+<p>The poet begins with a somewhat abrupt description of a sunrise. Indra is taken as the god of the bright day, whose steed is the sun, and whose companions are the Maruts, or the storm-gods. Arushd, meaning originally " red," is used as a proper name of the horse or of the rising sun, though it occurs more frequently as the name of the red horses or flames of Agni, the god of fire, and also of the morning&#160;<a class="footnote-backref" href="#fnref:p32-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-1">
+<p>Here the singer Nodhas addresses himself.&#160;<a class="footnote-backref" href="#fnref:p37-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-1">
+<p>It would seem as if the ten verses, from 3 to 12, formed an inde-</p>
+<p>pendent poem, which was intended to show the divine power of the Maruts. That their divine power was sometimes denied, and that Indra's occasional contempt of them was well known to the Vedic poets, will become evident from other hymns. This dialogue seems, therefore, to have been distinctly intended to show that, in spite of occasional misunderstandings between the Maruts and the all-powerful Indra, Indra himself had fully recognized their power and accepted their friend-</p>
+<p>ship. If we suppose that this dialogue was repeated at sacrifices in honor of the Maruts, or that possibly it was acted by two parties, one representing Indra, the other the Maruts and their followers, then the two verses in the beginning and the three at the end ought to be placed in the mouth of the actual sacrificer, whoever he was. He begins by asking, Who has attracted the Maruts to his sacrifice, and by what act of praise and worship can they be delighted? Then follows the dialogue in honor of the Maruts, and after it the sacrificer asks again, "Who has magnified the Maruts, i.e., have not we magnified them?" and he implores them to grant him their friendship in recognition of his acts of worship. If then we suppose that the dialogue was the work of Mandflrya Manya, the fourteenth verse, too, would lose something of its obscurity. Coming from the mouth of the actual sacrificer, it would mean, " the wisdom, or the poetical power, of Mflnya has brought us to this, has induced us to do this, i.e., to perform this dialogue of Mflriya, so that he, Manya, should assist, as a poet assists the pi-iest at a sacrifice."&#160;<a class="footnote-backref" href="#fnref:p41-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-1">
+<p>The spear of the Maruts is meant for the lightning. The rest of this verse is difficult, and has been variously rendered by different scholars. We must remember that the lightning is represented as the wife or the beloved of the Maruts. In that character she is called Rodast, with the accent on the last syllable, and kept distinct from rddasi, with the accent on the antepenultimate, which means " heaven and earth."&#160;<a class="footnote-backref" href="#fnref:p46-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-1">
+<p>The hymn admits of several explanations. There was a sacrifice in which Indra and the Maruts were invoked together, and it is quite possible that our hymn may owe its origin to this. But it is possible also that the sacrifice may be the embodiment of the same ideas which were originally expressed in this and similar hymns, namely, that Indra, however powerful by himself, could not dispense with the assistance of the storm-gods. The idea that a great god like Indra did not like to be praised together with others is an old idea, and we find traces of it in the hymns. It is quite possible, therefore, that our hymn contains the libretto of a little ceremonial drama in which different choruses of priests are introduced as preparing a sacrifice for the Maruts and for Indra, and as trying to appease the great Indra, who is supposed to feel Blighted. Possibly Indra, and the Maruts, too, may have been actually represented by some actors, so that here, as elsewhere, the first seeds of the drama would be found in sacrificial performances. In the first verse Indra expresses his surprise in disconnected sentences, saying that such a thing has never happened before. The second line expresses that Indra does not remember such a thing, and must ask some one else, whether he remembers anything like it.</p>
+<p>VOL. IX.— 3. legs apart. . ..&#160;<a class="footnote-backref" href="#fnref:p47-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-1">
+<p>This hymn is most unusual in the Rig- Veda in pausing for praise of a woman. The hymn is of a very composite nature. It is addressed to the Maruts by /Syftvasva. According to the commentaries, however, the Maruts are addressed in verses 1-4, 11-16 only; verses 5-8 are addressed to tfastyasl Tarantamashishl, 9 to Purumllha Vaidadaavi,&#160;<a class="footnote-backref" href="#fnref:p48-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-2">
+<p>to Taranta Vaidadasvi, 17-19 to Eathavlti Darbhya. The story told in the introductory verses is this : — " Arkanftnas Atreya was chosen by Rathavfti Darbhya to be his Ritvig priest. At the sacrifice Arkananas saw the daughter of Rathavlti and asked her in marriage for his son tfyftvftava. Rathavlti consulted his wife, but she declined on the ground that no daughter of theirs had ever been given to a man who was not a poet (Rishi). Thereupon Syflvasva performed penance, and traveled about collecting alms. He thus came to Saalyasl, who recommended him, as a Rishi, to her husband, King Taranta. King Taranta was very generous to him, and sent him on to his younger brother, Purumllha. On his way to Purumllha, fifyavasva saw the Maruts, and composed a hymn in their praise (verees 11-16). He had thus become a real poet or Rishi, and on returning home, he received from Rathavlti his daughter in marriage." Here therefore we have to deal with two princely brothers, both Vaidadaavis, namely Taranta and Purumllha. They both give presents to JSyavfiava, who is a Brfthmana, and he marriei the daughter of another prince, Rathavlti Darbhya.&#160;<a class="footnote-backref" href="#fnref:p48-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-1">
+<p>iThis is one of the very few of the older poems of the Rig which seems to have but little of the character of a hymn. We must rather characterize it as a love-song or primeval drama. The princess Lopa-</p>
+<p>mudra sings the first two stanzas to her husband, the celebrated sage and ascetic Agastya. He answers in the next two stanzas. In the last two his pupils, or the chief among them, comment in the style of a Greek chorus. They regret their own sin in having listened curiously to the sage and his wife, but they approve Agastya's decision. This translation is by H. H. Wilson, Professor of Sanskrit at the University of Oxford.&#160;<a class="footnote-backref" href="#fnref:p59-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-1">
+<p>Tradition ascribes this hymn to the ascetic priestess, Vac. The word Vac also means " words," or " speech," or the " divine power of the spoken word." So that Vac is here both the authoress and the subject. The monotheistic spirit of the poem, its sense of a single all-embracing Power, and yet its feminine spirit of eager helpfulness, have made it much studied and admired. It has been often translated into English. The present accurate, yet musical, translation is by President R. T. Griffith of Benares College, India.&#160;<a class="footnote-backref" href="#fnref:p60-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p62-1">
+<p>This remarkable hymn is also given here in President Griffith's translation. Max Multer, in his " History of Ancient Sanskrit Lit-</p>
+<p>erature," discusses it interestingly. It is certainly a most advanced and intellectual conception of creation, though some translators would turn it from the realm of science to that of theology by translating the&#160;<a class="footnote-backref" href="#fnref:p62-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p62-2">
+<p>great power " of the third stanza not as " Warmth " but as deep " Contemplation." the God to whom we shall offer sacrifice ?&#160;<a class="footnote-backref" href="#fnref:p62-2" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p63-1">
+<p>This translation is by Max Muller. The hymn is ascribed to Hiranya-garbha Pragapatya, and is supposed to be addressed to Ka, Who, i.e., the Unknown God. This is one of the hymns which has always been suspected as modern by European interpreters. The reason is clear. To us the conception of one God, which pervades the whole of this hymn, seems later than the conception of many individual gods, as recognized in various aspects of nature, such as the gods of the sky, the sun, the storms, or the fire. And in a certain sense we may be right, and language also confirms our sentiment. In our hymn there are several words which do not occur again in the Rig- Veda, or which occur in places only which have likewise been suspected to be of more modern date. But when we say that a certain hymn is modern, we must care-</p>
+<p>fully consider what we mean. Our hymn, for instance, must have existed previous to the Brahmana period, for many Br&amp;hmanas presup-</p>
+<p>pose it. Such a hymn can not be more " modern " than 1000 B. c.</p>
+<p>VOL. IX. — 4. sacrificing to thee : may we be lords of wealth ! 5&#160;<a class="footnote-backref" href="#fnref:p63-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p64-1">
+<p>This last verse, identifying the " Unknown God " with Pragflpati, is generally regarded as a later addition.&#160;<a class="footnote-backref" href="#fnref:p64-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="india-and-brahmanism.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: INDIA AND BRAHMANISM">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+INDIA AND BRAHMANISM
+</div>
+</div>
+</a>
+<a href="the-atharva-veda-and-brlhmatfas-introduction.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. THE ATHARVA VEDA AND BRlHMAtfAS (INTRODUCTION)">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. THE ATHARVA VEDA AND BRlHMAtfAS (INTRODUCTION)
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
