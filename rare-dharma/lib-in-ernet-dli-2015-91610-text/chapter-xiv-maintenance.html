@@ -1,0 +1,678 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-in-ernet-dli-2015-91610-text/chapter-xiv-maintenance.html">
+<link rel="prev" href="chapter-xiii-benami-transactions.html">
+<link rel="next" href="chapter-xv-partition.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=62df96ec17"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>14. CHAPTER XIV. MAINTENANCE - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#141-chapter-xiv-maintenance" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+14. CHAPTER XIV. MAINTENANCE
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">A Treatise On Hindu Law And Usage (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-treatise-on-hindu-law-and-usage.html" class="md-nav__link">
+<span class="md-ellipsis">
+A TREATISE ON HINDU LAW AND USAGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-the-third-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO THE THIRD EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="abbreviations-and-references.html" class="md-nav__link">
+<span class="md-ellipsis">
+ABBREVIATIONS AND REFERENCES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="addenda-and-errata.html" class="md-nav__link">
+<span class="md-ellipsis">
+ADDENDA AND ERRATA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-i-on-the-nature-and-origin-of-hindu-law.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CHAPTER I. ON THE NATURE AND ORIGIN OF HINDU LAW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii-the-sources-of-hindu-law.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER II. THE SOURCES OF HINDU LAW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii-the-sources-of-hindu-law.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER III. THE SOURCES OF HINDU LAW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv-family-relations.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER IV. FAMILY RELATIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v-family-relations.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER V. FAMILY RELATIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi-family-relations.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER VI. FAMILY RELATIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii-early-law-of-property.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER VII. EARLY LAW OF PROPERTY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii-the-joint-family.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER VIII. THE JOINT FAMILY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix-debts.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER IX. DEBTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x-alienations.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER X. ALIENATIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi-wills.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER XI. WILLS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xii-religious-and-charitable-endowments.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER XII. RELIGIOUS AND CHARITABLE ENDOWMENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiii-benami-transactions.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHAPTER XIII. BENAMI TRANSACTIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+14. CHAPTER XIV. MAINTENANCE
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-xiv-maintenance.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+14. CHAPTER XIV. MAINTENANCE
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#141-chapter-xiv-maintenance" class="md-nav__link">
+<span class="md-ellipsis">
+14.1 CHAPTER XIV. MAINTENANCE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xv-partition.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. CHAPTER XV. PARTITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvi-inheritance.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. CHAPTER XVI. INHERITANCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvii-inheritance.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. CHAPTER XVII. INHERITANCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xviii-inheritance.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. CHAPTER XVIII. INHERITANCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xix-exclusion-from-inheritance.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. CHAPTER XIX. EXCLUSION FROM INHERITANCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xx-woman-s-estate.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. CHAPTER XX. WOMAN'S ESTATE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxi-woman-s-estate.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. CHAPTER XXI. WOMAN'S ESTATE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#141-chapter-xiv-maintenance" class="md-nav__link">
+<span class="md-ellipsis">
+14.1 CHAPTER XIV. MAINTENANCE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-14-chapter-xiv-maintenance">Chapter 14: CHAPTER XIV. MAINTENANCE<a class="headerlink" href="#chapter-14-chapter-xiv-maintenance" title="Permanent link">&para;</a></h1>
+<h2 id="141-chapter-xiv-maintenance">14.1 CHAPTER XIV. MAINTENANCE<a class="headerlink" href="#141-chapter-xiv-maintenance" title="Permanent link">&para;</a></h2>
+<p>CHAPTER XIV. Persons who are § 374. The importance and extent of the right of mainentitled.</p>
+<p>tenance necessarily arises from the theory of ant undivided family. Originally, no doubt, no individual member of the family had a right to anything but maintenance. This is still the law of Malabar (§ 217), and the case is much the same in an ordinary Hindu family under Mitakshara law prior to partition {§ 264). The head of the undivided family is bound to maintain its members, their wives and their children; to perform their ceremonies, and to defray the expenses of their marriages (a). In other words, those who would be entitled to share in the bulk of the property, are entitled to have all their necessary expenses paid out of its income. But the right of maintenance goes farther than this. Those who would be sharers, but for some personal disqualification, are also similarly entitled for themselves and their sons, for their wives, if chaste, and for their daughters. As for instance, those who from some mental or bodily defect are unable to inherit (6) ; illegitimate sons, when not entitled as heirs, even though the connection from which they sprung may have been adulterous (c) ; persons taken in adoption, whose adoption has proved invalid, or who have been de- («) Mann, ix. §</p>
+<p>108 &#36; Narada, xiii. § S6— 28, 33. This right is not founded on contract j and, therefore, a suit for maintenance, where there ia no special contract, is not cognisable by a Small Cause Court. SidUngapa v. Sidava , 2 Bom. Apm v. &amp;mgdbit ib. 632. (6) Mitakshara, ii. 10 ; Daya Bhaga, v. §</p>
+<p>10, 11 j D. K. B. iii. § 7—17 ; V. May.^ U.Sl-0; W.AB*34S. ; (A Mitakahara. i. 12. §8&#36; MuUusamy v. Venkatasubha, {Fetteyapoomm Salary) g Mad. H. 0. 203; etfwned 12 M. I. JL 203; A C. 2Bfl», B.</p>
+<p>; Ohuoturya v. Sahub Purhvlad. 7 M. I. A, W. C.) 13; 8, C. 11 Suth.{P.</p>
+<p>Bahi v. (kvind* l Bom. W; Viraramu&amp;hi v, ,13; AC:4B^,(P.iC.) ~</p>
+<p>417 prived of their full rights by the subsequent birth of a legitimate son (&lt;2). Whether the same privilege extended</p>
+<p>Persons who are to outcasts and their offspring,* is a point upon which the entitled. authorities differ (e). Since Act XXI of 1850 (Freedom of Eeligion) it has ceased to be a point of any practical importance^ Concubines also are entitled to be maintained, even though the connection with them is an adulterous one (/). But this liability only exists where the connection was of a permanent nature, analogous .to that of the female slaves who in former times wore recognized members of a man's family (g)- A fortiori the widows of the members of the family are so entitled, provided they are chaste, and so long as they lead a virtuous life ( h ); and the parents, including the step-mother, and mother-in-law (i)- The sister, or step-sister, is entitled to maintenance until her marriage, and to have her marriage expenses defrayed. After marriage, her maintenance is a charge upon her husband's family ; but, if they are unable to support her, she must be provided for by the family of her father (ft). Misbehaviour, or ex-communication from caste on the<sup id="fnref:p476-1"><a class="footnote-ref" href="#fn:p476-1">1</a></sup><sup id="fnref:p476-2"><a class="footnote-ref" href="#fn:p476-2">2</a></sup><sup id="fnref:p476-3"><a class="footnote-ref" href="#fn:p476-3">3</a></sup><sup id="fnref:p476-4"><a class="footnote-ref" href="#fn:p476-4">4</a></sup> ground of misbehaviour, does not of itself disentitle the offender to maintenance (Z). How enforced. § 375. There is some difference of opinion as to whether the right of maintenance is an absolute obligation, which attaches itself upon certain persons by virtue of their relationship to the destitute individual, or whether it is merely a claim upon the property of those who hold it, by virtue of their possession of the property. It is stated in a text ascribed to Manu, that “ A mother and a father in their old age, a virtuous wife, and an infant son, must be maintained, even though doing an hundred times that which ought Nature ana not to be done” (m). So the Mitakshara lays down that eartent °f obiig*. u there may be no property but what has been self-acquired, the only persons whose maintenance out of such property is imperative are aged parents, wife, and minor children” (ri)&lt; The Smriti Chandrika also expressly states that the obligation to maintain widows is dependent on taking the property of the deceased (o). This rule is followed in Madras, where suits for maintenance have been dismissed when brought by a widow against her brothersin-law, who held no ancestral property, or where the only property out of which maintenance could be given was a salary ( j?). So, it has been held in Bengal that the widow of a separated brother is not entitled to be maintained by the family of her father-in-law, and the same opinion was given by the Bombay High Court, in a case where a deserted wife claimed maintenance from her husband's brothers. Their liability was stated to depend upon their having in their hands any of her husband's property (g). The point (7) Putmvitil Seyan v. Putanvitil Ragavant 4 Mad. 171 { JR. v. Marimuttu, ibid. 243. (m) 3 Dig. 40 6. The last clause is cited in another chapter as meaning that these relations must be maintained even by crime. See pet curiam, Samtribai v. hmirtiibaiy 2 Bom. 597* (n) Mitakshara on Subtraction of Gift, cited Stra. Man. &#36;</p>
+<ol>
+<li>(o) Smriti Chandrika, ad. 1, &#36; 34. “ In order to maintain the widow, the elder brother or any of the others above mentioned must have taken the property of the deceased ; the duty of maintaining the widow being dependent on taking' the property*” c »i Vudda v. VmJcummaK Mad. Dec. of 1358, 225 &#36; Gomaraewumy v. Mmwmml, Mad. Dec. of 1359, 5; VWabadracKari v. Kuppommal, ib ; 26 5 Btdfanavarapu v. V&#36;nkanmat it. 272. i (qy Xumvumoney v. Podhmta^nt 2 W. MacN, U9 1 ftvntakai v* TrimbaMt 9Bom,H;«C.23ir,</li>
+</ol>
+<p>419 was so decided in the original Court, but left undecided by the Madras High Court in a later case, where a widow claimed maintenance in the family of her father-in-law (r In . a recent case under the Mitakshara law in Bengal, Kemp , J., said, “ The question to be decided is, whether the father and son were joint in estate, and whether any joint estate was left which was burthened with the payment of proper maintenance to the plaintiff, the defendant’s daughter-in-law” (#). The question was recently examined with great fulness and care by the Courts of the North West Provinces and of Bengal. In the former the widow of a deceased member of a joint family claimed maintenance from her father-in-law and brothers-in-law. There was Widow of admittedly joint ancestral property, but it was contended parcener00' that the widow could only be maintained out of her husband’s property, and that he left none, his interest in it passing to his coparceners. The Court affirmed her claim. They rested it on the ground that the share which her husband had in the property had passed to the defendants, that she could not be in a worse position than jfhe wife of a disqualified heir, who would be admittedly entitled to maintenance ; that she might be looked upon as one who, though interested in the property, was disqualified from inheriting it by sex ; and that where her husband had an interest in property, out of which she would be maintained during his life, the obligation to maintain her out of that property continued after his death, whether it passed by inheritance or by survivorship (&lt;). It will be* observed that it was assumed that there would have been no such obligation if there had been no joint property, or if it had not passed iyto the hands of the defendants, and the judgments relied much on the passage</p>
+<p>34), in which this rule is in the Smriti Chandrika (xi. 1, § laid down.</p>
+<p>376. The Bengal decision was given on appeal from a judgment of a Full Befich under the following circum- allowance* (r) Visalatchy y. Annatamy, 6 Mad. H. 0. 150. (*) Memo, Jtoopree v. Ajoodhya, 24 Suth. 4/4.</p>
+<p>N. W. P. 261. (0 Kmr v. Ganga, % stances (u) : The plaintiff was the widow of the defendant’s son. There was no joint family property, and the eon left no property of his own. The only property possessed by the father-in-law was a monthly pension. After her husband's death, the widow went to reside in her own father’s house. The suit was brought by her to have a fixed money payment made to her. It was admitted that the defendant was willing to support her in his own house, and that she had not been driven from his house by any ill-treatment. It was held by eleven out of thirteen Judges (dies, Loch and</p>
+<p>Kemp, JJ.) that her claim could not be supported. For the purposes of this ruling, however, it was not necessary to decide whether the father-in-law was under an obligation to give his daughter-in-law lodging, food and raiment. It was only necessary to decide that where she practically refused to accept these, she was not entitled to a fixed monthly allowwhere no ance. It was admitted by all the Judges that where a perproperty.</p>
+<p>son took property, either by inheritance or survivorship, he would be legally bound to maintain those whose maintenance was a charge upon it in the hands of the last holder. But Whether mainwhere there was no such, property, Peacock, C. J., Macpher- , tenanoe of son, Bayley, Glover, JJ., were of opinion that there was no widow depends on possession legal obligation whatever to maintain the daughter at law, of property.</p>
+<p>and that the precepts which seemed to enjoin upon relations the duty of maintaining the widows of deceased members were of merely moral obligation. On the other hand,</p>
+<p>. several of the other Judges stated that they offered no opinion as to the right of a dependent widow to receive necessary subsistence in the house of the head of the family. If he allowed her to continue in his house as a member of the family, and if she were an infant, or otherwise unable to maintain herself, it was intimated by Norman, J*, that such a state of things would carry with it a legal obligation on the part of the latbeHn-law, who had taken upon himself the care of her person, and the charge of entertaining her as a inem|&gt;er of his family, and on whose protection she was</p>
+<p>Xtwbrammi v. S B. J* B, (A. 0. £&gt;15 ; 0. It (J JM</p>
+<p>JtamcQQtnar ?. Icfomoyi, 6 Cal, 8&amp; dependent* io provide her with food and the actual necessaries of lifa But the Civil Courts would have no juris* diction to interfere with his discretion in determining the manner in which this obligation should be discharged («).</p>
+<p>877. In Bombay, it was formerly laid down that where Bombay, a widow of one of the near members of the family, such as a father, son, or brother, is actually destitute, Bhe has a legal right to be maintained by the other members, even though they were separated from her late husband, and possess no assets upon which he or she ever had a claim (to). These cases were, however, examined and over-ruled in a later decision, in which a widow, who was living apart from her husband’s family, sued his paternal ancle, the nearest surviving male relation of her husband, for a money allowance as maintenance. Tbe court, after an exhaustive review of the whole law upon the subject, held that tjie suit most fail for two reasons, either of which would be* fatal to her claim;</p>
+<p>first, that the defendant was separated in estate from the plaintiff’s husband at the time of his death ; and secondly , that at the institution of the suit there was not in the possession, or subject to the disposition, of the defendant, any ancestral estate, or estate of the' plaintiff’s husband, or of his father («).</p>
+<p>878. The obligation to maintain a son appears to be Bights of son. limited to the cases of his being an infant (y), in which case the law of every nation imposes an obligation upon the parent to maintain him, of of his being a co-sharer in the property of which his father is the manager. The mere relationship of father and son imposes no such obligation, where the son has reached an age at which he can support himself. Whether the ease might be different if a permanent incapacity to support himself were made out is not dear. A temporary incapacity would certainly entail no lv) SB. L. B. (A. 0. J.)p.48; S. 0. 10 Suth. (F. B.) p. 95. m Jaw V. lAikmttdastU Bom. H. 0. 13; Chandrabhagabax v. Kashwrth, &gt; mm M. t Timmappa t. Parrywshriamma, 5 Bom. H. 0. (A. 0, J.) li; Udaram *. fonJ:ooM| 10 Bom. H. 0. 480. 4 .. _ , , - *<sup id="fnref:p480-1"><a class="footnote-ref" href="#fn:p480-1">5</a></sup> such duty (2). Where, however, the whole of the family property is impartible, and subject to the law of primogeniture, an adult son is entitled to maintenance, since this is the only mode in which he can obtain any benefit from the ancestral estate (a). Wife to be</p>
+<p>379. The maintenance of a wife by her husband is, of maintained by husband. course, a matter of personal obligation, arising from the very existence of the relation, and independent of the possession of any property (5). And this obligation attaches from the moment of marriage. Where the wife is immature it is the custom that she should reside with her parents, and they maintain her as a matter of affection, but not of obligation. If from inability, unwillingness, or any other cause, they choose to demand her maintenance from her husband, he is bound to pay it (c). .And, conversely, her husband is alone liable. No other member of the family, whether joint or separate, can properly be made a party to the suit, unless, perhaps, in cases where he has abandoned her, and his property is in the possession of some other relation ( d ). Bound to reside § 380. As soon as th§ wife is mature, her home is neceswith him.</p>
+<p>sarily #in her husband’s house. He is bound to maintain her in it while she is willing to reside with him, and to perform her duties. If she quits him of her own accord, either without cause, or on account of such ordinary quarrels as are incidental to married life in general, she can set up no claim to a separate maintenance*^) . Nothing will justify Wife leaving her her in leaving her home except such violence as renders it home. ' unsafe for her to continue there, or such continued ill-usage as would be termed cruelty in an English matrimonial (*) Prmchand v. Hvlaehchand, 4 B, L. R. Appx. 23; 3. 0, 12 Suth. 434. So s. 0. 15 Sutb. 498 ; or m to grandson, Mon Mohinee v. BaHclc, 8 B. L. R. 22 * adult Illegitimate son, Nilmoney v. Banes hur, 4 Oal. 01. (a) Himrn ti v. Qanpat, 12 Bom. H. 0. 04; Eamchandra v. Saleharam , 2 Bom. 846 ; posti §</p>
+<ol>
+<li>(b) Ante, § 875. (c) Barmen v. Condummal, Mad. Dec. of 1658, 154. (dh lyagaree v. Sashcmma, Mad. Deo. of 1856, 22 ; Rangavyan v. Kaliyarvi, Had; Deo. of I860, 86 j Gudimella v, Venkamma, Mad. Deo. of 1861, 12 ; Rama* bos#. Trimbak, 9 Bom. H. 0. 288. Ce) 2 W. MacN. 100 1 KuUyanessuree v. Dwarkanaiki 6 Bath. 116; S. 0. 2 Wynn. 128 ; SidUngapa v. Sidava, %</li>
+</ol>
+<p>Bom. 684. Court (/). For instance, where a Hindu husband kept a Mahomedan woman, the Court considered that this was such conduct as rendered it ijnpossibre for the wife to live with him any longer, consistently with her self-respect and religious feelings (y). But I doubt whether the same rule would be applied to the mere keeping of a concubine, which is a matter of familiar usage among Hindus, especially of the higher ranks (A). And the circumstance of a man’s taking another wife, even without any of the reasons Which are stated as justifying such a course (i), does not entitle a wife to leave her home, so long as her husband is willing to keep her there (A). For such a step on his part is one of the incidents of Hindu married life. Of course, a wife who leaves her home for purposes of -adultery cannot claim to When unchaste be maintained out of it, nor to be taken back (Z). Whether an unchaste wife can be turned out of doors* by her husband without any provision whatever seems unsettled. It is stated generally that an unchaste woman may be turned out of doors without any maintenance (m). But the passages upon which this dictum rests refer to the maintenance either of the wives of disqualified heirsj or of the widqws of deceased coparceners (n). It appears pretty certain that no one except her husband is bound to keep an unchaste*woman alive. But there are contradictory opinions as to whether her husband is not liable to furnish her with a bare subsistence* The obligation, if it exists, is dependent on the woman abandoning her course of vice (o). Where a decree (/) Pudmanabiah v. Moonemmah, Mad. Dec. of 1867, 188 ; Vejayah v. Anja - Ivmmaul, Mad. Deo. of 1853, 223. • (g) Lalla Qobind v. Vowlut , 6 B. L. R. appz. 85 ; S. G. 14 Suth. 451. As to cases where either party becomes a convert and is therefore repudiated by the Other, see Act XXI of 1866, (Native Converts Marriage Dissolution).</p>
+<p>2), “ Let the bidding of their husbands (h) Yajnavalkya says (V. May., zz. § be performed by wives ; this is the chief duty of a woman. Even if he be ac-</p>
+<p>See as to these, Manu, iz. § 77—82. _ ^ ..</p>
+<p>cused of deadly sin, yet let her wait until he be pu tided from it.”</p>
+<p>83 ; Virasvami v. Appasvami, 1 Mad. H. 0. 375 Ragah Bow</p>
+<p>Manu, iz. § Boockee v. Vencata Nedadry , 1 Mad. Deo. 366. _ ^ (l) 2 W, MacN- 109 ; Ilata v. Narayanan , X Mad. H. C. 372.</p>
+<p>V. May., iv. 11. &#36;</p>
+<p>12 , Smriti Chandrika, v. § 43. _ (») See Narada, ziii. §25,26; Mitakshara, ii. 1, § 7 ; Yiramit., p 174; Daya</p>
+<p>I. A. 151;</p>
+<p>48, and per P. 0* Moniram v. Kerry Kolitary, 7</p>
+<p>S. D. 144 (168) j 1 Sfcra. H. L. 172 j 2 Sfcra. H. L. &lt;«) sdni mt v, Kimmd, 7 39, 309; Stra, Man. § 206. And consider remarks of H. 0t., Ltikehman v. has been given awarding a bare maintenance to a woman, it has been held that she does not forfeit it by subsequent unchastity . Though it might be deferent if the maintenance awarded were on the full scale (p). For a lawful When a wife leaves her husband’s home by his consent, purpose. he is, of course, bound to receive her again when she is desirous to return, and if he refuses to do so, she will be entitled to maintenance just as if he had turned her out (q). A wife who is unlawfully excluded from her own home, or refused proper maintenance in it, has the same right to pledge her husband's credit, as a wife in England. But the onus lies heavily on those who deal with her to establish that she is in such a position (r).</p>
+<p>381. The same reasons which require a wife to remain Widow not bound to reside under her husband’s roof do not apply where she has become with husband’s family. a widow. #No doubt the family house of her husband’s relations, is#a proper, but not necessarily the most proper, place for her continued residence (.9). Where she is young, and is surrounded by young men, it may even be more Widow residing apart. prudent and decorous for her to return to her father’s care, and it may, under many circumstances, be not only a safer but a happier home. At all events it is now settled by decisions Qf the highest tribunal that “all that is required of her is, that she is not to leave her husband’s house for improper or unchaste purposes, and she is entitled to retain her maintenance, unless she is guilty of unchastity, or other disreputable practices, after she leaves fliafc residence” (t). It does not, however, follow, that the right to choosO a separate residence and a money maintenance rests absolutely with the widow, merely for her own pleasure. The Bombay High Court, after a review of all the previous decisions, appears ftmefamdr*, 1 Bora. 560. See texts, 2 Dig. j 3fevw&#36;% x&amp; Vajnavalkya, I. §</p>
+<p>70s Virarait., p. 168.</p>
+<p>Ronanma*, TimawtoibKat, l Bom. 569, B^t m jw mri***t MMhoyee %Thamto^ymt 4 Mad. H. 0. 186, , (q) Nfoy* ?. Soomarn, 9 Sttfck 476. /“k Vmuvami v. Ajppafivlmi, l Wad* B. C, 876.</p>
+<p>!£&lt;£«*** ?» Smi&amp;vkootriUB. hR, {P.tUJWj 8, 0.MSWli. whets most of the ptmam. nmi are crtedj 1 H&amp;jfatchi i. Afumemy, 6 1 w *. stmajinm, S Bm» 873.</p>
+<p>bom to be of opinion that the Courts have a discretion, i{ which Bhould be exercised so as not to throw upon the deceased husband’s family a needless or oppressive burden at the caprice of the widow or her family.” They cited with approval, as containing the true principle of law, the statement by Colebrooke (2 Stra. H. L. 401) “ She does not lose her right of maintenance by visiting her own relations ; but a widow is not entirely her own mistress, being subject to the control of her husband’s family, who might require her tq return to live in her husband’s house («).” If the husband chose by his will to make it a condition, that his widow should reside in Ms family house, such a direction would be binding, and the continuance of her maintenance would depend upon her obedience (t?). A widow cannot insist on residing in any particular house. If she elects to live with her husband’s family, she must accept such arrangements forjher residence as they make for her (w). In Madras it has beentlaid down that a widow who, without any special cause, elects to live away from her husband’s relations, is not entitled to as liberal , an allowance as she would be if, from any fault of theirs, she was unable to live with them (x) . But I imagine that her election to live apart from them cannot be* visited with anything in the way of a penalty, or forfeiture of her proper rights (y). § 382. A female heir is under exactly the same obligations</p>
+<p>All heirs bound. to maintain dependent members of the family as a male heir would have been under bf virtue of succeeding to the same estate («). * The obligation extends even to the King when betakes the estate by escheat, or by forfeiture (a). And whore the claim to maintenance is based upon the posses-<sup id="fnref:p484-1"><a class="footnote-ref" href="#fn:p484-1">6</a></sup><sup id="fnref:p484-2"><a class="footnote-ref" href="#fn:p484-2">7</a></sup> is impartible, as being in the nature of a Raj, or a Zemindary in Southern India (t). In Bombay it has been held that where a member of an ordinary undivided Hindu family Eight of coparcener to 8U€‘ is in a position to sue for a shar#of the property, he cannot sue for maintenance (c) . But it is difficult to see why a coparcener, who is willing to continue as a member of an undivided family, should be driven out of it by what must be wrongful conduct on the part of the manager, in refusing him his proper support out of the family funds. Such suits are, of course, very rare, as maintenance would never be refused to a coparcener unless his right as such was denied, in which case he would naturally test his right by suing for a partition. § 383. In cases where a man forsakes his wife without any Afcount. fault on her part, it is said that he is bound to give her one-third of his property, provided that would be sufficient for her maintenance (d). In other cases no rule is, or can be, laid down as to the amount which ought to be awarded. In any particular instance the first question would be, what would be the fair wants of a person in the position and rank of life of the claimant ? The .wealth of the family would be a proper element in determining this question. A member of How determined. a family, who had been brought up in affluence would naturally have more numerous and more expensive wants than one who had been brought up in poverty. The extent of the property would be material in deciding whether these wants could be provided for, consistently with justice to the other members. The extent of the property is not, however, a criterion of the sufficiency of the maintenance, in the sense that any ratio had existed between one and , the other. Otherwise, as the Judicial Committee remarked (*}, “&amp; son r. u.j I* ; »* v. ii oujui. v* * v.; oo;</p>
+<p>in see mm or gob ctaj the Court bold that there wm no law, or custom, which entitled but a son or daughter of the deceased Rajah to receive maintenance.</p>
+<p>Singh v. Mingoo, 0 Cal; 260.</p>
+<p>Jimmt Sing v. Ompat gim 12 Bom. H, 0. M, note. i</p>
+<p>V. Mar., u. &amp; It 'fmtm Emee % Nrihoo9 lBor. 68 [601 1 J ftmobui v.</p>
+<p>L 6Bom, H. C.E8.!^ j / •&gt;<sup id="fnref:p485-1"><a class="footnote-ref" href="#fn:p485-1">8</a></sup> not provided for might compel a frugal father, who had acquired large means by his own exertions, to allow a larger maintenance than he himself was satisfied to live upon, and than children living as part of his family must be content with,” Every case must be determined upon its own peculiar facts. As regards widows, since they are only entitled to be maintained by persons who hold assets over which their deceased husbands had a claim, (§ 375 — 377) the High Court of Bombay has ruled that it follows as £t corollary, “ that the widow is not, at the utmost, entitled to a larger portion of the annual produce of the family property than the annual proceeds of the share to which her husband would have been entitled on partition were he now living” (/ ). In calculating the amount of maintenance to be award- Where widow into has property, ed to a female, her own stridhana is not to be taken, account, if it is of an unproductive character, such as clothes and jewels. For she has a right to retain these^ and also to be supported, if necessary, by her husband’s family. But if her property produces an income, this is to be taken into consideration. For her right is to bo maintained, and, so far as she is already maintained out pf her own property, that right is satisfied (g). And it would seem that a member of the family, who has once received a sufficient allotment for maintenance, and who has dissipated it, cannot bring a suit either" for a money allowance, or for subsistence out of the family property (ft). On the other hand, an allowance fixed in reference to a particular state of the family property may be diminished by order of the Court if the assets are afterwards* reduced (i). And on the same principle, no doubt, the allowance might be raised, if the* property increased. Arrears of maintenance used to be refused by the Madras Arrears. Bidder CCUrt. But this view has now been over-ruled, and If) Mtidfodvrav v. Gangalai, 2 Bom. 680. n ~ . w Mite H. L, 171 j 3 Sfcra. H. L. 807 j Shib Dayee v. Voofga Perthad,</p>
+<p>W.l*. 6*| Ototndt Kbhtoabri v. &amp;a*hinath, 2 Bom. H.O. 841 ; per ewwm, v. Lmmibai, 2 Bom. at p. 684, See,. however, W. &amp; B. 92, where it SwvitH m is said in estimating a widows share, it is to be .equal to that of a Sou, deducting nay itridhana .she may have received. • Ch} MmUriiai v. Zwimibai, 2 Bom. 573, • (Q MuMai v GandaVai, l All. 604. it is settled that such arrears may be awarded, at all events from the date of demand (ft). Such an award is, however at the discretion of the Court, and arrears may properly be refused where a widow has chosen *to live apart from her husband’s relations without any sufficient cause, and has then sued not only for a declaration of her right to future maintenance, but for a lump sum as arrears for the period during which she resided with her own family (J). The Bombay High Court has lately ruled that, even without a precedent demand, a widow may recover arrears of maintenance for any period, subject to the operation of the law of limitation. That is to say, that a demand and refusal may limit her right to arrears, but is not required to create it (m). How far a</p>
+<p>884. Another question is, whether the claim for maincharge upon tenance is merely a liability which ought, in the first place, property. to be satisfied out of the family property, or whether it is an actual cha&gt;ge upon that property, which binds it in the hands of the holders of the property ? There are several texts which prohibit the gift of property to such an extent as to deprive a man’s family of the means of subsistence. Vrihaep/iti says [n)9 “ A man may give what refrains after the food and clothing of his family, the giver of more (who leaves his family naked and unfed) may taste honey at first, but shall afterwards find it poison. If what is acquired by marriage, what has descended from an ancestor, or what has been gained by valour, be given with the assent of the wife, or the co-heirs, or of the King,, the gift is valid.” “ Katyayana declares what may and may not be given. Except his whole estate and his dwelling-house, what remains after the food and clothing of his family a man may give away, whatever it be (whether fixed or movable); otherwise it may not be given” (o), Vyaea<sup id="fnref:p487-1"><a class="footnote-ref" href="#fn:p487-1">9</a></sup><sup id="fnref:p487-2"><a class="footnote-ref" href="#fn:p487-2">10</a></sup></p>
+<p>429</p>
+<p>How far a says (p), “ They who are born and they who are yet unbecharge upon the gotten, and they who are actually in the womb, all require property. the means of support, epd the dissipation of their hereditary maintenance is censured.” So a passage ascribed to Manu (q) declares, u The support of persons who should be maintained is the approved means of attaining heaven. But hell is the man’s portion if they suffer. Therefore let a master of a family carefully maintain them.” This Jimuta Vahana explains by saying, “ The prohibition is not against a donation or other transfer of a small part not incompatible with the support of the family.” Upon these passages, however, it is to be observed : First, that they all refer to cases of gift or dissipation, where no consideration exists for the transfer. The same prohibition would not apply to a sale, either for a family necessity, or for value, where the purchase-money would take the»place of that which was disposed of. Secondly , the penalties suggested seem to be rather of a religious nature, punishing the act, than of a civil nature, i nvalidating it. Thirdly, the very authors who cite these texts treat them as merely moral prohibitions, and Jagannatha points out, acutely enough, as to one text, that the gift cannot be invalid, if the immediate result of it is to taste as honey in the mouth of the dcnor (r). § 385. The question has arisen frequently for decision within the last few years, though it can hardly be said that every point that can be suggested has been set at rest. It seems to be now settled that the claim even of a widow for maintenance is not such a lien upon the estate as binds it in</p>
+<p>Does not bind the hands of a bona fide purchaser for value without notice purchaser with* of the claim (•)■ As Phear, J., said {t), When the property ont notice. passes into the hands Of a bond fide purchaser without notice, it cannot be affected by anything short of an existing proprietary right ; it cannot be subject to that which is not</p>
+<p>) Daya Bhaga, i. §45.</p>
+<p>,24, not to bo foond in the Institutes.</p>
+<p>Daya Bhaga, &amp;</p>
+<p>23, I iSSflKSSftft alMB. 225,8. 0. 17 Snth. 488 note, MM. rmm rJskona 1 Gal. 365 ; Lakshman 7. Sarasvatibai, 12 Bom. H#C, S9i Lakahman r, Sotyabhamabai, 2 Bom. 494. (t) B,B. I«. B, 229, already a specific charge, or which does not contain ail the elements necessary to its ripening into a specific charge* And obviously, the consideration received by the heir f6r the sale of the deceased’s property will, so far as the widow’s right of recourse to it is concerned, take the place of the property sold.” It was also pointed out by the Bombay High Court (u) that the texts which are relied on as making the maintenance a charge upon the inheritance are exactly similar to'those which charge it with the payment of debts, the expenses of marriage and funeral ceremonies, and the charges of initiation of younger members. But these charges would admittedly not be payable by a purchaser for value, whether with or without notice of their existence* They also pointed out that such a doctrine would equally invalidate a sale made by the husband himself, as a wife’s maintenance is even a stronger obligation than that of maintaining a widow. In fact the Sladras Sudder Court did carry out the principle to that full extent, by holding that a sale of property made by a husband was invalid, where nothing was left for the maintenance of his wife (v).</p>
+<p>38,6. Supposing this to be established, it would fallow that the purchaser must have notice, not merely of the existence K&gt;i a right to maintenance— that is, of the existence of persons who did or might require to be maintained-4— but of the existence of a charge actually created and binding the estate. Otherwise, it is evident that an estate never could be purchased as long as there was any person living whose maintenance was, or might become, a charge upon the property. A decree actually settling the amount of maintenance!, and milking it a lien upon the property^would, of course, be a valid charge; but not, apparently, a merely personal decree against the holder of the property (to). So, if the property was bequeathed by will, and the widow’s maintenance was fixed and charged upon the estate by the same Will («) ; or, if by an agreement between the widow<sup id="fnref:p489-1"><a class="footnote-ref" href="#fn:p489-1">11</a></sup> and the holder of the estate, her maintenance was settled and made payable out of the estate (y), a purchaser taking* with notice of the charge would be bound to satisfy it. AjmI the charge, where it exists, is a charge upon every part of the property, and may be made the ground of a suit against any one who holds any part of it (z). In a case already quoted, Phear, J., seemed to think that notice of a Effect of notice widow having set up a claim for maintenance against the heir would be sufficient (a). But if nothing binds the estate except a charge, actually created, it is difficult to see how a purchaser could be affected by notice that a widow had a claim which had not matured into a lien. And in a later ease Couch, C. J ., said, (&lt; Whatever may be the rights of the younger members of a family, where the estate is inherited by the eldest member, until the maintenance has become a specific charge upon the property, which it might be by a decree of a Court making provision forihe payment of the maintenance, and declaring that a part of the property should be a security for it, or by a contract between the parties charging the property with a certain sum for maintenance, we do not see how it can be a charge upon the estate in the hands of a bond fide purchaser for cohsideraiion” (6). In a case in which the Crown had confiscated property out of which a widow was being maintained, it does Escheat, not appear that any charge in the above sense had ever been • created. But the decree affirming the maintenance against the Crown was submitted to without opposition (e). § 386a. ‘The whole of this subject was lately examined by West, J., in Bombay, in a judgment which collects all the authorities bearing upon the matter.* He points out that<sup id="fnref:p490-1"><a class="footnote-ref" href="#fn:p490-1">12</a></sup><sup id="fnref:p490-2"><a class="footnote-ref" href="#fn:p490-2">13</a></sup> 432 mere notice of a claim for maintenance* which contains all the elements necessary for its ripening into a specific charge* cannot be sufficient to bind* a purchaser* because in the case of a widow under Mitakshara law her claim would always contain such elements. Nor could the rights of the purchaser depend solely upon the question* whether after the sale there was enough property left in the hands of the heir to satisfy her claim? What was honestly purchased was free from her claim for ever, and no new right could spring up in the widow by virtue of any subsequent exhaustion of the family funds. His view, apparently* is* that the question will always b e, first, was the vendor acting in fraud of the widow’s claim to maintenance ,* secondly * was the purchaser acting with notice, not merely of her claim* but of the fraud which was being practised upon her claim ? He says “ If the heir sought to defraud her, he could not by any device in the way of parting with the estate* or changing its form* get rid of the liability which had come to him along with the advantage derived from his survivorship ; and the purchaser — taking from him with reason to suppose that the transaction was one originating not in an honest desire to pay off debts* or satisfy claims for which the estate was justly liable, and which it could not otherwise well meet* hut in a desire to shuffle off a moral and legal liability* — would* as sharing in the proposed fraud, be prevented from gaining by it ; but if* though he knew of the widow’s existence and her claim, he bought upon a rational and honest opinion that the sale was one that could be effected without any furtherance of wrong* he has* as against the plaintiff* acquired a title free from the claim wlpch still subsists in full force as against the recipient of the purchase money” ( d ). * * This is substantially the effect of the recent Transfer of Property Act (IV of 1882) s. 39. “ Where a third person has a right to receive maintenance* or a provision for advance* menfc or marriage* from the profits of immoveable property* and such property is transferred with the intention of defeat-</p>
+<p>Satyabhambw, 2 Bom. 494, 524? Kal pagathachi v. 0am*</p>
+<p>164. &lt;* in g such right, the right may be enforced against the transferee, if he has notice of such intention, or if the transfer is gratuitous ; but not against ^transferee for consideration and without notice of the right, nor against such property in his hands.19</p>
+<p>Priority of</p>
+<p>887. Debts contracted by a Hindu take precedence debts. over maintenance as a charge upon the estate. Therefore, a purchaser of property sold to discharge debts has a better title than a widow who seeks to charge the estate with her maintenance. And this would be especially so where the property has been acquired in trade, and is held for trading purposes, and seized for the trading debts (e). But, I presume, a charge actually and bona fide created before sale or seizure would take precedence over them. Where a husband Under Mifcakshara law dies leaving separate property and</p>
+<p>Property liable. also joint property, which passes to his coparceners, the widow’s claim to maintenance must be met first ^out of the separate estate, and she cannot come upon the joint property till the separate property is proved insufficient (/). Where there is family property which has been partly alienated, it does not appear to be settled whether the widow is bound to sue those of the family who are still in possession of the remainder of the property before she comes upon the purchasers (g).</p>
+<p>388. It has been laid down that there is a distinction</p>
+<p>Widow’s claim on family house. between the right of a widow to continue to live in the ancestral family house, arfii her right over other parts of the property. # Accordingly, where a man died leaving a widow and a son, and the son immediately on his coming of age sold the family house, and the purchaser proceeded to evict the widow, the High Court of Bengal dismissed his suit. Peacock, C. J., held that the text of Katyayana ( h ) was fona Malee, (a) NatehiartmmcU v. &lt;topalakrishnat 2 Mad. 126 ; AdMranee y. S 1(M. 865} JohAirra v. Sreegopah ib . 470; Irishman v. Satyabhamatm , 2 Bom. 404. if) Shib Payee y. Voorga Pershad, 4 N. W. P. 63. M % iff) fee 0oh&amp;k y. OhMa, 26 Suth. 100 : Adhiranee*. Shona Males, l Oal. 366; Earn Chtmn y. Mt Jasooda &gt; 2 Agra, H, C. 134 : doubted per curtam, Irishman v. BmmmaMai, 12 Bom. H. 0. To. (h) 2 Dig. 133 f anti, §</p>
+<p>334.</p>
+<p>restrictive, and not merely directory, and that tie son could not turn his father's widow out of the family dwelling house himself, or authorise a purchaser to do so, at all events until he had provided for her some other suitable resi- Bight of widow dence (i). And the same has been held in the North-West to lily house.</p>
+<p>Provinces, where the son of the survivor of two brothers sold the dwelling house, in part of which the wido&#36; of his uncle was living. The Court held that Bhe could not be ousted by jbhe purchaser of her nephew's rights (fc). Where, however, a Hindu mortgaged his ancestral dwelling house, and then died, and his mother and widow were made parties to a suit to enforce the mortgage, the Court held, that the fact that they were dwelling in the house was no objection to a decree for its sale. They appear to have left it an open question whether the purchaser at the sale would be entitled to turn them out of possession (Z).</p>
+<p>389. So far we have been discussing the case of a pur- Against volunteer in posseschaser for value. Phear, J., in the judgment so often refersion of property.</p>
+<p>red to, said, “ As against one who has taken the property as heir, the widow has a right to have a proper sum for her maintenance ascertained, and made a charge upon the property in his hands. She may also doubtless follow the property for this purpose into the hands of any one who takes it as a volunteer, or with notice of her having set up a claim for maintenance against the heir" (wt). Both these points have been settled by express decisions. In Madras, where a testator devised aU his property by will, without making any provision for his widow, the will was held valid, except as to her claim for maintenance, and a reference was directed to ascertain what amount should be set aside for that purpose (n). And so in Bengal, Sir F. MacNaghten, while admitting that a husband can, by will, deprive his widow of her share in the estate, adds, “It cannot be doubled but tomgala mamth, 4B.L. R. &lt;0. 0. J.) ft ; S. 0. ISSutfa. (0. 0. J.) 85.</p>
+<p>Gaui* v. Qhandranumi, 1 AIL 262 , TaXemand v. fiwhmina, 8 All. 855.</p>
+<p>!abo« v?Xan&lt;Jl!al, 8 %.</p>
+<p>h. &amp; 228 j 8. 0. 17 Balk 488, note.</p>
+<p>InfS. A. 684 ot 1871, per bforgan, 0, J., m4 ffowwafe 3., 8 Mar. 187% nojfc reported. Ac?. Satabat v. Sedu, 8 Bom. (A. 0. 7.) 98. ( that her right to maintenance remains in full force — and, if it had been asked for on reasonable grounds, I take for granted that the Conrt would. in this case (as it had in a similar onus) have ordered funds sufficient for the purpose of maintaining her, to be set apart out of the whole of her husband’a estate” (o). This view was followed by the Supreme Court m a later case, where a Hindu in Bengal left all his property to his three sons, not mentioning his widow. A decree was made for partition in three equal shares between them. The Court held the decree erroneous, as it ought to have awarded a share to the mother for her maintenance. €hr&lt;mt, J., said, " Her legal right was not excluded by her husband’s will, since her name was not mentioned in his will, and rights so much the favoured object of the Hindu law as that of a widow to maintenance could not be excluded by implication: And so, we are informed by Sir F. MacNaghten, the Court thought, and, if not excluded, they must have subsisted such as the. law declared them” (p). And, I imagine, the ruling would be the same even though the testator expressly, and by name, declared that his widow or daughter should not receive maintenance. It has, no doubt, been decided that a father in Bengal may *by will deprive his son of any right to maintenance (q) . But that is because an adult son has no right whatever to maintenance (r). His only right is as an heir expectant, and that right may be wholly defeated by sale, gift, or devise. But the right of a widow to her maintenance arises by marriage, and that of a daughter by birth ; it exists during the life of the father, and continues after his death. It is a legal obligation attaching upon himself personally, and upon his property. He cannot free himself from it during his lifetime, and it attaches upon the inheritance immediately after his death..</p>
+<p>It seems, therefore, contrary to principle to hold that by devising the property to another, he could authorize</p>
+<p>I T. MacN. 92.</p>
+<p>I OomvJmm wy t. Xammanath, Fulton, !®), i Tatar* r. Tagore, 4 B. L. B. (O. 0. J.) 182, 189.</p>
+<p>Bm ant*, §</p>
+<p>878, 878. that other to hold it free from claims which neither he himself nor his heir could have resisted (*). The same principle has been affirmed as against donees. In a case from Allahabad, a husband, during his life, made a gift of his entire estate, without reserving maintenance to his widow, and it was held that the donee took subject, to the liability to maintain her (t). The same decision waar given in Bombay, where a husband had, by gift to his undivided sons by his first and second wives, assigned the whole of his self-acquired immovable property, without making provision for his third wife who was left absolutely destitute. It was held that she was entitled to have her maintenance charged upon this, property in the hands of her step-sons, and that this right was not affected by any agreement made by her with her husband during his life (w). Maintenance for § 390. As a general rule, property allotted for maintenance life. is resumable at the death of the grantee, the presumption being that" the income only was granted, and not the body of the fund {v). But, of course, there is nothing to prevent an owner making over a sum of money or landed property absolutely, in full discharge of all claims for maintenance. And a grant so made would be absolutely at the disposal of the person to whom it was given (w). The validity of such a grant would depend upon the capacity of the person who made it. (ft) See Bhoobunmoyee v. RamJcissore, S. p. of I860, p. 480, where the Court said* “ In Bengal a widow baa no indefeasible vested right in the pro* perty left by her husband, though she has by virtue of her marriage a right, if all the property be willed away, to maintenance.'* See alao Sonatun JBysack v. Juggutsoondree, S M. I. A. 66. The aide note there ig erroneous. What the widow claimed and obtained was her share, and not merely maintenance, JNarbadahai v. Mahadeo, 5 Bom. 99.</p>
+<p>Jamna v. Macfoul, 0 AUr 815.</p>
+<p>Woodoyaditto v. Mukoond , 22 Snth. 225 ; Bhavanamma v. Bamastmi, 4</p>
+<p>198 j tfddoy v. JadublaJL 5 Cal. 118. (w) Nursing vsb v. Roy Koyla8natht9 M. 1. A. 55. Bong uninterrupted enjoyment for successions of land originally granted for maintenance Would warrant a presumption that the grant had been intended to be absolute. Salwr Zemindar y, JPedda Pakir Baju, 4 Mad. 871.</p>
+<p><em>Scan pages 475–495 of the <a href="https://archive.org/details/in.ernet.dli.2015.91610">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p476-1">
+<p>(A) Mitaksh&amp;ra, i. 11, [Skt.] 26; Datta Chandrika, i. [Skt.] 15- See ante, [Skt.] 168-165. («) Mitakshara, il. 10, &amp; 1 ; Daya Bhaga, v. [Skt.] 11, 12 j D. K, S. iii. [Skt.] 14—16; V. May., iv. 11, [Skt.] 10. {/) Mitaksh&amp;ra, il 1, [Skt.] 28 ; Daya Bhaga, xi. 1, [Skt.]&#160;<a class="footnote-backref" href="#fnref:p476-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p476-2">
+<p>j V. May., iv. 8, 5 5;&#160;<a class="footnote-backref" href="#fnref:p476-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p476-3">
+<p>Stra. H. L. 174; 3 W. MacN. 119 ; W. &amp; B. 149 ; Khemkor v. Umiashanfcar, ,0 Bom. 1 TO 3ow. H. O. 881 ; Vrandavandad v. Yamuna/ 12 Bom. H. 0. 229. (g) Sikkiv. Vencatasamy, 8 Mad. H. 0. 144 lb) “l ^ ^ — 11 1 A ^ ^2“ w 1 Let them allow a maintenance to his women for life, provided these preserve unsullied the bed of their lords. But if they behave otherwise, the brethren may resume that allowance” (Narada, xiti. [Skt.] 26). This text is said by Jimnta Vahanato apply to women actually espoused who have not the rank or wives, but another passage of Narada (cited Smriti Chandrika, xi. 1, [Skt.] 34) is open to no enph obj eojtion “ Whichever wife ( paint) becomes a widow ana oontiuaes virtuous, she is entitled to be provided with food and raiment. See, too. eawitt Ohttnddk*. [Skt.] 2W. MaoN. 112; Muttmmalv.Kamaithy,</p>
+<p>bUwWWV. IPmawwqWwit, X Bom. 569, whore But Quept uuobastaty did not deprive a widow of a mere starving maintenance KmchitufCh, * B. £TSl (A. O. [Skt.] 16 J S. 0. 10 Suth. (F. B.) 98; OofwpiWMwaJ i».&#160;<a class="footnote-backref" href="#fnref:p476-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p476-4">
+<p>[Skt.] 92i p01" Not?n2?'1 JL-’ ]Pietrammi v-</p>
+<p>M»4. Deo. of 1868, 288. Per curiam, Sovttniat n. tmmbm, WM2 WVKeoN. 118 ; W. A B. 93.&#160;<a class="footnote-backref" href="#fnref:p476-4" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p480-1">
+<p>Bom. 673 ; Apajt v. Qangabat, ib, 632. (#} dcttrifrifai*. j &lt;*) Anfc,f *75.&#160;<a class="footnote-backref" href="#fnref:p480-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p484-1">
+<p>sion of family property, it equally exists though the property UtjMango Vinayak v. Yaimnabai , 8 Bom. 44 ; Ramchandra v. Sagunabai,&#160;<a class="footnote-backref" href="#fnref:p484-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p484-2">
+<p>Bom. 281., (p) Bamasunderi v. Puddomonee, S. D. of 1859, 457 ; Cunjhunnee v. 0op«e, F. MaoN. 62 &#36; per curicm, Pirthee Singh r. Rani Rajkooer , 12 B. L. E. 247; S* 0. 20 Sutfa. 21. j (w) ifofetm Oeer v. Mt. Tata, 4 N. W. P. 153. &lt;#) Amintaiyav* Satiitramna, Mad. Deo. of 1861, 59.</p>
+<p>See esses oited, note (t) j Nittokissoree v, Jogendor , 5 A, I, 55. 5) Qm» *• 1 Boy. 884 U26] s 3 Big- 460. , * A) Narada, xiii. [Skt.] 52 ; Golab ;&amp;oonmir y. Collector of Benares, 4 M. I. A. 246) 3.a7fnth(P.0.)47.&#160;<a class="footnote-backref" href="#fnref:p484-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p485-1">
+<p>&amp; frj&amp;B f S, Oi 18 Suft, 686 ; Bhvpwan v. Ti MttoUtstow v* 5 1</p>
+<p>A. fid*&#160;<a class="footnote-backref" href="#fnref:p485-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p487-1">
+<p>(k) Venkopadhyaya v. Kava/ri, 2 Mad H. 0. 86 s Sahwarbai v. Bfcavatwe*,&#160;<a class="footnote-backref" href="#fnref:p487-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p487-2">
+<p>Bom. H.C. 194) Abalady f. Mt ZMkhymonoe, 2 Wym. 49 j Pfrthei Mngh ?. Mnimm JTooer, 2 N. W. P. 170 j &lt;#med 12 B. L. £. &lt;P&gt; 0.) 288 * S. 0. 28</p>
+<p>[Skt.] Jadumtini v. Kheytra Mohan* V. Darp, 884; Narbadabaii. Mahadiv, 75? ? t</p>
+<p>A Bam AA</p>
+<p>go Tim</p>
+<p>7. Yamunabai) 8</p>
+<p>Bom. 44.</p>
+<p>fVSB om,m&#160;<a class="footnote-backref" href="#fnref:p487-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p489-1">
+<p>, M Ldmjwum r. Bqptmmma, Mad. Dee. «V I860, [Skt.] (*) IS Bom.H C.p 77 [Skt.] y&amp;WPerr West, J., Latshman StOyabhamahtti, 8</p>
+<p>Beer. p. £2*; Adkiranesr. Bmnof Wales, 1 Cal. 866. ■ {•) Prosonno v. Barbosa, (Mtath. 868. (y) Seera Lull *. Aft. Kousillah, 2 Agra, 42. See this case explained. 12 Bom. H. 0. 75 j Abate v. Asa , 2 All. 162. fa) Ramchandra v, SavitribaL 4 Bom. H, 0. (A. O. J.) 73. See it explained, MHarini v. Uakhanlal, 9 B, L. R. 27 j 8. 0. 17 Suth. 432 ,* 12 Bom. H. C. 73. If the holder of part of the property pays the whole maintenance, his remedy is by a euit for contribution, 4 Bom. fi. 0. (A. C. J.) 73 #​# (a) 8 B. L. 11. p. 229 ; S. 0. 17 Suth. 433, note ; West, J., says “ We should rather substitute * notice of the existence of a claim likely to be unjustly impaired by the proposed transaction /&#160;<a class="footnote-backref" href="#fnref:p489-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p490-1">
+<p>2 Bom. p. 517.. (b) Jugffemath v. Odhiranee&gt; 20 Sutb. 126. See Goluek v. Ohilla,&#160;<a class="footnote-backref" href="#fnref:p490-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p490-2">
+<p>Suth. 109, (e) Golub Koonwar v. Collector of Benares, 4 M. I. A. 246 ; 8, C, 7 S*ttb. (V, 0.) 47. See Adhirctnee v. Qbona Make, 1 Cal. 873.&#160;<a class="footnote-backref" href="#fnref:p490-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-xiii-benami-transactions.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 13. CHAPTER XIII. BENAMI TRANSACTIONS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+13. CHAPTER XIII. BENAMI TRANSACTIONS
+</div>
+</div>
+</a>
+<a href="chapter-xv-partition.html" class="md-footer__link md-footer__link--next" aria-label="Next: 15. CHAPTER XV. PARTITION">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+15. CHAPTER XV. PARTITION
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
