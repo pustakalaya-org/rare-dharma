@@ -1,0 +1,994 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-b2486822x-text/lecture-ii-the-pali-pitakas.html">
+<link rel="prev" href="lecture-i-the-place-of-buddhism-in-the-development-of.html">
+<link rel="next" href="lecture-iii-the-buddhist-theory-of-karma.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=62df96ec17"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>2. LECTURE II. THE PALI PITAKAS - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#21-lecture-ii-the-pali-pitakas" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+2. LECTURE II. THE PALI PITAKAS
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Lectures on the origin and growth of religion as illustrated by some points in the history of Indian Buddhism (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-hibbert-lectures-1881.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE HIBBERT LECTURES, 1881
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+TABLE OF CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-i-the-place-of-buddhism-in-the-development-of.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. LECTURE I. THE PLACE OF BUDDHISM IN THE DEVELOPMENT OF RELIGIOUS THOUGHT
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+2. LECTURE II. THE PALI PITAKAS
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="lecture-ii-the-pali-pitakas.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+2. LECTURE II. THE PALI PITAKAS
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-lecture-ii-the-pali-pitakas" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 LECTURE II. THE PALI PITAKAS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iii-the-buddhist-theory-of-karma.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. LECTURE III. THE BUDDHIST THEORY OF KARMA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iv-buddhist-lives-of-the-buddha.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. LECTURE IV. BUDDHIST LIVES OF THE BUDDHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-v-gotama-s-order.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. LECTURE V. GOTAMA'S ORDER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-vi-later-forms-of-buddhism.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. LECTURE VI. LATER FORMS OF BUDDHISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX I.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX II.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX IV.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX V.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX VI.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX VII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX VIII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-ix-further-note-on-the-word-pitaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX IX. Further Note on the word Pitaka
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX X.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-xi-the-key-note-of-the-great-vehicle.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX XI. The Key-note of the “Great Vehicle.”
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-lecture-ii-the-pali-pitakas" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 LECTURE II. THE PALI PITAKAS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-2-lecture-ii-the-pali-pitakas">Chapter 2: LECTURE II. THE PALI PITAKAS<a class="headerlink" href="#chapter-2-lecture-ii-the-pali-pitakas" title="Permanent link">&para;</a></h1>
+<h2 id="21-lecture-ii-the-pali-pitakas">2.1 LECTURE II. THE PALI PITAKAS<a class="headerlink" href="#21-lecture-ii-the-pali-pitakas" title="Permanent link">&para;</a></h2>
+<p>belief of the orthodox Buddhists assigns the whole of the canonical books existing to the period immediately following the death of Gotama, and claims for them the sanction and authority, if not the authorship, of the immediate disciples of the Buddha himself.</p>
+<p>It would be strange indeed if such a belief had not</p>
+<p>Many of the books purport to record the very arisen. words of the Master, or events in his life witnessed by</p>
+<p>There is no absolute statement his personal followers. in the books as to their date or authorship.</p>
+<p>Historical criticism was quite unknown in the early centuries of Buddhism, when men were concerned with matters they held to be vastly more important than exact state-</p>
+<p>The tendency of the more ments of literary history. devout minds among of Gotama the early followers would inevitably lead them to attach great importance to the books that had been handed down, and to assign</p>
+<p>And to them therefore the highest possible antiquity.</p>
+<p>PTTAKAS. wlicn the idea that those very hooks had been in existence shortly after the death of the Buddha had once gained ground, any one who denied or even doubted fact would be regarded with dislike, and avoided the as a dangerous person.</p>
+<p>But when impartial students, who are not orthodox Buddhists, come to read the Buddhist Scriptures in the light of the historical criticism which has grown up in modern times in Europe, and with historical rather than with religious objects in view, they perceive at once, from the internal evidence afforded by the books themcan no longer be orthodox that the opinion selves, literature has maintained.</p>
+<p>is quite clear that the been of gradual growth, and that, though the books as we now have them contain a great deal of older material, some of it perhaps reaching back to a time even before the death of Gotama, they cannot have been put into their present shape till long after that event.</p>
+<p>When we attempt, however, to advance from this general proposition into more detailed statements, when we endeavour to form to ourselves any conception of the actual jirocess by which the literature as a whole its present form, we are beset by numerous assumed</p>
+<p>Those who have difficulties.</p>
+<p>followed the course speculation as to the origin and developement of the blew Testament canon, or even only any one phase of it—such as the controversy raised by</p>
+<p>Strauss’s work on the Life of Christ, the debate as to the authorship</p>
+<p>PITAKAS.</p>
+<p>the Gospel according</p>
+<p>John, or the discussion between the author of ‘‘Supernatural Eeligion” and of Durham—will easily understand how the Bishop</p>
+<p>The kind of questions that arise, the kind of this is. arguments to which appeal has to be made, are much</p>
+<p>And in both the same in the case of both literatures.</p>
+<p>is apt to depend on personal cases the decision final very much whose impressions, open validity is dispute.</p>
+<p>It is true that Europeans come to the consideration of such questions, when they relate to the history the Buddhist canon, with a degree of impartiality would be unreasonable to expect, either from Christians or from Buddhists, when dealing with the literature of their own</p>
+<p>There has therefore been much religion. greater unanimity in such as have been conclusions already put forward by Pali</p>
+<p>But, on the scholars. other hand, we know as yet much less about the Buddhist canon than we know about the Christian.</p>
+<p>The Buddhist Pitakas, as their sacred books are collectively as yet been edited in anything called, have not like</p>
+<p>And we know much less, from other completeness. sources, of the history of the time in which they arose, than we know of the corresponding period in Christian</p>
+<p>The result is, at present, a degree of uncerhistory. tainty even greater, if possible, in the one case than in</p>
+<p>It will be noticed, however, that the reathe other.</p>
+<p>this uncertainty are very different in the two sons for</p>
+<p>The materials on which the final decision as to cases. the history of the New Testament will ultimately rest must be substantially the same as those which are now</p>
+<p>The present variety of opinion would seem, accessible. therefore, to be very greatly due to mental diiferences</p>
+<p>In the of the in the investigators themselves.</p>
+<p>case the materials on which our judgment Pali</p>
+<p>Pitakas, still for the most part hidden away in must rest are</p>
+<p>; and though these are now being published with MSS.</p>
+<p>it would be unwise to occupy encouraging rapidity, your time with conjectural discussions questions which new evidence may any day decide for us one way or the other.</p>
+<p>I propose to confine myself, therefacts which are to a simple statement of those fore, already known, and to an illustration, by one or two examples taken from the books themselves, of the character of the Pali Suttas.</p>
+<p>As is well known to you, the Buddha was not content merely to proclaim his new system to the world founded an Order, the members of which were to carry out the system and hand it down to future generations. There immediately arose a number of questions regarding the regulation of that Order, which are represented to have been settled in his lifetime by the Master himself—questions as to the admission to the Order its</p>
+<p>PALI PITAKAS. internal government its property the relations of the members of the Order, male and female, to one another and to the outside world;</p>
+<p>the result of a breach by any member of the Eules of the Order, and so on.</p>
+<p>The Order was a kind of republic.</p>
+<p>All proceedings settled by agreed upon were resolutions regular its members, which were held meetings subject the observance of certain established regulations and</p>
+<p>The forms to the use of certain fixed forms of words. of words under which the meetings were conducted, and the resolutions passed, were called Kammavacas, that is, the “Words of the Act.”</p>
+<p>They were naturally regarded with great reverence by the members of the Order, and they were handed down with scrupulous</p>
+<p>Though a large number of them have long ago care.</p>
+<p>of them have abeyance, if not most, into fallen all, survived down to the present day, and are extant in MSS. now existing in Buddhist countries, and someto be found</p>
+<p>There in our public times libraries. good reason for the hope that our collections of these formularies—no doubt the most ancient forms recorded in the world’s literature for preserving order and decorum in the conduct of general assemblies—will even-</p>
+<p>Only tually be if not complete.</p>
+<p>the nearly, quite, other day, when a box of miscellaneous palm-leaf MSS.</p>
+<p>of India, now belonging from the different parts sent to me for report, I Liverpool Free Library, was found among them a copy of several of these Kammavacas hitherto unknown to he</p>
+<p>; and there still extant other MSS/ of the</p>
+<p>British contents similar are Museum, and in the National Library at Paris, which have not yet been thoroughly examined.</p>
+<p>The general all these formularies is the outline cases, and one example will same as a suffice all sample of all.</p>
+<p>After a layman entered the Order, he often wished to choose a new name, or epithet, bearing some reference to his new aim of life—a custom which may well or received encouragement from the have arisen fact that the ordinary names in use</p>
+<p>‘^in the world” conthe name or otherwise implied of a god, tained acknowledgment of the soul-theory which every member of the Order was supposed to have abandoned. a member desired thus to change his name, he would state, formally, at a meeting of the</p>
+<p>Order, his thrice</p>
+<p>Some learned and respected member desire to do so. would then on his behalf address the meeting thus</p>
+<p>“ Let the venerable assembly hear me</p>
+<p>Our Brother the name assume requests permission is now meet for the assembly to</p>
+<p>If the time do so, the assembly will authorize our Brother A. B. to assume the name C. D.</p>
+<p>Such is the proper course in such a case.</p>
+<p>If any member venerable permission assent “being granted to our Brother A. B.</p>
+<p>to assume the “name C. D., let him keep silence.</p>
+<p>If any venerable “ member doth not assent, let him now speak.”</p>
+<p>THE PALI PITAEAS.</p>
+<p>Should no one speak on the opposite side, he would then continue</p>
+<p>“ The assembly authorizes A. B. to assume the name</p>
+<p>Thus do I</p>
+<p>Therefore is the assembly silent. understand.’^ With these words, what we should call the motion</p>
+<p>The (the hatti)</p>
+<p>to have been carried.</p>
+<p>is considered only amendment considered is apparently possible direct negative ; and there is no counting of votes, for no resolution is passed unless the meeting is unanimously in favour of it.</p>
+<p>It will be noticed that no such officer as president or</p>
+<p>Whether there usually was chairman is referred to. one in ancient times we do not know ; but in the few cases in which the use of these simple ceremonies—the only kind of ritual in use among orthodox Buddhists is the custom for the senior member still survives, present to preside over the meeting.</p>
+<p>the Kammavacas</p>
+<p>All the application relate Eules already established to particular places, times or</p>
+<p>They do not contemplate the discussion persons. any changes in the Eules themselves, nor of any points the system doctrine, discipline, self-</p>
+<p>We hear of such points being discussed in culture. a conversational way in informal meetings, and even assemblies of the Order, but the sometimes in actual Kammavacas do not refer to them.</p>
+<p>The Ellies themselves, which were to he carried out, possible, by such Kammavacas, very wherever are</p>
+<p>The object of joining the Order was few and simple. supposed to be the attainment, in part or in whole, the state of mental and moral culture called Arahat' ship.</p>
+<p>This was, of course, entirely a personal affair, to be settled by rule were only such and the matters as would naturally arise in a body of men following no practically communists in respect worldly occupation, of such property as the Order could possess, and holding no services and engaging in no prayers religious (in the Christian sense) of any kind at all.</p>
+<p>Among the most important of the Eules are those concerning the holding ofUposatha, a regular meetof which was ing of the Order, the time fixed, like the Sabbath, by the changes of the moon.</p>
+<p>At those called the P a timeetings there was recited a work mekk ha,</p>
+<p>Disburdenment,”</p>
+<p>the literally list offences against ordinary morality, and against decorum in outward behaviour, by confession of which, guilty members of the Order could “ disburden” themselves—that is, I think, in a double sense, both subjectively and in reference to their standing in the Order. The other Eules deal exclusively with admission to the Order the duties of seniors towards juniors, and vice versa)</p>
+<p>the yearly change of residence during the rainy season, and the holding of a ceremony called Pavarana close)</p>
+<p>the use of various things its deemed luxuries the question the dress of Order of formal the maintevalidity resolutions nance of discipline; the rules of hospitality</p>
+<p>; the conduct of the brethren and sisters to each other ; and a few sanitary regulations and other miscellaneous points of minor importance.</p>
+<p>'Now one great division of the Buddhist Scriptures —the Yinaya Pitaka—is nothing else than what we should now call a text-book or manual of these various regulations and of the resolutions relating to them. And</p>
+<p>1, the Khandakas, or is divided into three Parts:</p>
+<p>2, the Sutta-vib- ‘‘Chapters,” containing the Pules or “Exposition of the Patimokkha,” haijga, containing a commentary on the so-called list of offences above mentioned; and 3, the Parivara-patha, or “Appendix,” a sort of index and r4suni4 of the other two.</p>
+<p>The last of these three, the “Appendix,”</p>
+<p>as you would naturally suppose, much later than the others, and, compared with them, of little independent value. The other two form an evidently drawn up edition, some considerable time after the formation of the Order, then the existing regulations.</p>
+<p>this edition, preceded by each separate regulation offence an introduction giving an account of the occasion on which the Buddha himself laid down to have said or declared it ; and is followed by what we should now call notes, setting forth exceptions, consequences, applications, and so on. Among these notes, I will mention</p>
+<p>PITAKAS.</p>
+<p>ancient comin passing that we find the whole of an mentary on the Patimokkha, which must, of course, existence when the present been already have “edition” was compiled.</p>
+<p>is mentioned as the author of this edition</p>
+<p>No one and indeed</p>
+<p>Buddliist Order; of the Kules of the probably had no author in our modern sense of that is merely the last form reached by a word.</p>
+<p>lite-</p>
+<p>As to date, rature which grew up in a gradual way.</p>
+<p>it must be older than the the great bulk year 350 B.C.</p>
+<p>It received, however, its last touches about a century later; and it contains also some portions—such the primary actual statement the Eules, and of the various offences, and of the forms of the Kammavacas—which may even reach back to the lifetime of the Buddha himself.</p>
+<p>In other words, these practically as we now have books were in existence, them, within about 150 years after the time of Gotama; and they grew up out of older material, parts of which they have preserved seen below will be intact. that statement similar applies the also rest</p>
+<p>And amid the chaos the books in the Pali Pitakas. which chronology of Indian reigns in the still literature is a great to be gain able fix the date of so important literature within a so narrow limit of time.</p>
+<p>This conclusion as to the age of the Yinaya Pitaka depends on a number of considerations which it would time—certainly very take considerable the time this course of Lectures—to allotted to the rest set is much out clearly and fully.</p>
+<p>The whole argument even summarized too intricate advantage. And there are other matters, of greater interest from the point of view from which these Lectures are delivered, which demand our only notice.</p>
+<p>will say, therefore, that the conclusions, as far as I have stated them, are accepted by all Pali scholars ; and that the details may be found in the Introduction to Dr. Oldenberg’s edition of the whole text of the Yinaya Pitaka of the argument was (where the greater portion first put forth), and in the Introduction to a complete translation of the Patimokkha and of the Khandakas, which Dr. Oldenberg and myself are conjointly preparing for the series of translations from the Sacred Books of the East now being published</p>
+<p>These transat Oxford. lations will consist of four volumes, of which the first, containing the Patimokkha, is already published the second is passing through the press</p>
+<p>; and the other two will appear at intervals of six months, so that the whole will be accessible to English readers before the close of next year.</p>
+<p>of the Buddhist Dhamma,</p>
+<p>The books which treat that is to say, of its ethics and philosophy, and of its system of self-culture, will probably be considered by most to be of greater interest than those containing the</p>
+<p>They are divided, in a pasregulations of the Order. sage in one of the Khandakas just referred to, into five IS’ikayas, or Collections, the whole of which have come down to us, though they exist as yet for the most part first four of these five only in manuscript.</p>
+<p>is the</p>
+<p>Majjhima,</p>
+<p>Digha,</p>
+<p>Sagyutta, and Nikayas</p>
+<p>(the Agguttara I^ikayas) that contain the writings well known to you under the name of Suttas.</p>
+<p>first two Mkayas the those these</p>
+<p>Suttas, of the Dhamma the whole considered contain of long and short the principal conversations, series interlocutor being usually Gotama himself, but occasionally Sariputta, or some other of his principal dis-</p>
+<p>And you will be able to judge of the style and ciples. tone of these conversations from the two examples them which will be presently laid before you.</p>
+<p>The Suttas in the third Nikaya give the same docin very much trines and the same words, but different arrangement.</p>
+<p>You will easily understand that it is often very difficult to gather from a of dialogues the whole of series</p>
+<p>As in the case the Buddha’s teaching on any one point.</p>
+<p>Socratic Dialogues, to which these are in many of the respects very similar, opinions on the same or nearly allied points are found in many different Suttas; and the names of the dialogues, often merely proper names, very are guide their actual contents.</p>
+<p>little</p>
+<p>PITAKAS. gather together, statement therefore, conijilete early Buddhist teaching on any question, it would be necessary to consult the whole of the dialogues in the first two Nikayas, and to compare and combine the various utterances.</p>
+<p>of view from the Saqyutta point that this Nikaya — literally,</p>
+<p>The</p>
+<p>Linked,</p>
+<p>Collection Arranged, Treatises”—has been made.</p>
+<p>all the to any one are brought paragraphs relating subject together, independently of the conversational form which they are supposed to have been first delivered, and in which they appear in the two former Collections. The question, then, naturally suggests itself. Which is</p>
+<p>Are the conversations built up out the older form? of the arranged treatises, or are these latter extracted</p>
+<p>To this question, no definite from the conversations ?</p>
+<p>We do not as yet know answer can as yet be given. even Avhether the substance of the whole of the parain the third Nikaya will eventually be found graphs</p>
+<p>; and it would be useless to debate proin the first two babilities on the scanty evidence at our command. The fourth Nikaya, the Apgiittara, contains once more very much the same matter, but again in a different order. We have already had occasion incidentally to notice ri TAKAS.</p>
+<p>is the place Avhich niimhers occupy ’how important</p>
+<p>The</p>
+<p>“l^ohle of Buddhist truth.</p>
+<p>the statements eight-fold, and into four is divided stages, Bath”</p>
+<p>fetters, have to be during which ten Saijyojanas,</p>
+<p>The wisdom to be attained by one walking in broken.</p>
+<p>spiritual powers, of seven kinds;</p>
+<p>his the path senses, are five in number</p>
+<p>; and the struggle he has to carry on against his besetting weaknesses is divided</p>
+<p>In the same way, other parts of the into four aspects. Buddhist system are divided into classes of two, three, or more connected ideas.</p>
+<p>it must not be supposed that number played</p>
+<p>But the early Buddhist philosophy such part played about the same time in the Pythagorean.</p>
+<p>These to memory, and have no numbers are merely aids</p>
+<p>They should be compared rather mystical meaning. with similar enumerations in early and medimval Christianity, some of which are still familiar to us, such as deadly the seven the the four eight gospels, sins, the ten commandments, the twelve cardinal virtues, apostles, and so on.</p>
+<p>is with reference to this numerical statement Buddhist ideas that the Aijguttara Nikaya is arranged. All the classes containing only one thing are treated of in the first book, all the dyads in the second, all the</p>
+<p>And it may be said of triads in the third, and so on. this Nikaya, as of the last, that its contents, which often consist of the very words found in the conversational</p>
+<p>TALI</p>
+<p>PITAKAS. Nikayas, may either have been derived from them, or have existed before them.</p>
+<p>Xone of these Four Great will be</p>
+<p>Collections,</p>
+<p>Each of them contains seen, treats of only one subject. practically the whole of the Buddhist teaching.</p>
+<p>It is is exclusively treated by unlikely that any one point any one of them. And they are all divided into Suttas, each conversation of the first two being called a Sutta as the older phraseology had it), and (or a</p>
+<p>Suttanta, each different statement in the two latter being also called a Sutta, though these last Suttas are of course much shorter than the others.</p>
+<p>The last of the Kikayas, on the other hand, consists fifteen miscellaneous books of poetry, legends, &amp;c., very much more like our modern books, and, for that very reason, probably later than the Great Collections</p>
+<p>There w^as from very early times of the</p>
+<p>Suttas. difference of opinion among orthodox Buddhists as to the exact number of books which ought to be included this division—a difference of opinion which would scarcely have been possible had all the books contained in it been as old as the Vinaya and the</p>
+<p>Pro-</p>
+<p>Suttas.</p>
+<p>the number this miscellaneous of writings bably chiefly by collection was varied from time time, additions made to</p>
+<p>At a period not yet determined, but probably some centuries after the death of Gotama, there came into use another division of the whole literature into three Pitakas, literally “Baskets,” meaning, I think. Bodies</p>
+<p>The first of these three was the Yinaya of Tradition.^ Pitaka, as above the second was the Sutta described Pitaka, consisting of the four great collections of the</p>
+<p>; and the third, containing the books of the fifth Suttas IS’ikaya and seven other prose works, was called collectively the Abhidhamma Pitaka.</p>
+<p>There has been much misconception as to this third name.</p>
+<p>It has been explained as meaning metaj)hysics but as anything is as yet known so far of the Abhidhamma are by no means more books, they metaphysical than the other parts of the Pitakas.</p>
+<p>There is indeed but very little metaphysics in early Buddhism, and</p>
+<p>Abhidhamma” would seem to bear much more to “Bhamma” which “by-law” bears to the relation than that which “ metaphysics” bears to “phylaw,</p>
+<p>The so-called Digha-bhanaka, that is, those</p>
+<p>Trenckner suggests, his</p>
+<p>Pali</p>
+<p>MisceUany, that baskets may have been used, when wheelbarrows were unknown, in excavating ground, and may have been passed from hand to hand, he quotes two interesting passages from the Majjhima Nikaya, m which the Brahmans are ridiculed L handc own ing<sup id="fnref:p65-1"><a class="footnote-ref" href="#fn:p65-1">1</a></sup></p>
+<p>it was</p>
+<p>Order whose duty to repeat members of the and hand down the Digha Nikaya, the included Abhidhamma Pitaka even the books of lighter literalike, which form the and the legends, poetry, ture, if the word</p>
+<p>Could they have done so fifth Nikaya.</p>
+<p>Buddhists Abhidhamma had conveyed the early exclusively the idea of what we now call metaphysics ?</p>
+<p>This use of the term Abhidhamma Pitaka has the advantage of confining the term Sutta Pitaka to those</p>
+<p>Collections which do of Suttas.</p>
+<p>consist actually four But another ancient school, that of the repeaters of the fifth Nikaya with the Majjhima Nikaya, include the four others in the Sutta Pitaka, and confine the term Abhidhamma Pitaka to the seven prose works, supple-</p>
+<p>These, above referred mentary the</p>
+<p>Suttas, fifth Nikaya, proare fifteen books of the like the author, and are to be bably each the work of a single distinguished from the fifteen chiefly by the fact that they deal rather with questions of doctrine than with</p>
+<p>All these twenty-two works, formpoetry or legend. ing the Abhidhamma Pitaka, were probably in existthird century before the ence before the end of the</p>
+<p>The four great collections of the Suttas Christian era. were no doubt much older, and the more important of old, if not older, than the date assigned them were as refer you for a</p>
+<p>I must above to the Yinaya Pitaka. detailed discussion of this question to the Introduction to my translation of the longest of these older Suttas, the Maha-parinibbana Sutta, in Vol. XT. of the Sacred 13ooks of the East, and invite your attention now to the actual contents of these ancient writings.</p>
+<p>The method of composition employed in the older Suttas will best be understood by the examples above referred to.</p>
+<p>Let us take, as a first instance, the</p>
+<p>Assalayana Sutta</p>
+<p>OF THE</p>
+<p>Majjhima Nikaya.'</p>
+<p>It opens by describing how a number of Brahmans at Savatthi were trying find some one who could controvert the opinion put forward by Gotama, that all the four castes were equally pure.</p>
+<p>In their difficulty they apply to a young and distinguished scholar, named Assalayana, whom they think equal to the contest. He objects that Gotama is a dhamma-vadi, one who reasons according to the truth</p>
+<p>(not, is, on the that basis of the authority of the Vedas, or of tradition), and that those who reason thus are difficult to overcome.</p>
+<p>However, after repeated solicitation, he reluctantly consents their request, goes the place</p>
+<p>Professor of Kiel</p>
+<p>Piscliel</p>
+<p>(Chemnitz,<sup id="fnref:p67-1"><a class="footnote-ref" href="#fn:p67-1">2</a></sup> where Gotama was staying, and after exchanging with him greetings of civility and courtesy, takes a seat by</p>
+<p>Then he asks his side.</p>
+<p>“ The Brahmans, 0 Gotama, say thus</p>
+<p>^ The Brah- ‘ mans are the best caste</p>
+<p>(literally, the best colour) “‘every other</p>
+<p>The Brahmans caste inferior.</p>
+<p>are “‘the white caste:</p>
+<p>every other caste</p>
+<p>The is black. ‘ Brahmans alone are pure those who are not Brah- “ ‘mans are not pure.</p>
+<p>The Brahmans are the (only) “ ‘real sons of Brahma, born from his mouth, sprung ‘ from Brahma, created by Brahma, heirs of Brahma.’ “ But what do you.</p>
+<p>Sir, say about this ?”</p>
+<p>Then the Buddha asks him whether the wives of the Brahmans are not subject to all the ills and disabilities of child-birth to which other women are subject.</p>
+<p>Assalayana is obliged to confess that this is so, and that the Brahmans put forward their claims in spite of this. The Buddha then, applying our modern comparative method of inquiry, asks whether in adjacent countries, such as Bactria and Afghanistan, there are not differences of colour similar to those between the Brahmans castes, and yet in those countries whether and other masters become cannot become and masters, slaves slaves. Again Assalayana confesses the fact, and that the Brahmans put forward their claims in spite of it. Then Gotama goes on to ask: “How think you, Assalayana—a man who is a murderer, a thief, a libertine, speech, violent frivolous slanderer, doctrine— Avill liar, given “covetous, malevolent, false or a “such an one, if he be a Khattiya, or a Vessa, death, when the body “Sudda, be born disafter of misery and woe, “ solved, into some unhappy state “ but not if he be a Brahman ?”</p>
+<p>the Brahman</p>
+<p>Assalayana that this replies respect exactly on a par with the others.</p>
+<p>Gotama then proceeds to put the contrary case, when those who do Assalayana the contrary that declares evil things are equally re-born into some all these happy state in heaven, whether they are Brahmans whether they are not.</p>
+<p>Gotama asks what force or what comfort there can then be in the claim to especial purity which the Brah-</p>
+<p>But he carries the argument still further. mans make. “What the Brahman think you,</p>
+<p>Assalayana, “alone who in this land of ours, to cultivate able, or can “friendliness, kindliness, charitable feelings; “the Khattiya, the Yessa and the Sudda do so too?”</p>
+<p>And when Assalayana acknowledges that they are all equal in this respect, Gotama compels him to grant also that they are equally pure in their bodies, and that the flame kindled by an outcast by means of two j)ieces of wood belonging to a dog’s drinking vessel or a pigas shining and beaming light a sacred will sty, fire and bright, and as good sacrificial purposes, as a for flame kindled by a Brahman or a Khattij-a by means of sweet-smelling sandal-wood still questioning, Gotama points out how</p>
+<p>Then, whereas when mare united with the ass, different from father and mule, both offspring mother—the union of a Khattiya and a Brahman, or offspring which resembles both vice versd, results in the parents, with the obvious suggestion that there is not really any difference caste between species Khattiya or Brahman and half-caste or low-caste men, as there is in the case of a donkey and a horse.</p>
+<p>Finally, Gotama asks the young Brahman scholar, “to which of two brothers, one an initiated student “and the other not, the Brahmans themselves would, “ on sacred and solemn occasions, give the precedence?”</p>
+<p>“To the initiated student,”</p>
+<p>says Assalayana;</p>
+<p>“for “what thing given to an not person, uninitiated “student, will bear with it great advantage?”</p>
+<p>“But of bad character initiated student be if the “and evil habits, and the other be of good character “ and virtuous habits,” rejoins Gotama, “ to whom then “ will the Brahmans themselves give the precedence ?”</p>
+<p>“ To the uninitiated,” is the reply; “for what thing “given to a man of bad character and of evil habits “will bring with it great advantage?”</p>
+<p>“ But answer you</p>
+<p>Assaformer the yourself, says the Master, “have given up the pre- “ layana,” “ eminence of birth, and in the latter the pre-eminence pitakas. “ of acquaintance with the sacred words. And in doing ^‘so you yourself have acknowledged that purity of &lt;^all the castes Avhich I proclaim</p>
+<p>“When he had thus spoken, the young Brahman says the Sutta, “sat there silent, awk- “ Assalayana,”</p>
+<p>looking downwards, reflecting, not “ward, distressed, “ able to answer !”</p>
+<p>story, winding up with a kind</p>
+<p>Then Gotama tells a</p>
+<p>And the Sutta concludes word to the young scholar.</p>
+<p>“ Most excellent, of Assalayana:</p>
+<p>confession with the “ Gotama, are the words of thy mouth—most excellent! “May the venerable Gotama receive me as a disciple “ and as a true believer, from this day forth as long as “ life endures 1”</p>
+<p>It will be seen that this Sutta is merely of a negative it were, character, the interlocutor being defeated, of argumentum ad out of his own mouth by a kind but assumed that hominem, in which nothing which the opponent himself will grant.</p>
+<p>in which the</p>
+<p>Let us therefore take another</p>
+<p>Sutta, of Gotama’ s teaching comes into view, positive side unconverted of the though only the lower morality higher</p>
+<p>Adi-brahma-cariya:g, the man, not the the Magga -brahma-</p>
+<p>Noble system</p>
+<p>Path, the</p>
+<p>As in the Sutta we have just summarked, car iyaij.</p>
+<p>is assumed in the argumentative part of this nothing</p>
+<p>P.ALI PITAKAS. one which the opposite side do not themselves acknow-</p>
+<p>As in the last example, time will not allow me ledge. to give more than an abstract, but a complete version can he found in the volume translations already title, “On</p>
+<p>I have there rendered the referred “Knowledge of the Yedas;”</p>
+<p>the Pali name</p>
+<p>The Tevijja Sutta</p>
+<p>OF THE</p>
+<p>DIgha Kikaya.</p>
+<p>A number of wealthy and distinguished Brahmans are represented as staying at a pleasant spot called Manasakata, on the banks of the Eapti.</p>
+<p>There they had built themselves huts in a fenced enclosure, where they were in the habit of meeting together to repeat their mantras, the wonder-working sacred words of the Vedas.</p>
+<p>Two young Brahmans, Yasettha and Bharadvaja, after learning by heart and repeating all day, go down and then in the evening to the bathe, river-side walk up and down on the sandy beach.</p>
+<p>“Kow a conversation S23rang up between Yasettha “and Bharadvaja, when they were thus taking exer- “cise after their bath, and walking up and down in “ thoughtful mood, as to which was the true path, and “ which the false.”</p>
+<p>pp. 15G—203.</p>
+<p>1 Buddliist Suttas from the Pali, Each of them adduces the authority of a Brahman</p>
+<p>; and when neither teacher, learned in the Scriptures</p>
+<p>“ That other, Yasettha to convince the says, is able ^‘Samana Gotama, Bharadvaja, of the Sakya clan, who is now ‘‘left the Sakya tribe to adopt the religious life, in the mango-grove on the at Manasakata, “staying</p>
+<p>Now “bank of the river to the south of Manasakata.</p>
+<p>is the high “regarding that venerable Gotama, such “ reputation that has been noised abroad, that he is said</p>
+<p>‘a fully enlightened one, blessed and worthy, “to be in wisdom and “‘abounding happy, with goodness, ‘ knowledge of the worlds, a blessed Buddha.’</p>
+<p>Come to the place where the let us go “then, Bharadvaja, “Samana Gotama is; and having done so, let us ask</p>
+<p>What “the Samana Gotama touching this matter. “the Samana Gotama shall declare unto us, that let us “ bear in mind !”</p>
+<p>to the Master and lay their</p>
+<p>So they go difficulty</p>
+<p>When him, Yasettha being the spokesman. before Gotama hears that they both depend upon authorit}?^, he wants to know what is the dispute, the difference of opinion between them.</p>
+<p>“Just, Gotama, as near a village or a town there are “ many and various paths, yet they all meet together “in the village;</p>
+<p>just in that way are all the various “paths taught by various Brahmans—the Addhari}m “Brahmans,</p>
+<p>Tittiriya Brahmans, the the Chandoka “ Brahmans, the Chandava Brahmans, the Brahma- “cariya Brahmans—are</p>
+<p>Are all these saving paths? “ they all paths which will lead him who acts according to them into a state of union with Brahma ?</p>
+<p>^^Bo you say that they all lead aright, Yasettha?”</p>
+<p>I say so, Gotama.”</p>
+<p>“Do you really say that they all lead aright, Yase^ “tha?”</p>
+<p>“So I say, Gotama.”</p>
+<p>“But then, Yasettha, is there a single one the, “Brahmans versed the three Yedas, their “ pupils, or of their teachers, or of their forerunners up “ to the seventh generation, who has ever seen Brahma “ face to face ?” To each of these questions, Yasettha answers “!N’o.”</p>
+<p>“Well, then, Yasettha, those ancient Eishis of the “Brahmans, versed in the three Yedas, the authors of “the verses, the utterers of the verses, whose ancient “form of words so chanted, uttered or composed, the “ Brahmans of to-day chant over again or repeat, in- “toning has been intoned exactly reciting “recited—did saying, ‘We even they speak thus, ‘ know it, we have seen it, where Brahma is, whence ‘ Brahma is, whither Brahma is ?’” “Kot so, Gotama.’^ “ Then you say, Yasettha, that not one of the Brah- “ mans, even up to the seventh generation, has ever</p>
+<p>And that even the Eishis “ seen Brahma face to face.<sup id="fnref:p74-1"><a class="footnote-ref" href="#fn:p74-1">3</a></sup> “ which the Brahmans of to-day so carefully intone and “recite, precisely as they have been handed down— “even they did not pretend to know, or to have seen, “where or whence or whither Brahma is.</p>
+<p>So that the “ Brahmans, versed in the three Yedas, have forsooth this: ‘What we know not, neither have “said seen, ‘ to a state of union with that can we show the way as, when a string of blind men are “Just, Yasettha, “ clinging one to the other, neither can the foremost “see, nor can the middle one see, nor can the hindersee—just even so, methinks, Yasettha, “most is the “talk of the Brahmans, versed though they be in the</p>
+<p>The “three Yedas, but blind sees not, talk.</p>
+<p>first “ neither does his teacher see, nor does his pupil.</p>
+<p>The “talk, then, of these Brahmans, versed in their three “Yedas, turns out to be ridiculous, mere words, a vain “ and empty thing !”</p>
+<p>This result concisely stated, though is here in the words of the original it has not been reached without</p>
+<p>In a similar way, Yasettha acknowfurther questions. ledges that the Brahmans cannot show the way to a state of union with the sun and the moon gods whom they can see: on which follows an obvious rejoinder very much as above, -concluding with:</p>
+<p>if a man should</p>
+<p>“Just, Yasettha, as say, ‘IIow “ ‘long for, how</p>
+<p>1 love, the most beautiful woman in ‘ this land</p>
+<p>“ And people should ask him, ‘Well, good friend! “ ^this most beautiful woman in the land, whom jmu “ ‘thus love and long for, do you know whether that “‘beautiful woman a Brahman a noble lady, “ ‘woman, or of the trader class, or a Sudda?’</p>
+<p>“ And when so asked, he should answer,</p>
+<p>“And when people should ask him, good</p>
+<p>‘Well, this most beautiful woman in ‘ friend all the land, ‘ whom you so love and long for, do you know what “‘her name is, or her family name; whether she be short, dark or of medium complexion, black ‘ tall or in what or town she fair;</p>
+<p>village city ‘ dwells ?’</p>
+<p>“ But when so asked, he should answer, ‘No</p>
+<p>“ And then people should say to him,</p>
+<p>‘ So then, good</p>
+<p>! whom you know not, neither have seen, her ‘ friend ‘ do you love and long for ?’ “And then, when so asked, he should answer, ‘No “Now what think you, Yasettha?</p>
+<p>Would it not that man “turn out, that being that the talk “ was foolish talk ? ”</p>
+<p>Gotama, would,”</p>
+<p>replies Yasettha, sooth, though he knows now what will be the rejoinder</p>
+<p>After another simile, or parable, very forcible follow. in its way, which I must omit, Gotama continues “Again, Yasettha,</p>
+<p>Eapti were great river this “full of water, even to the brim, and overflowing, and “a man with business side, bound for the other for should come up and want “the cross other side, “ over, and he, standing on this hank, were to invoke</p>
+<p>‘Come bank, and further hither, say, further ‘‘the</p>
+<p>Now what think “‘bank! come over to this side!’</p>
+<p>Would further bank the the “you, Yasettha ? “ Kapti, by means of that man’s invoking, and praying, “and hoping, and praising, come over to this side?”</p>
+<p>“ Certainly not, Gotama !”</p>
+<p>“ In just the same way, Yasettha, do the Brahmans, “versed in the three Yedas—but omitting the prac- “tice of those qualities which really make a man a “ Brahman, and adhering to those things which really “make men not Brahmans—say thus</p>
+<p>‘ Indra we call call upon: Yaruna we “‘upon: Soma we call upon: ‘ Isana we call upon</p>
+<p>\: Pajapati we call upon</p>
+<p>\: Brahma</p>
+<p>\: Yama we</p>
+<p>\: Mahiddhi we call upon call upon</p>
+<p>Yerily, Yasettha, that these Brahmans ‘ call upon !’ “—so long as they omit the practice virtue, and evil—that “follow reason they, after their and and “invoking, and hoping, praying, praising, after death, and when the body is dissolved, “should, “become united with Brahma—verily, such a condi- “ tion of things has no existence !” Then, by other similes and other questions, each as elaborately worked out, Gotama shows how yielding to lusts, how malice, senses and one’s one’s sloth, pride, self-righteousness and doubt, must in fact be bonds and hindrances and entanglements, which, from Yasettha’s own point of view, will prevent any real union with</p>
+<p>And he concludes his last point, and with it the God. negative side of his argument, thus</p>
+<p>‘‘Then you that the Brahmans are say, Yasettha, “ in possession of wives and wealth, and that Brahma</p>
+<p>Can there then be agreement and likeness “is not. “between the Brahmans, with their wives and pro- “perty, and Brahma, who has none of these things?’^</p>
+<p>“ Certainly not, Gotama !”</p>
+<p>“And you the Brahmans say too, Yasettha, that “bear anger and malice in their hearts, and are sinful “and uncontrolled, whilst Brahma is free from anger “and and and has malice, self-mastery.</p>
+<p>sinless, “Now can there then be concord and likeness between “the Brahmans and Brahma?”</p>
+<p>“ Certainly not, Gotama !”</p>
+<p>“Yery</p>
+<p>• Yasettha these Brah-</p>
+<p>That well then, “ mans, versed though they be in their three Yedas, “and yet bearing anger and malice in their hearts, “ sinful and and death uncontrolled, should, after “ when the body is dissolved, become united to Brahma, “who is just the opposite of all this—such a condition “ of things has no existence</p>
+<p>“So that thus, then, Yasettha, the Brahmans, while sit down in confidence their knowledge “they</p>
+<p>And really sinking down “the Yedas, are mire. “so sinking, they are arriving only at despair, thinkcrossing over into some that they are “ing the while</p>
+<p>Therefore that the three-fold “happier land! wisdom of the Brahmans, wise in the Yedas, is called their three-fold wisdom called ‘^a waterless desert, their three-fold wisdom “a pathless jungle, is called “ destruction !”</p>
+<p>asks the Master whether Yasettha, deeply moved, he can show the way to union with Brahma, and, when he hears that he can, humbly beseeches him to do so, closing his appeal with the words, “Let the venerable Gotama save the Brahman race.”</p>
+<p>Then the Master sets forth his scheme of elementary as was called attention morality, which, to above, below and introductory to the higher morality of the</p>
+<p>With a great deal of it we cannot agree, [N’oble Path.</p>
+<p>is not the less historically interesting on that but</p>
+<p>As he is addressing Yasettha and Bharadaccount. vaja, he first lays stress upon the advantages of joining his Order</p>
+<p>; but this was not considered in early Buddhism to be necessary, though it was held to be conducive, to the practice of either the lower morality here described, or the more advanced condition of those who</p>
+<p>What we are now to hear have entered the Path. not a complete statement of the Buddha’s own view of life—that would be a description of Arahatship—but the Buddha’s answer to the particular question propounded to him, namely. What is the right way to a state of union with Brahma ?</p>
+<p>Gotama begins</p>
+<p>“ Know, Yasettha, that from time to time a Tathagata “is born the into world, fully Enlightened</p>
+<p>One, “blessed and worthy, abounding in wisdom and goodhappy, with knowledge “ness, of the world, unsur- “ passed guide as a erring mortals, teacher “gods and men, a Blessed Buddha.</p>
+<p>He, by himself, “ thoroughly understands, and sees, as it were, face to universe—the world “face below with this all its “ spirits, and the worlds above, of Mara and of Brahma “—and</p>
+<p>Samanas and Brahmans, gods creatures, all “and men, and he then makes his knowledge known</p>
+<p>The truth doth he proclaim both in its others. “letter and in its spirit, lovely in its origin, lovely in “its progress, lovely in its consummation:</p>
+<p>the higher “ life doth he make known, in all its purity and in all “its perfectness.</p>
+<p>“ A householder (gahapati), or one of his children, “ or a man of inferior birth in any class, listens to that</p>
+<p>On hearing the truth he has “truth.^ the faith “ Tathagata, and when he has acquired that faith he “ thus considers with himself</p>
+<p>‘ Full of hindrances is household life, a path defiled “ ^by passion:</p>
+<p>is the life of him who the free as air</p>
+<p>How difficult is “ ^has renounced all worldly things. ‘ it for the man who dwells at home to live the higher<sup id="fnref:p80-1"><a class="footnote-ref" href="#fn:p80-1">4</a></sup><sup id="fnref:p80-2"><a class="footnote-ref" href="#fn:p80-2">5</a></sup><sup id="fnref:p80-3"><a class="footnote-ref" href="#fn:p80-3">6</a></sup><sup id="fnref:p80-4"><a class="footnote-ref" href="#fn:p80-4">7</a></sup></p>
+<p>beard, let me clothe myself in the orange-coloured ‘ robes, and let me go forth from a household life into ‘ the homeless state</p>
+<p>“Then before long, forsaking his portion of wealth, it great or be forsaking it small;</p>
+<p>his circle “relatives, be they many or be they few, he cuts off “his hair and beard, he clothes himself in the orange- “ coloured robes, and he goes forth from the household “life into the homeless state.</p>
+<p>“When he has thus become a recluse, he passes a “ life according the the self-restrained rules “ Patimokkha;</p>
+<p>uprightness is his delight, and he sees “ danger in the least of those things he should avoid “he adopts and himself in precepts;</p>
+<p>the trains “ encompasses himself with holiness in word and deed “he sustains life by means that are quite pure;</p>
+<p>his “good is his conduct, guarded the door of his senses;<sup id="fnref:p81-1"><a class="footnote-ref" href="#fn:p81-1">8</a></sup></p>
+<p>PITAKAS.</p>
+<p>‘‘Now wherein, Yasettha, is his conduct good?</p>
+<p>“ Herein, 0 Yasettha, that putting away the murder “ of that which lives, he abstains from destroying life. “The cudgel and the sword he lays aside;</p>
+<p>and, full of “modesty and pity, he is compassionate and kind “ all creatures that have life</p>
+<p>“ This is the kind of goodness that he has.</p>
+<p>“ Putting away the theft of that which is not his, from taking anything abstains not given. “ takes only what is given, therewith is he content, and “he passes his life in honesty and in purity of heart</p>
+<p>“ This, too, is the kind of goodness that he has.</p>
+<p>“ Putting away unchastity, he lives a life of chastity “ and purity, averse to the low habit of sexual inter- “ course.</p>
+<p>is the kind of goodness that he has.</p>
+<p>“This, too,</p>
+<p>“Putting away abstains from speaking lying,</p>
+<p>He speaks truth, from the truth he never “ falsehood. “ swerves faithful and trustworthy, he injures not his “fellow-man by deceit.</p>
+<p>is the kind of goodness that he has.</p>
+<p>“This, too,</p>
+<p>“Putting away slander, he abstains from calumny. “ What he hears here he repeats not elsewhere to raise what he hears quarrel against the people here:</p>
+<p>Our Sutta really to the Three Vedas. a kind of counterpoise reads better without them</p>
+<p>; hut they are interesting in themselves, f ancient customs as evidence and the third is especially valuable and beliefs.</p>
+<p>raise a here quarrel not “elsewhere repeats</p>
+<p>Thus he lives as a hinder “against the people there. “together of those who are divided, an encourager of “ those who are friends, a peacemaker, a lover of peace, “impassioned for peace, a speaker of words that make “for peace.</p>
+<p>“ This, too, is the kind of goodness that he has.</p>
+<p>“Putting away abstains speech, bitterness</p>
+<p>Whatever word is humane, “from harsh language.</p>
+<p>reaching to the “pleasant to the heart, lovely, ear, “urbane, pleasing to the people, beloved of the people “—such are the words he speaks.</p>
+<p>“ This, too, is the kind of goodness that he has.</p>
+<p>“Putting away foolish talk, he abstains from vain “ conversation.</p>
+<p>In season he speaks</p>
+<p>; he speaks that “ which is</p>
+<p>; he speaks fact</p>
+<p>; he utters good doctrine “utters good discipline; he speaks, and at the right “ time, that which redounds to profit, is well-grounded, “ is well-defined, and is full of wisdom.</p>
+<p>is the kind of goodness that he has.’^</p>
+<p>“This, too,</p>
+<p>Other paragraphs and then follow, shorter first longer, which concern only members of the Order, and</p>
+<p>Then a not laymen.</p>
+<p>series of still longer paragraphs, dissuading from the practice of all the various customs and ceremonies dependent upon the Animism then, and unfortunately long afterwards, current in India. find in these all kinds of auguries, divinations, lists marks on omens, and interpretations the body,</p>
+<p>PITATvAS. dreams;</p>
+<p>offerings, prophecies, sacrifices, spells, astrology;</p>
+<p>rituals and vows, ceremonies, only casuistry, condemned mentioned to be worse than useless. And Gotama then addresses himself the positive side of his argument, to the enumeration of the practices that he puts in place of these Animistic follies.</p>
+<p>And he lets his mind pervade one quarter of the of Love;</p>
+<p>and world with thoughts the second,</p>
+<p>And thus the “and so the third, and so the fourth. “whole wide world, above, below, around, and every- “ where, pervade with does continue heart grown and beyond</p>
+<p>Love, far-reaching, great “ measure !”</p>
+<p>paragraph then</p>
+<p>This repeated, substituting for first paragraph Pity, in the second Sym- Love, in the</p>
+<p>And to each in the third Evenness of Mind. pathy, of these there is a simile and a conclusion, thus</p>
+<p>“ Just, Yasettha, as a mighty trumpeter makes himdifficulty—in “self heard—and that without all the “four directions, even so of all things that have shape is not one that he passes by or leaves “ or life, there all with mind “ aside, but regards them free and set “ deep-felt love the way</p>
+<p>“Yerily, this, Yasettha, to a state “ union with Brahma !”</p>
+<p>after comparing the condition of heart Pinally, the man who acts up things with the these all character which Yasettha acknowledges that the Brah-</p>
+<p>PITAKAS.</p>
+<p>PALI to Brahma, the conclusion is mans themselves ascribe reached</p>
+<p>^^Then in sooth, Vasettha, that such a man—who is “kind, and full of love, and pure in mind, and master “of himself—that he, after death and when the body should become united with Brahma, dissolved, “such a condition of things is every way possible !”</p>
+<p>this, we cannot be surprised that the Sutta After closes with the statement again, as in the former case, that “Vasettha and Bharadvaja addressed the Blessed “ One, and said</p>
+<p>“ Most excellent. Lord, are the words of thy mouth, if a man were “most excellent!</p>
+<p>set up</p>
+<p>Just is thrown down, “that which or were to reveal that “which is hidden away, or were to point out the right “road to him who has gone astray, or were to bring “a lamp so that those who have into the darkness, external forms;—just even “eyes can so. Lord, see “has the truth been made known in many a to us,</p>
+<p>And “figure, by</p>
+<p>Blessed</p>
+<p>One.</p>
+<p>the even to the Blessed One as our “betake ourselves. Lord, and “refuge, the</p>
+<p>Truth, the</p>
+<p>Brotherhood. “May</p>
+<p>One the</p>
+<p>Blessed accept disciples, “true believers, from this day forth, as long life “ endures !”</p>
+<p>I will only add, to avoid a very natural misconception, that such a union with Brahma as is here referred</p>
+<p>Buddhism, not supposed, early the</p>
+<p>PITAKAS. highest thing which men should seek after.</p>
+<p>According to the theory of Karma, which will he explained in the next Lecture, it would only be a new being, who has no conscious personal identity with the man who has lived such a life, who would thus achieve a merely temporary union with a merely temporary Brahma. There can be no finality in such a union it must end, like every other save that of the Arahat, in life,</p>
+<p>And far better than that, an aim far worthier birth. of the truly intelligent man, is to reach here on earth the Kirvana of a perfect life in Arahatship, which, all that we have heard of just now, is true, includes but which also includes much more.</p>
+<p>I will now only detain you—and I must thank you for listening with so much attention to what has been a necessary, though I am afraid a somewhat tedious, sketch of the early Buddhist literature—Avhile I make an announcement which I am sure you will hear with</p>
+<p>As was said in the course of the Lecture, pleasure. the Yinaya Pitaka, the Collection of the Eules of the is already in the course of publication, and the Order, more important parts of it are being translated into</p>
+<p>But the Suttas, which seem to me to be in English. many respects far more valuable and interesting, still in Pali MSS., which few lie buried and unpublished</p>
+<p>PITAKAS.</p>
+<p>There people can read and fewer still can understand.</p>
+<p>a correspondence going time been some has for between the leading Prdi scholars in Europe, and they have all received with a welcome, not short of enthusiastic, a proposal to form a Society for the publication of the original texts of the whole of these curious and</p>
+<p>The scholars referred to are willing to ancient books. give their services gratuitously, and I trust before long we shall have both texts and translations into English the supplementary Abhiand the</p>
+<p>Suttas, all dhamma books, available for the use of those who wish to find out what early Buddhism really was.</p>
+<p>All that is, that a few of those who have the money is wanted should join with those who have the necessary knowsubscribing towards the of printing.</p>
+<p>cost ledge, I am empowered, therefore, by the Committee of the Pali Text Society, as the young Society will be called,</p>
+<p>Two you hundred inform to-day birth.</p>
+<p>its of a guinea a-j^ear will make it a success. subscribers The scholars who will do the work without pecuniary reward of any kind, have already promised to subscribe themselves, and a few donations of larger sums would make matter need the comparatively say easy. nothing on the of such an undertaking, importance especially with reference to a right understanding</p>
+<p>Your pre-the origin and growth of religious belief.</p>
+<p>sufficiently proves your sympathy sence here to-day with such an object.</p>
+<p>will only conclude, therefore,</p>
+<p>PITAKAS. with an earnest appeal to those who can help in this matter, to give their cordial and practical co-operation to a cause so good, that all who are fortunate enough to he fellow-workers in it will feel a just pride when it has been carried by their aid to a successful accomplishment.^ right, after some hesitation, to retain these</p>
+<p>I have thought</p>
+<p>A few hundred pounds are last sentences as they originally stood. still required to make up the necessary amount ; and in a wealthy country like England, where thousands are constantly being raised for objects not more deserving, I trust that the deficiency will, before entirely supplied by those who sympathize with the long, be pro-</p>
+<p>A fuller statement of the present posed undertaking.</p>
+<p>state of the Society will be found at the end of the volume, and any one who is willing to help can there see what is still required.</p>
+<p><em>Scan pages 50–88 of the <a href="https://archive.org/details/b2486822x">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p65-1">
+<p>basket -wise</p>
+<p>their</p>
+<p>doctrines</p>
+<p>(pitaka-sampadaya). But the earliest use of the word by Buddhists when speaking leir own books is very much later than</p>
+<p>the canonical books thembee, further, Appendix VIII. selves.&#160;<a class="footnote-backref" href="#fnref:p65-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p67-1">
+<p>ssm S80), with an English version.</p>
+<p>is not</p>
+<p>the third</p>
+<p>Sutta</p>
+<p>tlio</p>
+<p>as he ikaya,</p>
+<p>states</p>
+<p>his</p>
+<p>but</p>
+<p>preface,</p>
+<p>the</p>
+<p>third</p>
+<p>Sutta</p>
+<p>the lahmana Vagga,</p>
+<p>that is, the ninety-third in the Nikfu-a&#160;<a class="footnote-backref" href="#fnref:p67-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p74-1">
+<p>of old, the authors and utterers of those ancient words&#160;<a class="footnote-backref" href="#fnref:p74-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p80-1">
+<p>ffiife</p>
+<p>purity,</p>
+<p>fulness,</p>
+<p>all</p>
+<p>its</p>
+<p>all</p>
+<p>its</p>
+<p>all</p>
+<p>its</p>
+<p>Let me then cut off my hair and&#160;<a class="footnote-backref" href="#fnref:p80-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p80-2">
+<p>bright perfection&#160;<a class="footnote-backref" href="#fnref:p80-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p80-3">
+<p>The point&#160;<a class="footnote-backref" href="#fnref:p80-3" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p80-4">
+<p>Doctrine and Disci-</p>
+<p>is, that the acceptance</p>
+<p>of this pline” is open to all, not of course that Brahmans never accept&#160;<a class="footnote-backref" href="#fnref:p80-4" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p81-1">
+<p>mindful and self-possessed, he is altogethei happy ^ The argument is resumed after the Three Silas, or Descriptions of Conduct—a</p>
+<p>Suttas in which</p>
+<p>older than</p>
+<p>doubtless</p>
+<p>the</p>
+<p>text,</p>
+<p>setting forth the distinguishing moral occurs,</p>
+<p>characteristics</p>
+<p>of a member of the Order. The First</p>
+<p>an expansion of the Ten Precepts (“Bud-</p>
+<p>Sila dhism,”</p>
+<p>p. 160), but omitting the</p>
+<p>against the use of intoxi-</p>
+<p>fifth,</p>
+<p>The Second</p>
+<p>Sila cating</p>
+<p>is a further expansion</p>
+<p>drinks.</p>
+<p>of the first and then</p>
+<p>four, and finally of the fourth Precept.</p>
+<p>of the</p>
+<p>last The Third Sila is directed against auguries, divinations, prophecies, astrology, quackery, ritualism, and the worship</p>
+<p>of gods</p>
+<p>(including Brahma).</p>
+<p>Silas may perhaps have been inserted in the Sutta These Three&#160;<a class="footnote-backref" href="#fnref:p81-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="lecture-i-the-place-of-buddhism-in-the-development-of.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. LECTURE I. THE PLACE OF BUDDHISM IN THE DEVELOPMENT OF RELIGIOUS THOUGHT">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. LECTURE I. THE PLACE OF BUDDHISM IN THE DEVELOPMENT OF RELIGIOUS THOUGHT
+</div>
+</div>
+</a>
+<a href="lecture-iii-the-buddhist-theory-of-karma.html" class="md-footer__link md-footer__link--next" aria-label="Next: 3. LECTURE III. THE BUDDHIST THEORY OF KARMA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+3. LECTURE III. THE BUDDHIST THEORY OF KARMA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

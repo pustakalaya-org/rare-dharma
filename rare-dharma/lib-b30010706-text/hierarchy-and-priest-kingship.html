@@ -1,0 +1,787 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-b30010706-text/hierarchy-and-priest-kingship.html">
+<link rel="prev" href="daily-routine.html">
+<link rel="next" href="monasteries.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=62df96ec17"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>10. HIERARCHY AND PRIEST-KINGSHIP - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#101-hierarchy-and-priest-kingship" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+10. HIERARCHY AND PRIEST-KINGSHIP
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Buddhism of Tibet (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-buddhism-of-tibet.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE BUDDHISM OF TIBET
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-second-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO SECOND EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-first-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO FIRST EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introductory.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTORY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="buddha-s-life-and-death.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. BUDDHA'S LIFE AND DEATH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pre-lamaist-tibet.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. PRE-LAMAIST TIBET
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sects-of-lamaism.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE SECTS OF LAMAISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-buddhist-universe.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE BUDDHIST UNIVERSE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="metaphysics.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. METAPHYSICS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-truths-of-the-path.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. THE TRUTHS OF THE PATH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-scriptures-and-literature.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. THE SCRIPTURES AND LITERATURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-order-of-lamas.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. THE ORDER OF LAMAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="daily-routine.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. DAILY ROUTINE
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+10. HIERARCHY AND PRIEST-KINGSHIP
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="hierarchy-and-priest-kingship.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+10. HIERARCHY AND PRIEST-KINGSHIP
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#101-hierarchy-and-priest-kingship" class="md-nav__link">
+<span class="md-ellipsis">
+10.1 HIERARCHY AND PRIEST-KINGSHIP
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="monasteries.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. MONASTERIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="temples-and-cathedrals.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. TEMPLES AND CATHEDRALS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="shrines-relics-and-pilgrims.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. SHRINES, RELICS, AND PILGRIMS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="early-buddhist-mythology.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. EARLY BUDDHIST MYTHOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sacred-symbols-and-charms.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. SACRED SYMBOLS AND CHARMS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="worship-and-ritual.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. WORSHIP AND RITUAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="astrology-and-divination.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. ASTROLOGY AND DIVINATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sorcery-and-necromancy.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. SORCERY AND NECROMANCY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#101-hierarchy-and-priest-kingship" class="md-nav__link">
+<span class="md-ellipsis">
+10.1 HIERARCHY AND PRIEST-KINGSHIP
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-10-hierarchy-and-priest-kingship">Chapter 10: HIERARCHY AND PRIEST-KINGSHIP<a class="headerlink" href="#chapter-10-hierarchy-and-priest-kingship" title="Permanent link">&para;</a></h1>
+<h2 id="101-hierarchy-and-priest-kingship">10.1 HIERARCHY AND PRIEST-KINGSHIP<a class="headerlink" href="#101-hierarchy-and-priest-kingship" title="Permanent link">&para;</a></h2>
+<p>“ Le roi est mart, vive le roi ! ” “ Adam . . . his soul passed by transmigration into David . . . his soul transmigrated into the Messiah,”—The Talm.ud^</p>
+<p>ARLY Buddhism had neither church nor ecclesiastical organization. It was merely a brotherhood of monks.</p>
+<p>Even after Buddha’s death, as the order grew in size and affluence under the rich endowments from Asoka and other kingly patrons, it still remained free from anything like<sup id="fnref:p288-1"><a class="footnote-ref" href="#fn:p288-1">1</a></sup> centralized government. The so-called patriarchs had only very nominal power and no generally recognized position or functions. And even the later Indian monasteries had each its own separate administration, and its own chief, independent of the others; a similar state of affairs seems to have prevailed in Tibet until the thirteenth century.</p>
+<p>The hierarchical system of Tibet seems to date from the thir¬ teenth century A.D., when the Lama of the Sas-kya monastery was created a pope by the Grreat Mongol emperor of China, Kubilai Khan. This Sas-kya Lama, receiving also a certain amount of tem¬ poral power, soon formed a hierarchy, and some generations later we find the other sects forming rival hierarchies, which tended to take the power out of the hands of the petty chiefs ‘who now parcelled out Tibet. In 1417, doctor Tsoh K’apa founded the Gre-lug-pa sect, which under his powerful organization soon de¬ veloped into the strongest of all the hierarchies, and five genera¬ tions later it leapt into the temporal government of Tibet, which it still retains, so that now its church is the established one of the country. Priest-kingship, a recognized stage in the earlier life of social institutions, still extends into later civilization, as in the case of the emperors^ of China and'Japan, who fill the post of high-priest. It was the same in Burma, and many eastern princes who no longer enjoy ‘‘ the divine right of kings,” still bear the title of god,” and their wives of “ goddess.” The Grrand Lama who thus became the priest-king of Tibet was a most ambitious and crafty prelate. He was named Nag-w'ah Lo-zah, and was head of the De-pung monastery. At his instigation a Mongol prince from Koko Nor, named Gusri Khan, conquered Tibet in 1640, and then made a present of it to this Grand Lama, together with the title ofi Dalai or “ the vast ” (literally “ocean”) Lama,^ and he was confirmed in this title and kingly possession in 1650 by the Chinese emperor. On account of this Mongol title, and these priest-kings being first made familiar to Europeans through the Morigols,^ he and his<sup id="fnref:p289-1"><a class="footnote-ref" href="#fn:p289-1">2</a></sup><sup id="fnref:p289-2"><a class="footnote-ref" href="#fn:p289-2">3</a></sup> successors are called by some Europeans “ Dalai (or Tale) Lama,” though the first Dalai Lama was really the fifth Grand Lama of the established church ; but this title is practically unknown to Tibetans, who call the Lhasa Grand Lamas, Gyal-wa Kin-po-ch’e, or ‘‘The gem of majesty or victory.”</p>
+<p>In order to consolidate his new-found rule, and that of his church in the priest-kingship, this prelate, as we have seen, posed as the deity Avalokita-in-the-flesh, and he invented legends magnifying the powers and attributes of that deity, and trans-</p>
+<p>P’our-Handed Avalokita.</p>
+<p>(Incarnate in the Dalai Lama.) ferred his own residence from De-pung monastery to a palace which he built for himself on “ the red hill ” near Lhasa, the name of which hill he now altered to Mount Potala, after the mythic Indian residence of his divine prototype. He further forcibly seized many of the monasteries of the other sects and converted them into his own Ge-lug-pa institutions ^ ; and he developed the<sup id="fnref:p290-1"><a class="footnote-ref" href="#fn:p290-1">4</a></sup> fiction of succession by re-incarnate Lilmas, and by divine re¬ flexes. The other sects accepted the situation, as they were indeed forced to do; and all now, while still retaining each its own separate hierarchical system, acknowledge the (jrand Lama of Lhasa to ]&gt;e</p>
+<p>PoTALA. The Palace ok the Dalai Lama.</p>
+<p>(From Kircher’s China Illiistrata.) the head of the Lamaist church, in that he is the incarnation of the powerful Buddhist deity Avalokita. And they too adopted the attractive theory of the re-incarnate succession and divine reflexes. It is not easy to get at the real facts regarding the origin and development of the theory of re-incarnate Lamas, as the whole question has been purposely obscured, so as to give it the appear¬ ance of antiquity. It seems to me that it arose no earlier than the fifteenth century, and that at first it was simply a scheme to secure stability for the suc¬ cession to the headship of the sect against electioneering intrigues of crafty Lamas, and was, at first, a simple re-incarnation theory; which, however, must not be confused with the orthodox Buddhist theory of re-birth as a result of Karma, for the latter is never con¬ fined in one channel. On the contrary, it holds that the spirit of the deceased head Lama is always reborn in a child, who has to be found by oracular signs, and duly installed in the vacant chair; and he on his death is similarly reborn, and so on ad infinitum^ thus securing, on quasi-Buddhistic principles, continuous suc¬ cession by the same individual through successive re-embodiments. The first authentic instance of re-incarnate Lamas which I can find is the first of the Grand Lamas of the Ge-lug-pa, namely, Geden-dub. Had this theory been invented prior to Tson K’apa’s death in 1417 A.D., it is practically certain that the succession to Tson K’apa would have begun with an infant re-incarnation. But we find the infant re-incarnationship only beginning with the death of Tson K’apa’s successor, namely, his nephew and pupil, Ge-den-dub aforesaid; and from this epoch the succession to the Ge-lug-pa Grand Lamaship has gone on according to this theory. As the practice worked well, it was soon adopted by the Lamas of other sects, and it has so extended that now nearly every great monastery has its own re-incarnate Lama as its chief, and some have several of these amongst their higher officials. The more developed or expanded theory, however, of celestial Lama-reflexes, which ascribes the spirit of the original Lama to an emanation {Nirmdna hay a, or, changeable body)^ from a par¬ ticular celestial Buddha of divine Bodhisat, who thus becomes incarnate in the church, seems.to me to have been of much later origin, and most probably the invention of the crafty Dalai Lama Nag-wan, or Gyal-wa Na-pa,^ about 150 years later. "For, previous to the time when this latter Grand Lama began to consolidate his newdy-acquired temporal rule over Tibet, no authentic records seem to exist of any such celestial origin of any Lamas, and the theory seems unknown to Indian Buddhism.^ And this Dalai Lama is known to have taken the greatest liberties with the tra¬ ditions and legends of Tibet, twisting them to fit in with his divine pretensions, and to have shaped the Lamaist hierarchy on the lines on which it now exists. This Dalai Lama, Gyal-wa Na-pa, is the first of these celestial incarnate Lamas which I can find. He was made, or, as I consider, made himself, to be the incarnation of the most popular Bud¬ dhist divinity possible, namely, Avalokita, and to the same rank were promoted the four Grand Lamas who preceded him, and who.<sup id="fnref:p292-1"><a class="footnote-ref" href="#fn:p292-1">5</a></sup><sup id="fnref:p292-2"><a class="footnote-ref" href="#fn:p292-2">6</a></sup><sup id="fnref:p292-3"><a class="footnote-ref" href="#fn:p292-3">7</a></sup> together with himself, were identified with the most famous king I of Tibet, to wit, Sroh Tsan Grampo, thus securing the loyalty of I the people to his rule, and justifying his exercise of the divine I right of kings ; and to ensure prophetic sanction for this scheme he wrote, or caused to be written, the mythical so-called history, Mani kah-’bum. It was then an easy task to adjust to this theory, with retrospective effect, the bygone and present saints who were now affiliated to one or other of the celestial Buddhas or Bodhisats, as best suited their position and the church. Thus, Tsoh K’apa, having been a contemporary of the first Grrand Lama, could not be Avalokitesvara, so he was made to be an incarnation of Mahjusri, or ‘‘ the god of wisdom,” on whom, also, AtTsa was affiliated as the wisest and most learned of the Indian monks who had visited Tibet; and so also King Thi Sron Detsan, for his aid in founding the order of the Lamas.</p>
+<p>It also seems to me that Na-pa was the author of the re-in¬ carnate Lama theory as regards Tashi-lhunpo monastery and the so-called double-hierarchy ; for an examination of the positive data on this subject shows that the first re-incarnate Lama of Tashi-lhunpo dates only from the reign of this Na-pa, and seven years after his accession to the kingship of Tibet. Tashi-lhunpo monastery was founded in 1445 by Greden-dub, the first Grrand Gre-lug-pa Lama, who seems, however, to have mostly lived and to have died at De-pung.</p>
+<p>It will be noticed from the list of Tashi Grrand Lamas ^ that Greden-dub, the founder of Tashi-lhunpo, contrary to the current opinion of European writers, does not appear as a Tashi Lama at all. This official list of Tashi-lhunpo, read in the light of the biographies of these Larnas,^ clearly shows that previous to the Lama who is number two of the list, and who was born during the latter end of Dalai Lama Na-pa’s reign as aforesaid, none of the Tashi-lhunpo Lamas were regarded as re-incarnations at , all. The first on this list, namely, Lo-zah Ch’o-kyi Gryal-ts’an, began as a private monk, and travelled about seeking instruction in the ordinary way, and not until his thirty-first year was he promoted to the abbotship, and then only by election and on<sup id="fnref:p293-1"><a class="footnote-ref" href="#fn:p293-1">8</a></sup><sup id="fnref:p293-2"><a class="footnote-ref" href="#fn:p293-2">9</a></sup> account of distinguished ability. It is also interesting to note that on the death, in 1614, of the fourth Grand Lama of the Ge-lug-pa (named Yon-tan), whom he had ordained, he was installed in the abbotship at Gah-ldan monastery, and in 1622, at the age of 53, he initiated, as fifth Grand Lama, the infant Na¬ pa, who was then seven years old, and who afterwards became the great Dalai Lama. And he continued to be the spiritual father and close friend and adviser of Na-pa, and seems to have begun those political negotiations which culminated in the cession of Tibet to his protege. When he died, in 1662, his spiritual son Na-pa, who was 47 years old, and had been 22 years in the kingship, promptly re-incarnated him, and also made him out to be his own spiritual father, even as regards the divine emanation theory. Thus the new-born babe was alleged to be an incarnation of Avalokita’s spiritual father, Amitabha, the Buddha of Boundless Light; and he was given a considerable share in the management of the established church. This, however, merely perpetuated the rela¬ tions which had actually existed between these two Grand Lamas as father and son, and which had worked so well, and had such obvious political advantages in providing against interregnums. In the hierarchical scheme of succession by re-incarnate Lamas, the Lhasa Grand Lama, who wields the sovereign power, thus gave himself the highest place, but allotted the Tashi-lhunpo Grand Lama a position second only to his own. Below these come the other re-incarnate Lamas, ranking according to whether they are regarded to be re-embodiments of Indian or of Tibetan saints. I'he former class are called the higher incarnations ” or Tul-Ku,^ and by the Mongols Khuhcktu. They occupy the position of cardinals and archbishops. The lowest re-incarnate Lamas are regarded T'ld-ku or ‘‘ or by the Mongols Khublighan or Hoblias re-embodiments of Tibetan saints, and are named ordinary ghan; these mostly fill the post of abbots, and rank one degree higher than an ordinary non-re-incarnate abbot, or ICan-po, who has been selected on account of his proved abilities. Most of<sup id="fnref:p294-1"><a class="footnote-ref" href="#fn:p294-1">10</a></sup> these so-called re-incarnate Lamas are by a polite fiction credited with knowing all the past life and deeds of individuals, not only in the present life, but also in former births.</p>
+<p>In the unreformed sects, where the priests are not celibate, the children succeed to the headship. The ordinary hierarchical dis¬ tinctions of grades and ranks have already been noted in describing the organization of the order. The greatest of the Lama hierarchs, after the Grrand Lamas of Lhasa and Tashi-lhunpo, are the great Mongolian Lama at Urgya, the Sas-kya Lama, and the Dharma Raja of Bhotan, this last being practically independent of Lhasa, and the temporal ruler of Bhotan. Here also may be mentioned the female incarnate goddess, The diamond sow ” of Yam-dok Lake monastery. The following list of Tibetan popes, the Grrand Lamas of Lhasa, is taken from the printed list.^ The birth-dates are given upon the authority of a reliable, trustworthy Lamaist calculator.^</p>
+<p>List of Grand (Dalai) Lamas or Popes.</p>
+<p>Name.</p>
+<p>Birth.</p>
+<p>Death.</p>
+<p>Remarks.</p>
+<p>dGe-’dun grub-pa.</p>
+<p>1391</p>
+<p>1475 bSod-nams ,,.</p>
+<p>dGe-’diin rGya-mts’o.</p>
+<p>1475</p>
+<p>1543</p>
+<p>Yon-tan ,,.</p>
+<p>nits’o.</p>
+<p>1543</p>
+<p>1589</p>
+<p>1589^</p>
+<p>1617</p>
+<p>Nag-dban blo-bsan rGyasKal-bzan ,,</p>
+<p>First “ Dalai.”</p>
+<p>1617</p>
+<p>1682</p>
+<p>’Jam-dpal ,,</p>
+<p>Ts’ans-dbyans rGya-mts’o</p>
+<p>Deposed &amp; murdered</p>
+<p>1683^</p>
+<p>1706</p>
+<p>Lun-rtogs ,,</p>
+<p>1708</p>
+<p>1758</p>
+<p>Ts’ul-K’rims ,,</p>
+<p>1758</p>
+<p>1805"</p>
+<p>mK’as-grub ,,</p>
+<p>Seen by Manning.</p>
+<p>1816</p>
+<p>1805®</p>
+<p>’P’rin-las ,,</p>
+<p>1819^</p>
+<p>1837</p>
+<p>T’ub-bstan ,,</p>
+<p>1855</p>
+<p>1837</p>
+<p>1856</p>
+<p>1874</p>
+<p>Present pope.</p>
+<p>1876 The first Grrand Lama, G-e-’dun-dub, was born near Sas-kya, and<sup id="fnref:p295-1"><a class="footnote-ref" href="#fn:p295-1">11</a></sup><sup id="fnref:p295-2"><a class="footnote-ref" href="#fn:p295-2">12</a></sup> not far from the site whereon he afterwards founded Tashi-lhunpo. His successors, up to and inclusive of the fifth, have already been referred to in some detail. On the deposition and death of the sixth Grrand Lama for licen¬ tious living, the Tartar king, Gingkir Khan, appointed to Potala the Lama of C’ag-poh-ri, named Nagwah Yeshe Gya-mts’o, into whom the sorcerers alleged that, not the soul but the breath of the former Grand Lama had passed. It was soon announced, however, that the sixth Grand Lilma was re-born in the town of Litliang as Kal-zah, the son of a quondam monk of De-pung monastery. This child was imprisoned by the Chinese emperor, who had confirmed the nominee of the Tartar king, until the war of 1720, when he invested him with spiritual rule at Lhasa; but again, in 1728, deposed him, as he was privy to the murder of the king of Tibet. So he set in his place the Lama “ Kiesri ” Kimpoch’e, of the Chotin monastery, four days’journey from Lhasa.^ He seems latterly to have returned to power, and during his reign in 1749, the Chinese put his temporal vice-regent to death, when the people flew to arms and massacred the Chinese.^ The ninth is the only Grand Lama of Lhasa ever seen by an Englishman. He was seen by Manning in 1811, while still a child of six years old. Manning relates that: The Lama’s beautiful and interesting face and manner engrossed almost all my attention. He was at that time about seven years old ; had the simple and unaffected manners of a well-educated princely child. His face was, I thought, poetically and afifectingly beautiful. He was of a gay and cheerful disposition, his beautiful mouth perpetu¬ ally unbending into a graceful smile, which illuminated his whole countenance. Sometimes, particularly when he looked at me, his smile almost approached to a gentle laugh. Ko doubt my grim beard and spectacles somewhat excited his risibility. . . . He enquired whether I had not met with molestations and difficulties on the road,” etc.^ This child died a few years afterwards, assassi¬ nated, it is believed, by the regent, named Si-Fan. The tenth Grand Lama also dying during his minority, and<sup id="fnref:p296-1"><a class="footnote-ref" href="#fn:p296-1">13</a></sup> suspicions being aroused of foul play on the part of the regent, the latter was deposed and banished by the Chinese in 1844, at the instance of the Grrand Lama of Tashi-lhunpo, and a rising of his confederates of the Sera monastery was suppressed.^ The eleventh also died prematurely before attaining his majority, and is believed to have been poisoned by the regent, the Lama of Ten-gye-ling. A young Lama of De-pung, named Ka-deng,'^ was appointed regent, and he banished his predecessor ‘‘ Pe-chi,” who had befriended Hue; but proving unpopular, he had eventually to retire to Pekin, where he died.^ Pe-chi died about 1869, and was succeeded by the abbot of Grah-ldan. The twelfth Grand Lama was seen in 1866 by one of our Indian secret surveyors, who styles him a child of about thirteen, and describes him as a fair and handsome boy, who, at the reception, was seated on a throne six feet high, attended on either side by two high rank officials, each swaying over the child’s head bundles of peacock feathers. The Grand Lama himself put three questions to the spy and to each of the other devotees, namely: “ Is your king well ? ” Does your country prosper ? ” ‘‘ Are you yourself in good health ? ” He died in 1874, and his death is ascribed to poison administered by the regent, the Tengye-ling head Lama. The thirteenth is still (1894) alive. He was seen in 1882 by Sarat Candra Das, whose account of him is given elsewhere. The Tashi-lhunpo G-rand Lamas are considered to be, if possible, holier even than those of Lhasa, as they are less contaminated with temporal government and worldly politics, and more famous for their learning, hence they are entitled The precious great doctor, or Great gem of learning ” {Pan-ch^en Rin-po-ch'e),^ or Gyal-gdn ^ Rin-po^ePe, or “ The precious lordly victor.” The 8a“kya Grand Lamas had been called “ Pan-ch’en,” or the‘‘Great doctor ” from the twelfth century, but have ceased to hold the<sup id="fnref:p297-1"><a class="footnote-ref" href="#fn:p297-1">14</a></sup><sup id="fnref:p297-2"><a class="footnote-ref" href="#fn:p297-2">15</a></sup> title since the era of the Dalai Lfimas, when the established church appropriated it to itself. The following list of “ Tashi ” Lamas is taken from that printed at the monastery itselfd</p>
+<p>List of ‘‘ Tashi ” G-rand Lamas.</p>
+<p>. Birth.</p>
+<p>Remarks.</p>
+<p>Death.</p>
+<p>Name.</p>
+<p>bLo-bzah ch’os-kyi rgyal-mts’an</p>
+<p>1662</p>
+<p>1569 bLo-bzah ye-she dpal bzah-po</p>
+<p>1663</p>
+<p>1737 bLo-bzah dpal-ldan ye-s’es</p>
+<p>Bogle’s friend, installed</p>
+<p>1780</p>
+<p>1738"</p>
+<p>1743.</p>
+<p>rJe-bstan pahi nima</p>
+<p>Seen by Turner.</p>
+<p>bstan-pahi dbah p’yug j</p>
+<p>1854</p>
+<p>1781 rJe-dpal-klan ch’os-kyi grags-pa)</p>
+<p>Died in August.</p>
+<p>1882</p>
+<p>1854</p>
+<p>Installed last week of</p>
+<p>1883</p>
+<p>February, 1888. The third Tashi Lama was the friend of Mr. Bogle, who seems to be the only European who had the advantage of close and friendly intercourse with one of the Grrand Lamas. Mr. Bogle gives us a delightful glimpse into the amiable character of this holy man.^ “ The Lama was upon his throne, formed of wood carved and gilt, with some cushions about it, upon which he sat crdss-legged. He was dressed in a mitre-shaped cap of yellow broad-cloth with long bars lined with red satin; a yellow cloth jacket, without sleeves; and a satin mantle of the same colour thrown over his shoulders.<sup id="fnref:p298-1"><a class="footnote-ref" href="#fn:p298-1">16</a></sup><sup id="fnref:p298-2"><a class="footnote-ref" href="#fn:p298-2">17</a></sup> On one side of him stood his physician with a bundle of perfumed sandal-wood rods burning in his hand; on the othe'r stood his So-pon Ghumbo ^ or cup-bearer. I laid the governor’s presents before him, delivering the letter and pearl necklace into his own hands, together with a white Pelong handkerchief on my own part, according to the custom of the country. He received me in the most engaging manner. I was seated on a high stool covered with a carpet. Plates of boiled mutton, boiled rice, dried fruits, sweet¬ meats, sugar, bundles of tea, sheeps’ carcasses dried, etc., were set before me and my companion, Mr. Hamilton. The Lama drank two or three dishes of tea along with us, asked us once or twice to eat, and threw white Pelong handkerchiefs on our necks at retiring.</p>
+<p>“ After two or three visits, the Lama used (except on holidays) to receive me without any ceremony, his head uncovered, dressed only in the large red petticoat which is worn by all the gylongs, red Bulgar hide boots, a yellow cloth vest with his arms bare, and a piece of yellow cloth thrown around his shoulder. He sat some¬ times in a chair, sometimes on a bench covered with tiger skins, and nobody but So-pon Ghumbo present. Sometimes he would walk with me about the room, explain to me the pictures, make remarks on the colour of my eyes, etc. For, although venerated as Grod’s vicegerent through all the eastern countries of Asia, endowed with a portion of omniscience, and with many other divine attributes, he throws aside in conversation all the awful part of his character, accommodates himself to the weakness of mortals, endeavours to make himself loved rather than feared, and behaves with the greatest affability to everybody, especially to strangers. ‘‘ Teshu Lama is about forty years of age, of low stature, and though not corpulent, rather inclining to be fat. His complexion is fairer than that of most of the Tibetans, and his arms are as white as those of a European; his hair, which is jet black, is cut very short; his beard and whiskers never above a month long; his eyes are small and black. The expression of his countenance is smiling and good-humoured. His father was a Tibetan, his<sup id="fnref:p299-1"><a class="footnote-ref" href="#fn:p299-1">18</a></sup> mother a near relation of the Rajas of Ladak. From her he learned the Hindustani language, of which he has a moderate knowledge, and is fond of speaking it. His disposition is open, candid, and generous. He is extremely merry and entertaining in conversation, and tells a pleasant story with a great deal of humour and action. I endeavoured to find out in his character those defects which are inseparable from humanity, but he is so universally beloved that I had no success, and not a man could find in his heart to speak ill of him. ‘‘ Among the other good qualities which Teshu Lama possesses is that of charity, and he has plenty of opportunities of exercising it. The country swarms with beggars, and the Lama entertains besides a number of fakirs (religious mendicants), who resort hither from India. As he speaks their language tolerably well he every day converses with them from his windows, and picks up by this means a knowledge of the different countries and govern¬ ments of Hindustan. . . . He gives them a monthly allowance of tea, butter, and flour, besides money, and often bestows some¬ thing considerable upon them at their departure. The Gosains who are thus supported at the Lama’s expense may be in'number about one hundred and fifty, besides about thirty Musulman fakirs. For although the genius of the religion of Muhamad is hostile to that of the Lama, yet he is possessed of much Christian charity, and is free from those narrow prejudices which, next to ambition and avarice, have opened the most copious source of human misery.” And observing the universal esteem in which the Grand Lama is held by the monks and people, the looks of veneration mixed with joy with which he is always regarded, Mr. Bogle adds “ one catches affection by sympathy, and I could not help, in some measure, feeling the same emotions with the Lama’s votaries,^ and I will confess I never knew a man whose manners pleased me so much, or for whom, upon so short an acquaintance, I had half the heart’s liking.” ^ This Grand Lama, soon after Bogle’s departure, died of small¬ pox. He had, in response to the invitation of the Chinese emperor, set out for Pekin, attended by 1,500 troops and followers, and sumptuous provision was made for his comfort during the whole</p>
+<p>^ Op. cit., p. 95.</p>
+<p>2 p. 133. of the long journey in Chinese territory. The emperor met him at Sining, several weeks’ march from Pekin, and advanced about forty paces from his throne to receive him, and seated him on the topmost cushion with himself and at his right hand. To the great grief of the empress and the Chinese the Lama was seized with small-pox, and died oil November 12th, 1780. His body, placed in a golden coffin, was conveyed to the mausoleum at Tashi-lhunpo.^</p>
+<p>His successor, while still an infant of about eighteen months, was seen by Captain Turner as the envoy of the British govern¬ ment. This remarkable interview took place at the monas¬ tery of Terpa-ling.^ He found the princely child, then aged eighteen months, seated on a throne of silk cushions and hangings about four feet high, with his father and mother standing on the left hand. Having been informed that although unable to speak he could understand, Captain Turner said that the governorgeneral on receiving the news of his decease in China, was overwhelmed with grief and sorrow, and continued to lament his absence from the world until the cloud that had overcast the happiness of this nation was dispelled by his re-appearance. . .. The governor anxiously wished that he might long continue to illumine the world by his presence, and was hopeful that the friendship which had formerly subsisted between them would not be diminished.” The infant looked steadfastly at the British envoy, with the appearance of much attention, and nodded with repeated but slow motions of the head, as though he understood every word. He was silent and sedate, his whole attention was directed to the envoy, and he conducted himself with astonishing dignity and decorum. He was one of the handsomest children Captain Turner had ever seen, and he grew up to be an able and devout ruler, delighting the Tibetans with his presence for many years, and dying at a good old age ^ He is described by Hue ^ as of fine majestic frame, and astonishing vigour for his advanced age, which was then about sixty.<sup id="fnref:p301-1"><a class="footnote-ref" href="#fn:p301-1">19</a></sup><sup id="fnref:p301-2"><a class="footnote-ref" href="#fn:p301-2">20</a></sup><sup id="fnref:p301-3"><a class="footnote-ref" href="#fn:p301-3">21</a></sup><sup id="fnref:p301-4"><a class="footnote-ref" href="#fn:p301-4">22</a></sup></p>
+<p>The Mongolian hierarch at Urgya-Kuren, in the Khalka country, is called His holy reverence,” or Je-tsun Dam-pa,^ and is re¬ garded as an incarnation of the celebrated historian Lama, Taranatha, who, it will be remembered, was of the Sa-kya sect, which had identified itself with Mongolian Lamaism, having introduced the religion there and given the translations of the gospels. Urgya monastery was doubtless founded by the Sa-kya-pa. However this may be, on the development of the reincarnate Lama theory, the Khalka 2 Mongols fixed upon Taranatha as the source of the re-incarnations for their chief hierarch. And the Dalai Lama, Nag-pa, who had climbed into power on the shoulders of the Mongols, had to accept the high position thus accorded to Tara¬ natha, whom he detested, but he, or one of his early successors, converted the monastery into a Gre-lug-pa institution.</p>
+<p>The hierarch, Je-tsun Dam-pa, was the most powerful person in the whole of Mongolia^ during the reign of the emperor Kang-hi (1662-1723), and had his headquarters at Koukou-Khoton, or ‘‘ Blue town,” beyond the bend of the Yellow river, when the Khalkas quarrelled with the Kalmuks or Sleuths and escaped into territory under Chinese protection. The KMmuks demanded the delivery of Je-tsun Dam-pa and his brother, the prince Tuschetu- Khan, which of course the emperor refused, and sought the mediation of the Dalai Lama. But the latter, or, rather, his regent (Tis-ri), for he had been defunct for seven years, to the emperor’s surprise, advised the delivering up of these two princes, and such a decision was, perhaps, the first sign to him of the great fraud which was being enacted as Lhasa. To make matters worse, when the emperor was warring with the Kalmuks “ he paid a visit to Je-tsun Dam-pa, and owing to some fancied w^ant of respect on the part of the holy man, one of the emperor’s officers drew his sword and killed him. This violence caused a tumult, and soon after¬ wards it was announced that Je-tsun Dam-pa had reappeared among the Khalkas, who threatened to avenge his former death. The emperor engaged the diplomatic interposition of the Dalai<sup id="fnref:p302-1"><a class="footnote-ref" href="#fn:p302-1">23</a></sup><sup id="fnref:p302-2"><a class="footnote-ref" href="#fn:p302-2">24</a></sup> Lama, who succeeded in pacifying the Khalkas. But it was arranged that the future births of the Je-tsun Dam-pa should be found in Tibet, so that the Khalkas might not again have a sym¬ pathizing fellow-countryman as their high-priest.”^ His re-incarnation ” is now always found in central or western Tibet. The present one is said to have been born in the bazaar (S’of) of Lhasa city, and to be the eighth of the series. He is educated at the De-pung monastery as a Gre-lug-pa Lama; but the present one was carried off, when four or five years of age, to Urga, accompanied by a Lama of De-pung as tutor. A complete list of these hierarchs and fuller historical information in regard to them is much needed.- The Sa-kya hierarchs, as we have seen, were once extremely powerful and almost de facto kings of Tibet. Although the 8a-kya hierarch is now eclipsed by the established church, he still retains the sympathy of the numerous adherents of the unre¬ formed sects, and is now regarded by the Kih-ma-pa as their head and an incarnation of the Gruru himself, and as such scarcely inferior to the Hrand Lama of Lhasa. Sa-kya was founded, as we saw, by Kungah l^ih-po, born in 1090 a.d., and became famous under Sa-kya Pandita, born 1180, and his nephew was the first of the great hierarchs. The list of the earlier Sa-kya hierarchs, whose most prosperous era was from 1270 to 1340, is as follow's ^ :—</p>
+<p>List of SA-KYA HIERARCHS.</p>
+<p>1. Sas-ky-a bsan-po.</p>
+<p>12. ’Od-ser-sen-ge.</p>
+<p>2. S’an-btsun.</p>
+<p>13. Kun-rin.</p>
+<p>3. Ban-dKar-po.</p>
+<p>14. Don-yod dpal.</p>
+<p>4. Chyan-rin bsKyos-pa.</p>
+<p>15. Yon-btsun.</p>
+<p>5. Kun-g's’an.</p>
+<p>16. ’Od-ser Sen-ge II.</p>
+<p>6. gS’an-dban.</p>
+<p>17. rGryal-va San-po.</p>
+<p>7. Chan-?*dor.</p>
+<p>18. Dban-p’yng-dpal.</p>
+<p>8. An-len.</p>
+<p>19. bSod-Kam-dpal.</p>
+<p>9. Legs-pa-dpal.</p>
+<p>20. rGyab-va-Tsan-po II.</p>
+<p>10. Sen-ge-dpal.</p>
+<p>21. dBan-btsun.</p>
+<p>11. ’Od-zer-dpal.</p>
+<p>Its head Lama is still called by the unreformed Lamas ‘‘ Sa-kya<sup id="fnref:p303-1"><a class="footnote-ref" href="#fn:p303-1">25</a></sup><sup id="fnref:p303-2"><a class="footnote-ref" href="#fn:p303-2">26</a></sup> Pan-ch’en.”i The succession is hereditary; but between father and son intervenes the brother of the reigning Larna and uncle of the successor, so as to secure an adult as holder of the headship. The Bhotan hierarchy is still a strong one and combines the temporal rule of the country. It ousted all rival sects from the laud, so that now it has its own sect, namely, the southern Duk-pa form of the Kar-gyu-pa. According to Mr. (Sir Ashley) Eden, the Bhotanese only overran the country about three centuries ago, displacing the then natives, who are said to have come originally from Koch Bihar. The invaders were Tibetan soldiers, over whom a Lama named ‘‘Dupgani Sheptun” acquired paramount influence as Dharma Eaja. On his death the spirit of the Sheptun became incarnate in a child at Lhasa, who was conveyed to Bhotan. When this child grew up he appointed a regent for temporal concerns, called Deb Kaja,^ but this latter office seems to have lapsed long ago, and the temporal power is in the hands of the lay governors (Pen-lo) of the country. The head Lama is held to be re-incarnate, and is named Lama Ein-po-ch’e, also ‘‘ The religious king ” or Dharma Eaja. His hat, as seen in the illustration at the head of this chapter,^ bears the badge of cross thunderbolts, and is surmounted by a spiked thunderbolt, typical not only of his mystical creed, but also of the thunder dragon (Dug), which gives its name to his sect—the Dug-pa. His title, as engraved on his seal figured by Hooker,^ describes him as Chief of the Eealm, Defender of the Faith, Equal to Sarasvati in learning. Chief of all the Buddhas, Head Expounder of the Sastras, Caster out of Devils, Alost Learned in the Holy Laws, An Avatar of Grod, Absolver of Sins, and Head of the Best of all Eeligions.”</p>
+<p>List of the BHOTAN HIERARCHS. 1. Nag-dbafi rnam rgyal bdud ’jom-</p>
+<p>7. Nag-dban ch’os kyi dban p’ug.</p>
+<p>8. „ „ ’jig-med rtags-pa (second 2. „ „ ’jig-med rtags-pa.</p>
+<p>rdorje. 3. „ „ ch’os-kyi rgyal mtshan.</p>
+<p>9. „ „ ’jig-med rtags norbu.</p>
+<p>re-incarnation).</p>
+<p>iO. „ „ „ „ ch’o.s-rgyal— 4. „ „ ’jig med dban po. 5. ,, „ Shakya sen ge.' 6. „ „ ’jam dbyaiis rgyal mts’an.</p>
+<p>the present Great Bho¬ tan Lama in 1892.<sup id="fnref:p304-1"><a class="footnote-ref" href="#fn:p304-1">27</a></sup><sup id="fnref:p304-2"><a class="footnote-ref" href="#fn:p304-2">28</a></sup><sup id="fnref:p304-3"><a class="footnote-ref" href="#fn:p304-3">29</a></sup> Each of these Grrand Lamas has a separate biography (or namfar). The first, who was a contemporary of the Grand Lama Sonam Gya-tsho, seems to have been married; the rest are cell¬ bate. A celebrated Lama of this Dug-pa sect was named Mipam ch’os-Kyi gyal-po. The Dharrna Kaja resides, at least in summer, at the fort of Tashi-ch’o. The palace is a large stone building, with the chief house seven storeys high, described and figured by Turner and others. Here live over five hundred monks.</p>
+<p>Bogle describes the Lama of his day as ‘‘ a thin, sickly-looking man of about thirty-five years of age.” ^ He exercises, I am informed, some jurisdiction over Lamas in Nepal, where his authority is officially recognized by the Gorkha government. The number of the lesser spiritual chiefs held to be re-embodied Lama saints is stated^ to be one hundred and sixty, of which thirty are in Tibet (twelve being ‘‘Shaburun”), nineteen in north Mongolia, fifty-seven in south Mongolia, thirty-five in Kokonor, five in Chiamdo and the Tibetan portion of Sze-ch’wan, and four¬ teen at Pekin. But this much under-estimates the number in Tibet. Amongst the re-embodied Lamas in western Tibet or Tsang are Sen-c’en-Ein-po-ch’e,^ Yanzin Lho-pa, Billun, L6-ch’en, Kyizar, Tinki, De-ch’an Alig, Kanla, Kon (at Phagri). In Kham, Tu, Ch’amdo, Derge, etc. The Lamaist metropolitan at Pekin is called by the Tibetans ‘GC’an-skya,” and is considered an incarnation of Eol-pahi Dorje. His portrait is given in the annexed figure. He dates his spiritual descent from a dignitary who was called to Pekin during the reign<sup id="fnref:p305-1"><a class="footnote-ref" href="#fn:p305-1">30</a></sup><sup id="fnref:p305-2"><a class="footnote-ref" href="#fn:p305-2">31</a></sup><sup id="fnref:p305-3"><a class="footnote-ref" href="#fn:p305-3">32</a></sup> the emperor’s confidence as his religious vicegerent for inner Mongolia^ In Ladak only four monasteries have resident re-incarnate Lamas or Ku-s'o. Although they are of the red sect, these head</p>
+<p>Lamas are said to be educated at Lhasa.</p>
+<p>The present (1893) re¬ incarnate Lama of</p>
+<p>Spitak, the seventeenth of the series, is thus de¬ scribed by Captain</p>
+<p>Kamsay.2 “ A youth,</p>
+<p>26 years of age, who lately returned from</p>
+<p>Lhasa, where he had been for 14 years. He was handsomely dressed in a robe made of a particular kind of dark golden - coloured and yellow embroidered</p>
+<p>China silk, which none but great personages are allowed to wear, and he had on Chinese long boots, which he did not remove when he entered the house. His head and face were closely shaved, and one arm was bare. On entering the room he bowed, and then presented the customary ‘ scarf of salutation,’ which I accepted. He impressed me very favourably; his manner and general appearance was superior to anything I had seen among other Lamas or people of Ladak.” In Sikhim, where few Lamas are celibate and where the La-brang Lama is the nominal head of the fraternity with the title of “ Lord protector ” (sKyab niCron), the fiction of re-incarnation was only practised in regard to the Pemiongchi and La-brang<sup id="fnref:p306-1"><a class="footnote-ref" href="#fn:p306-1">33</a></sup> monasteries, but has ceased for several generations. In Sikhim, too, the same tendency to priest-kingship cropped out. Several of the Sikhim kings were also Lamas ; and when the king was not a monk, the Lamas retained most of the temporal power in their hands; and the first king of Sikhim was nominated by the pioneer Lamas; and the ancestor of the present dynasty, a descendant of the religious king, Thi-Sroh Detsan, one of the founders of Lamaism, was canonized as an incarnation of the Buddhist god, Maiijusri. The female re-incarnation, the abbess of the monastery of the Yamdok lake, who is considered an embodiment of the goddess Vajra vardhi, or The diamond sow,” is thus described by Mr. Bogle ^“ The mother went with me into the apartment of Durjay Paumo, who was attired in a gylong’s dress, her arms bare from the shoulders, and sitting cross-legged upon a low cushion. She is also the daughter of the Lama’s (Tashi) brother, but by a different wife. She is about seven and twenty, with small Chinese features, delicate, though not regular fine eyes and teeth; her complexion fair, but wan and sickly; and an expression of languor and melan¬ choly in her countenance, which I believe is occasioned by the joyless life that she leads. She wears her hair, a privilege granted to no other vestal I have seen; it is combed back without any ornament, and falls in tresses upon her shoulders. Her Cha-wa (touch), like the Lamas’, is supposed to convey a blessing, and I did not fail to receive it. Durjay Paumo spoke little. Dr. Hamilton, who cured her of a complaint she had long been subject to, used to be there almost every day.” Let us now look at the manner in which the new re-embodi¬ ments or re-births of the hierarchs are discovered. On the death of a re-incarnate Lama his spirit is believed to flit into the soul of some unknown infant who is born a few days after the death of the Lama. The mode of determining the child who has been so favoured is based upon the practice followed in regard to the Grand Lama of Lhasa, which we will now describe. Sometimes the pontiff, before he dies, indicates the particular place and even the family in which he will be re-born, but the usual practice is to ascertain the names of all the likely male<sup id="fnref:p307-1"><a class="footnote-ref" href="#fn:p307-1">34</a></sup> infants who have been born under miraculous portents just after the death of the deceased Lama, and with prayer and worship to ballot a selected list of names, which are written bv a committee of Lamas on slips of paper and put into a golden jug,'and then amid constant prayer, usually by 117 selected pure Lamas, to draw by lot in relays, and extending over 31 to 71 days, one of these, which is the name of the new incarnation. As, however, the Pekin</p>
+<p>Testing a Claimant to the Grand Lamaship. ^ court is believed to influence the selection under such circum¬ stances, the state oracle of Na-ch’uh has latterly superseded the old practice, and the present Grrand Lama was selected by this oracle. Lama Ugyen Grya-tsho relates^ that the present Na-ch’un oracle prophesied disaster in the shape of a monster appearing as the Dalai Lama, if the old practice were continued. On the other hand he foretold that the present Dalai would be found by a pious monk in person, and that his discovery would be accompanied wdth horse neighings.” The pious monk ” proved to be the head Lama of Gah-ldan monastery, who was sent by the oracle to Chukor-<sup id="fnref:p308-1"><a class="footnote-ref" href="#fn:p308-1">35</a></sup><sup id="fnref:p308-2"><a class="footnote-ref" href="#fn:p308-2">36</a></sup> gye, where he dreamed that he was to look in the lake called Lha-moi-lamtsho for the future Dalai. He looked, and it is said that, pictured in the bosom of the lake, he saw the infant Dalai Lama and his parents, with the house where he was born, and that at that instant his horse neighed. Then the monk w^ent in search of the real child, and found him in Kongtoi, in the house of poor but respectable people, and recognized him as the child seen in the lake. After the boy (then a year old) had passed the usual ordeal required of infants to test their power to recognize the property of the previous Dalai Lama, he was elected as spiritual head of Tibet. These infant candidates, who, on account of their remarkable intelligence, or certain miraculous signs,* have been selected from among the many applicants put forward by parents for this, the highest position in the land, may be born anywhere in Tibet.2 They are subjected to a solemn test by a court com¬ posed of the chief Tibetan re-incarnate Lamas, the great lay officers of state, and the Chinese minister or Amban. The in¬ fants are confronted with a duplicate collection of rosaries, dorjes, etc., and that one particular child who recognizes the properties of the deceased Lama is believed to be the real re-embodiment. To ensure accuracy the names are written as aforesaid, and each slip encased in a roll of paste and put in a vase, and, after prayer, they are formally drawn by lot in front of the image of the emperor of China,^ and the Chinese minister, the Amban, unrolls the paste and reads out the name of the elect, who is then hailed, as the great God Avalokita incarnate, hence to rule over Tibet. An intimation of the event is sent to the emperor, and it is duly acknowledged by him with much formality, and the enthrone¬ ment and ordination are all duly recorded in like manner. Interesting details of the ceremonies as well as of the prominent part played by China in regulating the pontifical succession, have<sup id="fnref:p309-1"><a class="footnote-ref" href="#fn:p309-1">37</a></sup><sup id="fnref:p309-2"><a class="footnote-ref" href="#fn:p309-2">38</a></sup> been supplied by Mr. Mayers' from the original Chinese docu¬ ment of Meng Pao, the senior Arnban at Lhasa, and from which the following historic extract is made by way of illustration :— I. Memorial drawn up on the 9tli day of the 12th month of the 20th year of Tao Kwang (January 30th, 1841), reporting that, on instituting an investigation among young children for the embodiment of Dalai Lama, miraculous signs, of undoubted authenticity, have been verified, which is laid in a respectful memorial before the Sacred Glance. In the matter of the appearance of the embodiment of the Dalai Lama, it has already been reported to your majesty that a communi¬ cation had been received from Ke-le-tan-si-leu-t’u-sa-ma-ti Bakhshi re¬ porting the dispatch of natives in positions of dignity to inquire into the circumstances with reference to four young children born of Tibetan parents, respectively at Sang-ang-k’iiih-tsung in Tibet, the tribalty of K’ung-sa within the jurisdiction of Ta-tsien-lu in Sze-ch’wan, and [two] other places. The chancellor has now made a further re¬ port, stating that in the case of each of the four children miraculous signs have been shown, and that bonds of attestation have been drawn up in due form on the part of members of both the priesthood and laity of the Tibetans. He annexes a detailed statement in relation to this matter; and on receipt of this communication your Majesty’s servants have to observe that on the previous occasion, when the embodiment of the tenth Dalai Lama entered the world, three children were discovered [whose names] were placed in the urn for decision by lot. As the chancellor now writes that each of the four children discovered by the Khan-pu on this occasion has been attended by auspicious and en¬ couraging omens, we do not presume to arrogate to ourselves the choice of any one of their number, but, as regards the whole foul‘, have on the one hand communicated in a Tibetan dispatch with the chancellor re¬ specting the two children born within the territory of Tibet, and as re¬ gards the two children born within the jurisdiction of the province of Sze-ch’wan, have addressed a communication to the viceroy of that pro¬ vince calling upon them respectively to require the parents and tutors of the children in question to bring the latter to Anterior Tibet. On this being done, your majesty’s servants, in accordance with the exist¬ ing rules, will institute a careful examination in person, conjointly with the Panshen Erdeni and the chancellor, and will call upon the children to recognize articles heretofore in use by the Dalai Lama ; after which your servants will proceed with scrupulous care to take measures for in¬ scribing their names on slips to be placed in the urn, and for the cele¬ bration of mass and drawing the lots in public. So soon as the indi¬ vidual shall have been ascertained by lot, your servants will forward a further report for your majesty’s information and commands. They now present for imperial perusal a translation of the detailed state-<sup id="fnref:p310-1"><a class="footnote-ref" href="#fn:p310-1">39</a></sup> ment of the miraculous signs attending the children that were dis¬ covered on inquiry.</p>
+<p>[Enclosure.] Detailed statement of the miraculous signs attending upon four children, drawn up for his majesty’s perusal from the despatch of the chancellor reporting the same :— I. A-chu-cho-ma, the wife of the Tibetan named Kung-pu-tan-tseng, living at the Pan-je-chung post-station in Sang-ang-k’iiih-tsung, gave birth to a son on the 13th day of the 11th month of the year Ki-liai (19th December, 1839), upon a report concerning which having been re¬ ceived from the local headmen, the chancellor despatched Tsze-f^ng-choni-’rh and others to make inquiry. It was thereupon ascertained that on the night before the said female gave birth to her child, a brilliant radiance of many colours was manifested in the air, subsequently to which the spring-water in the well of the temple court-yard changed to a milkwhite colour. Seven days afterwards, ther-e suddenly appeared upon the rock, behind the post-station, the light of a flame, which shone for a length of time. Crowds of people hastened to witness it, when, how¬ ever, no single trace of tire remained, but upon the rock there was manifested an image of Kwan Yin (Avalokita) and the characters of Na-mo 0-mi-to-Po (Amitabha), together with the imprint of footsteps. On the night when the child was born, the sound of music was heard, and milk dropped upon the pillars of the house. When the commis¬ sioners instituted their inquiry, they found the child sitting cross-legged in a dignified attitude, seeming able to recognize them, and showing not the slightest timidity. They placed a rosary in the child’s hands, whereupon he appeared as though reciting sentences from the Sutra of Amita Buddha. In addressing his mother he pronounced the word A-md with perfect distinctness. His features were comely and well-formed, and his expression bright and intellectual, in a degree superior to that of ordinary children. In addition to the foregoing report, certificates by the local headmen and members of the priesthood and laity, solemnly attesting personal knowledge of the facts therein set forth, were appended, and were transmitted after authentication by the chancellor to ourselves, etc., etc. II. Memorial drawn up on the 8th day of the 6th month of the 21st year of Tao Kwang (25th July, 1841), reporting the verification of the child in whom the re-embodiment of the Dalai Lama has appeared, the drawing of lots in accordance with the existing rule, and the fact that the entire population of Tibet, both clergy and laity, are penetrated with feelings of gratitude and satisfaction: upon the memorial bring¬ ing which to the imperial knowledge the Sacred Glance is reverently besought. Your servants have already memorialized reporting that the em¬ bodiment of the Dalai Lama having made its appearance, a day had been fixed for the drawing of lots; and they have now to state that they subsequently received a letter from the chancellor to the effect that the children had successively arrived and had all been lodged in the Sangha monastery at Te K’ing, to the eastward of Lassa, whereupon he had appointed the 21st day of the 5th month for proceeding to put them to the proof. On that day, accordingly, your servants proceeded to the Sangha monastery in company with the Panshen Erdeni, the chancellor, and all the hiHukhi’u, hhan-pu, Tco-pu-lun, etc., when it was ascertained by a careful inquiry into each individual case that the two children born respectively at Sang-ang-k’iuh-tsung and at La-kia-jih-wa in Tibet are both aged three years, and the two children born re¬ spectively in the tribalty of K’ung-sa in the district of Ta-tsien-lu and at the Tai Ning monastery are both aged four years—that their per¬ sonal appearance is uniformly symmetrical and proper, and that all alike display an elevated demeanour. Hereupon the Panshen Erdeni and his associates laid before them for recognition the image of Buddha worshipped by the late Dalai Lama, together with the bell-clapper, swinging drum, and other like articles used by him, all in duplicate, the genuine objects being accompanied by imitations. The children showed themselves capable of recognizing each individual article, without hesi¬ tation, in presence of the assembled clergy and people, who, as they crowded around to behold the sight, gave vent aloud to their admiration of the prodigy. A despatch was subsequently received from the chancellor to the effect that the supernatural intelligence of the four children having been tested by joint investigation, and having been authenticated in the hearing and before the eyes of all, he would request that the names be placed in the urn and the lot be drawn on the 25th day of the 5th month ; in addition to which, he forwarded a list of the names bestowed in infancy on the four children and of the names of their fathers. Your servants having in reply assented to the proposed arrangement, masses were performed during seven days preceding the date in ques¬ tion by the hutlikMu and Lamas, of mount Potala and the various monasteries; and, on the appointed day, the Panshen Erdeni, the chancellor, and their associates, followed by the entire body of Lamas, chanted a mass before the sacred effigy of your majesty’s exalted ancestor, the emperor Pure, offering up prayers subsequently in devout silence. On the 25th day of the 5th month your servants reverently proceeded to mount Potala, and placed the golden vase with due devo¬ tion upon a yellow altar before the sacred effigy. After offering in¬ cense and performing homage with nine prostrations, they inscribed upon the slips, in Chinese and Tibetan characters, the infant-names of the children and the names of their fathers, which they exhibited for the inspection of the respective relatives and tutors, and of the assembled Lamas. This having been done, your servant, Haip’u, recited a chapter from the scriptures in unison with the Panshen Erdeni and the other [ecclesiastics], in presence of the multitude, and, reverently sealing up the inscribed slips, deposited them within the vase. The slips being small and the urn deep, nothing was wanting to secure perfect inviolability. After the further recital of a chapter by the Panshen Erdeni and his associates, your servant, Meng Pao, inserting his hand within the urn upon the altar, turned the slips over and over, several times, and reverently proceeded to draw forth one of their number, which he inspected in concert with the children’s relatives and tutors and the assembled Lamas. The inscription upon the slip was as follows: ‘‘ The son of Tse-wang-teng-chu, Tibetan, from the Tai Ning monastery. Infant-name, ISTa-mu-kio-mu-to-urh-tsi. Present age, four-years.” The remaining slips having been drawn out and inspected publicly, the Penshen Erdeni, the chancellor, with the greater and lesser hut'ukht'u and all the attendant Lamas, exclaimed unanimously with unfeigned delight and gladsomeness that by the favour of his imperial majesty, who has given advancement to the cause of the Yellow Church, the established rule has now been complied with for ascer¬ taining by lot the embodiment of the Dalai Lama, and the lot having now fallen upon this child—who, the son of a poor Tibetan fuel-seller, has manifested prodigies of intelligence, abundantly satisfying the aspirations of the multitude—it is placed beyond a doubt that the actual and genuine re-embodiment of the Dalai Lama has appeared in the world, and the Yellow Church has a ruler for its governance. The minds of the people are gladdened and at rest, and the reverential gratitude that inspires us humble priests is inexhaustible.” After this they performed with the utmost devotion the homage of nine prostra¬ tions in the direction of your majesty’s abode, expressing their reve¬ rential acknowledgments of the celestial favour. Your servants ob¬ served with careful attention that the gratitude not alone of the Panshen Erdeni and his attendant ecclesiastics proceeded from the most sincere feelings, but also that the entire population of Lessa, both clergy and laity, united in the demonstration by raising their hands to their foreheads in a universal feeling of profound satisfaction. The infant is taken to Lhasa at such an early age that his mother, who may belong to the poorest peasant class,^ necessarily accompanies him in order to suckle him, but being debarred from the sacred precincts of Fotala on account of her sex, she is lodged in the lay town in the vicinity, and her son temporarily at the monastic palace of Ei-gyal Phodan,^ where she is permitted to visit her son only between the hours of 9 a.m. and 4 p.m. She, together with her husband, is given an official residence for life in a palace about a mile to the west of Potala and on the way to Depung, and the father usually receives the rank of Kung^ said to be the highest of the five ranks of Chinese nobility.<sup id="fnref:p313-1"><a class="footnote-ref" href="#fn:p313-1">40</a></sup><sup id="fnref:p313-2"><a class="footnote-ref" href="#fn:p313-2">41</a></sup> At the age of four the child assumes the monkish garb and tonsure, and receives a religious name, and is duly enthroned at Potala in great state and under Chinese auspices, as shown from the annexed state paper:— “ Memorial dated the 18th day of the 4th month of the 22nd year of Tao Kwang (27th May, 1842), reporting the conclusion of the ceremony of enthronement of the embodiment of the Dalai Lama. “ In obedience to these commands, Your servants proceeded on the 13th day of the 4th month in company with the Chamj-Chia HxTuklithi (the Pekin metropolitan) and the chancellor, followed by their subor¬ dinate functionaries, the hut'ukhfu, Lamas, and Tibetan officials, to the monastery on mount Jih-kia, for the purpose of escorting the Dalai Lama’s embodiment down the mountain to the town of Chih-ta-hwangpu, on the east of Lassa, where his abode was temporarily established. Your servants, in respectful conformity with the rules foi attendance upon the Dalai Lama, appointed detachments of the Chinese garrison troops to form an encampment, and to discharge the duty of body¬ guards during the two days he remained there. On the 15th, your servants escorted the embodiment to the monastery at mount Potala, where reverent prostrations were performed, and the ceremonial obser¬ vances were fulfilled before the sacred effigy of your majesty’s ele¬ vated ancestor, the emperor Pure. On the 16th, your servants reverently took the golden scroll containing the mandate bestowed by your majesty upon the Dalai Lama’s embodiment, together with the sable cape, the coral court rosary, etc., and the sum of ten thousand taels in silver, being your majesty’s donations, which they caused to be conveyed upon yellow platforms to the monastery at mount Potala, and deposited with devout care in due order in the hall called Ta Tu Kang. The couch and pillows were then arranged upon the divan; and on the arrival of the Dalai Lama’s embodiment in the hall, your servants and the secretary of the Chang-cliia HutWikMu, reverently read out the golden scroll, embodying your majesty’s mandate, to the perusal of which the embodiment listened in a kneeling posture, facing toward the east. After the reading was concluded, he received with venera¬ tion the imperial gifts, and performed the ceremonial of three genuflec¬ tions and nine prostrations in the direction of the imperial abode, thus testifying his respectful gratitude for the celestial favours. Having been invested with the garments conferred by your majesty, the em¬ bodiment was supported to his seat upon the throne; whereupon the chancellor, at the head of the Tibetan priesthood, intoned a chant of Dhiiranl formulas, invoking auspicious fortune. All the hut^ukMu and Lamas having performed obeisances, a great banquet was opened, and the ceremonial of enthronement was thus brought to a close. The day was attended by the utmost fine weather, and everything passed oflf auspiciously and well, to the universal delight of the entire body of clergy and laity of Lassa. This we accordingly bring to your majesty’s knowledge; and in addition we have to state, that as the embodiment of the Dalai Lama has now been enthroned, it is proper, in conformity with the existing rules, to cease henceforth from using the word ‘ em¬ bodiment.’ This we accordingly append, and respectfully bring before your majesty’s notice.” ^ He is now admitted as a novice to the Nam-gyal monastery of Potala, and his education is entrusted to a special preceptor and assistants learned in the scriptures and of unblemished character.^ At the age of eight he is ordained a full monk and abbot of the Nam-gyal convent and head of the Lamaist church. The Dalai Lama is, as regards temporal rule, a minor till he reaches the age of eighteen, and during his minority a regent carries on the duties of temporal government. And the frequency with which the Dalai Lama has died before attaining his majority gives some support to the belief that the regents are privy to his premature death; and the Chinese government are usually credited with supporting such proceedings for political purposes. On the death of a re-incarnate Lama, his body is preserved. The tombs of the Dalai and Pan-ch’en Lamas form conspicuous gilt monuments, sometimes as many as seven storeys high, named Ku-tuh,^ at Potala and Tashi-lhunpo. The holiness of such a Lama is estimated in proportion to the shrinkage of his body after death. The temporal rule of Tibet is vested in a Lama who has the title of king.” For when Nag-wah acquired the temporal power he retained this title for one of his agents, also called The regent,”"* and “Protector of the earth,” ^ and “ Gfovernor,”and by the Mongols Nomen-Khan. A regent is necessary to conduct the temporal government, especially under the system of papal succession by re-births, where the new Dalai Lama does not reach his majority and nominal succession to temporal rule till his eighteenth year. In order to avoid plotting against the hierarchs, Nag-wah ruled that the regent must be a Lama, and he restricted this office to the head Lamas of the monastic palaces or Ling of Lhasa, named Tan-gye-ling,”^ Kunde-ling,^ Ts’e-ch’og-ling,^ and Ts’amo-ling,^^ whom, he alleged, by a<sup id="fnref:p315-1"><a class="footnote-ref" href="#fn:p315-1">42</a></sup><sup id="fnref:p315-2"><a class="footnote-ref" href="#fn:p315-2">43</a></sup><sup id="fnref:p315-3"><a class="footnote-ref" href="#fn:p315-3">44</a></sup> polite fiction, to be re-embodiments of the spirits of the four most celebrated ministers of the monarchical period. Thus the spirit of king Sroh Tsan Grampo’s minister Lon-po Grar is believed to be incarnate in the Lama of Tan-gye-ling. The office when falling vacant through death (or deposition) passes cceteris paribus to the surviving senior of those Lings. The present regent (1893) is the Kun-de-ling Lama. The regent is assisted in the government ^ by four ministers called Kd-lon,^ who were formerly all laymen, but now some of them are being replaced by Lamas; also secretaries (Kd-duii) and district magistrates (Joh-pon). And the two Chinese political residents, or Ambans,^ have administrative as well as consulting functions. With such large bodies of monks comprising so many fanatical elements, and not at all subject to the civil authorities, who, in¬ deed, possess almost no police, it is not surprising that fracas are frequent, and bloody feuds between rival monasteries occasionally happen. Every monastery has an armoury, and in the minor quarrels the lusty young monks wield their heavy iron pencases with serious and even fatal effect. Since the temporal power passed into the hands of the Lamas, the Tibetans who, in Sroh Tsan Grampo’s day, were a vigorous and aggressive nation, have steadily lost ground, and have been ousted from Yunnan and their vast possessions in eastern Tibet, Amd5, etc., and are now hemmed in by the Chinese into the more<sup id="fnref:p316-1"><a class="footnote-ref" href="#fn:p316-1">45</a></sup></p>
+<p><em>Scan pages 288–316 of the <a href="https://archive.org/details/b30010706">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p288-1">
+<p>Hershox’s Treasures of the^Tahuud, p. 242.&#160;<a class="footnote-backref" href="#fnref:p288-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p289-1">
+<p>The Tibetan for this Mongol word is vGya-mts’o, and in the list of Grand Lamas some of his predecessors and successors bear this title as part of their personal name. And the Mongolian for rin-po-ch’e is “ Erteyini.”&#160;<a class="footnote-backref" href="#fnref:p289-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p289-2">
+<p>Through the works of Giorgi, Pallas, and Klaproth.&#160;<a class="footnote-backref" href="#fnref:p289-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p290-1">
+<p>Amongst others he sei/.ed the monastery of the great Taranatha, and demolished many of that Lama’s buildings and books, for such an honest historian was not at all to his taste.&#160;<a class="footnote-backref" href="#fnref:p290-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p292-1">
+<p>Cf. ante.&#160;<a class="footnote-backref" href="#fnref:p292-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p292-2">
+<p>Literally “ The fifth Jina.” Cf. also Pand., H., No. 46.&#160;<a class="footnote-backref" href="#fnref:p292-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p292-3">
+<p>None of the so-called biographies of Atlsa and earlier Indian monks contain¬ ing any such references can certainly be placed earlier than this period.&#160;<a class="footnote-backref" href="#fnref:p292-3" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p293-1">
+<p>Presently to be given.&#160;<a class="footnote-backref" href="#fnref:p293-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p293-2">
+<p>Some of which have been translated by Sarat {J.A.S.B., 1882, 26 seq.).&#160;<a class="footnote-backref" href="#fnref:p293-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p294-1">
+<p>sFnd-sku.</p>
+<p>sKii-s’offs. Tlif* use of the term for a re-incarnate Lama seems restricted to Ladak. In Tibet proper this title is applied to any superior Liima, and is even used in polite society to laymen of position.&#160;<a class="footnote-backref" href="#fnref:p294-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p295-1">
+<p>The modern list precedes the historical names by a series of fifty more or less mythic personages, headed by Avalokita himself. - Lama S’e-rab Gya-ts’o, of the Ge-lug-pa monastery, Darjiling.&#160;<a class="footnote-backref" href="#fnref:p295-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p295-2">
+<p>Desgodins {La Miss., etc., p. 218) gives 1588. Desg. gives 1682. •'&gt; Other accounts give 1798, 1803, 1808; cf. also Koppen’s List, i., 235. (i Desg., and this corresponds with Manning’s account (Markh., 265). ^ Desg. gives 1815.&#160;<a class="footnote-backref" href="#fnref:p295-2" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p296-1">
+<p>This latter Lama was in power at Potala in 1730 on the arrival of Horace Della- - Ixv. penna, from whose account (Markh., p. 321) most of the latter details have been taken,</p>
+<p>Ibid., p. 266.&#160;<a class="footnote-backref" href="#fnref:p296-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p297-1">
+<p>Hue, ii., p. 166. This account is disbelieved by Mr. Mayers, J.R.A.S., iv., 305.&#160;<a class="footnote-backref" href="#fnref:p297-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p297-2">
+<p>rva-sgren, the “ gyal-po Riting ” of the Pandit, p. xxiv.</p>
+<p>Markh., xcvii. ^ Pan is a contraction for the Indian “ PandiL^ or learned scholar, and Hn-po-ch'e = ratna or gem, or precious, or in Mongolian Irtini or Erdeni, hence he is called by Mongolians “ Pan-ch’en Irtini.” ^ Vulgarly “ gyan-g&amp;nJ^&#160;<a class="footnote-backref" href="#fnref:p297-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p298-1">
+<p>The official list is entitled pan-st-i(-/)Ve?i rim-pa tar hyon-pa-ni, dindi gives no dates. It ends with No. 3 of my list as above, and extends the list backwards to ten additional names, beginning with the somewhat mythical disciple of Buddha, Su-bhuti; and including legendary Indian personages as re-incarnations, as well as the following six Tibetans, the fourth of which is usually held to be the first of the Tashi-lhunpo Grand Lamas. As, however, Tashi-lhunpo was only built in 1445, only the latter two of this list could be contemporary with it, and as is noted in the text, their biographies show that they were ordinary mcnks who held no high post, if any at all, at Tashilhunpo.</p>
+<p>SuPPLMENTARY LiST OF So-CALLED PaN-CH’EN GrAND LAjMAS.</p>
+<p>1. Kny-pa Ihas-htsas., of rTa-nag monastery.</p>
+<p>2. Sa-skya Payidita (1182-1252).</p>
+<p>3. gYun-ston rdo-rje dpal (1284-1376).</p>
+<p>4. mK’as-sgrub dGe-leys-dyml zang-po (1385-1439).</p>
+<p>5. pan-ch’en-b*Sbf(-&gt;«rt»?s p'l/oys kyi-ylan-po (1439-1505),</p>
+<p>6. dben-sa-pa blo-bzah Don-yrnh (1505-1570).&#160;<a class="footnote-backref" href="#fnref:p298-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p298-2">
+<p>At “ Tashi-tzay,” N.E. of Tashi-lhunpo (M., p. 92). ^ Lvc. cit., p. 83.&#160;<a class="footnote-backref" href="#fnref:p298-2" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p299-1">
+<p>He held, according to Turner (p. 246), the second rank in the court of the Tashi Lama, and was by birth a Manchu Tartar. He was then only about twenty-two years of age.&#160;<a class="footnote-backref" href="#fnref:p299-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p301-1">
+<p>Oriental Repertory^ ii., p. 145 ; and Markham, p. 208.&#160;<a class="footnote-backref" href="#fnref:p301-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p301-2">
+<p>On the 4th December, 1783.&#160;<a class="footnote-backref" href="#fnref:p301-2" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p301-3">
+<p>Turner’s Embassy, etc. The new TashiLama was installed in October, 1784, in the presence of the Dalai Lama, the Chinese Minister or Amban, the Gesub Rimboe’e, and the heads of all the monastery in Tibet, as described by Purangir Gosain, the native agent of the Warren Hastings, M., Ixxv.&#160;<a class="footnote-backref" href="#fnref:p301-3" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p301-4">
+<p>ii., 157.&#160;<a class="footnote-backref" href="#fnref:p301-4" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p302-1">
+<p>rJe-btsun-gdam-pa. - The Khalkas, so called after the Khalka river, are the representatives of the Mongol or Yuen djmastj- of China, founded by Jingis and Kubilai Khan, and driven from the throne in 13G8.—Mai?kh., p. xlix.&#160;<a class="footnote-backref" href="#fnref:p302-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p302-2">
+<p>Koppen, ii., 178.&#160;<a class="footnote-backref" href="#fnref:p302-2" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p303-1">
+<p>Markham’s Tibet, xlix.</p>
+<p>For an account of the journey of the present hierarch from Lhasa to Urga, see Peking Gazette for 1874, pp. 68,74 and 124 (Shanghai abstract 1875). The new incarna¬ tion met by the Abbe Hue in 1844, journeying from Urga to Lhasa appears to have been the seventh.&#160;<a class="footnote-backref" href="#fnref:p303-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p303-2">
+<p>Cf. also list by Sanang Setsen, p. 121; Csoma, Gr., 186; Koppen, ii., 105 ; Sarat, J.A.S.B.. 1881, p. 240.&#160;<a class="footnote-backref" href="#fnref:p303-2" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p304-1">
+<p>He is entitled by Turner {op. ci(., p. 315) “ Gongoso Rimboclihe.”&#160;<a class="footnote-backref" href="#fnref:p304-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p304-2">
+<p>Rept. cf.MARKH., p. Iv.&#160;<a class="footnote-backref" href="#fnref:p304-2" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p304-3">
+<p>The figure is from a photo of a Bhotan Lama, and the hat is that of the present (1893) Grand Lama of Bhotan. ^ Himal. Jours, .&#160;<a class="footnote-backref" href="#fnref:p304-3" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p305-1">
+<p>Markh., p. 27.&#160;<a class="footnote-backref" href="#fnref:p305-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p305-2">
+<p>In the Sheng Wu Ki, and registered by the Colonial Board at Pekin. (Mayer) J.R.A.S., vi., p. 307.&#160;<a class="footnote-backref" href="#fnref:p305-2" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p305-3">
+<p>The last re-incarnate Lama bearing this title, and the tutor of the Tashi Grand Lama, was beheaded about 1886 for harbouring surreptitiously Sarat C. Das, who is regarded as an English spy; and although the bodies of his predecessors were con¬ sidered divine and are preserved in golden domes at Tashi-lhunpo, his headless trunk was thrown ignominiously into a river to the S.W. of Lhasa, near the fort where he had been imprisoned. On account of his violent death, and under such circumstances, this re-incarnation is said to have ceased. From the glimpse got of him in Sarat’s narrative and in his great popularity, he seems to have been a most amiable man.&#160;<a class="footnote-backref" href="#fnref:p305-3" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p306-1">
+<p>[Skt.] 21, Pand., No. 53.</p>
+<p>^ After Griinwedel.</p>
+<p>- Op. cif; p. 69.&#160;<a class="footnote-backref" href="#fnref:p306-1" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p307-1">
+<p>Markh., p. 109.&#160;<a class="footnote-backref" href="#fnref:p307-1" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p308-1">
+<p>Loc. cit., para. 59; cf. also Hue, ii., 197.&#160;<a class="footnote-backref" href="#fnref:p308-1" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p308-2">
+<p>After Hue.&#160;<a class="footnote-backref" href="#fnref:p308-2" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p309-1">
+<p>Circumstantial stories are told of such applicants to the effect, that when only a few months old the infants have obtained the power of speech for a few moments and infoimed their parents that the Lamas have left Potala to come and claim them.&#160;<a class="footnote-backref" href="#fnref:p309-1" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p309-2">
+<p>The distant villages of Gada, south-west of Darchhendo (Ta-chhien Lu) and Lithang, have each produced a Dalai Lama. ^ The emperor Pure Kien Lung, who died 1796, since his final subjugation of Tibet, has continued to receive homage even posthumously as sovereign of the country. (Marco P., loc. cit., L., p. 290.)&#160;<a class="footnote-backref" href="#fnref:p309-2" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p310-1">
+<p>W. F. Mayer, IJIusit rat ions of the Ld/uaist Siistem in Tibet, drawn from Chinese Sources, J.R.A.S., vi. (1872), p. 284 s«q.&#160;<a class="footnote-backref" href="#fnref:p310-1" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p313-1">
+<p>As, for example, in the case of the eleventh Grand Lama, whose father was a poor fuel-seiler.&#160;<a class="footnote-backref" href="#fnref:p313-1" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p313-2">
+<p>Another account (Mayer, loc. cit., p. 295) states that he is kept at the “ Jih-kia” monastery to the east of Lhasa, or “ Chih-ta-wang-pu.”&#160;<a class="footnote-backref" href="#fnref:p313-2" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p315-1">
+<p>Mayer, loc. cit., p. 296. sku mdun. ^ Gyal-tshab. ^ Sa-Kyofi. e de-sid.&#160;<a class="footnote-backref" href="#fnref:p315-1" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p315-2">
+<p>The preceptor of the tenth and eleventh Grand Lamas was “ Kia-mu-pa-Ie-i-hi-tan-</p>
+<p>peF-gyam-tso.” Mayer, loc cit.&#160;<a class="footnote-backref" href="#fnref:p315-2" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p315-3">
+<p>bsTan-rgyas-glih. ^ Kun-’dus glih 9 Tse-mch’og glih. Ts’a-mo-glih. A Lama of this monastic palace and a member of Sera, became the celebrated regent Tsha-tur numa-hang ( ? “ Nomen Khan ”). inhospitable tracts.&#160;<a class="footnote-backref" href="#fnref:p315-3" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p316-1">
+<p>“ De-ba zhufi.” - bKah-blon. ^ “ Amhan" is not Chinese. It is probably Manchu or Mongolian, cf. Rock., Z., 51. The resident imperial minister of Tibet is colloquially called Chu-tsah tu-chon, and he is always a Manchu, that is, of the ruling race.&#160;<a class="footnote-backref" href="#fnref:p316-1" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="daily-routine.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 9. DAILY ROUTINE">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+9. DAILY ROUTINE
+</div>
+</div>
+</a>
+<a href="monasteries.html" class="md-footer__link md-footer__link--next" aria-label="Next: 11. MONASTERIES">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+11. MONASTERIES
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

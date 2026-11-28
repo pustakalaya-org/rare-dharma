@@ -1,0 +1,556 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-adigesthindulaw00courgoog-text/inheritance.html">
+<link rel="prev" href="alienation.html">
+<link rel="next" href="adoption.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=62df96ec17"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>6. INHERITANCE - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#61-inheritance" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+6. INHERITANCE
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">A Digest of Hindu Law (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-digest-of-hindu-law-preliminary.html" class="md-nav__link">
+<span class="md-ellipsis">
+A DIGEST OF HINDU LAW. PRELIMINARY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="persons-to-whom-the-hindu-law-applies.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. PERSONS TO WHOM THE HINDU LAW APPLIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-joint-family.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE JOINT FAMILY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-nature-of-property.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE NATURE OF PROPERTY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="marriage-and-the-rights-of-wife-and-widow.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. MARRIAGE AND THE RIGHTS OF WIFE AND WIDOW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="alienation.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. ALIENATION
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+6. INHERITANCE
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="inheritance.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+6. INHERITANCE
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-inheritance" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 INHERITANCE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="adoption.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. ADOPTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="partition-and-impartible-estates.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. PARTITION AND IMPARTIBLE ESTATES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="reunion.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. REUNION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="religious-institutions.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. RELIGIOUS INSTITUTIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="trusts.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. TRUSTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-inheritance" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 INHERITANCE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-6-inheritance">Chapter 6: INHERITANCE<a class="headerlink" href="#chapter-6-inheritance" title="Permanent link">&para;</a></h1>
+<h2 id="61-inheritance">6.1 INHERITANCE<a class="headerlink" href="#61-inheritance" title="Permanent link">&para;</a></h2>
+<p>SEC. 184] INHERITANCE. 03 of administration with the will annexed or with a copy of the will annexed, section one hundred and ninety-five of the said Succession Act shall be construed as if the words *^ and in case the Hindii Wills' Act had not been passed" were added thereto ; arid section one hundred and ninety-eight of the said Succession Act shall be construed as if, after the word " intestate," the words *' and the Hindii Wills' Act had not been passed" were inserted ; and sections two hundred and thirty and two hundred and thirty-one of the said Succession Act shall be construed as if the words *' if the Hindii Wills' Act had not been passed" were added thereto, respectively.</p>
+<p>CHAPTER VI.</p>
+<p>INHERITANCE.' 184- For the purposes of this Chapter " Death" means — i. Physical death ;^^^ or ii. Renunciation of worldly concerns ; or iii. Absence from the family for a period long enough to support the presumption that the s^sentee is dead or has abdicated his rights. ^*^ [(1) '' Unexpiated degradation for crime" is mentioned in Str., 122, as equivalent to death : but this cannot be regarded as a rule of law, since the passing of Act XXI of 1850. (2) Mr. Strange, § 303, sajs that the presumption arises, if the absentee is not above 30 when he is missing, after 20 years* absence without the absentee bein? heard of : if between 30 and 60, after 15 years* absence ; if above 60, after 12 years' absence. See Evidence Act, 8. 107.] "The deceased" means the person from whom inheritance is claimed. Except when the contrary is expressed or appears from the context, ^' son" means a legitimate son, and includes an adopted son ; daughter means a legitimate daughter; " grandson" means son's son ; '* great-grandson" means son's son's son. "Legitimate" means "bom during the continuance of a marriage between the mother and a man to whom she is at the time of the birth legally married'according to the rules regulating marriage in the caste or sect to which he belongs, or within 280 days after the discontinuance of such a marriage." A child, born in wedlock, is not rendered illegitimate by the fact that he was</p>
+<p>L. R. 1 I. A begotten before marriage.* 283.</p>
+<p>Inheritance by Sons, Grandsons, &amp;o. 185- On the death of a co-parcener, leaving a son, the interest of such co-parcener in the joint property of the family vests in such son, or, if he leaves more sons than one, in such sons in equal shares. This rule applies whether the joint family consist of the father and sons alone, or of the father, the father's sons, the father's brothers and other co-parceners.</p>
+<p>Illuatration,</p>
+<p>A The deceased— B co-parcener with A. A and B are undivided brothers : A dies leaving C and D, his undivided sons, and B his undivided brother. A*8 undivided interest in the joint property vests in C and D. 186- If any such son has died before the deceased, leaving a son, the interest of the son so dying in the joint property vests in his son, or, if he leaves more sons than one, in such sons in equal shares. SEC. 185—188.] INHXBITANCV. 95</p>
+<p>IlluitrcUion,</p>
+<p>A The Deceased— 6 co-parcener irith A.</p>
+<p>rnrn</p>
+<p>G D E dies before A's death. A and B are undivided brothers ; A dies, leaving C and D, two sons, and F and G sons of a third son. Both sons and grandsons are undivided. A*s interest in the joint property vests in C, D and F and G ; G becoming entitled to an undivided a third of the father's interest, D a third, and F and G each a sixth. ljB7* If ^^y s^&lt;^^ ^^^ A^d the son of such son (grandson of the deceased) have died before the deceased; and such grandson of the deceased has left an undivided son, the interest of the grandson so dying in his grandfather's estate vests in his son, (the great-grandson of the deceased) or if there be more such sons than one, then in such sons, (great-grandsons of the deceased), in equal shares.<sup id="fnref:p128-1"><a class="footnote-ref" href="#fn:p128-1">1</a></sup> 96 INHBBITANCI. [CH. VL although his great-grandfather, grandfather and father are no longer living at the time of his great-grandfather's father's decease.</p>
+<p>lUustration.</p>
+<p>-A the deceased^B, oo-parcener with A. A's widow</p>
+<p>^ C D E dies before A. L dies before A.</p>
+<p>F G dies before A. M do.</p>
+<p>O N do. A dies leaving two sons C and B, F a grandson, 0 a great-grand - 8on» and P the son of a great-grandson. A's interest in the joint estate vests in G» D, F and 0 ; P is not entitled to succeed along with 0, D, F and 0, though his father, grandfather and great-grandfather are dead at the time of A's decease. G and D will take each a third of A*s interest, F and O each one-sixth. P will be entitled to maintenance, and would in failure of ^ nearer kinsmen be entitled to inherit as a remoter ^^' ^*^'» ' ^^' Sapinda.* [If A left only X, his widow, and P, X would . ^x %# x «o9 succeed to him to the exclusion of P.]* °*'- *^*"» » ^^-</p>
+<p>Exception. 188ft. When property descends to the heirs of a person in consequence of such person's long absence raising a presumption of his death or abdication, the right to succeed as a lineal descendant does not stop at the fourth degree, viz., the great-grandsons, but extends to the seventh, viz., the great-grandsons of great-grandsons. This rule does not apply in cases in which it is shown that the son, grandson and great-grandson died previous to the *^*'5i'2^^* "» deceased.* SIC. 188a — 191.] INHEBITANOB. 97 nittstration,</p>
+<p>A the deceased. B and C are sons of A, the deceased: C has previoHS to A's decease gone abroad and remained an absentee : H will be entitled to represent his ancestor in succeeding, along with B and his descendants, to A's estate unless B can prove that C, D and E pre^ deceased A.</p>
+<p>Illegitimacy.</p>
+<p>189. Illegitimate children are • 2m. 205. entitled to maintenance out of the j oint 7 m!' i. li, is. property, but do not, except as provided 1 1. i. b.,'*(b), ' m the sections 191-r-193, inherit* ^^* 190. A son, whether legitimate or not, of an illegitimate son has no claim to a share in the estate of his father's natural father, but is entitled to maintenance out of the joint property. Illegitimacy is not, in the absence of special custom, an absolute disqualification for caste, so as to affect the relations of life, not only of the illegitimate person but of * ^ ^^^ ^^^ that person's legitimate ofl&amp;pring. * [An illegitimate child begotten by an European •- . .- on a Hindn woman and brought up in the ?2^*; a •^i&gt;A mother's religion, is a Hindu.] ® ^' '• ^" ^'</p>
+<p>Rule as to Illeoitimact amonost Sudras. 191. Amongst Sudras, if there be in the same family an illegitimate son and a legitimate son or grandson or great-grandson [or widowp^ or daughter or daughter's son, the illegitimate son is, subject to the conditions in the next following paragraph contained, entitled to half the share to which he would, if legitimate, be entitled in all property which comes by direct lineal descent *j^*i^^, 49 from his natural father. * This rule applies only to such illegitimate sons as are the offspring of a cohabitation which is continuous and neither adulterous nor incestuous, and in which the mother is either unmarried, or a widow, or has been openly divorced by her husband. ^*^ [(1) It does not appear to be settled whether a widow ' woald in such a case take the whole, half or nothing. In Bamamany Ammal v, Kolandi Nachiar, the High Court decided that a widow's title was at any rate superior to a daughter's. This judgment however was reversed • 14 M. I, A., 346. on the facts in the Privy Council.* (*) But see 1 1. L. B., (C) 1, where Mitter, J. confines the right to illegitimate sons of a Sudra bv a female slave or a female slave of his slave, and compare therewith 1 1. L. B., (B), 97. As to the meaning of " slave" see 4 M., 204 ; 8 M., 142 ; ILL. B., (B), 97. See 2 M., 293, [on appeal 12 M. I. A., 203 J where the illegitimate child of a Sudra by a concubine, not. being a female slave, was held entitled to maintenance.] 192' An illegitimate son has under such circumstances a claim to property which comes by collateral descent to his natural father in his life-time, but not to property which comes by collateral descent to the •Nort., 4»9. family after the father's death.*</p>
+<p>Illustration,</p>
+<p>A— B, brother of A.</p>
+<p>ODE A dies leaving C and D legitimate sons, E an illegitimate son, and B a brother. B's estate subsequently becomes divisible between A's children : E has no claim to a share. 193. If in such a family there is no son, grandson, great-grandson, [widow]^^^ daughter or daughter's 31C. 192 — 196.] INHBBITANCB. 99 son^ au illegitimate son is entitled to the same share of all property, which comes by direct lineal descent from his father, as that to which he would be entitled if he were legitimate, i. e. he will take the whole. [(1) See note to Section 191.] 194* An illegitimate son cannot enforce partition of his natursd father's. estate.</p>
+<p>Sons by different Wives. 195- Where the deceased has left sons by more wives than one, his interest in the joint estate vests in such sons equally, irrespective of the mothers.</p>
+<p>Ulustraiion.</p>
+<p>lit wife I 2nd wife</p>
+<p>B, 0, D B A dies, leaving B, C and D, sons by first wife, and E, a son bj bis 2nd wife ; A's interest vests in B, C, D and E, in equal shares, each being entitled to a fourth. [In the case of an impartible Zemindary the first-bom-son inherits, if the mothers be of equal caste. 3 M., 75, confirmed on appeal, 14 M. L A., 570.]</p>
+<p>Vesting of Estate in Co-parceners. 196- The interest in the joint estate enjoyed Rule of inherit- by a deceased co-parcener, dying with- JS^rt^^of^o^r out son, grandson or great-grandson, ^irXe'dece^: ^^^ts in the other co-parceners, if ed't children, there are any. In such case the widow of the deceased co-parcener is entitled merely to maintenance out of the joint property ; but she is entitled to succeed to her husband's self-acquired • I m! la., 539. property. * 100 INHBBlTAlf CB. ' [CH. VI.</p>
+<p>Rule of Distribution among Co-parceners. 197* The property, which under the last pre-cedmg section vests in the co-parcebutionamongstJo- ners, is divisible amongst them proparcentri. portionatoly with reference to their relationship to the common ancestor, sons, grandsons and great-grandsons, as the case may be, being entitled to succeed per stirpes to the share to which the father, grandfether or great-grand- ^ ^^ ^^^ father respectively was entitled.* [The rules governing the partition of joint property are considered in detail in Chapter YIII. The general principle is that stated in the section : there are provisions in favor of minor co-parceners, whose share is to be preserved,* an after-born « ^^ -y^ son conceived at the time of partition, who must '* be provided for by contribution f — absent co-parce- x g^ -^^2, ners, whose representatives to the seventh gene- qa ration represent them, J and the discharge of family + » liabilities previous to partition.§ In cases in which • g^^ -^^l, a rule of primogeniture prevails, and there is conse- *' quently no partition, a co-parcener, claiming to inherit, would have to show that the estate claimed was a family possession in the time of the common ancestor through || 6 M., 93. whom he claims. ||]</p>
+<p>Inheritance by Widow. 198- If ^^^ deceased leaves no son, grandson, Ettate of the gToat-grandson or other co-parcener,his widow. property vests, for a life estate, in his widow living at his death, whether she be childless or not,* and if there be • im 225 Eight of widowi. JJJQJ.Q g^^jj widows than 2 sim.. 10. one, then in such widows, jointly in equal shares, with a right of survivorship between [But when there are two widows, one childless and one with a daughter, the widow with right* of'* widow the daughter takes the immoveable with a daughter, property of the husband, and both widows share his moveable property equally.^*^] 8BC. 197 — 200.] INHBBITANCB. 101</p>
+<p>UluitraPioiM, (a.) A and B are two nndiyided brothers; A dies and subsequently B, each without co-parceners but leaving a widow: A's widow is entitled only to maintenance, B*b widow is entitled to succeed to the property on B's death. (&amp;.) A, being without co-parceners, had two wives, B and G ' C pre-deceased A, leaving two daughters D and E ; B was childless. On the death of A without a co-parcener B would succeed to A's property in preference to D and E.* [But if C had ^ ^ « noo fceen alive at A's death, she would have taken a life » * estate in the whole of his immovable property, and would have shared the moveable property equally witn B. (3)] [(1) This right of survivorship among the widows excludes the right of the daughter of a deceased widow to inherit.* -^ « ,. In 3 M., 268, two widows, who had inherited their ^ f'j^ 126 husband's property, got a decree dividing it and ' '* lived separately, it was held that what they divided was their joint estate and that the portion enjoyed by the one of them who died first, passed on her death to the survivor, not to the daughter of the deceased. (2) There is some doubt whether the rule expressed in the second paragraph of the section is law. It is affirmed by ^^ ^an 1 327. Sir W. Macnaghten, m rebance on a passage m the Thorn. Man., §173. Smrita Chandrica. The doctrine is laid down in 8 M., 268. Sarasvrati Velasa : but there is no trace of it in the Mao. H. L., 2iid Mitakshara. ed., 21. (8) The correctness of the latter part of this illustration depends on the point mentioned in note (2).J 199. Where there is an adopted son who sur- Right of widow ^ives his father, the widow of such of adopted son. adopted son succeeds in preference to the widow of the adoptive father : but if the adopted son dies before his adoptive father the # i m. s. d 214 widow of the adoptive father succeeds.* Nort!, 501. 200. In order to be competent to succeed to her late husband's property, a widow must have been chaste during marriage. When once she has succeeded to such property, her interest « nm ««^ « oaa cannot be divested on the ground of 3b., (a.o.j.,) unchastity subsequent to the husband s 5 b., 466. death.* i3b.,i. [Sir T. Strange 1, 136, mentions loss o! caste, unexpiated by penance and unredeemed by atonement, as divesting the widow's estate: but loss of caste could not have this effect since Act XXI of 1850. Different opinions have been expressed as to the construction of Act XXI of 1850. See judgment of Sir Lawrence Peel in 2 T. and B., 300, and 14 S. D. A. (1858), 1895, and 5 B. L. R., 491, and note to section 6, ante page 7. The nature of the widow's estate is described in Ch. V.] 201- In estates in which the rule of primogeniture prevails, the next collateral male heir m^^ulgov!^^ succeeds, in the absence of a contrary byaruioofprimo- custom, to the last holder, dying</p>
+<p>Without male issue, m preference to the widow or daughters * 2 1. a., 269. of the deceased. ^ 202. The persons entitled to succeed on the expiration of the widow's estate are the heirs of the last full owner surviving at the widow's decease. If an heir of the last full owner die between such owner's death and the widow's death, his descendants cannot claim by right of succession in preference to or along with a nearer heir.</p>
+<p>Illustration, B, A's Brother A The deceased— *0, A's younger Brother.</p>
+<p>I A's widow. D, A's Brother's</p>
+<p>Son A, B and C are separated brothers r B, A's elder brother, dies after A and before A's widow. 0 will be entitled on the death of A's widow to succeed to A's estate to the exclusion of D.</p>
+<p>Inheritance by Daughters. 203^ Ib default of sons, grandsons, great-grandsons and widows, the daughter succeeds to a life estate in her father's property.<sup id="fnref:p135-1"><a class="footnote-ref" href="#fn:p135-1">2</a></sup> SEC. 201 — 205.] INHERITANCE. 108 The daughter's right of inheritance must not, says Sir T. Strange, be confounded with that of the anointed daughter under the oM law. " That appointment was one of the many substitutions for a son, and, by a fiction no longer subsisting, regarded as one." This custom of appointing a daughter is probably, it was recently observed in the Judicial Committee, obsolete, no case having been in modern times considered by the Courts ; but at any rate such an appointment could not be made by the «, ,. sons on behalf of the father.] ^ ^' ^'* ^^' 204- When the deceased has left daughters by more wives than one, his interest vests in such daughters equally, irrespective of the mothers. [It is said in Str. Man., § 331, that ** Daughters in each class succeed jointly and share alike. This, however, it must be remembered relates to succession from the father. If the succession be derived from the mothers when the father may have had a plurality of wives, the daughters take by representation according to their mothers." Mr. Norton, quoting 1 M., 224, and apparently adopting Mr. Stokes* explanation of the above proposition, in his note (a), 1 M., 224, says that in such cases the daughters take per Btirpea and not per capita, Mr. Strange cites no authority and gives no reason for the distinction he draws. Setting aside technical terms of English law as utterly inapplicable and misleading, and viewing the subject from the stand-point adopted by Holloway, J"., in 6 M., 337 et seq,, and referred to by the Judicial 5 ]^ 034 Committee in 2 L A., 126^ the right rule appears to '* be that stated in the section.]</p>
+<p>205- For the purpose of inheritance daughters are divided into two classes, (1) maiden daughters, (2) all other daughters.^^^ A daughter of the first of these two classes inherits to the exclusion of a daughter of the second class. ^^ [And if a daughter of the first class marries and has a son, such son excludes all sisters of his mother who at the time of the inheritance taking * Nort., 5i6. place were not of the first class]. * 104 IKHBBITANCI. [CH. YI. 206- Married daughters and daughters who are widows succeed irrespectively of the fact of their being barren or having no male issue. [Mr. Justice Strange, § 328, 329, puts the order of suooession thus married daughters with or with the probability of male issue widowed daughters with male issue : after them barren married, and sonless widows. The doctrine however on which the exclusion of the sonless daughter rests, viz., that women succeed through their male issue is discountenanced by the Mitakshara, (Str. 139) and the rale of exclusion may perhaps apply only in Bengal. See the observation of Scotland, 0. J., in 6 M., 331. I have been informed that the law as stated in the section is customary in this Presidency.] 207- The daughters of each class hold their Daughter •» ^state jointly; the share of any Estate. daughter dying vests in the surviving daughter or daughters of the same class, and descends to daughters of the next class only when all the daughters of the prior class are exhausted. In each class a daughter who has not been endowed on marriage, succeeds in preference to a daughter who has been so endowed. 208. Property which thus descends to a daugh- Property in- ter is uot Stridhaiia ; her interest in it ^^g'kuv u ^not ^^ *^® same as that of a widow in pro- Btridhana. perty to which she succeeds. The right of managing it belongs to her husband ; but he can appropriate it only for the performance of some indispensable duty or under circumstances of extreme distress. [The doctrine that property to which a daughter succeeds is not Sin-idhana, is affirmed by Jimuta-Vahana, but Sir T. Strange says<sup id="fnref:p137-1"><a class="footnote-ref" href="#fn:p137-1">3</a></sup> SBC. 206 — 212.] INHBEITINCE. 105 210. The rule laid down in Section 201 may- Ex elusion of exclude a daughter's succession in the prYmogeniruJe ^^^0 of . au estate in which the rule of prevaiia. primogeniture prevails.</p>
+<p>Inheritance by Daughter's Son. 811. In default of daughters competent to Daughter's son succeed, the daughter's SOU succeeds. If succeeds. thoro are more such sons than one, the interest of the deceased vests in them ♦bal, 325 quoting equally, irrespective of the mothers.* 3b.s.d.,ioo.</p>
+<p>Illustration,</p>
+<p>A, the deceased.</p>
+<p>1st daughter. 2nd daughter. 3rd daughter.</p>
+<p>BOD</p>
+<p>JL sol. ±</p>
+<p>E F, G H, I, J E, F, G, H, I and J, all take equal shares in the property of their maternal grandfather A. 212- A daughter's son does not succeed to his Daughter's son matcmal grandfather's estate so long Sii"Vu7ilfie'd as any daughter not daughters. disqualified, in whom a *2la., 124.. right of inheritance has once vested, ^^It^i^l' ^^' that the right to inherit vested in. the sisters jointly, both of them being at the mother's death young married women likely to have sons ; And that the right, once vested by inheritance in a daughter, did not cease till her death, notwithstanding her becoming barren or a sonless widow. Plaintiff next contended that, as at the time of O's death, D was a childless widow, one half of the estate, which descended to the sisters jointly, descended to him. Upon this it was held that tblft estate descended to the two sisters jointly, and passed by survivorship t&lt;f D on her sister's ^eath notwithstanding her disability at that time to inherit, and consequently that plaintiff could not claim a half in respect of his mother. This illustration is inapplicable in Madras, if the rule laid down in Section 206,* viz., that barrenness does not disqualify a daughter for succession, is held to be law.] Daughter 8' 213. Daughters' daughters do not daughter ex- succeed to the property of their eluded. . In ir» ji maternal grandiather.</p>
+<p>Inheritance by Parents. 214- In default of daughter's sons the mother' whenthemother succeeds to her sous' property. A succeeds. stop-mother does not succeed to the property of her step-son.* * 215- The interest of the mother in property, to Nature of which sho thus succccds, is the same mother's interest. ^^ ^^^^^ ^f ^ wido7 in property of her late husband to which she succeeds."^ She has a life-interest but no power * I ^-^ i^- oi auenation, except under the pre- s m. l a., soo. scribed circumstances, for any period Nort., 566. beyond her life estate. whenthefather 216. In default of the mother, the •ucceeds. father succeeds. [Sir T. Strange mentions (143) that according to the Bengal School the father takes before the mother ; and the order of the two, even in cases governed by the Mitakshara, appears to be a matter of some uncertainty. There is also another view, viz., that on failure of the mother, not the father, but the maternal grandmother succeeds excluding the father altogether. Sir T. Strange, however, appears to consider the father's claim preferable. See also Nort., 556 j bbc. 213 — 221.] inheeitance. 107</p>
+<p>Inheritance by Brothers, Brothers' Sons, &amp;c. 217' III default of parents, the brothers of When brothers ^^^ whole blood succeed in equal ■ucceed. shares. [As to the right of an uterine brother to succeed before a half-brother under the Dhyabhaga, see 1 1. L. R., (C), 27.] 218- III default of brothers of When half- the whole blood, half- *str., 144. brothers succeed, fcrothers succeed.* 219- Sisters succeed to their brothers' prosisters right to pcrtj only in default of all other succeed. relatives. [Sir T. Strange observes that "the sister, being by her sex no giver of oblations at periodical obsequies, is excluded.'* This rule of exclusion, however, he says, must not be taken as universal, opinions existing that the term " brethren'' in the enumeration of heirs in the Mitakshara includes sisters.* This latter view is controverted by Jaganatha, who considers the refer- * 9 M, I. A., 516, ence to sisters to relate only to their maintenance, lMacn.,35,note. nuptial expenses, &amp;c. The right to succeed as described in toe section is affirmed by a text of Menu and Apastamba. In 8 M., 88, it was laid down that a sister might succeed to her brother as a Bundhu, though not as a Sapinda, and that she might challenge alienations in favor of a stranger by her deceased mother who had succeeded on the death f 8 M., 88. of her son.f] 220- In default of brothers, sons of brothers of When sons of the whole blood succeed ; and in brothers succeed, default of SOUS of brothers of the whole blood the sons of half-brothers. [Sir T. Strange observes that " a son of a brother of the whole blood is postponed to his uncle of the half — a preference nevertheless which has been censured.'*] 221- The right of representation does not exist No right of re- in the case of brother's sons, i. e,, a lmoni''h^the/s brother's son cannot claim to stand -on..* in his deceased father's place along with or to the exclusion of • str., i46. nearer heirs.* lUtjuiration,</p>
+<p>A The Deceased. B Brother. G Brother. B and C are brothers of A ; if B is dead at the time of the death of A, C succeeds to A's property to the exclusion of D. [Mr. Thomson, § 194, refers to a brother's son as inheriting along with his uncle, per stirpes, and says the rule of inheritance per capita (as to which see Section 222) applies only where the question is as to the rights of the brother's sons amongst themselves. ** The Hindu law like the Hindu cosmogony and the Hindu histoiy knows nothing of individuality", Holloway, J, points out in 6 if., 337, therefore, " there is no succession through any one in Hindu law." 6 M., 338. The word ** representation" as used by an English lawyer is misleading when applied to Hindu law, for English and Hindu views of human relations are utterly dissimilar.] 222« If there are more brothers' sons than one they inherit equally, J::^"^L^u. irrespectively of their *Nort.,572.</p>
+<p>fathers.*</p>
+<p>Illustration,</p>
+<p>A The Deceased. B Brother. C Brother.</p>
+<p>D E, F, G, H</p>
+<p>B and G are dead at the time of A's death.</p>
+<p>D, B, F, G, H, all share equally in A's property. 223- III default of brother's sons, the sons of brother's sons succeed ; the whole grfSu^'^Bu^^* blood taking precedence of the half blood. [** Brother's sons exclude brother's grandsons , ^^. for there is no ywfi representationis.***'] lw!&amp;B 133 Inheeitancb by Sister's Sons and other Kinsmen. 224. [Ib default of son's of brother's sona the</p>
+<p>. ^ sister's son succeeds. The half-sister's son.] so^cceedS!"*^^ * SOU takes along with the whole sister's SEC. 222 — 227.] inheritance. 109 [The Sister's son was formerly deemed to be excluded under the Mitakshara Law.* In 11 M. I. A., 386 it was ^ held (1) that a sister's son is not in the line of ?*L» •^gi* collateral heirs next after a brother's son : (2) that 3 ^y ^Sl, he is not entitled.to succeed as a Bundhu who is 12 M. I. A., 448. capable of inheritance. But his right to a place in the line has now been affirmed, the enumeration of heirs on the Mitakshara, on which his exclusion was grounded, being considered not to be exhaustive.t In 6 M., 280, it was * § ]^. 278 held, following 12 M. I. A., 448, that a sister's son '' is in the line of heirs. This was all that was necessary for the decision of the case, as the defendant was admitted to have no title at all. Innes, J, held that the sister's son can succeed only as a Bundhu. His right to the place in the order of succession here assigned to him has not been judicially affirmed. See 3 M., 350, where the provisions of the Mitakshara as to succession on failure of brother's sons are discussed.] 225* [In default of a sister's son,] then the father's mother succeeds : the father's stepsucceision by mother does not succeed. In default paternal grand- n ■% n i 9 i i n 1 y mother, paternal of the lathor s mother, the fathers ^^^ * ®^* • father succeeds ; then the father's brother ; then the father's brother's son ; then the father's brother's son's son, the whole brother in each case taking before the half-brother ; « gtr, i48. [then the father's sister's son succeeds.]* Nort,, 557, [But in L. R. 2 I. A., 163 the claim of the father's sister's son is postponed to that of the great-great-*grandson of the great-great-grandfather of the deceased, 55th in the Hst appended to this Chapter.] 226- [In default of the father's sisters's son,] then J, . , the paternal grandfather's mother suc- Succesnonbypa- j xi» R. j. i Ji» xi_ &gt; temai aunVg son, ceeds ; then the paternal grandfather s *^' father, then the paternal grandfather's brother, then the paternal grandfather's brother's son ; then the paternal grandfather's brother's son's son. 227- The other heirs of the deceased will inherit in the order set out in the Table of after ^pSternJ Inheritance annexed to this chapter, Irother'lJon!'*'''" beginnuig at number 22. The numbers</p>
+<p>1 to 21, inclusive, set out the order of inheritance as laid down in the preceding sections.</p>
+<p>Succession to Self- acquired Property.</p>
+<p>228- Self-acquired property, if undisposed of succesuon to ^j the acquirer, descends to his geif-acquired pro- sons ; in default of a son to the ^^^' grandsons, and in default of a grandson to the great-grandsons of the ^^„ , , ^^ acquirer.*</p>
+<p>229. The sons, grandsons or great-grandsons, o 1* ' At^ who thus inherit self-acquired pro- Self -acquired free . /. i i -i /• of au charges on pcrty 01 a co-parccucr, take it tree theiointproperty. ^^^^ ^jj ^j^^ ^j^j^^^ ^j^.^j^ ^j^^ ^^^^^ co-parceners may have in the joint .^-. . . .^^ property of the co-parceners.* 230* On failure of sons, grandsons or great-succesrion to grandsons, the self-ac- ,^^^^^^ self -acquired pro- quircd property descends ^^' to the widow, and in default of the widow, or on the expiration of her life estate, the property descends according to the rule of inheritance to family property laid down as to divided families in the preceding sections. [In 1 M., 375 it was held that self-acquired property went, in default of sons, grandsons or great-grandsons, to the other co-parceners in preference to the widow. This was over-ruled in 9 M. I. A., 539. It was observed in this case that the estate which the widow thus takes is similar to that of a tenant in tail under English Law.]</p>
+<p>Incapacity to inherit. 231« The following persons are disqualified for inheritance. Persons of unsound mind, deaf, dumb, blind, persons lame on both feet, persons who have lost both hands, impotent persons, ulcerous lepers, devotees. 232. The mental unsoundness sufficient to produce incapacity to inherit may be something less than utter mental darkness.* The ,t ^ ^ 214 ground for the exclusion of such per- SEC. 228 — 235.] inheritance. Ill sons is their unfitness for the ordinary intercourse of life/^^ and it is with reference to this that the Court will decide whether a person is of unsound mind. Imprudence, unthriftiness or profligacy are not enough to constitute unsoundness of</p>
+<p>1 1 M., 214. mind for the purpose of exclusion from inheritance.t [(1) Or " unfitness to perform the customary cere- ^ ^^^ monies when the succession takes place." ' It is not necessary that the malady should be incurable.] 233. [^Except in the case of unsoundness of mind and of impotence] the defect, in order to disqualify for inheritance, must have been congenital. A person who in the course of his life becomes blind, deaf, lame, &amp;c., though the defect be ♦ g^ 153 incurable, is not thereby disqualified Nort.,428. for inheriting.* ^^^•'^^- [Sir T. Strange appears to consider it doubtful whether in the case of a madman or impotent person, the defect does not disqualify, whether it be congenital or not.] 234- Vice is no disqualification for inheritance. ^^^ Unchastity in a woman subsequent to her husband's death does not disqualify her for inheriting either stridhana or other * ^ J^^* ^' ^-^^ property. *^^^ [p) This is a departure from'the law of Menu, who says " All those brothers who are addicted to any vice, lose their title to the inheritanca" Sir T. Strange quotes an observation of Mr. Colebrooke to the effect that though the old law as to disinheHtance cannot be said to be obsolete or to have been abrogated, the Courts would probably refuse to go into proof " of one of the brethren being addicted to vice, or profusion or of being guilty of ^ neglect of obsequies or duty towards ancestors." ^*''» '"^' (2) This is contrary to the law as laid down by Sir T. Strange, 163.] 235- The disqualifications specified in Section 231, apply equally to both sexes and to an adopted equally with a natural son. 236- The sons, or in default of a son, the grandsons, or, in default of sons and grandsons, the great-grandsons of a disqualified person are entitled to stand in his place. 237' Co-parceners, disqualified for inheriting, are entitled to maintenance at the family expense. 238- An estate, vested by inheritance in a re- Estate not di- J^oter heir in consequence of the invested by removal capacity of a nearer heir, is not diof incapacity or j. j -it i_ x-l i i» j-1_ birth of nearer vested Cither by the removal or the ^^^' incapacity or by the subsequent birth of a son of the incapacitated person, if such son was not bom or conceived at * Ib^If b.) io3 the time of the estate so vesting.* 239. If a father separates from his sons, having Son disqualified * at the time of the partition one son, ?L?!^V^su?SJ^i who labors under some defect, which to father. renders him incapable of taking a share, that son, if the defect should be subsequently removed, will inherit the whole of the share which his father took upon * Ib'^/f r) io3. partition and all his other wealth. ""^ 240. A person disqualified for inheritance is not DisquaUfiedper- thereby incapacitated for taking by gift, Bon^ cMi take by ^- jj^ ^^ other mode of acquisition. 241. No right of inheritance is impaired or in any vf ay affected by renunciation of or exclusion from the communion of any religion, or by *Actxxiofi85o. deprivation of caste.* ^® ^^*® *^ •*• ^'</p>
+<p>Succession to Dancing Women. 242. The succession to dancing women is the ordinary succession of Hindu heirs to family property, except that daughters are placed before sons in the order of succession. SKC. 236 — 245.] inheeitancb. 113 lUuitration, A and B, two sisters, succeed to the property of their mother. A dies leaving a daughter C: G succeeds to her mother's joint interest with B; the whole estate 5M., 161. ' does not go by survivorship to B. pt was assumed- in 2 M., 202, as well recognized law, that the children of a prostitute succeed to their mother's property ; reference was also made to the doctrine that in such cases the prostitute daughters succeed in priority to children who are not prostitutes.]</p>
+<p>Succession to Property of Devotees. 243- Mendicants, Devotees and members of various religious orders have special customary rules of descent for such property as they ^ „^ ,.^ possess, which must be ascertained ii. a., 209. from the facts of each case.* ^"'*" ^^^ [Sir T. Strange mentions the case of the religious order of Sunyasis or Qosains, who, being bound to celibacy can have no natural lineal heirs and whose property accordingly descends to their " chelas" or adopted pupils.]</p>
+<p>Escheat.</p>
+<p>244. The property of a person, whether Brah- D e • c e n t of ^^ ^^ ^^ ^^J other caste, who dies j&gt;roperty of heir- without heirs, lineal or collateral, and without having alienated his property by will or otherwise, ♦ 8 m. i. a., 600. passes to the sovereign power.*</p>
+<p>Property which so passes is said to escheat.</p>
+<p>245* Property which escheats passes to the Escheated pro- Government subject to all the charges piyremaiMs^- .^j^j^ which previous owucrs have brftnces. legally incumbered it.</p>
+<p>Illustration. A widow haying mortgaged her husband's estate for advances for which she was entitled to alienate the estate as against the next heirs of her husband, if any such had existed, the Crown, on the widow's death, takes the property by escheat. In such a case the mortgagee is entitled to hold tne estate against the Crown as a securitj^ for so much of the mortgage * U M. I. A., 619. monies advanced and interest as remained unpaid.* 15 246' A mortgagee or other incumbrancer of property which has escheated must, in order to establish his charge, prove (1) that he has a charge on the estate by the act of a prior owner (2) that that charge was one which could be lawfully made binding upon the estate in the hands of the heirs. If he proves these facts, the question on whom is to lie the burthen of proving that payment has not been made, must be decided according ...,,.. ..« to the circumstances oi the case.* J. J.1- • J. I* Li ^ ^ • 11 M.I. A., 619. 247- Where the Government takes by escheat, T&gt;. ux tn it has the same right to impeach an Right of Govern- ., . , ,. ^, . i -"^ ., ment to dispute uuauthonzed auenation by a widow as alienations. the heirs of her husband, 3^ j ^ ^^^ had there been any, would have had. " ' ' [i. e. The Crown's right of escheat is not defeated j^^^ ^^ , by a previous unlawful alienation by the widow.] * 248* Property of a Brahmin or other person which escheats does not pass to perty not diar^ed Government charged with an imwithimpued trust r^Hed trust in favor of ,__ ., for Brahmins. ttj i. • * * 8 M. I. A., 629.</p>
+<p>Brahmms.* [This point was not necessary to the decision of the case and so was not laid down : but it appears to be deducible from it. The superintendence of escheats is vested in the Board of Eevenue by Eegulation 7 of 1817.] 249« III suing to establish a title to property Position of by way of escheat, the Government ?uln^*for Ib' iJ^^st, as any other suitor in ejectment, cheated prc^erty. succocd by the strength of its own title, and the person, against whom the suit is brought, may defend his possession, not only by SEC. 246 — 249.] inhbritancb. 115 proof of his own title, but by setting ♦ .g m i a 448 up any jus tertii which may exist.* • • » [The Government will be estopped in a suit for possession of a Polliam as aa escheat for want of male heirs, by acquiescence in the right of female succession to the Polliam ; 9 M. I. A., 446 ; and by its relinquishment of rights to property to which it would otherwise be entitled by way of an escheat, 11 B., 144.] [Tablb of Succession to Joint Propbbtt in a Divided Family.]</p>
+<p>Sapindas.''^ 1. Son ... Includes an adopted son. 2. Grandson ... do. 3. Grandson's son. do. 4. Widow. 5. Daughters. 1st unmarried, 2nd mavried. If the competition lie between an enriched and an unprovided daughter ; 1st, the unprovided ; 2nd, the enriched daughter.</p>
+<p>No preference is given to a daughter who has or is likely to have a son over a daughter who is barren or a childless widow. 6. Daughter's son. "Daughter's son** here does » ^ -, o4« not include daughter's adopted son.* * * 7. Mother. The step-mother has no right to inherit. 8. Father. 9. Brothers. 1st brothers oi the whole blood, 2nd half-brothers. 10. Brother*8 sons. 1st whole brother's sons, 2nd half-brother's sons. 11. Brother's son's son. 1st whole brother's son's sons, 2nd half-brother's son's sons. 12. Father's mother. 13. Father's father. 14. Father's brothers. 1st whole brothers, 2nd half-brothers. 15. Father's brother's sons. 1st whole brother's sons, 2nd half-brother's sons. A re-united half-brother and a divided whole brother inherit equally. 16. Father's brother's son's sons. 1st whole brother's son's sons,</p>
+<p>2nd half-brother's son's sons.<sup id="fnref:p148-1"><a class="footnote-ref" href="#fn:p148-1">4</a></sup> 17. Father's father's mother. The step-mother has no right to inherit. 18. Father's father's father. 19. Father's father's brothers. Ist whole brothers, 2nd half-brothers. 20. Father's father's brother's sons. 1st whole brother's sons, 2nd half-brother's sons. 21. Father's father's brother's son's sons. 1st whole brother's son's sons, 2nd half-brother's son's sons. 22. Grandson's grandsons. 23. Grandson's grandson's sons. 24. Grandson's grandson's son's sons. 25. Brother's son's son's sons (11) 1st whole brother's etc., 2nd half-brother's etc. 26. Brother's son's son's son's sons ... 27. Brother's son's son's son's son's 28. Father's brother's son's son's sons 29. Father's brother's son's son's son's sol Father's brother's son's son's son's 81. Father's father's brother's son's son's sons (23) 82. Father's father's brother's son's son's son's sons 83. Father's father's brother's son's son's son's son's sons 34. Father's father's father's mother</p>
+<p>(19) Not-step-mother. 35. Father's father's father's father (20) 36. Father's father's father's father's 37. Father's father's father's father's 88. Father's father's father's father's son's son's sons ... ... 39. Father's father's father's father's</p>
+<p>, mother. Not-step-mother. 40. Father's father's father's father's father. 41. Father's father's father's father's father's sons 42. Father's father's father's father's father's son's sons 43. Father's father's father's father's father's son's son's sons SKC. 249.] INHSBITANGB. 117 44. Father's father's father's father's father's mother. 45. Father's father's father's father's father's father. 46. Father's father's father's father's father's father's sons 1st whole, 2nd half. 47. Father's father's father's father's father's father's son's sons 48. Father's father's father's father's father's father'sson's son's sons. 49. Father's father's father's father's son's son's son's son's sons (38). 60. Father's father's father's father's son's son's son's son's sons 51. Father's father's father's father's son's son's son's son's son's sons. 52. Father's father's father's father's father's son's son's son's sons (43) 53. Father's father's father's father's father's son's son's son's son's 54. Father's father's father's father's father's son's son's son's son's 55. Father's father's father's father's father's father's son's son's son's 56. Father's father's father's father's father's father's son's son's son's 57. Father's father's father's father's father's father's son's son's son's son's son's sons do. do.</p>
+<p>Samakodacas.(i) 58. Seven generations from (24) exclusive. 59. Seven generations from (27) exclusive. 60. Seven generations from (30) exclusive. 61. Seven generations from (33) exclusive. 62. Seven generations from (51) exclusive. 63. Seven generations from (54) exclusive. 64. Seven generations from (57) exclusive. 65. Mother of (45) 66. Father of (45) 67. The male descendants of (66) up to 13 generations. (1) The SamuiodMM. says Blr. Strange, ** extend to the eth male below and the lixth above the oiale Sapindai and the direct Str. Man., 1 812. male deMendants of the latter lix to the sixth Degree." 68. Mother of (66) .69. Father of (66) 70. The male descendants of (69) up to 13 generations. Similarly up to 13th grandfather exclusive.</p>
+<p>Bhandoos.(2) 1. Sister's son.</p>
+<p>2. Father's sister's son.</p>
+<p>3. Maternal grandmother.</p>
+<p>4. Maternal grandfather.</p>
+<p>5. Maternal grandfather's sons.</p>
+<p>6. Maternal grandfather's son's sons.</p>
+<p>7. Maternal grandfather's son's son's sons. 8. Internal grandfather's daughter's sons i, e., sons of mother's sister.</p>
+<p>9. Maternal grandfather's mother. 10. Maternal grandfather's father. 11. Maternal grandfather's father's sons. 12. Maternal grandfather's father's son's sons. 13. Maternal grandfather's father's son's son's sons. 14. Maternal grandfather's father's mother. 15. Maternal grandfather's father's father. 16. Maternal grandfather's father's father's sons. 17. Maternal grandfather's father's father's son's sons. 18. Maternal grandfather's father's father's son's son's sons. 19. Father's father's sister's sons. 20. Father's maternal grandmother. 21. Father's maternal grandfather. 22. Father's maternal grandfather's sons. 23. Father's maternal grandfather's son's sons. 24. Father's maternal grandfather's son's son's sons. 26. Mother of 21. 26. Father of 21. 27. Sons of 26. 28. Grandsons of 26. 29. Great-grandsons of 26. 30. Mother of 26. (2) The Bhandoos, are according to Mr. Strange, " of three kinds : namely, such- as are in parallel grade to the individual himself, who are the sons of his father's sister, the sons of his mother's sister and the sons of his maternal ancle : such as are parallel to his father, who are the sons of his father's paternal aunt, the sons of his father's maternal aunt and the sons of his father's maternal uncle : and such as are parallel io his mother, who are the sons of her paternal aunt, the sons of her ^ «. - _ . ._. maternal aunt and the sons of her maternal uncle. These stand ^^'' ^^^^^ f 81*- relatiyely to each other as above arranged."* SEC. 249.] INHBBITANCE. 119 31. Father of 26. 32. Sons of 31. 33. Grandsons of 31. 34. Great-grandsons of 31. 35. Mother's father's sister's sons. 36. Mother's mother's sister's sons. 37. Mother's mother's brother. 38. Mother's mother's brother's sons. 39. The sister. Table of Succbssion to Stbidhana of a woman habbibd in ant of thb apfboved fobms of mabbiagb. 1. Daughter (a) unmarried first.</p>
+<p>(h) unendowed. 2. Daughter's daughter.</p>
+<p>[If there be several grand-daughters, children of different mothers and unequal in number, shares should be allotted to them through their mothers.] 3. Daughter's son. 4. Son. 5. Son's son. 6. Son's son's son. 7. Husband. 8. Daughter of a co-wife (rival- wife.) 9. Daughter of the daughter of a oo-wife« 10. Son of the daughter of a co-wife. 11. Co-wife's son. 12. Co- wife's son's son. 13. Co-wife's son's son's son. 14. Husband's brother. 15. Husband's brother's son. 16. Husband's sister's son. 17. Brother.</p>
+<p>Woman's fee or gratuity given to her on her marriage by the bridegroom for the purchase of household utensils, caUle, &amp;o., goes as an exception to the brother in the first instance. 18. Brother's son. 19. Sister's son. 20. Husband's mother. 21. Husband's father. 22. Husband'sfather's mother. 23. Hasband's father's father.</p>
+<p>In this maimer the property paiaes to the Sapindas, *c., of the hasband. Table op Succession to Steidhana op a woman kabbibd in ant op</p>
+<p>THE DISAFFROYBD SPECIES OP KABBIAGE. ^</p>
+<p>As in II. 7. Mother. 8. Father. 9. Brother. (a) Full brother. (h) Half brother. 10. Brother's son. (a) Full brother's son. (6) Half brother's son. 11. ' Brother's son's son. 12. Father's daughter's son. (a) Full sister's son first.</p>
+<p>(b) Half-sister's son.. 13. Father's mother. 14. Father's father. 15. Father's father's son.</p>
+<p>In this manner the property passes to the Sapindas, &amp;o., of the father.</p>
+<p>In default of all the kinsmen of her father, the property will deyolve upon the husband and bis heirs as in Table II. Table op Succession to the pbopeett op a pemale dying rrNMARKIED. 1. Brother, (a) Full brother first (b) Half-brother. 2. Mother. 8. Father. 4. Her nearest kindred.</p>
+<p>In this manner the property passes to the Sapindas, &amp;c., of the father.</p>
+<p>[Where the girl is affianced and dies before the completion of the manriage the bridegroom's presents are to be returned to him and he is to i&gt;ay the charges on both sides. The remainder of the property given to the girl or inherited by her goes as above.]</p>
+<p><em>Scan pages 126–153 of the <a href="https://archive.org/details/adigesthindulaw00courgoog">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p128-1">
+<p>lUuHraiion.</p>
+<p>A The deceased— B, co-parcener irith A.</p>
+<p>£ dies before A. F dies before A.</p>
+<p>Q H dies before A. A dies, leaving two undivided sons G and D, G» the son of his third son E, and I the grandson of a 4th son, F, deceased : A's interest in the joint property vests in G, D, G and I» each becoxning entitled to one-fourth of the deceased's interest.</p>
+<p>188* The son of a great-grandson does not succeed to his great-grandfather's father^s estate.&#160;<a class="footnote-backref" href="#fnref:p128-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p135-1">
+<p>[It was observed recently in the Priyy Council that there is a great analogy between the case of widows and that of daughters taking by inheritance, but that the 2 1. A., 126. pretension of daughters is inferior to that of widows. [(1) Sir T. Strange (p. 138) makes 3 classes, (1) single, (2) married, provided they are or are likely to become mothers of sons, (3) widows. As to the proviso to (2) see note to Section 206. (2) This can be regarded as settled law only in Bengal. It appears to be opposed to the rule laid down in Section 212. See 1 W. and B., l85; see also the remarks of Scotland, C. J., in 1 M., 332.]&#160;<a class="footnote-backref" href="#fnref:p135-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p137-1">
+<p>according to Southern authorities it is Stridhana and descends accordingly." See also Macn. Prin. H. L., 22. This however is contrary to the definition given of Stridhana in Oh. III. See the remarks of Sausse^ 0. J,, 9 M. I. A., 628. Her estate is only a qualified estate, and the property inherited by her from her father descends, on her death to [Skt.] ^^ the heirs of her father, and not to her own heirs, qm^'t a rm.</p>
+<p>209. The daughter succeeds on the death of her father's widow, notwithstanding that .^^510 such widow be not her mother, ♦ ^ ' survives.* Ilhisiration, A the deceased. B widow of A. C Ist daughter. D 2nd daughter. Plaintiff. [The plaintiff first contended that, D having become a childless widow after the death of B and in the lifetime of C, plaintiff's mother, the whole property accrued to C. But the Judiciiu Committee held&#160;<a class="footnote-backref" href="#fnref:p137-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p148-1">
+<p>These Tables have been drawn up for me by Mr. Rama Bow, Vakeel of the High Court, to whose assistance and advice I have freqaently been indebted in the preparation of this work. The Sapindas, says Mr. Strange,* "extend to the sixth male in direct descent from the person to be traced from, and the sixth male in direct ascent and « ai.- -u-... » 9-in the direct male descendants of these latter to the 6th degree." The ""' ■°**°* « **^^- wife, daughters and daughter's sons, the motherland the paternal grandmother are also, he ■ays, embraced among the Sapindas. The nearer Sapindas are [Skt.] 311) the three in direct descent from the person to be traced from and the three in ascent above htm and their detcendants to the leoond degree. The rest are the remoter Sapindas.&#160;<a class="footnote-backref" href="#fnref:p148-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="alienation.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 5. ALIENATION">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+5. ALIENATION
+</div>
+</div>
+</a>
+<a href="adoption.html" class="md-footer__link md-footer__link--next" aria-label="Next: 7. ADOPTION">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+7. ADOPTION
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
