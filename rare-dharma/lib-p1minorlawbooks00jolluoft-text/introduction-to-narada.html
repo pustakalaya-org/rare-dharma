@@ -1,0 +1,776 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-p1minorlawbooks00jolluoft-text/introduction-to-narada.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="narada.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=62df96ec17"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION TO NARADA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction-to-narada_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION TO NARADA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The minor law-books (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION TO NARADA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction-to-narada.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION TO NARADA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction-to-narada_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION TO NARADA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="narada.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. NARADA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="first-title-of-law.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. FIRST TITLE OF LAW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-title-of-law.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. SECOND TITLE OF LAW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="third-title-of-law.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THIRD TITLE OF LAW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fourth-title-of-law.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. FOURTH TITLE OF LAW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="seventh-title-of-law.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. SEVENTH TITLE OF LAW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="eighth-title-of-law.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. EIGHTH TITLE OF LAW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ninth-title-of-law.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. NINTH TITLE OF LAW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tenth-title-of-law.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. TENTH TITLE OF LAW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="eleventh-title-of-law.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. ELEVENTH TITLE OF LAW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="twelfth-title-of-law.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. TWELFTH TITLE OF LAW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="thirteenth-title-of-law.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. THIRTEENTH TITLE OF LAW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fourteenth-title-of-law.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. FOURTEENTH TITLE OF LAW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fifteenth-and-sixteenth-titles.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. FIFTEENTH AND SIXTEENTH TITLES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="seventeenth-title-of-law.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. SEVENTEENTH TITLE OF LAW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="eighteenth-title-of-law.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. EIGHTEENTH TITLE OF LAW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="quotations-from-narada.html" class="md-nav__link">
+<span class="md-ellipsis">
+QUOTATIONS FROM NARADA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="brihaspati.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. BRIHASPATI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-to-the-fragments-of-brihaspati.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION TO THE FRAGMENTS OF BRIHASPATI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="brihaspati-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. BRIHASPATI (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="addenda.html" class="md-nav__link">
+<span class="md-ellipsis">
+ADDENDA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction-to-narada_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION TO NARADA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction-to-narada">INTRODUCTION TO NARADA<a class="headerlink" href="#introduction-to-narada" title="Permanent link">&para;</a></h1>
+<h2 id="introduction-to-narada_1">INTRODUCTION TO NARADA<a class="headerlink" href="#introduction-to-narada_1" title="Permanent link">&para;</a></h2>
+<p>attracted attention nearly a century ago by Supposed origin</p>
+<p>Sir W.</p>
+<p>of the Code of</p>
+<p>Preface being quoted</p>
+<p>Jones's celebrated translation of the Code</p>
+<p>What caused of Manu.</p>
+<p>it to be brought before the notice world, was bearing on the origin and of the learned its law-book of ancient authoritative</p>
+<p>India. history</p>
+<p>Sir W. The from statements extracted</p>
+<p>Jones some law-book</p>
+<p>Narada's opening chapter require as he was with modification not acquainted present, more two and of the authentic versions larger is now translated. Narada's work, which</p>
+<p>It appears from the present work (pp. 1-4) that Narada, the reputed compiler of the Naradiya Dharma^astra, refers to four, instead the Code of Manu, successive versions three, 100,000 jlokas or i^oSo chapters, in iij,ooo, 8,000, and 4,000</p>
+<p>The authorship of these four versions is assigned, .ylokas. respectively, to Manu, Narada, Marka;/&lt;/eya, and Sumati, the son of Bhr/gu, and the Narada-smr/ti is described an abridgment, made by Narada, of the ninth or Vyavahara</p>
+<p>The (legal) chapter of the original Code in 100,000 j-lokas. first part of Narada's abridgment of the ninth chapter of Manu's Code is designed as a matr^'k^ or vyavaharam^tr^ka, 'summary or 'general proceedings-at-law rules of procedure.' Though the mythical nature of the Preface to the Narada-</p>
+<p>Sufficiently apparent, some smrttl facts</p>
+<p>Explanation of which recently have come to light impart a the legend. higher degree ofprobability to the alleged connexion between Manu and Narada, than was formerly allowed by myself. Thus the contents of Narada's Preface to his Smrtti appear Xll to have been known to such an early author as Medhatithi, who quotes it, rather loosely it is true, in his Commentary</p>
+<p>' this work, conon the Code of Manu, where he says that sisting of one hundred thousand (^lokas), was composed by successively by Manu and and Pra^apati abridged</p>
+<p>This that</p>
+<p>Preface rest far prove goes Narada-smr/ti had attained notoriety as early as the ninth century A. D., and must be nearly or quite as old as the</p>
+<p>The remainder work.</p>
+<p>account antiquity given by Narada of the origin and history of the principal is supported to some extent by the code of ancient India Paura/^ik statement regarding four successive remodellings of the original composition of Svaya;;/bhuva (Manu), by Bhrigu, Narada, Br^'haspati, and Ahgiras^, and by a curious tradition preserved in the Mahabharata, to the effect that the original Dharmajastra, produced by Brahman in 100,000 chapters, was successively reduced to 10,000, 5,000, 3,000, and and chapters by</p>
+<p>1,000</p>
+<p>5a;;^kara,</p>
+<p>Indra,</p>
+<p>Br^'haspati,</p>
+<p>What ancient Kavya^.</p>
+<p>more, colophon Nepalese MS. of the Narada-smr/ti, that work is actually designed as the Manava Dharma^astra in the recension of Narada (manave dharma^astre naradaproktaya;^ sa;;^hitayam), just as the Code of Manu in the colophons is usually called the Manava Dharma^astra in the recension of Bhr/gu dharma^-astre (manave bhr/guproktaya;;^ saz/^hitayam, manave dharmai-astre bhr/guprokte).</p>
+<p>Again, the chapter has come to</p>
+<p>(y^aurapratishedha), which theft light Mr. Bendall's Nepalese Palm-leaf MS. of Narada, and a Nepalese paper MS.</p>
+<p>recently discovered by the same the body of the Naradascholar, forms an appendix smr/ti, exactly in the same way as an analogous chapter on robbery and other criminal offences is tacked on at the in the Code of Manu, close of the eighteen titles of law also deserves to be noted, perhaps, that IX, 252-293. the Dhamathats of Burma, while professing to be founded</p>
+<p>Manu/ikasaiigraha, p. 39, gloss on Manu I, 58</p>
+<p>Biihler, Sacred Books of the East, vol. xxv, p. xv.<sup id="fnref:p16-1"><a class="footnote-ref" href="#fn:p16-1">1</a></sup><sup id="fnref:p16-2"><a class="footnote-ref" href="#fn:p16-2">2</a></sup></p>
+<p>Xlll rules and maxims of Manu, laws contain several which may be traced to the Narada-smr/ti, whereas they do not occur in the Code of Manu ^ Although, therefore, there appears to be an element of in Narada's account of the history of truth</p>
+<p>Manu anterior</p>
+<p>^hc Code of Manu, and of his own Smrtti, to Narada. there can be no doubt that the actual position of the two</p>
+<p>The composition works has been by him.</p>
+<p>inverted i. e. the now of Bhr/gu, of Sumati, the son Bhrigu,</p>
+<p>Code of Manu, not but extant decidedly posterior, anterior, in date to the Narada-smr/ti, as may be gathered</p>
+<p>Thus e.g. Narada easily from a comparison of both works. mentions twenty-one modes of acquiring property, fifteen sorts of slaves, fourteen species of impotency, three kinds of women twice married, and four kinds of wanton women, twenty women whom a man must not approach, thirty-two divisions of the law of gift, eleven sorts of witnesses, five or suit, two kinds seven ordeals, four or losers of their five of proof and two kinds of documents, seven advantages resulting from a just decision, eight members of a lawsuit, hundred and one divisions thirty-two eighteen</p>
+<p>The first germs of some of these principal titles of law. theories may be traced to the Code of Manu, and interesting to note how these germs have been developed show</p>
+<p>Narada.</p>
+<p>his theories rule, judicial infinitely advanced stage of development as compared to and law treatment of the his Manu's, procedure, it does in technical terms and nice particular, abounding as distinctions, and exhibiting a decided preference for documentary evidence and written records over oral testimony and verbal manifest exhibits recent procedure, signs composition. An analogous inference may be drawn from the fact that Narada acquainted ^^^^^^ ^^^ apparently acquainted with a work either identical with, or closely allied with the Code to, the now extant Code of Manu.</p>
+<p>His analysis of the contents of the original Code composed by Manu in 100,000 j-lokas corresponds in the main to the topics</p>
+<p>^ Forchharamer, The Jardine Prize Essay, pp. 54-58.</p>
+<p>it now stands. He quotes the opentreated in that work as ing verse of the original gigantic work of Manu, and it is a remarkable coincidence that this verse agrees with Manu 6, i.e. with the actual exordium of the Code of Manu, as vv. 1-4 serve as an introduction only, and may be a subse-</p>
+<p>Forensic law is alleged to have formed the quent addition. subject of the ninth chapter of the original composition of Manu.</p>
+<p>In the Code of Manu, law and judicature are dis-</p>
+<p>The twenty-four cussed in the eighth and ninth chapters. chapters, divided into one thousand and eighty, i. e. 45 x 24</p>
+<p>Code, seem sections, of the represent double original</p>
+<p>On the other the twelve chapters of the Code of Manu. hand, Sumati, the son of Bhrigu, who to have is alleged reduced the original Code of Manu to its present size, and to have produced the law-book now current among mankind, may be identified with Bhrigu, the supposed author</p>
+<p>; and the number of 4,000 .ylokas, of the actual Manu-smr/ti which is assigned to his composition, may be taken to be a rough statement of the actual extent of the Manu-smrzti, which in reality runs up to 2,685 jlokas only. A consideration of these facts leaves but little doubt that the compiler of the Narada-smr/ti, whoever he was, must have been acquainted with a work closely akin to the now is so much the more probable</p>
+<p>This extant Manu-smr/ti. because several references authoritative his enunciations of Manu may be actually traced to the Manu-smr^ti ^, and because a number of verses either occurring in the MSS. of the Narada-smr/ti, or attributed to him by the digest-writers, recur in the Code of Manu. However, though acquainted with the Code of Manu, the so-called Narada was far from offering: a</p>
+<p>Discrepancies mere slavish reproduction of its between Manu doctrines</p>
+<p>On the his own work.</p>
+<p>contrary, the Narada-smr/ti must be considered as an independent, and therefore specially valuable, exposition of the whole system of civil and criminal law, as taught in the law schools of the</p>
+<p>It is in fact the only Smr/ti, completely preserved period. ^ See e. g. Appendix 26 (p. 227) and Manu VIII, 320; Appendix 34 (p. 228) and Manu VIII, 334; Appendix 36, 37 (p. 228) and Manu VIII, 124, 125.</p>
+<p>treated by in MSS., in which law, properly so-called, itself, without any reference to diet, and rules of penance, new and throws and other subjects religious light on the political and institutions of social important ancient India at the time of its composition.</p>
+<p>Several of the doctrines propounded by Narada are decidedly opposed to, and cannot be viewed in the light of developments from, the teaching of Manu.</p>
+<p>Thus e.g. Narada advocates the of a widow or appointment of Niyoga, raise practice offspring to her deceased husband</p>
+<p>; he declares gambling amusement, when lawful carried public he allows the remarriage of widows gaming-houses virtually abrogates the right of primogeniture by declaring that even the youngest son may undertake the management of the family property, if specially qualified for the task he ordains that, in a partition of the family property, the father may reserve two shares for himself, and that, in the case of a partition after his death, the mother shall divide sons, and an unmarried equally with the sister take the same share as a younger son he lays down a different gradation of fines from those laid down by Manu, &amp;c.-^ It may be argued that Narada would not have ventured differ from the Code of Manu on such Their probable essential points as these, unless he had found origin. good authority for doing so in other early works or dicta attributed to the primeval legislator of India, and that this for attaching some credit to fact furnishes another reason what Narada relates of the original Code in 100,000 verses,</p>
+<p>Thus much and of its successive abridgment.</p>
+<p>is certain, great many and that authoritative proverbs floating of Manu and or Br/lian-Manu enunciations of Vriddha. must have existed by the side of the Code of Manu in the times of Ndrada as well as before and after his period, when in the Comthey were quoted in the Mahabharata^ and ^ See the foot-notes, passim.<sup id="fnref:p19-1"><a class="footnote-ref" href="#fn:p19-1">3</a></sup> mentaries and Dharmanibandhas from Medhatithi's Manubhashya down to 6^agannatha's Digest, translated by Cole-</p>
+<p>The</p>
+<p>N^rada-sm/'/ti may have brooke.</p>
+<p>compiler a number his own comof these dicta incorporated</p>
+<p>At the same time, it is far from improbable that position. a work on law, called the Code of Manu in the version of Narada, may have existed by the side of the celebrated of Manu Code of Bhr/gu, and version that unknown compiler of the Narada-smnti may have utilised that work for his own composition, and enhanced the value and authority of the latter by referring to, and arranging in his own way, the reports current with regard to Manu and</p>
+<p>The precise nature of the origin of such a work Narada.</p>
+<p>Narada-smr/ti must needs remain matter for certainly was an established practice but speculation their own compositions on with Sanskrit writers to graft works attributed fabulous earlier personages heroic age of India, and indeed to fabricate an authority of this kind for the productions of their own pen. The probable date of the Code of Manu may be turned</p>
+<p>^o account for determining the date of the</p>
+<p>Date of the Narada-smr/ti.</p>
+<p>; just as the presumable date</p>
+<p>Narada-smr/ti of the latter work has been used in its turn for fixing the</p>
+<p>The composition of the chronological position of Manu. two works considerable separated, apparently, therefore, the date of Manu has been interval of time.</p>
+<p>between second and centuries placed rightly A.D. by Professor it would seem to follow that</p>
+<p>Biihler ^, the Narada-smr/ti can hardly belong to an earlier period</p>
+<p>The same than the confourth century fifth clusion may at by and arrived independent other, considerations. Thus</p>
+<p>Narada-smr/ti many agrees important law of evidence, points, especially Compared with other Smrztis,</p>
+<p>^ith</p>
+<p>Dharma^astras</p>
+<p>Smr^tis Ya^72avalkya, Vish;m, BWhaspati, Katyayana, and Vyasa. It may be a little older than the three last-named works,</p>
+<p>Loc.</p>
+<p>cit. p. xcvii.</p>
+<p>XVll which belong to the latest productions of the Smr^'ti epoch of Hindu Law, but its legal rules and judicial theories have a decidedly more advanced character than either Vishnu's</p>
+<p>The Smriii of Vish;/u cannot belong to or Ya^^avalkya's.</p>
+<p>A. D. ^, and the earlier period than third century is not likely to be anterior to it in date^. Ya^«avalkya Smrzti trial which Again, the judicial is described in the well-and with the drama known drama MrtkMsiksL^ikk corresponds MrtWiak&amp;/ika.</p>
+<p>features to the essential rules laid all</p>
+<p>' The down</p>
+<p>Narada's chapter</p>
+<p>Plaint then,</p>
+<p>Dharmai-astra and</p>
+<p>Mrikk/iaka.tikk are</p>
+<p>Naradiya contemporaneous productions, we have a further reason for assigning the composition of the former work to the fifth</p>
+<p>It may also be noted that Narada or sixth century A. D. (XII, 74) regards sexual intercourse with a female ascetic, kind</p>
+<p>Indian incest.</p>
+<p>earlier pravra^ita, dramas likewise, such as Kalidasa's Malavikagnimitra and 5udraka's Mrikk/iaksifika., the position of nuns and monks is highly dignified.</p>
+<p>least, the European term Dinara, Last, not i. e. denarius which important for b-nvdpLov, The term Dinara, the purposes of Indian chronology, occurs</p>
+<p>Narada-smWti. repeatedly first passage (Introd. II, 34, p. 32), Dinaras are mentioned among other objects made of gold, and it would seem that a gold coin used as an ornament is meant, such as e. g. the necklaces made of gold mohurs, which are being worn in India at the</p>
+<p>'A string of Dinaras' (dinara- malaya) used present day.</p>
+<p>necklace occurs well-known work,</p>
+<p>Jain Kalpa-sutra of Bhadrabahu *.</p>
+<p>is, however, possible that<sup id="fnref:p21-1"><a class="footnote-ref" href="#fn:p21-1">4</a></sup><sup id="fnref:p21-2"><a class="footnote-ref" href="#fn:p21-2">5</a></sup> statement of the value of a Dinara which, it says, is called</p>
+<p>The of Dinaras among Suvan^a also.</p>
+<p>reception ordinary coins of that period shows that their circulation in India must have commenced some time before the Narada-</p>
+<p>The first importation of gold Dinaras smr^ti was written. into India cannot be referred to an earlier period than the time of the Roman emperors, and the gold Dinaras most numerously found in India belong to the third century A. D.^ The work called reference</p>
+<p>Naradiya earliest</p>
+<p>Dharma^astra seems to be contained in a</p>
+<p>References to work of the sixth century, Ba;/a's Kadam-</p>
+<p>Narada.</p>
+<p>Whether the compiler of the</p>
+<p>Pa;'^&gt;^atantra was bari^.</p>
+<p>the Narada-smr/ti appears to be doubtful. quainted with The Pa^/^atantra in Kosegarten's edition contains a legal text which is not to be is attributed to Narada, though</p>
+<p>The standard Bombay edition found in the Narada-sm?^2ti.</p>
+<p>text, but the name of the</p>
+<p>'Pa.nk2Lta.ntra. has that very Narada</p>
+<p>Medhatithi's Manubhashya, omitted which seems ninth belong to contains several century, references to the Narada-smr/ti, and Asahaya, who appears to have preceded Medhatithi, is the reputed author of the ancient Commentary on it, which has largely been used for the present work *. These considerations tend to show that the composition of the Narada-smr/ti cannot be referred to</p>
+<p>Result.</p>
+<p>a more recent period than the fifth century</p>
+<p>Nor can A.D., or the sixth century at the very latest. belong to a much earlier age than</p>
+<p>This estimate of that. its age agrees with the results arrived at, thirteen years ago, from the very scanty data then available.</p>
+<p>; Max</p>
+<p>Biihler, S. B. E., vol. xxv, p. cvii; West and</p>
+<p>Biihler, p. 48</p>
+<p>Miiller,</p>
+<p>Jolly, Tagore Law Lectures, History of Ancient Sanskrit</p>
+<p>Literature, p. 245</p>
+<p>; Hornle, Proceedings of the Seventh Congress of Orientalists, p. 134. p. 36 ^ P. 91 in Peterson's edition.</p>
+<p>See Biihler, Sacred Books of the East, vol. xxv, p. cvii, note<sup id="fnref:p22-1"><a class="footnote-ref" href="#fn:p22-1">6</a></sup><sup id="fnref:p22-2"><a class="footnote-ref" href="#fn:p22-2">7</a></sup><sup id="fnref:p22-3"><a class="footnote-ref" href="#fn:p22-3">8</a></sup></p>
+<p>XIX The present translation, unlike the</p>
+<p>Institutes of Narada previously published by myself (London, Triibner &amp;</p>
+<p>1^76), is based in the main on what may be</p>
+<p>The present translation.</p>
+<p>termed of Narada, and version large editio accords with princeps throughout</p>
+<p>The reasons Narada-smr/ti in the Bibliotheca Indie a. which have induced me to consider the large version as the original and authentic composition of Ndrada, and to make it the basis of my edition of the Sanskrit text in the Bibliotheca Indie a, have been stated in my volume of Tagore Law Lectures, pp. 54-56.</p>
+<p>In those parts of the work also where both versions agree, or where the only extant MS. of the large version is deficient and has to be supplied from the MSS. of the minor version, the present translation will be found to differ not inconsiderably from my previous render-</p>
+<p>' Institutes</p>
+<p>The discovery of of Narada.' ing of the five valuable MSS. of the minor version, besides the three used</p>
+<p>' Institutes in preparing of Narada,' the recovery Asahaya's ancient and valuable Commentary on the Naradasmrtti, and the dies diem docet have united to produce a considerable number of new results. Among the new MSS. discovered, the fifteenth-century Nepalese Palm-leaf MS. of is the most important, and has furnished an Mr. Bendall entire new chapter, the authenticity of which is proved by in the mediaeval and modern Digests numerous references</p>
+<p>The of Law.</p>
+<p>question has been termed an chapter Appendix in the present work (pp. 223-232).</p>
+<p>is found, a Nepalese paper MS. of the minor likewise, version,</p>
+<p>Bendall discovered among very recently Nepalese MSS. of the</p>
+<p>British Museum, where it had been labelled wrongly as ATaurapratishedha. The Commentary of Asahaya, has far goes, furnished substance of the foot-notes</p>
+<p>Asahayaand which Kalya«abha//a.</p>
+<p>present translation, was has been quoted</p>
+<p>Asahaya constantly of Hindu Law, and his standard writer the province is a very valuable production indeed. Naradabhashya shares with other early commentators of law-books the pecuHarity of indulging every now and then in illustrations taken from the every-day life of his period, which help to throw some light on the practical working of Indian Law</p>
+<p>As an instance of this tendency I would in those times.</p>
+<p>his remarks on a rule liability for debts cite concerning</p>
+<p>Of course it would be dangerous to trust his (pp. 43, 44).</p>
+<p>skill everywhere, and some of his philological interpreta-</p>
+<p>What is worse, the Comare tions decidedly artificial. mentary of Asahaya has not been preserved its original in a recast due to one</p>
+<p>Kalya;^abha//a, whose shape, but name is entirely unknown to fame.</p>
+<p>is just possible that of confining Kalya7?abha//a, instead his supactivity plying deficiencies and correcting mistakes in the copies of Asahaya's Commentary, may have inserted some new</p>
+<p>Narada-smr/ti</p>
+<p>Such in the of the verses text well. might be conjectured, for example, to be the origin of the</p>
+<p>I, 2,1-2,4 (pp. 9-13), which are quoted four verses, Introd. in none of the authoritative Digests, and objectionable as to</p>
+<p>It should be remembered, however, grammar and metre. that Kalya/^abha^/a declares the original work of Asahaya scribes, and have been by negligent spoiled grammatical blunders may be charged to their account. The latter half of Asahaya's Commentary being lost, had avail myself for the corresponding portion of the of other me-</p>
+<p>Narada-smr^'ti, of the glosses Other auxiliary diaeval writers, by whom the texts of Nawritings. rada have been quoted and discussed a great deal.</p>
+<p>Their opinions have been adverted to very fully, in the chapter on inheritance especially, both on account of the practical of modem law-courts of inheritance for importance India, and because each of the various schools of Sanskrit lawyers has been anxious to interpret the sayings of Naits own advantage.</p>
+<p>For the curious and rada somewhat obscure disquisition on fourteen kinds of impotency</p>
+<p>I have been able use</p>
+<p>11-18, pp. 167-169), (XII, advice of my late lamented friend Dr. Haas, the well-known</p>
+<p>A somewhat analogous student of Indian medical science.</p>
+<p>literature of the Buddhists has canonical passage been kindly pointed out to me by Mr. Rhys Davids ^ Aullavagga X, 17,</p>
+<p>See Sacred Books of the East, vol. xx, p, 349.</p>
+<p>XXI The sign of an asterisk {*) has been prefixed to those of Narada which were found to be texts Narada's repnte in one as a legal writer, of the Sanskrit several quoted</p>
+<p>The same method has Commentaries or Digests of Law.</p>
+<p>Indica the Bibliotheca been observed previously edition of the Sanskrit text, but a considerable number of</p>
+<p>The repute of quotations has come to since then.</p>
+<p>light Narada to have been so great writer appears legal that upwards of half his work has been embodied in the mediaeval and modern authoritative of the compositions writers in the province of Sanskrit law. Under the heading of Quotations from Narada, all those texts have been collected at the close of the present translation which are attributed to Narada in one or * Quotations from</p>
+<p>Narada.'</p>
+<p>several of the Digests and Commentaries, without being traceable in the MSS. of the Narada-smr/ti. Between these quotations have been for the sake inserted, fill up the gaps between of completeness and in order to in the quotations, a number of the single texts contained unpublished texts from the MSS. of the minor version, and from the final chapter on Ordeals in the ancient Nepalese</p>
+<p>A complete MS. of the Narada-smr^ti edition of that</p>
+<p>The</p>
+<p>I trust, be published by Dr. A. Conrady. chapter will, quotations have been taken from all the principal Sanskrit works on law, from Medhatithi's Manubh^shya downwards. For a detailed statement of the particular work and chapter</p>
+<p>I may refer to the from which each text has been quoted,</p>
+<p>Most texts being quoted in more than one work foot-notes. at a time, it has not been thought necessary to give complete references to every such work in each particular case, but I have made a point of referring as much as possible to those law-books which exist in English, both for convenience of reference and in order to facilitate a comparison of the present translation with previous renderings of the texts of</p>
+<p>All the unpublished texts have been given in the Narada. foot-notes in the original Sanskrit, together with the names of the works from which they have been taken. The MSS.</p>
+<p>^ Regarding that chapter, see Preface to Narada-smrzti, pp. 6, 7. XXll of these works were obtained principally from the</p>
+<p>India Office and Deccan College for some of them libraries</p>
+<p>A peculiar source of was able to use copies of my own.</p>
+<p>works these conthat difficulties lies fact differ the names of the authors of the siderably single doubt</p>
+<p>Many texts w^ere texts.</p>
+<p>proverbial sayings, therefore by several and appropriated</p>
+<p>In other writers. cases, the mutually conflicting statements of various writers regarding the authorship of the texts may be attributed to</p>
+<p>Grammatical blunders and faulty readings, carelessness. as well as the varietas lectionis, have been referred to</p>
+<p>I subjoin a list of the abbreviain important cases only. tions used in the foot-notes to the present translation.</p>
+<p>ABBREVIATIONS. Apararka=Apararka's Commentary</p>
+<p>Ya^wavalkya-smr/li, Deccan College MS. Apastamba, see Manu. Baudhayana, see Manu.</p>
+<p>Dig. = Colebrooke's of Hindu Law</p>
+<p>(translation of Col.</p>
+<p>Digest 6^agannatha's work). Dayabhaga=Colebrooke's translation of the Dayabhaga on Inheri-</p>
+<p>Sanskrit text of the edition of tance, or the</p>
+<p>D., in the Calcutta 1829. Dayakramasahgraha=Wynch's translation in Stokes's Hindu Law- Books, or the Calcutta edition.</p>
+<p>(the work trans- (j^agannatha=6^agannatha's Vivadabhangarwava lated by Colebrooke), Bengali MS. in my possession. Gautama, see Manu. M. or Mitakshara=Mitakshara, the Calcutta edition of the Vyaversion of the Mitakshara on vaharadhyaya, or Colebrooke's</p>
+<p>Inheritance. M. Macn.= Macnaghten's translation of the Mitakshara on Administration of Justice. Manu=the Code of Manu, ed. Jolly, London, 1887; or Professor</p>
+<p>For the principal editions and Biihler's translation of the same. translations of Apastamba, Baudhayana, and the other old law-books, I may refer to my volume of Tagore Law Lectures. May.= Mandlik's translation of the Vyavahara Mayiikha, in his</p>
+<p>Hindu Law, Bombay, 1880. May. (text)= Man dlik's edition of the same, ibid. Mayukha=the same work. Minor Narada= The Institutes of Narada, transl. by J. Jolly, London, or the unpublished Sanskrit original of the same work. 1876; Narada=the present translation. Narada-smmi= The of Narada, edited by</p>
+<p>Institutes</p>
+<p>Jolly, the Bibliotheca Indica series. Nepalese Narada= Mr. Bendall's Nepalese Palm-leaf MS. of Narada.</p>
+<p>Calcutta Raghunandana=Raghunandana's</p>
+<p>Vyavaharatattva, edition. Ratn.=Vivada Ratnakara, in the Bibliotheca Indica. Smmi^.=Deva««abha//a's Smnti/^andrika, India Office MS.</p>
+<p>the chapter on Smn'ti/^andrika=the same,</p>
+<p>Inheritance, transl. by Iyer. Tod, or 7b^arananda= Vyavaharasaukhya in Tb^ar Mall's Tb^arananda, Deccan College MS.<sup id="fnref:p28-1"><a class="footnote-ref" href="#fn:p28-1">9</a></sup><sup id="fnref:p28-2"><a class="footnote-ref" href="#fn:p28-2">10</a></sup></p>
+<p><em>Scan pages 15–28 of the <a href="https://archive.org/details/p1minorlawbooks00jolluoft">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p16-1">
+<p>Mandlik's Hindu Law, p. xlvii.&#160;<a class="footnote-backref" href="#fnref:p16-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-2">
+<p>Mahabharata XII, 59, 22, and 80 foil.</p>
+<p>; Buhler, ibid. p. xcvi.&#160;<a class="footnote-backref" href="#fnref:p16-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-1">
+<p>See Narada XII, 80-88, and Manu IX, 65-68</p>
+<p>Narada XVII, 1-8, and Mann' IX, 221-228; Narada XII, 97, and Manu V,</p>
+<p>Narada XIII,</p>
+<p>162; and Manu</p>
+<p>14, and Manu IX,</p>
+<p>Narada XIII,</p>
+<p>105-109;</p>
+<p>131;</p>
+<p>104, Narada, Appendix 30, 31, and Manu VIII, 138.&#160;<a class="footnote-backref" href="#fnref:p19-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-1">
+<p>Dinaras or other golden</p>
+<p>things' may be the</p>
+<p>coins</p>
+<p>gold simply, and that Narada means to refer to forged or other-</p>
+<p>The second passage (Appendix v. 60, wise counterfeit coins.</p>
+<p>it contains an exact p. 232) is specially valuable, because ^ Sacred Books of the East, vol. vii, p. xxxii. ^ Tagore Law Lectures, p. 49.</p>
+<p>See, particularly, p. 27, note on 18.&#160;<a class="footnote-backref" href="#fnref:p21-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-2">
+<p>See Dr. Jacobi's edition, par. 36 (p. 44), and the same scholar's translation of the Kalpa-sutra, Sacred Books of the East, vol. xxii,</p>
+<p>p. 232.&#160;<a class="footnote-backref" href="#fnref:p21-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-1">
+<p>See Kosegarten's Pa«/^atantra III, 94; Bombay ed., Ill,</p>
+<p>is true that the two texts immediately preceding the</p>
+<p>in question</p>
+<p>text</p>
+<p>in the Pa^/^atantra may be compared with Narada XI,&#160;<a class="footnote-backref" href="#fnref:p22-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-2">
+<p>and</p>
+<p>5, 79,&#160;<a class="footnote-backref" href="#fnref:p22-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-3">
+<p>The</p>
+<p>called dramma,</p>
+<p>coin</p>
+<p>i. e. the Greek</p>
+<p>fact</p>
+<p>that</p>
+<p>Asahaya</p>
+<p>refers Spaxnv, may be used for fixing the earlier limit of his date.&#160;<a class="footnote-backref" href="#fnref:p22-3" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-1">
+<p>(Uncertain)= texts quoted as&#160;<a class="footnote-backref" href="#fnref:p28-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-2">
+<p>Smnti' generally, without the name of the author being given. Vasish//^a, see Manu. Vtram.=Viramitrodaya, in Jibananda Vidyasagara's edition. Vishwu, see Manu. Viv.=Vivada&gt;^intama;^i, translated by Tagore, Calcutta, 1863. Vivaday^intama;2i=the Sanskrit text, Calcutta edition of 1837. V. T.=Vivadata«^ava by Kamalakara, India Office MS. Vy. ^.=Vyavahara/^intama«i by Va/^aspatimi^ra, Devanagari MS. in my possession. Ya^wavalkya, see Manu.&#160;<a class="footnote-backref" href="#fnref:p28-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="narada.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. NARADA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. NARADA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
