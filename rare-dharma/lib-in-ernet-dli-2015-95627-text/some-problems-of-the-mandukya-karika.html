@@ -1,0 +1,1058 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-in-ernet-dli-2015-95627-text/some-problems-of-the-mandukya-karika.html">
+<link rel="prev" href="the-present-position-in-inductive-logic.html">
+<link rel="next" href="some-aspects-of-the-philosophy-of-buddha.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=62df96ec17"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>15. Some Problems of the Mandukya-Karika - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#151-some-problems-of-the-mandukya-karika" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+15. Some Problems of the Mandukya-Karika
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Proceedings Eighteenth Indian Philosophical Congress,1943 (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="madhvas-absolute.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. “Madhva’s Absolute”
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="freedom-and-truth.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Freedom and Truth
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="public-opinion.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Public Opinion
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="muslim-philosophyits-scope-and-meaning.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Muslim Philosophy—Its Scope and Meaning
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-pragmatist-theory-of-truth-and-error.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. The Pragmatist Theory of Truth and Error
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-logic-of-verification.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. The Logic of Verification
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-nature-of-philosophic-thought-in-hegel.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. The Nature of Philosophic Thought in Hegel
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="what-is-living-and-what-is-dead-in-hegels-philosophy-of.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. What is Living and What is Dead in Hegel’s Philosophy of History
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="is-bergson-a-monist.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Is Bergson a Monist ?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="intellect-and-intuition.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Intellect and Intuition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aristotles-theory-of-causation.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. Aristotle’s Theory of Causation
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-conception-of-an-ideaand-an-ideal-world.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. The Conception of an Idea—and an Ideal World
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="subjectivism-in-kant.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. Subjectivism in Kant
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-present-position-in-inductive-logic.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. The Present Position in Inductive Logic
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+15. Some Problems of the Mandukya-Karika
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="some-problems-of-the-mandukya-karika.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+15. Some Problems of the Mandukya-Karika
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#151-some-problems-of-the-mandukya-karika" class="md-nav__link">
+<span class="md-ellipsis">
+15.1 Some Problems of the Mandukya-Karika
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="some-aspects-of-the-philosophy-of-buddha.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. Some Aspects of the Philosophy of Buddha
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="an-examination-of-ramanujas-criticism-of-ego-less.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. An Examination of Ramanuja’s Criticism of Ego-Less-Consciousness
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-jaina-view-of-causation.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. The Jaina View of Causation
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-concept-of-sthayibhavas-in-indian-poetics.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. The Concept of Sthayibhavas in Indian Poetics
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="is-madhva-a-monist.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. Is Madhva a Monist ?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="buddhism-the-conception-of-god.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. Buddhism : The Conception of God
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="socratess-conception-of-civic-duty-and-the-basic-principle.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. Socrates’s Conception of Civic Duty and the Basic Principle of Civil Resistance
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-beginning-of-philosophical-ethics-in-islamic-thought.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. The Beginning of Philosophical Ethics in Islamic Thought
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="what-is-sin.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. What is Sin
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bergsons-ethical-outlook.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. Bergson’s Ethical Outlook
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="crisis-and-delinquency.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. Crisis and Delinquency
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="normative-gestalt.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. Normative Gestalt
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="types-of-sensory-phenomena-in-mystic-life.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. Types of Sensory Phenomena in Mystic Life
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="new-plans-of-examination-a-psychological-approach.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. New Plans of Examination : A Psychological Approach
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#151-some-problems-of-the-mandukya-karika" class="md-nav__link">
+<span class="md-ellipsis">
+15.1 Some Problems of the Mandukya-Karika
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-15-some-problems-of-the-mandukya-karika">Chapter 15: Some Problems of the Mandukya-Karika<a class="headerlink" href="#chapter-15-some-problems-of-the-mandukya-karika" title="Permanent link">&para;</a></h1>
+<h2 id="151-some-problems-of-the-mandukya-karika">15.1 Some Problems of the Mandukya-Karika<a class="headerlink" href="#151-some-problems-of-the-mandukya-karika" title="Permanent link">&para;</a></h2>
+<p>Dr, T. M. P. Mahadevan, M.A.,</p>
+<p>Pii.D.,</p>
+<p>{Madras</p>
+<p>University)</p>
+<p>Agamasastra course introduction his makes Caudapdda,^</p>
+<p>Vidushekhara</p>
+<p>Bhattacharya</p>
+<p>Professor is no contradiction nor following salutary remark</p>
+<p>‘When there incongruity, why should we not accept the any far tradition, his he observation rejects pos.sible?’^ spite this tradition on many points apparently because he finds evidence of</p>
+<p>Yet is worthwhile examining contradictions and incongruities.</p>
+<p>real and insurmountable in following the if there are difficulties Advaita tradition I'egarding the composition and character of the Maiidukya-kdrikd.</p>
+<p>The traditional Advaita view that the twelve mantras the Mdndukya beginning with ‘om etad ak.saram’</p>
+<p>constitute ity that the Kdrikd U}mni&#36;ad, of four chapters consisting is the work of Gaudapada, an early teacher of Advaita, that the 29</p>
+<p>(iii)</p>
+<p>a commentary on the Upanisad, first chapter form verses of the and three chapters seek that the following establish the of non-duality through such reasoning as may be found truth support of Scripture.</p>
+<p>Professor Bhattacharya only one accepts whole-heartedly</p>
+<p>Gaudapada these author propositions, that viz., Kdrikd, and question the</p>
+<p>After cajls others.</p>
+<p>briefly noticing his partial agreement with ti'adition, we shall consider the grounds on which he feels constrained to differ therefrom and see if they really warrant disagreement.</p>
+<p>Published tJniversity</p>
+<p>Calcutta</p>
+<p>(1943).</p>
+<p>shall refer to this book in the foot-notes as Agamasastra.</p>
+<p>ixxi.</p>
+<p>Ibid.,</p>
+<p>As against Walleser who there was none named thinks that who Gaiidapada have been believed author ilfxo Mandiikya-kdrikd, before time that there existed long Sankara a philosophical school in the country of Gauda and in the same district in which Buddhism flourished till the eighth century, and time put that this school for traditions first Vedas and the Upanisads in the form of a sdstra</p>
+<p>(a school doctrine) and embodied of sayings of the four in a collection consisting</p>
+<p>Gau^ajJada-kdrika,</p>
+<p>Bhattacharya pdclas of the</p>
+<p>Professor believes is right in ascribing the work to Gaudapada, for the that tradition reason that a work cannot be the production of the whole people it may represent of a land, though, written by a single individual, the views of the entire country to which he belonged.</p>
+<p>In this conview nection he quotes</p>
+<p>Bdlakrsridnanda</p>
+<p>Sarasvati</p>
+<p>(17th there was a century country</p>
+<p>Kuruksetra that called HiraravatT on whose banks there were some Gauda river people, the pre-eminent of whom was Gaudapada, and that as the Acarya was deep from absorbed meditation beginning Dvdpara age, his proper name is not known to modern people and is celebrated by the class-name of the Gaudas.** so he</p>
+<p>Though that Gaudapada was</p>
+<p>Bhattacharya</p>
+<p>Professor grants the author of the Kdrikd, he is not prepared to believe that the is a single work in four chapters. Kdrikd is of the view that were the four prakaranas independent which are put treatises together in a volume under the title of the Agama&amp;dstra,^ Accordcommentator, whom ing him, attempt tradition show with</p>
+<p>Sankara, interconnection identified</p>
+<p>Introducing the second prakarana chapters is a miserable failure.</p>
+<p>that though Sankara*^ says is declared in the first chapter that there is no duality, yet as is merely an expression of dgania, the it by second written support chapter reasons.</p>
+<p>Professor Bhattacharya fault with this statement, because though the finds second chapter advances various arguments, the is not devoid first</p>
+<p>And he asks,</p>
+<p>‘‘If the connexion between Books</p>
+<p>I and II of them.</p>
+<p>to be, then why is shown by S [Sankara] is really as it that</p>
+<p>Ibid., pp.</p>
+<p>Ixiii-lxxi.</p>
+<p>Ibid.,</p>
+<p>Ivii.</p>
+<p>Or whoever the commentator was; the identity is of no conseqiiencc for the present discussion. the author of Book II himself does not say so just at its beginning the commencement though he could do easily?”</p>
+<p>of the</p>
+<p>Sankara non-duality can be understood third chapter, says that not only by dgama, but by reasoning well, and</p>
+<p>(tarka)</p>
+<p>that consequently to exhibit the reasoning the third chapter is required. The Professor’s objection to this if Sankara were right, the is that of the second and third chapters must be the s&amp;me, object viz.,</p>
+<p>But, then, why should to formulate the arguments for non-duality.</p>
+<p>two</p>
+<p>Cannot arguments there chapters all?</p>
+<p>all</p>
+<p>The fact, according to Prof. Bhattacharya, is that included in one?</p>
+<p>is mentioned non-duality only incidentally third chapter,</p>
+<p>The purpose of the fourth chapter, and as such is not discussed. as stated by Sankara, is the establishment of the .system of Advaita through pointing out contradictions that schools vitiate it, viz., those of the Dvaitins and the Vainasikas. that are opposed to</p>
+<p>Bhattacharya contends there against</p>
+<p>Prof.</p>
+<p>that this. detailed criticism of the Dvaitins’ view in this chapter, that there is no allusion to the Vainasikas, and that the views of the Vainasikas are accepted and endorsed by Gaudapada, who cannot therefore</p>
+<p>As regards each succeeding chapter the Professor criticise them. wants us to ask these questions;</p>
+<p>does it presuppose the preceding</p>
+<p>What do we lose if we take chapter somehow or other?</p>
+<p>it as an</p>
+<p>Do we independent work on Advaita Vedanta?</p>
+<p>in reading find light anything improper, in that non-sensical unintelligible without assuming connection with preceding chapter?</p>
+<p>its Professor Bhattacharya’s answer to these questions is in the negative; and he regards the four prakaranas as independent manuals of Advaita.®</p>
+<p>Let us gather afresh Sankara’s statements about the nature of the work as a whole and about the purpose of each chapter. his introduction to the first prakarana, Sankara describes the argument the four-chaptered Karika</p>
+<p>“For purpose thus: determining (the sense of) Omkara is (written) the first prakarana which abounds</p>
+<p>(agamapradhanam)</p>
+<p>and</p>
+<p>Scriptural passages</p>
+<p>When which is the means for knowing the true nature of the self. the world of duality is known, as when is resolved, the non-dual the serpent, etc., imagined in the rope are resolved the rope which</p>
+<p>In order to explain through reason the iUusoriis real is cognised.</p>
+<p>Agama&amp;dstra, pp.</p>
+<p>xlvii-lvil. ness of (the world of) duality there is the second prakara^. When there occurs the contingence that non-duality too may likewise be prakai’ai^a shows through reasoning that non-third illusory,</p>
+<p>There are views which are avaidika and opposed duality is not so.</p>
+<p>For the purpose of refuting to non-duality being absolutely real. them on rational grounds, by showing that those views cannot be is commenced the fourth true as they are mutually contradictory,</p>
+<p>At the beginning of the second prakarana Sankara prakara^a”.^</p>
+<p>“It was said, ‘When is known, there is no duality’</p>
+<p>(Reality) says: (I, 18), and is^ supported on the basis of such miti passages this as ‘One only, without a second’.</p>
+<p>That is only Scripture</p>
+<p>(agamamatram).</p>
+<p>is possible to determine even through reasoning the</p>
+<p>For this purpose the second prakarana illusoriness of duality.</p>
+<p>At the beginning commenced’’.* of the third prakarana Saiikara remarks, “While of Orhkara it was discussing the nature stated is the cessation of the world, blissful, without a second’, self is known and ‘When is no</p>
+<p>That was</p>
+<p>(Reality)</p>
+<p>there duality’.</p>
+<p>Of these only as a premise.</p>
+<p>(i.e. the two propositions ‘the</p>
+<p>.self and ‘the world</p>
+<p>, the non-existence of the world was explainis not’) ed in the Vaitathya-prakarana by illustrations like dream, magical show, and fata morgana, and through reasoning on the ground of prohans such as ‘because is with beginning is seen’, ‘because</p>
+<p>Is non-duality to be known through Scripture alone and end’, etc. or through reasoning also?</p>
+<p>Asking thus, the teacher replies:</p>
+<p>How to know through reasoning possible that?</p>
+<p>also. .show how the Advaita-prakarana is commenced’’.®</p>
+<p>Explaining the connection prakarana fourth with preceding ones, Sankara observes, “By way of determining</p>
+<p>Orhkara non-duality was stated</p>
+<p>(in the first prakaraiia) as a premise known from Scrip-</p>
+<p>The same was established</p>
+<p>(in the second prakarana) on the ture. ground that the external world of objects</p>
+<p>Again illusory.</p>
+<p>third prakarana)</p>
+<p>non-duality which was ascertained directly from Scripture and through reasoning, it was conclusively stated, ‘This is the supreme truth’.</p>
+<p>At the end</p>
+<p>(of that prakarana) it was indicated that the views of the Dvai(ins and the VainaiSikas, which are opposed to the view of non-duality, the sense of Script ture, are wrong because their mutual opposition and because</p>
+<p>Vani VUas Memorial</p>
+<p>Edition,</p>
+<p>Vol.</p>
+<p>Memorial</p>
+<p>Edition,</p>
+<p>Vol.</p>
+<p>122.</p>
+<p>Ibid, Vol.</p>
+<p>5, 144.</p>
+<p>Non-attachment and aversion. they passions like give rise is pi^aised as the right view on the ground that it does not dualism</p>
+<p>Now, the Alatasanti-prakarana is commenced give rise to passions.</p>
+<p>detail the falsity of those views which are opposed for showing to one another, cmd for establishing finally through negative reasoning non-dualism’’.^^^</p>
+<p>Now return 'to</p>
+<p>Bhattacharya's</p>
+<p>Prof.</p>
+<p>questions.</p>
+<p>let first and the second 'prakarana, according to relation between the Sankara, is that while the first chapter stales as a premise the non-vv'orkl of duality, supported by Scripture, the second reality of the chapter establishes the illusoriness of the world through reasoning.</p>
+<p>raised by</p>
+<p>Prof. Bhattacharya is that objectif)n first first devoid of arguments.</p>
+<p>karikas chapter not</p>
+<p>16-18 cites show that arguments are advanced for. proving the illusoriness of</p>
+<p>But the world even comparison, chapter.</p>
+<p>first method and chapter with contents those first second will clearly reveal that while in the former Scripture is the main source are given of evidence, in the latter various reasons is all that the commentator the illusory nature of the world.</p>
+<p>This tor means when he says ‘agamamatram</p>
+<p>The word tat</p>
+<p>‘matra’ here has the sense of ‘pradhanya’, for that Is how Anandagiri inter-</p>
+<p>Sankara himself says in his general introduction prets at the prakaranam head</p>
+<p>‘prathamam agamachapter:</p>
+<p>first relation between pradlianam the next objection that if the first and the second chapters was as is declared by Sankara, why does the author himself not say at the beginning of the chapter, wo need</p>
+<p>What we only reply not necessary.</p>
+<p>that is whether Sankara has correctly understood the should consider teachings in the two chapters and their connection, if there be any. Let us turn to the contents of the chapters themselves to find an a summary agama-prakarana answer.</p>
+<p>begins with Mdndukya</p>
+<p>Visva, Taijasa and Prajna are described;</p>
+<p>Upanisad.^^ of creation arc mentioned with a view to show different theories they world that are truth very unsatisfa "tory, nature of the Deva;</p>
+<p>in* the Turiya which is the absolute non-dual reality, there is neither cause nor effect; Prajna, the self in sleep, is conditioned by the cause of world-manifestation, viz. nescience;</p>
+<p>Vol.</p>
+<p>Ibid.,</p>
+<p>180.</p>
+<p>The view that the Upanisad must have been composed latei’ than the Kdrikd we shall examine below. Visva and Taijasa, of the waking state and the self self dream respectively, are conditioned by both cause and ellect, nescience and its product.</p>
+<p>The Turiya is not to be confused with Prajna, for while Prajha is associated with dreamless sleep, in the as a corollary from this Turiya there is neither sleep nor dream; it is said that the universe does not really exist; the non-dual self duality world (Turiya)</p>
+<p>illusory sole reality;</p>
+<p>Taijasa and (raayamatra)</p>
+<p>Upani§ad,</p>
+<p>Visva, then, following Prajha are identified with the three letters of Om, a, u and m, and the Turiya with thp soundless culmination of Om;</p>
+<p>lastly, meditait leads to the supreme.</p>
+<p>Fi'om tion on Pi-aijava is prescribed, as the contents of the Agama-prakaraiia it will brief outline this the main subject be evident of study is the teaching of the that</p>
+<p>Upanisad.</p>
+<p>doubt declared Maiiduktia there that world is non-real.</p>
+<p>But that declaration is based on such words of</p>
+<p>Thus as ‘prapahcopasainam’ and ‘advaitam’.</p>
+<p>is clear sriili, is not wrong in characterising the that Sankara first pi’akaraija as second</p>
+<p>Vaitathya-prakarana ‘agama-pradhiiua’.</p>
+<p>chapter, begins with the statement that the wise declare all the objects seen in dream illusory; and then is argued that the objects in waking also must be perceived illusory because similarity</p>
+<p>Now, does not this with those seen in dream.</p>
+<p>line of reasoiring presuppose the discussion of avasihds in the previous chapter? it not an elaboration through logic of what was premised on the the Agama-prakarana?</p>
+<p>After showing authority of sruti detail how there between waking and parity dreaming, of the Kdrikd proceeds entire world author to say is a that the</p>
+<p>As when the fnistaken reading of the non-dual is seen rop&gt;e self.</p>
+<p>is removed, so also when the self is known, the the snake-illusion world</p>
+<p>Then plurality disappears.</p>
+<p>follows catalogue</p>
+<p>The truth is, there is nothing other different views about the self. than the self. A few more illustrations are given to pi'ove that the universe final truth is proclaimed as the non-dual is illusoiy; reality which knows neither dissolution nor origination, neither bondage nor release; and lastly how the yati could know the truth and after knowing how he should live in the world.</p>
+<p>Here again Sankara seems to be substantially correct in his statement that the purpose of the second chapter is to establish through reason the illusoriness of the world of duality.</p>
+<p>relation between regards the second and third chapter, Prof. Bhattacharya’s objection, as we have already seen, is that if the object of the third chapter was what Sankara regards it to be, then there should be no need for this chapter at all, as all the arguments for non-duality could be included in one chapter.</p>
+<p>observation we may preliminary point out here that treatment of the same topic in two successive chapters is not uncommon even in modern books.</p>
+<p>But that apart, does Sankara say or mean to say that the object of the second and the third chapters is the same?</p>
+<p>Is it not his view that while the Vaitathya-prakara^ia establishes through reason the illusoriness of duality, the Advaita-prakarana seeks to show the non-illusoriness of non-duality? two are related topics, no doubt; but they are. not identical.</p>
+<p>is that non-duality, though mencontention of Prof. Bhattacharya its main tioned in the third chapter, topic, but something is not</p>
+<p>And this will be clear, he says, if one examines the contents else. with some amount of care.</p>
+<p>The following is his own account</p>
+<p>“Here at the beginning the contents of the third chapter:</p>
+<p>(III, 1-2) the author and about having</p>
+<p>‘non-origination’</p>
+<p>(ajdti)</p>
+<p>tells it concludes in the end established</p>
+<p>(III, 48)</p>
+<p>is the highest that</p>
+<p>In doing so he discusses the Vedanta and</p>
+<p>(xUtamu satya). truth between and in that connexion absence</p>
+<p>Jiva difference</p>
+<p>He treats also of a samadhi ‘intense abstract concentra- Brahman. tion’ called asparsayoga meant for the realization of the</p>
+<p>Truth”.^'*^ We have no quarrel with this analysis.</p>
+<p>But what does it show? How is ajdti a topic different from advaita? Why is non-origination it not because the truth is non-duality alone? the truth?</p>
+<p>Prof.</p>
+<p>that Gaudapada Bhattacharya admits this chapter the asserts difference between jiva and Brahman. absence is not this</p>
+<p>And what advaita, what else is asparsayoga is not the is it? path to the realisation of non-duality?</p>
+<p>The fourth chapter, in the opinion of Sankara, points out the mutual contradictions that are to be found in the systems opposed establishes non-duality by to Advaita and of negative a process</p>
+<p>Where chapter is a asks detailed discussion, reasoning.</p>
+<p>this and views</p>
+<p>Dvaitins</p>
+<p>Bhattacharya, Prof. Vainasikas, assuming that they are wrong because of their mutual</p>
+<p>And secondly where is the allusion to Vainasikas contradiction?</p>
+<p>Gaudapada whose views opponents, accepts implication</p>
+<p>Before we make an attempt to answer these throughout the book?</p>
+<p>may argument passing that questions notice</p>
+<p>AgamaHgtra, p. Alata^nti-prakara^a must be an independent it comtreatise as mences</p>
+<p>Bhattacharya with mangalacarana.</p>
+<p>himself</p>
+<p>Prof.</p>
+<p>carrying much argument not weight. dismisses this Bauddha work, the Paiijika of Prajnakaramati on the Bodhicaryiis mangaldcarana in vatdra which consists of nine chapters, there</p>
+<p>But where first and the last chapters, and not others.</p>
+<p>first prakarana of the Kdrikd?</p>
+<p>It has been mangaldcarana in the answered by the commentators that OM with which the Upanisad</p>
+<p>Not only at the beginning begins itself the mangaldcarana.</p>
+<p>is mangaldcarana in the fourth chapter but also at the end there</p>
+<p>Does it not imply, asks Prof. Bhattacharya, the form of obeisance.</p>
+<p>is an independent work and complete in itself? that the prakaraiia We do not, however, see the implication because there is nothing</p>
+<p>Now about the unintelligible in a book ending with an obeisance.</p>
+<p>The Alata^nti-prakarana just immediately after other questions. the mangaldcarana refers to the disputants who uphold the reality</p>
+<p>Then origination and quaiTol among is an there themselves.</p>
+<p>category and elaborate criticism detailed dialectical of cause one</p>
+<p>Is not the notion the concept of cause. origination, and</p>
+<p>(dvaitinah), of the doctrines cardinal pluralists is not the author of the Kdrikd examining it in criticising detail, the view of those who are opposed to Advaita?</p>
+<p>The next question</p>
+<p>In his notes on Karika, is about the reference to Vainasikas.</p>
+<p>III, 3, Prof. Bhattacharya says that among the Buddhists the Vaibhasikas maintain satkaryavada, and the Sautrantikas and Yogacaras</p>
+<p>The verse in question maintains that the two hold asatkaryavada. views regarding the causal relation are mutally contradictory, and in subsequent verses Gaudapada provides a critique of the causal category and not an implicit criticism rejects this finally. of the Vainasika views, at any rate of the three schools of Buddhism is one more question raised by Prof.</p>
+<p>There mentioned above</p>
+<p>A number of karikas from the second and third Bhattacharya. chapters are repeated in the fourth; the ajativada discussed already</p>
+<p>Why is discussed again in the fourth. in the third chapter is this</p>
+<p>In reply it need only be pointed out it not useless? repetition?</p>
+<p>is not a defect in an wpadesa-grantha. that repetition was</p>
+<p>That</p>
+<p>Mdvdnkya-hdrikd considered upadesagrantha will be evident from the colophons in some of the shall examine of Bauddha. influence the question later.</p>
+<p>The main object of the work to teach students manuscripts.^^</p>
+<p>And</p>
+<p>Advaita non-dualism.</p>
+<p>essentials teacher, Gaudapada in an intelligent manner.</p>
+<p>After grades lessons his purport</p>
+<p>Scripture chapter, setting forth first two next through reasoning chapters. justifies Mmjdukya upanisad teaches worlds illusoriness of dreaming and the absolute reality of the waking and</p>
+<p>Self, the</p>
+<p>The second chapter is concerned with the former and the Turiya.</p>
+<p>Having expounded the philosophy of Advaita third with the latter. through Scripture and reasoning, Gaudapada exaanines in the fourth chapter the views opposed to Advaita, exhibits their contradictions and shows the excellence of his own system.</p>
+<p>Such a view of the Karika, we submit, is the most rational one to take, having regard to the nature of the work and the topics dealt with therein.</p>
+<p>Ill</p>
+<p>Contrary to the traditional Advaita view which holds the 29 first chapter to be Gaudapada’s commentary on the verses of the Mdn^ukya</p>
+<p>Upani§ad consisting prose passages.</p>
+<p>Prof. Bhattacharya or karikas must have been thinks verses that already in existence before the prose passages came to be composed. The reasons offered for his view by the Professor are these:</p>
+<p>11th and After the</p>
+<p>12th mantras of what</p>
+<p>7th</p>
+<p>6th, called the Mand'dkya</p>
+<p>Upanisad, words karikas are introduced ‘atraite sloka bhavanti’ (here are these slokas)</p>
+<p>In other Upanisads like the Brhadardnyaka and the Chandogya similar expressions are employed to introduce slokas in support of the prose passages that precede them.</p>
+<p>It follows, therefore, that the prose portions must have come into existence after the verses, and not vice versa,</p>
+<p>A comparison of the contents of the prose passages with those corresponding verses bears out this view. karikas were really explanations of the prose passages, they should throw light on those portions of the latter which are difficult or obscure and should not omit most important words</p>
+<p>But what are original.</p>
+<p>actual facts?</p>
+<p>karikas which are supposed to explain the prose passages 3-5 omit altogether the words ‘saptdngah* and "ekonavimsatimukhah* the most difficult</p>
+<p>AgamaiSMtra, ones which require explanation,</p>
+<p>(b) In the prose passages 3 and 9 we have the word vaisvdnara; but in the corresponding karikas the word visva is used.</p>
+<p>The business of a commentator is to explain the original word and not introduce a word whiph is not identical or synonymous with</p>
+<p>The terms suapanajdgaritasthdnan</p>
+<p>4 and sthdna, and of the prose passages siisuptastlidna res-</p>
+<p>That not found pectively are karikas.</p>
+<p>so-called is really a commentary on Upanisad, instead of being the original, .the verses will be evident from the fact that taking a word or two from the- karikas it^ expands and explains the idea contained therein. For instance the terms ghanaprajiia</p>
+<p>(1), and dnandahhuj or</p>
+<p>(e) The karika unanda in prose passage are explained 19 says that Visva is identical with a the first letter of Om because each of them its series and each is the is pervasive</p>
+<p>(ddi)</p>
+<p>first</p>
+<p>The corresponding Upanisad clearly says that the identity (dpti).</p>
+<p>first or because of each being is either because of each being the</p>
+<p>This option seems to be a later pervasive</p>
+<p>(dpter adiniattvdd vd).</p>
+<p>two words</p>
+<p>There development.</p>
+<p>divergence regards</p>
+<p>I, 21 and Upanisad between kdrikd</p>
+<p>In the former there are the word mdna ‘measure’ from rnd ‘to measure’ and the word aplti from while ‘disappearance’</p>
+<p>there are miti latter api-i,</p>
+<p>(g) The karikas ‘measure’ from mi, and laya ‘disappearance’, make distinction between Turiya and other 10-15)</p>
+<p>three, viz. Vi^va, Taijasa and Prajna; but no such distinction is found in</p>
+<p>(1) says that Brahman or Atman</p>
+<p>(h) The Upanisad the Upanisad.</p>
+<p>is no such mention in the has four quarters</p>
+<p>(catuspdd)</p>
+<p>; but there karikas.</p>
+<p>like Madhva that is the view of Aoaryas</p>
+<p>Lastly, there the 29 verses of the Agamaprakarana form part of the Upani§ad,</p>
+<p>On these and that the verses are older than the prose passages. grounds Prof. Bhattacharya concludes that the karikas of the first a commentary on the Md.ndukya Upanisad, that chapter are not the Upanisad is mainly based on the Karikas, and that it must have been composed of the language used in the later</p>
+<p>‘with tinge Brahmanas’.^®</p>
+<p>Let examine points</p>
+<p>Bhattacharya raised</p>
+<p>Prof.</p>
+<p>There seriatim.</p>
+<p>is nothing in the Karika-kara unintelligible words introducing explanatory his verses</p>
+<p>‘atraite filokS</p>
+<p>Agamaidstra, pp. xxxi-xlvii.</p>
+<p>In some manuscripts these are said to be the words of bhavanti*.</p>
+<p>is Gauda-</p>
+<p>Thc^ Varttika-kara here referred to the Varttika-kara.^^ known</p>
+<p>Mdndukyaname</p>
+<p>Kdrika pada, for also odrttika,^'^ it may be</p>
+<p>Before answering the next questions, set to ask ourselves as to what sort of a commentary we hold useful of the Agama-prakarana</p>
+<p>Certainly they are the 29 verses not meant to be a word-by-word gloss on the Upani.sadic passages.^® They in a more re-arrange the concepts found the Upanisad logical manner with a view to show that the Turiya is the absolute non-dual reality; and this again is only a foundation for the succeed-</p>
+<p>Those expressions in the Upanisad which are ing three chapters.</p>
+<p>and not materially are passed useful certain implications over, which are not expressly stated in the Upanisad are explained because they are regarded as important by the author of the Karika for the the mention and development case point his thesis.</p>
+<p>Without departing of the criticism several creationistic theories. from the of what the Karikais declared the Upanisad, spirit his own passages and makes kara prepares of the</p>
+<p>Now we may nucleus of his subsequent philosophical construction.</p>
+<p>raised by to answer the turn</p>
+<p>Bhattacharya points</p>
+<p>Prof.</p>
+<p>against regarding the Upanisad as the earlier</p>
+<p>Since the object text, of the five verses is to analyse the three manifestations of the first</p>
+<p>Taijasa and Prajha, and is one</p>
+<p>Visva, that</p>
+<p>Reality</p>
+<p>.shoy self, of enjoyment states though the contents and the three types vary, the verses leave out expressions which are not useful for this</p>
+<p>Visva and Taijasa being endowed with seven limbs and purpose. nineteen mouths is of no metaphysical consequence subserving the purpose Gaudapada has in view.</p>
+<p>is points of contrast that are show wants important;</p>
+<p>philosopher for that inspite</p>
+<p>Hence apparent differences there is an underlying unity.</p>
+<p>is that to the differences in objects of consciousness and modes of enjoyment mentioned in the Upanisad, Gaudapada adds the differences reason we and types principal locations satisfaction.</p>
+<p>See Anandasrama edition of the Kdrika with Anandagiri's Tika, p. 25; atha varttikakaroktamvakyam.</p>
+<p>Ramakrsna his commentary on the Pancada^</p>
+<p>Pandita the name Varttika refers to the Karika</p>
+<p>Whether</p>
+<p>Varttika.</p>
+<p>(III, applied to Gaudapada’s work is not germane to the present is proper or not discussion.</p>
+<p>Vedanta</p>
+<p>See</p>
+<p>Philosophy, Part</p>
+<p>Belvalkar:</p>
+<p>also explain why the author have just given of the Kdrikd will has nothing to comment on the first two mantras of the Upani§ad, though at a later stage and in its proper place he refers to Onikara and its mdtms.</p>
+<p>(b) The terms Visva and ‘Vaisvanara’, whatever be to mean significance, have come the same their etymological to show Advaita usage.</p>
+<p>Gaudapada’s</p>
+<p>Probably, intention self of the waking identity of the state with the all-consciousness which has the manifest universe for its object, the identity, in short, of the adhyatma and adhidairm forms of the self. Hence it is that he</p>
+<p>The suggestion, howdescribes ‘Visva’</p>
+<p>a:» all-pervading</p>
+<p>(vibhu).</p>
+<p>comes from ever,</p>
+<p>Sruti</p>
+<p>Upanisadic passage itself.</p>
+<p>sleep, as the Lord of all, the knower describes Prajna, the self in the same</p>
+<p>Since controller that self all, all, etc.</p>
+<p>and through changing</p>
+<p>Karika-kara persists states, is awake with the self identifies the apparently individual soul that</p>
+<p>(c) The terms jagaritasthana, svapnasthdna and of the universe, susuptnsthdna. need the Kdrikd, because not be repeated verses, as we said, present only a summary of the Upanisadic pas-</p>
+<p>They are .sages for a set purpose which their author has in view. not, however, unnoticed, for the fifth verse refers to them together the words</p>
+<p>(trisu dhamasu).</p>
+<p>That a</p>
+<p>‘in the three states’ prose passage is longer than the corresponding verse or verses can be no argument for its subsequent composition.</p>
+<p>In the Upanisad 5 the state of sleep is explained and the self of that state is describ-</p>
+<p>In fact, we have an independent pa.ssage for each of the three, Vi.sva, Taijasa and Prajna.</p>
+<p>Gaudapada adopts a different method.</p>
+<p>three, and four karikas speak are trio first all compared respect consciousness, types their objects</p>
+<p>Viewed enjoyment, and kinds locations satisfaction.</p>
+<p>this it may be seen that Gaudapada has incorporated in his verses light, that are necessary from the Upanisadic passage all the terms</p>
+<p>The karika</p>
+<p>19 identifies Visva with a because, each is the</p>
+<p>The Upanisad calls them its series and each is pervasive. first in</p>
+<p>From this alleged difference identical for either of the two reasons. between the Karika and the Upanisad</p>
+<p>Bhattacharya con-</p>
+<p>Prof.</p>
+<p>But what cludes that the latter must have been composed later.</p>
+<p>in the Upanisadic text?</p>
+<p>it used in the is the force of ‘or’ sense of a disjunction either of ignorance or of exclusion? We do not think that the Upanisd means to say that ‘Visva’ and a are to be identified either only because each is the first or only because each is pervasive.</p>
+<p>Both are equally valid reasons for identification. And is this meaning that is expressed by the word ‘and’</p>
+<p>(f) We have already in the ICarika, said that the verses of first prakarana do not constitute a word-by-word gloss on the</p>
+<p>And so it does not matter from which root Upanisadic passage.s. a particular word is formed in the Kdrikd provided it expresses the is no</p>
+<p>Bhattacharya himself admits there that .same</p>
+<p>Prof.</p>
+<p>idea.</p>
+<p>in meaning between vidna and miii. and between apiti difference</p>
+<p>(g) The karikas 10-15 make a distinction between the and laya.</p>
+<p>The Turiya Turiya and the other three Visva, Taijasa and Prajna. is the changeless lord of all, one without a second;</p>
+<p>it is unconditioned eternal consciousness;</p>
+<p>it there neithej: the veiling of the true nor the projection of the untrue.</p>
+<p>Prof. Bhattacharya holds in the Upanisad.</p>
+<p>is nothing corresponding this idea that thei'e But what do the two Upanisadic passages, 7 and 12, which set forth</p>
+<p>Do they of the Turiya mean? the nature not declare that and Turiya trans-phenomenal</p>
+<p>(prapancopasama)</p>
+<p>thereby it from and</p>
+<p>Prajna? distinguish</p>
+<p>Visva,</p>
+<p>Taijasa, three, There is no mention in the Kdrikd, says Prof. Bhattacharya, of the or Atman of Brahman four quarters</p>
+<p>Upanisad.</p>
+<p>declared</p>
+<p>The Karika 24 makes mention of This, however, is not the case.</p>
+<p>; and that they are four will be evident from the pddas</p>
+<p>(quarters) the description of Visva, Taijasa, Prajna. and Turiya, in the preceding verses.</p>
+<p>As for the tradition which regards the prose pasrival sages and the 29 verses of the first prakarana as constituting the it must be noted that Upanisad, it does not lend countenance Prof. Bhattacharya’s view that the prose passages came into being</p>
+<p>If the entire prakarana after the karikas.</p>
+<p>is sruti, in the sense in which the orthodox schools of Vedanta accept the term, its different cannot be dated sequence.</p>
+<p>not our ta.sk here parts examine the rationale of the tradition which holds the Karikas of</p>
+<p>We are only the Agama-prakarana to be part of the Upanisad. concerned with pointing out that the Advaita is an tradition old one—^at as Sankara—and old not least that either is an ancient one plausible or unjustifiable.</p>
+<p>Tliat the tradition admitted by Prof. Bhattacharya himself.</p>
+<p>Even if the evidence of the commentator on the Kdrikd is set aside as that of a spurious Sankara, there unmistakable are references in Sankara’s</p>
+<p>Sutrahhdsya and .Suresvara’s Nalikarmya-siddhi from which one may gather that according to the^se two Advaitins, master and pupil, the verses bf the Agama-prakarana are not sruti.</p>
+<p>Sankara quotes the</p>
+<p>Iff in his commentary on the Veddnta-sutra, karika</p>
+<p>9, and is a statement made by the teacher who knows says that</p>
+<p>Suresvara quotes the Karika tradition of the Vedanta.*®</p>
+<p>I, 11, in his Naiskarmyasiddhi,</p>
+<p>41, and stated by says that</p>
+<p>It is no doubt tru'e that some of the verses of worshipful Gaudas. the Agama-prakarana which cited by</p>
+<p>Advaita are teachers are</p>
+<p>But only shows their view declared srutis.</p>
+<p>this that were composed</p>
+<p>Mdndukya-sniti.</p>
+<p>term vei’ses after Upani§ad employed by</p>
+<p>For rather loosely old teachers.</p>
+<p>In some instance, the Bhagavad-gltd called</p>
+<p>‘Upani§ad’.</p>
+<p>of the of the •Mdndukya-kdrikd manuscripts all the four prakaranas are</p>
+<p>Kamalasila, a disciple of Santiraksita called ‘Upanisads’.</p>
+<p>(705-763 quotes in his Panjikd some verses from the Vaitathya—and of them Advaita-prakaranas and speaks as belonging to Upanisat</p>
+<p>And so, the verses of the first prakarana, when they are sdstra.''^^ characterised as sruti or Upanisad, must be considered so in the secondary and not the primary sense.</p>
+<p>There is one more problem of the Mdiidukya-kdrikd which we that Gaudapada, if he shall discuss here is believed brief. himself was not a Bauddha, ought to have been greatly influenced by. Bauddha views which and accepted incoi’porated his</p>
+<p>Especially the idealist schools of Buddhism, Vijhanavada Kdrikd. and Madhyamika, thought, must have to him appealed views very much his own, and without any sponsoring like hesitation or scruple he made use of the arguments advanced by these Bauddha schools to prove his thesis of the non-reality of the world and</p>
+<p>The contents of the fourth its absolute non-origination. chapter are indistinguishable from those of any Madhyamika work. The terms and phrases employed there</p>
+<p>Nagarjuna, are those Even borrowed from</p>
+<p>'AldtaidntV, chapter, title</p>
+<p>Though the Bauddha terminology.</p>
+<p>cite here first three chapters and there</p>
+<p>Upanisadic authority passage</p>
+<p>Scripture, to by quoted</p>
+<p>Gaudapada referred prakarana.** last so much teacher was Probably the struck with great close</p>
+<p>19&amp;20.</p>
+<p>vedanta-sampradaya-vidbhir atroktaiii iLcSryaih.</p>
+<p>See Agamasastra, p. xxxviii p. Ixxxxiii.</p>
+<p>Ibid., parallelism between his Ved^ta view and the views of the Bauddhas that after finishing the third chapter he wrote an independent work calling it ‘Alatasanti’, advocating therein the Bauddha views and thereby preaching non-hostility to them.</p>
+<p>is a vexed one, and we</p>
+<p>The question of Bauddha influence not propose enter</p>
+<p>Certain general into details here.</p>
+<p>to show that Gaudapada’s main object considerations will suffice in the Kdrika to expound the philosophy of the Upaniisads.</p>
+<p>in accomplishing object he true that presses into service this some the Bauddha of the arguments idealists and even their his Bauddha</p>
+<p>But terminology.</p>
+<p>that docs not prove leanings agreement with of Buddhism.</p>
+<p>the conclusions</p>
+<p>In the first place, it must be remembered that those teachers of Buddhism who came after Gaudapada and who refer to his Kdrika, do not regard him as a Bauddha or as having been influenced by Buddhism.</p>
+<p>Santirak^ita quotes in his Madhyaniakdlahkdrakdrikd verses from Gaudaviews</p>
+<p>Aupanisadas. pada’s while discussing woi'k, the Kdrika as an Upanisui Kanialasila refers his</p>
+<p>Panjikd, the Madhyamikas</p>
+<p>That metaphysical position snslra. nihilism in the primary sense is urged not only by Advaitins but also by Jaina writers.--* - ’ The Madhyamikas themselves do not refute the charge though nihilism against view, they brought their from ‘common carefully philosophical distinguish their nihilism</p>
+<p>No one denies a certain measure of similarity or vulgar nihilism’.-^ between Advaita and the idealistic schools of Buddhism, especially</p>
+<p>Sankara the commentator the matter their negative logic. himself says that the karikas IV, 25-27 employ the arguments the purpose of refuting the views of those the Vijnianavadins for who maintain the reality</p>
+<p>The procedure of external objects.-** that adopted by the Absolute of the exactly similar</p>
+<p>Idealists West</p>
+<p>But does not their criticism</p>
+<p>Realistic doctrines. follow that either Advaita or Absolutism is identical with Subjec-</p>
+<p>Even</p>
+<p>Gaudapada is faithful throughout to the Upanisads. tivism. in the Alatas^ti-prakarana where he employs Bauddha terminohimself away from extent, he to a does not cut logy great not say UpanKjadic moorings.</p>
+<p>true that there</p>
+<p>See Prof. M. Hiriyanna's Outlines of Indian Philosophy,</p>
+<p>23&amp;24.</p>
+<p>Ibid.,</p>
+<p>222.</p>
+<p>Mem. Edn. Vol.</p>
+<p>5, p. 196. reference to Upani§adic passages in the fourth chapter.</p>
+<p>As Dr. Belvalkar_ has pointed</p>
+<p>Upanrpadic familiar out, expressions are employed in IV, 78, 80, 85, and 92.</p>
+<p>That these expressions are used by Bauddha writers also can only show that thqy were borrowed</p>
+<p>And it is significant that Gaudapada by them from the Upani&#36;ads. should have used such expressions as ‘brahmaiiyam padam’, and his work, and ‘amrtatva’</p>
+<p>concluding that he portion should have stated the end</p>
+<p>‘naitad buddhena bhasitam’</p>
+<p>(This was not declared by the Bauddha)</p>
+<p>Thus it will be clear that Gaudapada’s Karika is essentially a work on Vedanta inspired by</p>
+<p>The exegencies of his time must have made him the Upanisads. employ</p>
+<p>Bauddha the Hindu monks who even terminology, preach Vedanta in the countries of the west to-day feel the necessity for clothing their thoughts in Chiistian expressions.</p>
+<p>It would appear that Prof. Bhattacharya agrees with this view to a large extent when he says,</p>
+<p>“It goes without saying that our teacher, Gaudapada, is a Vedantist and he mainly deals with the Vedanta in the present work declaring its conclusion”, “And among the Vedantists Gaudapada is an Advaitist, the highest truth to him being Advaita ‘non-duality’ ”.28</p>
+<p>The Professor even grants in one place that “Gaudapada, though much influenced by the Buddhist thoughts, maintains his position as a Vedantist”.®®</p>
+<p>But we do not find our way to agree with him when he says that there are two schools of Vijnanavadins,</p>
+<p>(1) Vedantists headed by Gaudapada and</p>
+<p>He himself sets forth &lt;3) Buddhists with Maitreya at the head.-^^ the distinction between the two^ schools in clear terms.</p>
+<p>The real .diflFerence between them, he says, is with regard to the intervention of the Atman with whom is connected in the first, and nidt/d his denial in the second where the vdsana is with the citta.^^ Even where Gaudapada applies the term citta to signify reality, he uses as a synonym for Brahmun,</p>
+<p>While the Vijnanavadin, Alayavijnana momentaiy and continuous</p>
+<p>(kisai^ika)</p>
+<p>like current</p>
+<p>Advaitin Brahman-Atman</p>
+<p>(dhruva),', eternal</p>
+<p>Jno way</p>
+<p>Therefore (nitya).</p>
+<p>helps philosophically call</p>
+<p>Prof, Bhattacharya gives a novel interpretation this sentence. See AgamaMstra, p. 212.</p>
+<p>cxxvii and</p>
+<p>Ibid., cxxviii.</p>
+<p>Ibid., cxxxii.</p>
+<p>Ibid., cxxxii.</p>
+<p>Ibid., p. cxxxiii.</p>
+<p>And tradition is not wrong in Advaita a school of Vijnana-vada. regarding Gau^apada stalwart</p>
+<p>Vedantin, philosophical progenitor of Sankara.</p>
+<p>In conclusion we repeat that the Mmidukya-kdrikd is a single work of Gaudapada setting forth the quintessence of Vedanta, the philosophy of the Upanisads, and that its first chapter, the Agamais a verse-sinnmary of the Mdndukya Upani§ad which prakaraj^a, is made the nucleus for the rational exposition of the system</p>
+<p>We hold no Advaita in the subsequent three chapters.</p>
+<p>brief for</p>
+<p>Yet we cannot help pointing out that the Advaita traditradition.</p>
+<p>as regards Gaudapada and his KSfikd sound, essentially tion neither taxing our credulity nor involving us in contradictions.</p>
+<p><em>Scan pages 167–183 of the <a href="https://archive.org/details/in.ernet.dli.2015.95627">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-present-position-in-inductive-logic.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 14. The Present Position in Inductive Logic">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+14. The Present Position in Inductive Logic
+</div>
+</div>
+</a>
+<a href="some-aspects-of-the-philosophy-of-buddha.html" class="md-footer__link md-footer__link--next" aria-label="Next: 16. Some Aspects of the Philosophy of Buddha">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+16. Some Aspects of the Philosophy of Buddha
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
