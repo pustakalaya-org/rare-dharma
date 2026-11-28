@@ -1,0 +1,814 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-pt2sacredlawsof14bhuoft-text/introduction-to-baudhayana.html">
+<link rel="prev" href="introduction-to-vasish7wa.html">
+<link rel="next" href="vasishtha.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=62df96ec17"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION TO BAUDHAYANA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction-to-baudhayana_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION TO BAUDHAYANA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The sacred laws of the Âryas (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sacred-books-of-the-east.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE SACRED BOOKS OF THE EAST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-to-vasish7wa.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION TO VASISH7WA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION TO BAUDHAYANA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction-to-baudhayana.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION TO BAUDHAYANA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction-to-baudhayana_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION TO BAUDHAYANA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="vasishtha.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. VASISHTHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="baudhayana.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. BAUDHAYANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="parisish-a.html" class="md-nav__link">
+<span class="md-ellipsis">
+PARISISH^A
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-to-vols-ii-and-xiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX TO VOLS. II AND XIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="additions-and-corrections-to-vols-ii-and-xiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+ADDITIONS AND CORRECTIONS TO VOLS. II AND XIV
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction-to-baudhayana_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION TO BAUDHAYANA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction-to-baudhayana">INTRODUCTION TO BAUDHAYANA<a class="headerlink" href="#introduction-to-baudhayana" title="Permanent link">&para;</a></h1>
+<h2 id="introduction-to-baudhayana_1">INTRODUCTION TO BAUDHAYANA<a class="headerlink" href="#introduction-to-baudhayana_1" title="Permanent link">&para;</a></h2>
+<p>Institutes of the Sacred in the schools of Apastamba and Hira^ya- Law, current is the work of a teacher of the</p>
+<p>Like the ke^-in.</p>
+<p>latter, Black Ya^ur-veda, who composed manuals on all the various</p>
+<p>Kalpa, and founded a Sutra-^ara^a, of the subdivisions</p>
+<p>The Brahmawhich exist to the present day is said to nical tradition, too, acknowledges these facts, and, instead of surrounding Baudhayana's work with a halo of myths, it was originally studied by and authosimply states that ritative for the followers of the Taittiriya-veda alone, and sources of the Sacred Law later only became one of the for all Brahmans 2</p>
+<p>Moreover, the position of Baudhayana among the teachers of the Ya^ur-veda defined, and is well the home is known. his home, or at least of his school, But here the resemblance stops.</p>
+<p>For while the Sutras of Apastamba and Hira/zyakcrin have been preserved in carefully and methodically arranged collections, where a certain place is assigned to each section of the Kalpa, no complete set of the Sutras of Baudhayana's school has, as yet, been found, and the original position of the detached portions which are obtainable is not quite certain.</p>
+<p>Again, while the works of Apastamba and Hira^yakej-in seem to have been free from extensive kept interpolations, several parts</p>
+<p>I must here state that during my residence in India I have never met with a follower of Baudhayana's school, and cannot personally vouch for its existence. But many Pawofits have assured me that many Baudhayanlyas are to be found among the Telingana and Kar«a7aka Brahmans.<sup id="fnref:p33-1"><a class="footnote-ref" href="#fn:p33-1">1</a></sup></p>
+<p>have received considerable</p>
+<p>Sutras Baudhayana's clearly additions from later hands.</p>
+<p>of Dr. A. Burnell 1</p>
+<p>, whose According to the researches in Southern India and intimate acquaintresidence long have made him the its Brahmanical ance with libraries first authority on the literature of the schools of the Tait-</p>
+<p>Sutras</p>
+<p>Baudhayana consist six tiriya-veda, nineteen</p>
+<p>Srauta-sutras, probably viz. sections,</p>
+<p>%. The Karmanta-sutra in twenty Adhyayas Pra^nas</p>
+<p>4. The Grzhya-sutra The Dvaidha-sutra in four Pra.mas</p>
+<p>5. The Dharma-sutra four Pra^nas four</p>
+<p>Praj-nas three Adhyayas.</p>
+<p>5ulva-sutra results for Sanskrit MSS. in other parts of India, and the search especially in Western</p>
+<p>India, do not differ materially from those obtained by Dr. Burnell.</p>
+<p>The Grzhya-sutra, which in Western India occasionally bears the title Smarta-sutra 2</p>
+<p>The MSS. contains, however, nine instead of four Pra^nas.</p>
+<p>Baudhayana-sutras, which of the contain the text alone, all incomplete, mostly very corrupt and in bad are order, and rarely give more than a small number of Pra^nas on</p>
+<p>The copies in which the text is accomdetached subjects. panied by a commentary are in a better condition.</p>
+<p>Thus the Kalpavivara^a of Bhavasvamin 3 extends over the whole of the vSrauta-sutra, and over the Karmanta and the Dvaidha-</p>
+<p>It shows the proper sequence of the Pra^nas on sutras.</p>
+<p>sacrifices, and that probably the Karmanta and the Srauta Dvaidha immediately followed the 5rauta-sutra.</p>
+<p>But there in the MSS. or in the commentaries how the is no hint Grz'hya, Dharma, and vSulva-sutras were originally placed. With respect to these sections, it is only possible to judge from the analogy of the other extant sets of Kalpa-sutras<sup id="fnref:p34-1"><a class="footnote-ref" href="#fn:p34-1">2</a></sup><sup id="fnref:p34-2"><a class="footnote-ref" href="#fn:p34-2">3</a></sup><sup id="fnref:p34-3"><a class="footnote-ref" href="#fn:p34-3">4</a></sup><sup id="fnref:p34-4"><a class="footnote-ref" href="#fn:p34-4">5</a></sup></p>
+<p>On these grounds it may be and from internal evidence. shown that the order, adopted by Dr. Burnell, is probably</p>
+<p>For the beginning of the Grzhya-sutra the correct one. shows by it was not a separate its wording that treatise, but was immediately connected with some preceding Pra.ma. The analogy of the collections of the Apastambiyas, the Haira^yakeras, the Ka^as, and other schools permits us infer that it stood after the 5rauta-sutra.</p>
+<p>is further it was succeeded by the Dharmaclear its turn, that,</p>
+<p>For two of the latter work, sutra.</p>
+<p>passages and clearly contain references to the Grzhya-</p>
+<p>8, 15, 9,</p>
+<p>In the former, the author gives the rule regarding sutra. the length of the staff to be carried by a student, as well as staff must be cut from a tree the general principle that the fit for sacrificial purposes. With respect to the latter clause</p>
+<p>' the details have been given above.'</p>
+<p>As the he adds that nothing more Dharma-sutra contains this subject,</p>
+<p>' must</p>
+<p>' above refer to Grihyafollows that the expression</p>
+<p>7, where the usual detailed regarding the sutra rules employment of particular woods for the several var/zas are</p>
+<p>In the second passage Baudhayana says that the given.</p>
+<p>sacrifices have been of funeral for the performance rules in the section on the Ash/akahoma, which fully explained occurs is, therefore, perfectly</p>
+<p>Grz'hya-sutra certain that Baudhayana, just like Apastamba, placed the Pra^nas on the Sacred Law after those on the domestic ceremonies, and that the Dharma-sutra was not a separate</p>
+<p>Under these circumstances it becomes highly prowork. bable that the vSulva-sutra formed, as is the case in other</p>
+<p>Thus of Kalpa-sutras, the conclusion of the whole. sets the only treatise, whose position remains doubtful, is the list of the Brahmanical gotras and of Pravarakha^a, the</p>
+<p>Possibly it may have stood at the<sup id="fnref:p35-1"><a class="footnote-ref" href="#fn:p35-1">6</a></sup><sup id="fnref:p35-2"><a class="footnote-ref" href="#fn:p35-2">7</a></sup> The destruction of the continuity of Baudhayana's Kalpais commonly obsutra has had consequence which in other dismembered works, that several servable its detached have received considerable additions portions would seem, from from hands.</p>
+<p>and, as several later There can be no doubt that a small portion only of the in the Western copies of the Grzhyanine Prasnas, found</p>
+<p>For the description sutra, really belongs to Baudhayana. of the Grzhya rites, which strictly follows the general plan laid down in the first Sutra, is completed in two or three</p>
+<p>Next follows a Pra^na on Pra-mas 1 rites anukrztis, those subdivisions treated resembling comprised before, and then a Pra^na on praya^ittas, or expiations of mistakes committed during, and of the neglect of, the</p>
+<p>The remaining Praperformance of the Grzhya-karmam.</p>
+<p>filled with a medley of paribhashas, general snas are rules, and of full descriptions of ceremonies, some of which have been given before, while others are added</p>
+<p>Many afresh.</p>
+<p>not of the ancient newly-added rites belong Brahmanical but</p>
+<p>Pauranic worship, religions,</p>
+<p>Siva,, Skanda, Naraya/za, and other deities, and service of</p>
+<p>In some of some show an admixture of Tantric elements. the later Prajnas, especially IV and V, the language closely resembles that of the first three, and shows the same stereotyped phrases and the same Vedic anomalous forms.</p>
+<p>But particularly VI-IX, we other find, instead sections, Sutras, the common Anush/ubh 51oka throughout, and expressions peculiar to the metrical Smrttis and the Pura/zas. At the end of most Adhyayas we read the phrase, ity aha f thus speaks Bau- Baudhayana^, or bhagavan Baudhayana^, dhayana, or the divine Baudhayana.'</p>
+<p>Finally, while the first three Prajnas are divided into Ka^ikas or Khandas, the following ones consist of Adhyayas or chapters.</p>
+<p>These differences, as well as the fact that the most important Grzhya rites, arranged according to a special plan, are done with in the<sup id="fnref:p36-1"><a class="footnote-ref" href="#fn:p36-1">8</a></sup> first three Pra.mas, necessarily lead to the conclusion that the whole remainder does not belong to Baudhayana, but</p>
+<p>ParLsish/as, which were composed by consists of so-called the adherents of his school.</p>
+<p>Further, the fact that the last</p>
+<p>Prai-nas do not show everywhere the same style and six language, makes it probable that the additions were made at different times and by different persons. The Dharma-sutra seems to have undergone exactly the same fate as the Grzhya-sutra.</p>
+<p>It will be obvious even to the readers of the translation that its fourth Prajna is a later</p>
+<p>It consists of two parts.</p>
+<p>first, which ends addition. with the fourth Adhyaya, treats of penances, both public and second, Adhyayas describes secret ones. means of obtaining siddhi, the fulfilment of one's desires, and recommends for this purpose offering Ga/zahomas worafter sanctification previous shipper by means of a course of austerities.</p>
+<p>first part of penances has subject perfectly superfluous, already been discussed in the first sections of the second Pra.ma, and again in chapters 4-10 of the</p>
+<p>Pra^na.</p>
+<p>third before, and rules sometimes contradict those given Its</p>
+<p>2, 10-12, are mere repetitions of pre-other cases, e.g. IV,</p>
+<p>The introduction of the means of gainvious statements.</p>
+<p>siddhi, on other hand, without ing parallel other Dharma-sutras, and the subject entirely foreign to</p>
+<p>Its treatment, too, shows that the scope of such works. chapters 5-8 do not belong to the author of the bulk of</p>
+<p>For the description of the preparatory the Dharma-sutra.</p>
+<p>' or austerities contains somewhat more detailed ' restraints number of penances, e.g. the Krikkkras and rules for the isfandraya/za, which have already been described in the</p>
+<p>Moreover, the style and the language preceding Pra^nas. of the whole fourth Pra.ma are very different from those of the three preceding ones, and the differences observable are exactly the same as those between the first five and the last</p>
+<p>The epic 61oka nearly four Pra^nas of the GWhya-sutra. throughout replaces the aphoristic prose, and the common of the</p>
+<p>Sanskrit of the Pura/zas instead appears slipshod</p>
+<p>Finally, the fourth Pra.ma is divided archaic forms.</p>
+<p>into XXXIV Adhyayas, not into the Ka^afikas or Kha^as and Adhyayas which are found in the first two Prajnas.</p>
+<p>in the third This observable latter peculiarity also Pra^na, and raises a suspicion against the genuineness of</p>
+<p>For, though the third Pra^na in style and that part also.</p>
+<p>is hard to believe that language resembles the first two, it the author should, for no apparent reason, suddenly have changed the manner of dividing his work towards its end. This suspicion is further strengthened by two other circum-</p>
+<p>First, Pra^nas I—II really exhaust the discussion stances. of the whole Dharma, and the third offers supplementary information only on some points which have been touched</p>
+<p>Secondly, several Adhyayas of Praj-na upon previously. III seem to have been borrowed from other works, or to</p>
+<p>Thus the tenth chapter has cerbe abstracts from them. tainly been taken from the Gautamiya Dharma^astra, the bears a very close and resemblance sixth suspicious Vishnu XLVIII 1 looks very much</p>
+<p>, and the like a third short summary of the of Vikhanas, whose doctrine lost Sutra contained of the order of the rule original Vaikhanasas</p>
+<p>These or hermits, in the forest.</p>
+<p>cirliving it seems cumstances me, the assumption that justify, like Apaoriginal Dharma-sutra consisted, Baudhayana's stamba's, of two Pra^nas only, and that it received, through school, two followers of his additions, first separate times</p>
+<p>Pra^na</p>
+<p>III, where very ancient of the style master is strictly followed, and later Pra^na IV, where the and metrical</p>
+<p>Smrztis are language phraseology</p>
+<p>It ought to be noted that Govindasvamin, too, adopted. does not take the whole of the four Praj-nas for Baudha*</p>
+<p>With several yana's composition.</p>
+<p>respect passages where Baudhayana's name is introduced in order to give weight to the rules, he says that the Sutras may belong to<sup id="fnref:p38-1"><a class="footnote-ref" href="#fn:p38-1">9</a></sup><sup id="fnref:p38-2"><a class="footnote-ref" href="#fn:p38-2">10</a></sup><sup id="fnref:p38-3"><a class="footnote-ref" href="#fn:p38-3">11</a></sup></p>
+<p>But the fact that the commentator, though an persons. orthodox Hindu, had misgivings as to the genuineness of portions of the work, is not without significance.</p>
+<p>It seems also that even the first two Pra^nas are not quite free from</p>
+<p>1 are cer-</p>
+<p>Thus the Ka/zafikas on the Tarpa/za interpolations. tainly much enlarged by additions, the verse at a repetition of I, 5, 9, 5, and some prose quotations which</p>
+<p>' now they are introduced by the words athapy udaharanti, quote also,' standing usually before verses only, are at least</p>
+<p>That the genuineness of many single passages suspicious. should be doubtful, is no more than might be expected, not only on account of the Dharma-sutra of the separation from the other parts of the Kalpa, but also because the work, as we shall see further on, remained for a long time of a commentary. without protection practical conclusion to be drawn from state of things is that this the greatest caution must be observed in using the Baudhayana Dharma-sutra for historical purposes, and that it will be advisable to draw no inferences regarding Baudhayana's to other teachers and schools from the last two relation Prajnas, and not to trust too much to historical inferences drawn from single passages of the first two.</p>
+<p>position which Baudhayana occupies among teachers of the Taittiriya-veda has already been discussed to Apastamba.</p>
+<p>been shown has the Introduction that according to the Brahmanical tradition preserved by Mahadeva, the commentator of the Hira/zyakcri-sutras, he of his 6akha. composed the first Sutra for the followers has also been and Internal external evidence adduced, more than Apacertainly was ancient that proving is now and stamba bring</p>
+<p>Hira/zyakcsin.</p>
+<p>possible forward some further facts bearing on these points.</p>
+<p>First, in the section on the Tarpa/za, the libations of water offered to various deities, i^zshis, and the manes, II, 5,</p>
+<p>9, 14, Ka/zva Baudhayana receives his share immediately after the i^zshis of the Veda the Sutrakara, and and before Apastamba,<sup id="fnref:p39-1"><a class="footnote-ref" href="#fn:p39-1">12</a></sup> XXXVI</p>
+<p>The same order is observed in Satyashaa^a Hira?zyake.rin. the distribution of the offerings at the Sarpabali, described in</p>
+<p>, where the following teachers of the Ya^urthe Grzhya-sutra viz. VaLyampayana, veda are specially named,</p>
+<p>Phulingu, Tittiri, Ukha, Aukhya, Atreya the author of the Pada-text, Kaundmya. the author of the commentary, Ka/zva Baudhayana the author of the Prava^ana, Apastamba the author</p>
+<p>Sutra, and Satyashad%a Hira^yake^in.</p>
+<p>Neither of of the these two passages belongs to Baudhayana.</p>
+<p>They are both</p>
+<p>But they show</p>
+<p>Mahadeva's that clearly interpolations. statement, which makes Baudhayana the first expounder of the Kalpa among the Taittiriyavedins, agrees with the of the Baudhayaniyas themselves.</p>
+<p>For not only tradition the place allotted to Baudhayana's name, but still more the receives, show that the title Prava^anakara which he followers of his school placed him before and above all other</p>
+<p>The term prava^ana, which literally teachers of the ritual.</p>
+<p>' proclaiming or recitation,' has frequently the technical means</p>
+<p>{ oral instruction,' and is applied both to the tradisense of in the Brahma^as, and to the more lore contained tional systematic teaching of the Ahgas</p>
+<p>If, therefore, a teacher is called the author of the Prava^ana of a 6akha, that can a common only mean something more than that Sutrakara, and is considered to be of the originator of instruction among whole followers.</p>
+<p>system its epithet Ka^va, which Baudhayana both receives passages quoted above, indicates that he belonged to the Vedic Gotra of the Ka/zvas.</p>
+<p>It deserves to be noted that too, on the name Govindasvamin, explains Baudhayana by Ka/zvayana<sup id="fnref:p40-1"><a class="footnote-ref" href="#fn:p40-1">13</a></sup><sup id="fnref:p40-2"><a class="footnote-ref" href="#fn:p40-2">14</a></sup><sup id="fnref:p40-3"><a class="footnote-ref" href="#fn:p40-3">15</a></sup></p>
+<p>XXXVli works</p>
+<p>Baudhayana's style furnishes, Burnell has pointed out 1</p>
+<p>, another argument for their high of Apastamba and</p>
+<p>Compared with the Sutras antiquity. Hira/zyakcrin they are much simpler in their arrangement,</p>
+<p>' half a and the complete absence of that anxiety to save</p>
+<p>' which characterises the fully developed Sutra-style vowel last point has been noticed by is very remarkable. Govindasvamin commenting also.</p>
+<p>3, 17-18, where Baudhayana first permits to beg food students men of all castes, and afterwards explains that he means Aryans who follow their lawful occupations, he says ask), "Why give two anybody should one while</p>
+<p>Sutras, ask) Aryans who student follow shall their Sutra, occupations,' would have lawful sufficed?" (his objection</p>
+<p>For not teacher will correct.</p>
+<p>this particularly anxious to make his book</p>
+<p>In other cases we find short.' certain awkwardness in the of the subject distribution matter, which probably finds its explanation through the fact that Baudhayana first attempted to bring the teaching of the Taittiriyas on the Dharma into a systematic form. Thus the rules on the law of inheritance are given without any apparent necessity and against the custom of the other in two</p>
+<p>11, 9-16 and Sutrakaras different chapters,</p>
+<p>The section on purification, too, is divided into 3, 1-44. two separate</p>
+<p>I, 4, 6-10 and</p>
+<p>6, 13-15, and the portions, second, which of the of the vessels treats purification to have been into properly ought placed sacrifices, Srauta-sutra, not into the Dharma-sutra.</p>
+<p>Again, the disis repeatedly interrupted by the cussion of several topics subjects, and of rules belonging introduction different Govindasvamin's ingenuity is often taxed to the utmost in find the reason why certain</p>
+<p>Sutras which appa-<sup id="fnref:p41-1"><a class="footnote-ref" href="#fn:p41-1">16</a></sup> XXXV111 rently are unconnected with the main subject have been for inserted.</p>
+<p>third argument great antiquity derived from the archaic character Baudhayana's</p>
+<p>Sutras, of some of his doctrines, has been discussed in the</p>
+<p>Intro-</p>
+<p>The number of instances where duction to Apastamba Baudhayana's rules are based on a more ancient order of than Apastamba's increased conideas might very</p>
+<p>But, as now the comparison of the two works siderably. is open all students, I omit the cases contained in the two Dharma-sutras, and content myself with adducing one more from the less is a well-accessible Grzhya-sutras. known fact that the ancient Vedic certain cases ritual particularly the Rathakara admitted 5udras, and carall accounts, has Sudra blood penter, who, according to vSrauta his rites.</p>
+<p>veins, participation Taittiriya-brahma^a even gives certain Mantras to be the Agnyadhana</p>
+<p>Rathakara sacrifice 2 cited Now derives who,</p>
+<p>Baudhayana, of the Rathakaras from a VaLsya male and 5udra origin female, apparently reckons him amongst twice-born, and explicitly allows him to receive the sacrament of the</p>
+<p>8-9, 'Let him initiation.</p>
+<p>Grzhya-sutra says, initiate a Brahma^a in summer, a spring, a Kshatriya in autumn, a Rathakara in the rainy season</p>
+<p>; or all Vaisya</p>
+<p>But Apastamba, who of them shows spring great hostility against the mixed castes, and emphatically denies initiated, gives the same to be of vSudras rule right regarding the seasons for the initiation both in his Grihya. and Dharma-sutras 4</p>
+<p>He, however, omits the Rathakara in both</p>
+<p>There can doubt that Apastamba's cases. exclusion of the carpenter, which agrees with sentiments prevailing in modern Brahmanical society, is an offshoot of a later doctrine, and as both he and Baudhayana<sup id="fnref:p42-1"><a class="footnote-ref" href="#fn:p42-1">17</a></sup><sup id="fnref:p42-2"><a class="footnote-ref" href="#fn:p42-2">18</a></sup><sup id="fnref:p42-3"><a class="footnote-ref" href="#fn:p42-3">19</a></sup></p>
+<p>XXXIX to the same vidyavamsa., belong this spiritual family, difference may be used as an argument for his posteriority to Baudhayana.</p>
+<p>In connexion with this rule of Baudhayana's it ought to be mentioned that even in the present day certain of the modern Sutars subdivisions or carpenters actually wear the Brahmanical thread, and, in spite of the adverse teaching of the wSastras, find Brahmans willing to perform the ceremony of investiture for them. While incredible that Baudhayana it thus appears not was</p>
+<p>Sutrakara first really</p>
+<p>Taittiriyas, numerous quotations which his works contain, permit to form an of the extent of the Vedic and profane idea literature known</p>
+<p>Among the Vedic works which to him. he adduces as authorities, or otherwise refers to, the three sections of the Taittiriya-veda, the Sa/^hita, the Brahma/za, and the Ara^yaka, naturally take the first place.</p>
+<p>For the to have used the Andhra version, as Arawyaka he seems</p>
+<p>7, ii references seventy-first</p>
+<p>Two long pas- Anuvaka of the tenth Prapa//£aka occur. sages, Dh. S.</p>
+<p>1-8, which apparently</p>
+<p>2, 4, 3-8 have been taken from the vSatapatha-brahma;za, testify to his acquaintance with the White Ya^ur-veda. Baudhayana does not say expressly that he quotes from the Brahma/za of the Va^asaneyins, but Govinda has no hesitation in pointing to is remarkable that the the vSatapatha as their source.</p>
+<p>in Apastamba's quotation from the 6atafact noticeable the wording of the two that patha and reappears here, does not fully agree with printed text of quotations the Brahma^a.</p>
+<p>in the first passage differences are, corruptions and doubt, partly owing to interpolations in Baudhayana's but cannot of the text that said to the Sama-veda and the Samans second 1</p>
+<p>References repeatedly, and from</p>
+<p>Nidana occur passage Bhallavins regarding the geographical extent of true Brah-<sup id="fnref:p43-1"><a class="footnote-ref" href="#fn:p43-1">20</a></sup> manical learning, which Vasish^a adduces, is given</p>
+<p>From the Rig-veda a few expiatory hymns and 11-12. verses, such as the Aghamarsha^a and the Taratsamandis,</p>
+<p>The Atharva-veda is not referred to by name, are quoted.</p>
+<p>schools may be but the existence of Atharva/^a inferred from the mention made of the vows called 5iras, II, 8, 14, 2. Among the authorities on the Sacred Law, mentioned the Dharma-sutra, Katya I,</p>
+<p>2, 3, 46, Maudgalya</p>
+<p>2, 4, 8, and Aupa^-andhani II, 2, 3, ^ do not occur in other works</p>
+<p>Harita, who of the same class is mentioned and who probably was of the teacher</p>
+<p>Maitrayamya school, is named by Vasish^a and Apastamba also. Gautama who is quoted I,</p>
+<p>2, 7 and II, is, as has</p>
+<p>2, 4, 17, been shown in the Introduction to Gautama, most probably still existing Institutes of Gautama. the author of the</p>
+<p>I may latter view, adduced the arguments for the there, add that two other passages of the Dharma-sutra, II, 6, 11, 15 and 26, point to a close connexion between Baudhayana's of the two and</p>
+<p>Gautama's former</p>
+<p>Sutras works.</p>
+<p>of one with small clause contains, exception beginning, exactly the same description of the duties of a hermit in the forest as that given by Gautama III, 26-35. The second states, just as Gautama's</p>
+<p>Sutra rule</p>
+<p>III, 36, that the venerable teacher (a/£arya/z) prescribes one order</p>
+<p>The reason given for this only, that of the householders. opinion differs, however, according to Baudhayana, from that</p>
+<p>The almost adduced in Gautama's text.</p>
+<p>literal identity passage makes not improbable of the that first long this instance also from Gautama Baudhayana borrowed in</p>
+<p>On the source from which he drew. without noting other hand, the argument drawn from fact that tenth Adhyaya of Pra^na III has been taken from Gautama's</p>
+<p>I have shown Sutra loses force above, its since, improbable that the third Pra^na formed part of Baudha-<sup id="fnref:p44-1"><a class="footnote-ref" href="#fn:p44-1">21</a></sup> yana's original work. A metrical work on the Sacred Law seems to be second</p>
+<p>For, as quoted</p>
+<p>4, 14-15.</p>
+<p>for one who verse, adduced that the penance there, says violated his Guru's bed has been declared above, it seems impossible to assume that the two 51okas belonged to the versified maxims of the Dharma current among the learned Brahmans.</p>
+<p>not this quotation interpolation, that, side by side with the Dharma-sutras, metrical proves treatises on the Sacred Law existed in very early times One quotation, finally, which gives a verse from the dialogue and Wzshaparvan of U^anas seems of the daughters</p>
+<p>The verse is actually have been taken from an epic poem.</p>
+<p>in the Mahabharata</p>
+<p>10, and again 34, where found the altercation between Warmish tkk and Devayani forms part of the Yayatyupakhyana.</p>
+<p>Considering what has been said above regarding the state of the text of the Dharma-sutra, and our imperfect knowledge of the history of the it would hazardous that Mahabharata, assert verse proves Baudhayana's acquaintance with Vyasa's great</p>
+<p>It will be safer to wait for further proofs that it was epic. known to the Sutrakaras, before one bases far-going speculations on this hitherto solitary quotation. The arguments which maybe brought forward to show that Baudhayana's home lay in Southern India are not as strong as those which permit us to determine the native country</p>
+<p>The portions of the Sutras, known to me, of Apastamba. contain no direct mention of the south except in the de^anir/zaya or disquisition on the countries, Dharma-sutra I, I, a, peculiar customs of the southern Brahmans where certain are enumerated, and some districts of Southern India, e.g. Kalihga, are referred to as barbarous countries which must utterances show</p>
+<p>These not visited by Aryans. acquaintance with the south, but by no means prove that Baudhayana lived there. A more is that fact significant sea' Baudhayana</p>
+<p>4, 'going declares, custom prevailing among the northern Brahmans, and after-at the head of the Patathat act wards, II, i, 22, places</p>
+<p>See also West and Buhler, Digest of Hindu Law Cases, p. xxvii, 2nd ed. xiii niyas, the more serious offences causing loss of caste.</p>
+<p>It is probable that by the latter rule he wished to show his stand-</p>
+<p>But the most conclusive argument point as a southerner.</p>
+<p>origin of the Baudhayaniyas in favour of the southern that they, like the Apastambiyas and all other adherents of the Taittiriya schools, are entirely confined to the Dekhan, and are not found among the indigenous subdivisions of the Brahmans in Central and Northern India. This fact is, if not implied by the of the stated, at least passage explicitly Mahar/zava quoted in the Introduction to Apastamba is proved by the present state of things, and by the evidence of the land grants of the southern dynasties, several of which have been made in favour of Baudhayaniyas. Thus we find a grant of Bukkaraya, the well-known ruler of Vi£*ayana-</p>
+<p>, dated Sakasa^vat 1276 or 1354-5 A.D., in which a gara Brahma^a, studying the Baudhayaniya-sutra, is mentioned as the donee of a village in Maisur.</p>
+<p>Again, in an inscripof Nandivarman tion</p>
+<p>Pallavamalla, which editor, the its Rev. Mr. Foulkes, places in the ninth century A.D. 3</p>
+<p>, a connumber of Brahma^as siderable of the</p>
+<p>Prava^ana-sutra are named as recipients of the royal bounty, together with some followers of the Apastambha</p>
+<p>4 school.</p>
+<p>As we have seen that Baudhayana in the Grzhya-sutra the called not doubtful Prava&amp;makara, that</p>
+<p>Prava/£ana-sutra of this is the Sutra of his school.</p>
+<p>inscription villages which from Nandivarman received grantees were situated on the</p>
+<p>Palar river</p>
+<p>^Tittur districts of the Madras Presidency.</p>
+<p>Besides, the interesting tradition which asserts that Madhava-Saya/za, the great commentator of the Vedas, was a Baudhayaniya is another which may be forward point evidence brought for location of the school in Southern</p>
+<p>India.</p>
+<p>Further,<sup id="fnref:p46-1"><a class="footnote-ref" href="#fn:p46-1">22</a></sup><sup id="fnref:p46-2"><a class="footnote-ref" href="#fn:p46-2">23</a></sup><sup id="fnref:p46-3"><a class="footnote-ref" href="#fn:p46-3">24</a></sup><sup id="fnref:p46-4"><a class="footnote-ref" href="#fn:p46-4">25</a></sup><sup id="fnref:p46-5"><a class="footnote-ref" href="#fn:p46-5">26</a></sup></p>
+<p>xliil it must not be forgotten that most and the best MSS. of Baudhayana's Sutras are found in Southern India.</p>
+<p>There are also some faint indications that the Andhra country is the particular district to which Baudhayana belonged.</p>
+<p>For to voyages by sea and his references his rule repeated regarding the imported by sea duty payable goods show that he must have district where lived coast flourished, and the sea-borne trade fact that he uses the Andhra makes recension of the</p>
+<p>Taittiriya Ara^yaka probable that he was an inhabitant of the eastern coast. My estimate of the distance between Baudhayana and Apastamba and of that between the latter and the historical period of India has been given in the Introduction to Apastamba, pp. xxii and xliii, and</p>
+<p>I have nothing further to</p>
+<p>The oldest witness add on that subject.</p>
+<p>for the existence of the wSrauta-sutra of Baudhayana is its commentator Bhavasvamin, whom Dr. Burnell places in the eighth century</p>
+<p>The Dharma-sutra first quoted by Vi^ane^vara, circiter 1080 -1100 A.D.</p>
+<p>Several of the passages adduced by him are, however, not traceable in the MSS. As regards the materials on which the translation is based, I had at my disposal six MSS. of the text and two copies of Govindasvamin's commentary, the</p>
+<p>Bodhayaniya-dhar-</p>
+<p>These mavivara/za 1</p>
+<p>, one of which (C. I.) gives the text also. MSS. belong to two chief groups, a northern and a southern</p>
+<p>The northern group contains two subdivisions. one. first comprises (1) D., a MS. bought by me for the Government of Bombay at Ahmadabad (no. 6 of the Dekhan College collection of 1868-69), and about one hundred or one</p>
+<p>(2) P., an old MS. of my own hundred and fifty years old</p>
+<p>(3, 4) B. and Bh., two collection, bought in 1865 at Pu//a; modern transcripts, made for me in Baroda and Bombay. Among these, D. alone</p>
+<p>P., B., and Bh.</p>
+<p>is of real value, as errors and add a good clerical all its faithfully reproduce many new ones.</p>
+<p>The second subdivision of the northern is represented by K., a modern transcript, made for the Government of Bombay at Kolhapur in the southern Mara/^a country (Elphinstone College collection of</p>
+<p>1 867- 68, Class VI, no. 2). The MSS. of the northern group, which give the vulgata current since the times ofNilaka/z///a (1650 A.D.) and Mitramura in Western and</p>
+<p>(circiter 1700 A.D.) Central India, can be easily recognised by the omission of the third Adhyaya of Pra^na IV, and by their placing IV, 1 b-25 after IV, 7, 7. One of the chief differences between K. and the other MSS. of the northern group is the omis-</p>
+<p>The southern sion of II, 5,</p>
+<p>11, 15 in the latter. group of MSS. is formed by M., a slovenly Devanagari transcript of a Grantha MS., no. xWV °f tne Madras Government</p>
+<p>, and by the text of C. collection 1</p>
+<p>I., a Devanagari copy of the MS.</p>
+<p>of Govindasvamin's commentary, presented by</p>
+<p>The second copy of Dr. Burnell to the India Office library the commentary, C. T., a Telugu paper MS. from Tanjore, I owe to the kindness of Dr. Burnell. As might be expected, on account of the southern origin of the Baudhayaniya school, M. gives on the whole the best</p>
+<p>It also carefully marks the Ka;^ikas 3 in form of the text. the first two Pra^nas, ignoring the Adhyayas altogether, and contains at the end of each Pra^na the first words of each Ka/z^ika, beginning with the last and ending with the first, after the fashion which prevails in the MSS. of the Taittiriya Sawhita, Brahma7^a, and Ara^yaka. Very close to M. comes Govinda's copy, where, however, as in most northern MSS., the Adhyayas alone are marked.</p>
+<p>It is, however, perfectly certain that in some very difficult passages, which are disfigured by ancient corruptions, he corrected the text conjecturally certain number of cases the northern MSS. present In a better and older readings than M. and C. I.5</p>
+<p>Under these<sup id="fnref:p48-1"><a class="footnote-ref" href="#fn:p48-1">27</a></sup><sup id="fnref:p48-2"><a class="footnote-ref" href="#fn:p48-2">28</a></sup><sup id="fnref:p48-3"><a class="footnote-ref" href="#fn:p48-3">29</a></sup><sup id="fnref:p48-4"><a class="footnote-ref" href="#fn:p48-4">30</a></sup><sup id="fnref:p48-5"><a class="footnote-ref" href="#fn:p48-5">31</a></sup> circumstances it has not been possible to follow the commen-</p>
+<p>Though they had to be made the tary or M. throughout. basis, they had in many passages to be set aside in favour of</p>
+<p>In some cases I have also readings of the northern group. been obliged to make conjectural emendations, which have all been mentioned in the</p>
+<p>Three notes.</p>
+<p>Sutras, 13-15, have been left untranslated, because the MSS. offer no safe basis for a conjectural restoration, and the commentary is defective. Govinda, who, as Dr. Burnell informs me, is said to be a modern writer, seems to have composed his vivara/za with-</p>
+<p>Though he apparently was out the aid of older vrzttis. well acquainted with the writings belonging to the Taittiriya-veda, with the ritual and with the common law-books, he has not succeeded in explaining all the really difficult pas-</p>
+<p>Sometimes he is clearly mistaken, and frequently sages. he passes by in silence words or whole Sutras, the sense or the general bearing of which is by no means certain. Though it would be ungrateful on my part to underrate the importance of his work for my translation, I cannot place him the same rank with Haradatta, the commentator of Apastamba and Gautama, and can only regret that no older of the Baudhacommentary based on the living tradition</p>
+<p>If such a work were found, yaniyas has been available.</p>
+<p>better explanations of many difficult better readings and passages would probably come to light. With the materials at my disposal the translation has been a work of some difficulty, and in trying to settle the text I have often expeinsecurity which comes over rienced feeling difficult inscription when the facsimiles are decipherer of a</p>
+<p>The short Adhyaya on adoption, given in the appendix bad. to the Dharma-sutra, has been taken from the Smarta or</p>
+<p>It does not belong to Baudhayana, but is Gnhya-sutra. frequently quoted by the writers on civil law, who wrote in the sixteenth and seventeenth centuries of our era*</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0050.jpg" alt="Page 50 of the scan: a picture, a plate or a page with little text." loading="lazy" width="561" height="864">
+<figcaption><strong>Scan page 50.</strong> Page 50 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 33–50 of the <a href="https://archive.org/details/pt2sacredlawsof14bhuoft">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p33-1">
+<p>See Govinda's statement, quoted above, p. xiii.&#160;<a class="footnote-backref" href="#fnref:p33-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-1">
+<p>See Burnell, Catalogue of a Collection of Sanskrit MS., pp. 24-26, 28, 34- 35, andTanjore Catalogue, pp. i8a-2ob, and especially his remarks at pp. 18b and&#160;<a class="footnote-backref" href="#fnref:p34-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-2">
+<p>a.&#160;<a class="footnote-backref" href="#fnref:p34-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-3">
+<p>This title is found in the best copy known to me, Elphinstone College Collection of 1867-68, Class B.</p>
+<p>I, no. 5, which has been prepared from the MS. of</p>
+<p>The other copies of the work, found in Western India, Mr. Limaye at Ashte. e. g. no. 4 of the same collection and my own</p>
+<p>copy, are in a bad state, as they are derived from a MS. the leaves of which were out of order.&#160;<a class="footnote-backref" href="#fnref:p34-3" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-4">
+<p>Burnell, Catalogue of a Collection of Sanskrit [Skt.] no. LXXXVIII, and Tanjore Catalogue, no. CXVII. their deified ancestors 2 end of the Srauta-sutra.&#160;<a class="footnote-backref" href="#fnref:p34-4" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-1">
+<p>According to the Elph. Coll. MS., CI. I, B. 5, and my copy, it runs thus: TOT XlT^^feT</p>
+<p>j^TT mil HT ^g^TWT^rT??:</p>
+<p>II *ll&#160;<a class="footnote-backref" href="#fnref:p35-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-2">
+<p>Burnell, Catalogue of a Collection of Sanskrit [Skt.] no. CXVIII.&#160;<a class="footnote-backref" href="#fnref:p35-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-1">
+<p>Elphinstone College Collection, no.</p>
+<p>5, according to which</p>
+<p>all quotations have been made, gives three Prasnas, my own MS. two Prasnas.</p>
+<p>The number of the KhanJas is, however, the same.&#160;<a class="footnote-backref" href="#fnref:p36-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-1">
+<p>a pupil.'</p>
+<p>I do not think that the criterion which he uses can be relied on</p>
+<p>in every case, because oriental authors without doubt occasionally speak of themselves as of third&#160;<a class="footnote-backref" href="#fnref:p38-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-2">
+<p>See also Jolly, Sacred Books of the East, vol. vii, p. xix.&#160;<a class="footnote-backref" href="#fnref:p38-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-3">
+<p>E.g. Dharma-sutra III, 5,&#160;<a class="footnote-backref" href="#fnref:p38-3" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p39-1">
+<p>Baudhayana Dharma-sutra II, 5, 8-9.&#160;<a class="footnote-backref" href="#fnref:p39-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-1">
+<p>Baudhayana Gn'hya-sutra IV, 8 (fol. 29, B. 5, Elph. Coll. copy, no. 5),</p>
+<p>^TSJ wm Torero ^f^^ni [Skt.] ^tuft*? -sfHnw** Tre^raroitw^to *^rcni swTtnsTir f^iw^re (?) ^n^fqwi ^slbftwft [Skt.] S^^t«K</p>
+<p>See also Weber,</p>
+<p>Hist.</p>
+<p>Ind. Lit.,</p>
+<p>Sfi^TTITJrtffT</p>
+<p>p. 91 note; Max Muller,</p>
+<p>Hist. Anc. Sansk.</p>
+<p>Burnell, Catalogue of a</p>
+<p>p. 223;</p>
+<p>Lit., Collection of Sanskrit [Skt.] p. 14, no. LIII.&#160;<a class="footnote-backref" href="#fnref:p40-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-2">
+<p>See Max Muller, Hist. Anc. Sansk. Lit., p. 109.&#160;<a class="footnote-backref" href="#fnref:p40-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-3">
+<p>The discovery that Baudhayana bore also the name Ka«va makes it possible order to refer Apastamba's quotation of an opinion of a Ka«va, I, 6, 19, 7, to Baudhayana, instead of to a teacher of the White Yag-ur-veda, Sacred Books of the ii, p. xxvi. East, vol.&#160;<a class="footnote-backref" href="#fnref:p40-3" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-1">
+<p>Tanjore Catalogue, p. 20 b.&#160;<a class="footnote-backref" href="#fnref:p41-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-1">
+<p>Sacred Books of the East, vol.</p>
+<p>ii, pp. xviii-xx. ^^r srrercrgwftfl #** ***** **"?^ ^T? T^FRfffir lib »&#160;<a class="footnote-backref" href="#fnref:p42-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-2">
+<p>See Weber, Indische Studien X, 12.&#160;<a class="footnote-backref" href="#fnref:p42-2" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-3">
+<p>Grzhya-sutra II, 4, 10, 5</p>
+<p>; Dharma-sutra 1, 1, 1, 18.&#160;<a class="footnote-backref" href="#fnref:p42-3" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p43-1">
+<p>Professor Eggeling has lately discussed the question of the discrepancies between Apastamba's quotations from the Brahmana of the Vag-asaneyins and</p>
+<p>I can only agree with him that we must wait for a comparison the existing text. of all those quoted, with both the recensions of the Satapatha, before we draw further inferences from the fact.</p>
+<p>See Sacred Books of the East, vol. xii, p. xl.&#160;<a class="footnote-backref" href="#fnref:p43-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-1">
+<p>Possibly Kasyapa, whose name occurs in a Sioka, I, n, 21, 2, may also be an ancient teacher to whom Baudhayana refers.</p>
+<p>In the Gnhya-sutra a teacher called Saliki is repeatedly quoted, and once, 1, 11 (end), his opinion is contrasted with</p>
+<p>of Baudhayana</p>
+<p>of AHrya,</p>
+<p>The</p>
+<p>that</p>
+<p>and</p>
+<p>i.e. Baudhayana's</p>
+<p>teacher. GWhya-sutra refers also to Atreya, Kasakr/tsna, and Badari.&#160;<a class="footnote-backref" href="#fnref:p44-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-1">
+<p>Sacred Books of the East, vol. ii, p. xxx;</p>
+<p>see also L. von Schroder, Maitrayaatya Samhita, p. xxvii.&#160;<a class="footnote-backref" href="#fnref:p46-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-2">
+<p>Journal of the Bombay Branch of the Royal Asiatic Society, XII, 349-351.&#160;<a class="footnote-backref" href="#fnref:p46-2" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-3">
+<p>Indian Antiquary, VIII, 273-284.&#160;<a class="footnote-backref" href="#fnref:p46-3" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-4">
+<p>As all the older inscriptions hitherto published give Apastambha instead of Apastamba, I am now inclined to consider the former as the</p>
+<p>original form of the name.&#160;<a class="footnote-backref" href="#fnref:p46-4" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-5">
+<p>Buraell, Tanjore Catalogue, p. 20 b, remarks on no. CCXXVI. group It ought to be noted that in the south of India the forms Bodhayana and are* invariably used for Baudhayana and Baudhayaniya. But it Bodhayaniya to me affix ayana requires that the southerners are as the seems error, vn'ddhi in the first syllable.&#160;<a class="footnote-backref" href="#fnref:p46-5" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-1">
+<p>Taylor, Catalogue Raisonnee (!),</p>
+<p>The clerical errors in my tran-</p>
+<p>I, p. 190. script are exceedingly numerous, and mostly owing to the</p>
+<p>faulty rendering of the value of the Grantha</p>
+<p>characters, which seem not to have been</p>
+<p>familiar to the copyist.</p>
+<p>There are also some small lacunae, and the last leaf has been lost.&#160;<a class="footnote-backref" href="#fnref:p48-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-2">
+<p>See Burnell, Catalogue of a Collection of [Skt.] p. 35, no. CXVII.&#160;<a class="footnote-backref" href="#fnref:p48-2" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-3">
+<p>I alone am responsible</p>
+<p>for the</p>
+<p>title Ka/zJika, given to the small</p>
+<p>sections. M. marks only the figures.</p>
+<p>D. and the better northern [Skt.] show only breaks at the end of the Karcrfikas and their first words at the end of the Prasnas.&#160;<a class="footnote-backref" href="#fnref:p48-3" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-4">
+<p>See e.g. Dharma-sutra I,</p>
+<p>3, 35, note.&#160;<a class="footnote-backref" href="#fnref:p48-4" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-5">
+<p>See e.g. Dharma-sutra I, 5, 11, 35</p>
+<p>2, 36;</p>
+<p>4, 10;</p>
+<p>II, 1,</p>
+<p>3, 3</p>
+<p>3, 6 ; 3; 11,7,12,5; 111,9,2.&#160;<a class="footnote-backref" href="#fnref:p48-5" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="introduction-to-vasish7wa.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: INTRODUCTION TO VASISH7WA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+INTRODUCTION TO VASISH7WA
+</div>
+</div>
+</a>
+<a href="vasishtha.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. VASISHTHA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. VASISHTHA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
