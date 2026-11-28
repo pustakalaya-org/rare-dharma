@@ -1,0 +1,567 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-dli-ernet-30489-text/rules-for-yatis.html">
+<link rel="prev" href="list-of-the-sthaviras.html">
+<link rel="next" href="index-2.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=62df96ec17"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>6. RULES FOR YATIS - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#61-rules-for-yatis" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+6. RULES FOR YATIS
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Jaina Sutras (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sacred-books-of-the-east.html" class="md-nav__link">
+<span class="md-ellipsis">
+SACRED BOOKS OF THE EAST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="jaina-sutras.html" class="md-nav__link">
+<span class="md-ellipsis">
+JAINA SUTRAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="prefatory-note-to-the-new-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFATORY NOTE TO THE NEW EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="publishers-note.html" class="md-nav__link">
+<span class="md-ellipsis">
+PUBLISHER’S NOTE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aa-aranga-sotra.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Aa'ArAnga sOtra
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="second-book-first-part1.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. SECOND BOOK / FIRST PART1
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lives-of-the-ginas.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. LIVES OF THE GINAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="life-of-ayshabha.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. LIFE OF AYSHABHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="list-of-the-sthaviras.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. LIST OF THE STHAVIRAS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+6. RULES FOR YATIS
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="rules-for-yatis.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+6. RULES FOR YATIS
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-rules-for-yatis" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 RULES FOR YATIS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="transliteration-of-oriental-alphabets.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRANSLITERATION OF ORIENTAL ALPHABETS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-rules-for-yatis" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 RULES FOR YATIS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-6-rules-for-yatis">Chapter 6: RULES FOR YATIS<a class="headerlink" href="#chapter-6-rules-for-yatis" title="Permanent link">&para;</a></h1>
+<h2 id="61-rules-for-yatis">6.1 RULES FOR YATIS<a class="headerlink" href="#61-rules-for-yatis" title="Permanent link">&para;</a></h2>
+<p>1. In that period, in that age the Venerable Ascetic MahcLvlra commenced the Pajjfusan when a month and twenty nights of the rainy season had elapsed. ‘ Why has it been said that the Venerable Ascetic Mah&amp;vira commenced the Pa.ggusan when a month and twenty nights of the rainy season had elapsed ?’ (1)</p>
+<p>‘ Because at that time the lay people have usually matted their houses, whitewashed them, strewn them (with straw), smeared them (with cowdung), levelled, smoothed, or perfumed them (or the floor of them), have dug gutters and drains, have fur¬ nished their houses, have rendered them comfort¬ able, and have cleaned them. Hence it has been said that the Venerable Ascetic Mah&amp;vlra com¬ menced the Pagfusan when a month and twenty nights of the rainy season had elapsed.’ (2)</p>
+<p>As the Venerable Ascetic Mah4vira commenced the Pa^usan when a month and twenty nights of the rainy season had elapsed, so the Ga«adharas commenced the Paggnsan when a month and twenty nights of the rainy season had elapsed. (3) As the Ganadharas have done, so the disciples of the Ganadharas have done. (4) As they have done,</p>
+<p>&gt; S&amp;mKirt. so the Sthaviras have done. (5) As they have done, so do the Nirgrantha .Sramawas of the present time. (6)</p>
+<p>As they do, so our masters, teachers, &amp;c. do. (7) As they do, so do we commence the Pajyusan after a month and twenty nights of the rainy season have elapsed. It is allowed to commence the Paf^-usan earlier, but not after that time. (8)</p>
+<p>2. Monks or nuns during the Pa&#36;gusan are allowed to regard their residence as extending a Yo^ana and a Krora all around, and to live there for a moderate time. (9)</p>
+<p>3. During the Pagfusan monks or nuns are allowed to go and return, for the sake of collecting alms, not farther than a Yo^ana and a Kro-ra (from their lodgings). (10) If there is (in their way) an always flowing river which always contains water, they are not allowed to travel for a Yo^ana and a Krora. (11) But if the river is like the Erdvatl near Ku«41d, such that it can be crossed by putting one foot in the water and keeping the other in the air, there it is allowed to travel for a Yofana and a Krora. (12) But where that is impossible, it is not allowed to travel for a Yo^ana and a Krora. (13)</p>
+<p>4. During the Pa^fusan the Aidrya will say, ‘Give, Sir!’ Then he. is allowed to give (food to a sick brother), but not to accept himself. (14) If the Aidrya says, ‘Accept, Sir!’ then he is allowed to accept (food), but not to give. (15) If the A^drya says, ‘Giye, Sir! accept, Sir!’ then the patient is allowed to give and to accept (food). (16)</p>
+<p>5. Monks or nuns who are hale and healthy, and of a strong body, are not allowed during the Paggusan frequently to take the following nine drinks: milk, thick sour milk, fresh butter, clarified butter, oil, sugar, honey, liquor, and meat. (17)</p>
+<p>6. During the Paf/usan a collector of alms might ask (the A^&amp;rya), ‘ Sir, is (anything of the just-men¬ tioned articles) required for the sick man ?’ he (the A&amp;rya) says, ‘Yes, it is.’ Then (the sick man) should be asked, ‘ How much do you require ?’ The A&amp;rya says, ‘ So much is required for the sick man: you must take so much as he told you.’ And he (the collector of alms) should beg, and begging he should accept (the required food). Having obtained the quantity ordered, he should say, ' No more! ’ Perchance (the giver of food) might ask, ‘ Why do you say so, Sir?’ (Then he should answer), ‘Thus much is required for the sick man.’ Perchance, after that answer the other may say, * Take it, Sir! You may after (the sick man has got his share) eat it or drink it.’ Thus he is allowed to accept it, but he is not allowed to accept it by pretending that it is for the sick man. (18)</p>
+<p>7. In householders’ families which are converted, devoted, staunch adherers (to the law), and honour, praise, and permit (the visits of monks), Sthaviras, during the Pa^usan, are not allowed to ask, ‘ Sir, have you got such or such a thing ?’ if they do not see it.</p>
+<p>‘ Why, Sir, has this been said ?’ ‘ Because a devout householder might buy it or steal it.’ (19)</p>
+<p>8. During the Pagfusan a monk eats only one meal a day, and should at one fixed1 time frequent the abodes of householders for the sake of collecting<sup id="fnref:p358-1"><a class="footnote-ref" href="#fn:p358-1">1</a></sup> alms, except when he does services for the Afarya, the teacher, an ascetic, or a sick man, likewise if he or she be a novice who has not yet the marks of ripe age1. (20) To a monk who during the Pqggusan eats only one meal on every second day, the follow¬ ing special rule applies. Having gone out in the morning, he should eat and drink2 his pure dinner, then he should clean and rub his alms-bowl. If his dinner was sufficient, he should rest content with it for that day; if not, he is allowed for a second time to frequent the abodes of householders for the sake of collecting alms. (21) A monk who during the Paggusan eats on every third day, is allowed twice to frequent the abodes of householders for the sake of collecting alms. (22) A monk who during the Paggusan eats one meal on every fourth day, is allowed three times to frequent the abodes of house¬ holders for the sake of collecting alms. (23) A monk who keeps still more protracted fasts, is allowed at all (four) times to frequent the abodes of house¬ holders for the sake of collecting alms. (24)</p>
+<p>9. A monk who during the Pa^gusan eats one meal every day, is allowed to accept all (permitted) drinks. A monk who during the Pa^fusan eats one meal on every second day, is allowed to accept three kinds of drinks: water used for watering flour, sesamum, or rice3. A monk who eats one meal<sup id="fnref:p359-1"><a class="footnote-ref" href="#fn:p359-1">2</a></sup><sup id="fnref:p359-2"><a class="footnote-ref" href="#fn:p359-2">3</a></sup><sup id="fnref:p359-3"><a class="footnote-ref" href="#fn:p359-3">4</a></sup> on every third day, is allowed to accept three kinds of drinks: water used for washing sesamum, chaff, or barley1. A monk who during the Pagfusan eats one meal on every fourth day, is allowed to accept three kinds of water: rain-water, or sour gruel, or pure (i. e. hot) water. A monk who during the Pa^gusart keeps still more protracted fasts, is allowed to accept only one kind of drink: hot pure water. It must contain no boiled rice2. A monk who ab¬ stains from food altogether, is allowed to accept only one kind of drink : pure hot water. It must contain no boiled rice ; it must be filtered, not unfiltered; it must be a limited quantity, not an unlimited one; it must be sufficient, not insufficient. (25)</p>
+<p>10. A monk who during the Pagfusan restricts himself to a certain number of donations3, is allowed to accept (e. g.) five donations of food, and five of drink; or four of food, and five of drink; or five of food, and four of drink. He may accept one dona¬ tion of salt for seasoning his meat4. He should<sup id="fnref:p360-1"><a class="footnote-ref" href="#fn:p360-1">5</a></sup><sup id="fnref:p360-2"><a class="footnote-ref" href="#fn:p360-2">6</a></sup><sup id="fnref:p360-3"><a class="footnote-ref" href="#fn:p360-3">7</a></sup><sup id="fnref:p360-4"><a class="footnote-ref" href="#fn:p360-4">8</a></sup> rest content for that day with the dinner he has brought together, and is not allowed a second time to frequent the abodes of householders for the sake of collecting alms. (26) During the Pa^usan monks or nuns who restrict their visits to certain houses may go to a place where rice is cooked', if it is the seventh house from that where they are lodged. According to some, the lodging is included in the seven houses which such a mendicant must pass before he may participate in the festive entertain¬ ment ; but according to others, it is not included in those seven houses. (27)</p>
+<p>11. During the Paggnsan a monk who collects alms in the hollow of his hand, is not allowed to frequent the abodes of householders, &amp;c., if rain®, even in the form of a fine spray, falls down. (28) During the Pa^gaisan a monk who collects alms in the hollow of his hand, is not allowed to stay anywhere except in a house after having accepted alms, for it might begin to rain. But he should eat a part, and put back the rest (if it then begins to rain), covering his hand with the other hand, and laying it on his bosom or hiding it under his armpit3; then he should go to well-covered (places), to a cave or the foot of a tree, where no water or drops of water or spray of water falls in his hand. (29)</p>
+<p>12. During the Pa^usan a monk who collects the donations of food above the fixed number as donations of drink if the latter have not yet reached the fixed number.<sup id="fnref:p361-1"><a class="footnote-ref" href="#fn:p361-1">9</a></sup><sup id="fnref:p361-2"><a class="footnote-ref" href="#fn:p361-2">10</a></sup><sup id="fnref:p361-3"><a class="footnote-ref" href="#fn:p361-3">11</a></sup> alms in the hollow of his hand, is not allowed to collect alms if rain, even in the form of a fine spray, falls down. (30)</p>
+<p>13. During the Paggnsan a monk who uses an alms-bowl is not allowed to frequent the abodes of householders for the sake of collecting alms if it rains fast, but he is allowed to do so if it rains but little; but they must wear then an under and upper garment (31) During the Pag^usan, a monk who has entered the abode of a householder while there are single showers of rain, is allowed (when the rain ceases for a moment) to stand under a grove, or in his residence, or in the assembling-hall of the village1, or at the foot of a tree. (32) If before his arrival a dish of rice was being cooked, and after it a dish of pulse was begun to be cooked, he is allowed to accept of the dish of rice, but not of the dish of pulse. (33) But if before his arrival a dish of pulse was being cooked, and after it a dish of rice was begun to be cooked, he is allowed to accept of the dish of pulse, but not of the dish of rice. (34) If both dishes were begun to be cooked before his arrival, he is allowed to accept of both. If both dishes were begun to be cooked after his arrival, he is not allowed to accept of either. He is allowed to accept of what was prepared before his arrival; he is not allowed to accept of what was prepared after his arrival. (35) During the Pa^usan, &amp;c. (see 32, down to) tree; he is not allowed to pass there his time with the food he had collected be¬ fore. But he should first eat and drink his pure (food and drink), then rub and clean his alms-bowl,</p>
+<p>1 Vika&amp;griha. and, putting his things together, he should, while the sun has not yet set, go to the place where he is lodged; but he is not allowed to pass the night in the former place. (36) During the Pa^usan, &amp;c. (see § 32, down to) tree. (37) It is not allowed that there at the same place should stand together one monk and one nun, nor one monk and two nuns, nor two monks and one nun, nor two monks and two nuns. But if there is a fifth person, a male or female novice, or if that place can be seen (by those who pass) or doors open on it, then they are allowed to stand there together. (38) During the Pa^^usan, &amp;c. (see § 32, down to) tree. It is not allowed that there at the same place should stand together a monk and a lay woman, &amp;c. (through the four cases as in § 28). But if there is a fifth person, a Sthavira or a Sthaviri, or if that place can be seen (by those who pass) or doors open on it, then they are allowed to stand there together. The same rule applies to a nun and a layman. (39)</p>
+<p>14. During the Pajj^usan monks or nuns are not allowed to accept food, drink, dainties, and spices for one who has not asked them, and whom they have not promised to do so. (40) -‘Why has this been said, Sir?’ ‘Because one who collects alms for another without being asked for it, might eat them or not, just as he lists.’ (4.1)</p>
+<p>15. During the Pa^fusan monks or nuns are not allowed to take their meals as long as their body is wet or moist (42)</p>
+<p>‘ How has this been said, Sir ?’ ‘ Seven places which retain the moisture have been declared: the hands, the lines in the hand, the nails, the top of the nails, the brows, the under lip, the upper lip/ 304 But when they perceive that the water on their body has dried up and the moisture is gone, then they are allowed to take their meals. (43)</p>
+<p>16. There are these eight classes of small things which a mendicant ought diligently to perceive, observe, and inspect, viz. living beings, mildew, seeds, sprouts, flowers, eggs, layers, and moisture. What is understood by the small living beings ? The small living beings are declared to be of five kinds: black, blue, red, yellow, and white ones. There is an animalcule called Anuddharl, which when at rest and not moving is not easily seen by monks and nuns who have not yet reached perfection, which when not at rest but moving is easily seen by monks and nuns who have not yet reached perfec¬ tion. Monks and nuns who have not yet reached perfection must diligently perceive, observe, and inspect this. Those are the small living beings. (44) What is understood by small mildew ? Small mildew has been declared to be of five kinds: black, blue, &amp;c. There is a kind of small mildew which has the same colour as the substance on which it grows. Monks, nuns, &amp;c. (see § 44, down to) inspect this. That is small mildew.</p>
+<p>What is understood by small seeds ? Small seeds are declared to be of five kinds: black, blue, &amp;c. There is a kind of small seeds of the same colour as grain1. Monks and nuns, &amp;c. (see § 44, down to) inspect this. Those are the small seeds.</p>
+<p>What is understood by small sprouts ? Small sprouts are declared to be of five kinds: black, blue, &amp;c. There is a kind of small sprouts of</p>
+<p>1 Kswikd. the same colour as earth. Monks and nuns, &amp;c. (see § 44, down to) inspect them. Those are the small sprouts.</p>
+<p>What is understood by small flowers ? Small flowers are declared to be of five kinds: black, blue, &amp;c. There is a kind of small flowers of the same colour as the tree (on which they grow). Monks and nuns, &amp;c. (see § 44, down to) inspect them. Those are the small flowers.</p>
+<p>What is understood by small eggs ? Small eggs are declared to be of five kinds: eggs of biting insects1, of spiders, of ants, of lizards (or wasps) -, and of chameleons3. Monks and nuns, &amp;c. (see § 44, down to) inspect them. Those are the small eggs.</p>
+<p>What is understood by small caves or lairs ? Small caves or lairs are declared to be of five kinds: lairs of animals of the asinine kind, chasms, holes, cavities widening below like the stem of a palm tree, and wasps’ nests. Monks and nuns, &amp;c. (see &#36; 44, down to) inspect them. Those are the small caves or lairs. What is understood by small moisture ? Small moisture is declared to be of five kinds : dew, hoar¬ frost4, fog, hailstones, and damps. Monks and nuns,<sup id="fnref:p365-1"><a class="footnote-ref" href="#fn:p365-1">12</a></sup><sup id="fnref:p365-2"><a class="footnote-ref" href="#fn:p365-2">13</a></sup><sup id="fnref:p365-3"><a class="footnote-ref" href="#fn:p365-3">14</a></sup><sup id="fnref:p365-4"><a class="footnote-ref" href="#fn:p365-4">15</a></sup> &amp;c. (see &#36; 44, down to) inspect this. That is small moisture. (45)</p>
+<p>17. During the Pagfusan1 a monk might wish to frequent the abodes of householders for the sake of collecting alms. He is not allowed to go without asking leave of the teacher, or sub-teacher, or reli¬ gious guide, or Sthavira, or head of the Ga«a, or Gawadhara, or founder of the Ga«a, or whom else he regards as his superior; he is allowed to go after having asked leave of one of these persons (in this way): ‘ I want with your permission to fre¬ quent the abodes of householders for the sake of collecting alms.’ If he (the superior) grants per¬ mission, one is allowed to go; if not, one is not allowed to go.</p>
+<p>‘Why has this been said, Sir?’ ‘The teacher knows how to make good what has been done wrong.’ (46) The same rule applies concerning the visits to temples and leaving the house for easing nature2, or any other business, also the wandering from village to village. (47)</p>
+<p>18. During the Pa^fusan a monk might wish to take some medicine; he is not allowed to take it without asking leave of the teacher, &amp;c. (see § 47, down to) founder of the Gana; but he is allowed to take it after having asked leave of one of these persons (in this way): ‘ I want, Sir, with your per¬ mission to take some medicine,’ viz. so much or so often. If he, &amp;c. (see § 46, down to) wrong. (48)<sup id="fnref:p366-1"><a class="footnote-ref" href="#fn:p366-1">16</a></sup><sup id="fnref:p366-2"><a class="footnote-ref" href="#fn:p366-2">17</a></sup><sup id="fnref:p366-3"><a class="footnote-ref" href="#fn:p366-3">18</a></sup> The same rule applies if a monk wants to undergo some medical cure. (49) Also if he wants to do some exalted penance. (50) Also if he intends, after the last mortification of the flesh which is to end in death, to wait for his last hour without desiring it, in total abstinence from food and drink or in remaining motionless; also if he wants to go out or to enter, to eat food, &amp;c., to ease nature, to learn his daily lesson, to keep religious vigils—he is not allowed to do it without asking leave. (51)</p>
+<p>19. If during the Pa^usan a monk wants to dry or warm (in the sun) his robe, alms-bowl, blanket, broom, or any other utensil, he is not allowed with¬ out asking one or many persons to frequent the abodes of householders for the sake of collecting alms, to eat food, &amp;c., to visit temples or leave the house for easing nature, to learn his daily lesson, to lie down with outstretched limbs or stand in some posture. If there is somebody near, one or many persons, then he should say: * Sir, please mind this (robe, &amp;c.) while I frequent the abodes of house¬ holders, &amp;c. (see above, down to) posture.’ If that, person promises to do it, then he (the monk) is allowed to go; if he does not promise it, then he is not allowed to go. (52)</p>
+<p>20. During the Pa/^msan monks or nuns are not allowed to be without their proper bed or bench1. This is the reason: A mendicant whose bed and bench are not reserved for his own use, are low and rickety, not sufficiently fastened, without a fixed place, and never exposed to the sun, and<sup id="fnref:p367-1"><a class="footnote-ref" href="#fn:p367-1">19</a></sup> who is not circumspect in what he does, nor accus-. tomed to inspect and clean the things of his use, will find it difficult to exercise control; (53) but on the contrary, control will be easy to him. (54)</p>
+<p>21. During the Pa^fusan monks or nuns must always inspect three spots where to ease nature; not so in the summer and winter, as in the rainy season. ‘Why has this been said, Sir?’ ‘For in the rainy season living beings, grass, seeds, mildew, and sprouts frequently come forth.’ (55)</p>
+<p>22. During the Partisan monks or nuns must have three pots, one for ordure, one for urine, and a spitting-box. (56) Monks and nuns, who wear after the Partisan their hair as short as that of a cow, are not allowed to do so during the Paggusan after that night (of the fifth Bhadrapada); but a monk should shave his head or pluck out his hair1. Shaving with a razor every month, cutting with scissors every half-month, plucking out every six months. (57) This is the conduct chiefly of Sthaviras during the rainy season2.<sup id="fnref:p368-1"><a class="footnote-ref" href="#fn:p368-1">20</a></sup><sup id="fnref:p368-2"><a class="footnote-ref" href="#fn:p368-2">21</a></sup></p>
+<p>23. During the Pagj-usan monks or nuns should not use harsh words after the commencement of the Pa^usan; if they do, they should be warned; ‘ Reverend brother (or sister), you speak unman¬ nerly.’ One who (nevertheless) uses harsh words after the commencement of the Pa&amp;nasan, should be excluded from the community. (58)</p>
+<p>24. If, during the Partisan, among monks or nuns occurs a quarrel or dispute or dissension, the young monk should ask forgiveness of the superior, and the superior of the young monk. They should forgive and ask forgiveness, appease and be ap¬ peased, and converse without restraint1. For him who is appeased, there will be success (in control); for him who is not appeased, there will be no suc¬ cess ; therefore one should appease one’s self. ‘ Why has this been said, Sir?’ ‘ Peace is the essence of monachism.’ (59)</p>
+<p>25. During the Paf/usan monks or nuns should have three lodging-places; (two) for occasional use,<sup id="fnref:p369-1"><a class="footnote-ref" href="#fn:p369-1">22</a></sup> which must be inspected; one for constant use, which must be swept1. (60)</p>
+<p>26. During the Pa^usan monks or nuns should give notice of the direction or intermediate direction in which they intend to go forth for the sake of begging alms. ‘ Why has this been said, Sir ?’ ‘ During the Paj^usan the reverend monks frequently undertake austerities; an ascetic becoming weak and exhausted might swoon or fall down. (In case of such an accident the remaining) reverend monks will under¬ take their search in that direction or intermediate direction (which the ascetic had named them). (6i)</p>
+<p>27. During the Pa^usan monks or nuns are not allowed to travel farther than four or five Yo^anas2, and then to return. They are allowed to stay in some intermediate place, but not to pass there (at the end of their journey) the night. (62)</p>
+<p>Of those Nirgrantha monk? who follow, &amp;c. (see At&amp;rMga Sfttra II, 15, v end, down to) ... . these (rules regulating) the conduct of Sthaviras in the rainy season, some will reach perfection, &amp;c. (see § 124, down to) be freed from all pains in .that same life, some in the next life, some in the third birth;<sup id="fnref:p370-1"><a class="footnote-ref" href="#fn:p370-1">23</a></sup><sup id="fnref:p370-2"><a class="footnote-ref" href="#fn:p370-2">24</a></sup> none will have to undergo more than seven or eight births. (63)</p>
+<p>In that period, in that age the Venerable Ascetic Mahfivlra, in the town of R&amp;gagnha, in the Aaitya Guwasilaka, surrounded by many monks and nuns, by many men and women of the laity, by many gods and goddesses, said thus, spoke thus, declared thus, explained thus; he proclaimed again and again the Lecture called Paryushaw&amp;kalpa with its application, with its argumentation, with its information, with its text, with its meaning, with both text and meaning, with the examination of the meaning.</p>
+<p>Thus I say. (64)</p>
+<p>End of the Rules for Yatis.</p>
+<p>End of the Kalpa Sfltra.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0372.jpg" alt="Page 372 of the scan: a picture, a plate or a page with little text." loading="lazy" width="523" height="882">
+<figcaption><strong>Scan page 372.</strong> Page 372 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 356–372 of the <a href="https://archive.org/details/dli.ernet.30489">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p358-1">
+<p>I.e. after the afitra and artha paonuhts or the religious instruction in the morning.&#160;<a class="footnote-backref" href="#fnref:p358-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p359-1">
+<p>I. e. on whose belly, armpits, lips, &amp;c. hair has not yet grown. The last part is also explained: except an A^irya, teacher, ascetic, sick monk, and novice.&#160;<a class="footnote-backref" href="#fnref:p359-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p359-2">
+<p>PiAtfi is the reading of the commentaries.&#160;<a class="footnote-backref" href="#fnref:p359-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p359-3">
+<p>C£ AiSrdhga Sfltra II, 1, 7, [Skt.] 7. The definitions given in our commentary are the following: the first is water mixed with flour, or water used for washing the hands after kneading flour; the second, water with which squeezed leaves, &amp;c. are sprinkled; the third, water used for washing threshed and winnowed rice (tam/ula).&#160;<a class="footnote-backref" href="#fnref:p359-3" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p360-1">
+<p>AJaranga Sfttra II, r, 7, [Skt.] 8. The first is water used for washing sesamum, or, in Maharash/ra, husked sesamum; the second, water used for washing rice, &amp;c. (vrihySdi); the third, water used for washing barley.&#160;<a class="footnote-backref" href="#fnref:p360-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p360-2">
+<p>The commentator says that the body of monks who fast longer than four days is usually inhabited by a deity; this seems to denote, in our language, mental derangement as a consequence of starving oneself.&#160;<a class="footnote-backref" href="#fnref:p360-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p360-3">
+<p>Datti. The commentator does not explain this word. It seems to denote the quantity of food or drink which is given by one man.&#160;<a class="footnote-backref" href="#fnref:p360-3" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p360-4">
+<p>The one donation of salt is meant to make up the five donations to which the monk confines himself. But he should not reckon&#160;<a class="footnote-backref" href="#fnref:p360-4" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p361-1">
+<p>Samkhatfi, the word which, in the A^firfinga Sfitra II, 1, a, &amp;c., we have translated * festive entertainment.’&#160;<a class="footnote-backref" href="#fnref:p361-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p361-2">
+<p>Rain is here and in the sequel called rain-body, i. e. rain-drops considered as containing life, apkfiya.&#160;<a class="footnote-backref" href="#fnref:p361-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p361-3">
+<p>To render kaksha.&#160;<a class="footnote-backref" href="#fnref:p361-3" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p365-1">
+<p>Uddawja, mosquitoes, gadflies, bugs.&#160;<a class="footnote-backref" href="#fnref:p365-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p365-2">
+<p>Halika, explained by g/vhakokila, which I take to mean the same as grfhagolika, a kind of lizard; and vrahma«i, a kind of wasps, ditto, of lizards.&#160;<a class="footnote-backref" href="#fnref:p365-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p365-3">
+<p>Hallohaliya, which is declared by the commentator to be synonymous with ahi!o(/i, saraa'i, and kakkiWi. Of these words only sara&lt;/i is known; for it seems to be the same with Sanskrit sara/a or saraAi, ‘ chameleon, lizard,’ and Marathi sara/a, ‘ hedgelizard.'&#160;<a class="footnote-backref" href="#fnref:p365-3" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p365-4">
+<p>Hima/4 styanodaka/;.&#160;<a class="footnote-backref" href="#fnref:p365-4" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p366-1">
+<p>The whole of the seventeenth rule holds good not only for the rainy season, but also for the rest of the year (n'tubaddhakila).&#160;<a class="footnote-backref" href="#fnref:p366-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p366-2">
+<p>Viharabhdmi and viiirabhftmi, which in the Ai&amp;r&amp;nga Sfitra I have, according to the explanation of the commentary, translated&#160;<a class="footnote-backref" href="#fnref:p366-2" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p366-3">
+<p>places for study and religious practices.'&#160;<a class="footnote-backref" href="#fnref:p366-3" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p367-1">
+<p>The commentator translates pi//5a, ‘ stool,' and phalaka, 'bench;' they are of course not the property of the mendicant, but only temporally reserved for his use.&#160;<a class="footnote-backref" href="#fnref:p367-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p368-1">
+<p>After these words the text has pakkhiya £rova«&amp;, which is explained in two ways : i. every half-month the tied strings on the bed should be untied and inspected ; the same should be done with wicker-work (Pdavaraka ; cf, Hindi daurS, * basket*); 2. every half-month praya^itta should be made. The commentator Samayasundara says that these words are not connected with the preceding and following ones; their import (param&amp;rtha) should be learned from a well-instructed brother (gitdrtha). I think that pakkhiyd is not connected with paksha, ‘ half-month,' but with kejapaksha, ‘braid of hair, tresses;* the two words, or rather the compound, would in that case denote arrangement of (or in) tresses or braids, and relate to nuns who do not, as far as I know, shave their head. A precept for nuns is just what would be expected' at this place, after one for monks (drya) has been given.&#160;<a class="footnote-backref" href="#fnref:p368-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p368-2">
+<p>The last words are variously interpreted by the commentators. Therakappa is said to mean ‘old monks,’ for young and strong ones must pluck out their hair every four months. It usually denotes the conduct of ordinary monks, in opposition to the [Skt.] kappa; if taken in this sense, the whole passage is made out to mean that even one who, because of sickness of his scalp, is dis¬ pensed from tearing out his hair, must do it in the rainy season, for then the precept is binding both for (rinakalpikas and Sthavirakalpikas. According to the interpretation I have followed the words samva££Aarie vi therakappe are a sort of colophon to the rules 17-22, and indicate that these rules apply to Sthavirakalpikas, but not exclusively (v4), as some apply to (rinakalpikas also. The phrase samvaulMariya therakappa occurs also at the beginning of &#36; 6a, and has there a similar meaning.&#160;<a class="footnote-backref" href="#fnref:p368-2" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p369-1">
+<p>According to the commentary, they should ask each other the meaning of the Sfttras.&#160;<a class="footnote-backref" href="#fnref:p369-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p370-1">
+<p>I deviate from the interpretation of the commentators, who give veuv viyfi (or veu/ViyS v. 1.), which I have rendered' for occasional use,’ the sense of ‘ repeatedly.' But as they give s&amp;i^iya the meaning ' used,’ and as the practice justifies my translation, I am rather confident about the correctness of my conjecture. The practice, as related by the commentator, is this: The Upttrraya where the monks live must be swept in the morning, when the monks go out begging, at noon, and in the afternoon at the end of the third prahara; the other two Upfirrayas must be daily inspected, lest somebody else occupy them, and be swept every third day.&#160;<a class="footnote-backref" href="#fnref:p370-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p370-2">
+<p>And this only in case of need, to fetch medicine, Ac. In ordinary cases the third rule applies.&#160;<a class="footnote-backref" href="#fnref:p370-2" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="list-of-the-sthaviras.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 5. LIST OF THE STHAVIRAS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+5. LIST OF THE STHAVIRAS
+</div>
+</div>
+</a>
+<a href="index-2.html" class="md-footer__link md-footer__link--next" aria-label="Next: INDEX">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+INDEX
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
