@@ -1,0 +1,956 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-in-ernet-dli-2015-23367-text/introductory-lecture.html">
+<link rel="prev" href="errata.html">
+<link rel="next" href="lecture-ii.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=0342bceaf1"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTORY LECTURE - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introductory-lecture_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTORY LECTURE
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Hindu Law (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-hindu-law-british-courts-in-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE HINDU LAW / BRITISH COURTS IN INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+TABLE OF CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="list-of-cases-cited.html" class="md-nav__link">
+<span class="md-ellipsis">
+LIST OF CASES CITED
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="errata.html" class="md-nav__link">
+<span class="md-ellipsis">
+ERRATA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTORY LECTURE
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introductory-lecture.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTORY LECTURE
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introductory-lecture_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTORY LECTURE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="lecture-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. LECTURE II.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. LECTURE III.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. LECTURE IV.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. LECTURE V.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. LECTURE VI.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. LECTURE VII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. LECTURE VIII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. LECTURE IX.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. LECTURE X.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. LECTURE XI.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. LECTURE XII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. LECTURE XIII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. LECTURE XIV.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-xv.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. LECTURE XV.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introductory-lecture_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTORY LECTURE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introductory-lecture">INTRODUCTORY LECTURE<a class="headerlink" href="#introductory-lecture" title="Permanent link">&para;</a></h1>
+<h2 id="introductory-lecture_1">INTRODUCTORY LECTURE<a class="headerlink" href="#introductory-lecture_1" title="Permanent link">&para;</a></h2>
+<p>Subject—To whom</p>
+<p>Lectures—Divisions Object the t li«so applies—A Personal and not a Local Law—Characteristics of the Community—</p>
+<p>Castes—Present Position of Brahmins—Birth of Hindu Law—Its early Character—Its gradual Growth—The of the Schools—The five Schools of the</p>
+<p>Rise present day—The Influence on Hindu Law of its English administralion-^Tho manner in which that Influence is exercised— Its earlier and later Development compared— The Course pursued by the English—Tho necessity for reviewing their Administration—The Plan of this work. In the year 1868, the late Baboo Proaunno Coomar Tagore directed, by his will, that a</p>
+<p>Law-Professorship should be founded for the some purpose of delivering, yearly, within the town of Calcutta, and of subsequently place printing and one complete coarse of law lecpublishing</p>
+<p>Senate of the</p>
+<p>University of confided to the tures. Calcutta the duty of regulating the 'kind of law' which was pursuance wishes taught.</p>
+<p>the expressed by the founder, that some the Senate resolved branch of Hindu, Mahomcdan, or Anglo-Indian law should annually form the and that a subject, of these lectures,</p>
+<p>' should made annually definitive selection the Syndicate of the University, consultation with the Faculty of Law and the Professor,—such selection io made with a view the ultimate formation of a body of Institutes of Indian</p>
+<p>Law.</p>
+<p>accordance with the Resolution of the</p>
+<p>Senate that during year the first of the" existence of this Chair its labors are directed to the L*umt&lt; jubject so much of what Mr.</p>
+<p>the Hindu' law, or Macnaghten* calls that 'interminable and troubled ocean’ as can be usefully dealt with in a single course, bearing in mind that ‘cbmpleteness’</p>
+<p>is the of the founder, object and a 'body of Institutes ’</p>
+<p>is the design of the University,</p>
+<p>“ ^e outset, that I read the will of the testator, thw anj the Lecture*.</p>
+<p>resolution of the Senate expressive of a wish that these lectures should be devoted to the treatment of the subject selected in a manner which shall be practically</p>
+<p>The direction to publish given by the one, and useful. the design adopted and announced by the other, shew that the annual production of a systematic treatise upon some branch of law, rather than the task of aiding or directing is the duty imposed the labours of University students,</p>
+<p>And with respect to the upon the holder of this office. subject of the course, having regard to first year’s the intentions of the Founder and the Senate, I may define it to be the discussion of those rules or principles of law the present day which are applicable exclusively Hindus, and and acted upon by recognized are the</p>
+<p>Courts highest</p>
+<p>Justice established the</p>
+<p>English</p>
+<p>With</p>
+<p>Hindu Legislature and Government.</p>
+<p>law, may have been ages ago, or as it was originally declared by the ancient authorities, we have to do only as with</p>
+<p>The the ancient framework of an historic society.</p>
+<p>early</p>
+<p>Hindu lawgivers have been the precepts controlled by the vicissitudes of experience; aqd the rules of law, which«t the present day govern the lives and property of Hindus, depend partly upon the doctrines received by the interpretation of the sacred text, and various schools<sup id="fnref:p29-1"><a class="footnote-ref" href="#fn:p29-1">1</a></sup></p>
+<p>localities and are adapted to existing habits and —</p>
+<p>Lector* partly'upon the usages which haye obtained in particular classes or customs, subject to such modifications, changes and improvements, as have been, from time to time, introduced during last century by the action of the English Legislature the and the decisions of English Courts.</p>
+<p>to be introductory to a Divuiou- Perhaps,, in a lecture intended subject of this wide extent, it may be useful, so far only as aabject is consistent with the special and object in view, practical to refer to the social and historical aspect of the community, which is thus bound together by its own rules of law, and</p>
+<p>And marked off from the rest of the Empire.</p>
+<p>accordingly to point out to endeavour, the shall place, first whom the Hindu law applies and under what circuma man amenable stances then ceases look at the general characteristics of the community which is governed by</p>
+<p>; and lastly to trace the steps by which that law, as administered the present has day, been developed from the primeval code. With regard it must be recollected T« whom the first point, that the Hindu law has obligatory force only upon those appi**.**</p>
+<p>When who are Hindus both and by bjrth religion. a Hindu is converted to Christianity or to Mahometanism, and has shown, by his course</p>
+<p>. conduct after his conversion, what rules and customs has adopted, he from the trammels of Hindu law, and released is thenceforth governed by law and usage of the the class with</p>
+<p>And even which he has associated himself.* within the limits of that large community which is Hindu both by and birth religion, there is considerable scope for<sup id="fnref:p30-1"><a class="footnote-ref" href="#fn:p30-1">2</a></sup><sup id="fnref:p30-2"><a class="footnote-ref" href="#fn:p30-2">3</a></sup></p>
+<p>choice aa to the school of law by which Lvctuku personal the indi-</p>
+<p>For, os families or iti to be governed. vidual or the family individuals migrate from one country to another, they may choose whether they will retain the shasters and usages prevalent in the country which they leave, or adopt those which they find to be general in the country in which they settle* This freedom of choice, as the particular shasters governed, was which he was to bo or school of law declared to be the right of a Hindu by an early decision*</p>
+<p>Neither the situs of the property, of the</p>
+<p>Privy Council.</p>
+<p>owner, determines the law which nor the domicil of the rights. A Hindu may import into any country affects his to which he migrates the particular law of his own tribe, the governing circumstance to attended to in deciding is bound by what law In being intention^ as manithe<sup id="fnref:p31-1"><a class="footnote-ref" href="#fn:p31-1">4</a></sup></p>
+<p>porohit* ceremonies and lkvdrs feeted* by the</p>
+<p>..of the character after him, retains descendants usages, which he, his</p>
+<p>Whatever, therefore, may have been the case about him. formerly, and whatever may case now, where a be. the another, he Hindu passes from one native territory nevertheless can move from one district*to another, within the limits of British territories, and parry with him, as'a family and personal law applicable to his possessions, his has lived up to shasters under which he the rules of the</p>
+<p>Further than this, the doctrine* the time of his migration. is now that a Hindu so migrating must be established, contrary be shewn, to have brought presumed, until the with him and religious ceremonies and retained his all and consequently law of succession and of customs, the which more property associated with them.*</p>
+<p>This case when shewn to have especially the the family brought with it its own priests who continue their minisof a</p>
+<p>Although the presumption in favour trations. Hindu retaining the shasters of his birth, yet the principle affirmed by the Privy Council, that bos been definitively a Hindu may, if he chooses, change tUb shasters or school of law by which he wishes to be</p>
+<p>The real governed, f test 'to be by, what shasters the customs and applied marriages and funerals are conducted; rites of occasional<sup id="fnref:p32-1"><a class="footnote-ref" href="#fn:p32-1">5</a></sup> oi’ daily religious services may be changed without effecting Uijrwi a corresponding ‘change in a Hindu’s legal liabilities,* laid down is consistent with the theory</p>
+<p>-^e principle MuTnoT'a' local law.</p>
+<p>Hindu' law law, one that applies in its is a personal that various forms to individuals and families, and not to localities, and has been secured to Hindus chiefly because lectures must largely which extent these</p>
+<p>The designation describe)</p>
+<p>with associated their religion.</p>
+<p>is derived from the names of proof the different schools it is common to allude to Hindu law as current vinces, and</p>
+<p>Such phraseology is no doubt in a particular province. sufficiently accurate for ordinary purposes, for, as a general rule, those resident in a particular locality follow the same shasters; but nevertheless is erroneous, far as it df a law whose operation conveys the notion is confined</p>
+<p>There are at this moment numbers to particular localities. of Hindus resident in Calcutta who are governed by the to the school of Benares or of Mithila, and law according possible that all five schools of Hindu law may quite be current, in the sense of being applied, in any one pror Is personal, and not local. A Hindu</p>
+<p>Hindu law vince. may throw it from him altogether by changing his religion* and he may choose to adopt it in any one of its various a Hindu by</p>
+<p>But forms.</p>
+<p>long birth retains the is amenable to Hindu law in one form Hindu religion, ho or other, whether he wishes it or not, Now, with regard to the community, it remains at the Characterit was at the time of Menu, an aggrecMnmu-^ present day what n,ty</p>
+<p>With such gation of .llumlies rather than of individuals. a people as to some extent with the inhabitants of modern<sup id="fnref:p33-1"><a class="footnote-ref" href="#fn:p33-1">6</a></sup></p>
+<p>is the normal condition of the rights &gt;*»“ Russia, co-ownership</p>
+<p>Commensality and co-ownership property.</p>
+<p>are the characteristics of Hindu family life, and the village community is a social expansion of the, domestic political or institution. Individual will and energy are checked by the influences at work in a society by far the largest portion of which rests on a basis of joint responsibility for most of the duties of life, and flfaioh sinks the rights of each one in the aggregate claims of the</p>
+<p>Such influences, family. combined with those of climate and soil and of the peculiar religious observances, which fix in successive generations a sense of dependence upon those who may come after them world, may regard to their in the future fate readily account for the stationary condition of the society. A permanent literature^' however, and an original jurisprudence secure to it the respectful appreciation of the world, notwithstanding the absence of that progressive development ideas and institutions which the pride of western nations, and associated with their of advancing ideas thousand years of Hindu history</p>
+<p>In three civilization. there are but few changes to be observed in their social</p>
+<p>The most important one condition.</p>
+<p>to be noted is the advance which was made in Bengal three centuries ago, by which a large population waa*emancipated from the worst trammels of the communal System, #nd the separate rights of the individuals^ were preserved from total dependence upon the joint right of the aggregate family. Besides the</p>
+<p>.fact of co-ownership being the prevalent Cute*, condition of the rights of property, there is* the other leading feature of Hindu society which has powerfully influenced its notions of the rights of persons, and that is the particular manner in which it has divided itself into LBcrtte four great castes.</p>
+<p>There is nothing singular, so far aa the in a great community being ancient world is concerned, divisions, by parcelled out to the principles reference</p>
+<p>The sinof religion, "of war, of industry, and servitude. gularity of the Hindu wide "and lasting is the division separation between the three higher classes and the lowest, religion, banin every thing which pertains to the law,</p>
+<p>** Sudras and habits of ners, customs, have, the life. course of Hindu history, risen to be kings, bnt their place in the social system is that they servants of the are the other classes, especially of the Brahmins.</p>
+<p>In religion they nre declared to be incapable of regeneration, in the sense in which that term is understood when applied to the three twice-born classes. A Brahmin, according to Menu, may</p>
+<p>Sudras, dr read the Vedas even not perform sacrifice for a&#36;ain, may to himself in their presence.*</p>
+<p>. Sudras, not taught nor instructed in the mode the law,</p>
+<p>Until a twice-born man is invested with the expiating sin.</p>
+<p>class, he must not pronounce any sacred text, Bigns of his except what ought to be used in obsequies to an ancestor since he is on a level with a Sudra before new- birth his from the revealed scripturef..</p>
+<p>Practices forbidden to the</p>
+<p>** unfit twice-born are afterwards classes for cattle” expressly permitted to Sudras, to whom servile attendance highest duty4 is prescribed as .their the course of shall have to point out in what respect tjfese lectures, I Sudras at the present day are actually governed by different “ reek of the Hindu laws from those which apply to the<sup id="fnref:p35-1"><a class="footnote-ref" href="#fn:p35-1">7</a></sup></p>
+<p>i*tmian</p>
+<p>Of the classes, it is sufficient to community.</p>
+<p>other three a common stand upon some say that they respects privilege or duty the common since they have footing, through a of studying the Vedas and also of reaching succession of elaborate ceremonies terminating in marriage, the distinction of being regenerate or twice-born. The Brahmins are said to have attained at the revolution, TVcwnt position of which was coeval with the first promulgation of the lnsti- Brahmins,</p>
+<p>Menu, rank which they have that prominent tutes since, and which under all dynastic changes retained ever</p>
+<p>They religion and secured their authority in legislation.</p>
+<p>and have form the exclusive right sacerdotal class the of performing religious and ceremonies and of sacrifices administering the rules of caste.</p>
+<p>Strictly speaking they are prohibited from die pursuit of gain, and should devote the work of themselves and charity religion, so that ultimately by penance and religious contemplation they may be absorbed into the divine essence.</p>
+<p>That, however, has long since become an exploded theory, inapplicable to age; apparently upon the circumstances of the present principle enunciated by some Hindu law officers of the the Sudder Court</p>
+<p>They laid it down in a part-</p>
+<p>1825.</p>
+<p>Brahmin nership between wine suit merchants, that according to the shasters it is not proper for Brahmins to</p>
+<p>“ If, however,” they said, “ two Brahmins* trade in wine. have acquired wealth by matters prohibited by the shasteys, the share of each in the said wealthr is equal.”</p>
+<p>It was immediately held punishment that the of Brahmins for* dealing in wine, and therefore in anything else,, was not a matter for the consideration of a</p>
+<p>Court;</p>
+<p>Civil which<sup id="fnref:p36-1"><a class="footnote-ref" href="#fn:p36-1">8</a></sup> Lmofec accordingly deala with Brahmin traders precisely on the same footing of any other deals with traders caste. The functions of the Kshatriyas, or second class, belonged, from the first, more exclusively to this world ; and oriwarlike and manly caste, were the ginally they, the leaders and</p>
+<p>The Vaisyas, rulers of the community. third class, included the industrious portion of the population,—the husbandman, the tradesman, the artificer, all whose common object was gain without the duty of service. With the two lowest regard classes that existed are now Menu’s time, they re-placed by a considerable number of castes,* which to a great extent coincide with</p>
+<p>In the neighbourhood of Poona, Mr. the different trades. Elphinstone says, there are about 150 different castes, and</p>
+<p>They maintain their in Bengal they are very numerous. divisions, however obscurely derived, with great strictness. Although the Kshatriyas were originally possessed of Birth of Huuiu i*w.</p>
+<p>and held in their hands the</p>
+<p>BUpreme power, exclusive authority of Government, yet the birth of Hindu law is supposed to have taken at a date subsequent to the place from them supremacy to the Brahmins. transfer of the The which transfer took effected place revolution this under Parasurama, who have combined appears the* other three classes together in revolt against the arbitrary ruling, caste.’ He and oppressive measures of was the of Bhrigu, well known as the first promulgator ggandson the Institutes of Menu. The power of the Kshatriyas was shattered in the struggle, and although ,they retained which the Brahmins refused exercise^ the viz., that class assumed executive, the sacerdotal functions of the<sup id="fnref:p37-1"><a class="footnote-ref" href="#fn:p37-1">9</a></sup></p>
+<p>not Mnou the supremacy, which they thenceforward, although</p>
+<p>1 both religion and the — always in the same degree, retained,' work of legislation being exclusively under their control. And as pointed out by Mr. Maine in his work on Ancient Law* f&lt; the. religious oligarchies of Asih, either for their own guidance, or for the relief of their memory, or for the instruction of their disciples, seem have cases all ultimately embodied their legal learning in a code, but the and opportunity of increasing consolidating their influence was probably too tempting to be</p>
+<p>Their resisted. complete monopoly knowledge of legal appears to have enabled them off on the world to put not collections much of rules actually observed as of the rules which the priestly order considered proper</p>
+<p>The observed. Hindu Code, tlte law of Menu, which is certainly called Brahmin undoubtedly many compilation, enshrines of the Hindu genuine observances race, but the opinion of the best contemporary orientalists is that it does not, as a whole, represent a set of rules ever actually administered in great part an</p>
+<p>Hindustan.</p>
+<p>ideal picture that-which in the view of Brahmins ought to be the law.”</p>
+<p>that Menu, like Moses, is the its early It must be remembered ch*rsctw'</p>
+<p>system of law rather than of a re-author of a revealed</p>
+<p>Inspired priests were the vealed religion.</p>
+<p>legislators for the people, and the religious, moral, and civil duties of men were mixed'up together with little distinction.</p>
+<p>While the.</p>
+<p>based upon decalogue the indivisible unity of moral religious *^uty,*the Hindu and legislators originally sumed the indissoluble connection of the civil .and reli-</p>
+<p>The of mankind. gious obligations total separation Lkctukk law from those who derive however religion, familiar to their law from Rome and feudal customs, and their religion from .Palestine, was unknown, and would have been rejected by the religious oligarchs who, in framing minute rules conduct and continual for Hindus, were ceremonies own careful things preserve all their collective supremacy and individual influence. Hindu law was originally proclaimed emadirect</p>
+<p>^ That* from</p>
+<p>Immutable nation</p>
+<p>Power,”</p>
+<p>the</p>
+<p>Deity.</p>
+<p>Menu, “ having enacted says the</p>
+<p>Code of so-called this to me laws, himself taught it fully beginning the and afterwards taught</p>
+<p>Marichi the nine other holy</p>
+<p>Then Bbrigu, great and wise, having been sages.</p>
+<p>by Menu appointed promulgate his laws, addressed i lie Rishis wMk an affectionate mind, saying</p>
+<p>“ IlearP’f all Vajuuvaikya is described the also introduction to his own as delivering precepts to an audience</p>
+<p>Institutes his assembled ancient philosophers the province</p>
+<p>He gives the names of twenty sages who Mithila.</p>
+<p>contriwork</p>
+<p>The buted the legislation.</p>
+<p>tenth century is the elate which is approximately before the Christian era it were, of the Hindu assigned to this re-constitution, community the separation of the legislature from the complete of law and executive, and the fusion religion, of which were thenceforth promulgated and both admi-</p>
+<p>The law tjms nistered by the same class.</p>
+<p>derived was of entire Hindu universal application the community.<sup id="fnref:p39-1"><a class="footnote-ref" href="#fn:p39-1">10</a></sup><sup id="fnref:p39-2"><a class="footnote-ref" href="#fn:p39-2">11</a></sup> Brahmins, though possessed of the</p>
+<p>Lmtubk legislative and judicial were</p>
+<p>The reduced a secondary functions, position. Rajpoot kings were supreme their dominions, and the Brahmins, as nominal legislators, were compelled to obey a</p>
+<p>And under these circumstances it is conjecsuperior will. tured that the various schools of law arose which prevailed in India before the Mahomedan conquest. The earlier Rishis delivered their precepts to the entire growth.</p>
+<p>The community.</p>
+<p>commentators addressed themlater localities, and inhabitants of particular the selves respectively put upon the gloss which they ancient the texts of which they treated, they may have been guided or by attention to wishes of the reigning -power, the the usages which had obtained the particular districts</p>
+<p>Thus the of the during the of ages.</p>
+<p>authority lapse wherever his ‘work was modern commentator, received, due the supersede the reverence earlier carao</p>
+<p>The most instance afforded striking this sage.</p>
+<p>His through-</p>
+<p>Yajnavalkya.</p>
+<p>the fate</p>
+<p>Institutes, of the highest and most sacred authority, out</p>
+<p>India, are</p>
+<p>The Mitakshara admitted and recognized everywhere. a commentary upon these</p>
+<p>Institutes less than</p>
+<p>1000 years old, composed by a hermit named Vijnyaneswara;</p>
+<p>and universally accepted by schools, even by that of all the Bengal, except that far controlled pcliool upon various points by what the followers of that school the work consider the superior authority</p>
+<p>„ The Mitakshara is perbape the most cele- Jimutavahana. brated and the most widely authoritative treatise or comexistence on the work mentary in the ancient sages. The Dayabhaga, on the other hand, acknowledges equally, with the Mitakshara, the authority the</p>
+<p>Institutes</p>
+<p>; but at the same time its doctrines are upon Lbctukk Yajnavalkya of persons and of several essential' points in the law both property widely different from those of the rival treatise.</p>
+<p>is the wbrk* of Jimutavahana, who appears have tnan</p>
+<p>Vijnyaueswara, but than flourished later earlier Raghunandana, and who therefore must have composed his work, according to Mr. Colebrooke,* at a date somewhat earlier than the beginning of the sixteenth century. The process by which in Hindu law have the' changes tSeschooL primarily by been the growth effected particular districts of particular usages, which appear to have always been respected, unless plainly repugnant to law.</p>
+<p>Yrihasof Hindu pati, early in the development jurisprudence, laid down that “ immemorial usage legalizes any practice,” and “ a decision must not be made solely by having recourso if no decision were to the letter of written codes;</p>
+<p>since made according the rcasou of the law, or according to be a failure of justice; ” immemorial there might usage,'} and again, “ a man should not neglect, the approved customs of districts,! the equitable rules of his family, or the particular laws of his race;—in whatever country, whatever usage has passed through successive generations, let not a man there disregard it ; such usage is law in that country.” “ Reason and justice are more to regarded mere than texts, and wherever a good custom exists, it has the force of law.”§ When commentaries so widely different in their character and in the principles which they enforce, asuthe Dayabhaga<sup id="fnref:p41-1"><a class="footnote-ref" href="#fn:p41-1">12</a></sup></p>
+<p>Lector* and the</p>
+<p>Mitakshara, nevertheless both assume that they of them, imaccord with the ancient and arc each writ, plicitly obeyed as the expositors of the revealed faithful or remembered wisdom obvious that antiquity, Hindu law lias proved capable of a certain variety its development without departing from that which the orthodox followers of Menu will recognize as a faithful simili-</p>
+<p>The commentary, tude to its as time goes earliest form.</p>
+<p>turn, who unite its own commentators in on, finds its the reverence which is due, but not in the meaning which the work which they expound.</p>
+<p>There are they attach grosses and commentaries, for instance, on the Mitaksliara&gt; which are received by different schools, which nevertheless</p>
+<p>“ Hindu acknowledge the supreme authority of that work. law,” according to Mr.</p>
+<p>Colebrookc, in the paper written first volume of Sir Thomas by him, and appended to the Strangers work, “ is to be sought primarily in the institutes sages ; the true - or collections (sanhitas) attributed to holy authors, whoever these were, having affixed to their compersonages, such as Menu, positions the namgs of sacred</p>
+<p>They Yajnavalkya, Vishnu, Farasurama, Gautama, received by Hindus as authentic works of are implicitly</p>
+<p>The rules of interpretation, he adds, these personages.”</p>
+<p>the Mimansa, which is a disquisition on are collected in proof and authority of precepts, and as a considered branch of philosophy; being properly the logic of the law. The Mimansa and the Vedas are studied in the chiefly south of India, while in Eastern India, e., in Bengal and Behar, the dialectic philosophy or Nyfyi is more consulted, and relied on for rules of reasoning and there interpretation upon questions of law as well as upon metaphysical</p>
+<p>“ Hence," Mr. Colebrooke proceeds, “ have arisen topics. Lacvmu two the same principal schools, which, construing text upon variously, deduce, some important points of law,</p>
+<p>They different inferences from the same legal maxims. are sub-divided by further diversity of dootrine, into several more schools or sects ofjurisprudence, which having adopted for their chief guide a favourite author have given currency countries, or among to his doctrine in particular distinct Hindu nations.'*</p>
+<p>The schoolof Benares is chiefly governed by the Mitakshara, whose authority is fortified by the works of Mitra Misser and Kamalakara, the Viramitrodaya being the most celebrated amongst them. ^ve sch°°lH Of Hindu law exist, at the present day, viz., “ciiod'il^of the ufcsent the</p>
+<p>Bengal,</p>
+<p>Maharatta</p>
+<p>Mithila,</p>
+<p>Benares, and</p>
+<p>Dravida</p>
+<p>The Dayabhaga, with its recognized commentaries schools. the Dayatatwa and</p>
+<p>Dayasangraha, the are the peculiar authorities of the school of Bengal.</p>
+<p>In Mithila, the Yivada Chintamani and other works are especially followed. the Madras</p>
+<p>Presidency, the Mitakshara and the</p>
+<p>Smriti Chandrica, and the Madhavya ; and in the territories of Bombay, the Mayukha and the Kaustubha treatises are of</p>
+<p>The Dattaka Mimansa and the Datleading importance. taka Chandrica are the standard authorities on the law of adoption, the latter being preferred in Bengal upon points in which</p>
+<p>Each they school differ.</p>
+<p>has, therefore, the authorities which it adopts as of peculiar and special weight. Books which are thus adopted by one school may be, and consulted by the other schools, when they do not conare, tradict the special doctrine of the rival sect.</p>
+<p>Upon points of Hindu law, which are of general application, the authorities of any school may be indiscriminately so long cited, as they do not contravene rules of law which have the obtained in a particular province.</p>
+<p>"We have, exclusively for the sources of the Hindu law, as admiuisaccordingly, in Hindu territories, the old tered traditional authorities, commentators, the approved customs of the authoritative districts, and where dll these fail, the exposition of law by learned Brahmins, who are the repositories of legal science and religious knowledge. But when we have to enquire what is the Hindu law, as The now administered by English Courts of Justice, and cur- Hindu la#’</p>
+<p>territories, wc must the present dav rent at</p>
+<p>British tttuninibtraascertain what has been of English rule, and tion - eiTect the the changes effected in Hindu law by the enactments the English Legislature, and by the doctrines which have grown up, from time to time, in the English Courts, and originally founded upon the opinions which, of pundits,</p>
+<p>The action of the English have obtained the force of law. Legislature and Courts for nearly a century has powerdevelopment of Hindu influenced the law, but fully less Hindu is none the e. s law law, applicable exclu* sively to Hindus, because it has been from time to time moulded and fashioned to tpeet the changing circumstances in which the community has been placed.</p>
+<p>The difference the Mahomedan and between the</p>
+<p>English treatment of subject race was simply</p>
+<p>Mahomedans, the that the far as we know, adopted their usual course of ignoring religion of those whom customs, and altogether the law, they conquered, while the English allowed to them the free religion, and undertook exercise their and learn administer, and subsequently to expound and develop their</p>
+<p>Its administration by an alien race would, no doubt, law.</p>
+<p>the history of the law of any crisis people that</p>
+<p>And with regard</p>
+<p>Hindus, ever it has had existed. this considerable result, which has not been without great Lkotuhk influence, that it separated, at once and widely the functions of the judge and of the priest; and terminated the influence or at least the ascendancy of the oligarchy religious which up the knowledge time had monopolised that and</p>
+<p>The the administration severance the law. secular from the ecclesiaaticaLauthority, in the administration of justice, is an important epoch in the history of that</p>
+<p>From that time the principles of religion administration.</p>
+<p>upon and law enjoined grounds, the religious rules enforced by temporal sanctions, as necessary to the well-community, have a tendency to separate and being of the grow and tendency doubt, been apart;</p>
+<p>that has&gt; encouraged and enforced by the action of the English Courts</p>
+<p>They respect to Hindus.</p>
+<p>themselves cannot said to have been entirely unconscious of the separable nature</p>
+<p>The of religious, moral, and legal rules and prohibitions. Bengal in advance of the school, in this respect at least, other schools, has given many it. had begun to proofs that what between appreciate the the distinction</p>
+<p>.jurist* modern</p>
+<p>Europe vinculum juris and the refer the</p>
+<p>The of factum raid which vinculum pudoris.</p>
+<p>doctrine school, was grounded upon has long obtained in that the distinction between rule of morality and the the rule of</p>
+<p>And breach positive prohibitions Jaw.</p>
+<p>often legalised by the doctrines of that school, the ground, though that it has not apparently, sinful, involved the</p>
+<p>Every man, violation of any legal right.</p>
+<p>for example, his own have proprietary right declared the full</p>
+<p>It follows that he has a legal right deal acquisitions.</p>
+<p>But a precept is given that, with them as he pleases. the distribution, a man should show an undue not pre-individual member</p>
+<p>The to any of his family. ference deal &gt;wMi as he</p>
+<p>L*rn.i« the one legal right of property his is paramount to the’ moral right of the pleases other to</p>
+<p>The moral considered the precept distribution.</p>
+<p>“A fact,” it is may be infringed, but the law is not broken. said in an apothegm, which truth enunciates the later of a separation between moral and principle legal duties, a maimer which shews that the limits of its application carefully considered, “ cannot be altered by had not been a hundred</p>
+<p>This dictum never been has allowed texts.” to excuse the breach of any but purely moral obligations.</p>
+<p>the Bengal indicate a Tin)</p>
+<p>doctrines school consiadvance in the development of Hindu jurispruderable</p>
+<p>Without pretending to break away from, dence. nore, the authority of the the founders of earlier sages, distinctly assert the superiority of that school legal moral duties in the eye legislator, and begin of the the between religion and law.</p>
+<p>They further break separation in upon the old communal system of property, and insist separate personal and upon proprietary the of the rights individual in a manner which innovates upon the old theory</p>
+<p>The authority of the old and practice of joint family life.</p>
+<p>felt by the nation for its inspired texts* and the reverence sufficient to impede the ^lawgivers, were not influence advancing to prevent civilization, or the introduction</p>
+<p>They serve these two important changes.</p>
+<p>to indicate in which law</p>
+<p>Iliudu the direction has manifested a natural tendency to develop itself* that v" mnn»«* to., consider what has been the effect upon</p>
+<p>It remains law, of its administration, improvement and extension within ilirtuWIM 1R</p>
+<p>Besides the authorities to w!.»mh</p>
+<p>( have 0XrR the last century. already referred as the sources of that law, there have been during established, the century, last successive legislatures which have possessed the right and the authority to pass laws for the Hindu as well as the other communities</p>
+<p>And existing in the</p>
+<p>British in India.</p>
+<p>further territories there has been that legislation which results from virtual particular machinery whWh has been the working of the provided for the administration of justioe.</p>
+<p>It must always remembered the English that courts are not foreign courts administering Hindu law as a foreign law, taking in each case independent evidence as upon a question of fact,</p>
+<p>They what that law courts of the country, are the to Hindus, who administering are the natives of the terriestablished, their own iu which tory their jurisdiction rules of law,—the knowledge of which is as much supposed is the knowledge to reside in the breasts of the judges as empowered to of any which they other legal rules are</p>
+<p>The decisions which have been made, the doctrines enforce. which they establish, and of property and conthe rules duct which have been acted upon for several generations, whether or not they can be shown to conflict with the ancient authorities, must be primarily attended to in order to asceris now the law by which Hindus arc governed, tain what and to which they are entitled and amenable, which the</p>
+<p>“ I* have always undercourts arc bound to administer. stood,” said Sir Henry Seaton, “that the law of a people in the mere text of its code, which was found not can never be more than the it, but foundation in the has prevailed under it, which may often be practice which it, and even in some cases opposed to it.” inconsistent with English judges have played an important part in extending and improving that law;</p>
+<p>for although the courts started<sup id="fnref:p47-1"><a class="footnote-ref" href="#fn:p47-1">13</a></sup> in theft* career with the theory recognized by the legislature</p>
+<p>Lecture that Hindu jurisprudence was a separate system, which was to be preserved to Hindus by virtue of what was tantamount to a solemn compact with them that system</p>
+<p>; yet was never dealt with a foreign system, but one which judges were bound to ascertain with such assistance from pundits, or otherwise as they couhl find, and administer os part of their own system.</p>
+<p>The result is, that the Hindu inhabitants of these to the same territories are entitled advantages, or exposed to the same disadvantages, which the subjects of the Crown from the peculiar accrue to all working of the judicial machinery provided by</p>
+<p>English Rule, and which is in operation throughout country the subject to that Rule,</p>
+<p>It is that, as years roll by, a substanis established by five system of jurisprudence cases, and from law reports—capable of expansion—rusting extracted upon principles which are supposed to apply to all combinacircumstances, and growing with the tions of therefore growth of society. The analogy between which forms the case-law, so iw earlier and the body dcwioplarge a portion of</p>
+<p>English jurisprudence, innit the Romans under the name compart, of law which was known of “ respansa prudenturn” has already been pointed out.* latter u consisted of The glosses on authoriexplanatory and they were exclutative written documents, first collections of. opinions, interpretative of the Twelve sively Tables.” The decemviral law remained in theory supreme, as much revered as the revealed scriptures of the Hindu. Tho responm prudentum were supposed to bo at any time subject to revision in so far as they departed from the letter ftee Maine’s Ancient Law, p Lkctubb of the ancient code but practically they overruled the law, and guided it, as it were, through a process of self-</p>
+<p>Hindu</p>
+<p>English had development.</p>
+<p>law, long before the any pursued, though thing do with slight degree, a similar career to that which awaited Roman and English jurisprudence.</p>
+<p>There was ancient code, the people, revered as the word enshrined in the hearts of the of the Most High, abounding with minute formalities, and rites and the observance of various ceremoprescribing</p>
+<p>Then came the docnies and of moral and social duties. trines of the commentators, and formation the the authority upon various all of which rested schools, their an assumed conformity with text ; which they the’ ancient nevertheless superseded to such a degree that it has become</p>
+<p>Council, “not words of the Privy necessary the much to enquire whether a disputed doctrine is fairly deducible from the ancient as to ascertain whether authorities, been which has received the particular school governs a particular district, and has there been sanctioned by usage.”* Thus far in the of development was the process past, that the later of the practical lawyer of one period gloss varied or abolished the rule of the</p>
+<p>The earlier legislator. next stage was at the time when the benefit and the burden of their own laws were secured them by the English</p>
+<p>From that time Government.</p>
+<p>must these laws either be confined for ever within limits of ancient texts and the the subsequent commentators, or English legislation, whether actual or virtual, must be the source of changes.</p>
+<p>The actual legislation has hitherto proceeded with the consent v, Mutu Ramalinga Ssthupathy. 1 B. L.<sup id="fnref:p49-1"><a class="footnote-ref" href="#fn:p49-1">14</a></sup></p>
+<p>either by of Hindus, recognising the necessity of their or by convincing themselves that the innovation, their is but a return to their more ancient change usages* that way considerable improvements have been made;</p>
+<p>witof the Hindu widow iii Hindu sorely, ness the position which* under English has been rule, entirely altered without proportionate results on the whole character of that and on society, the relative rights individuals Then with regard which to the virtual legislation have referred, it must, if it is to proceed with a due</p>
+<p>« ogard to the welfare of the community, be guided upon disputed points, quite as much by a consideration of what is consistent with the rules which lias itself enforced from time time, and of what, having regard to the social changes brought about- by changing thereby either effected and as by attenexpedient circumstances, reasonable, words</p>
+<p>Those to the exact the older doctrines. tion for their support, and consistent usage doctrines require when authority of the the usage varied, the doctrine early Hindu under decays;</p>
+<p>for even, the system, clear proof of usage outweighed written text of the the law. At least one instance of a Hindu law, which striking come down to us from not derived from the shasters, has Mahomcdan times.</p>
+<p>refer to the right of pre-emption which is recognized by Hindus in some parts of the country, on the ground of cusjom, and is considered by them governed in all respects by Mahomedan law.*</p>
+<p>Its origin and qnd which the rules restrictions exercise affect its are purely Mahomedan ; but where the custom prevails, is part of Hindu law as completely the ruling of au<sup id="fnref:p50-1"><a class="footnote-ref" href="#fn:p50-1">15</a></sup></p>
+<p>And the Lkwur* English longer a ruling</p>
+<p>Court.</p>
+<p>doctrine, it may however much from the written text, differ enforced by the Courts, and conformed to by the community, whether by its becomes, the greater authority force its a precedent under a purely English system, or as the parent of usage under the Hindu system. The course In regard to the earlier sources of Hindu law, the efforts pursued by UieKupiish. 0f translators have given us access to the Code of Menu, and to of such the leading treatises later authorities as</p>
+<p>Nanda Pandita, Dcvanda Vijnyaucswara, Jimulavahana, and</p>
+<p>Various digests were compiled by Bhatta, others.</p>
+<p>native lawyers by order of sucmost the learned the</p>
+<p>Govemors-Gencrol, consisting of texts cessive attributed that by to the ancient the which, legislators;</p>
+<p>last Jagannatha, was, at the beginning of this century, translated by Mr. Colebrooke.</p>
+<p>Finally there are the celebrated treatises</p>
+<p>Thomas Strange and two Macnaghtcns, and the</p>
+<p>.Sir to which the collection of the opinions, great weight has ascribed, of Mr. Sutherland, Mr. Colebrooke always been and Mr. Ellis.</p>
+<p>Forty years have elapsed since their united efforts placed a knowledge of the Hindu system within the reach of English Judges.</p>
+<p>During that time the superior Courts of Calcutta, Madras, and Bombay, and in the last</p>
+<p>Privy</p>
+<p>Sovereign, have been the</p>
+<p>Council of the resort, the work engaged, from time time, of extending, modifying, improving, and authoritatively declaring the rules of law, which at the present, day bind Hindu society</p>
+<p>, Whether those together iu the British territories iu India.</p>
+<p>the minds of those who have engaged in decisions satisfy what I may call antiquarian researches upon the subject, is a matter upon which it is unnecessary and useless to specu-</p>
+<p>For the practical purposes of life, whether in regulate, lating their conductor dealing with their property, Hindus</p>
+<p>Uctuiuc</p>
+<p>The law of their shasters — cannot escape from those rules. has been administered to them by a power which is bound to treat them as free British subjects, and which advisedly endeavours to distinguish between their religion and their law. In the course of the virtual legislation to which I have The referred, numerous points have been warmly discussed, anu many of them finally decided ; but although decision has i” miuSxa-</p>
+<p>Uon ’ not always silenced controversy, I think I may take the law it, when once it has been definitively laid down.</p>
+<p>find But it is of the very nature of such a system that a body of law ia, as it were, built up piecemeal, elucidated point by point, possibly without much method or consistent treat-</p>
+<p>And ment.</p>
+<p>a review of the various decisions, so far as I have had them, by the</p>
+<p>Courts of the three access Presidencies and by the Privy Council, leads to the belief that the subject of Hindu law may, with advantage, be once more dealt with as a whole.</p>
+<p>impossible to reconcile all the decisions which have been made, but possible, to subject them to some method and arrangenevertheless, ment and to deduce from them some guiding principles.</p>
+<p>that Hindu law sometimes contended still and that any addition to matter of antiquarian research, authprities and any our knowledge of the ancient fresh construction of them which ingenuity can support, should in the laws as they are now make a corresponding change</p>
+<p>But the compact which, administered.</p>
+<p>the spirit under the auspices of Warren Hastings, was entered inljg the Hindu com-</p>
+<p>English Government and between the munity be consulted, it will be found that although Hindus were to be, to a great extent, governed by a personal law yet they were incorporated on equal terms* of their own, Lectori with other sects and classes into one vast community, with some portion Of its law in common, and under a common government, legislative power and administration of justice. In securing to them the observance of their shasters ns their right, it never could have been intended that their laws and usages should be for ever stereotyped and imposed upon them os an unalterable obligation, by a power which was to be incapable by its own compact of altering modifying them</p>
+<p>There might occasion require. must, in the ordinary course of things, be some room for their gradual growth and their constant adaptation to the changing circumstances of time and society. The most principle upon which equitable enforce The plan to this their laws with reasonable immunity from such of them as work. may, from time to time, become unsuited contheir the course which Hindus themselves to pursue dition, had commenced, and which consistent with our own, viz. to distinguish between legal and religious obligations, and and separate the legal religious aspects of their</p>
+<p>Religion should be left os much as institutions.</p>
+<p>possible modified by surrounding to rest upon opinion and to bo spirit and meaning of the within the influences. arrangement made, that the performance of the ceremonies and duties of religion should neither prevented free, has been often the nor indirectly (as too case)</p>
+<p>enforced.</p>
+<p>accordance with the tendency and the later teach- It is in ing of Hindu to consult religious doclegislators their the rights which spring out of, trines in order to ascertain or are founded upon and limited by them, but not for the any enforcing</p>
+<p>The actively obligation. purpose authority of religion and priests may be left to support itself ^without the indirect protection afforded by English Courts the rigid celebration jof sacrifices and cere- Lamma insisting upon monies as essential to</p>
+<p>It is not always easy oiril rights. to draw the one hand line between securing on the Hindus their usages as their rights, and on the other hand continuing to impose them as burdens while they are or</p>
+<p>And would be losing vitality and influence.</p>
+<p>too with rules of law and property, social convenience requires that as much they should be maintained with consistency as rule which has been observed the for last possible. forty or fifty years is of infinitely higher authority for all political and practical purposes than obsolete laws social, which new researches may prove were in existence centuries ago. A decision by the Privy Counoil or by a Full Bench earlier authority; and therefore if necessary, supersedes, the results of legal decisions during the time that English Courts have administered Hindu law may be systematized with advantage in reference several leading principles, and with a view consistent and secure the intelligent in which application of them.</p>
+<p>Notably, the degree the legal and aspects of the various doctrines that religious obtain amongst Hindus are separate either in their nature is the duty of English or in their application, so far {is Courts to enforce that application, is of primary importance, and chief object which I shall keep in view in the the</p>
+<p>And another subject, of scarcely course of these lectures.</p>
+<p>alteration which has been less importance, is the effected in Hindu law through the altered political position</p>
+<p>Hindus have been for a century free British sub- Hindus.</p>
+<p>rights and duties which jects, possessed of the attach</p>
+<p>The public law to which they equally with that character. the other members of the Indian community are subject, has gradually modified their social condition, and with it their</p>
+<p>Worrier*, for example, whose family relationprivate law. ship is, according to the shasters, one of abject dependence, find that that inconsistent with their character of state free citizens; and have gradually -obtained freedom and far beyond those which ancient Hindu rights of property law would have</p>
+<p>There fact, a sanctioned.</p>
+<p>has been, dissolution of family dependency, and the growth gradual of individual rights and obligations place.</p>
+<p>shall its the growth of endeavor to trace the different doctrines which are present day, and to extract recognized at the modified by rules of law from the the the authorities, as it has been effected in virtual legislation of later years, the Privy Council and in the Courts</p>
+<p>Presiof the three at the existing rules of Hindu dencies, in order to arrive law, and to estimate the present position of Hindu jurisprudence.</p>
+<p><em>Scan pages 28–55 of the <a href="https://archive.org/details/in.ernet.dli.2015.23367">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p29-1">
+<p>Practical Remarks, Mahometan Law, p. 10.&#160;<a class="footnote-backref" href="#fnref:p29-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-1">
+<p>Abraham v. Abraham,&#160;<a class="footnote-backref" href="#fnref:p30-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-2">
+<p>S. W. R., I’. C-, 4 ; and 9 Moore 1. A., 22?.&#160;<a class="footnote-backref" href="#fnref:p30-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-1">
+<p>Rutcheputty</p>
+<p>Dutt Jha and</p>
+<p>Rajunder</p>
+<p>Rae</p>
+<p>others</p>
+<p>'Narain</p>
+<p>The point at</p>
+<p>others, 2 Moore and</p>
+<p>132.</p>
+<p>issue</p>
+<p>case</p>
+<p>this was whether the</p>
+<p>laws, according to</p>
+<p>the</p>
+<p>shasters current</p>
+<p>Mithila, should</p>
+<p>govern</p>
+<p>property</p>
+<p>from</p>
+<p>the</p>
+<p>right</p>
+<p>succession</p>
+<p>derived</p>
+<p>who</p>
+<p>hod</p>
+<p>emigrated from</p>
+<p>district, and</p>
+<p>ancestor</p>
+<p>that</p>
+<p>originally whose</p>
+<p>had</p>
+<p>in Bengal</p>
+<p>descendants</p>
+<p>uniformly</p>
+<p>retained</p>
+<p>the</p>
+<p>religious</p>
+<p>family had been accustomed. Seremonies and usages to which the had been held by the Sudder Dewanny Adawlut (1)</p>
+<p>if a</p>
+<p>1801,</p>
+<p>that</p>
+<p>in Bengal continue the observance of person</p>
+<p>of Mithila</p>
+<p>family</p>
+<p>living the Mithila Shasters on</p>
+<p>occasions of marriages and</p>
+<p>mournings</p>
+<p>his family, and have a Mithila purohit, or priest,</p>
+<p>to perform his ceremonies, his legal rights were to be determined*according to the Mithila Shasters; but that if those ceremonies were performed by him according to the Bengal Shasters, his rights should be determined by the Bengal Shasters. The same doctrine was affirmed iu the case of Ranee</p>
+<p>Sreemutty Dfan</p>
+<p>llanee Rung Lula, 4 Moore</p>
+<p>292, 'abere a family of Sutgop Brahmins migrating from Bengal to Midnapore, whole the Mitakshara M</p>
+<p>to be subject to Bengal law in law</p>
+<p>prefailoa, weh? held</p>
+<p>respect to inheritance to property situated in Midnapore, they being shown to have performed their religious ceremonies according to the Bpngal authorises.</p>
+<p>Narain Chunder Chowdhry a</p>
+<p>Geeulchund</p>
+<p>6ob,</p>
+<p>Ritycbunder Reports of Select Cases, Vol. I (new edition), p.56.&#160;<a class="footnote-backref" href="#fnref:p31-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-1">
+<p>Nobinchunder Pcrdlian v. Janardhun Misser, Suth F. B. Rulings, 67. f Runes PudmawUi</p>
+<p>r. Baboo Doolar Sing, reported in 4 Moore A., 259, was a case of,a family of Bengalee. Budras which had migrated - at a remote period from the</p>
+<p>district of Burdwan to</p>
+<p>district of</p>
+<p>tjfee</p>
+<p>A number Furaeah;</p>
+<p>customs</p>
+<p>were</p>
+<p>described" which the Hindu law</p>
+<p>to be</p>
+<p>of the Mithilalaw, and</p>
+<p>it was</p>
+<p>officer declared</p>
+<p>part</p>
+<p>held that</p>
+<p>the</p>
+<p>family,</p>
+<p>although</p>
+<p>Bengal</p>
+<p>originally</p>
+<p>subject</p>
+<p>had,</p>
+<p>law,</p>
+<p>adopted</p>
+<p>and</p>
+<p>performed flnce</p>
+<p>their., migration,</p>
+<p>the</p>
+<p>religious</p>
+<p>rites atufeeremonies of MitUla, and were therefore subject to its law.&#160;<a class="footnote-backref" href="#fnref:p32-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-1">
+<p>Komnudchunder Roy</p>
+<p>o. Seetakanth Roy, Sutb. F. B., 73; Ranee Pudmavati ». Baboo Doolar Singh, 7 8. W, R., P. 0., 41.&#160;<a class="footnote-backref" href="#fnref:p33-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-1">
+<p>2 Menu, 172.</p>
+<p>t 9 Menu, £34. l Servile attendance on Brdhmm* learned</p>
+<p>. Veda</p>
+<p>chiefly on</p>
+<p>in the such aa keep</p>
+<p>house, and</p>
+<p>are famed</p>
+<p>fbpr virtue, ia of itself the highest duty of a Sudra , and leads him to ftrture beatitude—9 Mena, 334.&#160;<a class="footnote-backref" href="#fnref:p35-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-1">
+<p>Jyenwain Mookcijee</p>
+<p>v.» Bulrarn</p>
+<p>Reports</p>
+<p>Itai,</p>
+<p>Select</p>
+<p>Cases, Vol. IV (new edition), p. 107.&#160;<a class="footnote-backref" href="#fnref:p36-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-1">
+<p>ElpUinstone’s History of India, p. 65,&#160;<a class="footnote-backref" href="#fnref:p37-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p39-1">
+<p>and Hut as centuries elapsed, the warlike</p>
+<p>( powerful</p>
+<p>caste</p>
+<p>regained</p>
+<p>their ascendency;</p>
+<p>the</p>
+<p>K’shatriyasJ</p>
+<p>and the&#160;<a class="footnote-backref" href="#fnref:p39-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p39-2">
+<p>Menu.</p>
+<p>-58, 00.</p>
+<p>f Colcbrooke’s Digest, Preface, p. xri.</p>
+<p>J Vivuda Ckiitttunoni, Preface, p. xix.&#160;<a class="footnote-backref" href="#fnref:p39-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-1">
+<p>Preface to the Dayabhaga, p. xiv. f Colebrookc’s Digest, B. L, C. II., verse 78, £ Colebrooke’* Digest, B. I., C. til., verse* 98, 99. [Skt.] Shamachuru’s Vyavastha Darpana, 387, See Sir L. Peel's*Judgment.&#160;<a class="footnote-backref" href="#fnref:p41-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-1">
+<p>See Shfunachurn’s Vyavanha Darpaoa, p. 387.&#160;<a class="footnote-backref" href="#fnref:p47-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-1">
+<p>Collector of Madura&#160;<a class="footnote-backref" href="#fnref:p49-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-1">
+<p>See Ftikccr Rawot v. Sheikh Emambuksb, 7 Suth. F. B., p. 143.&#160;<a class="footnote-backref" href="#fnref:p50-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="errata.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: ERRATA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+ERRATA
+</div>
+</div>
+</a>
+<a href="lecture-ii.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. LECTURE II.">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. LECTURE II.
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

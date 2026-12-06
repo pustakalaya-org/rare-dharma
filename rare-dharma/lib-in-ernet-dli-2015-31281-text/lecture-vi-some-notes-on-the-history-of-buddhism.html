@@ -1,0 +1,826 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-in-ernet-dli-2015-31281-text/lecture-vi-some-notes-on-the-history-of-buddhism.html">
+<link rel="prev" href="lecture-v-part-ii-the-wheel-of-life-and-arahatship.html">
+<link rel="next" href="index-2.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=0342bceaf1"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>6. LECTURE VI. Some Notes on the History of Buddhism - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#61-lecture-vi-some-notes-on-the-history-of-buddhism" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+6. LECTURE VI. Some Notes on the History of Buddhism
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Buddhism (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="american-lectures-on-the-history-of-religions-buddhism-its.html" class="md-nav__link">
+<span class="md-ellipsis">
+AMERICAN LECTURES ON THE HISTORY OF RELIGIONS: BUDDHISM ITS HISTORY AND LITERATURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+TABLE OF CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="buddhism-lecture-i-religious-theories-in-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. BUDDHISM LECTURE I. Religious Theories in India
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-ii-the-authorities.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. LECTURE II. The Authorities
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iii-the-life-of-the-buddha.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. LECTURE III. The Life of the Buddha
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iv-the-secret-of-buddhism-part-i-the-signs-the-path.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. LECTURE IV. The Secret of Buddhism. Part I.— The Signs, the Path, and the Fetters
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-v-part-ii-the-wheel-of-life-and-arahatship.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. LECTURE V. Part II.— The Wheel of Life and Arahatship
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+6. LECTURE VI. Some Notes on the History of Buddhism
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="lecture-vi-some-notes-on-the-history-of-buddhism.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+6. LECTURE VI. Some Notes on the History of Buddhism
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-lecture-vi-some-notes-on-the-history-of-buddhism" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 LECTURE VI. Some Notes on the History of Buddhism
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+Index
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-lecture-vi-some-notes-on-the-history-of-buddhism" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 LECTURE VI. Some Notes on the History of Buddhism
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-6-lecture-vi-some-notes-on-the-history-of-buddhism">Chapter 6: LECTURE VI. Some Notes on the History of Buddhism<a class="headerlink" href="#chapter-6-lecture-vi-some-notes-on-the-history-of-buddhism" title="Permanent link">&para;</a></h1>
+<h2 id="61-lecture-vi-some-notes-on-the-history-of-buddhism">6.1 LECTURE VI. Some Notes on the History of Buddhism<a class="headerlink" href="#61-lecture-vi-some-notes-on-the-history-of-buddhism" title="Permanent link">&para;</a></h2>
+<p>of Buddhism would be very an attempt imperfect without least sketch the most instructive and suggestive history of the curious developments which, during its long different times and places, undercareer, it has,</p>
+<p>This history is especially interesting from a gone.</p>
+<p>Buddhism starts with a comparative point of view. complete and philosophical psychological theory worked out by men of great intellectual power and its rise among an ad-</p>
+<p>It took considerable culture. vancing and conquering people full of pride in their and their achievements and colour their race, in many</p>
+<p>It advocated a view their progress. spects far in advance of what had been reached and, for the matter of that, of what has even now been reached by the philosophic and average religious</p>
+<p>It made mind.</p>
+<p>first conquests in a great contiits nent occupied by peoples of various races and holding widely different views their leaders often, it is</p>
+<p>187 i88 thought, but the in philosophic true, well trained mass of the folk entangled in multiform varieties of</p>
+<p>And indiscriminating animism.</p>
+<p>it soon spread frontiers among nations, some of them over the more barbarous still than the then most uncultured</p>
+<p>Buddhism has been adopted by the wild Indians. hordes on the cold table-lands of Nepal, Tartary, and Tibet, by the cultured Chinese in their varying of Korea, whence climes, in the peninsula it spread to the islands of Japan, and by the Sinhalese and Siamese under the palm groves of the south.</p>
+<p>It has penetrated on the west to the confines of Europe numbers adherents amid the the north its snow and ice of Siberia</p>
+<p>; and in the far east it was the dominant religion for centuries in the beautiful</p>
+<p>Wherever it the Javanese archipelago. islands it has been so modified by the national has gone characteristics and the inherited beliefs of its converts, acting upon the natural tendencies within italteration and decay, that it has developed, self to under these conditions, into strangely inconsistent and even and antagonistic</p>
+<p>But beliefs practices.</p>
+<p>breathes more each of these beliefs of the less system of which the out they spirit alike all have grown, and most interesting is to trace the causes which have produced out of it such different results.</p>
+<p>189 It would be premature to attempt, in our present state of knowledge, to trace any development in doctrine in the sacred books themselves.</p>
+<p>Except in one particular, the system presented to our view in the as repeated in the Anguttara and Samdialogues, as developed yutta Nikayas, the psychological books, and as used as the basis of the poetry, pre-continuous and sents the picture consistent</p>
+<p>And whole.</p>
+<p>this is not surprising considering the perfection of the system as it came from the hands of the Master, and the intellectual activity, and thusiastic culture, of the men by whom it was first handed down.</p>
+<p>But in the century or two after the as we death of Gotama, during which the books, have them, were put into their present shape, there was time enough for a very considerable growth of concerning person opinion the revered their teacher.</p>
+<p>Most of these developments were due to the later</p>
+<p>The various debooks after the canon was closed.</p>
+<p>III., in which the later</p>
+<p>Lecture tails referred to accounts of the Jataka, and of the Sanskrit poems, have been anticipated in an unpublished Suttanta,</p>
+<p>And even relate only to the legend of his birth.* this matter the later versions are, as one would expect, much more expanded.<sup id="fnref:p206-1"><a class="footnote-ref" href="#fn:p206-1">1</a></sup> 190 But the in the Order took place first disruption other questions, namely, on matters connected</p>
+<p>One hunwith the regulation of the Order itself. dred years after the death of Buddha, according to in an appendix to the the oldest account preserved Khandakas^ there arose a certain party in the Order which proclaimed and practised a loosening of the</p>
+<p>These ten particulars seem rules in ten particulars. to us now to be very trumpery just as the disputes between the Irish and Romish sections of the Christian Church at the synod of Whitby, held in the seventh century, seem to us moderns to be concernlittle moment,—the exact position matters ing and shape tonsure and of the the exact dating of</p>
+<p>No doubt in both cases there the Easter festival. were differences behind, and though these greater are not apparent in the most ancient Buddhist count they come out very strongly in later writers.</p>
+<p>I have given the whole of the ten indullist gences in my manual. Buddhism^ I need not repeat them here</p>
+<p>; and will only remind you that the last of them and most important gold and was, that silver might be received by members of the Order, To put an end to the disputes upon these points a Council of the leading members of the Order was held at Vesali and the heretical opinions were con-</p>
+<p>The long-continued struggle on the quesdemned.</p>
+<p>191 tion—as important for the history of Buddhism the Arian controversy for that of Christianity—agitated the whole Buddhist world to its very centre. And the decision on the point, given this Council of Vesali, led to a serious schism in the Buddhist Church.</p>
+<p>Now the ten indulgences are each summed up in a single word</p>
+<p>; and these words are, each and all of them, conspicuous by their absence from the books on the laws and regulations of the Order included that they appear in an historiin the canon, except cal account added, quite evidently as an appendix, or Khandakas^ the collection treatises, scribed in my second</p>
+<p>This is of the fact very greatest importance in determining the date at which those Khatidakas must have been composed. The ten points in dispute were all matters of ecclesi-</p>
+<p>They related observances law. astical all the Brotherhood.</p>
+<p>Is it probable that, in a set of rules to set forth, down and treatises which seek to the minutest detail, and even with hair-splitting diffuseness, all that has any relation to the daily life of the Brethren and the regulation of the Buddhist Order, —is it probable that, in such a collection, if, when it was compiled, the struggle on these ten points had already burst into flame, there should be no referinterpolations, to any one of ence even all, 192</p>
+<p>That the difference of opinion these ten disputes ? on each of the ten points remains altogether unnorules and treatises where, ticed in that part of the it would be obviously in the natural order of things, referred to—that the rules are not in any way altered to cover, or to suggest, any decision of the points in dispute,—and that they only mentioned in an are</p>
+<p>Council held to decide them appendix where the described, shows that the rules and treaclearly tises, as we have them, must have been put together time when of Vesali was the Council before the held.^</p>
+<p>The the Council ancient story of stops the point where the ten indulgences are rejected.</p>
+<p>But which have</p>
+<p>Ceylon preserved the the chronicles, tradition of the orthodox school (and are therefore, notwithstanding their later date, very good evidence school), admit that the matter did as against that</p>
+<p>They say that the adherents of the not rest there. ten indulgences proceeded to hold a council of their own, and I will read you the account of what they</p>
+<p>The animus admit that the of the heretics did. description only it to a greater confidence.</p>
+<p>entitles</p>
+<p>The Dlpa Vansa, the older of the two Chronicles in question, has the following words<sup id="fnref:p209-1"><a class="footnote-ref" href="#fn:p209-1">2</a></sup></p>
+<p>193 The monks of the Great Council twisted the teaching round. They broke up the original scriptures and made a new recension, A chapter put in one place they put in another, And distorted the sense and the doctrine of the Five</p>
+<p>Nikayas. These monks—who knew neither what had been spoken at length Nor what had been spoken in abstract, neither What was the obvious nor what the higher meaning to one matter as if they referred Put things referring to another, And destroyed much spirit by holding to the of the shadow of the letter. They and the Vinaya so partly rejected the</p>
+<p>Sutta, deep, And made another</p>
+<p>Sutta and Vinaya their rival own. The abstract, and the book of the Abhid-</p>
+<p>Parivara hamma, The Patisambhida, the Niddesa, and a portion of the</p>
+<p>Jataka, So much aside, and made others they put their place. They rejected well known of nouns and the rules genders too. Of composition and of literary skill, and put others in their place. This council of the heretics we see was called, asthe orthodox chroniclers admit,</p>
+<p>The Great Council,’' which seems to show that the number of its; 194 adherents was not to be despised</p>
+<p>; and from it, in the next two centuries and a half, seventeen bodies of more doctrine were gradually heretical less formed the Buddhist Church.</p>
+<p>These were not</p>
+<p>There was no division of organsects in our sense. isation, or church government.</p>
+<p>There were no such things as churches, or church services</p>
+<p>; and the divisions, such as they were, remained solely differences</p>
+<p>Various schools were named, opinion.</p>
+<p>the for of some great teachers, most part, after the names in which they took or after the locality their rise. Only a few of the names refer to matters of doctrine. The did not correspond division therefore to the division between Greek Catholics, Roman Catholics, Episcopalians, Independents, and so forth, but rather and Low between</p>
+<p>Broad,</p>
+<p>High, the division</p>
+<p>We have, none Church.</p>
+<p>unfortunately, their</p>
+<p>It would appear, from the early books surviving. passage just read from the Dipa Vansa, that all the schools continued to use the books in the Pitakas, though they made changes in some of them.</p>
+<p>For the only books which they are stated to have rejected are those of the Abhidhamma, and three prose works in my in the Appendix described to you included and one second other, the</p>
+<p>Parivara, manual, which been added student’s has the canon is to the Rules and the Treatises.</p>
+<p>law, that</p>
+<p>195 The canon law itself was in fact retained, subject no doubt to slight alterations and differences of inter-</p>
+<p>So also it is not stated that they rejected pretation. any of the Dialogues, or even the great rearrangements of Buddhist the Anguttara and doctrine Sarnyutta Nikayas.</p>
+<p>scarcely credible that, had they done so, would not have been thrown in their teeth by the orthodox chroniclers and commentators</p>
+<p>; and expressly implied that they accepted, and continued all the books of religious and philosophical to use,</p>
+<p>Even as late as the time of Asoka we find poetry.</p>
+<p>Tissa, the son</p>
+<p>Moggall, the author of the that his arguments against those who Katha Vatthu, in differed from the orthodox school, appeals throughout to the Pitaka texts, and takes it for granted that will acknowledge them his opponents decisive. But no doubt the leaders of the various schools did, to time, compile works now from time lost, but of which we may some day be able to gather some from and fragments</p>
+<p>Tibetan,</p>
+<p>Chinese</p>
+<p>Sanskrit, extant, though not manuscripts translated.</p>
+<p>still As to the actual points at issue, the best authority</p>
+<p>The author is, of course, the Katha Vatthu itself. states the various theses put forward by his oppospecify who they are, nor to but does not nents, what they</p>
+<p>This information school belong. 196 to us by the Commentary on the</p>
+<p>Katha afforded Vatthu, which has been edited the</p>
+<p>Pali for full Text Society, although it has not been translated. This traditional interpretation and identification of the schools referred to was handed down in the seats of orthodox learning and the</p>
+<p>Pali version still preserved to us, has come from the great Buddhist seminary of the Maha Vihara in Ceylon.</p>
+<p>There reason why the supporters is no of the orthodox school should have modified or recast this tradition. There may have been mistakes, no doubt, but, in the absence of any motive to the contrary, there is no valid reason for refusing to accept the tradition as a bona-fide statement of what they held to be true. Now this work and its commentary are so importof Buddhism ant for a history of the development that, although much pressed by other work which prevented my undertaking an edition of the text, I made a complete analysis, from a manuscript in my of each possession, the questions in the raised Katha and</p>
+<p>Vatthu, published</p>
+<p>1892 the Journal of the Royal Asiatic Society.</p>
+<p>is impossible here to discuss the results in any detail, but two general conclusions may be stated with advantage.</p>
+<p>In the first place, there had survived, at the time when the Katha Vatthu was written (that is to say,</p>
+<p>B. C. 250), only a small proportion of the seven-</p>
+<p>197 teen schools, whose names have been handed down</p>
+<p>Some of them only come before us by tradition.</p>
+<p>of the Katha Vatthu Commentary as in the pages the supporters of one or two theses of no very great importance. But five of the schools are mentioned pretty frequently, and two these, the principal are the Uttara-pathakas, or Northerners, and the Dakkhina-</p>
+<p>This conclusion is entirely pathakas, or Southerners.</p>
+<p>from two sources, which confirmed are mutually quite independent.</p>
+<p>Among the ruins of The one is the inscriptions. the Buddhist topes, now being investigated by the</p>
+<p>India, are found a number Archeological Survey of of votive tablets on which are inscribed the names</p>
+<p>For the most part these are personal of the donors. names only, but quite occasionally the name of the school to which the person belonged is incidentally</p>
+<p>No doubt at the time when the tablets were added. put up there may have been two or more persons of the same name living locality, and the dein the is added for the sake scription distinction. have collected all the instances of this in my article, and the result agrees with the conclusions derived from the Katha Vatthu and its Commentary.</p>
+<p>The other confirmation comes from a source not being much</p>
+<p>But authoritative later. 198</p>
+<p>Yuan more equally independent and complete. Thsang, in the account of his travels in India, meneach estimated regard the tions, locality, number of Buddhist recluses in each place at that e,, the early part of the seventh time, century. The list</p>
+<p>I have thoroughly is a very long one, but it in an article in the Journal of the Royal analysed</p>
+<p>The Asiatic conclusions</p>
+<p>Society for</p>
+<ol>
+<li>drawn from it as to the comparative prevalence of the various schools substantially coincide with the conclusions drawn from the Katha Vatthu and its commentary.</li>
+</ol>
+<p>The subject-matter of the differences in opinion between the orthodox and the other schools had, no doubt, in the time of Yuan Thsang assumed greater</p>
+<p>He gives no details, but it seems from proportions. the Katha Vatthu</p>
+<p>B. c. 250, the differences that, in were principally of three kinds.</p>
+<p>In the first place we find that in the North and also in the South the old heresy of the soul-theory had crept back by side from which it had been the doctrine issues into by Gotama categorically and excluded explicitly</p>
+<p>In the second place we and his earlier followers. find that the exaltation of their revered Master had led some of his followers to go far beyond the belief in objective miraculous phenomena at his birth and death, and had produced his belief also</p>
+<p>199 the personal superiority of their Master above the ordinary laws which govern human</p>
+<p>They not life.</p>
+<p>earth was only believed that the illumined at his birth, that flowers fell from heaven, that his mother’s conception was immaculate, that he was transfigured before the eyes of his disciples, that an earthquake was occasioned by his birth and death, but that he himself was</p>
+<p>Lokuttara ” (above the common, super-in moments human, transcendental), not only supreme enlightenment, but ordinary the all</p>
+<p>And thirdly, we find the germs of a affairs of life. belief we shall meet with farther on which proved even more disruptive its tendency than either of the two we have mentioned—that is, that the real for the Buddhist to aim at was, not Arahatideal and crown the centre point the ship, earlier Buddhism, but Bodhisatship, the essential doctrine of what is self-complacently called by its followers the Maha Yana, or Greater Vehicle. All these three notions do in fact hang together, support one another, and have eventually developed into a system diametrically antagonistic to Gotama’s own doctrine of a salvation in this life in Arahatship</p>
+<p>The materials are by self-culture and self-control. not yet available from which an accurate history of the fall can be drawn out in consecutive order, or in</p>
+<p>I do not envy the</p>
+<p>; and sufficiency detail his- 200 torian who take the task of tracing the shall and gradual intrusion animistic transcendental views, and beliefs in the supernatural, into the purely human and psychological ethics of the earlier sys-</p>
+<p>But to show the tem.</p>
+<p>is already possible lines along which the later speculation went, and to trace the causes of the recrudescence of the errors which Gotama’s reform was intended to kill. You recollect that there is included in the will Buddhist canon a collection of the Indian folk-lore of that time, in which Gotama the Buddha himself in a previous birth has been identified with the hero</p>
+<p>The greatness and goodof each particular story.</p>
+<p>of the Buddha were in the eyes of ness and insight his followers much too perfect to have been wrought</p>
+<p>Through ages out or developed in a single lifetime. upon ages he had gradually exercised himself in the Pdrdmitds (or sublime conditions), necessary to the attainment of Buddhahood.</p>
+<p>These are Generosity and Kindness and Renunciation and Wisdom and Resolution and</p>
+<p>Patience and Love of</p>
+<p>Truth and Energy and Good-will and Equanimity.</p>
+<p>At the end of each existence the Karma, that is, the doing or action accumulated in the previous birth, was handed on to a new individual who (though from the Christian point of view different from the others as having no continuing memory and no consciousness of</p>
+<p>201 identity) was, according to the Buddhist standpoint, the same individual, as being the product the</p>
+<p>And the Buddhist books glow with same Karma. the fervour of gratitude in passages where they describe the self-abnegation of the Blessed One who submitted to be born again and again, that he might</p>
+<p>For bring about the emancipation of mankind.</p>
+<p>all this time, whenever he was through as a re-born man, he might, according to the view even of the</p>
+<p>The orthodox school, have attained to Arahatship. Karma which he inherited would no longer, then,</p>
+<p>It would have been have been re-individualised.</p>
+<p>in the good effect which his actions, his dissipated upon Karma, might have had other individuals. But that particular chain of existence would have been broken, the Pdrdmitds would never have been accomplished, and Gotama would not have become</p>
+<p>The Buddha therefore had, in his pre-the Buddha. vious existences, deliberately abandoned that ideal his historical existence, he urged men to which, in set before them as their goal.</p>
+<p>It is scarcely surprising, therefore, that the mistake began to be made of regarding the Bodhisat (that the individuals in the chain of those who is, one as a higher being were perfecting the Pdrdmitds)</p>
+<p>it was a than the Arahat.</p>
+<p>I say the mistake, for</p>
+<p>The old Buddhist tradition in two senses. mistake 202 rarely states that the Bodhisat was consciously pur-</p>
+<p>I only know suing the aim of becoming a Buddha.</p>
+<p>one than century passage older the fifth</p>
+<p>And it our era in which is put forward.</p>
+<p>this idea was also a mistake from the ethical point of view. For from the moment that Arahatship began to be looked down upon in comparison with Bodhisatship, the whole system of mental training and self-control began to be neglected and even ignored. The this took a long time to work out results of</p>
+<p>One standard work of perhaps the their full effect.</p>
+<p>of the seventeen schools—the Lokuttaraprincipal vadins, or Transcendentalists—has survived. written in Sanskrit, and is being now edited, with a quite unusual degree both of care and of scholar-</p>
+<p>The ship, by M.</p>
+<p>fimile</p>
+<p>Senart of date of</p>
+<p>Paris. the work has not been with any ascertained certainty, but probably old as the least</p>
+<p>These Transcendentalists were second century B.C, the school which represented most nearly the views of those who held the Great Council</p>
+<p>; and so far as the edition has gone, it gives a very curious view of the position which they held.</p>
+<p>I have not noticed a single passage in which any of the propositions laid down in the Dialogues, is, in so many words, denied</p>
+<p>; but the whole point of view has or even disputed become entirely different, and it must have required</p>
+<p>203 a considerable time for so great a change to have taken place.</p>
+<p>Practically speaking the whole burden of the Dialogues is Arahatship, or one or other of the thirty-seven constituent elements of Arahatship. the Maha Vastu, which is the name of this manual of the</p>
+<p>Transcendentalists, Arahatship indeed incidentally taken for granted as an if not the ideal,</p>
+<p>But the burden of the book is the consideraideal. tion, from various points, of the stages which lead,</p>
+<p>It will be not to Arahatship, but to Bodhisatship.</p>
+<p>absolutely when to speak more</p>
+<p>Senart easier shall have finished his great work, but the this which volumes published impression the already make upon the careful reader.</p>
+<p>the Good Law</p>
+<p>Lotus</p>
+<p>(the Sadthe dharma</p>
+<p>Pundarlka, as called in Sanskrit), which we have a French translation by M. Burnouf,</p>
+<p>English by</p>
+<p>Prof. Kern and translation into Leiden, we far beyond that which has find a stage been reached in the Maha Vastu of the Transcen-</p>
+<p>In the Lotus we find that Arahatship is dentalists. explicitly condemned, and Bodhisatship held up as the goal at which every good Buddhist has to aim and the whole exposition of this theory, so subversive of the original Buddhism, is actually placed in</p>
+<p>The the mouth of Gotama doctrine himself.</p>
+<p>as the ideal is here called the Greater Bodhisatship 204 opposed Vehicle, the</p>
+<p>Lesser</p>
+<p>Vehicle Arahatship.</p>
+<p>We grant The Maha Yana doctors said, in effect you all you say about the bliss of attaining Nirvana</p>
+<p>But it produces advantage this chiefly to life.</p>
+<p>And your own yourselves.</p>
+<p>according theory will be a necessity for Buddhas in the future there as much as there has been for Buddhas in the past. Greater, then, than the attainment higher, nobler, of Arahatship must be the attainment of Bodhisatship from a desire to save all living creatures in the ages that will come.''</p>
+<p>The new teaching therefore was in no conscious</p>
+<p>It accepted it all and was contradiction to the old. based upon</p>
+<p>Its distinguishing characteristic was stress which laid on one point of the the great earlier doctrine to the gradual overshadowing of the</p>
+<p>Its strength lay in the grandeur of its appeal rest.</p>
+<p>It is true the newer school unto self-renunciation. consciously thereby changed the centre point of the the mental system, focus</p>
+<p>But their vision.</p>
+<p>at least no was slight merit to have been led, even though they were led astray, by a sense of duty to</p>
+<p>They might have been wiser, had they the race. seen more clearly the of Gotama's sysoriginality tem of ethics, and perceived that the race would really be benefited much more largely by the older</p>
+<p>205 doctrine of Arahatship, than by the new stress laid</p>
+<p>But readers of the Maha Yana upon Bodhisatship. books, tedious as these have often been called, rightly called, will find them acquire a new sigand a new beauty, when nificance, and even they are</p>
+<p>The whole read in the this conception.</p>
+<p>light this development history of belief, firstly in the and putting of</p>
+<p>Arahatship the background, into putting the Jataka stories and the road of Bodhisatforeground; and ship into the then the actual contempt and</p>
+<p>Arahatship, the adoption, its its virtual exclusion, of Bodhisatexplicit as well as</p>
+<p>The to be has yet written.</p>
+<p>step is atship, final tributed by later chroniclers, Tibetan and Chinese,</p>
+<p>And there are works extant, though to Nagarjuna. only in Tibetan and Chinese translations, which are</p>
+<p>These works, however, are not attributed to him.</p>
+<p>accessible to the West; and of the Hina Yana yet books (that is to say, the books of the older schools final result) we have only the which led on to the Maha Vastu, and the Sanskrit poems on the life of Buddha which were mentioned in my third lecture.</p>
+<p>is possible already to point out some But it of the the newer which from followed doctrine. results That the progress was very slow we know from the statements of Yuan Thsang.</p>
+<p>For in his time, that is, as late as the sixth century of our era, two thirds 2o6 of the members of the Buddhist Order still adhered</p>
+<p>And in Nalanda, the great to the older doctrine.</p>
+<p>university of that time, both the schools Buddhist seem to have been represented. As the Bodhisat theory loomed larger and larger before the minds of the Buddhists, their thoughts naturally turned with peculiar reverence to the Bodhisof the past, the present, and the future, rather ats than to the Arahats whose names are recorded in the</p>
+<p>Thus Nagarjuna himself is looked sacred books.</p>
+<p>and Yuan upon</p>
+<p>Chinese the</p>
+<p>Bodhisat, Thsang mentions a number of persons, leaders the newer school, with the of Bodhisat.</p>
+<p>title of the Good Law</p>
+<p>Lotus the imitates the older Dialogues by giving a kind of introductory story describing the place and which the occasion, Gotama is said to have propounded this much later to whom</p>
+<p>And work.</p>
+<p>the persons is addressed, assembly which surrounded him on the that consists of a number of Bodhisats, instead casion, actual persons by whom we know that the of the historical Buddha was his lifetime surrounded.</p>
+<p>human For were not only distinguished beings but a vast number out</p>
+<p>Bodhisats, singled hypothetical beings were introduced as objects of reverence and worship on the ground that they were</p>
+<p>As time went Bodhisats.</p>
+<p>converts this</p>
+<p>207 later Buddhism, who were well acquainted with the Hindu gods and goddesses of the day, thought to bring about a reconciliation between the two faiths by simply turning the Hindu gods and goddesses into Bodhisats, and representing them as supporters of the Buddha. One of the chief agents of developin this line ment seems to have been</p>
+<p>Asanga, influential monk the Panjab, who of Peshawur lived and wrote the first text-book of the creed—the Yogacara Bhumi (^astra—about the sixth century of our era. He managed with great dexterity to reconcile the two opposing systems by placing a number of Saivhis newer Buddhism, ite gods the Pantheon and by incorporating into it a great deal of mystic Tantric doctrine from the prevalent animism. thus made possible for the half-converted, rude tribes to remain Buddhists while they brought offerings, and even bloody offerings, to these more con-</p>
+<p>; and while their practical beliefs had genial shrines the four Truths or the Noble relation at all but almost wholly Eightfold</p>
+<p>Path, busied itself attaining magic powers (Siddhi), by means of with circles (Manmagic phrases (Dharani) and magic</p>
+<p>These Maha Yana books inculcating the new dala). doctrines were translated, along with the older ones,</p>
+<p>Yuan Thsang regarded himself as a into Chinese. 208 Mahayanist, took many books of the Greater Vehicle back to China, and in his labours as a translator was imitated by a long line of workers in the same field. The later books were afterwards translated into Tibetan, and the new doctrine attained in Tibet to so great a development, that Tibetan Buddhism, or rather Lamaism, has come to be the exact contrary</p>
+<p>It has been worked up earlier Buddhism. of the a regular system which has shut out there into all earlier. Buddhism, although few of the the earlier books are also to be found in Tibetan translations.</p>
+<p>In China, on the contrary, we find no evidence of</p>
+<p>All the books, early and late, are a special system. mixed one heterogeneous together collection. Though no doubt the books of the</p>
+<p>Great Vehicle have by far the preponderating influence, yet books of various ages are still studied, and different schools in China have adopted different degrees of the newer doctrine.</p>
+<p>Buddhism was introduced into Japan in the sixth century from the</p>
+<p>Korea, and having started there it has retained very at so late little of the date, older doctrine, except the theories of impermanence, of the sorrow inherent in individuality, and of the in my absence of any abiding principle as set out</p>
+<p>There are indeed now many sects fourth</p>
+<p>209 of Buddhists in that country, but their divisions are entirely distinct from the divisions into Greater and of them Lesser Vehicle.</p>
+<p>are founded on the</p>
+<p>All Greater Vehicle, and they have developed various ways along purely local</p>
+<p>There are even lines. members the Order to be found there who are clergy, and who preach married salvation to be reached in heaven. But it especially in Tibet that the doctrine of Bodhisatship has received its most curious development</p>
+<p>; and it, that the head there alone of the also become Buddhist</p>
+<p>Order has temporary the ruler of the state, and is considered as being him-</p>
+<p>Hibbert Lectures self a</p>
+<p>Bodhisat.</p>
+<p>living there will be found (pp. 192-195) a statement of the and between very curious interesting similarities of Buddhism, latest phase the corruption this and the latest phase of Christianity in Rome.</p>
+<p>shall doubtless be expected this connection a few words on Theosophy, if only because to say of that very one of the books giving an account spread movement been and has widely curious always been a</p>
+<p>Esoteric Buddhism, has called point of wonder to me why the author should have</p>
+<p>For chosen this particular title for his treatise. there is anything that can be said with absolute certainty about the book it is not is, that esoteric, 210</p>
+<p>The and was not Buddhism.</p>
+<p>original</p>
+<p>Gotama was accusthe very contrary esoteric. tomed, throughout his long career, to speak quite openly to everyone of the whole of the view life</p>
+<p>No doubt there were a which he had to propound. certain number to which it was of questions his</p>
+<p>These were questions the habit to refuse to reply.</p>
+<p>of which, in his opinion, was apt to lead discussion the mind astray, and far from being conducive a growth in insight, would be a hindrance to the only thing which was supremely worth aiming at,</p>
+<p>The reason the perfect in Arahatship.</p>
+<p>for his life at all that he had formulated any reticence was not doctrine upon them which he wished to conceal from some people, and reveal only to other more intimate</p>
+<p>Such questions as—What shall I be during disciples.</p>
+<p>I after all exist, or am the ages of the future ?</p>
+<p>How am</p>
+<p>Whence did</p>
+<p>This is a being I not ?</p>
+<p>it go ?—are regarded as</p>
+<p>And whither will it come ? worse than unprofitable, and the Buddha not only refused to discuss them, but held that the tendency, the desire to discuss them was a weakness, and that usually given were a delusion.</p>
+<p>There the answers are a whole set of such questions, drawn up in identical words in several of the Dialogues, a consideration of which is called the Walking in Delusion, the</p>
+<p>Puppet</p>
+<p>Show, the</p>
+<p>Wilderness, the Jungle, the</p>
+<p>Gotama Writhing, the</p>
+<p>Fetter</p>
+<p>Delusion.</p>
+<p>says, just before he dies, in a passage I have already read to you</p>
+<p>I have preached the truth without making any distinction between exoteric and esoteric of the truths, Ananda, the doctrine respect for Tathagata has no such thing as the closed fist of a teacher who keeps some things back."</p>
+<p>And it is anyone who reads quite impossible the for</p>
+<p>Pali books avoid seeing that everything which the Master himself, and his early disciples, regarded important is not only set out with a lavish exposiall to make the whole mattion which seeks above ter clear to everybody, but is even explained with a length of detail which those not interested in the</p>
+<p>There system find tedious in the extreme.</p>
+<p>is not throughout whole the the the slightest hint</p>
+<p>And any even Pitakas teaching.</p>
+<p>esoteric as the Milinda we teacher find the ideal late</p>
+<p>He should be following words the scribed zealous, teach nothing partially, keep nothing secret, only when and the hold nothing back.''* Maha Yana books, written many centuries after the of Gotama, wished to father on the Buddha time opinions different from those which he actually promulgated, that we allegation, in Buddhist<sup id="fnref:p228-1"><a class="footnote-ref" href="#fn:p228-1">3</a></sup><sup id="fnref:p228-2"><a class="footnote-ref" href="#fn:p228-2">4</a></sup> 212</p>
+<p>It was books, of only teaching.</p>
+<p>the esoteric way in which the writers of those books could the same time call themselves Buddhist followers of Gotama, and yet put forward the new ideas, contrary to those of Gotama, which they were anxious to propagate. And not only was there nothing esoteric in the</p>
+<p>The original Buddhism.</p>
+<p>views expressed real far as they are Indian at all, Esoteric Buddhis7n^ so</p>
+<p>The study of self-induced trance are not esoteric. is common all the</p>
+<p>Indian</p>
+<p>All that is schools. taught on in handbooks, the subject is accessible and the teachers who practised themselves in such things are always willing to teach them to anyone who will submit to the necessary discipline.</p>
+<p>In this sense only is it that Indian teachers, other than the Buddhist, can occasionally be described as esoteric. And this is a sense in which the word is also applicable to our own teachers in the universities of the</p>
+<p>They classes any West.</p>
+<p>will not admit their chance comer who has not undergone the necessary enable him appreciate what they discipline</p>
+<p>'' and</p>
+<p>All the talk about “ astral body have to say.</p>
+<p>‘‘ soul,” seven more different kinds the less, which was, put forward is, or rather esoteric Buddhism, is a part of the Yoga philosophy of India, which all the world.</p>
+<p>perfectly accessible to</p>
+<p>213 And so far as I have been able to ascertain (though later Buddhists were much given to magic and the this happens to be a part of the Tantric charms), current Indian belief on those subjects which even they have never adopted.</p>
+<p>It is of course diametrically opposed to all the most essential Buddhist docset out in outline in my last two lectures. trines as You will see therefore, why I venture to say that the views put forward, in the work referred to, are neither esoteric, nor are they Buddhism. At the same time fair to add that Theogeneral do not any sophists longer, believe, the name their tenets under describe</p>
+<p>Esoteric Buddhism, and we must not there forget that are Theosophists and</p>
+<p>There are not a</p>
+<p>Theosophists. few among them who are doing good service to break down helping that ignorant self-complacency which regards any notions differing from the current notions held in the West as quite unworthy</p>
+<p>There are not a few of them who have of notice. really devoted themselves study patient Eastern philosophies and Eastern religions, and who have rendered real service to scholarship by bringing over MSS. and providing funds for the publication</p>
+<p>There may be</p>
+<p>Eastern books.</p>
+<p>translations of much in Theosophy which suggests superficial curiosity into obscure questions of psycho-physics, 214 of magic, black and and into half-savage practices</p>
+<p>But no one can doubt the sincerity of such white. Theosophists as those to whom I have just referred.</p>
+<p>title, now no that an unfortunate longer regret emphasised</p>
+<p>Theosophists should themselves, have led very widely to a confusion between a great of philosophical ethics, and specuand sane system in many doubtful very validity lations</p>
+<p>(really rebound the instances, half-trained intellects crass materialism) and mixed up with from historical heresies of a most startling character.</p>
+<p>It is very instructive to notice the fact that the name of Buddhism has been rejected by the leading expounders</p>
+<p>Theosophy.</p>
+<p>This really an fact unconscious tribute to the success of the efforts that have been made in the last few years to render the the real, original Buddhism accessible authorities of</p>
+<p>And I venture to think that to the Western world. the publication and translation of the Buddhist texts may influence among the possibly have no little more cultured of those Eastern peoples, who still call themselves Buddhists although they have wanin many far from the ancient dered, respects,</p>
+<p>When Japanese students, for instance, come faith.</p>
+<p>our Western colleges and learn there read their Pali and Sanskrit books under the guidance of professors trained in historical criticism, it is almost</p>
+<p>215 to their own counimpossible that they can return try without the accuracy of their knowledge being greatly improved, and their ideas of Buddhism, to some extent at least, corrected and modified. have an admirable instance of this in the very valuaof Chinese Sanskrit books published ble catalogue by Mr. Bunyiu</p>
+<p>Nanjio, at the University Press Oxford.</p>
+<p>Prepared under the guidance of the disof Comparative tinguished</p>
+<p>Professor</p>
+<p>Philology at Oxford, Professor Max Muller, this book is a model of what such a catalogue ought to be, with discusdates, and sions about careful indexes the all names the books and authors mentioned.</p>
+<p>in London and Oxford, stu- Bunyiu</p>
+<p>Nanjio, while now and died</p>
+<p>Buddhist has returned</p>
+<p>Sanskrit, to occupy the</p>
+<p>Japan post</p>
+<p>Professor at the University of Tokio, is one of the excellent results following on</p>
+<p>This the increased intercommunication between East and West which are now becoming frequent, and which we owe to the victories over nature achieved by Western science.</p>
+<p>It was the desire of peoples to travel and have intercourse with one another which was one of the principal means of spurring on inven-</p>
+<p>And the inventions, in their turn, have made tions.</p>
+<p>of Re-possible such a meeting as the Parliament ligions at Chicago, where minds steeped exclusively 2I6 in. Western and New-World ideas listened, not only with sympathy, but with interest, also greatly heightened by the presence of their representatives, to the expositions of Eastern creeds. It is true that a perusal of the numerous speeches made at that Congress (and I have read the Buddhist ones very carefully) show how astounding is the gulf on all sides between popular beliefs and the concluonly one take instance sions scholarship.</p>
+<p>Buddha by the Right Rev. from the address</p>
+<p>He says</p>
+<p>\: “The Person Zitsuzen Ashitsu of Japan. of Buddha is perfectly free from life and death. We it Nehan or Nirvana,</p>
+<p>Nehan is divided into call</p>
+<p>(i) The name given four classes:</p>
+<p>to the nature Buddha which has neither beginning nor end and</p>
+<p>But such entirely clear of lust like a perfect mirror. an excellent nature as I have mentioned is not the peculiar property of Buddha, but every being in the</p>
+<p>(2) The name world has just the same constitution.</p>
+<p>state, little advanced from the above, given to the where we perceive that our solicitude fleeting, our lives are inconstant, and even that there is no this state our mind is quite such thing as Ego. empty and clear, but there still remains one thing, or something the body.</p>
+<p>Uyo^ called left. (3) The state in which our body and intellect come to entire annihilation and there is nothing traceable,</p>
+<p>217 is called Muyo, or nothing left. therefore this state (4) The state when we get perfect intellectual wis-</p>
+<p>We are not any more subject to birth and dom.</p>
+<p>Also we become perfectly merciful</p>
+<p>; we are death. not content with the indulging highest state</p>
+<p>; but we appear to the beings of every class Nirvana to save them from prevailing pains by imparting the</p>
+<p>Out pleasure of Nirvana.</p>
+<p>of these four classes of Nirvana the first and last are called the Nirvana of Mahayana, the Greater Vehicle, while the remainder are that of Hina Yana, the Lesser Vehicle.'' We must of course take into consideration, in this</p>
+<p>But the quotation, the imperfection of the English. curious thing about it is that the views here ascribed far as we to the Hina Yana, can not be found, so</p>
+<p>And this difficulty know, in any Hina Yana book.</p>
+<p>seem to have does not occurred the learned the Maha author, who distinctly states that also Yana books (really many centuries later) were compiled by the of the Buddha, meaning no disciples doubt his personal</p>
+<p>It will be very interfollowers.</p>
+<p>trace how these notions passed esting to be able to through the intermediate stages between the doctrine of the Pitakas and the doctrine here set forth. I have not time now to discuss the resemblances and differences which are involved, but it will be apparall how different is the tone of the pasent to you 2i8</p>
+<p>I have just quoted from the passages I have sage had from read the</p>
+<p>Buddhist occasion</p>
+<p>Pitakas themselves. Another result which may, and I hope excellent follow from our increased acquaintance with will, actual thoughts and literature, as well as with the the personalities of Oriental peoples, is a loosening of that prejudice which undoubtedly obtains, even among scholarly circles, in the West.</p>
+<p>It would be perhaps too much to complain that classical scholars, for instance, should have a decided repugnance to admit any actual influence on Greek thought as having been exercised by the thinkinstitutions</p>
+<p>East, however ungrudgingly that of the ers privilege is conceded to Egypt.</p>
+<p>Personally I think that they are quite in the right in maintaining that such is, except in a few instances, at present an influence</p>
+<p>But surely there are many points entirely unproven.</p>
+<p>are most instructive, and suggestof analogy which ive at least of more than an analogical connection points that may throw light upon the natural course of human the evolution conceptions and, doing so, help to throw light on dark corners of the culture out of which our own has history that</p>
+<p>It is a common saying that it is impossible arisen. to know any one language well without at the same time knowing another, and I venture to think that</p>
+<p>219 a similar remark holds good of the history of religion or of ethics, or of institutions, or of philosophy. Should</p>
+<p>I be considered too bold</p>
+<p>I were to go farther and one step suggest that there are really some points in the philosophy of the East, and pecially of India, which are fated sooner or later to in, and exercise a not inconsidfind their place over, the thought of Western influence erable</p>
+<p>I know is a common idea, and one held tions. not only that the study</p>
+<p>Bud-</p>
+<p>Philistines, dhism, for instance, is of no use except as a matter it has no connection with the oriof curiosity, since our own culture, which gins of all, in the is, after commonly accepted opinion, the only progressive in the world.</p>
+<p>This view not only culture entirely the comparative study ignores the value all but with questions, it ignores historical also, the almost ignorance, wilful real originality Gotama’s ethics and philosophy.</p>
+<p>But this, I know, is not the view which is held by</p>
+<p>I have the honour those addressing, or indeed by some of the most unprejudiced and original leadhow</p>
+<p>You know thought</p>
+<p>Europe. ers all Schopenhauer claims to have arrived, in the very deepest foundation system, practical his agreement with Buddhism, and he writes, alluding to other thinkers 220</p>
+<p>I am to take the results of my philosophy as should be obliged to conthe standard of truth, I cede to Buddhism the pre-eminence over the rest. In any case it must be a satisfaction to me to find my teaching in such close agreement with a religion professed by the majority of men.</p>
+<p>This agreement in my the more satisfactory because must be all</p>
+<p>I have certainly not been under philosophising its influence.’' These words are at evidence to least conclusive show that, so far as Schopenhauer is worth studying, is worthy</p>
+<p>Buddhist philosophy of study also the and I need not stay therefore to point out the realed me sons which have that Schopento believe hauer was influenced, not only by Vedantism, but also by Buddhism. And with this great philosophical thinker I would also remind you of the words of the veteran leader of scientific thought in England, Professor Huxley, who, comparing Gotama's idealism with that in one of Bishop</p>
+<p>Berkeley, says, his utterlatest ances</p>
+<p>It is a remarkable indication of the subtlety of Indian speculation that Gotama should have seen deeper than the greatest of modern idealists."</p>
+<p>221 And throughout his whole essay he insists very strongly on the value, even to actual belief in the West, of a critical study of the Buddhist system. Dr. Deussen, Professor of Philosophy at Kiel, has even gone so far as to publish a handbook for students entitled Elements of Metaphysics^ in which Inis throughout compared and dian thought used,</p>
+<p>And I know alongside with European speculation. from your presence here to-day, that you at least will cordially agree with the committee representing of higher education in America, that the centres religious belief (which must comparative study largely, and even be very mainly, the history of Oriental belief) has come to be a matter of real importance to Western students.</p>
+<p>It would be beyond the scope of a lecturer on this subject to touch upon its study upon the religion the possible influence of</p>
+<p>But is a matter of the future.</p>
+<p>historic fact that the great epochs intellectual progress have been precisely those when two different and even antagonistic systems of thought have been ferment-</p>
+<p>The two systems are, as ing in the same minds. were, the father and mother, whose progeny, more like, perhaps, to one its parents, possesses still some both, and escapes of the characteristics from the evil results of too exclusive and narrow an interbreeding. 222 We may to hope that the series at least venture of lectures, of which this course is only the first instalment, will do much to promote that feeling of for opinions we ourselves can never hold, respect so much assistance to which lends underright at work standing of the causes in the evolution of thought and in the history of our race.</p>
+<p>THE END.<sup id="fnref:p240-1"><a class="footnote-ref" href="#fn:p240-1">5</a></sup> 224 Brahmins, their treatment of Buddhism, 115, 116 “ Buddha Carita,’^ the poem, 88 Buddhaghosa, the great commentator, 28, 62, io8 “ Buddha Vansa,” poem on the Buddhas, 77</p>
+<p>225 “ Ecce Homo,” 4 Education, early methods of, 19, 58 Effort, the right, 137 Elephanta cave hermitages, 118 226 Impermanence, Indian doctrine of, 121 foil., 129</p>
+<p>Budthe cause of sorrow,</p>
+<p>; not denied in Individuality,</p>
+<p>124, 142 dhism, 125</p>
+<p>; the delusions regarding it, 126, 127, 131 Indulgences, the ten, 191<sup id="fnref:p243-1"><a class="footnote-ref" href="#fn:p243-1">6</a></sup><sup id="fnref:p243-2"><a class="footnote-ref" href="#fn:p243-2">7</a></sup></p>
+<p>227 Maya, the Buddha’s mother, 93 Medicine, 400 B.C., 57, 179 Memory, 19, 34 228 Potter and his wheel, 156, 157 Predestination, 130 Pride, last enemy to be conquered, 150 Primitive man, 9</p>
+<p>229 Speech, the right, 137 Stoics, why like the Buddhists, 140 St. Thomas Aquinas, 2</p>
+<p><em>Scan pages 204–246 of the <a href="https://archive.org/details/in.ernet.dli.2015.31281">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p206-1">
+<p>Journ , R , A . 5., 1894, pp. 386, 387.&#160;<a class="footnote-backref" href="#fnref:p206-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p209-1">
+<p>The above argument is taken from the Introd. to Vinaya Texts from the Pally pp, xxi., xxii. f Book V, , verses 32 and following.&#160;<a class="footnote-backref" href="#fnref:p209-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p228-1">
+<p>find the</p>
+<p>142 of my translation.&#160;<a class="footnote-backref" href="#fnref:p228-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p228-2">
+<p>Questions of King Milinda^</p>
+<p>vol. Compare also the note at pp. 267, 268.&#160;<a class="footnote-backref" href="#fnref:p228-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p240-1">
+<p>INDEX. Abhidhamma, 62 Abhidhana Padipika, 49 Acchariya Abbhuta Sutta, 95 Ajanta, cave hermitages, 118 Alara Kalama, 102 Anatta Lakkhana Sutta, 39 Anguttara, 60, 61 Animism, 36, 140</p>
+<p>; poems on, 166 Arahatship, 145, 148,</p>
+<p>; defined,</p>
+<p>164</p>
+<p>149,</p>
+<p>155</p>
+<p>150,</p>
+<p>foil. Arbitration, 56. Ariya Pariyesana Sutta, I02 Arnold, Matthew, 183 Arnold, Sir Edwin, 89 Aryan religion, 185 Aryans, 16-18 Ascetics, 96-99</p>
+<p>the five, 103-106 Asoka, 15, 46, 64 Aspiration, its importance, 137, 182 Atheists, 13 Bastian, Prof., 155 Beal, the Rev. Samuel, 91 Bhagavad Gita, 141 Bigandet, Bishop, 87 Bode, Mrs., 74 Bodhisatship, 201-203 Brahma Vihara, 148</p>
+<p>223 Carpenter, Mr. J. E., 28 Cause, universality of, 32, 42 Cave dwellings, ancient Buddhist, 118, II9 Ceremonies, evil of, 147 Ceylon books, 46 Chalmers, Mr. Robert, 79, 95 Chicago Parliament of Religions, 215, 216 Childers, Prof., 49 Chinese Buddhism, 8 Cicero, Conduct, the right, 137 Confections, 130, 156 Council, of Vesali, 190-194 ; the Great, 193, 20a Cowell, Prof., 79, 88 Dakkhina-pathakas, the, 197 Delusion of self, 126-129, Desires, see Aspiration. Deussen, Prof., 25,221 Development of Buddhist doctrine, 189, 196 Devils, formerly gods, 12, 14 Dhammapada, 48, 68 Dhammapala, the commentator, 71 Dhamma Sangani, 63 Dhaniya Sutta, translated, 166 Dharma = Dhamma, 2, 38, 41, 63, 106, I45 Dialogues of the Buddha, 58, 59, 156, 189, 195, 203 Digha Nikaya, 27, 28, 30 Dipa Vansa, quoted, 193 Doubt, the fetter of, 142-145 Dreams, 10, ii Drink, 148 Dualism, 37 Emancipation, 183, 184 Empedokles, 161 Equanimity, 149 Esoteric teaching, none in Buddhism, 209, 21 Evil, origin of, 125 Evils, the four great, 141, 178 Evolution, of religious belief, 140 of ethical character, 162 Faith and works, 146, 176 Fate, mystery of, 130, 157 Fausboll, Prof., 48 Fetters, the Ten, 141 folk Final assurance, Buddhist doctrine of, 147 Finity and infinity, 31 Foucaux, Prof., 88 Foundation of the Kingdom of Righteousness, 106, 135-140 Freedom, Buddhist, 184 ; poems on, 77; in Buddhism, Future life, 32 128, 134; 131, 132, one of the four great evils, 141 of, is one of the ; love fetters, the Arahat untarnished by love of, 177 150 Garbe, Prof., 25, 162 God, 21 ; eternity of, 31 Gods, the earliest, ii eternity of, 31 Harrison, Frederic, 4 Heaven, not to be 150; Buddhist idea not the desired, 131, Christian, 154 at the Council of Vesali, igo-192 Heresies, the, 27, 31 foil., 62 Huxley, Prof., 220 in the Wheel of Life, Ignorance, ; the last 150 126, 141 fetter, 155, 165 Ill-will, the fifth fetter, 148 Intelligence, result of, 141&#160;<a class="footnote-backref" href="#fnref:p240-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p243-1">
+<p>Iti Vuttaka,” book so called, 70, 71 Jacobi, Prof., 24 Japanese Buddhism, 208, 215 Jatakas, old stories, 78 Jewels, the seven, of the Blessed One, 184 Jina Carita, poem on Buddha’s life, 88 Kapila, founder of the Sankhya, 24, 26, 29 Karma, theory of, 129 foil., 133, 170, 200 Kassapa of Uruvela, 166 Katha Vatthu, 40, 63, 195</p>
+<p>foil. Kern, Prof., 203 Khandakas, 56 Khuddaka Patha, 67 Konfucius,</p>
+<p>8, 140&#160;<a class="footnote-backref" href="#fnref:p243-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p243-2">
+<p>Lalita Vistara,” poem, 88, 89 Lanman,</p>
+<p>Prof., 76 Lao Tsu, 8 Law, ancient meaning of 2</p>
+<p>; early discussion of points of, 55, 58 Liberty of thought, 115, 116, 184 Light of Asia,” the poem, 89, 104, 158 Livelihood, right means of, 137 Lotus of the good law, 203 Love, Buddhist exercise of, 149, 174, 176 Lupton, Mr., Maha Pajapatl, the Buddha’s aunt, 93 Maha Parinibbana Sutta, 113, 143, 179 Maha Vastu, 202-204 Mara, the Evil One, 73, 75, 104 Materialists, Indian, 24, 37 Milinda, 40, 171, 184 Mindfulness, the right, 137 Monistic theories, 23 Monotheism, 21, 140 Morality, mere, not enough, 147 Muller, Prof. Edward, 63, 72 Muller, Prof. Max, Nagarjuna, 206 Nagasena, 40, 171 Name, part of personality, 157 Niddesa, an ancient commentary, 76 150, 164; poems on, Nirvana, 167 referred 135, 145; defined, ; realisation of, 172-175 ; place of, 175 foil. Noble Condition, 14S Noble Eightfold Path, I35--I37 Noble Truths, the four, 138 Pabbajja Sutta, translated, 99 foil. Pahlavi Texts, 141 Pali, 45 foil., 81 PMi Text Society, 81-86 Pantheism, 36 Paramitas, the ten, 200 Parivara, 58 Path, the noble eightfold, 135-137 Patimokkha, 54, 57 Pavarana, 56 Penance, 102 Peta-Vatthu, 77 Pindar, 161 Pitakas, 5i-53&gt; 81, 195 Pity, practice of, 149 Piyadassi, 46 Plato, 59, 159, 161, 163 Polytheism, 36, 140 Primordial stuff, 28 Prinsep, 46 Puggala Pahnatti, 63 Pythagoras, 162 Rahula, the Buddha’s son, 93 Rama, Uddaka’s father, 102 Rapture, the right, 137, 146, 152, 177 Ratthapala Suttanta, 98 Recluse, the Buddhist, described, 176 foil. in India, 6-9 Religion, defined, 1-5 Renunciation, 96, 97 Rhys Davids, Mrs., 63, 72, 183 Rouse, Mr. W. H. D., 79 Rules of the Order, 53-58 ; 190-192 Salvation, what it is, 13 1, 154 Samyutta, 61 Sankhya philosophy, 24 foil, Scaliger, 44 Schelling, Prof., 131 Schism, the first, 190 Schopenhauer, 219, 220 Schurman, President, 186 Self, delusions of, see Delusion. Self-reliance, essential in Buddhism, 143, 176, 180 Self-righteousness, the ninth fetter, 150 Senart, M. Emile, 202 Sense-perception, 158 Sensuality, one of the four great evils, 141, 147 Sisters of the Order, 56 Sorrow, cause of, 124, 125 eternity of the, Soul, early belief Buddhist doctrine a, fatal to goodness, 123, 124 about, 39-41 ; belief in ; not the real link between this life and the next, 128, 133 Sutta, 53 Sutta Nipata, poems so-called, 76 Sutta Vibhanga, 55 Symonds, Mr. J. A., 152 Sympathy, 149 Tanha, see Thirst. Taylor, Mr. Arnold C,, 62, 65 Temperance, Buddhist, 148, 152 Tevijja Sutta, 164 Theosophy, 209-212 Thera-therl-gatha, Songs of the Elders, 71 Thirst, 136, 158 Thought, the method of its growth, 13 Tissa, author of Katha Vatthu, 63, 195 ; among the Buddhists, 116, 184 Toleration, in India, 115 Traiiscendentalists, 199, 202 Transmigration, 128-131, 154. 183 Trench, Archbishop, 3 Truth, see Dhamma. Truths, the four noble, 136 Tumour, George, 46, 47 Udana, Ecstatic utterance, 70 Uddaka, son of Rama, 102 Upadana, grasping, 158, 164 Uposatha, 54, 56 Uttara-pathakas, the Northerners, 197 Vedantism, 22, 24 Vedas, show an advanced stage in the soul theory, 13, 14 Vehicles, the Greater and the Less, 204 VesMi, Council of, 191 Views, the right, 137 Vimana Vatthu, the poem, 77&#160;<a class="footnote-backref" href="#fnref:p243-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="lecture-v-part-ii-the-wheel-of-life-and-arahatship.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 5. LECTURE V. Part II.— The Wheel of Life and Arahatship">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+5. LECTURE V. Part II.— The Wheel of Life and Arahatship
+</div>
+</div>
+</a>
+<a href="index-2.html" class="md-footer__link md-footer__link--next" aria-label="Next: Index">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Index
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
