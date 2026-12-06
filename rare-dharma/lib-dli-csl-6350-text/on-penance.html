@@ -1,0 +1,636 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-dli-csl-6350-text/on-penance.html">
+<link rel="prev" href="on-times-of-distress.html">
+<link rel="next" href="on-thanksgiving-or-final-beatitude.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=0342bceaf1"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>11. ON PENANCE - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#111-on-penance" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+11. ON PENANCE
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Institutes of Hindu Law (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hindu-law.html" class="md-nav__link">
+<span class="md-ellipsis">
+HINDU LAW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="summary-of-the-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+SUMMARY OF THE CONTENTS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-education.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. ON EDUCATION ;
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-marriage-or.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. ON MARRIAGE; OR,
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-economicks.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. ON ECONOMICKS;
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-diet-purification.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. ON DIET, PURIFICATION,
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="third-and-fourth-orders.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THIRD AND FOURTH ORDERS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-government-etc.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. ON GOVERNMENT, ETC.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-judicature-and-on-law.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. ON JUDICATURE; AND ON LAW,
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="commercial-and-servile-classes.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. COMMERCIAL AND SERVILE CLASSES.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-the-mixed-classes-and.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. ON THE MIXED CLASSES ; AND
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-times-of-distress.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. ON TIMES OF DISTRESS.
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+11. ON PENANCE
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="on-penance.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+11. ON PENANCE
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#111-on-penance" class="md-nav__link">
+<span class="md-ellipsis">
+11.1 ON PENANCE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="on-thanksgiving-or-final-beatitude.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. ON THANKSGIVING OR FINAL BEATITUDE.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="general-note.html" class="md-nav__link">
+<span class="md-ellipsis">
+GENERAL NOTE.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#111-on-penance" class="md-nav__link">
+<span class="md-ellipsis">
+11.1 ON PENANCE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-11-on-penance">Chapter 11: ON PENANCE<a class="headerlink" href="#chapter-11-on-penance" title="Permanent link">&para;</a></h1>
+<h2 id="111-on-penance">11.1 ON PENANCE<a class="headerlink" href="#111-on-penance" title="Permanent link">&para;</a></h2>
+<p>or from any place whatever; but if the owner ask why hr, takes it, the cause of the taking must he declared. 18. The wealth of a virtuous Brahmen must at no time he seized by a Cshatriya; but, having no other means to complete a sacrifice, he may take the goods of any man, who acts wickedly, and of any, who performs not his religious duties</p>
+<p>19. He, who takes property from the had for the purpose before-mentioned, and bestows it on the good, transforms himself into a boat, and carries both the good and the bad over a sea of calamities. 20. Wealth, possessed by men for the performance of sacrifices, the wise call the property of the gods; but the wealth of men, who perform no sacrifice, they consider as the property of demons.</p>
+<p>21. Let no pious king fine the man, who takes by stealth or by force what he wants to make a sacrifice perfect; since it is the king’s folly, that causes the hunger or wants of a Brahmen:</p>
+<p>22. Having reckoned up the persons, whom the Brahmen is obliged to support, having ascertained his divine knowledge and moral conduct, let the king allow him a suitable main­ tenance from his own household;</p>
+<p>28. And, having appointed him a maintenance, let the king protect him on all sides; for he gains from the Brahmen whom he protects, a sixth part of the reward for his virtue.</p>
+<p>24. L et no Brahmen ever beg a gift from a Sudra; for, if he perform a sacrifice after such begging, he shall, in the next life, be born a Chanddla.</p>
+<p>25. The Brahmen who begs any articles for a sacrifice, and disposes not of them all for that purpose, shall become a kite* or a crow for a hundred years.</p>
+<p>26. Any evil-hearted wretch, who, through covetousness, shall seize the property of the gods or of Brahmens, shall feed in another world on the orts of vultures.</p>
+<p>27. The sacrifice Vaiswdnan must be constantly per­ formed on the first day of the new year, or on the new moon<sup id="fnref:p262-1"><a class="footnote-ref" href="#fn:p262-1">1</a></sup> of Ghaitra, as an expiation for having omitted, through mere forgetfulness, the appointed sacrifices of cattle and the rites of the moon-plant: 28. But a twice-born man, who, without necessity, does an act allowed only in a case of necessity, reaps no fruit from it hereafter: thus has it been decided. 29. By the Viswedevas, by the Sddhyas, and by eminent Rishis of the sacerdotal class, the substitute was adopted for the principal act, when they were apprehensive of dying in times of imminent peril; 30. But no reward is prepared in a future state for that ill-minded man, who, when able to perform the principal sacrifice, has recourse to the substitute. 31. A Pbiest, who well knows the law, needs not complain to the king of any grievous injury ; since, even by his own power, he may chastise those, who injure him 32. His own power, ivhich depends on himself alone, is mightier than the royal power, which depends on other men: by his own might, therefore, may a Brahmen coerce his foes. 33. He may use, without hesitation, the powerful charms revealed to At’hakvan, and by him to Angikas ; for speech is the weapon of a Brahmen : with that he may destroy his oppressors. 34. A soldier may avert danger from himself by the strength of his arm ; a merchant and a mechanick, by their property; but the chief of the twice-born, by holy texts and oblations to fire. 35. A priest, who performs his duties, who justly corrects his children and pupils, who advises expiations for sin, and who loves all animated creatures, is truly called a Brahmen to him let no man say any thing unpropitious, nor use any offensive language. 36. Let not a girl, nor a young woman married or unmar­ ried, nor a man with little learning, nor a dunce, perform an oblation to fire; nor a man diseased, nor one uninvested with the sacrificial string; 37. Since any of those persons, who make such an obla­ tion, shall fall into a region of torture, together with him,</p>
+<p>[Ch a p. who suffers his hearth to be used: he alone, who perfectly knows the sacred ordinances, and has read all the Vedas, must officiate at an oblation to holy fire.</p>
+<p>38. A Brahmen with abundant wealth, w'ho presents not the priest, that hallows his fire, with a horse consecrated to Praja'pati, becomes equal to one who has no fire hallowed.</p>
+<p>39. Let him, who believes the scripture, and keeps his organs in subjection, perform all other pious acts ; but never in this world let him offer a sacrifice with trifling gifts to the officiating priest:</p>
+<p>40. The organs of sense and action, reputation in this life, a heavenly mansion in the next, life itself, a great name after death, children and cattle, are all destroyed by a sacri­ fice offered with trifling presents : let no man, therefore, sacrifice without liberal gifts.</p>
+<p>41. The priest, who keeps a sacred hearth, but volun­ tarily neglects the morning and evening oblations to his fires, must perform, in the manner to be described, the penance chandrdyana for one month; since that neglect is equally sinful with the slaughter of a son.</p>
+<p>42. They, who receive property from a Sudra for the performance of rites to consecrated fire, are contemned, as ministers of the base, by all such as pronounce texts of the Veda 43. Of those ignorant priests, who serve the holy fire for the wealth of a Sudra, the giver shall always tread on the foreheads, and thus pass over miseries in the gloom of death. 44. E very man, who does not an act prescribed, or does an act forbidden, or is guilty of excess, even in legal gratifi­ cations of the senses, must perform an expiatory penance. 45. Some of the learned consider an expiation as confined to involuntary sin; but others, from the evidence of the Veda, hold it effectual even in the case of a voluntary offence: 46. A sin, involuntarily committed, is removed by repeat­ ing certain texts of the scripture; but a sin committed intentionally, through strange infatuation, by harsh penances of different sorts. 47. I f a twice-born man, by the will of God in this world, or from his natural birth, have any corporeal mark of an expiable sin committed in this or a former state, he must hold no intercourse with the virtuous, while his penance remains unperformed. 48. Some evil-minded persons, for sins committed in this life, and some for bad actions in a preceding state, suffer a morbid change in their bodies 49. A stealer of gold from a Brahmen has whitlows on his nails; a drinker of spirits, black* teeth; the slayer of a Brahmen, a marasmus ; the violator of his guru’s bed, a deformity in the generative organs; 50. A malignant informer, fetid ulcers in his nostrils; a false detractor, stinking breath; a stealer of grain, the defect of some limb; a mixer of bad wares with good, some redundant member; 51. A stealer of dressed grain, dyspepsia; a stealer of holy words, or an unauthorized reader of the scriptures, dumbness ; a stealer of clothes, leprosy; a horse-stealer, lameness; 52. The stealer of a lamp, total blindness ; the mis­ chievous extinguisher of it, blindness in one eye; a delighter in hurting sentient creatures, perpetual illness; an adulterer, windy swellings in his limbs 53. Thus, according to the diversity of actions, are born men despised by the good, stupid, dumb, blind, deaf, and deformed. 54. Penance, therefore, must invariably be performed for the sake of expiation; since they, who have not expiated their sins, will again spring to birth with disgraceful marks. 55. Killing a Brahmen, drinking forbidden liquor, steal­ ing gold from a priest, adultery with the wife of a father, natural or spiritual, and associating with such as commit those offences, wise legislators must declare to be crimes in the highest degree, in respect of those after mentioned, hut<sup id="fnref:p265-1"><a class="footnote-ref" href="#fn:p265-1">2</a></sup><sup id="fnref:p265-2"><a class="footnote-ref" href="#fn:p265-2">3</a></sup></p>
+<p>56. False boasting of a high tribe, malignant informa­ tion, before the king, of a criminal tvho must suffer death, and falsely accusing a spiritual preceptor, are crimes in the second degree, and nearly equal to killing a Brahmen.</p>
+<p>57. Forgetting the texts of scripture, showing contempt of the Veda, giving false evidence without a bad motive, killing a friend without malice, eating things prohibited, or, from their manifest impurity, unfit to be tasted, are six crimes nearly equal to drinking spirits; but perjury and homicide require in atrocious cases the harshest expiation.</p>
+<p>58. To appropriate a thing deposited or lent for a time, a human creature, a horse, precious metals, a field, a diamond, or any other gem, is nearly equal to stealing the gold of a Brahmen.</p>
+<p>59. Carnal commerce with sisters by the same mother, with little girls, with women of the lowest mixed class, or with the wives of a friend or of a son, the wise must consider as nearly equal to a violation of the paternal bed.</p>
+<p>60. Slaying a bull or cow, sacrificing what ought not to be sacrificed, adultery, selling oneself, deserting a pre­ ceptor, a mother, a father, or a son, omitting to read the scripture, and neglect of the fires prescribed by the Dhermasastra only. 61. The marriage of a younger brother before the elder, and that elder’s omission to marry before the younger, giving a daughter to either of them, and officiating at their nuptial sacrifice, 62. Defiling a damsel, usury, want of perfect chastity in a student, selling a holy pool or garden, a wife, or a child, 63. Omitting the sacred investiture, abandoning a kinsman, teaching the Veda for hire, learning it from a hired teacher, selling commodities, that ought not to be sold, 64. Working in mines of any sort, engaging in dykes, bridges, or other great mechanical works, spoiling medici nal plants repeatedly, subsisting by the harlotry of a wife offering sacrifices and preparing charms to destroy the inno­ cent, 65. Cutting down green trees for firewood, performing holy rites with a selfish view merely, and eating prohibited food once without a previous design. 66. Neglecting to keep up the consecrated fire, stealing any valuable thing besides gold, non-payment of the three debts, application to the books of a false religion, and exces­ sive attention to musick or dancing, 67. Stealing grain, base metals, or cattle, familiarity by the twice-born with women who have drunk inebriating liquor, killing without malice a woman, a Sudra, a Vaisya, or a Cshatriya, and denying a future state of rewards and punishments, are all crimes in the third degree, but higher or lower according to circumstances. 68. Giving pain to a Brahmen, smelling at any spirituous liquor or any thing extremely fetid and unfit to be smelt, cheating, and unnatural practices with a male, are consi­ dered as causing a loss of class. 69. To kill an ass, a horse, a camel, a deer, an elephant, a goat, a sheep, a fish, a snake, or a buffalo, is declared an offence, which degrades the killer to a mixed tribe. 70. Accepting presents from despicable men, illegal traffick, attendance on a Sudra-master, and speaking falsehood, must be considered as causes of exclusion from social repasts. 71. K illing an insect, small or large, a worm, or a bird, eating what has been brought in the same basket with spiri­ tuous liquor, stealing fruit, wood, or flowers, and great per­ turbation of mind on trifling occasions, are offences which cause defilement. 72.. You shall now be completely instructed in those pen­ ances, by which all the sins just mentioned are expiable. 78. I p a Brahmen have killed a man of the sacerdotal class, without malice prepense, the slayer being far superiour to the slain in good qualities, he must himself make a hut in a forest and dwell in it twelve whole years, subsisting on alms for the purification of his soul, placing near him, as a token of his crime, the skull of the slain, if he can procure it,, or, if not, any human skull.</p>
+<p>The time of penance for the three lower classes must be twenty four, thirty six, and forty eight, years. 74. Or, if the slayer be of the military class, he may voluntarily expose himself as a mark to archers, who know his intention; or, according to circumstances, may cast himself head-long thrice, or even till he die, into blazing fire. 75. Or, if he be a king, and slew a priest without malice or knowledge of his class, he may perform, with presents of great wealth, one of the following sacrifices; an Aswamedha, or a Swerjit, or a Gosava, or an Abhijit, or a Viswajit, or a Trivrit, or an A gnishtut. 76. Or, to expiate the guilt of killing a priest without knowing him and without design, the killer may walk on a pilgrimage a hundred yojanas, repeating any one of the Vedas, eating barely enough to sustain life, and keeping his organs in perfect subjection; 77. Or, if in that case the slayer be unlearned but rich, he may give all his property to some Brahmen learned in the Veda, or a sufficiency of wealth for his life, or a house and furniture to hold while he lives</p>
+<p>78. Or, eating only such wild grains as are offered to the gods, he may walk to the head of the river Saraswati against the course of the stream; or, subsisting on very little food, he may thrice repeat the whole collection of Vedas, or the Rich, Tajush, and Raman.</p>
+<p>79. Or, his hair being shorn, he may dwell near a town, or on pasture-ground for cows, or in some holy place, or at the root of a sacred tree, taking pleasure in doing good to cows and to Brahmens</p>
+<p>80. There, for the preservation of a cow or a Brahmen, let him instantly abandon life; since the preserver of a cow or a Brahmen atones for the crime of killing a priest:</p>
+<p>81. Or, by attempting at least three times forcibly to recover from robbers the property of a Brahmen, or by recovering it in one of his attacks, or even by losing his life in the attempt, he atones for his crime.</p>
+<p>82. Thus, continually firm in religious austerity, chaste as a student in the first order, with his mind intent on virtue, he may expiate the guilt of undesignedly killing a Brahmen, after the twelfth year has expired.</p>
+<p>83. Or, if a virtuous Brahmen unintentionally kill an­ other, who had no good quality, he may atone for his guilt by proclaiming it in an assembly of priests and military men, at the sacrifice of a horse, and by bathing with other Brah­ mens at the close of the sacrifice 84. Brahmens are declared to be the basis, and Cshatriyas the summit, of the legal system: he, therefore, expiates his offence by fully proclaiming it in such an assembly. 85. From his high birth alone, a Brahmen is an object of veneration even to deities; his declarations to mankind are decisive evidence; and the Veda itself confers on him that character. 86. Three at least, who are learned in the Veda, should be assembled to declare the proper expiation for the sin of a priest, but, for the three other classes, the number must be doubled, tripled, and quadrupled: what they declare shall be an atonement for sinners; since the words of the learned give purity. 87. Thus a Brahmen, who has performed one of the pre­ ceding expiations, according to the circumstances of the homicide and the characters of the persons killed and killing, with his whole mind fixed on God, purifies his soul, and removes the guilt of slaying a man of his own class 88. He must perform the same penance for killing an embryo, the sex of which was unknown, but whose parents were sacerdotal, or a military or a commercial man employed in a sacrifice, or a Bra h me n't - worn a n, who has bathed after temporary uncleanness;</p>
+<p>89. And the same for giving false evidence in a cause concerning land or gold, or precious commodities, and for accusing his preceptor unjustly, and for appropriating a deposit, and for killing the wife of a priest, who keeps a consecrated fire, or for slaying a friend. 90. Such is the atonement ordained for killing a priest without malice ; but for killing a Brahmen with malice pre­ pense, this is no expiation :* the term of twelve years must be doubled, or, if the case was atrocious, the murderer must actually die in flames or in battle. 91. Any twice-born man, who has intentionally drunk<sup id="fnref:p269-1"><a class="footnote-ref" href="#fn:p269-1">4</a></sup> spirit of rice, through perverse delftsion of mind, may drink more spirit in flame, and atone for his offence by severely burning his body;</p>
+<p>92. Or he may drink boiling hot, until he die, the urine of a cow, or pure water, or milk, or clarified butter, or juice expressed from cow-dung</p>
+<p>93. Or, if he tasted it unknowingly, he may expiate the sin of drinking spirituous liquor, by eating only some broken rice or grains of tila, from which oil has been extracted, once every night for a whole year, wrapped in coarse vesture of hairs from a cow’s tail, or sitting unclothed in his house, wearing his locks and beard uncut, and putting out the flag of a tavern-keeper.</p>
+<p>94. Since the spirit of rice is distilled from the Mala, or filthy refuse, of the grain, and since Mala is also a name for sin, let no Brahmen, Cshatriya or Vaisya drink that spirit.</p>
+<p>95. Inebriating liquor may be considered as of three principal sorts : that extracted from dregs of sugar, that extracted from bruised rice, and that extracted from the flowers of the Madliuca: as one, so are all; they shall not be tasted by the chief of the twice-born. 96. Those liquors, and eight other sorts, with the flesh of animals, and A'sava, the most pernicious beverage, prepared ivith narcotick drugs, are swallowed at the juricates of Yacshas, Racshases, and Pisachas: they shall not, there­ fore, be tasted by a Brahmen, who feeds on clarified butter offered to gods. 97. A Brahmen, stupefied by drunkenness, might fall on something very impure, or might even, when intoxicated, pronounce a secret phrase of the Veda, or might do some other act, which ought not to be done. 98. When the divine spirit, or the lights of holy know­ ledge, which has been infused into his body, has once been sprinkled with any intoxicating liquor, even his priestly character leaves him, and he sinks to the low degree of a Sudra. 99. Thus have been promulgated the various modes of expiation for drinking spirits: I will next propound the atonement for stealing the gold of a priest to the amount of a suverna.</p>
+<p>100. H e, who has purloined the gold of a Brahmen, must hasten to the king, and proclaim his offence; adding, “ Inflict on me the punishment due to my crime.”</p>
+<p>101. Then shall the king himself, taking from him an iron mace, which the criminal must hear on his shoulder, strike him with it once ; and by that stroke, whether he die or be only left as dead, the thief is released from sin: a Brahmen, by rigid penance alone can expiate that offence; another twice-born man may also perform such a penance at his election.</p>
+<p>102. The twice-born man, who desires to remove by austere devotion the taint caused by stealing gold, must perform in a forest, covered with a mantle of rough bark, the penance before ordained for him, who tvithout malice prepense has killed a Brahmen.</p>
+<p>103. By these expiations may the twice-born atone for the guilt of stealing gold from a priest; hut the sin of adultery with the wife of a father, natural or spiritual, they must expiate by the following penances.</p>
+<p>104. He, who knoivingly and actually has defiled the wife of his father, she being of the same class, must extend himself on a heated iron bed, loudly proclaiming his guilt; and, there embracing the red hot iron image of a woman, he shall atone for his crime by death 105. Or, having himself amputated his penis and scrotum, and holding them in his fingers, he may walk in a direct path toward the south-west, or the region of N i r r i t i, until he fall dead on the ground: 106. Or, if he had mistaken her for another woman, he may perform for a whole year, with intense application of mind, the penance prdjapatya, with part of a bed, or a human bone, in his hand, wrapped in vesture of coarse hark, letting his hair and beard grow, and living in a deserted forest: 107. Or, if she was of a lower class and a corrupt wo­ man, he may expiate the sin of violating the bed of his father, by continuing the penance chdndrdyana for three months, always mortifying his body by eating only forest herbs, or wild grains boiled in water. 108. By the preceding penances may sinners of the tivo higher degrees atone for their guilt; and the less offenders may expiate theirs by the following austerities. 109. He, who has committed the smaller offence of kill­ ing a cow without malice, must drink for the first month barley-corns boiled soft in water; his head must be shaved entirely; and, covered with the hide of the slain cow, he must fix his abode on her late pasture ground 110. He may eat a moderate quantity of wild grains, but without any factitious salt, for the next two months at the time of each fourth repast, on the evening of every second day; regularly bathing in the urine of cows, and keeping his members under controul: 111. All day he must wait on the herd, and stand quaffing the dust raised by their hoofs; at night, having servilely attended and stroked and saluted them, he must surround them with a fence, and sit near to guard them: 112. Pure and free from passion, he must stand, while they stand ; follow them, when they move together; and lie down by them, when they lie down 118. Should a cow be sick or terrified by tigers or thieves, or fall, or stick in mud, he must relieve her by all possible means 114. In heat, in rain, or in cold, or while the blast furiously rages, let him not seek his own shelter, without first sheltering the cows to the utmost of his power 115. Neither in his own house, or field, or floor for treading out grain, nor in those of any other person, let him say a word of a cow, who eats corn or grass, or of a calf, who drinks milk 116. By waiting on a herd, according to .these rules, for three months, the slayer of a cow atones for his guilt; 117. But, his penance being performed, he must give ten cows and a bull, or, his stock not being so large, must deliver all he possesses, to such as best know the Veda. 118. T he preceding penances, or that called chandrayana, must be performed for the absolution of all twice-born men, who have committed sins of the lower or third degree; except those, who have incurred the guilt of an avactrni; 119. But he, who has become Avadrna, must sacrifice a black or a one-eyed ass, by way of a meat-offering to N i r r i t i, patroness of the south-west, by night, in a place where four ways meet: 120. Let him daily offer to her in fire the fat of that ass, and, at the close of the ceremony, let him offer clarified butter, with the holy text Sem and so forth, to P a v a n a , to I n d r a , to V r ih a s p a t i, and to A g n i, regents of wind, clouds, a planet, and fire. 121. A voluntary effusion, naturally or otherwise, of that which may produce a man, by a twice-born youth during the time of his studentship, or before marriage, has been pronounced avadrna, or a violation of the rule prescribed for the first order, by sages, who knew the whole system of duty, and uttered the words of the Veda.</p>
+<p>122. To the four deities of purification, M a' r u t a , I n d r a, Y r ih a s p a t i, A g n i, goes all the divine light, which the Veda had imparted, from the student, who commits the foul sin avadrna;</p>
+<p>123. But, this crime having actually been committed, he must go begging to seven houses, clothed only with the hide of the sacrificed ass, and openly proclaiming his act:</p>
+<p>124. Eating a single meal begged from them, at the regular time of the day, that is, in the morning or evening, and bathing each day at the three savanas, he shall be absolved from his guilt at the end of one year.</p>
+<p>125. H e, who has voluntarily committed any sin, which causes a loss of class, must perform the tormenting penance, thence called santapana; or the prdjapatya, if he offended involuntarily.</p>
+<p>126. For sins, which degrade to a mixed class, or exclude from society, the sinner must have recourse to the lunar expiation chdndrdyana for one month : to atone for acts ’which occasion defilement, he must swallow nothing for three days but hot barley-gruel.</p>
+<p>127. For killing intentionally a virtuous man of the military class, the penance must be a fourth part of that ordained for killing a priest; for killing a Vaisya, only an eighth; for killing a Sudra, who had been constant in discharging his duties, a sixteenth part</p>
+<p>128. But, if a Brahmen kill a Cshatriya without malice, he must, after a full performance of his religious rites, give the priests one bull together with a thousand cows.</p>
+<p>129. Or he may perform for three years the penance for slaying a Brahmen, mortifying his organs of sensation and action, letting his hair grow long, and living remote from the town, with the root of a tree for his mansion.</p>
+<p>130. If he kill without malice a Vaisya, who had a good moral character, he may perform the same penance for one year, or give the priests a hundred cows and a bull:</p>
+<p>131. For six months must he perform this whole penance, if without intention he kill a Sudra; or he may give ten white cows and a bull to the priests. 132. If he kill by design a cat, or an ichneumon, the bird chdsha, or a frog, a dog, a lizard, an owl, or a crow, he must perform the ordinary penance required for the death of a Sudra, that is the clidndrayana: 133. Or, if he kill one of them undesignedly, he may drink nothing but milk for three days and nights, or each night walk a yojan, or thrice bathe in a river, or silently repeat the text on the divinity of water; that is, if he he disabled by real infirmity from performing the first men­ tioned penances, he may have recourse to the next in order. 134. A Brahmen, if he kill a snake, must give to some priest a hoe, or iron-headed stick; if an eunuch, a load of rice-straw, and a mdsha of lead; 135. If a boar, a pot of clarified butter; if the bird tittiri, a drona of tUa-seeds; if a parrot, a steer two years old; if the water-bird crauncha, a steer aged three years 136. If he kill a goose, or a phenicopteros, a heron, or -cormorant, a bittern, a peacock, an ape, a hawk, or a kite, he must give a cow to some Brahmen: * 137. If he kill a horse, he must give a mantle; if an elephant, five black bulls; if a goat or a sheep, one bull; if an ass, a calf one year old: 138. If he kill a carnivorous wild beast, he must give a cow with abundance of milk; if a wild beast not carnivorous, a fine heifer; and a racticd of gold, if he slay a camel: 139. If he kill a woman of any class caught in adultery, he must give as an expiation, in the direct order of the four classes, a leathern pouch, a bow, a goat, and a sheep. 140. Should a Brahmen be unable to expiate by gifts the sin of killing a snake and the rest, he must atone for his guilt by performing, on each occasion, the penance praja-patya. 141. For the slaughter of a thousand small animals which have bones, or for that of boneless animals enow to fill a cart, he must perform the chdndrayana, or common penance for killing a Sudra;</p>
+<p>142. But, for killing boned animals, he must also give some trifle, as a pana of copper, to a Brahmen: for killing those without bones, he may be absolved by holding his breath, at the close of his penance, while he thrice repeats the gayatrt with its head, the pranava, and the vydhritis.</p>
+<p>143. For cutting once without malice trees yielding fruit, shrubs with many crowded stems, creeping or climbing plants, or such as grow again when cut, if they were in blossom when he hurt them, he must repeat a hundred texts of the Veda.</p>
+<p>144. For killing insects of any sort bred in rice or other grains, or those bred in honey or other fluids, or those bred in fruit or flowers, eating clarified butter is a full expiation.</p>
+<p>145. If a man cut, wantonly and for no good purpose, such grasses as are cultivated, or such as rise in the forest spontaneously, he must wait on a cow for one day, nourished by milk alone.</p>
+<p>146. By these penances may mankind atone for the sin of injuring sentient creatures, whether committed by design or<sup id="fnref:p275-1"><a class="footnote-ref" href="#fn:p275-1">5</a></sup> 5 through inadvertence : hear now what penances are ordained for eating or drinking what ought not to be tasted.</p>
+<p>147. H e , who drinks undesignedly any spirit but that of rice, may be absolved by a new investiture with the sacrificial string: even for drinking intentionally the weaker sorts of spirit, a penance extending to death must not (as the law is now fixed) be prescribed.</p>
+<p>148. For drinking water which has stood in a vessel, where spirit of rice or any other spirituous liquor had been kept, he must swallow nothing, for five days and nights, but the plant sanc'hapushpi boiled in milk</p>
+<p>149. If he touch any spirituous liquor, or give any away, or accept any in due form, or with thanks, or drink water left by a Budra, he must swallow nothing for three days and nights, hut ow-sd-grass boiled in water.</p>
+<p>150. Should a Brahmen, who has once tasted the holy juice of the moon-plant, even smell the breath of a man who has been drinking spirits, he must remove the taint by thrice repeating the gayatri, while he suppresses his breath in water, and by eating clarified butter after that ceremony.</p>
+<p>151. I f any of the three twice-born classes have tasted unknowingly human ordure or urine, or any thing that has touched spirituous liquor, they must, after a penance, be girt anew with the sacrificial thread;</p>
+<p>152. But, in such new investiture of the twice-born, the partial tonsure, the zone, the staff, the petition of alms, and the strict rules of abstinence, need not be renewed.</p>
+<p>153. Should one of them eat food of those persons, with whom he ought never to eat, or food left by a woman or a Budra, or any prohibited flesh, he must drink barley-gruel only for seven days and nights.</p>
+<p>154. If a Brahmen drink sweet liquors turned acid, or astringent juices from impure fruits, he becomes unclean, as long as those fluids remain undigested. 155. Any twice-born man, who by accident has tasted the dung or urine of a tame boar, an ass, a camel, a shakal, an ape, or a crow, must perform the penance chandrdyana. 156. If he taste dried flesh-meat, or mushrooms rising from the ground, or any thing brought from a slaughter-house, though he knew not whence it came, he must perform the same penance. 157. For knowingly eating the flesh of carnivorous beasts, of town-boars, of camels, of gallinaceous birds, of human creatures, of crows, or of asses, the penance taptacrich’hra, or burning and severe, is the only atonement. 158. A Brahmen, who, before he has completed his the­ ological studies, eats food at monthly obsequies to one ances­ tor, must fast three days and nights, and sit in water a day 159. But a student in theology, who at any time unknow­ ingly tastes honey or flesh, must perform the lowest penance, or the prajdpatya, and proceed to finish his studentship. 160. Having eaten what has been left by a cat, a crow, a mouse, a dog, or an ichneumon, or what has even been touched by a louse, he must drink, boiled in water, the plant brahmasuverchald. 161. By the man, who seeks purity of soul, no forbidden food must be tasted : what he has undesignedly swallowed he must instantly vomit up, or must purify himself with speed by legal expiations. 162. Such, as have, been declared, are the various penances for eating prohibited food : hear now the law of penance for an expiation of theft. 163. The chief of the twice-born, having voluntarily stolen such property, as grain, raw or dressed, from the house of another Brahmen, shall be absolved on performing the penance prajdpatya for a whole year; 164. But the penance chandrdyana must be performed for stealing a man, woman, or child, for seizing a field, or a house, or for taking the waters of an enclosed pool or well. 165. Having taken goods of little value from the house of another man, he must procure absolution by performing the penance sdntapana; having first restored, as the penitent thief ahvays must, the goods that he stole. 166. For taking what may be eaten, or what may be sipped, a carriage, a bed, or a seat, roots, flowers, or fruit, an atonement may be made by swallowing the five pure things produced by a cow, or milk, curds, butter, urine, dung:</p>
+<p>167. For stealing grass, wood, or trees, rice in the husk, molasses, cloth or leather, fish, or other animal food, a strict fast must be kept three days and three nights.</p>
+<p>168. For stealing gems, pearls, coral, copper, silver, iron, brass, or stone, nothing but broken rice must be swallowed for twelve days;</p>
+<p>169. And nothing hut milk for three days, if cotton or silk, or wool had been stolen, or a beast either with cloven or uncloven hoofs, or a bird, or perfumes, or medicinal herbs, or cordage.</p>
+<p>170. By these penances may a twice-born man atone for the guilt of theft; but the following austerities only can remove the sin of carnally approaching those, who must not be carnally approached:</p>
+<p>171. He, who has wasted his manly strength with sisters by the same womb, with the wives of his friend or of his son, with girls under the age of puberty, or with women of the lowest classes, must perform the penance ordained for defiling the bed of a preceptor: 172. He, who has carnally known the daughter of his paternal aunt, who is almost equal to a sister, or the daughter of his maternal aunt, or the daughter of his maternal uncle, who is a near kinsman, must perform the chandrdyana, or lunar penance; 178. No man of sense would take one of those three as his wife: they shall not be taken in marriage by reason of their consanguinity ; and he, who marries any one of them, falls deep into sin. 174. He, who has wasted, what might have produced a man, with female brute animals, with a woman during her courses, or in any but the natural part, or in water,' must perform the penance santapana : for a bestial act with a cow the penance must be far more severe. 175. A twice-born man, dallying lasciviously with a male in any place or at any time, or with a female in a carriage drawn by bullocks, or in water, or by day, shall be degraded, and must bathe himself publickly with his apparel. 176. Should a Brahmen carnally know a woman of the Chanddla or Mtich’ha-tribes, or taste their food, or accept a gift from them, he loses his own class, if he acted unknow­ ingly, or, if knowingly, sinks to a level with them. 177. A wife, excessively corrupt, let her husband confine to one apartment, and compel her to perform the penance ordained for a man, who has committed adultery: 178. If, having been solicited by a man of her own class, she again be defiled, her expiation must be the penance prajapataya added to the chdndrdyana. 179. The guilt of a Brahmen, who has dallied a whole night with a ChanddU-vromm, he may remove in three years by subsisting on alms, and incessantly repeating the gayatri with other mysterious texts. 180. These penances have been declared for sinners of four sorts, those who hurt sentient creatures, those who eat prohibited food, those who commit theft, and those who are guilty of lasciviousness : hear now the prescribed expiation for such, as hold any intercourse with degraded offenders. 181. He, who associates himself for one year with a fallen sinner, falls like him ; not by sacrificing, reading the Veda, or contracting affinity with him, since by those acts he loses his class immediately, but even by using the same carriage or seat, or by taking his food at the same board:</p>
+<p>182. That man who holds an intercourse with any one of those degraded offenders, must perform, as an atonement for such intercourse, the penance ordained for that sinner himself.</p>
+<p>188. The sapindas and samdnodacas of a man degraded, for a crime in the first degree, must offer a libation of water to his manes, as if he were naturally dead, out of the town, in the evening of some inauspicious day, as the ninth of the moon, his paternal kinsmen, his officiating priest, and his spiritual guide being present.</p>
+<p>184. A female slave must kick down with her foot an old pot filled with water, ivhich had for that purpose been placed before the south, as if it were an oblation for the dead; and all the kinsmen, in the nearer and remoter degrees, must remain impure for a day and a night:</p>
+<p>185. They must thenceforth desist from speaking to him, from sitting in his company, from delivering to him any inherited or other property, and from every civil or usual attention, as inviting him on the first day of the year, and the like.</p>
+<p>186. His right of primogeniture, if he was an elder brother, must be withholden from him, and whatever per­ quisites arise from priority of birth : a younger brother, excelling him in virtue, must appropriate the share of the first-born.</p>
+<p>187. But, when he has performed his due penance, his kinsmen and he must throw down a new vessel full of water, after having bathed together in a pure pool:</p>
+<p>188. Then must he cast that vessel into the water; and, having entered his house, he may perform, as before, all the acts incident to his relation by blood.</p>
+<p>189. The same ceremony must be performed by the kindred even of women degraded, for whom clothes, dressed rice, and water must he provided; and they must dwell in huts near the family house.</p>
+<p>190. With sinners, whose expiations are unperformed, let not a man transact business of any kind; but those, who have performed their expiations, let him at no time reproach</p>
+<p>191. Let him not, however, live with those, who have slain children, or injured their benefactors, or killed suppliants for protection, or put women to death, even though such offenders have been legally purified.</p>
+<p>192. Those men of the twice-born classes, to whom the gayatri has not been repeated and explained, according to law, the assembly must cause to perform three prajdpatya penances, and afterwards to be girt with the sacrificial string; 193. And the same penance they must prescribe to such twice-born men as are anxious to atone for some illegal act, or a neglect of the Veda. 194. If priests have accepted any property from base hands,* they may be absolved by relinquishing the -presents, by repeating mysterious texts, and by acts of devotion<sup id="fnref:p280-1"><a class="footnote-ref" href="#fn:p280-1">6</a></sup> 195. By three thousand repetitions of the gdyatri with intense application of mind, and by subsisting on milk only for a whole month on the pasture of cows, a Brahmen, who has received any gift from a bad man, or a had gift from any man, may be cleared from sin. 196. When he lias been mortified by abstinence, and has returned from the pasturage, let him bend low to the other Brahmens, who must thus interrogate him : “ Art thou really desirous, good man, of readmission to an equality with</p>
+<p>197. If he answer in the affirmative, let him give some grass to the cows, and in the place, made pure by their having eaten on it, let the men of his class give their assent to his readmission. 198. He, who has officiated at a sacrifice for outcasts, or burned the corpse of a stranger, or performed rites to destroy the innocent, or made the impure sacrifice, called Ahina, may expiate his guilt by three prdjdpatya penances.</p>
+<p>199. A twice-born man, who has rejected a suppliant for his protection, or taught the Veda on a forbidden day, may atone for his offence by subsisting a whole year on barley alone.</p>
+<p>200. He, who has been bitten by a dog, a shakal, or an ass, by any carnivorous animal frequenting a town, by a man, a horse, a camel, or a boar, may be purified by stopping his breath during one repetition of the gdyatri.</p>
+<p>201. To eat only at the time of the sixth meal, or on the evening of every third day, for a month, to repeat a Sanhita of the Vedas, and to make eight oblations to fire, accompanied with eight holy texts, are always an expiation for those, who are excluded from society at repasts.</p>
+<p>202. Should a Brahmen voluntarily ascend a carriage born by camels or drawn by asses, or designedly bathe quite naked, he may be absolved by one suppression of breath, while he repeats in his mind the most holy text.</p>
+<p>203. He, who has made any excretion, being greatly pressed, either without water near him, or in water, may be purified by bathing in his clothes out of town, and by touching a cow. 204. F or an omission of the acts, which the Veda com­ mands to be constantly performed, and for a violation of the duties prescribed to a housekeeper, the atonement is fasting one day. 205. H e, who says hush or pish to a Brahmen, or thou to a superiour, must immediately bathe, eat nothing for the rest of the day, and appease him by clasping his feet with respectful salutation. 206. For striking a Brahmen even with a blade of grass, or tying him by the neck with a cloth, or overpowering him in argument, and adding contemptuous words, the offender must soothe him by falling prostrate. 207. An assaulter of a Brahmen, with intent to kill, shall remain in hell a hundred years ; for actually striking him with the like intent, a thousand: 208. As many small pellets of dust as the blood of a Brahmen collects on the ground, for so many thousand years must the shedder of that blood be tormented in hell. 209. For a simple assault, the first or common penance must be performed; for a battery, the third or very severe penance; but for shedding blood, without killing, both of those penances.</p>
+<p>210. To remove the sins, for which no particular penance has been ordained, the assembly must award a fit expiation, considering the ability of the sinner to perform it, and the nature of the sin.</p>
+<p>211. Those penances, by which a man may atone for his crimes, I now will describe to you ; penances, which have been performed by deities, by holy sages, and by forefathers of the human race.</p>
+<p>212. When a twice-born man performs the common penance, or that of P raja'pati, he must for three days eat only in the morning; for three days, only in the evening; for three days, food unasked but presented to him ; and for three more days, nothing.</p>
+<p>218. Eating for a whole day the dung and urine of cows<sup id="fnref:p282-1"><a class="footnote-ref" href="#fn:p282-1">7</a></sup> is the penance called Santapana, (either from the devout man Santapana, or from tormenting.) 214. A twice-born man performing the penance, called very severe, in respect of the common, must eat, as before, a single mouthful, or a hall of rice as large as a hen's egg, for three times three days; and for the last three days, must wholly abstain from food. 215. A Brahmen, performing the ardent penance, must swallow nothing but hot water, hot milk, hot clarified butter, and hot steam, each of them for three days successively, performing an ablution and mortifying all his members. 216. A total fast for twelve days and nights, by a peni­ tent with his organs controlled and his mind attentive, is the penance named paraca, which expiates all degrees of guilt. 217. If he diminish his food by one mouthful each day, during the dark fortnight, eating fifteen mouthfuls on the day of the opposition, and increase it, in the same proportion, during the bright fortnight, fasting entirely on the day of the conjunction, and performing an ablution regularly at sun­ rise, noon, and sunset, this is the chdndrayana, or the lunar penance 218. Such is the penance called ant-shaped or narrow in the middle; but, if he perform the barley-shaped, or broad in the middle, he must observe the same rule, beginning with the bright half-month, and keeping under command his organs of action and sense. 219. To perform the lunar penance of an anchoret, he must eat only eight mouthfuls of forest grains at noon for a whole month, taking care to subdue his mind. 220. If a Brahmen eat only four mouthfuls at sunrise, and four at sunset, for a month, keeping his organs controlled, he performs the lunar penance of children. 221. He, who, for a whole month, eats no more than thrice eighty mouthfuls of wild grains, as he happens by any means to meet vnth them, keeping his organs in subjection, shall attain the same abode with the regent of the moon 222. The eleven Budras, the tivelve A'dityas, the eight Vasus, the Maruts, or genii of the winds, and the seven great Ruhis, have performed this lunar penance as a security from all evil.</p>
+<p>223. The oblation of clarified butter to fire must every day be made by the penitent himself, accompanied with the mighty words, earth, sky, heaven; he must perfectly abstain from injury to sentient creatures, from falsehood, from wrath, and from all crooked ways.</p>
+<p>224. Or, thrice each day,, and thrice each night for a month, the penitent may plunge into water clothed in his mantle, and at no time conversing with a woman, a Sudra, or an outcast.</p>
+<p>225. L et him be always in motion, sitting and rising alternately; or, if unable to be thus restless, let him sleep low on the bare ground; chaste as a student of the Veda, bearing the sacred zone and staff, showing reverence to his preceptor, to the gods, and to priests;</p>
+<p>226. Perpetually must he repeat the gdyatri, and other pure texts to the best of his knowledge : thus in all penances for absolution from sin, must he vigilantly employ himself.</p>
+<p>227. By these expiations are twice-born men absolved whose offences are publickly known, and are mischievous by their example; but for sins not publick, the assembly of priests must award them penances, with holy texts and obla­ tions to fire.</p>
+<p>228. By open confession, by repentance, by devotion, and by reading the scripture, a sinner may be released from his guilt; or by alms-giving, in case of his inability to perform the other acts of religion. 229. In proportion as a man, who has committed a sin, shall truly and voluntarily confess it, so far he is disengaged from that offence, like a snake from his slough; 230. And, in proportion as his heart sincerely loathes his evil deed, so far shall his vital spirit be freed from the taint of it. 231. If he commit sin, and actually repent, that sin shall be removed from him ; but if he merely say, “ I will sin thus no more, he can only be released by an actual absti­ nence from guilt. 232. Thus revolving in his mind the certainty of retribution in a future state, let him be constantly good in thoughts, words, and action. 233. If he desire complete remission of any foul act which he has committed, either ignorantly or knowingly, let him beware of committing it again; for the second fault his jpenance must. be doubled. 234. If, having performed any expiation, he feel not a perfect satisfaction of conscience, let him repeat the same devout act, until his conscience he perfectly satisfied. 235. All the bliss of deities and of men is declared by sages, who discern the sense of the Veda, to have in devotion its cause, in devotion its continuance, in devotion its fullness. 236. Devotion is equal to the performance of all duties; it is divine knowledge in a Brahmen; it is defence of the people in a Cshatriya; devotion is the business of trade and agriculture in a Vaisya; devotion is dutiful service in a Sudra. 237. Holy sages, with subdued passions, feeding only on fruit, roots, and air, by devotion alone are enabled to survey the three worlds, terrestrial, ethereal, and celestial, peopled with animal creatures, locomotive and fixed. 238. Perfect health, or unfailing medicines, divine learn­ ing, and the various mansions of deities, are acquired by devotion alone : their efficient cause is devotion. 239. Whatever is hard to be traversed, whatever is hard to he acquired, whatever is hard to be visited, whatever is hard to be performed, all this may be accomplished by true devotion ; for the difficulty of devotion is the greatest of all. 240. Even sinners in the highest degree, and of couTse the other offenders, are absolved from guilt by austere devotion well practised. 241. Souls, that animate worms, and insects, serpents, moths, beasts, birds, and vegetables, attain heaven by the power of devotion. 242. Whatever sin has been conceived in the hearts of men, uttered in their speech, or committed in their bodily acts, they speedily burn it all away by devotion, if they preserve devotion as their best wealth.</p>
+<p>243. Of a priest, whom devotion has purified, the divine spirits accept the sacrifices, and grant the desires with ample increase.</p>
+<p>244. Even Brahma', lord of creatures, by devotion enacted this code of laws; and the sages by devotion acquired a knowledge of the Vedas.</p>
+<p>245. Thus the gods themselves, observing in this uni­ verse the incomparable power of devotion, have proclaimed aloud the transcendent excellence of pious austerity.</p>
+<p>246. By reading each" day as much as possible of the Veda, by performing the five great sacraments, and by for­ giving all injuries, even sins of the highest degree shall be soon effaced:</p>
+<p>247. As fire consumes in an instant with his bright flame the wood, that has been placed on it, thus, with the flame of knowledge, a Brahmen, who understands the Veda, consumes all sin.</p>
+<p>248. Thus has been declared, according to law, the mode of atoning for open sins: now learn the mode of obtaining absolution for secret offences.</p>
+<p>249. Sixteen suppressions of the breath, while the holiest of texts is repeated with the three mighty words, and the triliteral syllable, continued each day for a month, absolve even the slayer of a Brahmen from his hidden faults. 250. Even a drinker of spirituous liquors is absolved by repeating each day the text apa used by the sage Cautsa, or that beginning with preti used by Vasisht’ha, or that called mdhitra, or that, of which the first word is suddhavatyah.</p>
+<p>251. By repeating each day for a month the text asyavamiya, or the hymn Sivasancalpa, the stealer of gold from a priest becomes instantly pure. 252. He, who has violated the bed of his preceptor, is cleared from secret faults by repeating sixteen times a day the text havishyanttya, or that beginning with na tamanhah, or by revolving in his mind the sixteen holy verses, called Paurusha. 253. The man, who desires to expiate his hidden sins great and small, must repeat once a day for a year the text ava, or the text yatcinchida.</p>
+<p>254. He, who has accepted an illegal present, or eaten pro­ hibited food, may be cleansed in three days by repeating the text taratsamandiya.</p>
+<p>255. Though he have committed many secret sins, he shall be purified by repeating for a month the text somaraudra, or the three texts aryamna, while he bathes in a sacred stream. 256. A grievous offender must repeat the seven verses, beginning with Indra, for half a year; and he, who has defiled water with any impurity, must sit a whole year sub­ sisting by alms. 257. A twice-born man, who shall offer clarified butter for a year, with eight texts appropriated to eight several oblations, or with the texts na me, shall efface a sin even of an ex­ tremely high degree. 258. He, who had committed a crime of the first degree, shall be absolved, if he attend a herd of kine for a year, mortify his organs, and continually repeat the texts be­ ginning with pdvamdm, living solely on food given in charity. 259. Or, if he thrice repeat a Sanhita of the Vedas, or a large portion of them ivith all the mantras and brahmenas, dwelling in a forest with subdued organs, and purified by three pardcas, he shall be set free from all sins how heinous soever. 260. Or he shall be released from all deadly sins, if he fast three days, with his members mortified, and twice a day * plunge into water, thrice repeating the text aghamarshana: 261. As the sacrifice of a horse, the king of sacrifices, removes all sin, thus the text aghamarshana destroys all offences. 262. A priest, who should retain in his memory the whole Rigveda, would be absolved from guilt, even if he had slain the inhabitants of the three worlds, and had eaten food from<sup id="fnref:p287-1"><a class="footnote-ref" href="#fn:p287-1">8</a></sup><sup id="fnref:p287-2"><a class="footnote-ref" href="#fn:p287-2">9</a></sup></p>
+<p>263. By thrice repeating the 'mantras and brdhmenas of the Rich, or those of the Yajush, or those of the Sdman, with the upanishads, he shall perfectly he cleansed from every pos­ sible taint:</p>
+<p>264. As a clod of earth, cast into a great lake, sinks in it, thus is every sinful act submerged in the triple Veda.</p>
+<p>265. The divisions of the Rich, the several branches of the Yajush, and the manifold strains of the Sdman must be con­ sidered as forming the triple Veda: he knows the Veda, who knows them collectively. 266. The primary triliteral syllable, in which the three Vedas themselves are comprised, must be kept secret, as another triple Veda: he knows the Veda, who distinctly knows the mystick sense of that word.</p>
+<p>CHAPTER XII *</p>
+<p>ON TRANSMIGRATION AND PINAL BEATITUDE. 1. 0 thou, who art free from sin, said the devout sages, thou hast declared the whole system of duties ordained for the four classes of men : explain to us now, from the first principles, the ultimate retribution for their deeds.</p>
+<p>2. B hrigu, whose heart was the pure essence of virtue, who proceeded from Menu himself, thus addressed the great sages: Hear the infallible rules for the fruit of deeds in this uni­ verse.</p>
+<p>3. Action, either mental, verbal, or corporeal, bears good or evil fruit, as itself is good or evil; and from the actions of men proceed their various transmigrations in the highest, the mean, and the lowest degree</p>
+<p>4. Of that three-fold action, connected with bodily func­ tions, disposed in three classes, and consisting of ten orders, be it known in this world, that the heart is the instigator.</p>
+<p>5. Devising means to appropriate the wealth of other men, resolving on any forbidden deed, and conceiving notions of atheism or materialism, are the three bad acts of mind</p>
+<p>6. Scurrilous language, falsehood, indiscriminate back­ biting, and useless tattle, are the four bad acts of the tongue</p>
+<p>7. Taking effects not given, hurting sentient creatures<sup id="fnref:p289-1"><a class="footnote-ref" href="#fn:p289-1">10</a></sup> without the sanction of law, and criminal intercourse with the wife of another, are the three bad acts of the body; and all the ten have their opposites, which are good in an equal degree.</p>
+<p>8. A rational creature has a reward or a punishment for mental acts, in his mind; for verbal acts, in his organs of speech; for corporeal acts, in his bodily frame.</p>
+<p>9. For sinful acts mostly corporeal, a man shall assume after death a vegetable or mineral form; for such acts mostly verbal, the form of a bird or a beast; for acts mostly mental, the lowest of human conditions</p>
+<p>10. He, whose firm understanding obtains a command over his words, a command over his thoughts, and a command over his whole body, may justly be called a tridandi, or triple com­ mander ; not a mere anchoret, who bears three visible staves.</p>
+<p>11. The man, who exerts this triple self-command with respect to all animated creatures, wholly subduing both lust and wrath, shall by those means attain beatitude.</p>
+<p>12. That substance, which gives a power of motion to the body, the wise call cshetrajnya, or jwdtrnan, the vital spirit; and that body, which thence derives active functions, they name bhutdtman, or composed of elements</p>
+<p>13. Another internal spirit, called mahat, or the great soul, attends the birth of all creatures imhodied, and thence in all mortal forms is conveyed a perception either pleasing or painful.</p>
+<p>14. Those two, the vital spirit and reasonable soul, are closely united with five elements, but connected with the supreme spirit, or divine essence, which pervades all beings high and low: 15. From the substance of that supreme spirit are diffused, like sparks from fire, innumerable vital spirits, which per­ petually give motion to creatures exalted and base. 16. By the vital souls of those men, who have committed sins in the body reduced to ashes, another body, composed of nerves with five sensations, in order to be susceptible of torment, shall certainly be assumed after death; 17. And, being intimately united with those minute nervous particles, according to their distribution, they shall feel, in that new body, the pangs inflicted in each case by the sentence of Yama.</p>
+<p>18. When the vital soul has gathered the fruit of sins, which arise from a love of sensual pleasure, hut must produce misery, and, when its taint has thus been removed, it approaches again those two most effulgent essences, the intellectual soul and the divine spirit:</p>
+<p>19. They two, closely conjoined, examine without remis­ sion the virtues and vices of that sensitive soul, according to its union with which it acquires pleasure or pain in the present and future worlds.</p>
+<p>20. If the vital spirit had practised virtue for the most part, and vice in a small degree, it enjoys delight in celestial abodes, clothed with a body formed of pure elementary particles;</p>
+<p>21. But, if it had generally been addicted to vice, and seldom attended to virtue, then shall it be deserted by those pure elements, and, having a coarser body of sensible nerves, it feels the pains to which Yama shall doom i t</p>
+<p>22. Having endured those torments according to the sen­ tence of Yama, and its taint being almost removed, it again reaches those five pure elements in the order of their natural distribution.</p>
+<p>23. Let each man, considering with his intellectual powers these migrations of the soul according to its virtue or vice, into a region of bliss or pain, continually fix his heart on virtue. 24. Be it known, that the three qualities of the rational soul are a tendency to goodness, to passion, and to darkness; and, endued with one or more of them, it remains incessantly attached to all these created substances 25. When any one of the three qualities predominates in a mortal frame, it renders the imbodied spirit eminently distinguished for that quality. 26. Goodness is declared to be true knowledge; darkness, gross ignorance; passion, an emotion of desire or aversion such is the compendious description of those qualities, which attend all souls. 27. When a man perceives in the reasonable soul a disposition tending to virtuous love, unclouded with any malig­ nant passion, clear as the purest light, let him recognise it as the quality of goodness 28. A temper of mind, which gives uneasiness and pro­ duces disaffection, let him consider as the adverse quality of passion, ever agitating imbodied spirits</p>
+<p>29. That indistinct, inconceivable, unaccountable disposi­ tion of a mind naturally sensual, and clouded with infatuation, let him know to be the quality of darkness. 80. Now will I declare at large the various acts, in the highest, middle, and lowest degrees, which proceed from those three dispositions of mind. 31. Study of scripture, austere devotion, sacred knowledge, corporeal purity, command over the organs, performances of duties, and meditation on the divine spirit, accompany the good quality of the soul: 82. Interested motives for acts of religion or morality, perturbation of mind on slight occasions, commission of acts forbidden by law, and habitual indulgence in selfish gratifi­ cations, are attendant on the quality of passion 33. Covetousness, indolence, avarice, detraction, atheism, omission of prescribed acts, a habit of soliciting favours, and inattention to necessary business, belong to the dark quality. 34. Of those three qualities, as they appear in the three times, past, present, and future, the following in order from the lowest may be considered as a short hut certain criterion. 35. Let the wise consider, as belonging to the quality of darkness, every act, which a man is ashamed of having done, of doing, or of going to do: 36. Let them consider, as proceeding from the quality of passion, every act, by which a man seeks exaltation and celebrity in this world, though he may not be much afflicted, if he fail of attaining his object: 37. To the quality of goodness belongs every act, by which he hopes to acquire divine knowledge, which he is never ashamed of doing, and which brings placid joy to his conscience. 38. Of the dark quality, as described, the principal object is pleasure; of the passionate, worldly prosperity; but of the good quality, the chief object is virtue : the last men­ tioned objects are superiour in dignity.</p>
+<p>89. Such transmigrations, as the soul procures in this universe by each of those qualities, I now will declare in order succinctly.</p>
+<p>40. Souls, endued with goodness, attain always the state of deities; those filled with ambitious passions, the condition of men ; and those immersed in darkness, the nature of beasts : this is the triple order of transmigration.</p>
+<p>41. Each of those three transmigrations, caused by the several qualities, must also be considered as three-fold, the lowest, the mean, and the highest, according to as many dis­ tinctions of acts and of knowledge. 42. Vegetable and mineral substances, worms, insects, and reptiles, some very minute, some rather larger, fish, snakes, tortoises, cattle, shakals, are the lowest forms, to which the dark quality leads 48. Elephants, horses, men of the servile class, and con­ temptible MUch'has, or barbarians, lions, tigers, and boars, are the mean states procured by the quality of darkness 44. Dancers and singers, birds, and deceitful men, giants and blood-thirsty savages, are the highest conditions, to which the dark quality can ascend. 45. J ’hallas, or cudgel-players, Mallas, or boxers and wrestlers, Natas, or actors, those who teach the use of weapons, and those who are addicted to gaming or drinking, are the lowest forms occasioned by the passionate quality 46. Kings, men of the fighting class, domestick priests of kings, and men skilled in the war of controversy, are the middle states caused by the quality of passion 47. Gandharvas, or aerial musicians, Guhyacas and Yacshas, or servants and companions of Cuvf/ ra, genii attending superiour gods, as the Vidyadharas and others, together with various companies of Apsarases or nymphs, are the highest of those forms, which the quality of passion attains. 48. Hermits, religious mendicants, other Brahmens, such orders of demigods as are wafted in airy cars, genii of the signs and lunar mansions, and Daityas, or the offspring of Diti, are the lowest of states procured by the quality of goodness:</p>
+<p>49. Sacrifices, holy sages, deities of the lower heaven, genii of the Vedas, regents of stars not in the paths of the sun and moon, divinities of years, Pitris or progenitors of mankind, and the demigods named Sadhyas, are the middle forms, to which the good quality conveys all spirits moder­ ately endued with i t :.</p>
+<p>50. Brahma' with four faces, creators of worlds under him, as MarTchi and others, the genius of virtue, the divinities presiding over (two principles of nature in the philosophy of Capila) mahat, or the mighty, and avyacta, or unperceived, are the highest conditions, to which, by the good quality, souls are exalted.</p>
+<p>51. This triple system of transmigrations, in which each class has three orders, according to actions of three kinds, and which comprises all animated beings, has been revealed in its full extent:</p>
+<p>52. Thus, by indulging the sensual appetites, and by neglecting the performance of duties, the basest of men, ignorant of sacred expiations, assume the basest forms. 58. W hat particular bodies the vital spirit enters in this world, and in consequence of what sins here committed, now here at large and in order. 54. Sinners in the first degree, having passed through terrible regions of torture for a great number of years, are condemned to the following births at the close of that period, to efface all remains of their sin. 55. The slayer of a Brahmen must enter according to the circumstances of his crime the body of a dog, a boar, an ass, a camel, a bull, a goat, a sheep, a stag, a bird, a Chandala, or a Puccasa. 56. A priest, who has drunk spirituous liquor, shall migrate into the form of a smaller or larger worm or insect, of a moth, of a fly feeding on ordure, or of some ravenous animal. 57. He, who steals the gold of a priest, shall pass a thousand times into the bodies of spiders, of snakes and cameleons, of crocodiles and other aquatick monsters, or of mischievous blood-sucking demons. 58. He, who violates the bed of his natural or spiritual father, migrates a hundred times into the forms of grasses, of shrubs with crowded stems, or of creeping and twining plants, of vultures and other carnivorous animals, of lions and other beasts with sharp teeth, or of tigers and other cruel brutes. 59. They, who hurt any sentient beings, are horn cats and other eaters of raw flesh ; they who taste what ought not to be tasted, maggots or small flies; they, who steal ordinary things, devourers of each other : they, who embrace very low women, become restless ghosts. 60. He, who has held intercourse with degraded men, or been criminally connected with the wife of another, or stolen common things from a priest, shall be changed into a spirit called Brdhmardcshasa. 61. The wretch, who through covetousness has stolen rubies or other gems, pearls, or coral, or precious things of which there are many sorts, shall he horn in the tribe of goldsmiths, or among birds called hemacaras, or goldmakers. 62. If a man steal grain in the husk, he shall be born a rat; if a yellow mixed metal, a gander; if water, a plava, or diver; if honey a great stinging gnat; if milk, a crow; if expressed juice, a dog; if clarified butter, an ichneumonweasel;</p>
+<p>If he steal flesh-meat, a vulture; if any sort of fat, the water-bird madgu; if oil, a blatta, or oil-drinking beetle; if salt, a cicada or cricket; if curds, the bird valdca. 64. If silken clothes, the bird tittiri; if woven flax, a frog; if cotton cloth, the water-bird crauncha; if a cow, the lizard godha; if molasses, the bird vdgguda; 65. If exquisite perfumes, a musk-rat ; if potherbs, a peacock; if dressed grain in any of its various forms, a porcupine; if raw grain, a hedge-hog; 66. If he steal fire, the bird vaca; if a household utensil, an ichneumon-fly; if dyed cloth, the bird cliacora; 67. If a deer or an elephant, he shall be born a wolf; if a horse, a tiger ; if roots or fruit, an ape; if a woman, a bear; if water from a jar, the bird chdtaca ; if carriages, a camel; if small cattle, a goat. 68. That man, who designedly takes away the property of another, or eats any holy cakes not first presented to the deity at a solemn rite, shall inevitably sink to the condition of a brute. 69. Women, who have committed similar thefts, incur a similar taint, and shall be paired with those male beasts in the form of their females. 70. If any of the four classes omit, without urgent neces­ sity, the performance of their several duties, they shall migrate into sinful bodies, and become slaves to their foes. 71. Should a Brahmen omit his peculiar duty, he shall be changed into a demon called Ulcamuc’ ha or with a mouth like a firebrand, who devours what has been vomited ; a Cshatriya, into a demon called Gataputana, who feeds on ordure and carrion; 72. A Vaisya, into an evil being called Maitrdcshajybtica, who eats purulent carcasses; and a Sudra, who neglects his occupations, becomes a foul imbodied spirit called Chaildsaca, who feeds on lice. 78. As far as vital souls, addicted to sensuality, indulge themselves in forbidden pleasures, even to the same degree shall the acuteness of their senses be raised in their future bodies, that they may endure analogous pains; 74. And, in consequence of their folly, they shall be doomed as often as they repeat their criminal acts, to pains ‘ more and more intense in despicable forms on this earth. 75. They shall first have a sensation of agony in Tdmisra or utter darkness, and in other seats of horrour; in Asipatravana, or the sword-leaved forest, and in different places of binding fast and of rending 76. Multifarious tortures await them : they shall be mangled by ravens and owls, shall swallow cakes boiling hot; shall walk over inflamed sands; and shall feel the pangs of being baked like the vessels of a potter 77. They shall assume the forms of beasts continually miserable, and suffer alternate afflictions from extremities of cold and of heat, surrounded with terrours of various kinds 78. More than once shall they lie in different wombs; and, after agonizing births, be condemned to severe captivity, and to servile attendance on creatures like themselves 79. Then shall follow separations from kindred and friends, forced residence with the wicked, painful gains and ruinous losses of wealth; friendships hardly acquired and at length changed into enmities, 80. Old age without resource, diseases attended with anguish, pangs of innumerable sorts, and, lastly, unconquei’able death. 81. With whatever disposition of mind a man shall per­ form in this life any act religious or moral, in a future body endued with the same quality, shall he receive his retri­ bution. 82. Thus has been revealed to you the system of punish­ ments for evil deeds : next learn those acts of a Brahmen, which lead to eternal bliss. 83. Studying and comprehending the Veda, practising pious austerities, acquiring divine knowledge of law and philosophy, command over the organs of sense and action, avoiding all injury to sentient creatures, and showing reverence to a natural and spiritual father, are the chief branches of duty which ensure final happiness. 84. Among all those good acts performed in this world, said the sages, is no single act held more powerful than the rest in leading men to beatitude ?</p>
+<p>85. Of all those duties, answered Bhrigu, the principal is to acquire from the Upanishads a true knowledge of one-supreme GOD; that is the most exalted of all sciences, because it ensures immortality:</p>
+<p>86. In this life, indeed, as well as the next, the study of the Veda, to acquire a knowledge of GOD, is held the most efficacious of those six duties in procuring felicity to man;</p>
+<p>87. For in the knowledge and adoration of one GOD, which the Veda teaches, all the rules of good conduct, before-mentioned in order, are fully comprised. 88. The ceremonial duty, prescribed by the Veda, is of two kinds; one connected with this world, and causing prosperity on earth; the other abstracted from it, and pro­ curing bliss in heaven. 89. A religious act, proceeding from selfish views in this world, as a sacrifice for rain, or in the next, as a pious oblation in hope of a future reward, if declared to be concrete and interested ; but an act performed with a knowledge of God, and without self-love, is called abstract and disinterested. 90. He, who frequently performs interested rites, attains an equal station with the regents of the lower heaven ; but he, who frequently performs disinterested acts of religion, becomes for ever exempt from a body composed of the five elements</p>
+<p>91. Equally perceiving the supreme soul in all beings and all beings in the supreme soul, he sacrifices his own spirit by fixing it on the spirit of GOD, and approaches the nature of that sole divinity, who shines by his own efful­ gence.</p>
+<p>92. Thus must the chief of the twice-born, though he neglect the ceremonial rites mentioned in the Sastras, be diligent alike in attaining a knowledge of G od and in re­ peating the Veda:</p>
+<p>Such is the advantageous privilege of those, who have a double birth from their natural mothers and from the g&amp;yatrl their spiritual mother, especially of a Brahmen; since the twice-born man, by performing this duty but not otherwise, may soon acquire endless felicity.</p>
+<p>94. To patriarchs, to deities, and to mankind, the scrip­ ture is an eye giving constant light; nor could the Veda- Sdstra have been made by human faculties ; nor can it be measured by human reason unassisted by revealed glosses and comments: this is a sure proposition.</p>
+<p>95. Such codes of law as are not grounded on the Veda, and the various heterodox theories of men, produce no good fruit after death; for they all are declared to have their basis on darkness.</p>
+<p>96. All systems, which are repugnant to the Veda, must</p>
+<p>AND FINAL BEATITUDE.</p>
+<p>2 8 1 have been composed by mortals, and shall soon perish : their modern date proves them vain and false. 97. The three worlds, the four classes of men, and their four distinct orders, with all that has been, all that is, and all that will be, are made known by the Veda: 98. The nature of sound, of tangible and visible shape, of taste, and of odour, the fifth object of sense, is clearly explained in the Veda alone, together with the three qualities of mind, the births attended with them, and the acts which they occasion. 99. All creatures are sustained by the primeval Veda- Sastra, which the wise therefore hold supreme, because it is the supreme source of prosperity to this creature, man. 100. Command of armies, royal authority, power of inflicting punishment, and sovereign dominion over all nations, he only well deserves, who perfectly understands the Veda-Sastra. 101. As fire with augmented force burns up even humid trees, thus he, who well knows the Veda, burns out the taint of sin, which has infected his soul. 102. He, who completely knows the sense of the Veda- Sdstra, while he remains in any one of the four orders, approaches the divine nature, even though he sojourn in this low world. 103. They who have read many books, are more exalted than such as have seldom studied; they who retain what they have read, than forgetful readers ; they who fully under­ stand, than such as only remember; and they who perform their known duty, than such men as barely know it. 104. Devotion and sacred knowledge are the best means by which a Brahmen can arrive at beatitude: by devotion he may destroy guilt; by sacred knowledge he may acquire immortal glory. 105. Three modes of proof, ocular demonstration, logical inference, and the authority of those various books, which are deduced from the Veda, must he well understood by that man, who seeks a distinct knowledge of all his duties. 106. He alone comprehends the system of duties, religious and civil, who can reason, by rules of logick agreeable to the</p>
+<p><em>Scan pages 262–299 of the <a href="https://archive.org/details/dli.csl.6350">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p262-1">
+<p>The bhdsa is explained to be a vulture, and not a kite, by Mr. Wilson.&#160;<a class="footnote-backref" href="#fnref:p262-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p265-1">
+<p>less than incest in a direct line, and some others.&#160;<a class="footnote-backref" href="#fnref:p265-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p265-2">
+<p>The colour syava has been before rendered “ black-yellow ” by the translator in v. 153, Chap. I I I .: here he simply translates it “ black.” It is a matter of little or no consequence, but the colour is generally interpreted brown. In Menu it is only employed to describe the teeth.&#160;<a class="footnote-backref" href="#fnref:p265-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p269-1">
+<p>Instead of “ this is no expiation,” the original reads, “ no expia­ tion is decreed," &amp;c.&#160;<a class="footnote-backref" href="#fnref:p269-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p275-1">
+<p>It has just been remarked in the note on v. 25, that bhAsa is ren­ dered vulture by Mr. Wilson.&#160;<a class="footnote-backref" href="#fnref:p275-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p280-1">
+<p>Instead of “ if priests have accepted any property from base hands,” we should read “ if priests have acquired any property by infamous actions.”&#160;<a class="footnote-backref" href="#fnref:p280-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p282-1">
+<p>mixed with curds, milk, clarified butter, and water boiled with CTt,svf-grass, and then fasting entirely for a day and a night,&#160;<a class="footnote-backref" href="#fnref:p282-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p287-1">
+<p>the foulest hands.&#160;<a class="footnote-backref" href="#fnref:p287-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p287-2">
+<p>The [Skt.] state that the sinner should plunge “ thrice a day," and not “ twice a day,” as perhaps was in Sir William Jones’s copy, which he seems to have followed.&#160;<a class="footnote-backref" href="#fnref:p287-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p289-1">
+<p>The variations from the text in this chapter of the translator s ver­ sion consist more in amplifications, owing to the translator having fol­ lowed the comment, and not so much in any verbal differences. It will be evident, therefore, that no notice could be given of them that would not have swelled these remarks beyond the space they were intended to occupy</p>
+<p>It will he sufficient for the mere English reader to know, that the general sense of the original has been faithfully rendered by the translator.&#160;<a class="footnote-backref" href="#fnref:p289-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="on-times-of-distress.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 10. ON TIMES OF DISTRESS.">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+10. ON TIMES OF DISTRESS.
+</div>
+</div>
+</a>
+<a href="on-thanksgiving-or-final-beatitude.html" class="md-footer__link md-footer__link--next" aria-label="Next: 12. ON THANKSGIVING OR FINAL BEATITUDE.">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+12. ON THANKSGIVING OR FINAL BEATITUDE.
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
