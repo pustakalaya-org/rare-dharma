@@ -1,0 +1,1153 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-ic-242429-text/introduction-10.html">
+<link rel="prev" href="introduction-9.html">
+<link rel="next" href="introduction-11.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=0342bceaf1"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION (10) - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction-10_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION (10)
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Sacred Books of the East: The Laws of Manu (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (5)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (6)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (7)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (8)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (9)
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION (10)
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction-10.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION (10)
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction-10_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (10)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="introduction-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (11)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (12)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (13)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (14)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (15)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (16)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (17)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (18)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (19)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (20)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-creation.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE CREATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-creation-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE CREATION (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-creation-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE CREATION (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-creation-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE CREATION (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sources-of-the-law.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. SOURCES OF THE LAW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="studentship.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. STUDENTSHIP
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="studentship-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. STUDENTSHIP (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="studentship-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. STUDENTSHIP (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="studentship-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. STUDENTSHIP (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="studentship-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. STUDENTSHIP (5)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="studentship-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. STUDENTSHIP (6)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-marriage.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. HOUSEHOLDER; MARRIAGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-marriage-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. HOUSEHOLDER; MARRIAGE (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-marriage-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. HOUSEHOLDER; MARRIAGE (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. HOUSEHOLDER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-daily-rites.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. HOUSEHOLDER; DAILY RITES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-sraddhas.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. HOUSEHOLDER; SRADDHAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. HOUSEHOLDER (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-sraddhas-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. HOUSEHOLDER; SRADDHAS (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-sraddhas-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. HOUSEHOLDER; SRADDHAS (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. HOUSEHOLDER (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-sraddhas-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. HOUSEHOLDER; SRADDHAS (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-sraddhas-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. HOUSEHOLDER; SRADDHAS (5)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-subsistence.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. HOUSEHOLDER; SUBSISTENCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-rules-for-a-snataka.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. HOUSEHOLDER; RULES FOR A SNATAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="veda-study.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. VEDA-STUDY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="veda-study-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. VEDA-STUDY (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="veda-study-rules-for-a-snataka.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. VEDA-STUDY; RULES FOR A SNATAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rules-for-a-snataka.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. RULES FOR A SNATAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rules.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. RULES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rules-for-a-snataka-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. RULES FOR A SNATAKA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rules-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. RULES (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lawful-and-forbidden-food.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. LAWFUL AND FORBIDDEN FOOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="impurity.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. IMPURITY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="impurity-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. IMPURITY (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="purification.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. PURIFICATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-hermit-in-the-forest.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. THE HERMIT IN THE FOREST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hermit-in-the-forest-the-ascetic.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. HERMIT IN THE FOREST; THE ASCETIC
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="punishment.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. PUNISHMENT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-king.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. THE KING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-king-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. THE KING (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-king-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. THE KING (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-king-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. THE KING (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-king-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+44. THE KING (5)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction-10_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (10)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction-10">INTRODUCTION (10)<a class="headerlink" href="#introduction-10" title="Permanent link">&para;</a></h1>
+<h2 id="introduction-10_1">INTRODUCTION (10)<a class="headerlink" href="#introduction-10_1" title="Permanent link">&para;</a></h2>
+<p>mcestor of kings.</p>
+<p>Thus a Mantra, recited at the Abhisheka of a king1, asserts that Pra^fipati formerly anointed Indra, Soma, Varuwa, Yama, and Manu, and among the mythical kings Aaryata is called Manu’s son2, while Pururavas is the offspring of Manu’s daughter, Ida or I/a3.</p>
+<p>In later times this ancient idea, which makes Manu the first king of men and the ancestor of kings, has led to his being placed at the head of mythical and of partly historical genealogies.</p>
+<p>From him springs Ikshvaku, the first king of the solar dynasty and the historical ATalukya, and ATola kings name Manu as the founder of their families. Much more frequently the Veda alludes to, or explicitly mentions, Manu as the inventor of sacrificial rites.</p>
+<p>The Rig-veda contains a very large number of passages4 which speak of Manu’s sacrifices, and of his having kindled the sacred fire, or invoked the gods to accept the offerings of the i?fshis just as they accepted those of Manu.</p>
+<p>The same assertions are repeated in the Ya^nr-veda5, and the Aatapatha-brahma«a (I, 5, 1-7) says very explicitly, ‘ Manu, indeed, worshipped with sacrifices in the beginning ; imitat­ ing that, this progeny (of his now) sacrifices/</p>
+<p>In addition to the fire-worship, Manu is also said to have invented the Ar&amp;ddhas or funeral sacrifices.</p>
+<p>The chief passage bearing on this point occurs in Apastamba’s Dharma-sutra II, 18, 1, where it is stated that the gods, went to heaven in reward of their sacrifices, and that Manu, seeing men left behind, ‘ revealed this ceremony, which is designated by the word Araddha.’</p>
+<p>Though this passage is not marked as a quotation, its style clearly shows that it has either been borrowed from a Brahma?2a, or that it gives a summary of<sup id="fnref:p55-1"><a class="footnote-ref" href="#fn:p55-1">1</a></sup><sup id="fnref:p55-2"><a class="footnote-ref" href="#fn:p55-2">2</a></sup><sup id="fnref:p55-3"><a class="footnote-ref" href="#fn:p55-3">3</a></sup><sup id="fnref:p55-4"><a class="footnote-ref" href="#fn:p55-4">4</a></sup><sup id="fnref:p55-5"><a class="footnote-ref" href="#fn:p55-5">5</a></sup> V ^ S ^ l6 n g e r story contained in such a work1.</p>
+<p>It is probably on account of this legend that ‘ Manu, the offspring of the Sun,’ receives in the Mahabharata2 the epithet S'raddhadeva, which may be rendered either ‘ the deity of the •Sr&amp;ddha,’ or, perhaps better, ‘ he whose deity is the .Sraddha, i. e. the vSraddha-worshipper.’</p>
+<p>Closely connected with Manu’s position as inventor of sacrifices is the ancient myth, mentioned above, which makes him the father of I&lt;fa; and from the same idea spring probably the legends regarding his bull, whose voice destroyed the demons, and regarding the sacrifice of his wife, Manavi3. That Manu was credited with the revelation of Mantras has been stated above1 in the remarks on the passages from the three redactions of the Ya^ur-veda and of the Tdw/ya-brahma«a.</p>
+<p>The older works, however, nowhere attiibute to him entire hymns, but mostly small numbers of verses only.</p>
+<p>The same is the case in the Index of the ^ sh is of the White Ya^ur-veda, while the Sarvanukramawi of the Rig-veda ascribes five entire SQktas,VIII, 27-31, to Manu Vaivasvata, as well as a few verses to Manu Apsava and to Manu Sa/wvara;/a.</p>
+<p>An interesting passage in the beginning of the last section of the AYandogyopanishad® informs us that that work was revealed by Brahmd (Hirawyagarbha) to Pra^dpati (Kajyapa), by Pra^dpati to Manu, and by Manu to mankind.</p>
+<p>This legend proves that the ancient Vedic schools believed Manu to have taught more than a few verses and hymns.</p>
+<p>It also helps us to under­<sup id="fnref:p56-1"><a class="footnote-ref" href="#fn:p56-1">6</a></sup><sup id="fnref:p56-2"><a class="footnote-ref" href="#fn:p56-2">7</a></sup><sup id="fnref:p56-3"><a class="footnote-ref" href="#fn:p56-3">8</a></sup><sup id="fnref:p56-4"><a class="footnote-ref" href="#fn:p56-4">9</a></sup></p>
+<p>said is medicine.1</p>
+<p>As has been pointed out above, the assertion contained in this sentence is so general that it makes us suspect the existence of many sayings of Manu on religious subjects.</p>
+<p>Though the AAandogya is probably not as ancient as the Sa;«hitas of the Ya§"ur-veda, or even as the Tandya, and though it hence would be more than hazardous to assume that this very passage is alluded to in the latter, the idea that Manu acted as mediator between Brahman and mankind, and that he taught the way to final liberation, may yet belong to very early times, and may have been one of the causes which led to the sweeping generalisation.</p>
+<p>The same passages probably testify also to the early existence of the belief that Manu fiist settled the llharma, which, as the preceding discussion shows, is but a natural outgrowth from the conceptions w'hich make him the founder of the moral and social order of the world.</p>
+<p>The published Sa?«hitds and Brahma«as contain, as far as I know, no explicit statement on this subject.</p>
+<p>But an allusion to it seems to occur in the passage of the Taittiriya-sawhita which declares that Manu divided his estate among his sons.</p>
+<p>Baudhayana1, at least, has taken it in this sense, as he places it at the head of his rules on inheritance.</p>
+<p>The oldest direct testimony on this point is the .Sloka quoted in Yaska’s Nirukta III, 4, which says, 1 According to the sacred law the inheritance goes without a distinction to the children of both sexes, (that) Manu, the offspring of the Self-existent (Svdyambhuva), has declared at the beginning of the creation V</p>
+<p>The text shows the Vedic accents, the use of which appears to be confined to the Sawhitds and Brdhmawas.</p>
+<p>A s the verse is emphatically called a .Sloka, it cannot have b een taken<sup id="fnref:p57-1"><a class="footnote-ref" href="#fn:p57-1">10</a></sup></p>
+<p>m a work of the former class.</p>
+<p>It probably belongs to one of the lost accented Brdhmawas.</p>
+<p>That it did not form part of the Manava Dharma-sutra follows, not only from the use of the accents, but also from its contents.</p>
+<p>Its doctrine does not agree with that of our Manu-snWti, which, with respect to the greater part of the rules on inheritance, may c considered as a faithful representative of the original Dharma-sutra Though Manu IX, 13 i - , 39 strongly insists on the right of an appointed daughter, and, indeed, of every daughter who has no brothers, to succeed to the paternal estate, he nowhere lays down the rule, which, according to Yaska, is taught in our verse, that daughters under all circumstances share equally with sons.</p>
+<p>To daughters who have brothers Manu allots one-fourth of a share. , In the ^ harma-sutras the verses which contain the phrase manur abravit, thus Manu has said,’ or equivalents thereof.</p>
+<p>more frequent.</p>
+<p>The passages of VasishMa and of MnkMyana in which it occurs have been discussed above Two verses of this description are found in Baudhayana ‘ Dharma-sutra (IV, i, ,3 ; a, 15), and a considerable number in Uj-anas aphoristic DharmaMstra1. In the Mahfibhirata* in our Manu-smriti itself, in the Narada-smntD and in other secondary law-books it is also of common occurrence ts real meaning is, as Professor Hopkins (loc. cit.) has pointed out, no other than that the rule to which it is appended was thought to be ancient and indisputable fence it is sometimes used vicariously for appeals to the teaChmE ° r tl'« V^ of P r^ p a ,!.</p>
+<p>T haf.he c a L of S S lfl</p>
+<p>Wrrarej rrifa i t a<sup id="fnref:p58-1"><a class="footnote-ref" href="#fn:p58-1">11</a></sup> .•fv&amp;zy' i - -its adoption was not the existence of a primeval Manava; Dharma-sAtra or .Sastra, but the belief in the revelation of I the law by Manu is proved also by the wide divergence of ' the doctrines attributed to the father of mankind from each 1 other and from the teaching of the Manu-smrz'ti. These legends and mythological conceptions are amply sufficient to show why the special law schools should have directed their attention to the Manava Dharma-sutra, and should have chosen that in preference to other similar works as the basis of one of their text-books. Even if the author of the Sutra, who in the tradition of the Mdnavas1 is sometimes called Manv&amp;£&amp;rya and sometimes ManavaTarya, really was a historical personage named after the progenitor of men, and was considered as such by the adherents of his own school, yet a confusion between him and his mythical namesake was in course of time inevitable.</p>
+<p>Even Apastamba, who himself claims to be no more than a common sinful mortal, has not escaped the fate of being turned into a half-divine<sup id="fnref:p59-1"><a class="footnote-ref" href="#fn:p59-1">12</a></sup><sup id="fnref:p59-2"><a class="footnote-ref" href="#fn:p59-2">13</a></sup><sup id="fnref:p59-3"><a class="footnote-ref" href="#fn:p59-3">14</a></sup><sup id="fnref:p59-4"><a class="footnote-ref" href="#fn:p59-4">15</a></sup><sup id="fnref:p59-5"><a class="footnote-ref" href="#fn:p59-5">16</a></sup> J^.^pXM.anu who composed a treatise on the sacred law which gained some notoriety was, therefore, sure of divine honours. As soon as the identification of the author of the Sfitra with the father of mankind was made, it was a matter of course that the Manu-smmi obtained a particularly high position, and was accepted as the paramount authority on the sacred law. The legends given above render us yet another service. They explain the origin of the seemingly contradictory statements of the Smrz'ti regarding Manu.</p>
+<p>When he is represented there as a descendant of self-existent Brahman and a Pra^ipati who takes a prominent part in the creation, or as identical with the supreme Brahman1, and on the other hand as a /fzshi and as a king of the remotest antiquity, it is now patent that these conceptions have been taken over from Vedic literature and that, different as they are, they have all grown out of the one fundamental idea which makes the first man and progenitor a half-divine and half-human being, an assistant in the work of creation, and ■the founder of moral and social order among men. Some of the remaining elements of the myth of Manu, as told in the Smnti, are likewise clearly developments of Vedic ideas. T. hus the interposition of the androgynous Vir&amp;g- in Manu’s genealogy (I, 32-33) is foreshadowed by a curious passage of the Atharva-veda, V III, 10, where the female Virfqns said to have been ‘ in the beginning this (whole world)/and to have yielded blessings to various classes of beings. According to verse 24, ‘ Manu, the son ofVivasvat, was her calf2, when IV/thi Vainya milked from her agriculture and grain-bearing p!ants.’ It would, therefore, seem that Vu% , who repeatedly plays a part in Vedic cosmogony, was already there connected with Manu.</p>
+<p>Further, the substitution of seven or more Manus for one, has probably been caused, as the Peters­ burg Dictionary (s. v. manu) suggests, by the diversity of the genealogies found in the various Vedic passages.</p>
+<p>It is even not improbable that the Vedic schools believed, when Kity3.-<sup id="fnref:p60-1"><a class="footnote-ref" href="#fn:p60-1">17</a></sup> . yana composed his Sarvanukrama/dkfi. of the Rig-veda, in the existence of several distinct Manus.</p>
+<p>Finally, the association of the ten great sages whom Manu Svayamblniva created, and who in turn created other Manus (^&gt; 34- 36)) M the work of creation, rests on such passages as those quoted by Apastamba II, 24, 3—6, 13, where suc­ cessive destructions of the world are mentioned, and ‘ this creation is declared to be the work of Pra^fipati and of the sages.’</p>
+<p>But the complete development of the myth of Manu belongs to the schools of the Paurdwikas and Aitih&amp;sikas, and we find in the Purdwas and in the Mah&amp;bhftrata many legends which are partly identical with or closely related to that told in our Smm'til.</p>
+<p>1 he third problem, to say how the conversion of the M&amp;nava Dharma-sfitra into our Manu-sm/vti was effected, presents very considerable difficulties, and admits of an appioximative solution Only.</p>
+<p>It involves the consideration of three questions.</p>
+<p>First, which portions of. our Manu-smnti are ancient and which are later additions? secondly, whence have the additions been derived? and thirdly, whether they have been added at one time or successively? In our attempts to distinguish between the old and the modern elements in our Manu-sawffiitd we must be guided, except where we have quotations from the old Dharma-sutra, by the analogies which the other existing Dharma-sfitras furnish.</p>
+<p>For it may be assumed as a general maxim, that rules and other statements of our Manu, which find counterparts in the critically unsus­ picious portions of the Sfitras of. Gautama, Baudhfiyana. Apastamba, and Vasish^a, probably occurred also in the Mfinava Dharma-sfitra.</p>
+<p>Single exceptions are, of course, possible, because, though the Dharma-sfitras show a very decided class-affinity, they yet differ in the details.</p>
+<p>The one devotes greater attention to one subject, and the other to others.</p>
+<p>Hence it may be,- that occasionally a rule which is found in the Dharma-sfitras, nevertheless did not occur in the M&amp;nava-sfitra, but was added on its<sup id="fnref:p61-1"><a class="footnote-ref" href="#fn:p61-1">18</a></sup></p>
+<p>ion.</p>
+<p>To a certain extent we may also avail ourselves of the Vishvu-smrfti for the same purpose.</p>
+<p>But a greater degree of caution will be necessary, as this work, though in the main a representative of the K&amp;A&amp;aka Dharma-sutra, contains also an admixture of modern elements.</p>
+<p>On the other hand, those rules and discussions which cannot be traced in one of the old Sutras, are at least suspicious, and require careful consideration.</p>
+<p>The ultimate decision, if such passages have indeed to be considered as additions, must depend o n various collateral circumstances.</p>
+<p>The safest criterion will always be the character of the ideas which they express.</p>
+<p>If these are entirely foreign to the Sfttras or to Vedic literature, they may be confidently rejected as interpolations.</p>
+<p>A good deal depends also on their position and on the manner in which they fit into the context.</p>
+<p>Numerous cases will, however, remain doubtful.</p>
+<p>If we examine Manu’s text according to these principles, the more important results will be as follows</p>
+<p>The whole i first chapter must be considered as a later addition. Dharma-sfitra begins with a description of its own orimn, much less with an account of the creation. The former, which would be absurd in a Dharma-sfitra, has been added in order to give authority to a remodelled version.</p>
+<p>The latter has been dragged in, because the myths connected with Manu presented a good opportunity ‘ to show the greatness of the scope of the work,’ as Medh^tithi says.</p>
+<p>The table of con­ tents, given at the end of chapter I, was, of course, also foreign to the original Sutra.</p>
+<p>Chapters II-V I, on the other hand, seem to represent with tolerable faithfulness the contents of the corresponding sections of the MAnava Dharma-sQtra.</p>
+<p>Nearly all the rules are found in the other Dharma-sutras and in the Vishwu-smrzti, and more than three-fourths of the verses find counterparts in the aphorisms and verses of the older law-books. Nevertheless, the hand of the remodeller is not rarely visible.</p>
+<p>There are, besides the verses which announce the transition from one subject to the other1, a considerable number of smaller and some<sup id="fnref:p62-1"><a class="footnote-ref" href="#fn:p62-1">19</a></sup> larger interpolations.</p>
+<p>To the latter belong, in the second chapter, vv. i - i i and vv. 88-100.</p>
+<p>The first passage gives a philosophical account of the origin of actions (1-5), such as is not found in any older law-book; further, a verse (v. 6) stating the sources of the sacred law, which is unnecessary on account of v. 1 2, and suspicious on account of the double description of the third source of the law, by the synonymous terms jila and &amp;£Hra1.</p>
+<p>The contents of the remaining verses, the praise of the Manu-smnti (v. 7), the advice how th e d if f e re n t authorities a rc to be s t u d ie d (v. 8), the d e c la ­ ration of the reward for obedience to the revealed texts (v. 9), the definition of the terms .S'ruti and Smrzti, and the declaration of their authoritativeness, are likewise super­ fluous, and clearly later enlargements. The second passage (vv. 88-100), which enumerates the organs of sensation and action and teaches the necessity of controlling them, inter­ rupts the continuity of the text very needlessly, and has nothing whatsoever to do with the matter treated of. Among the smaller interpolations in this chapter, vv. 13, 16, 27, 28, 142, 143, 213—2x5, 42i, and 239 must certainly be reckoned.</p>
+<p>It also seems probable that the passage on the importance of the syllable Om, of the Vyhhmis, and of the S&amp;vitrl (w. 76-87), as well as that on the humility and meekness required of a Br&amp;hma«a (w. 160-163), and that on the worship due to parents and a teacher (vv. 225—237), have been enlarged, though in each case something of the kind may have occurred in the Dharma-sutra.</p>
+<p>In the third chapter, there is one longer passage (vv. 192-201) which, beyond all doubt, has been added by a later hand.</p>
+<p>For the classification of the Manes, which it contains, is in this form foreign to Vedic literature.</p>
+<p>More doubtful are the discussions on the duty of conjugal intercourse (w . 46-50), on the honour due to women (vv. 55-60), on the excellence of the order of householders (w. 79-80), and on the results of inviting sinners and men of bad conduct to .S'rhddhas (vv 169-182).</p>
+<p>Possibly the ancient Sfltra contained hints on some of these subjects, but it is most improbable that it<sup id="fnref:p63-1"><a class="footnote-ref" href="#fn:p63-1">20</a></sup> ^liiould have entered into all the details which our text gives. The passage on the householders has probably been placed wrongly.</p>
+<p>Most of its verses ought to stand in the discussion on the relative importance of the orders at the end of chapter</p>
+<p>In the fourth chapter the first section on the means by which a Brfthma«a may subsist (vv. 1-34) is exceedingly</p>
+<p>The Dliarma-sutras, e.g. Vasish/Za X II, 3-4,110 suspicious. doubt sometimes prefix brief hints on the manner in which a Snataka may support himself, to the rules regarding his behaviour.</p>
+<p>But they do not mention the curious classifica­ tion of the means of subsistence, Rita, Amn'ta, M n '| Pramrz'ta, and Svavritti (vv. 5, 6), which, though common in the Pur&amp;was and other later works, is unknown in Vedic literature. As, moreover, Vasish/Zza’s rules, which enumerate the persons by whom a Sn&amp;taka may be supported, occur further on (IV, 33-34), it is not improbable that the whole section consisting of the first twenty-four verses is a later addition. With still greater certainty the same may be said of vv. 85-91, which describe the heinousness of the offence committed by him who accepts gifts from a royal usurper and other wicked persons, and enumerate the twenty-one hells which will be the offender’s portion.</p>
+<p>For it is not doubtful that, even if the Sutrak&amp;ras were acquainted with a classifi­ cation of the regions of punishment, their enumeration ought not to stand here, but, as in the Vishwu-smrzti, at the beginning of the section on crimes and penances.</p>
+<p>Other probable interpolations are vv. 173-174 on the results of sin, vv. 18 0 -185 on the reasons why quarrels with near relatives should be avoided, w . 338-243 on the reasons why spiritual merit should be accumulated.</p>
+<p>Finally, the section on gifts and the acceptance of gifts (vv. 186-197) seems to be strongly mixed with modem elements.</p>
+<p>The next fol­ lowing two chapters present fewer suspicious passages. Nevertheless, the preamble to the section on forbidden food,V, 1-4, the verses 19-21, which prescribe the penances for eating mushrooms, onions, leeks, and so forth, must be certainly rejected.</p>
+<p>For the former belong to the artificial framework which has been placed round the old Sutra, and the latter ought to stand in chapter X I.</p>
+<p>From the quotation in '''•:: i^Vasishf^a IV, 5-8, it is further evident that the rules on the permissibility of meat have been much altered and enlarged in accordance with the growing repugnance against the slaughter of animals.</p>
+<p>The last section of the same chapter, on the duties of women, has probably had the same fate. The example of the VAsislV/za DharmaVlstra shows that some of the old Sutrakfiras treated the duties of women in two separate sections 1.</p>
+<p>But it also proves that they did not, as our Manu-smrzti does, go twice over the same matter. It is evident that either here or in the beginning of the ninth chapter the same verses have been needlessly repeated by the author of the remodelled version.</p>
+<p>In the sixth chapter there is only one passage, vv. 61-82, which goes beyond the range of the Dharma-sutras.</p>
+<p>None of the latter enters into such details regarding the meditations to which an ascetic must give himself up in order to attain salvation. The subject naturally tempted the remodeller of the Smrzti to expand the shorter notes of the original.</p>
+<p>Very different is the case of the next three chapters, V II-IX , which treat of the duties of a king, and of civil and criminal law. These sections probably bear only a faint resemblance to the corresponding portions of the original work.</p>
+<p>Among the 226 verses of the seventh chapter there are only fifty-four to which passages of the Dharma-sutras and the Vishwusnrnti correspond.</p>
+<p>If one pays attention to the rules regarding the king’s duties, given in the Dharma-siltras of Gautama, Apastamba, and Vasishzv5a, as well as to the references to the opinions of the M&amp;navas and of Manu, made in the K&amp;mandakiya Nitis&amp;ra2, it would seem probable that the contents of this section of the MAnava Dharma-sutra cannot have differed very much from those of the third chapter of Vishzzu, and that about two-thirds of the seventh Adhy&amp;ya of our Manu-smrzti have been added when it was recast. With respect to the eighth chapter and the first 224 verses of the ninth, which give the rules regarding the eighteen titles of the law, the remodeller seems to have been equally active.</p>
+<p>We must ascribe to<sup id="fnref:p65-1"><a class="footnote-ref" href="#fn:p65-1">21</a></sup><sup id="fnref:p65-2"><a class="footnote-ref" href="#fn:p65-2">22</a></sup> him the systematic arrangement of the legal rules, which is not found in any of the ancient Dharma-sutras, and is even neglected in the Vishwu-smrzti.</p>
+<p>He is most probably also responsible for more than one-half of the verses of these chapters.</p>
+<p>In the eighth Adhyfiya only three-sevenths of the rules of our Manu can be traced in the Dharma-sutras or in the Vishwu-smrfti, which latter, as far as these topics are concerned, may be considered a faithful representative of the Ka/7/aka Dharma-sfitra 1. Two of Manu’s titles, con­ cerns among partners 2 and the resumption of gifts, are not mentioned in the older works ; and the rules under a third, rescission of purchase and sale, have no resemblance to those of Vislwu.</p>
+<p>In the ninth chapter the chief topics, treated under the head, duties of husband and wife, are discussed or at least touched on in the Sutras.</p>
+<p>But the latter place them differently, and give them much more con­ cisely. The notes to the translation show that only one-fourth of Manu’s verses corresponds to utterances of the ancient teachers.</p>
+<p>The section on inheritance has probably suffered much less, since upwards of eighty verses out of one hundred and seventeen agree with the teaching of the Sutras, and since among those, the contents of which are not represented in the older W'orks, only eleven, w . 108-110,128-129, 133, 138, t47&gt;</p>
+<p>21.5; and 217, are really suspicious or clearly inter­ polated.</p>
+<p>Most of these latter contain clumsy repetitions of matters discussed in other places, and v. 217 gives a supple­ mentary rule which but ill agrees with the spirit pervading the remainder of the section. Some of the other, apparently unsuspicious, verses may, of course, possibly be interpola­ tions.</p>
+<p>But their contents are in harmony with the spirit of the Dharma-sutras, and with the eliminations, proposed above, Manu’s theory of inheritance and partition is self-consistent. The views, expressed under the eighteenth title, on gambling and betting, agree with those of Gautama and Baudh&amp;yana, who both strongly disapprove of these prac- III V° *k'S Lonc'us'on P°*n,s the absence of systematic arrangement inVishrru</p>
+<p>Maim s rules on this subject have probably been borrowed from a Srautasuira, where the distribution of the sacrificial fees is usually explained. ticcs.</p>
+<p>The former enumerates the gambler among the men who defile the company at a Xraddha, and the latter names gambling among the crimes which render men impure. Though Apastamba and Vish/zu are less puritanical, and permit gambling under royal, i.e. police-supervision, or pro­ vide only punishments for cheating (Vishzzu V, 134-135), the teaching of our Smrzti is, nevertheless, probably ancient. But the section has been enlarged by the addition of mis­ cellaneous rules and by the allusion to the evil results of gambling ‘ in former ages/ i. e. to those exemplified by the fate of YudhishZ'/zira and Nala.</p>
+<p>The last 106 verses of the ninth chapter which, according to the table of contents in the first chapter, teach the removal of (men nocuous like) thorns (kazztakoddharazza), correspond to a part of the prakirzzaka or miscellaneous rules of Ydfwavalkya and N&amp;rada.</p>
+<p>This section seems to have grown out of those legal rules in the Manava Dharma-sutra which did not fit into the system of the eighteen titles.</p>
+<p>But, as very few verses only correspond to rules of the Dharma-sutras, its ancient portion is probably small.</p>
+<p>The greater part of its contents is made up of repetitions and additions inserted by the author of the remodelled version. The rules on times of distress, given in chapter X, differ considerably from those of the Dharma-sutras, as they in­ clude also the theory of the descent of the mixed castes. The older works treat this subject either in connexion with the law of marriage or with the rules of inheritance. Considering the great inequality which the Sutras show in the arrangement of the various topics, it is, however, not impossible that the Mdnava Dharma-sutra placed the section on the mixed castes just before the apaddharmas, and that the author of the metrical version combined both in one chapter and gave them a common title.</p>
+<p>But it is not in the least doubtful that the treatment of the subject in the former work must have been very different from that which it receives in vv. i~74-</p>
+<p>The Dharma-sutras enumerate either one or two sets of mixed castes, briefly indicating their origin, and, sometimes, their modes of life., They also add a few verses or rules regarding the changes to be attained in successive generations, as well as regarding the manner in which men of low descent may be detected. Our Manu-smrzti, on the other hand, is much more minute in its details, and introduces a good many new names of which the Sutras know nothing.</p>
+<p>These additions have probably expanded the section to three times its original extent.</p>
+<p>The immediately following rules, vv.- 75-100, on the occupations of the castes and their manner of subsisting in times of distress, agree, in the main, with the Sutras, and seem to have been changed very little.</p>
+<p>But the supple­ mentary notes on the same subject, vv. 10 1-13 1, are probably additions made on the revision of the work.</p>
+<p>The few ancient rules which they contain are partly repetitions of matters already discussed (e. g. w . 113 -114 ) and partly misplaced (e. g. vv. 1 1 1 ,1 1 5 - 1 1 7 , x 19)1. The eleventh chapter is again, like chapters II-V I, in all probability a faithful representative of the corresponding portion of the Mhnava Dharma-shtra.</p>
+<p>We find here again that the great majority of the rules corresponds to those of the Dharma-sfttras and of the Vishwu-smrzti. The agreement with the latter is particularly close, and appears especially in the classification of crimes, the enumeration of the diseases caused by offences committed "in a former life, and in many details referring to penances.</p>
+<p>Curious and against the practice of the older works is the combination of the rules on gifts and the performance of sacrifices, vv. 1-43, with the section on penances.</p>
+<p>The excuses which the commentators offer for this anomaly2 are, I fear, insufficient to explain it.</p>
+<p>It seems more probable that here, as in the pieceding chapter, two separate sections of the original work have been welded together into one Adhydya. favour of this view it may be pointed out that in Gautama’s Dharma-shtra, X V III, 28-32, a number of rules, corres­ ponding to Manu XI, 11-23, stand just before the Prftyaj/'ittakfiWa.</p>
+<p>A passage of the Mahabharata, which will be</p>
+<p>A characteristic sign of the great changes which chapters Y II-X have con6ists *n the allusions to legends famous iu the FurSnas and the Mahabharata; see also below, p. Ixxix.</p>
+<p>J See note on Mauu XI, 1. ^~dtscussed below, shows exactly the same combination as our Smzv'ti. The twelfth chapter, finally, is certainly almost entirely due to the author of the metrical version.</p>
+<p>Its contents are partly foreign to the Dharma-sutras and partly repetitions. The classification of actions and existences as s&amp;ttvika, ra^asa, and tamasa, i. e. as modified by the three qualities of Goodness, Activity, and Darkness, finds no place in the older law-books.</p>
+<p>It is based on the doctrines which are taught in the Sfb/zkhya, Yoga, and Vedanta systems, and some traces of which are found in the Maitrayawabrahmawopanishad1.</p>
+<p>Equally or similarly minute details are, how­ ever, to be met with only in the Purdvas, the Mahabharata, and some of the metrical Smrztis, which blend philosophical ideas with the sacred law.</p>
+<p>The next following discussion on the karmavip&amp;ka, the results of sinful acts in future births, vv. 51-8 1, is altogether wrongly placed. It evidently ought to stand in the beginning of the section on penances, where Vishwu and Yaxpiavalkya have a number of corres­ ponding Sutras and verses.</p>
+<p>A s it is found in the Manu-smrzti in a different position, it is most probably an addition made on the revision of the work.</p>
+<p>The section on the means of attaining supreme bliss, vv. 83-104, returns to the questions which have already been discussed in the fourth and sixth chapters, and adds nothing that is new. The long peroration at the end, vv. 116-126, cannot have formed part of the Dharma-sQtra, as it again refers to the myth concerning the origin of the S'dstra, narrated in the spurious first chapter.</p>
+<p>But the small piece on the manner of deciding doubtful legal questions, vv. 10 5-115 , belonged probably to the original work.</p>
+<p>To this conclusion point its close agreement with the rules of the Dharma-sutras, and the circumstance that Gautama also places the corres­ ponding Sutras just at the end of his work.</p>
+<p>If thus it is extremely probable that the contents of more than half the verses in our Manu-smrzti cannot have been derived from the ancient Manava Dhanna-sutra, we<sup id="fnref:p69-1"><a class="footnote-ref" href="#fn:p69-1">23</a></sup></p>
+<p>e now to face the question whence this large amount of additional matter has been taken.</p>
+<p>A clue to the solution of this problem is furnished by the peculiar relation of the Manu-smr/ti to the Mahfibharata, which undoubtedly is one of the most ancient metrical works of Indian literature, and the great storehouse of the earliest forms of post-Vedic mythology and doctrine.</p>
+<p>The connexion existing between these two works, and its importance for the history of the Institutes of Manu, has been recognised by most Sanskritists who have directed their attention to the investiga­ tion of the origin of the secondary Smrztis.</p>
+<p>Many years ago Professor Weber1 pointed out that the Mahabhdrata contains not only a number of quotations from Manu, some of which are found either with or without variations in the existing Smrzti, while others are not traceable, but also a considerable number of verses, not attributed to Manu, which, nevertheless, are included in the Dharma.ra.stra. He inferred from these facts that the existing Manu-smn'ti cannot have been extant in its present shape even at the period to which the later portions of the Mah&amp;bh&amp;rata belong, and that the author or authors of the latter work must have known and used an older redaction of Manu’s law-book.</p>
+<p>Another conclusion, based on the agreement of numerous 61okas, especially in the twelfth and thirteenth Parvans of the great epic with verses of the Manu-smrrti, has been drawn by Rao Saheb V. N. Mawr/lik2, who is convinced that the editor of the latter has drawn, to a large extent, on the former work.</p>
+<p>Of late Professor Hopkins3 has made a careful analysis of the quotations from Manu found in the Mahabh&amp;rata.</p>
+<p>According to him, their number is thirty-three, among which seventeen are traceable, five being verbal quotations, the rest agreeing in doctrine only.</p>
+<p>His explanation for the untraceable quota­ tions is not that they have been taken from an older recension of the Manu-smr/ti, but that a floating mass of unwritten sayings of Manu existed, some of which were incorporated with the Dharma-sutra of the Manavas in its revision, while others were not.</p>
+<p>He also notices the fact that our Manu-smrzti contains many verses which occur also in the Mahabharata without being attributed to Manu, as well as some which are ascribed to other authorities.</p>
+<p>These somewhat divergent results of my predecessors show very clearly that the Mahabhdrata may be expected to render some assistance for the solution of our problem. But they indicate also that the utilisation of the facts which it offers requires some caution.</p>
+<p>In resuming the enquiry into the relation of the two works and its bearing on the history of our Manu text, the first point to be ascertained is, whether the Mahdbharata really mentions a law-book of Manu, and whether this work is identical either with the ancient Dharma-sutra or with the existing Smrzti, or if it differed from both.</p>
+<p>According to what has been said above1 regarding the ancient belief ascribing the settlement of social and religious institutions to the Father of mankind, and the real meaning of the phrase 1 thus Manu has spoken,’ it is evident that Professor Hopkins has correctly distinguished between sayings of Manu on religious and legal matters, and law-books attributed to him, and that he is right in refusing to recognise in every mention of Manu’s name a reference to a Smrzti of his. Hence the number of passages useful for comparison is very much restricted.</p>
+<p>Those only which explicitly mention a 6astra of Manu are really indisputable evidence.</p>
+<p>The estimation of the value of the remainder must depend on collateral circumstances.</p>
+<p>Quotations of the former kind are not numerous in the Mahabh&amp;rata.</p>
+<p>Nevertheless, some do occur in the twelfth and thirteenth Parvans, and they clearly prove that the authors of these books knew a Manava Dharma-rdstra not identical but closely connected with our Smrz'ti.</p>
+<p>Thus we read, Mali. X II, 56, 23-2 r where the power of Brahmawas is being described, &lt; High minded Manu likewise, O king of kings, sang two Xlokas in his Laws (sveshu dharmesbu), those, O descendant of Kuru,</p>
+<p>1 See p.lx. thou shouldst keep in thy heart (23).</p>
+<p>Fire sprang from water, Kshatriyas from Brahmawas, iron from stone, the all-penetrating power of these (three) has no effect on that whence they were produced (24).</p>
+<p>When iron strikes stone, when fire meets water, when a Kshatriya shows hostility to a Brahmawa, then these (three assailants) perish.’</p>
+<p>Again, Mali. X III, 46, 30-36, in a discussion on the prerogatives of a Brahmawa’s Brahmawi wife who, we are told, is alone entitled to attend her husband and to assist him in the performance of his religious duties, the conclusion runs as follows: 1 And in those Institutes which Manu proclaimed (manunabhihitaw jastram), O great king, descended from Kuril, this same eternal law is found (35).</p>
+<p>Now if (a man) out of love acts differently, O Yudhishri&amp;ira, he is declared to be (as despicable as) a Kandala (sprung from the) Brahma«a (caste 36).’</p>
+<p>Nothing can be clearer than these two passages.</p>
+<p>The second speaks plainly of a -Sistra pro­ claimed by Manu, and the first of his Dharmd/z, a word in the plural, very commonly used to denote a book on the sacred law.</p>
+<p>Moreover, the second is clearly a paraphrase of Manu IX, 87, and reproduces its second line to the letter.</p>
+<p>Of the two verses quoted in the first, one agrees with Manu IX, 321, but the other one is not traceable. While these two quotations would seem to indicate a very close connexion between the M&amp;nava 5 &amp;stra of the Mahabharata and our Smrrti, a third from the Ra^adharmas of Manu Prd/fcetasa—i. e. from the section on the duties of kings belonging to the Manava1—reveals a greater dis- Th0UZh. 1<sup id="fnref:p72-1"><a class="footnote-ref" href="#fn:p72-1">24</a></sup> ^ ^ rg p a n c y.</p>
+<p>We read, Mali. X II, 57, 43-45, ‘ And the following two verses are pronounced1 by Manu Pra£etasa in the Law of kings, listen to them attentively, O lord of kings! (43-)</p>
+<p>A man should abandon, like a leaky ship in the ocean, the following six persons,—a teacher who does not instruct, a priest unable to recite the Veda, a king who affords no protection, a quarrelsome wife, a herdsman who loves to stay in the village, and a barber who seeks the forest.’</p>
+<p>Neither of these verses is found in our Manu, though the latter inveighs against kings who do not protect their subjects (VII, 143-144).</p>
+<p>If we turn to the passages in which Manu—not his Xastra—is named as an authority, I know only of one that may be confidently considered to contain a reference to a law-book.</p>
+<p>In the Vakuntalopakhyana, Mah. I, 73, 8-13, king Dushyanta tries to persuade the reluctant object of his affections to consent to a Gandharva union by a dis­ cussion of the law of marriage.</p>
+<p>He first briefly mentions the number of the marriage-rites (v. 8a) and their names (vv. 8h~9a) in the same order as Manu, and then goes on, ‘ Learn that among these (rites), as Manu Svayambhuva has formerly declared, the first four are lawful and recom­ mended for a brahma?/a; know, O blameless one, that six, according to their order, are lawful for a Kshatriya (9b-io). But the Rakshasa rite also is ordained for men of the royal caste, and the Asura rite is prescribed for Vabyas and •Sudras.</p>
+<p>But among the (last) five, three are declared lawful and two unlawful (v. 11).</p>
+<p>The Paira/fa and Asura (rites) must never be used.</p>
+<p>According to this rule (marriages) must be concluded, this is the path of duty</p>
+<p>Do not question the legality of the Gandharva and Rakshasa (rites) for Kshatriyas.</p>
+<p>Without a doubt they may be used, be it separate or mixed ’ (v. 13). The close verbal agreement of this passage with Manu III, 20-26, on the one hand, and its serious diserepancy with respect to a portion of the doctrine, make it, I thinkvery probable that it is a paraphrase or adaptation of a part<sup id="fnref:p73-1"><a class="footnote-ref" href="#fn:p73-1">25</a></sup><sup id="fnref:p73-2"><a class="footnote-ref" href="#fn:p73-2">26</a></sup> VlPPPpaf/a Manava Dharmaffistra which closely resembled, but ""'w as not quite identical with, the existing text.</p>
+<p>Verse 8b- 9a agrees literally with Manu III, 2 1; and vv. n b- i3 come close to Manu III, 25-26.</p>
+<p>But vv. 9b- n a, though they have a certain affinity to Manu III, 23—24, show, neverthe­ less, a considerable difference in doctrine.</p>
+<p>For Manu declares (v. 23) the first six rites to be lawful for a Brahmawa, the four following ones for a Kshatriya, and the same four, with the exception of the Rakshasa rite, for Audras and Vauyas, while v. 24 says that the first four rites are recommended, and that the Rakshasa rite alone is per­ missible to Kshatriyas, and the Asura to the two lowest classes.</p>
+<p>According to the Mah&amp;bh&amp;rata, on the other hand, Manu approved of the first four rites in the case of Brahma7/as, and of the first six in case of Kshatriyas.</p>
+<p>To the latter he allowed also the seventh, the Rakshasa rite, and confined Vauyas and Afidras to the purchase of their brides, the Asura rite.</p>
+<p>The most probable explanation of this contradiction seems to me the assumption that the text of Manu, known to the author of the Up£khydna, slightly differed from that which we find at present.</p>
+<p>Another passage is more doubtful.</p>
+<p>Mah. X III, 61, 34-35, various opinions are enumerated with respect to the question how large a share of the guilt incurred by ill-protected and ill-governed subjects falls on the king1. The decision is that, according to the teaching of Manu, the negligent ruler is loaded with a fourth share. This doctrine, which is found also in other passages of the Mahabharata, contradicts that taught in our Manu-smrfti as well as in the older Dharma-sfitras, where a sixth part of the sins com­ mitted by subjects is said to fall on their lord.</p>
+<p>The cir­ cumstance that several opinions are contrasted may be used as an argument for the opinion that here, too, an individual law-book of Manu’s is referred to.</p>
+<p>If that were so, the passage would reveal another remarkable discrepancy between the older and the present texts.</p>
+<p>But to my mind</p>
+<p>1 ^3&#36; iwi Tmrw f^fjr</p>
+<p>1158 it ^ r?:</p>
+<p>firon: i ^ 3&#36; mnrwra n 3411 is, just because the teaching of our Manu agrees with the Dharma-sutras, more probable that the author of the Mahabharata makes here, as in other cases, a random appeal to Manu’s name merely in order to give weight to his peculiar opinion. There are two other longer pieces in the MahAbhArata which are ascribed to Manu.</p>
+<p>In one case it is perfectly evi­ dent that there exists no connexion with our Smrzti.</p>
+<p>The philosophical conversation between Manu and Brzhaspati, which fills chapters 200-306 of Mah. X II, has neither any distinctive doctrines nor any verses in common with the Manava Dharmarastra. On the contrary, it shows a leaning towards the Vaish/zava creed. With respect to the second passage, Mah. X II, 36, 3-50, a doubt is at least possible.</p>
+<p>It contains an 1 ancient legend ’ (purAwa itihAsa), narrating how Manu revealed in the be­ ginning to the sages the law regarding food, and some miscellaneous rules concerning worthy recipients, gifts, Veda-study, and penances.</p>
+<p>Manu’s speech consists of forty-five verses, among which two agree fully and five partly with Xlokas of our Smrzti h</p>
+<p>But one of the fully agreeing verses (v. 46) occurs also in two Dharma-sutras, and belongs, therefore, to the trkditional lore of the Vedic schools.</p>
+<p>Though the remainder is not traceable in the older works, the faintness of the resemblance makes it, I think, more probable that the MahAbhArata accidentally attributes to Ma/ni verses now read in his Smrzti, than that its author extracted them and the whole piece from a MAnava .SAstra. But whatever may be the correct interpretation of the mention of Manu in these passages, it remains indis­ putable that the author or authors of the first, twelfth, and thirteenth Parvans of the MahAbhArata knew a MAnava Dharma.yAstra which was closely connected, but not identical with the existing text.</p>
+<p>The latter must, therefore, as Pro- ■ fessor Weber has pointed out, be considered later than<sup id="fnref:p75-1"><a class="footnote-ref" href="#fn:p75-1">27</a></sup></p>
+<p>it seems to me, confirmed by some indications in the Smrz'ti which point to an acquaintance with the Mahdbhdrata. The warning regarding the consequences of gambling, Manu IX , 227, certainly presupposes a knowledge of the legend of the Kurus and Pd;zz/avas.</p>
+<p>When it is stated there that ‘ in a former Kalpa the vice of gambling has been seen to cause great enmity,’ this assertion can only point in the first instance to the match played between Yudhishz'/zira and Duryodhana, which was the immediate cause of the great war.</p>
+<p>It may also contain, as some commentators think, an allusion to the fate of king Nala, but that can only be a secondary meaning, because war was not the result of his gambling.</p>
+<p>More significant than this passage is the fact that in chapters V II-X of the Manu-smrzti a number of legends are quoted in illustration or in support of rules which, as the commentators repeatedly assert1, are taken from the MaMbharata, and that in one case just those which are mentioned in one verse of Manu (IX, 314) are found close together in the same chapter of the MaMbh&amp;rata.</p>
+<p>This relative position of the two works might induce us to assume with Rao Saheb V.N . Mawaflik that the MaMbharata had a direct influence on the final redaction of the Manu-smrzti, and that the author of the latter appropriated from the former the very large number of identical verses which in the Mah&amp;bMrata are not ascribed to Manu.</p>
+<p>Tempting as the hypothesis of the dependence of the Smrz’ti on the epic is, because it would account for the adoption of the Anush/ubh metre in the latter, a careful examination of the corresponding passages leads to a very different result.</p>
+<p>On going over the third, twelfth, and thirteenth Parvans of the MaMbharata I have succeeded in identifying upwards of 260 verses or portions of verses, not attributed to Manu, with .Slokas of the Manu-smrzti. This number, which corresponds to about one-tenth of the bulk of the latter work, would no doubt be considerably swelled by a comparison of the remaining portions of the epic, and<sup id="fnref:p76-1"><a class="footnote-ref" href="#fn:p76-1">28</a></sup> ^ ^ rt-rn a y be that even in the Parvans examined some iden­ tical pieces have escaped my notice.</p>
+<p>The number of the verses which has to be compared is so enormous that mistakes arc easily possible; but the identifications made are amply sufficient for the purpose of illustrating the rela­ tion between the two works.</p>
+<p>The corresponding passages vary considerably in extent, from a single pa da or a single line to sections of twenty to forty verses.</p>
+<p>Where larger sections agree, it is rare that more than half-a-dozen verses stand in the same order in both works, and it happens not rarely that a series of identical Slokas is interrupted by the expansion of one verse into two, or by a contraction of two into one.</p>
+<p>Further, the purpose which an identical line or verse is made to serve sometimes differs, and sometimes a various reading alters its sense entirely.</p>
+<p>The various readings are exceedingly numerous, and the better one is sometimes found in the Mahdbharata and sometimes in Manu.</p>
+<p>If we enter on a more detailed analysis of the corresponding passages, there are three cases in which one or two consecutive chapters of the Mahabharata contain from twenty to forty verses which occur in our Manu. Mali. X II, 232-233 include the greater portion of Bhrfgu's account of the creation and some of the verses, said to have been enunciated by Manu himself on the same subject, i. e. Manu I, i8b, 20, 28-29, 64-78, 81-86. Further, Mali. X III, 48, 14-44 gives a portion of Manu’s definitions of and rules regarding the mixed castes, and contains the verses X, 27-32, 33% 34-37, 38*, 39-40, 50, 52b, 58-60, and 62, mostly with considerable variations, and Xlokas resembling Manu X, 42-43 are found Mali. X III, 33, 21-22, and 35, 17-18. Finally, Mah. X II, 165, which treats of gifts, sacrifices, and penances much in the same manner as the eleventh chapter of Manu, exhibits, mostly in the beginning, the fol­ lowing verses, partly in somewhat different versions, X I 2b. 3b&gt; 41, 7, u -17 , 20, 22b, 23“, 27*, 29-31, 34-40, 9ib, 105, 1 77b, 181, 207.</p>
+<p>The general sense of some other .Slokas corresponds without a real agreement in words, and the same chapter of the Mah. contains also vv. 3 1s and 32* V%,. .i^Mee-quarters of Manu II, 238, and v. 68a the first half of Manu III, 172.</p>
+<p>Equivalents of Manu X I, 44, 74, 76a, 77, 84 are found Mah. X II, 34, 2 ; 35, 4-6 ; 263, 45b-4da. Among other somewhat longer corresponding passages the following are the most noteworthy.</p>
+<p>Portions of the discus­ sion on the reverence due to parents and teachers, Manu II, 229-234, occur Mah. X II, 108, 5-12.</p>
+<p>The rules regarding the disposal of the fee at an Arsha wedding and the respect to be shown to females are found Mah. X III, 45, 20; 46, 1-7, and some verses, Manu III, 134-135, 140-142, 158- Ifi9&gt; 1 72j 180-181, 184-185, from the section on Xraddhas, Mah. X III, 90, as well as fragments of III, 267-274111 the beginning of Mah. X III, 88.</p>
+<p>The warning against quarrels with relatives, Manu IV, 179-185, is repeated Mah. X II, 244, I4b- 2 ia.</p>
+<p>A number of the rules applicable to the ascetic, Manu V I, 42-48, 57b, 58“, reappears in the beginning of Mah. X II, 246 and 279, while Manu VI, 49 is read Mah. X II, 331 ) 3°- The sketch of the state administration, Manu VII, 115-122, is given mostly in the same words, Mah. XII, 87&gt; 3_ I1*&gt; an&lt;I the same chapter contains also closely agreeing precepts regarding taxation together with the verses Manu VII, 127 and 139“.</p>
+<p>The remainder of the corresponding passages ranges between triplets and single feet of .Slokas, and is scattered over all the twelve chapters of Manu. The portions of the Mahabharata where we chiefly meet with them, are III, 94, 180: XII, 15, 244-245, 265; X III, 44-46, 90, 104-105, 115 , 152 h</p>
+<p>In order to complete this sketch of the relation in which the two works stand towards each other, it will be advisable to give one of the three longest corresponding passages in full, and to carefully note both the points of contact and of difference, d he piece most suitable for such a comparison is that from the first book of Manu.</p>
+<p>For the latter doubt­ lessly belongs to the additions made by the editor of the metrical version, and its account of the creation presents numerous problems which have sorely puzzled the com-<sup id="fnref:p78-1"><a class="footnote-ref" href="#fn:p78-1">29</a></sup> \~ mentators.</p>
+<p>The solution of some of these difficulties is furnished by the corresponding passage of the Mahabharata. This passage occurs in an account of the creation, com­ municated by Vy&amp;sa-Krfshwa-Dvaipayana to his son Yuba, which Bhishma narrates to Yudhishf/dra. M a h a bh a r a ta X II, 232.</p>
+<p>M anu I. 1 1 . Vyasa said: In the com­ mencement exists the Brahman without beginning or end, un­ born, luminous, free from decay, immutable, eternal, unfathom­ able by reasoning, not to be fully known.</p>
+<p>F ifte e n nimesh'as (tw in k lin gs o f the eye are) one k a sh /M 1, but thirty kash- //i&amp;s one should reckon as one kala; moreover, th irty k ala s</p>
+<p>E ig h te e n nim eshas and that w hich m ay am ount</p>
+<p>(tw in klin gs of the eye are to the tenth part o f a kala ( one k a s h M a ’ ),thirty kash/Aas shall be one muhurta;</p>
+<p>one kala, th irty k alas one</p>
+<p>Thirty muhftrtas shall m uhurta, and as many (mumake a day and a night— that hflrtas) one day and night, number has been fixed by the sages; a month is declared (to consist of) thirty nights and days, and a year of twelve months.</p>
+<p>14. But those acquainted with calculations call two progresses of the sun, the southern and the northern one, a year2.</p>
+<p>15. The sun divides the days</p>
+<p>65. The sun divides days and and nights o f the w orld o f nights, both hum an and d im en3. the night (being intended)</p>
+<p>vine, the night (being intended)<sup id="fnref:p79-1"><a class="footnote-ref" href="#fn:p79-1">30</a></sup><sup id="fnref:p79-2"><a class="footnote-ref" href="#fn:p79-2">31</a></sup> X ^r .w«&gt;W l*le reP°se of created beings for the repose of created beings and the clay for exertion.</p>
+<p>and the day for exertion. 16. A month is a day and a</p>
+<p>66. A month is a day and a night of the manes, but their night of the manes, but the division (is as follows): the division is according to bright (fortnight)1 is their fortnights. The dark (fortday for active exertion, the night) is their day for active dark (fortnight) their night exertion, the bright (fortfor sleep.</p>
+<p>night) their night for sleep. 17. A year is a day and a</p>
+<p>67. A year is a clay and a night of the gods; the division night of the gods; the division is (as follows): the half year is (as follows): the half year during which the sun progresses during which the sun progresses to the north will be the day, that to the north will be the day, that during which it goes southwards during which it goes southwards the m8ht‘ the night. 18. Counting the sum of years (consisting) of those hu­ man days and nights which have been mentioned above, I will</p>
+<p>68. But hear now the brief declare (the duration of) a day l (description of) the duration of and night of Brahman.</p>
+<p>/ a night and day of Brahman 19. I will declare severally and of the several ages (of the and in due order the totals of world) according to their order, the years in the fe ta , Tret a. DvSpara, and Kali ages2. 20. They declare that the</p>
+<p>69. They declare that the r/ta age (consists of) four</p>
+<p>Kr/ta age (consists of) four housand years (of the gods);</p>
+<p>thousand years of the gods •</p>
+<p>V‘ S t preC"d"lg 11 con-</p>
+<p>*e twilight preceding it conihe tw Iinht7l7 dreds) and sists of ^ many hundreds, and<sup id="fnref:p80-1"><a class="footnote-ref" href="#fn:p80-1">32</a></sup><sup id="fnref:p80-2"><a class="footnote-ref" href="#fn:p80-2">33</a></sup></p>
+<p><em>Scan pages 55–80 of the <a href="https://www.indianculture.gov.in/rare-books/title=The_Sacred_Books_of_the_East:_The_Laws_of_Manu/nid=242429">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p55-1">
+<p>Ait. Br. VIII, 8 ,1.&#160;<a class="footnote-backref" href="#fnref:p55-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p55-2">
+<p>Sat. Br. IV, 1, 5, 2 ; compare also Ait. Br. IV, 32; VIII, 21, where the name is SarjTta.&#160;<a class="footnote-backref" href="#fnref:p55-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p55-3">
+<p>RV. 1, 31, 4; X, 95 ; and Vat. Br. X I, 5, I, I.</p>
+<p>In the first passage I take manaye in the sense of manavaya.&#160;<a class="footnote-backref" href="#fnref:p55-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p55-4">
+<p>See Bergaigne, Religion Vddique, I, 62-70, where, it seems to me, a great many difficult passages have been explained more successfully than in the translations of other Vedists, who take the word manu too freely in the sense of man.&#160;<a class="footnote-backref" href="#fnref:p55-4" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p55-5">
+<p>See e- g- Taitt. Sa&gt;«h. I, 7 ,1, 3; II, 5’ 9&gt; 11 HI, 3, 2, 1; V, 4, 10, 5. stand better the phrase of the four Vedic books quoted, ‘AH&#160;<a class="footnote-backref" href="#fnref:p55-5" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-1">
+<p>If Professor Max Muller, India, What can it teach us? pp. 234-235 and 365, thinks that Apastamba’s passage betrays a consciousness of the later origin of the Sraddha rites, I am unable to follow him.</p>
+<p>It seems to me more proliable that it is only intended to explain the holiness and efficacy of the funeral sacrifices, and why they secure heaven for the worshipper and the worshipped ancestor.</p>
+<p>In the lirabmanas similSr introductions, in which the Bevas play the part of Manu, arc prefixed to the descriptions of most sacrifices. As the Srfiddhas specia y concern men, tne father of mankind is very appropriately represented as their inventor.&#160;<a class="footnote-backref" href="#fnref:p56-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-2">
+<p>Mali. XII, 12i, 29.</p>
+<p>Sacred Books of the East, vol. xii, pp. 20 -30; see also the passages and essays quoted there in note 1.&#160;<a class="footnote-backref" href="#fnref:p56-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-3">
+<p>See p. xvi.&#160;<a class="footnote-backref" href="#fnref:p56-3" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-4">
+<p>Satred E«oks of the East, vol. i, p. i,(4.&#160;<a class="footnote-backref" href="#fnref:p56-4" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p57-1">
+<p>Sacred Books of the East, vol. xiv, p. 224. s I do not share Professor von Roth's misgivings (Nirukta, Notes, pp. 24-26'! regarding the genuineness of this verse, and of the whole legal discussion i •sections 4-6 of the third book of the Nirukta. We know now that the ■ the ancient authors on the succession of daughters differed very consider"bl Hence the incidental discussion of this vexed question in the Nimlrt raise any suspicion</p>
+<p>Similar digressions are not uncommon in oth-'-Y r works.</p>
+<p>The difficulty with respect to the compound nlctlokhbhyain f words introducing the verse, disappears it it is taken as a Dvandva aA "'t* ^ Professor von Roth seems to do, as a Karmadharaya.&#160;<a class="footnote-backref" href="#fnref:p57-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p58-1">
+<p>are i . g. as. XVII, io- i 1, and Manu IX, lSa-3. being by the authors of the MahabMrata2 and of the PurSwas.&#160;<a class="footnote-backref" href="#fnref:p58-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-1">
+<p>All I can adduce regarding the tradition of the Manavas is found in some not very clear verses of the Mafigalal-ara«as, prefixed to the two books of Ash/avakra’s commentary on the Gnhya-sfltra.</p>
+<p>In the beginning of the prathamapumshabhilshya he says, according to Professor Hang’s MS. (Munich Roy. Lib.Sansk.MSS., No. 5 1 ) , ^ »Tn*nSTO[Tr]</p>
+<p>W l I W n</p>
+<p>(?) frpj I</p>
+<p>(?) [Skt.] H.’ [Skt.]</p>
+<p>My MS. omits the invocation of the Bhashyakara and of Manavaarya and reads in the last line BITd AIHlftT ty-qHg</p>
+<p>The dvitlyapuwshabbashya begins, according to my MS., [Skt.] JUTT^H</p>
+<p>ytTiTW&#160;<a class="footnote-backref" href="#fnref:p59-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-2">
+<p>11 ’stfi^</p>
+<p>w ht&#160;<a class="footnote-backref" href="#fnref:p59-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-3">
+<p>^vurn^irr&#160;<a class="footnote-backref" href="#fnref:p59-3" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-4">
+<p>* 11 wi-sAfi? wf w n n n</p>
+<p>i wm</p>
+<p>?] ^ ^ T fH vn rafi^ ii^ u In the first line of the second verse I propose to read WM'qSWn</p>
+<p>jprt TlUSTrfi^ and to translate, 'A s the venerable Manava/,-Sr;a composed this (Sfitra) by the favour of Sarasvatl, (even so) the (commentary) called Pfirarja was carefully written by Ash/avakradeva after he bad pleased Sarasvatl, when one hundred years (of the Lokakala) were completed, in the season called the dewy one.’ These verses seem to indicate that, according to the tradition of the Manavas, a historical Manavafarya or Man vagary a composed the G r t h ° sutra, which W3s also called Bnhaddharma, by the special favour of thegoddes-&#160;<a class="footnote-backref" href="#fnref:p59-4" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-5">
+<p>See Mah, XIII, 06, 12,&#160;<a class="footnote-backref" href="#fnref:p59-5" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-1">
+<p>The same identification occurs Mah. I, i, 32.</p>
+<p>This statement alludes to the fact that Indian cows do not allow themselves to be milked, except when their calves stand by.&#160;<a class="footnote-backref" href="#fnref:p60-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p61-1">
+<p>See H. H.Wilson,Vish/ro-pur5»a, vol. i, pp. 104-5 ted. Hall); Professor Hopkins, Journal of the American Oriental Society, vol. xi, pp. 24;) 3-0&#160;<a class="footnote-backref" href="#fnref:p61-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p62-1">
+<p>I hese versts probably mark the subdivisions of the Adhydyas, the KarxfikSs or Khattr/as of the ancient Sutra.&#160;<a class="footnote-backref" href="#fnref:p62-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p63-1">
+<p>See note to the translation.&#160;<a class="footnote-backref" href="#fnref:p63-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p65-1">
+<p>See Vas. V and XVII, 5p-Bo.&#160;<a class="footnote-backref" href="#fnref:p65-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p65-2">
+<p>See above, p. xxxvi.&#160;<a class="footnote-backref" href="#fnref:p65-2" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p69-1">
+<p>Maitr. Up. Ill, 3, 5, 6 ; compare Manu X II, xii, 32-33. History of Indian Literature, p. 279; compare also Professor Stenzler in the Inciisclie Studien, vol. i; p. 24.*;. Maydkha and Yt^flavalkya, introd. to Y&amp;gR.'p. atlvii. I rocecdings of the American Oriental Society, Octdber,' 1883, pp. xix-xx and now Journal of the American Oriental Society, vol. xi, p. 257 seqq.&#160;<a class="footnote-backref" href="#fnref:p69-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p72-1">
+<p>* deny</p>
+<p>show of argument might be made for the supposition that the Ra^adharmas of Manu Praietasa were a separate work different from the Sastra referred to in the preceding quotations, because the epithet Pr&amp;ietasa is here added to Mann’s name, and because at Mah. X II 38 2 we find Manu Pra^etasa named as the author of a Ra^arastra in company with lirihaspati and Uranus, to whom separate Nftirastras were attributed, I yet hold th's to be improbable.</p>
+<p>For the legends regarding the descent of the lawgiver anu vary in the Mahabharata. He is in other passages sometimes called bvayambhuva, and sometimes (e. g. XII, 349, 51) Vaivasvata.</p>
+<p>Further, a separa e</p>
+<p>Lr’ stra of Manu is not quoted elsewhere. On the other hand, the section on t e f uties of kings bears in every law-book the separate title R&amp;^adharmS/fr ^U;s 1 ° commentators of our Manu-smrfti call its seventh chapter expressly by&#160;<a class="footnote-backref" href="#fnref:p72-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p73-1">
+<p>The original has udahra'tau, which is ambiguous and may also m^nn&#160;<a class="footnote-backref" href="#fnref:p73-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p73-2">
+<p>quoted.’&#160;<a class="footnote-backref" href="#fnref:p73-2" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p75-1">
+<p>Mali. X II, 36, 2 7 = Manu IV, 218 ; first pada of ver. 2S* = first pada of Manu IV, 220; ver. 28»-Manu IV, 217°; first p&amp;da of ver. 29» = firet pSda of Mam, IV, 2 jot-; ver. 46 = Manu II, 157; ver. 47* = Manu II, 158».&#160;<a class="footnote-backref" href="#fnref:p75-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p76-1">
+<p>See notes to V II, 41; V III, n o ; IX , 23; I 39&gt; 314- 315, &amp;c.&#160;<a class="footnote-backref" href="#fnref:p76-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p78-1">
+<p>It i:- impossible to give here more than these general indications</p>
+<p>A more complete list of the verses of the Mnnu-sm/fti occurring in the Mali, will be found in the Appendix.&#160;<a class="footnote-backref" href="#fnref:p78-1" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p79-1">
+<p>Regarding the difference between the two computations, see Wilson, Vish«u-purana I, 47 fed. Hall). - The verse marked as 14 in the Bombay edition consists of a single line only.&#160;<a class="footnote-backref" href="#fnref:p79-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p79-2">
+<p>The reading of the MahSbharata, manushalauKike for m/inushacUdvike, seems the better one.&#160;<a class="footnote-backref" href="#fnref:p79-2" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p80-1">
+<p>r the</p>
+<p>same number.</p>
+<p>»■ In the (other) three ages,</p>
+<p>70. In the (other) three ages, that the*rlarlffortnight VMah4bMrata is obviously faulty, as it is well known fault ha r t w</p>
+<p>Hindus, the day of the manes.</p>
+<p>The and kr/shwa/z</p>
+<p>&gt;y ai1 acCK,ental transposition of the words uikla/i is loss intoir</p>
+<p>*Lcond var. lect. of the Mah. tayo-£ puna// for tu pakshayo// and krishuaf ca,,' S e T r e d ^&#160;<a class="footnote-backref" href="#fnref:p80-1" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p80-2">
+<p>S“bstaUtive is ret*uired to which «kla* ljetwppnl,l.^a!tICldar^ s'f&gt;n'6cant fact that iu spite of the great difference</p>
+<p>c two works, both show the intercalation of a fresh exordium.&#160;<a class="footnote-backref" href="#fnref:p80-2" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="introduction-9.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: INTRODUCTION (9)">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+INTRODUCTION (9)
+</div>
+</div>
+</a>
+<a href="introduction-11.html" class="md-footer__link md-footer__link--next" aria-label="Next: INTRODUCTION (11)">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+INTRODUCTION (11)
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

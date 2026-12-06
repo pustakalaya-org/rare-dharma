@@ -1,0 +1,835 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-ic-242429-text/veda-study.html">
+<link rel="prev" href="householder-rules-for-a-snataka.html">
+<link rel="next" href="veda-study-2.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=0342bceaf1"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>26. VEDA-STUDY - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#261-veda-study" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+26. VEDA-STUDY
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Sacred Books of the East: The Laws of Manu (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (5)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (6)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (7)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (8)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (9)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (10)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (11)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (12)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (13)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (14)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (15)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (16)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (17)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (18)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (19)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (20)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-creation.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE CREATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-creation-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE CREATION (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-creation-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE CREATION (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-creation-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE CREATION (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sources-of-the-law.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. SOURCES OF THE LAW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="studentship.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. STUDENTSHIP
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="studentship-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. STUDENTSHIP (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="studentship-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. STUDENTSHIP (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="studentship-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. STUDENTSHIP (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="studentship-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. STUDENTSHIP (5)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="studentship-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. STUDENTSHIP (6)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-marriage.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. HOUSEHOLDER; MARRIAGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-marriage-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. HOUSEHOLDER; MARRIAGE (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-marriage-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. HOUSEHOLDER; MARRIAGE (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. HOUSEHOLDER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-daily-rites.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. HOUSEHOLDER; DAILY RITES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-sraddhas.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. HOUSEHOLDER; SRADDHAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. HOUSEHOLDER (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-sraddhas-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. HOUSEHOLDER; SRADDHAS (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-sraddhas-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. HOUSEHOLDER; SRADDHAS (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. HOUSEHOLDER (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-sraddhas-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. HOUSEHOLDER; SRADDHAS (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-sraddhas-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. HOUSEHOLDER; SRADDHAS (5)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-subsistence.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. HOUSEHOLDER; SUBSISTENCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-rules-for-a-snataka.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. HOUSEHOLDER; RULES FOR A SNATAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+26. VEDA-STUDY
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="veda-study.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+26. VEDA-STUDY
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#261-veda-study" class="md-nav__link">
+<span class="md-ellipsis">
+26.1 VEDA-STUDY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="veda-study-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. VEDA-STUDY (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="veda-study-rules-for-a-snataka.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. VEDA-STUDY; RULES FOR A SNATAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rules-for-a-snataka.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. RULES FOR A SNATAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rules.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. RULES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rules-for-a-snataka-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. RULES FOR A SNATAKA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rules-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. RULES (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lawful-and-forbidden-food.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. LAWFUL AND FORBIDDEN FOOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="impurity.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. IMPURITY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="impurity-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. IMPURITY (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="purification.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. PURIFICATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-hermit-in-the-forest.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. THE HERMIT IN THE FOREST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hermit-in-the-forest-the-ascetic.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. HERMIT IN THE FOREST; THE ASCETIC
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="punishment.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. PUNISHMENT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-king.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. THE KING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-king-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. THE KING (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-king-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. THE KING (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-king-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. THE KING (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-king-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+44. THE KING (5)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#261-veda-study" class="md-nav__link">
+<span class="md-ellipsis">
+26.1 VEDA-STUDY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-26-veda-study">Chapter 26: VEDA-STUDY<a class="headerlink" href="#chapter-26-veda-study" title="Permanent link">&para;</a></h1>
+<h2 id="261-veda-study">26.1 VEDA-STUDY<a class="headerlink" href="#261-veda-study" title="Permanent link">&para;</a></h2>
+<p>90. Loha^anku, ./t^isha, Pathin, the (flaming) river, .S’&amp;lmala, Asipatravana, and Loha/£araka.</p>
+<p>91. Learned Brahmawas, who know that, who study the Veda and desire bliss after death, do not accept presents from a king.</p>
+<p>92. Let him wake in the muhfirta, sacred to Brahman, and think of (the acquisition of) spiritual merit and wealth, of the bodily fatigue arising there­ from, and of the true meaning of the Veda.</p>
+<p>93. When he has risen, has relieved the neces­ sities of nature and carefully purified himself, let him stand during the morning twilight, muttering for a long time (the Gayatri), and at the proper time (he must similarly perform) the evening (devotion).</p>
+<p>94. By prolonging the twilight devotions, the sages obtained long life, wisdom, honour, fame, and excel­ lence in Vedic knowledge.</p>
+<p>95. Having performed the Up&amp;karman according to the prescribed rule on (the full moon of the month) •Sr&amp;vawa, or on that of Praush/zSapada (Bhadrapada), Tim ’ must be understood with nadi, ‘ the river,’ while Gov. speaks of a hell called Nadi, ‘ the river.’ The corresponding passage of Vishnu shows that the Dipanadi is meant. The editions read Sawhata instead of Sawghata, .Salmali instead of Aalm.ila, and Lohadfiraka, which R:igh. has also, instead of Lohacaraka. 92. Vas. XII, 47; Vi. I.X, i.</p>
+<p>Kull. and Rag!), say, ‘ in the muhurla, sacred to Brahmt,’ or Bharati, the goddess of speech. But this explanation is wrong, as the expression prggfipatya muhhrta, used in other Smrftis, shows. 93. Vi. LXXI, 77. 94. I read with Gov., Nand., and K., aviipnuvan, ‘ obtained,’ instead of avSpnuyu^ (Medh., Kull., Nar., Ragh.). 95-97. Ap. I, 9&gt; *-3&gt; IO- 2 - Gaut' XVI’ 1-2&gt; 4° I y as. XIII, 1-5 ; Baudh. I, 12-16 ; Vi, XXX, 1-2, 24-25;</p>
+<p>I, 142-144. The Upakarman is the solemn opening of the Brahmanical school-term, and the Utsar^ana or L tsarga its closing.</p>
+<p>Their ^wj5aBrahma?^a shall diligently study the Vedas during four months and a half.</p>
+<p>96. When the Pushya-day (of the month Pausha), or the first day of the bright half of Magha has come, a Brahmawa shall perform in the forenoon the Utsar^ana of the Vedas.</p>
+<p>9 7- Plaving performed the Utsarga outside (the village), as the Institutes (of the sacred law) pre­ scribe, he shall stop reading during two days and the intervening night, or during that day (of the Utsarga) and (the following) night.</p>
+<p>Afterwards he shall diligently recite the Vedas during the bright (halves of the months), and duly study all the Ahgas of the Vedas during the dark fortnights.</p>
+<p>9 9- Let him not recite (the texts) indistinctly, nor m the presence of S d dras; nor let him, if in the '* latter part of the night he is tired with reciting the Veda, go again to sleep. . IO°- According to the rule declared above, let him recite the daily (portion of the) Mantras, and a zealous Brihmawa, (who is) not in distress, (shall study) the Brdhmawa and the MantrasawdiitS..</p>
+<p>101.</p>
+<p>Let him who studies always avoid (reading) on the following occasions when the Veda-study is descnpuon is found in the Grfhya-shtras, e.g. Aaukhayana IV, 5-6. Ihe Pushya-day is the sixth lunar day of each month: ,&#36;’rava«a July August; Bhftdrapada, August-September; Pausha, December- January : Magha, January—February. 97, But see below, verse 119. 98- 129. Ap. I, 9, 4 -11,38 ; 32, 12-tg ; Gaut. I, 58-60; XVI, .j-49 , Vas. XIII, 6-40; XVIII, 13 j Baudh. 1, 2 j , 4-32 ; Vi. XXX</p>
+<p>I, 144—x5r•<sup id="fnref:p279-1"><a class="footnote-ref" href="#fn:p279-1">1</a></sup> forbidden, and (let) him who teaches pupils according to the prescribed rule (do it likewise).</p>
+<p>102. Those who know the (rules of) recitation declare that in the rainy season the Veda-study must be stopped on these two (occasions), when the wind is audible at night, and when it whirls up the dust in the day-time.</p>
+<p>103. Manu has stated, that when lightning, thunder, and rain (are observed together), or when large fiery meteors fall on all sides, the recitation must be interrupted until the same hour (on the next day, counting from the occurrence of the event).</p>
+<p>104. When one perceives these (phenomena) all together (in the twilight), after the sacred fires have been made to blaze (for the performance of the Agnihotra), then one must know the recitation of the Veda to be forbidden, and also when clouds appear out of season.</p>
+<p>105. On (the occasion of) a preternatural sound from the sky, (of) an earthquake, and when the lights of heaven are surrounded by a halo, let him know that (the Veda-study must be) stopped until the same hour (on the next day), even if (these phe­ nomena happen) in the (rain) ) season.</p>
+<p>106. But when lightning and the roar of thunder (are observed) after the sacred fires have been made to blaze, the stoppage shall last as long as the light (of the sun or of the stars is visible); if the remain­ ing (above-named phenomenon, rain, occurs, the reading shall cease), both in the day-time and at night.</p>
+<p>105. Medh. proposes as another explanation of^yotishSv/ Xopasargane, ‘ when the heavenly lights trouble each other,’ .i. e. obscure each other, and Nar., Kull., and Rugh. refer the phrase to eclipses.</p>
+<p>For those who wish to acquire exceedingly great merit, a continual interruption of the Veda-study (is prescribed) in villages and in towns, and (the Veda-study must) always (cease) when any kind of foul smell (is perceptible).</p>
+<p>108. In a village where a corpse lies, in the pre­ sence of a (man who lives as unrighteously as a) .Sudra, while (the sound of) weeping (is heard), and in a crowd of men the (recitation of the Veda must be) stopped.</p>
+<p>109. In water, during the middle part of the night, while he voids excrements, or is impure, and after he has partaken of a funeral dinner, a man must not even think in his heart (of the sacred texts).</p>
+<p>no. A learned Brdhmawa shall not recite the Veda during three days, when he has accepted an invitation to a (funeral rite) in honour of one ancestor (ekoddish^fa), or when the king has become impure through a birth or death in his family (sfttaka), or when R£hu by an eclipse makes the moon impure.</p>
+<p>in . As long as the smell and the stains of the (food given) in honour of one ancestor remain on the body of a learned Brdhma«a, so long he must not recite the Veda.</p>
+<p>112.</p>
+<p>While lying on a bed, while his feet are raised (on a bench), while he sits on his hams with a cloth tied round his knees, let him not study, nor when he has eaten meat or food given by a person impure on account of a birth or a death,</p>
+<p>107. With respect to this verse, see especially Baudh. IT, 6,33-34.</p>
+<p>T09. Medh. mentions a var. lect. udaye. * at sunrise,’ for udake,<sup id="fnref:p281-1"><a class="footnote-ref" href="#fn:p281-1">2</a></sup><sup id="fnref:p281-2"><a class="footnote-ref" href="#fn:p281-2">3</a></sup></p>
+<p><em>Scan pages 278–281 of the <a href="https://www.indianculture.gov.in/rare-books/title=The_Sacred_Books_of_the_East:_The_Laws_of_Manu/nid=242429">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p279-1">
+<p>oo. ‘ The daily (portion of the) Mantras/ i.e. ‘ the Gayatrt and o ter portions of the lii4as, Ytyots, and Samans.’&#160;<a class="footnote-backref" href="#fnref:p279-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p281-1">
+<p>in water.’&#160;<a class="footnote-backref" href="#fnref:p281-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p281-2">
+<p>,0- J -clipses of the sun are of course included.&#160;<a class="footnote-backref" href="#fnref:p281-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="householder-rules-for-a-snataka.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 25. HOUSEHOLDER; RULES FOR A SNATAKA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+25. HOUSEHOLDER; RULES FOR A SNATAKA
+</div>
+</div>
+</a>
+<a href="veda-study-2.html" class="md-footer__link md-footer__link--next" aria-label="Next: 27. VEDA-STUDY (2)">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+27. VEDA-STUDY (2)
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

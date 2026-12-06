@@ -1,0 +1,553 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-ic-241723-text/introduction.html">
+<link rel="prev" href="general-principles-of-hindu-jurisprudence.html">
+<link rel="next" href="ownership.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=0342bceaf1"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The General Principles of Hindu Jurisprudence (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="general-principles-of-hindu-jurisprudence.html" class="md-nav__link">
+<span class="md-ellipsis">
+General Principles of Hindu Jurisprudence
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="ownership.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. OWNERSHIP
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-law-of-possession.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE LAW OF POSSESSION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-law-of-succession.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE LAW OF SUCCESSION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="this-law-of-hindu.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THIS LAW OF HINDU
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>Collector of Madura f, Moot-oo RamaUnga* that ‘Under the Hindu system of law, clear proof of usage will out­ weigh the written text of the law.’ There can be little doubt that for all practical purposes this statement is correct enough, although it may require some qualification, an indicated above, from a standpoint outside the scope of positive law. All that their Lordships should, therefore, be taken to lay down is that an act, or transaction in consonance with an established usage cannot be treated as illegal or void of legal effect merely because it trans­ gresses a written text of Dharma-sdstra, and the posi­ tion thus understood cannot possibly be doubted or assailed.</p>
+<p>It should be mentioned that besides local, tribal, and family customs, the existence of special customs among commercial classes was also recognised, and the king was enjoined to give due weight to them in actions involving their consideration.</p>
+<p>On the whole, therefore, it follows that besides the Dharma-sastras, established usages may be regarded aw affording a supplementary source of Hindu Law, but it need hardly be observed that being essentially circums­ cribed and variable in their character, they cannot be of much assistance in a discussion on the general prin­ ciples of Hindu Jurisprudence which must principally be gathered from the Dharma-sAstras themselves.</p>
+<p>(4) A'tmar-tushfi, or self-satisfaction—is also men­ tioned as an index of ‘Dharraa’ or commendable conduct. It is, however, explained that this criterion should opjy be resorted to when no guidance can be obtained from the Dharma-sAstras themselves, and a man has to choose between alternative courses of action accruing to his own lights.</p>
+<p>So a passage ascribed to Garga declares that<sup id="fnref:p29-1"><a class="footnote-ref" href="#fn:p29-1">1</a></sup></p>
+<p>INTRODUCTION. 1 self-satisfaction is the guiding principle among optional i alternatives.1 It need hardly be stated that this cri­ terion has nothing to do with any question of positive law; it is not an external objective standard at all, but is an internal ethical standard bv reference to which one should settle one’s line of' action among several courses left open by the iS'itstras.</p>
+<p>Having thus passed under review the four sources from which, according to Mann, the knowledge of “Dharma” may be obtained, we find that the Smritis and the es­ tablished usages may, for all practical purposes, he regard­ ed as the two principal sources of positive law.</p>
+<p>Besides these we should also mention the Punittas which are often cited by commentators and writers of Nibandhas as author­ ities on questions of Hindu Law.</p>
+<p>The Punrim—-There are numerous works known j the rantas Purartas among which eighteen are called ‘Mahsipujiinas’ J ’’*• or principal Puriwtas. Curiously enough, all'of iTiem~'are ascribed to the authorship of Vyiisa, though there can be no doubt that they belong to different periods and bear unmistakable marks of not being the works of the same author. They generally start with a mythical account of the origin of the creation, and then proceed to record the history of various ancient families interspersed with my­ thological stories and sectarian disputes; jurisprudence is 1 not a subject with which they arc directly concerned, but incidentally they sometimes deal with questions of law, and are cited by later commentators and writers on Hindu Law as authorities on such questions, although it is recognised that they can never he allowed to override , the Smritis but must yield to the superior authority of Ithe latter, if any conflict be found to exist between them.</p>
+<p>1 wqtfwt’</p>
+<p>swm ,' A S f y . 7 22</p>
+<p>^PRODUCTION-.</p>
+<p>I j J j ,W«JX</p>
+<p>The above review, however, is not exhaustive, for it only deals with what may be called the original sources of Hindu Law, and it ia necessary to enquire how they were supplemented in later times, when people would no -</p>
+<p>-longer accord th'a dignity of a direct lawgiver to any of their contemporaries. This brings us to the commentaries and ‘Nibandhas’ (compendia) written by learned writers of more recent times, (vi) Cnmmcn-</p>
+<p>(6) Commentaries arid Nibandhas—As it has been tavies and NibiindTm.s.</p>
+<p>already indicated, in the course of the development of</p>
+<p>Hindu Law there came a time when the productive period, if I may say so, was succeeded bv a critical period. The criticism of commentatois and NibandhakAras, however, could not, for obvious reasons, be of an avowedly aggres­ sive character; the authority of the Dhanua-wistras they did not and could not possibly disown, and their task consisted in interpreting them and reconciling their pronouncements whenever any apparent conflict stared th&lt; sm in the face. The task was no doubt a difficult one; the original sources of the law remained constant of which no portion could be discarded as unauthoritative, or improved upon as erroneous or defective; conflicts between their pronouncements had to be explained away and reconciled ; and beyond these there were perhaps the demands of a progressive time which had to be met not by the introduction of avowed innovations but by ingenious interpretation working upon old materials. It need hardly be said that these writers could not lay claim to any independent authority ; their pronouncements were authoritative only in so far as they were deemed to correctly interpret the original sources, and any body was tub growth o( free to show that they were wrong.</p>
+<p>Bur, it so happened ilifforont »Schi&gt;- ft.* H,I1(lu that when the views of a particular writer, who, by reason of his superior scholarship and sanctity of life, commanded the reveretleo of the people of a particu lar locality, got a firm hold upon those people and began to mould their lives and institutions, the chances of those views being easily shaken off diminished from day to day, and at last there came a time when his interpretations might be said to have almost superseded the original authorities on which they were based, although theoretically this could never be and no commentator could, as of right, claim to have said the last word on any disputed question of law. It was in this way that different schools sprang up recognising the su perior authority of different com­ mentaries and compendia within the regions governed by them, anti at the present moment one need not feel much reluctance to endorse the view of the Privy Council, ns stated in the case of Gi/llcator of Madura v. Mootuo Ramolinytt Satlmpiiihyf that the duty, of h Judge-who is under the obligation to administer Hindu Law “is not so much to enquire whether a disputed doctrine is fairly dedueihlo from the earliest authority,: as to ascertain whether it has been received by the particular school which governs the District with which he has to deal,” with this qualification, which has been laid down in other eases, that a family, which has migrated from one Province to another, continues to be governed by the law as it obtains in the Province from which it has migrated unless and until it either expressly or impliedly adopts the law of its nevv domicil,8 The importance of com-<sup id="fnref:p32-1"><a class="footnote-ref" href="#fn:p32-1">2</a></sup></p>
+<p>IKTitObUOTION*. the interprefcaitons' which they put upon them acquire &amp; sort of independent authority in the particular Provinces specially governed by them. In the part which com­ mentators have thusflayed in the development of Hindu Paw, it. is difficult to discriminate how far established usages have tinged the interpretations which they have put, upon the texts of Dharma-stlstras, and how far their iniefgi&amp;t&amp;ttonii themselves have moulded and modified those usages; all that can be safely surmised is that there must have been interaction between the two, so that inter­ pretations influenced by usages did, in their turn, influence the usages themselves.</p>
+<p>However that may be, the conclusion at which we arrive from the above discus­ sion is that the main sources to which reference must be made by a student of Hindu Jurisprudence are the Itharma-sastras and their expositions in the recognised commentaries and treatises of later 'writers. tiw wmvi* «*</p>
+<p>Having thus discussed the question as to what are the authority of the Hindu Law. sources from which we must seek to obtain material# for the treatment of our subject, I now proceed to trace the sources train which the Hindu Law derives its authority or imperative character. I have already indicated that the Hindu Law-givers included legal rules, as well as moral and religious precepts, within the broader cou- "™'a centioEKpi ‘Hhafuia;’ Etymologically, the word ‘Dharma’ respite author- signifies th a t' which supports and sustains ; from the, standpoint of the individual, it Supports and sustains him through the temptations and vicissitudes of life, and from the standpoint of the community at large, it is the source, of its solidarity and strength; nay, the Taittirxya sruti J declares, ‘it is the support, of the entire world.’1</p>
+<p>There can be no doubt that this broad conception of ‘Dharma’ was the result, of a reflective generalisation which must</p>
+<p>V 1 nwi sum; sis si i havbffeeu preceded by the enunciation and recognition of concrete rules of action, and in the Vedie age of Hindu Society these rules of action demanded obedience on the score that they were grounded on direct revelation. tins way such a connection was established between tiio idea of ‘Dliarma’ and revelation, that even in the age of the Idharma-sfetras, which succeeded the Vedie age, the cnmuwti™' sages, who did not claim to be the recipients of direct mil/ami*» ! £ revelation justified the precepts laid down bv them on the ground that they also were ultimately based on or dedueible from the precepts of the Vedas, and Jaimini, the author of the Mimfmsa aphorisms, declared that ‘revelation being tiio root of Dharma, whatever is not (directly or indirectly) based on revelation need not be attended to.'1</p>
+<p>But as I have indicated, implicit obedience to an external mandate, however hallowed it may be by the reverence due to revelation, cannot proceed very long without.being followed by n rational reflection.</p>
+<p>My natural inclinations impel me to proceed one way; the .vfotras command me to follow another ; why should 1 follow the latter course in prefer­ ence to the former ? The question must have suggested itself very early in the evolution of Aryan thought and the answer was afforded by the differentiation, between the pleasurable and the good. So, in the Ka/hopanishad we Tin&gt; tfl«i of tiio find, ‘The good is different, the pleasurable is different ; ***■ they both induce a man to diverse kTiiHTffffactivities; among the two, he who takes up the goof hS,any; welfare, but he who selects the pleasurable misses it.’3</p>
+<p>It will thus appear that two different but interennnected ideas clustered around the term Dharma,(l) foundation on revelation, and</p>
+<p>■ vdng rsT&lt;l[ i<sup id="fnref:p34-1"><a class="footnote-ref" href="#fn:p34-1">3</a></sup></p>
+<p>INTRODUCTION.</p>
+<p>k . I A . J</p>
+<p>(2) condueiveuoss to true welfare, and both these ideas are</p>
+<p>Conveyed in the definition of Jaimini, ‘Pharma is that object of welfare which is indicated by an injunction.11 j</p>
+<p>The final end of ‘.Pharma,’ indicated above is distinctly set forth by Vastshfha where he says that, ‘after studying (lie</p>
+<p>Vedas, enquiry should be made about ‘ Pharma' with a view to the ultimate attainment of permanent welfare (salva­ tion) ; knowing it and regulating one's conduct accordingly, the virtuous becomes most commendable in this life or after death’</p>
+<p>and K avail a in his Vaiseshika Aphorisms expressly defines ‘Pharma’ as the source from which welfare and j eventually sal vation are realised.’f</p>
+<p>The above discussion will make it clear that, according How ‘dhnrma' contains its son. e onviihin to the Hindu ideas ‘dharma or sacred law contains its itsi'ir ui the eeroKfwno^Vui authority within itself; the king is not superior to it, but, ioiii to woifaro, jjke 0yiel. human beings, is subject to it. Itis authoritative because its observance is conducive to welfare and ultimately to salvation, and its violation is reprehensible because that is sure to lead to misery.</p>
+<p>Within the sphere of sacred law, the king has bis own function which is partly general and partly special in its character ; it is general in so far as it is his duty to obey the law himself like other individual-, and it is special in so far as, unlike other individuals, it is his duty to enforce its obedience in others to a certain extent! The Law is supreme; the will of the king is not its originator, and its sanction is not derived from any extrinsic or accidental agency, for it contains its sanction within itself in the certainty that obedience’to law will lead to welfare and its violation to misery.</p>
+<p>It may, however,</p>
+<p>'■esc, i<sup id="fnref:p35-1"><a class="footnote-ref" href="#fn:p35-1">4</a></sup></p>
+<p>limtuumiox. lw asked whence does this certainty arise ? Is il to whence dues he supposed that the? law represents commands issuing from !ll'*Np ■ «od whose will upholds them by attaching due reward or, punishment to actions ill conformity with or in violation of those commands ? No doubt this may seem to lie the most natural standpoint, but, in fact, the Mimausakas who may be said to have dealt with die Philosophy of the Law did not introduce divine intervention in order to explain the fruition of human actions . they maintained that every TJ*-,!, action had an invisible force which subsisted even after the cessation of the action, and brought about the due conse­ quence either in this life, or, at any rate, in the life to eoMe.</p>
+<p>this invisible force was designated by them as A pus va, which is thus explained by Mr. Oolebrooke than whom no European writer had better understood the true spirit of Hindu Legal Philosophy.</p>
+<p>«l'h« subject/' says A« r. tolebrooke, “which most engages attention throughout the Mtmtosd, recurring at every turn, is the invisible or spiritual operation of an act of merit. The action ceases, yet the consequence does not immediately arise ■ a virtue meantime subsists unseen, But efficacious 'to connect the consequent!.: with its past and remote cause, and to bring about, at a distant period or in another world, the relative effect. That unseen virtue is termed Ajwrnti, being a relation superinduced, not before possessed.”</p>
+<p>By the introduction of' this theory of Apfirva or invisible force, the Mimansakas sought (o escape from (he admission of a Bern a-m/icUm which they considered to he unnecessary Was the •», or untenable, this has led some to suppose that the atheisticv Mimansa system of Jainiini was atheistic in its character, but Midhavacliaryya in his Aanikara Viyaya maintains that it was not Jaimini’s intention to deny the existence of Gorl, hut merely to show that the nouseriptnral arguments advanced by the Vainesliikas to establish his existence iNtaoMii rlo.v.</p>
+<p>were in themselves insufficient ami inconclusive.</p>
+<p>However that may be,'this impersonal conception of the law bases its obligatory; character upon the inscrutable authority ascribed to the .rfistras, as explained above, and operates upon human will by maintaining that sastnc injunctions and prohibitions show us the true way and give us the sure warning that the adjustment of our actions in</p>
+<p>'accordance with them will load to welfare and then violation to its reverse.1</p>
+<p>Having thus traced the source of the authority of</p>
+<p>Hindu law in the sanction which it carries along with it, law dicvirnti- im ..s now ecus eh' i' how that portion of it which maj be a tew itself front<sup id="fnref:p37-1"><a class="footnote-ref" href="#fn:p37-1">5</a></sup><sup id="fnref:p37-2"><a class="footnote-ref" href="#fn:p37-2">6</a></sup></p>
+<p>1S OllOnt &lt; TU»T. chastise the delinquent, for his transgression, or, in other words, it is that portion of the law which is enforced by I he King. So</p>
+<p>Ydjiiavaikya declares,—"if a person, molested by others in a way which contravenes the Sinriti or established usage, complains to the King, that gives rise to a topic for a judicial proceeding,”1 and this implies three characteristic elements,</p>
+<p>(1) transgression j,;..”.* of law as laid down in the Smriti or established by usage,</p>
+<p>; j.iL,i-</p>
+<p>, positive law. (2) injury to some one other than the transgressor, and (3) intervention of the King in his judicial capacity. If these elements are duly considered, I hope it will be found that, the Hindu conception of positive law was not very JnllinSm. "" different from the modern or Austiniau conception thereof. In the first place it emphasises that ‘law was added because of transgressions’ ; in the second place it shows t h a t intervention of the King is called for because and iu so far as these transgressions cause injury to people other than the transgressors • and in the third place it indicates (hat whether the transgression he of some rule of action laid down in the Smritis or of some established usage, iu either case it is the intervention of the King, who is the protector of the people and dispenser of justice, that converts religious or customary law into positive law. The only points of difference between the Hindu view and modern or Austiniau view are, that while according to the latter view, law, in its normal form, consists of commands issuing from the King, and the duty of enforcing the same is a self-imposed duty, accord­ ing to the former view, the law issues from a source superior to the King, and the duty of enforcing the same is cast upon him from above, so that the infliction of punishment</p>
+<p>1 &lt;san«ntsflHt»t wSwfw: qr; i aiswre i.mum.cTtoN. is itwslf regarded as a Dharma as indicated in the. well-lmotvu text of Maim, “penalty keeps the. people under; i control, penalty protects them, penalty remains awake 1 '■hen people are asleep, so the wise have recognised punish-1/ -merit itself as » form of Dharma.”1 LmSitolim ft nm&gt;’ bl' notice&lt;1 that there is a wide-spread idea, from S S 'S f ,ha which even well-known writers and reputed scholars are not "m i King. entirely free, that the main function of Oriental Empires was the gatheringml' taxes and the’devyingdhf armies, and that they scMctii emierrni d TliemieTveis fith the enforcing of legal rules ; hut so far as India, was concerned, a study of its ancient institutions, as disclosed in the works of the sages, at once demonstrate- that nothing- could he farther from the truth, for such a view really reverses the true order of thing’s.</p>
+<p>According to the Hindu conception, it was the protection of the people, and not the collection of taxes, that was regarded'as the principal duty of t he King, and the ml ministration of justice was one of the principal means to keep the people in order and to protect them in the proper enjoyment of their rights; of course the King had ft..right to collect taxes, but the right involved a corres­ ponding obligation to afford protection to those who paid them, and whoever failed to discharge the obligation while enjoying the advantages of the right was condemned in no doubtful terms. Thus Maim declares: “a King who with­ out protecting his subjects collects revenue from them may be said to be the collector of all the impurities to which they are subject;”-* to the same effect is the following text of Yitjftavalkya which lays down that 'whatever silt the<sup id="fnref:p39-1"><a class="footnote-ref" href="#fn:p39-1">7</a></sup></p>
+<p>IKTUOBUCTION. people commit being unprotected by the King, half of tha goes to the King, since ho takes revenue from them.*’1 It was, thus, one of the principal duties of the King to administer justice among , his people, For administration of justice ami maintenance of order go hand in hand, and one cannot conceive the one without the other.</p>
+<p>It was not, however, his function to legislate except in minor matters of local or temporary Importance; the general body of the law was contained in the shstras, and their exposition, was in the hands of learned Bralmmans who, by reason of their piety and intellectual eminence, were specially fitted for the task.</p>
+<p>This is not the place to pause and consider how far this biblical ion of functions was conducive to the welfare of the community, but if certainly kept up the idea of mcredness which the Hindus attached to their law as emanating from a higher wisdom and not originating from the fiat of the royal will, although enforced by the temponil power which was vested in the King.</p>
+<p>Having thus considered the source from which the owaiweinent icyly to servo the purpose of an adequate classification for positive law.</p>
+<p>Take, for instance, the sixfold division of IHiarina as stated by Medhatithi in his commentaries on the Institutes of Mann and by VifiUnesWara in his commen­ taries on the Institutes of Yajaavalkya:</p>
+<p>The six divisions of ‘Dharina’ are:— (h)</p>
+<p>or duties peculiar to the ( several castes,</p>
+<p>(2) '.rw H t or duties relating to the several stages of life, (d)vwhm»ft or duties appropriate to the several castes in relation to the several stages of life, (4)’*W&amp; or duties of special quality arising from special position, (5)</p>
+<p>or secondary duties arising, tor instance, from the nonperformance of primary duties, and (lij Yojiinr.idi nr duties of general obligation, and it is apparent that this classification is not at all appropriate to our purpose, being based upon a principle of division which cannot, he adapted to jurisprudence.</p>
+<p>In the Institutes of Yiljnavsilkya we find nw W M 'or chapter on positive law separated from Timpani' or chapter on rituals and maftrnana "or chapter on expiation.; this division has the merit of discriminating positive law- which has to be administered or enforced by die King in his judicial capacity from other topics discussed in the Dharmashetras, and calculated to save a student of Hindu jurisprudence from a good deal of confusion ; it must, however, be remembered that the chapter on rituals is not completely foreign to jurisprudence as there are certain rituals, such as marriage and adoption, which create juristic, relations and thereby produce, in an indirect way, certain juristic results. The main question, however, is how to divide the subject-matter of positive Jaw so as to base thereon an' orderly treatment” of the general principles of Hindu jurisprudence.</p>
+<p>In considering this question, one primary distinction at once suggests itself to us, via., the distinction between substantive law and adjective law, and it is a distinction which was recognised tNTBOBUCTION'.</p>
+<p>k j A "~ "by our jurists, who dealt with, adjective law under the head ai’PVPmiSW, distinguished from the different topics of substantive law which Were treated after it in the order of discussion. For our purposes, however, 1 propose to deal with substantive law before I take up the discussion, of adjective law, for some knowledge of the former division seems to be a necessary preliminary to the proper understanding of the latter,</p>
+<p>The next question is, how to divide the sphere of substantive Law itself; it appears that the principal commentators and writers on Hindu law, who have dealt with positive law as a separate and relatively independent branch of study, have generally followed the division of topics of litigation as given by Mann in the following passage :—“ Of these forms of action, the first is the recovery of debts ; the others are, (~) deposit, (3) sale by one who is not the owner, (4) partnership, (a) resumption of gift, (6) nonpayment of wages, (7)</p>
+<p>transgression of compact, (8) rescission of purchase and sale, (9) dispute between the master and, the herdsman,</p>
+<p>(10) boundary-dispute,</p>
+<p>(11) personal I violence, verbal abuse</p>
+<p>(including defamation), (13) theft (including other cognate cases involving deceit), (14) violent crimes involving the Use of force (such as robbery), (15) seduction of women (including adultery), (Hi) mutual duties of husband and wife, (17) partition of heritage, and (18) gambling and betting,—these are the<sup id="fnref:p42-1"><a class="footnote-ref" href="#fn:p42-1">8</a></sup><sup id="fnref:p42-2"><a class="footnote-ref" href="#fn:p42-2">9</a></sup></p>
+<p>X H i'K o m io p o N. said th a t" those who Were true examiners would find these eighteen topics enumerated in the Dharma-sdstras at the root of every possible litigious dispute, thereby implying that on careful analysis all seemingly different causes of action might be resolved into these.</p>
+<p>No doubt it was early recognized that in the diversity of human transactions the eighteen topics mentioned above were capable of being subdivided into numerous branches as Narada and Khfyayoa expressly declared, but the lighteen- ' fold division was' in the main retained with very little modification, perhaps the only modification which is worth mentioning being the introduction of a chapter dealing with nonservice by one who has accepted service, and of another dealing with miscellaneous obligations towards the king which did not readily come under any of the topics enumerated above, and for the violation of which the king, of his own motion, might call the transgressor to account. On the whole, therefore, it must be admitted that the division of the subject-matter of substantive law into eighteen topics, as indicated above, has the sanction of antiquity and general recognition, hut one cannot fail to observe that it doeg not bear the impress of any scientific principle of classification, but represents an enumeration of. certain causes of action apparently taken at random, but, 171 all probability, chosen and grouped together because they frequently arose at that period of social evolution in which it was first introduced ; when, however, it was adopted by Manu and sanctioned by his great authority, it tended to become stereotyped and was accepted by subsequent law-givers without much modification. It, therefore, follows that a logical and systematic discussion<sup id="fnref:p43-1"><a class="footnote-ref" href="#fn:p43-1">10</a></sup></p>
+<p>in t r o d u c t io n. of juristic principles cannot conveniently follow the division and srrangemeut of topics indicated above, although the enumeration of causes of action contained therein may serve the purpose of a useful historical landmark showing the nature of the disputes that used to come up before a Court of Justice in those remote days, and may even be so explained as to include within its scope all possible legal disputes that may arise at any time.</p>
+<p>I am thus called upon to outline for myself a convenient method of arranging the topics of law treated by the lawgivers in order that I may adopt it for tire purpose of an orderly discussion the principles</p>
+<p>Hindu jurisprudence, and this 1 will now proceed have already noticed, the striking distinction between the substantive law and the adjective law, and stated that in the order of treatment the former branch should find a place before the latter. Dealing next with the substantive Jaw, one is at once reminded of the distinc­ tion drawn by the Roman jurists between the law of things (jus quod ad res pertinet) and the law of persons (jus quod ad personas pertinet) including within the latter branch what the German writers call ‘Fanrilien-recht’ or ff the law of the family meaning thereby that portion of the substantive law which deals with the special rights and obligations arising from special conditions of family relationships, and 1 propose to adopt it as a very convenient, though not a scientifically accurate, principle of classifica­ tion.</p>
+<p>ft should, howevei, be noted that there has existed some doubt as regards the positions of the law of succession and of the law of obligations within this scheme; as regards the law of gfioceaaiou. inasmuch as succession is one of the modes of acquisition of ownership, 1 consider it proper to include it within the part dealing with the law of things, although being founded on personal relationship wiBODrctios. it may have some affinity to the law of persons, and as regards the law of obligations 1 prefer to class it apart. T„ these must be added the law of crfines, which, being regarded as a part of the public law, is generally considered to be outside the abervementioned divisions ; I am, however, disposed to think that as the law of crimes bears a strong affinity to the law of torts which, although generally regarded as a part of the law of obligations, was not, under the Hindu law, sharply discriminated from the same, it may not be inconvenient to separate the law of torts from the law of obligations and discuss it along with the law of crimes, thereby confining the law of obligations to rights and duties arising from contracts as distinguished from delicts or wrongs.</p>
+<p>In the result, the divisions thus obtained may be arranged as follows :—</p>
+<p>Substantive la.w:—(1) The Law of things dealing with</p>
+<p>(a) ownership!,</p>
+<p>(6) piled go, (c) various kinds of bailment, and (d) such other rights over things as are not included in the above.</p>
+<p>(:J), The law of persons dealing with (»| the law of special status or conditions which may be distinguished parental and quasi* parental, (b) marital and quasi-marital, and</p>
+<p>(c) dominical, and (&lt;&gt;) the law of defective status of condition arising ouk. °f infancy, insanity, etc.</p>
+<p>(d) The law of contractual obligations dealing, for instance, with recovery of debts, recovery of wages, partnership), suretyship!, and tiausgiessi on of compact.</p>
+<p>(•!). The law of torts and the law of crimes.</p>
+<p>B. Adjective Law ::—Including the law of procedure, the la.w of evidence, and the law of sanctions and remedies.</p>
+<p>Acting upon till.; ari'angement of topics, I may divide and distribute the proposed course of lectures in the following way:—■</p>
+<p>Luemta II.—Ownership: its nature and the modes of its acquisition.</p>
+<p>Lecture III.—Transfer of ownership (including the law of gift and the law of sale).</p>
+<p>Leutukk IV.—The law of prescription.</p>
+<p>I.kcti'iie</p>
+<p>V.—The law of succession.</p>
+<p>Lecitke VI....The law of pledge.</p>
+<p>L ecture VII—The law of bailments and other incor­ poreal rights.</p>
+<p>Lsdl'inis VIII—The law relating to parental and quasi-parental relationship.</p>
+<p>f.Ki ri u.b IX.—The law relating to marital and quasi-marital relationship.</p>
+<p>X.—The law of dominical relation, and the</p>
+<p>L ecture law of defective status in general.</p>
+<p>Lector.* XT—The law of contractual obligations.</p>
+<p>Lkcti he XXL—The law of torts and the law of crimes.</p>
+<p>Lecture XIII.— Adjective law.</p>
+<p>Lecture'XIV.—Concluding remarks.</p>
+<p>Having thus outlined the scheme of my future lectures, I propose to conclude my introductory observations. I have Concluding not attempted in this lecture to. anticipate any of the discussions which will be elaborated in their proper places in the following lectures, for, the introduction of inadequate accounts of subjects which will be fully treated afterwards is not only superfluous, but may also be productive of wrong impressions.</p>
+<p>All that I can at present do is to express a confidence that whoever will patiently follow the account of Hindu Jurisprudence, as contained in the following pages, will be convinced that much of the hostile aspersion that has been cast against Hindu Law by n fT O O D u c n o ir. some able but- ill-informed critics is the result of ignorance and prejudice acting.and reacting upon eaoli other. 1 do not, of course,.menu to assert that Hindu Jurisprudence was in .'ill respects as perfect as one could desire, but I hope to be able to |&#36;&gt;ow that, in the main, it will not com­ pare unfavourably with even the most developed system of ancient. Jurisprudence, the Roman. The assertion may seem to be somewhat too hold, but I do not see any intrinsic improbability about it and I hope that those, who know anything about- the contributions of the Hindu mind in other departments of knowledge, will not meet it with irrational scepticism,</p>
+<p>As regards those who go into raptures' at the hare mention of the Twelve Tables, but shake their beads at the mention of the name of Mann, and talk about ‘feeble civilization’ and ‘cruel absurdities’ without feeling the' absurdity of criticising upon a subject which they had no opportunity to study, I am content to leave them to their convictions, and to the satisfaction which they derive from the same.</p>
+<p>L E S T E R E II O w n e r s h i p ■ i t s n a t u r e a n d t h e m o d e s o r i t s a c q u i s i t i o n.</p>
+<p>In the previous lecture I have explained the scope of Hindu . Jurisprudence, and set forth a scheme for the ' discussion of the various topics which require consideration. T h e first of these topics is ownership, which is acknow- Ownership: lodged on all hands to be one of the fundamental juristic conceptions common to all systems of law. I will, there­ fore, endeavour to place before you in this lecture an ex­ position of the conception of ownership as understood by the Hindu Jurists, and also explain some of the modes iu which it could he acquired according to the Hindu Law-givers.</p>
+<p>In analysing the conception of ownership, we at once see that it is based upon the distinction between persons and things, and implies a certain peculiar kind of relation between them ; this relation, whatever its exact character may be, is capable of being viewed' from two different stand-points j on the one hand, we may start with the ‘persons’ in whom a bundle of rights constituting ownership inheres ill relation to particular things : on the other hand, vve may ta ke up the ‘things’ as they are, and view them as subject to a special kind of control from particular individuals, which makes ns regard those ‘things’</p>
+<p>Difference as the property of those individuals. The ulea which between underlies the conception of ownership on the and'*™operty, one hand and the conception of property («a) on the other,</p>
+<p>OWNERSHIP. Xgp ^ is fundamentally the same, so that they may be regarded jas mutually inter-dependent correlatives connoting two 1 different aspects of the same identical relation; owner­ ship, therefore, may be said to inhere in persons in relation to things ki sd jar as they are objects of owner­ ship. and property may be said to characterise things in so far as they stand related to persons who are their owners.</p>
+<p>The distinction and inter-connection pointed out above between the conceptions of ownership (mifaisO and property (qm) is, I need hardly sav, fully recognised and explained by Hindu Jurists with their usual analytical y ; subtlety, and they point out that the correct lugical , way of comprehending them both is to regard the one as the determinant of the other, so that if you start with ownership as a peculiar condition of the person in whom it inheres, it should certainly be regarded as having a determinate character in so far as it is related to the thing which thereby becomes the property of that person; for ownership in the abstract has no meaning apart from its object.</p>
+<p>This inter-relation between the conceptions of ownership and property is characterised by</p>
+<p>Hindu Jurists as mutual determination, jv-erqsf wiy)</p>
+<p>have introduced this discussion at the outset in order to make it clear that an exposition of one of these two conceptions necessarily explains the other, in as much as they are hut two aspects of the same idea, just as fatherhood and sonship which designate the same relation­ ship viewed from opposite sides.</p>
+<p>Having thus explained the inter-relation between Siromants the conceptions of ownership and property, 1 will next view. proceed to explain what is meant by them. But; before I do so, it may not be out of place to observe that although ownership inheres in the person, and property in the thing O'VNEitsiiip.</p>
+<p><em>Scan pages 29–49 of the <a href="https://www.indianculture.gov.in/rare-books/title=The_General_Principles_of_Hindu_Jurisprudence/nid=241723">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p29-1">
+<p>]2 Mon* T. A. 397. at p. 4;^&#160;<a class="footnote-backref" href="#fnref:p29-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-1">
+<p>mejitnries and Nibandhas of recognised authority there- and NibtWadlmy. fore stands on a double basis: in the first place, they collect and harmonise the diverse texts of Dharma-sastras - bearing on various topic's of law, and in the second place,</p>
+<p>■ IS Moo. l.A. 397 at p. 430.</p>
+<p>,J See yooroiulmtiuth r. Mi. Kommumeo 12 Moo. I. A. :tl : Parbati Kumari r. JagatUd Oluvuder I.Ii. K. 29 Cal, 433,&#160;<a class="footnote-backref" href="#fnref:p32-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-1">
+<p>’WPif jf}s*r3?h Su: i</p>
+<p>mwi 'prd</p>
+<p>?rat; w</p>
+<p>i ^hptssns &gt;j wHrf</p>
+<p>5787&#160;<a class="footnote-backref" href="#fnref:p34-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-1">
+<p>'vsnu: HwlewesV</p>
+<p>srar ’trafro*!</p>
+<p>sueHuiit&#160;<a class="footnote-backref" href="#fnref:p35-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-1">
+<p>moral characterised as positive law, and with which we are more N um S l”" directly concerned in the treatment of our subject, differen­ tiates itself from the other portions which deal with ceremonial rules and moral and religious injunctions.</p>
+<p>The true explanation of this rs to be found in the special function of the King in the Hindu polity.</p>
+<p>While the law directs an individual to do certain things and avoid certain others, it directs the h mg in addition to Ins other duties to take steps that the law may be respected, and obeyed, and to mete out punishment to those who ill violation of the law inflict injury u p o n others ; the positive law may be said to comprise that portion of ..the law the violation of which calls for the interposition of the King in order to provide an adequate remedy to the injured party, or&#160;<a class="footnote-backref" href="#fnref:p37-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-2">
+<p>B may bo added in this connection that the Kamkhya system agreed with, blit the Vedanta differed from the MSmiusa theory regarding the admissibility of tlepemknuw on divine</p>
+<p>causation in explainin'" the fruition ot human actions.</p>
+<p>Miidhavacliaryya in ins commentaries oil the I'anisira SmriM tries to reconcile the Vcdihdio and the Miminaaka doctrines by maintaining that the apparent cotiBiot between thorn on this (juostion should be understood as due to tire different aims and scopes of those two systems.</p>
+<p>( Prstmftsthtr mrefliwm )&#160;<a class="footnote-backref" href="#fnref:p37-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p39-1">
+<p>tpgj unfa imp rjsu;</p>
+<p>ipnhrr^fff i</p>
+<p>storra ?&lt;&gt;? wdt' fbfjrm n wt?, ^sfurmr «fl..5i*-?ir.w ii an d division of Hindu Law derives its authority, I will next endeavour to thf’snL*'«- fix the limits of my subject by laying down an orderly scheme of discussion. The subject is a vast, one, and it is apparent that it cannot be conveniently treated without appropriate arrangement, end division. Let us, therefore, consider how best we can arrange and divide the subject of our discourse. I have already stated that the sphere of ‘Dharrna , as dealt with m the Dbarnia-sastras, includes a good deal more than positive law which furnishes the sub­ ject-matter of jurisprudence; it may, therefore, be reason­ ably inferred that the classification of ‘Pharma’, taken in its broadest sense, as given by the commentators is not fbrfspl ysp i swtjwlvs' *mtir[ utTwrelyrnw n&#160;<a class="footnote-backref" href="#fnref:p39-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-1">
+<p>eighteen topics on which litigation rests; "* and flrihaspati&#160;<a class="footnote-backref" href="#fnref:p42-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-2">
+<p>Sniuro w&gt;wTu.Mut^fufhsra i</p>
+<p>ngatpf tenusef nun»i,</p>
+<p>sjffept; i araftmurgnnt Prop. *snfnu(«wt; ii flfatfsraupt’frs «*ra wrewn wl'thrtff fwura sawTOtru i iremreRajctifn atiniKfeutfav&#160;<a class="footnote-backref" href="#fnref:p42-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p43-1">
+<p>tprwgK&amp;nib wirareitf?rnf*ra i</p>
+<p>t fa?*! wftwc n&#160;<a class="footnote-backref" href="#fnref:p43-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="general-principles-of-hindu-jurisprudence.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: General Principles of Hindu Jurisprudence">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+General Principles of Hindu Jurisprudence
+</div>
+</div>
+</a>
+<a href="ownership.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. OWNERSHIP">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. OWNERSHIP
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

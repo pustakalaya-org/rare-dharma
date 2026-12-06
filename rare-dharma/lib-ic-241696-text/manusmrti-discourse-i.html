@@ -1,0 +1,1096 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-ic-241696-text/manusmrti-discourse-i.html">
+<link rel="prev" href="manu-smrti-discourse-i-5.html">
+<link rel="next" href="manusmrti-discourse-i-2.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=0342bceaf1"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>7. Manusmrti; Discourse I - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#71-manusmrti-discourse-i" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+7. Manusmrti; Discourse I
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Manu Smrti the Laws of Manu with the Bhasys of Medhatithi Vol.I (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="manu-smrti.html" class="md-nav__link">
+<span class="md-ellipsis">
+MANU-SMRTI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="final-introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+final introduction
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="prefatory-note.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFATORY NOTE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="manu-smrti-discourse-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. MANU-SMRTI : DISCOURSE I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="manu-smrti-discourse-i-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. MANU-SMRTI : DISCOURSE I (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="manu-smrti-discoukse-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. MANU-SMRTI : DISCOUKSE I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="manu-smrti-discourse-i-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. MANU-SMRTI : DISCOURSE I (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="manu-smrti-discourse-i-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. MANU-SMRTI : DISCOURSE I (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="manu-smrti-discourse-i-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. MANU-SMRTI : DISCOURSE I (5)
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+7. Manusmrti; Discourse I
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="manusmrti-discourse-i.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+7. Manusmrti; Discourse I
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#71-manusmrti-discourse-i" class="md-nav__link">
+<span class="md-ellipsis">
+7.1 Manusmrti; Discourse I
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="manusmrti-discourse-i-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. MANUSMRTI: DISCOURSE I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="manusmrti-discourse-i-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. MANUSMRTI : DISCOURSE I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="manusmrti-discourse-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. MANUSMRTI : DISCOURSE II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="manusmrti-discourse-ii-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. MANUSMRTI: DISCOURSE II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="manusmrti-discourse-ii-2-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. MANUSMRTI : DISCOURSE II (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="manu-smrti-discourse-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. MANU-SMRTI : DISCOURSE II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="manusmrti-discourse-ii-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. MANUSMRTI : DISCOURSE II (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="manu-smrti-discourse-ii-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. MANU-SMRTI: DISCOURSE II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="manusmrti-discourse-ii-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. MANUSMRTI : DISCOURSE II (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="manu-smrti-discourse-ii-2-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. Manu-Smrti : discourse II (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="manu-smrti-discourse-tt.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. MANU SMRTI : DISCOURSE TT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="manu-smrti-discourse-i-t.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. Manu-smrti : DISCOURSE I t
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hanu-smrti.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. HANU SMRTI :
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="manu-smrti-discourse-i-f.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. MANU.SMRTI : DISCOURSE I f
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="manusmrti-discourse-ii-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. MANUSMRTI : DISCOURSE II (5)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="manusmrti-discourse-ti.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. MANUSMRTI : DISCOURSE TI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ma-nsmr-ti-discourse-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. MA.N®SMR,TI : DISCOURSE II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="manusmrti-discouksk-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. MANUSMRTI : DISCOUKSK II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="manusmrti-discoukse-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. MANUSMRTI : DISCOUKSE II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="manu-s-m-k-t-1.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. MANU S M K T 1 :
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="manusmiiti-discourse-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. manusmiiti: discourse ii
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="it-5-4-i-manusmrti-discourse-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. it ( ® 5 4 i / MANUSMRTI: DISCOURSE II
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#71-manusmrti-discourse-i" class="md-nav__link">
+<span class="md-ellipsis">
+7.1 Manusmrti; Discourse I
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-7-manusmrti-discourse-i">Chapter 7: Manusmrti; Discourse I<a class="headerlink" href="#chapter-7-manusmrti-discourse-i" title="Permanent link">&para;</a></h1>
+<h2 id="71-manusmrti-discourse-i">7.1 Manusmrti; Discourse I<a class="headerlink" href="#71-manusmrti-discourse-i" title="Permanent link">&para;</a></h2>
+<p>lu tio n----ALL THIS THE SUPREME LoitD CALLS INTO BEING</p>
+<p>A G A IN AN D A G A IN , AS IF IN AM USEM ENT— ( 8 0 ).</p>
+<p>Bbusya.</p>
+<p>‘ Innumerable ’—Whose number is not limited.</p>
+<p>Objection— “ In works on Astronomy and other subjects we find the number of Manvantaras stated as fourteen.”</p>
+<p>Our answer is that they are ‘ innumerable’ in the sense that they revert repeatedly; in the same manner as the ‘ twelve months.’</p>
+<p>Of Creation ’ and ‘ Disso ution ’ also the repitition never ceases.</p>
+<p>‘ lie calls into being all this as if in amusement ’ ;—An ob­ jection is raised—“ A man takes to an amusement only when he seeks for pleasure; as for the Supreme Lord, since he has all his desires fulfilled, and since his very form consists of pure Bliss, his acts of creation and dissolution could not be due to amusement.”</p>
+<p>It is in. view of this fact that the author has added the qualifying term ‘ as if'</p>
+<p>The real answer to the objection however is what has been stated above [in the Bhasya on verse 21, where it has been pointed out that creath n and dis­ solution are primarily due to the previous acts of living beings.]</p>
+<p>The answer provided by the ‘ Knowers of Brahman ’ (Vedantins) is that in ordinary life also, in the case of kings and other such persons, it is found that they ofter. act for mere diversion, without desire for any particular thing —(80).</p>
+<p>LII. Dharma perfect in the Krta Cycle.</p>
+<p>VE11SE I#XXXI. I n th e Krta C ycle V ir tu e exists in its perfect form,</p>
+<p>WITH ALL ITS FOUR FEET; AND</p>
+<p>DOES TRUTH J— N o</p>
+<p>BENEFIT ACCRUES TO MEN BY VICE— ( 8 1 '.</p>
+<p>B ha si/a.</p>
+<p>Virtue is that which has “ four feet.”</p>
+<p>What constitutes ‘ virtue’ is the action of sacrifice and the like; and as this latter is something to he performed, it lias no body ; hence the word ‘ feet’ in the text cannot he taken as denoting the part of a body; it stands for ‘ part ’ or ‘ factor.’</p>
+<p>As a matter of fact, Virtue has no body, either like men or like birds and animals.</p>
+<p>Hence what is meant by Virtue having all its ‘ four feet5 is that it is equipped with all its four factors.</p>
+<p>The meaning of the text thus is that such virtue as is perfect and equipped with its four factors existed in the Krta Cycle.— [The ‘four factors' are now illustrated]—At the sacrifice, when it is in course of performance, there are four priestsviz., the ‘ Hotr,’ the 'Brahman? the ’ Udgdtf’ and the ‘Ad hr a.- ryu ’ ;—of the performers there are four castes, or four li festages.</p>
+<p>‘ Virtue’ as it is described in the Veda was performed during that cycle in its entire and perfect form ; i.e., it was not deficient in even the smallest factor, and it was not want* ing in any of its details.</p>
+<p>The number ‘ four ’ is applicable to Virtue in roanv ways.</p>
+<p>Eor instance, in the case of the action of ‘ giving ’ also, there is the giver, the thing given, the reci­ pient and his satisfaction.</p>
+<p>Or the ‘ four factors of irtue may be sacrifice, charity, austerity, and knowledge, ibis would be in accordance with what is going to be described in verse 86 as regards ‘ Austerity ’ being the chief virtue in the Krta age. L. Water after Light: Earth after Water</p>
+<p>VE11SE LX X V III A fter l ig h t, from oft the sam e E volvent, em anates</p>
+<p>WATER, WHICH HAS BEEN DECLARED TO BE</p>
+<p>ENDOWED WITH</p>
+<p>THE QTJLITY OF TASTE.</p>
+<p>AND AFTER WATER, COMES EARTH,</p>
+<p>ENDOWED WITH THE QUALITY OF ODOUR.— SUCH IS CREATION</p>
+<p>AT THE OUTSET.— (78)</p>
+<p>Till my a.</p>
+<p>‘ Taste ’•—1such as ‘ sweet ’ and the rest,—is the quality of V ater.—‘ Odour,’ good smell and evil, is the quality of earth; as say the / aishdsikas— ‘ odour subsists in earth alone.’</p>
+<p>Each of the single qualities that have been mentioned as belonging to each of the elemental substances, is what is inherent in it by its very nature ; when, however, the subs­ tances come to be mixed up, their qualities also become intermingled. It is in view of this that we have the statement in verse 20 that— ‘ each elemental substance is endowed with as many qualities as the place it occupies ’.</p>
+<p>This description of the qualities comes useful in meditation on the soul.</p>
+<p>This has been thus declared by the author of the Parana.—* Those who meditate upon the sense-organs (as the soul) stay here for ten manra afarax ; those who meditate upon the Elemental Substances stay for a hundred, and those who meditate upon the Principle of Egoism stay for a thousand manvantaras ; [‘ ablmnaninali ’ means those who think of the Principle of Egoism]; those who meditate upon the great Principle of Intelligence stay for ten thousand mavantaras. freed from all sufferings; for full hundred thousand years stay those who meditate upon the Unmanifest (Primordial Matter); when one has reached the soul, devoid of all qualities, all limitation ceases.’ —(78)</p>
+<p>LI. Manvantara—Regime of one Manit</p>
+<p>VERSE LX X IX T h e ‘ T i m e -c v c l e o f t h e G o d s ’ w h ic h h a s b e e n d e s c r ib e d</p>
+<p>ABOVE AS CONSISTING OF<sup id="fnref:p132-1"><a class="footnote-ref" href="#fn:p132-1">1</a></sup><sup id="fnref:p132-2"><a class="footnote-ref" href="#fn:p132-2">2</a></sup><sup id="fnref:p132-3"><a class="footnote-ref" href="#fn:p132-3">3</a></sup></p>
+<p>Or, the term ‘ I) karma ’ ‘ Virtue ’ in the text, may be taken as standing for the words descriptive of Virtue ; and of such words the ‘ four feet ’ are the four kinds of words— Nouns, Verbs, Prepositions and Indeclinables.</p>
+<p>This is thus declared in JRgveda 1.164.45—' There are four words contained in speech, these the wise Brahmanas know ’— (in this passage) the epithet ‘ manisimh,’ ‘ wise,' stands for those ‘ who are of powerful minds,’ i.e., learned, virtuous;— (the passage goes on) ‘ these, placed in the cave, do not appear to view,’— i.e., are not perceptible—‘ the fourth speech people speak ’—the fourth, people versed in the Veda speak.</p>
+<p>The meaning of this passage is that—‘ in the beginning, no Vedic sentence was hidden from view, nor was any Vedic Rescensional Text lost, while now a days, much has become lost.’</p>
+<p>6 So does truth,’—that is, truth also exsists in its perfect form.</p>
+<p>Though truth also, being what is prescribed in the Veda, is a ‘ virtue ’ (and as such already included in the latter term), yet it has been separately mentioned with a view to show its special importance, or to indicate that it forms the basis of all virtues, the performance of ‘ virtue’ in its entire form is based upon truth; and those who are untruthful, perform, for the purpose of gaining popularity, only a part of what constitutes ‘ virtue’ and ignore the rest of it.</p>
+<p>'By vice ’— i.e., by following the prohibited path,— ‘ no be­ nefit ’—in the shape of either learning or wealth,—‘ accrues ’— comes—to the performer ; this is by virtue of the special character of the age.</p>
+<p>(During that age) men do not acquire learning, nor do they earn wealth, by vicious means.</p>
+<p>Learn­ ing and wealth are the means by which virtuous acts are per­ formed ; hence when it is said that these are pure, what is meant is that this is what tends to virtue being performed in its entire and perfect form— (81).</p>
+<p>LIU. Virtue loses one ‘ foot’ in each succeeding Cycle.</p>
+<p>VERSE LXXXII. I n t h e o t h e r C y c l e s , v i r t u e f e l l o f f f r o m t h e s c r i p t u r e s,</p>
+<p>FOOT BY FOOT; AND ON ACCOUNT</p>
+<p>OF THEFT, FALSEHOOD AND</p>
+<p>FRAUD, VIRTUOUS ACTS DETERIORATED FOOT BY FOOT— (82).</p>
+<p>Bhasya.</p>
+<p>In the Cycles other than the Krtci ;— ‘ from the scriptures,’ called ‘ Veda’ ;— ‘ virtue,'— ‘ foot by foot f —by one foot in each succeeding Cycle,— '‘fell off,' was carried away ;—the Vedic Texts disappeared, by reason of the deterioration in the powers of learning and assimilating of men (1 arning the texts).</p>
+<p>The ‘virtuous nets'—in the form of the Jyotistoma and other sacrifices, that are performed now a days,—these also ‘ deteriorated foot by foot,' on account of ‘ theft ’ &amp; c.; i.e., since Priests, Sacrificers, Restowers and Recipients of gifts, are all beset with the said evils, the virtuous act is not accomplished in the proper manner, and hence the result motioned (as accruing from that act) also is not attained. as much as this is the real meaning, we do not take.' theft’ and the rest as applied to each of the three Cycles respec­ tively ; specially as all of them (theft &amp;c.,)are found prevalent even now a days (in Kali)— (82). LIV. The span of Human Life in each Cycle.</p>
+<p>VERSE L X X X III.</p>
+<p>r t a C y c l e , m e n a r e u r i n g t h e K t r e e f r o m d i s e a s e , t h e y HAVE ALL TH EIR AIM S FU LFILLED,</p>
+<p>AND</p>
+<p>TH EIR</p>
+<p>LIFE</p>
+<p>LASTS TRHOUGH FOX'R HUNDRED YEARS ;----D U R IN G THE T R E TA AND o t h e r C y c l e s , t h e i r l i f e b e c o m e s s h o r t e n e d , q u a r t e r</p>
+<p>B Y Q U AR TER— ( 8 3 ).</p>
+<p>Bhasya.</p>
+<p>By reason of the absence of vice, which is the cause of disease, men are ‘ fe e from disease’; ‘disease’ stands for sickness. —‘ All,’ the four castes, have their desired purposes accom­ plished ; ‘ aim’ stands for purpose; or (it may mean) the results following from all their acts with purposes are duly obtained; on account of the absence of obstacles, all results are obtained without fail.</p>
+<p>* Their life lasts through four hundred years’—“ But we find the highest age described as 1600 years, in the Chhandogya Upanisad (3’.1G*7), where it is said ‘ lie lived for sixteen hun­ dred years</p>
+<p>JJ is in view of this that it has been held that the term ‘ hundred years ’ here stands for the stapes of life; the meaning thus being that ‘ they live through all the four stages of life,’ — man’s life is never shortened, they never die without hav­ ing reached the fourth stage. That such is the meaning is shown by the fact that in the second half of the verse we have the assertion ‘vayo hrasati,’ ‘life becomes shortened’ ; this subsequent mention oE the ‘ shorterning of life’ would have some point only if the ‘ lengthening of life 5 were speken of in the preced­ ing sentence.<sup id="fnref:p135-1"><a class="footnote-ref" href="#fn:p135-1">4</a></sup></p>
+<p>Verse L X X X V ; Characteristics of the Cycles</p>
+<p>VERSE. LX X X V DURING THE K rT A -CYCLE, THE CHARACTERISTICS</p>
+<p>OF MEN ARE</p>
+<p>OF ONE KIND,----OF DIFFERENT KINDS DURING THE TllETA</p>
+<p>AND THE DVAPARA,— AND OF YET ANOTHER</p>
+<p>KIND DURING th e K a l i-Cycle th is b e in g du e to th e d e t e r io r a t io n</p>
+<p>OF EACH SUCEEDING CYCLE.----(85)</p>
+<p>Bliasya.</p>
+<p>This verse sums up what 1ms been said in regard to the diversity in the nature of things based upon the difference in time.</p>
+<p>The word ‘ Dharma5 here is not restricted to the sense of sacrifice and such other acts (prescribed by the Veda); it stands for the characteristic of things in general.</p>
+<p>The meaning thus is that in each Cycle, the character of things varies, as shown before (in verses 83 and 84); just as, for instance, the character of things during the Spring is of one kind, of a different kind during the Summer, and of yet another kind during the Rains,—so it is in connec­ tion with the Cycles also.</p>
+<p>By ‘ difference ’ it is not meant that things cease to bring about effects that they are found (at one time) to produce; and bring about other effects ; what is meant is that they become incapable of bringing about their complete effects ; and this by reason of the decrease in their potency.</p>
+<p>This is what is meant by the phrase—* this being due to the deterioration of each succeeding Cycle,’— 1 deterioration ’ meaning inferiority.—(85). LV. Variation o f ‘ Virtue ’ in the four Cycles</p>
+<p>VERSE. LX X X V I the R rta C ycle,</p>
+<p>‘ A u ster ity ’ is th e h ig h e s t;</p>
+<p>the Tbjbta e k n o w le d g e ’ is described as such;</p>
+<p>the</p>
+<p>D v a p a r a t h e y call th e ‘ Sacr ifice ’ the h ig h est, an d</p>
+<p>‘ C h a r it y ’ alone in th e K a l i-C ycle— (86).</p>
+<p>Shasya.</p>
+<p>Another difference in the character of the Cycles is now described.</p>
+<p>As a matter of fact, Austerity and the other Virtues are not prescribed in the Veda with reference to any particular Cycle, all of them should he performed at all times; hence the description contained in the present verse has got to he explained somehow or other.</p>
+<p>In fact it is in the Itibasas that the distinction herein set forth is met with. [When ‘ Austerity’ is relegated to the Kfta Cycle] what is meant is that it is the principal—and hence the most effective—Virtue cultivated;</p>
+<p>and the men being longlived and free from disease are most capable of performing Austerities.</p>
+<p>‘ Knowledge ’—i.e. of spiritual matters.</p>
+<p>Though the men [being not quite so healthy in the Treta as in the Krta], suffer in the body, yet this bodily suffering does not render the internal discipline (necessary for spiritual knowledge) very difficult</p>
+<p>In as much as there is not much trouble in the per­ formance of Sacrifices, sacrifice forms the chief virtue in Dvapara.</p>
+<p>In Charity, there is neither physical suffering, nor need for internal discipline or much learning; hence it is easily done.—(86)</p>
+<p>LVI. Distribution o f Functions among the several castes:—(1) of the Brahmana</p>
+<p>V ER SE L X X X V I I W it h a v ie w to the protection oe th is e n t ir e cr e a tio n, th e R esplenden t O ne o r d a in e d th e d istin ct functions</p>
+<p>OF THOSE WHO SPRANG FROM THE MOUTH, THE ARMS, THE</p>
+<p>THIGHS AND THE FEET— (36).</p>
+<p>Bhasya</p>
+<p>The divisions of time have been described.</p>
+<p>The qualifi­ cations of the</p>
+<p>Brahmana and the other people are non described; and the present verse serves as an introduction to that subject.</p>
+<p>‘ Of this entire creation,’—i.e., of all beings,— ‘ with a view to the protection— for the purpose of their safety ;—the Resplendent One, Prajapati,— ‘ ordained,’—distributed— * the functions'—i.e., actions, leading to perceptible as well as imperceptible results,—of the Brahmana and other castes, that sprang from his mouth and other limbs.</p>
+<p>V ER SE L X X X V I I I F or the B r a h m v n a s o r d a in ed t e a c h in g, st u d y in g,</p>
+<p>SACRIFICING AND</p>
+<p>OFFICIATING</p>
+<p>SACRIFICES,</p>
+<p>ALSO</p>
+<p>THE GIVING AND ACCEPTING OF GIFTS.</p>
+<p>Bhasya.</p>
+<p>The said ‘ functions ’ are now described. (88).</p>
+<p>LVIL (2) F unctions o f the Ksattriya</p>
+<p>YEK.SE L X X X IX Eor the K sattriya he ordained protecting of the people,</p>
+<p>GIVING OF GIFTS, SACRIFICING AND STUDYING, AS ALSO</p>
+<p>ABSTAINING from being addicted to the objects of</p>
+<p>SENSE. (89).</p>
+<p>Bhcisya.</p>
+<p>What are referred to here are such things as Musical Sounds and the like which tend to give rise (in the minds of men) to a longing for the objects of sensual enjoyment; and the ‘ abstaining from being addicted to them’ means not being attached to them ; that is, not to have recourse to them fre­ quently. (89).</p>
+<p>LVIII. (3) Functions of the Vaishya</p>
+<p>VERSE XC F oe the V aish ya, tending oe cattle, givin g of gifts,</p>
+<p>SACBIFICING AND</p>
+<p>STUDYING ; AS</p>
+<p>ALSO</p>
+<p>TBADE,</p>
+<p>MONEY-</p>
+<p>LENDING AND CULTIVATING OF LAND. (90).</p>
+<p>Bhasya.</p>
+<p>* Trade,'—i.e., the acquiring of wealth by carrying on trade, on land and on water, and the importing of useful goods from foreign countries into the state of that king in whose kingdom he lives.</p>
+<p>*Money-lending,’— giving out money on interest.</p>
+<p>LIX. (4) Functions of the Shudra</p>
+<p>VERSE XCI F or the Shudra the L ord ordained only one f u n c t i o n</p>
+<p>THE UNGRUDGING SERVICE OF THE SAID CASTES.</p>
+<p>Blidsya.</p>
+<p>1 The Lord</p>
+<p>Prajapati, ordained ‘ one function, for the Shudra ’ ; [in the form]— ‘ Thou shalt perform the 1 service of the said castes,’—i.e., of the Brahmana, Ksattriya and Yaishya;—‘ Ungrudging’—i.e., without complaining; no re­ sentment should he felt even in the mind.</p>
+<p>‘ Service ’ stands for attending; i.e., doing of acts con­ ducive to their convenience; such as massage of the body, and the obeying of wishes.</p>
+<p>AVhat is mentioned here is only such function of the Shudra as leads to visible results (in the shape of livelihood); and in as much as the phrase ‘ one only ’ is not injunctive, it does not preclude the giving of gifts (and such other acts, leading to invisible results) ; specially as we shall find later on the actual injunction of these acts (for the Shudra also). And it will be on that occasion that we shall set forth the classification of sacrifices and other acts (as to which of these should be done by which castes, and so forth). (91).</p>
+<p>VERSE LX X X IV T h e f u l l a g e m o r t a l s s p o k e n i n t h e V e d a , t h e</p>
+<p>RESULTS OF ACTION S AND THE POWERS OF EMBODIED BEINGS,</p>
+<p>— ARE</p>
+<p>OBTAINED IN ACCORDANCE WITH THE CHARACTER o f t h e C y c l e .— (84)</p>
+<p>Bhmya.</p>
+<p>Some people offer the following explanation :— What is meant by ‘ the aye spoken of in the Veda ’ is the age of a thousand years and so forth, which is indicated the Areda prescribing such rites as are mentioned as extending over ‘ thousand years ’ ; and this age is ‘ obtained ’, reached, only in accordance with the nature of the Cycle, anti not in all Cycles ; for instance, now-a-days no one ever lives for ‘ thousand years ’, he who lives long, lives for a hundred years.</p>
+<p>There are others who do not accept this explanation, and for the following reasons:—It has been decided (under Mlmamsa-Sutras 6. 7. 31—40) that when the term</p>
+<p>‘ year* occurs in the Veda in connection with the long sacrificial sessions, it stands for ‘ d a y s ’ ; so that if something else (in the shape of y e a r s) were taken as enjoined, then there Avouldbe an inconsistency, and this would lead to the ‘ splitting of the sentence ’ ;—the text, in connection with the subject is in the form ‘p a iich a p a h eh a sh a ta h tr v jd a h s a m v a ts a r a h ', ‘ the fifty-five trios, years ’ (literally); now here what is definitely in­ dicated bv the context is that the term ‘ trio ’ stands for the d a y s of the</p>
+<p>G a r a m a y a n a Sacrifice; so that it is in th r e e regard to these that the particular n urn be r (Fifty-fiv e ) is laid clown; under the circumstances, il the sentence, by virtue of the term ‘ Samvatsarah ’, ‘ y e a r s were taken as laying down the further unknown fact of the said (trios) being ‘ years’, — then there would be a split in the sentence; in order to avoid this, it becomes necessary to take one or the other of the words as merely reiterative (not injunctive) ;—now as regards the term ‘ Samvatsara ’, i year we find that, on the basis of diverse calculations, known as the ‘ Saura ’, the ‘ Savan a ’ and 30 forth, it is often used in a sense other than that of a collection of exactly three hundred and sixty days; so that it is only right that this term (and not the term ‘ fifty - five’) should he taken figuratively, as being descriptive of 'days’.</p>
+<p>Others again argue as follows:— Among the Mantra and Arthavada texts of the Veda we find such expressions, as— ‘The gods live for a hundred years’, ‘ the man’s life is of hundred years and so forth,—where the term ‘ hundred ’ is found used in the sense of ‘ many ’ and ‘ many ’ is purely indefinite ; hence the meaning (of our text,) is that ‘ men are short-lived or long-lived according to the Cycle — If the verse were taken in its literal sense, it would mean that during Kali all men live for a hundred years [and this would not he true].—Or, it may mean that the .exact extent o f ‘ full age’— which is found mentioned as the result of sacrifices performed by the man desiring full aye—being nowhere defined, the extent should be taken , as determined by the character of the particular Cycle.</p>
+<p>‘ Results’—i.e,, the things desired as results, described in the Veda, proceeding from acts performed with a purpose1.— Though ‘ full age’ also is 'a desired result, yet it has been mentioned separately in view of its importance ; as declared in such words as—‘ Full age is the highest desirable object’.</p>
+<p>'Power’—i.e.</p>
+<p>the superphysical faculties, consisting in being equipped with aninna (the faculty of becoming, as small as one likes) and such other faculties,—or in the form of ability s to pronounce effective curses, and bestowing effective boons.<sup id="fnref:p143-1"><a class="footnote-ref" href="#fn:p143-1">5</a></sup></p>
+<p>XOII. Superiority of the Brahmana</p>
+<p>VERSE XUIT M a x IS DESCRIBED AS</p>
+<p>PURER ABOVE HIS N AVAL ; HENCE THE</p>
+<p>S e l f - e x is t e n t O n e h a s d e c l a r e d t h e m o u t h to bp, h is</p>
+<p>PUREST PART.</p>
+<p>Bhasya.</p>
+<p>Down to the very sole of his feet, Man is pure; that part of his body which is £ above the naval ' is extremely pure ; and purer even than that is his mouth.</p>
+<p>This has been declared by that person himself who is the creator of the world.</p>
+<p>VERSE XCII1 IN MATTERS REGARDING ‘ D llAR M A’, THE B kAIIMANA IS THE</p>
+<p>L o r d t h is w h o l e w o r l d ; — b e c a u s e s p r a n g o u t</p>
+<p>OF THE BEST PART OF (P r AJAPATi ’s) BODY, BECAUSE HE</p>
+<p>THE</p>
+<p>ELDEST</p>
+<p>ALL, AND</p>
+<p>BECAUSE HE</p>
+<p>UPHOLDS</p>
+<p>THE</p>
+<p>V e d a.</p>
+<p>Bhasya.</p>
+<p>This verse explains what follows from what has been said</p>
+<p>4 The best part of the body,'—the in the preceding verse. bead ; from out of that sprang, was born, the Brahmapa.— He is also 4 the eldest of all,’—the Brahmana Was produced before the other castes.— 4 Because he upholds the Brahman, i.e., Veda '; the upholding of the Veda lias been specifically prescribed for him.— 4 He nee.'—for all these three reasons,— 4 the Brahmana is the lord '—i.e., as il he were the lord—4 of this whole world' ; i.e., he should be approached (treated) like the lord ; and people should obey bis orders in matters relating to Dhorma.—■ Bharmatah prabhuh means ‘ dharnie prabhuh,' — 4 Lord in matters regarding .Vhariua. —the affix ‘ Iasi’ (in 4 dkarmatah ’) being added according to the Vartilca on Panini 5. 1. it, which lays down the use of this affix in connection with such terms as 4 adya ' and the like.</p>
+<p>VERSE XCIV Him the Se le- e x ist e n t o n e, a ft e r per fo r m in g a u ste r itie s,</p>
+<p>CREATED, IN THE BEGIN N IN G , OUT OF HIS OAVN MOUTH,</p>
+<p>FOR</p>
+<p>THE CONVEYING OF OFFERINGS ( ’TO THE GODS) AND OF</p>
+<p>OBUA tions (to the P etrs), a n d for th e pr eser vatio n of th is '■'e n t ir e cr eatio n.</p>
+<p>Bhasya.</p>
+<p>This verse serves the purpose of pointing out the details of the three reasons set forth in the preceding verse.</p>
+<p>In the case of the ordinary man also, the head is the most important part of his body.</p>
+<p>‘ Him ’—the Brtlhmaija,1—* the Belf-exintent one created out of his men mouth ’ ; and this creation out of his mouth came about after he had performed austerities.</p>
+<p>the fact of. the Brahmana being the i eldest ’ is vindicated by the term ‘ in the beginning.’</p>
+<p>That which is done for the benefit of the Gods is called ‘ offering ’ ; and that which is done for the benefit of the Pitrs is called ‘ oblation ’ ;—i for the conveying of ’ these two,— for presenting them to the Gods and the Pitrs.— In tinterm ‘ abhwahydya^ the verbal affix {nyat) has the nominal force, which may be explained somehow or other; the root *vah ’ being transitive.</p>
+<p>By the said act (of conveying the oblations and offerings) is accomplished</p>
+<p>‘ the preservation,’—nourishment— of this whole Trio of Worlds: the gods live upon offerings made from ♦ his world (by men),—the Gods again nourish plants and herbs and make them ripe by means of cold, heat and rains; - this mutual benefit leads to ‘ preservation.5</p>
+<p>VERSE XCV. i i a t b e i n g is s u p e r i o r t o h i m t h r o u g h w h o s e m o u t h t h e</p>
+<p>G o d s a l w a y s e a t t h e o f f e r i n g s a n d t h e</p>
+<p>P i t h s t h e o b l a t i o n s ?</p>
+<p>Bhctsya.</p>
+<p>Tlie author proceeds to show the alioi e-menl loned con-, veving of oblations.’</p>
+<p>t rPj'(]j}}(tHl'asah'—are those whose habitation consists of the ‘ third heaven,’ i.e., the denizens of heaven, the Gods.— The Gods accept the food that is eaten by the Bi ah in ana 3 in connection with ‘ Shraddha’ offerings also, the feeding of. Brahmanas has been laid down as to be done for the sake of the Vislivedevas (a class of Gods),— this feeding being a . part of the offering to the Pit}*.</p>
+<p>What is stated in the text is with reference to these facts.</p>
+<p>‘ What being is superior ’—i.e. greater— 1 to Aim’—than him? This means that the author himself ‘ forgets’ (cannot think of) any being who could he so superior.</p>
+<p>The Gods, occupying the highest regions, and the Pilfs occupying the intermediate regions,— both are imperceptible hence there is no other means of feeding them except though the feeding of Brahmanas— Hence the Brahmana must be<sup id="fnref:p146-1"><a class="footnote-ref" href="#fn:p146-1">6</a></sup> things as insects, beetles ind the like.— Among these, the • animated ones ’— i.e., those that are capable of such activities as eating, moving and so forth,— are *foremost';</p>
+<p>being aminated, they experience more powerful pleasures.—Among these latter, ‘ those that subsist bit reason,’— i.e., those that discriminate between wholesome and unwholesome, such for instance, as dogs, jackals and other animals [are foremost]; these animals, when suffering from heat, move into the shade; when suffering from cold, they betake themselves to the sun; they give up a place where they find no food.—Among these latter again,*men are foremost' ; and of them, * Hr ahm anas' They are the most highly honoured ; they are never ill treated by any person ; in fact the killing of the Brahmana involves a serious expiatory rite, which is due entirely to considerations of caste.</p>
+<p>VERSE XCVII. A m o n g</p>
+<p>B r a h m a n a s, t h e l e a r n e d a r e t h e b e s t , a m o n g t h e</p>
+<p>LEARNED, THOSE WITH FIRM CONVICtTONS, AMONG THE</p>
+<p>MEN</p>
+<p>W ITH FIRM CONVICTIONS, THOSE THAT ACT TTP TO THEM ; AND</p>
+<p>AMONG THE ACTORS, THOSE THAT KNOW BRAHMAN.</p>
+<p>lihmya.</p>
+<p>The superiority of the learned rests on the fact that it is they alone that are entitled to the performance of sacrifices that lead to great results.</p>
+<p>Among these ‘ those, unth firm eoncictions’— who have acquired firm knowledge of the essence of the Veda, and are never affected (adversely) by Banddhm and other heretics.</p>
+<p>Among these again * those that act up to them'—i.e., the performer of actions: these persons doing what is enjoined and avoiding what is prohibited, are never attacked (by evil).— Among these,’ those that know * Brahman'; those that know Brahman become of the nature of Brahman, and therein lies imperishable bliss,</p>
+<p>VERSE X C V IT I. T he v e r y genesis of th e B rah m an a is the e te r n a l in c a r ­ n at io n OF VIRTUE ; FOR</p>
+<p>TS BORN FOR THE SAKE OF</p>
+<p>V ir t u e;</p>
+<p>a n d th is</p>
+<p>(b ir t h )</p>
+<p>leads the state</p>
+<p>B r a h m a n.</p>
+<p>B busy a.</p>
+<p>The peculiarity of the</p>
+<p>Brahmana endowed with the qualities of learning and the like having been described, some people might he led to ill-treat the mere Brahmana by birth; hence with a view to prevent this, the author has added this verse.</p>
+<p>‘ The very genesis'—i.e., irrespective of his qualities, his mere birth, the mere ‘ Brahmana caste’—‘ is the eternal incar­ nation'—body—‘ of Virtue.'</p>
+<p>‘ Bom for the sake of virtue,'— hen the Brahmana has been duly initiated with the rites of initiation, this is what constitutes his 1 being horn for the sake of Virtue ’ ; and 1 this birth leads to the state of Brahman ’ ; on abandoning the ‘ body of Virtue", the Brahmana becomes the partaker of Supreme Bliss,—says the Shrnti.</p>
+<p>VERSE XCIX. T he B r a h m a n a , o n c o m i n g i n t o e x i s t e n c e , b e c o m e s s u p r e m e</p>
+<p>EARTH;</p>
+<p>THE</p>
+<p>SUPREME</p>
+<p>LORD</p>
+<p>ALL</p>
+<p>BEING8,</p>
+<p>SERVING</p>
+<p>THE</p>
+<p>PURPOSE OF</p>
+<p>GUARDING</p>
+<p>THE</p>
+<p>TREASURE</p>
+<p>V ir t u e. (99).</p>
+<p>Bhasyu.</p>
+<p>The Brahmana comes to the top ot the entire world; this<sup id="fnref:p148-1"><a class="footnote-ref" href="#fn:p148-1">7</a></sup></p>
+<p>VERSE C. h a t e v e r is c o n t a i n e d i n t h i s w o r l d is a l l t h e p r o p e r t y</p>
+<p>OF THE B R A H M A N A ; THE B r AHM ANA VERILY DESERVES</p>
+<p>ALL</p>
+<p>BY VIRTUE OF HIS SU PERIORITY AND NOBLE BIR TH.</p>
+<p>(100).</p>
+<p>Bhasya.</p>
+<p>Having raised the question that, if the Brahmana happen to-be discontented and should again undertake to receive gifts, he would incur sin,— the Author offers his answer to it in this verse,</p>
+<p>‘ All this’— i.e., whatever wealth exists in the three worlds— 'is the property of the Hr ah mania’ ; so that for him there can he no ‘ acceptance of gifts’ ; what he takes possession of, he does by virtue of Ins being its possessor, and not as the receiver of a gift.</p>
+<p>This is mere praise, not an injunction ; hence we have the word</p>
+<p>■ deserves',</p>
+<p>(100).</p>
+<p>* Noble birth’—high birth, superior character.</p>
+<p>VERSE CI.</p>
+<p>h a t t h e</p>
+<p>B r a h m a n a e a t s hts o w n;</p>
+<p>h is o w n w h a t h e</p>
+<p>WEARS AND HIS OWN ALSO W HAT HE GIVES; IT IS DUE TO THE</p>
+<p>GOOD</p>
+<p>W ILL</p>
+<p>OF THE B R AH M AN A THAT OTHER PEOPLE ENJOY</p>
+<p>( t h i n g s ).</p>
+<p>(1 0 1 ).</p>
+<p>Bhasya.</p>
+<p>What the Brahmana eats as a guest in the house of others is really bis own ; it should not be thought that he is receiving food from another person’s kitchen.—Similarly ' what he wears is his own’;—i.e., when lie obtains clothing, either by begging or otherwise, it does not mean that be has acquired it from others; what it means is that he is employing what is his own in the covering of his body.—What he obtains for his own use, in lhat he may be exercising his own right of possession; but when he gives away to people what belongs to others, this also is nothing wrong for him ; it Is only his goodwill, benevolence.</p>
+<p>It is by reason of the large-heartedness of the Brahmana that</p>
+<p>Kings on earth enjoy their possessions; otherwise, if the Brahmana were to wish— 1 I should: take .all this and apply it to my own use,’— then all others would become penniless, having nothing that they could use for their own benefit.— (101)</p>
+<p>YEllSE CII.</p>
+<p>w a s f o r t h e p u r p o s e o f r e g u l a t i n g t h e a c t i o n s o f t h e</p>
+<p>B r a h m a n a , — a n d i x c t d e n t a l l v o f o t h e r s a l s o ,— t h a t</p>
+<p>THE WISE M a NU SVAYAMBHUVA ELABORATED 'IHESE INSTI­</p>
+<p>TUTES.— (102)</p>
+<p>Bh&amp;yya.</p>
+<p>This verse serves. the purpose of indicating the upshot of the entire eulogium pronounced on the Brfihmana (in the foregoing verses);— [the sense being]— ‘ These Institutes are so important that they serve the purposes of the Brahmana who is endowed with a high degree of supremacy due to his own inherent excellence’ ;—‘ for the purpose of regulating Ike actions,''—i.e. for the purposes of regulating, in the form ‘ such and such acts should he done, and such and such others should he avoided’ ;— ‘ of others also," i.e. of the Ksattriyu and the rest;— 1 Incidentally,’— i.e. primarily for the Brahmana, and only incidentally for the Ksuttriyu and other castes;—<sup id="fnref:p150-1"><a class="footnote-ref" href="#fn:p150-1">8</a></sup> LXI. Institutes to be studied by the Brahmana</p>
+<p>VERSE C1II. T h i s m a y b e s t u d i e d w i t h c a r e , a n d d u l y t a u g h t t o p u p i l s,</p>
+<p>THE</p>
+<p>LEARNED</p>
+<p>B R A H M A N A ,— NOT</p>
+<p>ANY</p>
+<p>ONE</p>
+<p>ELSE.—( 103)</p>
+<p>Bhasya.</p>
+<p>' AdhyeiuvyaM-pracakUtoi/am’— 1 can be studied and can be taught'—the verbal affix denotes capability, not injunction [i.e. the meaning is that the institutes deserve to be studied and taught &amp;c.] ; lor actual injunctions are going to begin only from the Second Discourse onward; and the present Discourse is purely descriptive, it contains no injunctions.</p>
+<p>Hence, just as the assertion, ! Rice forms the food of Kings,’ is regarded as a mere praise of tin; Rice, and it is not taken as a prohibition of its eating by people other than Kings,—in the same manner, in the present passage the phrase ‘ not by any one else is not a prohibition (of study by others'), but only a praise of the institutes; the sense thus is as follows :— Ihe Brahmana is the highest being in the world,—these institutes are the best of all institutes,— hence these are capable of being studied and taught only by the said learned Brahmana, and they cannot be either studied or taught by any ordinary man.’</p>
+<p>It is in view of this that the author adds the term ‘ with great care’;</p>
+<p>unless great care is taken, until the self has been duly equipped with the knowledge of other sciences,—such as</p>
+<p>Logic, Grammar and Exigetics,— these institutes cannot he taught.</p>
+<p>XLII. ‘ Day ’ and ‘ Night ’ of the ‘ Gods ’</p>
+<p>VERSE LX V II O n e ‘ y e a r ’ ( o f m e n ) f o r m s t h e ‘ D a y a n d N i g h t ’</p>
+<p>t h e</p>
+<p>G o d s ; a n d t h e d i v i s i o n o f t h e s e i s t h a t t h e ‘ N o r t h e r n</p>
+<p>C o u r s e ’ i s t h e</p>
+<p>‘ D a y , ’ a n d t h e ‘ S o u t h e r n C o u r s e ’ t h e</p>
+<p>‘ N i g h t .’— (67)</p>
+<p>Bhasya.</p>
+<p>‘ One year,' of men,— twelve months,— ‘ forms the Bay and Night of the Gods.'—The division of these is by means of the ‘ Northern Course’ and the ‘ Southern Course’ ; the six months during which the Sun moves towards the North is the ‘ Northern Course,’ ‘ U d a g a ya n a m ’ ; the term ‘ ay ana ’ standing for moving or occupying; the meaning being that during the six months the Sun rises towards that particular quarter.</p>
+<p>Turning back from that, there comes the ‘ Southern course ’ ; during these six months the Sun abandons the Northern quarters and rises towards the South.—(67) XLIII. The ‘ day’ of Brahma and the 1 Yugas’</p>
+<p>VERSE LX V III L earn b r ie f, due o r d e r, th e m easure the</p>
+<p>B r ar m ic ‘ D a y an d N ig h t,’ as also th at of the ‘ T im ec y c l e s’ ( Y ugas) one b y o n e.— (G8)</p>
+<p>Bhasya.</p>
+<p>‘ Brahma—The creator of living beings, lias a region of his. own; and what is going to lie described is the measure of Bay and Night as obtaining in that, region</p>
+<p>‘ as also of the Time-cyctes'—‘ Learn’ all this, ‘ in brief' summarily; l.e. hear it from me.—‘ one by one ’— that is, of each time-cycle separately.</p>
+<p>The present verse serves as the summary of what is going to he described, intended to draw the attention of the audience; it is with this view that they, are exhorted to ‘ learn.'—The ‘ division of time’ having been already mentioned as the subject-matter of the context, the reiterated promise (implied in the exhortation to ‘ learn ’) is meant to indicate that a fresh subject is going to bo introduced ; the idea being that what is going to be described now is not merely what remains of the afore-mentioned ‘ division of time,’ but it is also conducive to merit ■ as will be directly stated in verse 73, where it is stated that ‘ Brahma’s day is known to be sacred ’; which means that the knowledge of it lnings meiit.</p>
+<p>VERSE LX IX They s a y t h a t f o u r t h o u s a n d<sup id="fnref:p153-1"><a class="footnote-ref" href="#fn:p153-1">9</a></sup><sup id="fnref:p153-2"><a class="footnote-ref" href="#fn:p153-2">10</a></sup><sup id="fnref:p153-3"><a class="footnote-ref" href="#fn:p153-3">11</a></sup><sup id="fnref:p153-4"><a class="footnote-ref" href="#fn:p153-4">12</a></sup> tne case of hearing from the teacher’s lips,—(which presupposes intelligent following of the oral lectures) ; it would not be necessary for the mere reading of the words.</p>
+<p>If the present verse W ere taken as an injunction of ‘ study,’ the said ‘ le a rn in g ’ coukl be regarded only as serving some transcendental purpose. It would not be right to argue that—“ in the injunction also hearing would be implied by the studying” ; for it is not right to take what is enjoined as subserving the purposes of implications.</p>
+<p>In the case of Declamatory passages (Artliavada) on the other hand, there is nothing incongruous in admitting of indirect implications on the basis of other sources of knowledge [while a direct Injunction by its very nature, cannot be diverted from its direct meaning, on any account whatsoever].</p>
+<p>From all this it follows that all three castes are entitled to the study of the Institutes.</p>
+<p>This we Shall explain in detail later on.— (103) LXI1. Results accruing from the study of the</p>
+<p>Institutes.</p>
+<p>VERSE CIV. T h e</p>
+<p>B r a h m a n a.</p>
+<p>s t u d y in g t h e s e in s t it u t e s, a n d (t h e n c e )</p>
+<p>DISCHARGING A LL PRESCRIBED DUTIES,</p>
+<p>NEVER</p>
+<p>DEFILED</p>
+<p>SINS</p>
+<p>OF COMMISSION (O R OMISSION'), PROCEEDING FROM</p>
+<p>M IND, SPEECH OR BODY.----(104)</p>
+<p>Bhasya.</p>
+<p>Having thus, indirectly through its co-relative, eulogised the Institutes as serving the purposes of the Brahmana, the Author now proceeds to eulogise them directly.</p>
+<p>Knowing these Institutes, the</p>
+<p>Brahmana, comes ‘discharge all prescribed duties’— i.e.</p>
+<p>observes all observances and practises full self-control; having learnt from the institutes that the omission of duties is sinful, he, fearing sin, fulfils all active and passive obligations (relating to observances and self-control),—doing everything in full conformity to the Institutes.</p>
+<p>Thus fulfilling all his duties, ‘ he is not defiled'—■affected—‘ by the sins’ arising from the omission of duties prescribed and the commission of deeds prohibited.—(104)</p>
+<p>VERSE CV.</p>
+<p>PURIFIES</p>
+<p>HIS</p>
+<p>COMPANY, AND ALSO HIS KINDREDS— SEVEN</p>
+<p>HIGHER</p>
+<p>(ANCESTORS)</p>
+<p>AND SEVEN</p>
+<p>LOWER</p>
+<p>(DESCENDANTS).</p>
+<p>HE ALONE DESERVES THIS ENTIRE EARTH.</p>
+<p>(105)</p>
+<p>Bhasya.</p>
+<p>He becomes the sanctifier of his company; 'company* stands here for a mini her of persons arranged in a particular order; this £ he purifies,’ makes free from taint; i.e.t all sinful men, by associating with him, become sinless.</p>
+<p>‘ Kindreds’—persons born in his own family;</p>
+<p>'’seven higher' those above him, the Father tfec., and 'seven lower,' those that are to come, yet to be born.</p>
+<p>He alone is entitled to receive the gift of this earth extending to the oceans ; ‘ knowledge of Dharma' establishes a claim to become the recipient; hence it is that a full, know­ ledge of Dharma is sought to be acquired.— (105)</p>
+<p>VERSE CVI. T h i s</p>
+<p>( t r e a t i s e )</p>
+<p>i s e v e r c o n d u c i v e t o w e l f a r e;</p>
+<p>i t is m o s t</p>
+<p>EXCELLENT ; IT EXPANDS THE UNDERSTANDING BRINGS FAME</p>
+<p>AND CONSTITUTES THE HIGHEST GOOD.—(106)</p>
+<p>Bhasya.</p>
+<p>‘ Svasti; ‘ Welfare'—is the non-hindrance</p>
+<p>(fulfilment) of what is desired; ‘ ay ana' ‘ conduciveis that which brings about; hence £ svastyayana,' ‘ conducive to w elfaremeans that which brings about the fulfilment of what is desired.</p>
+<p>‘ Most excellent'— in comparison to such acts as the telling of beads, pouring of libations and so forth; without this treatise the performance of such acts is not possibl -; hence as leading to their performance, it is described as ■most important. Or, it may mean that the words and sentences that serve to bring about the knowledge of virtue are excellent; while the actual performance is painful; hence the former are spoken of as ‘ most excellent.'</p>
+<p>* It expands the intellect'— when the treatise is duly studied, its subject-matter becomes illuminated, and the hard knots become untied; hence follows the expansion of the understanding, as is well known.</p>
+<p>‘ It brings fame,'—when a man knows Dharma his opinion is sought for by enquirers, and thus he acquires fame.</p>
+<p>I be term* Yashasya/m ’ means that which is the cause of fame; 1fame’ consists in being known as possessing the qualities of learning, nobility and so forth.</p>
+<p>‘ The highest good ’— It brings about the due knowledge of Actions and Wisdom, which lead to the attainment of bliss unalloyed with pain, such bliss appearing in the form of ‘ Heaven ’ and ‘ Pinal Release’ ; and for this reason this treatise constitutes the ‘ highest,5 m ost excellent, 1 good.'— (106).</p>
+<p>VERSE CVII. H e r e in has been e xp o u n d e d H h a r m a in its e n t ir e ty : the</p>
+<p>GOOD AND BAD FEATURES</p>
+<p>ACTIONS</p>
+<p>ALL</p>
+<p>THE</p>
+<p>FOUR</p>
+<p>CASTES ; AS ALSO ETERNAL M O R A L IT Y .— (107)</p>
+<p>Bhdsya.</p>
+<p>The Author now proceeds to describe the fact that his treatise, in regard to its subject-matter, is complete in itself, and does not stand in need of anything else.</p>
+<p>‘ Dharma,' * is expounded,' in this</p>
+<p>That which is called Treatise, ‘ in its en tirety ' wholly ; that is, Tor acquiring the knowledge of D harm a, one need not have recourse to any other treatise.</p>
+<p>This is a hyperbolic eulogium ; what is meant is only that such D harm a as is adumbrated in the Sm rtis has been expounded in its entirety in this Treatise.</p>
+<p>‘ Th good and had features of actions,’— the desirable and undesirable results form the ‘ good and bad features of actions'— i.e. of such actions as sacrifice and Brahmana^killing (res­</p>
+<p>’■Entirety' refers to the details relating to (l) pectively). the form of the acts, (2)</p>
+<p>their procedure, (3) their results, also (4.) their relation to a particular kind of Agent, and (5) their distinction into ‘ compulsory’ and ‘ optional’ ;— it is all this that is meant by the term * good and bad features ' ‘ Dharm a ’ having been already mentioned in the preceding clause, the mention again of the term<sup id="fnref:p157-1"><a class="footnote-ref" href="#fn:p157-1">13</a></sup></p>
+<p>‘ Of all the four-castes ;— this also is meant &lt;o indicate the complete character of the Treatise; the meaning being that ‘ whoever is entitled to the performance of Dharma can derive his knowledge of it from this Treatise.</p>
+<p>‘Eternal morality'— Dharma or Action, based upon, indicated by, Morality is what is called</p>
+<p>‘ Eternal Morality ’ here; i.e. Right Behaviour.</p>
+<p>This we shall examine in detail under Discourse II (verse 1). ‘ Eternal’— i.e. established by long-tradition, not merely set up by people of the present day.— (107).</p>
+<p>VERSE CVIII. M o r a l i t y [ R i g h t</p>
+<p>B e h a v i o u r ]</p>
+<p>i s h i g h e s t D h a r m a ; t h a t</p>
+<p>W HICH IS PRESCRIBED IN THE</p>
+<p>SHRUTI AND</p>
+<p>LAID DOWN IN t h e</p>
+<p>S m r t i.</p>
+<p>H e n c e t h e t w i c e - b o r n p e r s o n, d e s ik t n g t h e W ELFARE</p>
+<p>OF HIS</p>
+<p>SOUL,</p>
+<p>SHOULD</p>
+<p>BE ALW AYS INTENT u p o n R ig h t B e h a v i o u r .— (108)</p>
+<p>Bhdsya.</p>
+<p>‘ Highest Dharma is Morality’ [Right Behaviour]; that</p>
+<p>Shriiti, i.e. which has been prescribed in the</p>
+<p>V eda; and also ‘ that laid down in the Smrti.’</p>
+<p>Hence one should be ever intent upon Dharma in the shape of Right Behaviour i.e. he should carry it into practice.</p>
+<p>‘ Atmavdn’— lit. ‘ endowed with soul,’ really means ‘ desiring the welfare of his soul all men are ‘ endowed with soul ’; hence the affix ‘ mat up ' is taken to mean ‘ welfare of soul.’— (108).</p>
+<p>VER SE C IX T h e B r a h m a n a w h o d e p a r t s f r o m R i g h t B e h a v i o u r , d o e s n o t o b t a i n t h e f r u i t o f t h e V e d a ; Ii e h o W e V e r w h o is</p>
+<p>EQUIPPED WITH RiG H T</p>
+<p>BEHAVIOUR</p>
+<p>OBTAINS</p>
+<p>THE</p>
+<p>FULL</p>
+<p>REW ARD.----(109)</p>
+<p>Bhcbttya.</p>
+<p>This verse eulogises Right Behaviour in another manner.</p>
+<p>* He who departs from Right Rcho/viour’—i.e. is devoid of Right Conduct—does not obtain the 'fruit of the Veda what is called ‘ the fruit of the Veda’ is the result proceeding from the performance of acts prescribed in the Veda.</p>
+<p>Even though the man may perform the acts prescribed in the Veda, in their entire and perfect forms, yet if he happens to be one who has fallen off from Right Behaviour, he does not obtain their results, in (be shape of the ‘ birth of a son ’ and so forth. This is the deprecation of men not following Right Behaviour.</p>
+<p>This same idea is expressed obversely in the next sentence. ‘ He who is equipped with Right lielnriour obtains the full reward, ’—of all those optional acts that arc done with a purpose.</p>
+<p>In this connection some people argue as follows:— “ In as much as the text contains the qualification ‘ full, ’ it follows that the man devoid of Right Behaviour does also obtain the results of his optional acts dene with a purpose,— only the full result does not accrue to them.”</p>
+<p>This is not right; because the term ‘ full ’ is purely com­ mendatory [and hence cannot he taken as having any serious import].— (109).</p>
+<p>VERSE CX. Ha v in g th us seen th at virtu e is got at from R ig h t B e h a ­ v i o u r , th e sages r eg ard ed R ig h t B eh avio u r th e ver y root of a i.l A u st e r it y,— (110)</p>
+<p>Blum/ a,</p>
+<p>* Of all</p>
+<p>Austerity,— i.r.</p>
+<p>Breath-control, silence, obser­ vances, self-control, and the fasts of ‘ Krehehhra, Chuudrayana, and also absolute</p>
+<p>Easting ;—of all this ‘ Austerity,’ Right Behaviour</p>
+<p>* the rootf— i.e. fhe direct cause, leading the growth of their fruit.—Eor the reason given, the sa.ges regarded, accepted, il as being the root,— i.e. the cause,—of Austerity, performed by men desiring results.— 1 Haring seen that virtue is got at,'—acquired— * from</p>
+<p>Right Bellariour,’— However difficult the Austerity performed, it is not fruitful for the man that is without Ritrht Behaviour ;—so says the Shruti.— (HD*</p>
+<p>LXIV—Contents of the Treatise.</p>
+<p>VERSE CX. T he c o m i n g i n t o e x i s t e n c e t h e w o r l d . — t h e r u l e</p>
+<p>RELATING TO THE SACRAMENTAL lllTES,— THE METHOD OF</p>
+<p>KEEPING OBSERVANCES,— AS ALSO THE</p>
+<p>EXCELLENT RULES</p>
+<p>BEARING UPON THE ElNAL ABLUTION.--- (111).</p>
+<p>Bhaqya.</p>
+<p>The * Virtues ’ expounded in the Treatise are here specified in detail.</p>
+<p>With a view to attract the attention of the hearers, it has been described in Verse 50, d. seq., that the results of 1 Virtue ’ are endless.</p>
+<p>But it is possible that hearers might become discouraged by the idea that ‘ Virtue’ is interminable, without end; hence with a view to encourage them, the Author is now providing a summary of the institute, in the shape of a list of contents :—the sense being—‘only so many are the subjects dealt with, not too many, and they can certainly be learnt by people who are endow'ed with due regard and amount of confidence’; the idea is that if the path traversed is one that has been described briefly, it is not unbearable.</p>
+<p>‘ The coming into evidence of the world,'—*.&lt;?. the measure of time, the delineation of the characteristics of principles and things, the praise of the Brahraana, and so forth,—all these are included under the ‘ coming into existence of the world’; this subject has been dealt with in the Treatise- as a com­ mendatory description, and not as something to he actually accepted as absolutely true.</p>
+<p>‘ The mien relating to sacramental rites,’ ‘ the method of keeping oljserrances.’</p>
+<p>Bv ‘ sacramental rites’</p>
+<p>are meant those connected with</p>
+<p>‘ Impregnation ’ and the rest ; the ‘ rules’ ije., procedure— relating to these;—the keeping of 'observances’— i.e., by the Initiated</p>
+<p>Student,—of these the ‘ method,’ the actual performance, the procedure; —this sums up what has been proclaimed in Discourse</p>
+<p>Ablution?— l e . the particular ceremony per- H .— ‘ Final formed by one who is returning from the house of his Preceptor (after finishing his course of study),</p>
+<p>VERSE CXII. T h e t a k i n g w i f e ,— t h e d e f i n i t i o n , o f t h e s e v e r a l f o r m s o f M a r r i a g e — t h e m e t h o d o f t h e G r e a t S a c r i­ f ic e s ,— THE</p>
+<p>ETERNAL</p>
+<p>REGULATIONS</p>
+<p>KEL vT'ING</p>
+<p>THE</p>
+<p>OFFERING TO PitrS.— (112)</p>
+<p>Bhdsya.</p>
+<p>‘ Taking of wife,’— the accepting of a wife in marriage;— ‘ the definition ’— i.e., the means of distinguishing the exact character—‘ of marriages?—such as the * Brahma’ and the rest, which form the means by which the wife is taken,—. &lt; The great sacrifices ’— the live offerings of the ‘ Vaishvadeva ’ and the rest.—* The regulations? rules, method, relating to shraddhas, ‘ offering to the PHrs."</p>
+<p>The terms ‘para? ‘excellent ’ (in verse 111), and ‘shashrata? &lt;eternal’ (in 112) only serve to fill in the metre.</p>
+<p>All this forms the subject-matter of discourse III.— (112)</p>
+<p>VERSE CXI1I—CXIV— CXVI. T he d e s c r ip t io n t h e m e a n s l i v e l i h o o d, t h e</p>
+<p>OBSERVANCES OF THE INITIATED HOUSEHOLDER,— LAWFUL</p>
+<p>AND</p>
+<p>FORBIDDEN FOOD,----PURIFICATION,</p>
+<p>THE</p>
+<p>CLEANSING</p>
+<p>OF THINGS.— (113) T h e conditions o f W o m e n ,— t h e D u t i e s o f t h e R e c l u s e ,-</p>
+<p>P i n a l R e l e a s e ,— R en u n ciatio n,- t h f e n t i r e d u t y t h e K i n g ,— a n d i h e d e c i s i o n o f l a w -s u i t s.</p>
+<p>( I l l ) T h e</p>
+<p>R u l e s r e g a r d i n g t h e e x a m i n a t i o n w i t n e s s e s ,— t h e D u t i e s o f H usband</p>
+<p>L a w a n d w i f e, r e l a t i n g t h e</p>
+<p>D i v i s i o n</p>
+<p>P r o p e r t y ,— 1G a m b l i n g ,— t h e e x t e r ­ m i n a t i n g o f b a d c h a r a c t e r s .— (I * ® ) T h e d u t y o f t h e V a i s h y a a n d th e S h u d r a ,— t h e b ir t h</p>
+<p>OF THE MIXED CASTES— THE DUTIES OF ALL CASTES DURINO</p>
+<p>TIMES OF DISTRESS— THE METHOD OF E XP IA T IO N .—</p>
+<p>( 1 1 6 )</p>
+<p>Bhasya.</p>
+<p>The ‘ description of the means of livelihood,'— i.e., of the means of subsistence, in the form of acquiring wealth and the like.— ‘ Of the Init iated. Householder,'—i.e., of one who has finished his Vedic study and has returned home from his teacher’s house; 1 the observances,' such as ‘ he should not look at the rising sun ’ and so forth.</p>
+<p>All this forms the subject-matter of Discourse IV.</p>
+<p>‘ Lawful and forbidden food,'— ‘ five five-nailed animals are permitted food,’ and ‘ forbidden food ’— such as onion, etc.— 'Purification,'— by lapse of time, as in the case of child­ birth— ‘ cleansing of things,' with water.— * The condition of women '—such as childhood, youth and so forth.</p>
+<p>All this is dealt with iu Discourse V.</p>
+<p>‘ Duties of the Recluse'— the Recluse is one whose chief work consists in the performing austerity,—i.e., the ‘ Vanaprastha,' the Hermit; and the duty of these is called *Tapasya.’— ‘ Final Release,'—i.e., the duty of the Wandering Mendicant.—‘ Renunciation,' is a particular form of the said ‘ duty ’ (of the Mendicant); how this is so will be explained in the chapter referred to.</p>
+<p>All this forms the subject matter of Discourse VI.</p>
+<p>‘ The entire duty’—those leading to visible (physical) as well as invisible (super-physical) results,—1 of the king,'— i.e., of the man whose business it is to protect the Earth, and who has obtained sovereignty.</p>
+<p>This forms the subject-matter of Discourse VII.</p>
+<p>‘ Of law-mits,’—such as the non-payment of debts, etc.; — ‘ decision,'—i.e., dispelling all doubts, ascertaining the facts and deciding upon the course of action to be adopted.— ‘ The method of examination of witnesses'—this has been mentioned separately</p>
+<p>(though already included the foregoing), because of its great importance.</p>
+<p>This is the subject-matter of Discourse "V III.</p>
+<p>•Duties of husband and wife,’—i.e., behaviour towards</p>
+<p><em>Scan pages 129–162 of the <a href="https://www.indianculture.gov.in/rare-books/title=Manu_Smrti_the_Laws_of_Manu_with_the_Bhasys_of_.../nid=241696">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p132-1">
+<p>TWELVE</p>
+<p>THOUSAND</p>
+<p>PERIODS,’</p>
+<p>THIS</p>
+<p>M [Skt.]&#160;<a class="footnote-backref" href="#fnref:p132-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p132-2">
+<p>SEVENTY-ONE ’</p>
+<p>[Skt.]</p>
+<p>WHAT</p>
+<p>KNOWN HERE AS ‘ M a [Skt.] ’ (R E G [Skt.] E OF A M A N U ).—</p>
+<p>Bhasya.</p>
+<p>The period of time named&#160;<a class="footnote-backref" href="#fnref:p132-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p132-3">
+<p>manvantara'</p>
+<p>consists of seventy-one ‘ Time-cycles of the gods.’— (79)&#160;<a class="footnote-backref" href="#fnref:p132-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p135-1">
+<p>Q u a r te r by</p>
+<p>q u a r te r ’— the term ‘ quarter ’ here does not stand for the fo u r th p a r t, it stands only for p a r t ; the meaning being that ‘ m ain’ s life becomes shortened in p a r t ’, i.e. some die while they are young children, others on reaching youth, and other? on attaining old age ; and the full span of life is difficult to attain.— (gg)&#160;<a class="footnote-backref" href="#fnref:p135-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p143-1">
+<p>Are obtained, in accordance with the character of tfie Cycle ’ —this has to be construed with all</p>
+<p>(three phrases)— (84).&#160;<a class="footnote-backref" href="#fnref:p143-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p146-1">
+<p>superior.</p>
+<p>VERSE XCVI.</p>
+<p>X« . A H W A T M</p>
+<p>VOA</p>
+<p>MIN [Skt.] THOSE THAT SUBSIST BY</p>
+<p>SEASON ! AMONG RATIONAL [Skt.] MEN ABE FOREMOST; ANI&gt; AMONG m e n , B r a h m a n a s. The word ‘ being’ stands for all such things on earth .** Trees and other immovable tilings, and. also such movable&#160;<a class="footnote-backref" href="#fnref:p146-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p148-1">
+<p>coming to the top’ indicates his supremacy.</p>
+<p>i He is the Supreme</p>
+<p>Lard ° f all beings',—and this supremacy comes about for the ‘ p u rp o se of g u a rd in g the</p>
+<p>Virtue.'—‘ T reasure</p>
+<p>means a</p>
+<p>collection trea su re objects; hence through similarity, the collection of Virtues is called ‘ treasure ’&#160;<a class="footnote-backref" href="#fnref:p148-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p150-1">
+<p>he elaborated—set forth,—'these instil ales.’— (102) Thus it is that 'study' implies hearing- (from the lips of the Teacher) also ; and the justi­ fication for this implication lies in the tact that the ‘ learning’ (spoken of by the epithet. ‘ learned') comes i„ USepu] ouiv jn&#160;<a class="footnote-backref" href="#fnref:p150-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p153-1">
+<p>y e a r s</p>
+<p>a r e</p>
+<p>w h a t</p>
+<p>t h e&#160;<a class="footnote-backref" href="#fnref:p153-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p153-2">
+<p>Kl.tTA-C YCT.K ’;</p>
+<p>AS MANY</p>
+<p>HUNDRED&#160;<a class="footnote-backref" href="#fnref:p153-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p153-3">
+<p>Y E A R S</p>
+<p>FORM</p>
+<p>THE&#160;<a class="footnote-backref" href="#fnref:p153-3" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p153-4">
+<p>J uncture ’ (M orning);</p>
+<p>d of equal measure is</p>
+<p>the - Juncture- end ’ (E v e n in g ).— (691&#160;<a class="footnote-backref" href="#fnref:p153-4" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p157-1">
+<p>a c tio n' (which means the same thing) j8 f0r the purpose of filling up the verse.&#160;<a class="footnote-backref" href="#fnref:p157-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="manu-smrti-discourse-i-5.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 6. MANU-SMRTI : DISCOURSE I (5)">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+6. MANU-SMRTI : DISCOURSE I (5)
+</div>
+</div>
+</a>
+<a href="manusmrti-discourse-i-2.html" class="md-footer__link md-footer__link--next" aria-label="Next: 8. MANUSMRTI: DISCOURSE I">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+8. MANUSMRTI: DISCOURSE I
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

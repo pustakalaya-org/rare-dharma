@@ -1,0 +1,1329 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-ic-241715-text/discourse-viii.html">
+<link rel="prev" href="manusmrti-the-laws-of-manu.html">
+<link rel="next" href="discourse-viii-2.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=0342bceaf1"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. DISCOURSE VIII - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-discourse-viii" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. DISCOURSE VIII
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Manu - Smrti the Laws of Manu with the Bhasya of Medhatithi (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="manusmrti-the-laws-of-manu.html" class="md-nav__link">
+<span class="md-ellipsis">
+MANUSMRTI THE LAWS OF MANU
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. DISCOURSE VIII
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="discourse-viii.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. DISCOURSE VIII
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-discourse-viii" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 DISCOURSE VIII
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="discourse-viii-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. DISCOURSE VIII (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="discourse-viii-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. DISCOURSE VIII (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="discourse-viii-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. DISCOURSE VIII (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="discourse-viii-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. DISCOURSE VIII (5)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="discourse-viii-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. DISCOURSE VIII (6)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="discourse-viii-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. DISCOURSE VIII (7)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="discourse-viii-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. DISCOURSE VIII (8)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="discourse-viii-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. DISCOURSE VIII (9)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="discourse-viii-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. DISCOURSE VIII (10)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (5)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (6)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (7)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (8)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (9)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (10)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-discourse-viii" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 DISCOURSE VIII
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-discourse-viii">Chapter 1: DISCOURSE VIII<a class="headerlink" href="#chapter-1-discourse-viii" title="Permanent link">&para;</a></h1>
+<h2 id="11-discourse-viii">1.1 DISCOURSE VIII<a class="headerlink" href="#11-discourse-viii" title="Permanent link">&para;</a></h2>
+<p>PIace from the Maitravaruna—receive ‘ the fourth part ’—i.e., twelve of the whole ; this number being got at in the same manner as before.</p>
+<p>This same method of distribution is to be employed also in the case of the rite of Initiation, where the fee is laid down as ‘ a hundred ’ ; where also the ‘ halfers 5 and ‘ fourthers 5 help in the performance.</p>
+<p>The practice that we have found prescribed elsewhere we have described in connection with the present text also.— (210)</p>
+<p>VERSE CCXI m e n c a r r y in g t h e ir b u sin ess j o in t l y, A m o n g th e</p>
+<p>ALLOTMENT OF SHARES SHOULH BE DONE BY THE</p>
+<p>APPLI­</p>
+<p>CATION OF THESE PRINCIPLES.— (211)</p>
+<p>Blmsya,</p>
+<p>In the sacrificial performance, the man who does the most laborious parts of the work and is employed to do what demands much effort, receives a larger fee, and he who does the easier parts receives less ; similarly among ordinary work­ men also, those, e.g., employed in the building of houses and temples, when they do the work ‘ jointly,’ as among the architect, the mason and the carpenter,— their several shares shall be alloted 1 by the application o f these principles ’ ;— ‘ principle ’ is rule laid down in the Veda, hence this phrase means ‘ according to the rule laid down in the Veda in con­ nection with sacrificial performances.’</p>
+<p>Similarly in the producing of a drama, and such other business, the shares are to be alloted among the dancers, the singers and the players of musical instruments.</p>
+<p>Even though everyone of the persons concerned may be well versed in the science and quite capable of doing all the work, yet the shares are to be alloted in accordance with the work that is actually done by each, and according to the character of the man concerned.</p>
+<p>Thus ends the treatment of ‘ Joint Concerns.5—(211)</p>
+<p>XXXV.</p>
+<p>Resumption of Gifts</p>
+<p>VERSE CCXII h e n a m a n g i v e s m o n e y , f o r a p i o u s p u r p o s e , t o a n o t h e r</p>
+<p>WHO ASKS FOR IT,— IF, SUBSEQUENTLY, IT</p>
+<p>NOT USED</p>
+<p>FOR THAT PURPOSE, THEN, IT SHALL NOT BE GIVEN TO</p>
+<p>HIM.----(212)</p>
+<p>Bhasya.</p>
+<p>A man comes to the rich man praying— ‘ I am desirous of marrying for the sake of issue,’ or ‘ I wish to perform such and such a sacrifice,’ ‘ give me some money ’ ;—and the money is given to him ;—hut the man does not marry, and spends the money either in gambling or over prostitutes, or for something else, laying it out on interest or agriculture,— then ‘ it shall not be given to him'</p>
+<p>When the money has been given already, there can be no sense in forbidding the gift ; (A) hence the sentence should be taken to mean, that ‘ it shall be taken hack from him.’ (B) Or the former clause itself may be taken in a figurative sentence,— the word ‘ gives ’ being taken in the sense of * pro­ mises ’ ; the meaning in this case would be that ‘ the promised money shall not be given.’ In this sense we have the assertion of Gautama (5.23)— ‘ Even after promising, no money shall be given to one who is found to be unrighteous.’</p>
+<p>“ Of these two explanations (A &amp; B), which is the more reasonable ? ”</p>
+<p>Both are reasonable: the taking back of what has been given, and also not giving what has been promised. In another iSViffi-text we find both these courses laid down:— Beginning with the words— ‘ I am going to perform such and such an act,’ the text goes on to say—‘ what is given in ignorance is as good as not given ’ (Narada, 4.10-11).</p>
+<p>This means that when money has been given for a certain act, if that act is not done, the money, even though paid, shall he brought back from the receiver’s house; and the opinion of Narada is that in this case there was only a promise of the gift, and its fulfilment would be dependent upon the actual fulfilment of the purpose for which it had been asked for.— (212)</p>
+<p>VERSE CCXIII I f , t h r o u g h a r r o g a n c e or g r e e d , th e m a n sh o u ld s e e k to</p>
+<p>RECOVER IT, HE SHOULD BE MADE BV THE K tN G TO PAT</p>
+<p>ONE GOLD-PIECE, AS AN EXPIATION FOR</p>
+<p>THAT THEFT.—</p>
+<p>(213)</p>
+<p>Bhafjya.</p>
+<p>‘ Seeking to recover it ’— i.e., filing a suit before the King, with a view to recover it in the manner of a debt',— when, on being asked to pay back what he has already received, the man files an application before the King, saying ‘ .Having given the money to me he seeks to take it away from me ’ ; the * re­ covering ’ of the gift consisting, in this case, of its being con­ firmed.—This is done either ! through arrogance or greed ’ this describes the causes of the action mentioned before.</p>
+<p>The penalty for the man who does this act shall be ‘ one gold-piece ’ ;—‘ as an expiation fo r that theft ’ ;—lest people think that the man, being regarded as a thief, should suffer the penalties prescribed for theft, the author has laid down the penalty as ‘ one gold piece.’</p>
+<p>And yet he has used the word ‘ theft ’ with a view to preclude the notion that the man is not a ‘ thief,’ since what he has taken was given to him and he did not take it away himself.</p>
+<p>The meaning thus is that, though the man is a ‘ thief,’ yet his punishment, as here laid down, shall consist of ‘ one gold piece ’ only, but in all pther respects, he is to be treated as a 1 thief.’— (213)-</p>
+<p>YERSE OCXIY</p>
+<p>RESUMPTION OF GIFTS</p>
+<p>261</p>
+<p>VERSE CCXIV b e e n T h u s h a s f u l l y e x p l a i n e d t h e l a w f u l n o n - m i s ­ a p p r o p r i a t i o n</p>
+<p>GIFTS;</p>
+<p>A F TE R</p>
+<p>THIS I AM GOING TO</p>
+<p>DESCRIBE</p>
+<p>THE</p>
+<p>‘ N O N -M ISA PP R O P R IA TIO N</p>
+<p>W A G E S .’</p>
+<p>( 2 1 4 )</p>
+<p>Bhdsya.</p>
+<p>The first half sums up the foregoing Head of Dispute, and the second introduces the next head.</p>
+<p>1 The non-misappropriation o f gifts has been explained— ‘ Misappropriation ’ is non-fulfilment; and it is the negation of this that is expressed by the negative prefix; the sense being that if the gift is resumed in the manner described above, it does not mean its improper ‘ misappropriation ’; such is the rule of all gifts.</p>
+<p>‘ Lawful ’— not against law.</p>
+<p>“ When the gift, after being promised, is not paid,— how does this not militate against law ? ”</p>
+<p>Such a question should not be raised.</p>
+<p>Since the right and lawful course in the case is that it should not be paid, or if paid, it should be taken back.</p>
+<p>1 Explained ’—’described.</p>
+<p>‘ Yathacat,’</p>
+<p>'fu lly?— i.e., in the right manner.</p>
+<p>The meaning is that ‘ it has been expounded in the proper manner.’ Or the term ‘ yatha ’ may be taken to mean propriety; so that ‘ yathavat ’ would mean properly.</p>
+<p>‘ W ages’—subsistence-allowance; and the ‘ non-misappro­ priation’ of this is going to,be described.</p>
+<p>That is, what I am going to describe now is the behaviour by which (here is no improper misappropriation of duty on the part of those who work on wages,— (214)</p>
+<p>X X X V I.</p>
+<p>Nom^payrmemt of W a g e s</p>
+<p>VERSE CCXV I r a HIRELING, -WITHOUT b e in g i l l , d o e s n o t p e r f o r m t h e</p>
+<p>STIPULATED</p>
+<p>WORK,</p>
+<p>THROUGH</p>
+<p>ARROGANCE,— HE</p>
+<p>SHOULD</p>
+<p>BE FINED EIGHT ‘ KltSNALAS,’ AND SHOULD NOT RECEIVE</p>
+<p>HIS WAGES.— (215)</p>
+<p>Bhasya</p>
+<p>The man who does a stipulated work for a stipulated amount of wages is what is meant by the term ‘ hireling ’ here; i.e., the man who has been engaged to do a certain service, and who has agreed to do it within a definite time, if he is paid ‘ five rupees 5 (for instance).</p>
+<p>If such a person does not finish the work, he should be fined eight ‘ krsnalaa ’— of gold, or of silver, or of copper, in accordance with the nature of the work and other circumstances; and he should not receive the said rupees, which had been fixed as his wages.</p>
+<p>Rut this applies to a case where the man is not ill, and omits to do the stipulated work, ‘ through a r r o g a n c e That is, the fine and the loss of wages are to be inflicted only upon the man who is not suffering from any illness, and who omits to do the work through sheer arrogance ; so that it is notopen to the man to retort— ‘Pay me an amount commensurate with the labour already incurred by m e.’</p>
+<p>Some people hold that this same penalty is to be inflicted upon priests who leave off their work at their own will.</p>
+<p>But this is not right; in the case of a sacrificial perfor­ mance, the loss to the sacrificer, caused by the rites being only</p>
+<p>VERSE CCIVI : NON-RAIMENT OE WAGES</p>
+<p>263 half-done, is very great, so that the penalty in this case should also be heavy ; all that the sacrificer has lost should be made good, and the man should also compensate for the physical suffering involved in the sacrificer having to repeat the preliminary rites of the ‘ Dlksd,’ the ‘ Upasad ’ and the ‘ Devavrata.'</p>
+<p>In a case where a mechanic approaches the rich man and urges him to undertake the digging of a tank, or the building of a temple, with the promise that he would supervise the work and see that it is completed, but subsequently slips off, then he should make good all the loss of money and energy that his employer may have suffered; and thus accord­ ing to the law of the ‘ trader and the carrier,’ this law has been propounded by Katyayana as being applicable to all cases: in his Sutra, he says— ‘ If, through the fault of the carrier, the trader suffers some loss, it shall be borne by the carrier,— and so also the man who, having urged a man to invest his money on some undertaking, slinks off, after the work has been only half-done.’</p>
+<p>Here ‘ investing ’ means applying the money to the work; and one who makes the man do this, should make good the loss; such is the sense of the passage.</p>
+<p>The law laid down in the verse applies to the person who is engaged on fooding only, for six months, or one year, to do a specified work.</p>
+<p>Says Nftrada— ‘If a man does not do the stipulated work, he should be forced to receive his wages and do i t ; if he receives the wages, but does not do the work, he should suffer double the amount received in wages;</p>
+<p>if he abandons the work before the end of the stipulated time, he deserves to lose his wages.’— (215)</p>
+<p>VERSE CCXVI B ut i f he is i l l a n d on r e c o v e r in g , com pletes t h e w o r k as o r ig in a l l y s t ip u l a t e d , h e s h a l l r e c e iv e h is w a g e s fo r i t , e v e n a f t e r a lo n g t im e ,— (210)</p>
+<p>Bhasya.</p>
+<p>Forfeiture of the wages has been declared to he the penalty for the man when not ill; the present verse lays down the law regarding one who is ill.</p>
+<p>If the labourer falls ill and gives up work after it has been half-done,— but, on recovering, comes back and com­ pletes the task as originally stipulated,— in this case, even though he may have taken a long time to recover from illness and return to work, the man shall receive his wages, on having completed the work.— (216).</p>
+<p>VERSE CCXVII "W HEN A MAN, SICK OR WELL, DOES NOT GET THE STIPULATED</p>
+<p>WORK DONE, IIE SHALL NOT RECEIVE HIS WAGES,----EVEN</p>
+<p>THOUGH THE W ORK BE ONLY SLIGH TLY INCOM PLETE.— (2 I 7 )</p>
+<p>Bhasya.</p>
+<p>If the employer does not dismiss the man, when he has fallen ill, after having paid off his wages for the part of the work done,— then he should, after recovery, be made to finish the work.</p>
+<p>But if the employer should say—‘ I have no work for you, then he should receive his wages in accordance with the part of the work that he may have done.— (217)</p>
+<p>VERSE CCXVIII T h us h a s t h e e n t ir e l a w b e a r in g u po n th e a c t io n<sup id="fnref:p19-1"><a class="footnote-ref" href="#fn:p19-1">1</a></sup></p>
+<p>Bhasya.</p>
+<p>The term</p>
+<p>‘ vetanadanalcarmanah ’ ‘ the action o f non­ payment o f wages,’ only names the particular Head o f Dispute; hence there is no room for any such objection as the following^_« How is it that the text speaks of having dealt with the action o f non-payment o f icages,— when the action of payment also has been dealt with? ” — Because there is nothing wrong in the naming of a subject in accordance with anything that may be related to i t ; and every little detail does not necessarily enter into its name.</p>
+<p>Tor instance, in the Agnihotra-rites, even though libations are actually offered to both Agni and Prajapati, it is called ‘Agnihotra,’ ‘ offering to Agni ’ ; and similarly in the case of all such names as ‘Sthuna,’ 1 JDarsha ’ and so forth ?</p>
+<p>‘ Contract ’ is agreement, the stipulation or promise, in the form— ‘ I shall certainly do such and such a thing, exactly in the manner in which you wish.’</p>
+<p>The ‘ breakers’ of this are those who go against it.</p>
+<p>What is referred to here is what has been mentioned above (under the Heads of Dispute) as ‘ Breach of Contract ? ’</p>
+<p>The first half of the verse sums up the foregoing section and the latter introduces the next.— (218) .sties '</p>
+<p>XXXVII.</p>
+<p>Breach of Contract</p>
+<p>VERSE CCXIX I f a m a n , a f t e r h a y in g e n t e r e d in to a c o m pa c t u n d e r</p>
+<p>OA.TH WITH A VILLAGE, A COUNTRY OR A CONFEDERATION,</p>
+<p>SHOULD BREAK</p>
+<p>THROUGH</p>
+<p>GREED,— HIM</p>
+<p>THE</p>
+<p>KING</p>
+<p>SHALL BANISH FROM HIS KINGDOM.— ( 2 1 9 )</p>
+<p>Bhasya.</p>
+<p>‘ Village ’—is a group of households ; and the term here stands for the inhabitants of the village; as it is only among men that there can be a compact.</p>
+<p>Similarly ‘ country ’ is a group of villages.</p>
+<p>‘ Confederation ’—a combination formed by persons pro­ fessing the same faith or path, even though inhabiting different countries and belonging to different castes.</p>
+<p>For instance, there is the ‘ confederation of mendicants,’ the ‘ confederation of traders,' the ‘ confederation of persons learned in the Vedas,’ and so forth.</p>
+<p>There are several kinds of business is which inhabitants of villages, etc., make a combination among themselves.</p>
+<p>For instance— ‘ our village is being encroached upon by the inhabit­ ants of another village,— very frequently they graze their cattle on our pasture-lands,— they cut our embankments and carry away water,— if you be all agreed, then we shall prevent their doing all this,—and when we prevent them, it is possible that we may come to blows, or may have to appear before the court;— if we remain combined in all this, then we shall go forward to prevent the encroachment; otherwise we shall let it</p>
+<p>On this compact being proposed, men may agree to it,</p>
+<p>26(3</p>
+<p>VERSE CCXX : BREACH OF CONTRACT saying— ‘ yes; why should the ancient privileges of our village be trespassed by them ? ’</p>
+<p>Now, after having thus entered the compact and encouraged it, if some one were to shirk away and make common cause with the other party, and become lukewarm towards his own neighbours,— such a person should be banished by the king from his kingdom; i.e., he should not be allowed to live there any longer.</p>
+<p>Similarly, ih regard to the business of tradespeople or Brahmanas and others, when once a man has entered into a compact, be should not break it.</p>
+<p>The penalty here laid down pertains to the breach of compacts relating to such work as is of public utility, in due accordance with law and custom, and not detrimental to the interests of the city and kingdom at large.</p>
+<p>‘ Through greed — ‘ greed ’ here stands for succumbing to one’s own selfish interests as served by the inhabitants of the rival village.</p>
+<p>For cases of such breach, through ignorance, there is another remedy.— (219)</p>
+<p>VERSE CCXX H a v in g c a u g h t such b k e a k e r of c o m p a c t, h e sh a le</p>
+<p>MARE HIM PAY SIS 4 NISKAS ’ OF FOUR * SUVARNAS ’ EACH,</p>
+<p>AND ALSO ONE SILVER 4 SHATAMANA.’— (220)</p>
+<p>Bhasya.</p>
+<p>1 Having caught him,’ i.e., detected and put him under restraint— the king should punish him, without giving him any time.</p>
+<p>The ‘ nislea o f four suvarnas each ’— is that which is made up of four ‘ suvarnas.’</p>
+<p>Though under 8-317, the ‘ niska ’ has been defined as a measure consisting of four ‘ suvarnas, yet the qualification is added here in view of other definitions of the 4 mska found in other Smrtis— e.g., one of them describes it as consisting of 4 a hundred suvarnas.’</p>
+<p>It might be argued that, in as much as the author him­ self has applied the name ‘ niska ’ to four ‘ suvarnas ’ only, the mere mention of the name in the present text would he enough to show what is meant.</p>
+<p>But, since the work is a metrical treatise, the presence of a superfluous epithet cannot be regarded as a defect.</p>
+<p>Others have taken the term ‘ chatuhsuvarna ’ as a Baliuvrlhi compound, having the collective force, and hence ex­ plained the verse as prescribing three fines ; the meaning being that the fine is to consist of ‘fou r suvarnas,’ and ‘ six niskas 5 • so that ten niskas come to he indicated.</p>
+<p>But for the purpose of making the compound a Bahuvrihi, it would he necessary to fasten the sense of possession on to that of association.</p>
+<p>Bor mere association with ‘ variegated cows ’ does not make Devadatta a ‘ Chitraguh ’ (which is a Bahuvrihi compound meaning possessing variegated cows).</p>
+<p>If the fines are to he taken as three distinct ones, then the only construction possible is to take the three as constituting a single penalty.</p>
+<p>The penalty here prescribed is alternative to * banishment ’ (prescribed in the preceding verse).— (220)</p>
+<p>VERSE CO XXI T h i s i s t h e l a w o f p u n i s h m e n t w h i c h t h e k i n g s h a l l</p>
+<p>FOLLOW</p>
+<p>THE</p>
+<p>CASE</p>
+<p>THE BKEAKEKS OF COMPACTS</p>
+<p>C ASTE-FED EltATIO N S.— (221)</p>
+<p>R E LA T IN G TO V IL L A G E S A N D</p>
+<p>Bhasya.</p>
+<p>‘ Caste-federations ’— federations of various castes, or of men belonging to the same caste;—those who break compacts relating to these federations.</p>
+<p>This verse sums up the section ;— (221) .vs^y</p>
+<p>XXXVIII.</p>
+<p>Rescission of Sale.</p>
+<p>VERSE CCXXII I f, a f t e r h a y in g bou gh t o r sold a n y t h in g , one shou ld</p>
+<p>REPENT OF</p>
+<p>HE 1IAY</p>
+<p>RETURN</p>
+<p>TAKE</p>
+<p>BACK</p>
+<p>THAT</p>
+<p>THING W ITH IN TEN D AYS.— (222)</p>
+<p>Bhasya.</p>
+<p>In the case of goods whereof buying and selling are constantly going on, which do not deteriorate, either in quan­ tity or in quality or in price—such, for instance, as vessels of copper, tin and other metals,— whose value remains constant,— if it has not been brought into use, it can be returned or taken back within ten days.</p>
+<p>When such things as fruits and flowers, which cannot last long, have been bought at fairs and such gatherings, the ‘repentance’ should be at the same moment, or on the same day, or the next.</p>
+<p>After that, if the purchaser repents— 1 this thing I have bought is of no use to me,’— then he should return it within ten days. Similarly, if the repentance is on the part of the seller— ‘ I have not done well in selling the thing,’— then the buyer should be made to return it to him.</p>
+<p>The period here allowed is for the case of persons inhabit­ ing the same place.</p>
+<p>In the case of parties belonging to different places, the returning must be done at the very time of the purchase.</p>
+<p>Some people hold that the rule here laid down pertains to such goods as cattle, laud and the like, and not to clothes and such articles.</p>
+<p>another Smrti, a different rule has been laid down in regard to the buying and selling.</p>
+<p>Narada says as follows :— ‘ Having bought a merchandise for a certain price, if one thinks that he has not done well in buying it, he should return it, unharmed, to the seller, on the same day ; if he return it on the second day, the buyer should suffer the third part of the price paid ; on the third day, he loses the double of the third part, and on the fourth day the thing must remain with the buyer ’— (Narada 9. 2-3).</p>
+<p>Anything that is laid out for sale is called ‘ merchandise,’ by selling which the seller gets a price, with which he buys something else, and thus makes a living for himself.</p>
+<p>Such an article is spread out in the market hv the trader.</p>
+<p>Now from the use of this particular term in the text of Narada, it is clear that something very special is meant ; for, other­ wise, the text quoted would mean the same thing as the foregoing text— ‘ Having bought a thing at a certain price, etc.’ (Narada 9.1).</p>
+<p>Now the question arises—What is this something special that is meant?</p>
+<p>Our answer is as follows :—The rule laid down by Narada is meant to be applicable to the case where the article, even after being bought, still continues to remain ‘ merchandise,’ in the sense that it is laid out for sale by the tradesman who bought it from a fellow-trader only for selling it on his own account—i.e., cases mutual transactions among tradesmen themselves; while the rule propounded by Manu is meant to apply to all other cases.</p>
+<p>Such is the explanation given by some people.</p>
+<p>Now, what is the right view on this point ?</p>
+<p>In each individual case, one should act according to the nature of the article concerned, or according to local usage. Thus it is that we find such practices as the trying of the pace of a horse, the applying of the goad to the elephant, the dis­ cussion of the nature of sales effected and so on.</p>
+<p>In the text of Narada quoted above, the term ‘ unharmed ’ means not spoilt or destroyed,</p>
+<p>In the case of ‘ deposits ’ in the shape of cloths and such things, the depositor receives the value of only that part of it which has been spoilt, and the rem­ nant he takes back all right.</p>
+<p>While in the case of ‘ sales,’ even the slightest harm makes the buyer liable to pay the whole price.— (222)</p>
+<p>YEESE CCXXIII BET AFTER TEN DATS, HE SHALL NEITHER RETURN NOR TAKE</p>
+<p>IT BACK ; HE WHO TAKES IT BACK, AS WELL AS HE WHO</p>
+<p>RETURNS IT, SHOULD BE FINED BT THE KING SIX HUNDRED.</p>
+<p>— (223)</p>
+<p>Bhasya.</p>
+<p>After ten days there can be no ‘ rescission of the sale.’</p>
+<p>If the buyer does repent of the transaction and applies to the king for its rescission, he should be firnd six hundred</p>
+<p>‘ He shall not return it.’— This prohibition is not put forth with a view to any transcendental result; all that is meant is that such is the established rule,— that after ten days the buyer should not be forced, against his wish, to give up the article, nor should the seller be forced to take it back. that there is nothing wrong if the returning and taking back are done amicably by mutual understanding.— (223)</p>
+<p>VERSE CCXXIV I f A MAN GIVES A DEFECTIVE DAMSEL, WITHOUT MENTIONING</p>
+<p>THE</p>
+<p>DEFECTS,</p>
+<p>SHOULD</p>
+<p>PUNISHED BT THE KING</p>
+<p>HIMSELF WITH A FINE OF NINETY-SIX ‘ PANAS.’— (224)</p>
+<p>Bhasya.</p>
+<p>When a maiden happens to be defective, but she is not described as being so, to the bridegroom, and is given to him without disclosing her defects— then, on these becoming known, the king shall punish the giver. •• v ,v— yy .-^5^ The term ‘ himself ’ is meant to indicate the gravity of the offence.</p>
+<p>Such circumstances in connection with the girl as may be detrimental to morality, to progeny, and to capacity in general are to be regarded as her ! defects ’ ; e.g., such diseases as consumption and the like, loss of virginity and so forth.</p>
+<p>The punishment in this case is to be either what is laid down in the present text, or that prescribed above, under 205. — (224)</p>
+<p>VERSE CCXXV I f a m a n , th r o u g h m a l ic e , ste a k s of a m a id e n as e not</p>
+<p>A V IR G IN ’ HE SHOULD RECEIVE THE PUNISHMENT OF ONE</p>
+<p>HUNDRED, IF UNABLE TO PROVE HER IM PU R ITY.---(225)</p>
+<p>Bhaqya.</p>
+<p>‘ Not a virgin’ —i.e., one who has already had sexual intercourse.</p>
+<p>If a man speaks of a maiden as such, but is unable to prove her guilt, he should he fined one hundred coins.</p>
+<p>Others have held the view that, in view of the fact that the penalty prescribed is too small in comparison with the seriour nature of the defamation, the text should be taken as referring to the actual utterance of the exact words ‘ not a virgin: 5 specially as we cannot get over the significance of the particle ‘ iti’ (‘ as ’) ; —the sense thus being that the man is to be fined one hundred, only when he actually defames the maiden as a ‘ non-maiden.1</p>
+<p>“ What difference does this make ? ”</p>
+<p>The explanation is as follows :—When the man defames the maiden as a 1 non-virgin,’ if he is asked—‘ How is she a non-virgin ? ’—and he replies— ‘ she is immodest, cruel, and prone to using obscene language,— all which is not proper for virgins,’—but cannot prove it, then it is that he is to be fined only one hundred,— i.e., when all that he alleges is the ■ ■^''absence in the girl of such qualities as should he present. in all maidens (and does not accuse her of having actually lost her virginity).</p>
+<p>Or, the term ‘ virgin ’ may he taken as denoting juniority o f age ; and the meaning of the text explained as follows :— When a man is seeking a certain girl in marriage, if some one should come and tell him behind the hack of the girl’s rela­ tions—‘ that girl is not a maiden, she is too young— or too old,’— then the guardian of the girl complains to the king— ‘ my girl is extremely handsome and this man is maligning her to the prospective bridegroom, because he is himself desirous of having her ’ ; thereupon if the defamer is proved guilty,—as he is, when he is found to have made the allega­ tions when the girl was actually of the right age,—then he is fined ‘ one hundred.’—-(225)</p>
+<p>VERSE CCXXVI TH E M ARRIAGE-RITU AL TEXTS</p>
+<p>ARE</p>
+<p>APPLICABLE</p>
+<p>VIRGINS</p>
+<p>ONLY, AND NOWHERE AMONG MEN, TO NON-VIRGINS ; AND</p>
+<p>THIS</p>
+<p>BECAUSE</p>
+<p>THESE</p>
+<p>LATTER</p>
+<p>ARE</p>
+<p>EXCLUDED</p>
+<p>PROM</p>
+<p>RELIGIOUS ACTS.---- (2 2 6 )</p>
+<p>Bhasya.</p>
+<p>‘ Panigrahana ’ is marriage, the taking of a wife ; in con­ nection with the ritual of marriage, there are certain mantra-texts— such as ‘ kanya agnimayaksata, etc.’ (‘ the virgin offered a sacrifice to Agni ’)— which indicate that it is virgins alone that can undergo the ceremonies of marriage.</p>
+<p>In fact, the very injunction of marriage itself says— ‘ one, should marry a virgin,’ and it is this that is reiterated in the mantra-texts; • and the mere fact of the term ‘ virgin,’ being found in these mantra-texts could not he regarded indicative of the restriction of marriage to virgins only;</p>
+<p>and this for the simple reason that mantra-texts, by their very nature have no injunctive force. .: 'The same idea is further emphasised by means of a nega­ five assertion— ‘ and nowhere among men, to non-virgins’— That is, in no Yedic text is marriage with a non-virgin found to be mentioned.</p>
+<p>‘ Excluded from religious acts’— In as much as such girls would not be entitled to help in the performance of the Agnihotra and other rites, or in the proper begetting of children, they are not fit for being married.</p>
+<p>For this reason, when a man calls a virgin a ‘ non-virgin,’ he should be punished with a heavy fine.</p>
+<p>This is what is meant by the adding of the present verse after what has been said in the preceding one.— (226)</p>
+<p>VERSE C C X X V II T h e m a r r i a g e -t e x t s a r e c l e a r l y c o n d u c iv e to ‘ w i f e - hood</p>
+<p>AND THESE ARE TO BE RECOGNISED BY THE LEARNED AS</p>
+<p>COMPLETED AT THE ‘ SEVENTH-STEP.’— (227)</p>
+<p>JBhasya.</p>
+<p>‘ W ife ’ is consort; and ‘ wife-hood ’ is brought about by the mantras, which are thus ‘ conducive to ’ it.</p>
+<p>That Is, the sacramental rite called ‘ marriage ’ is accomplished by the use of these mantras, in the case of the twice-born castes ; it is not so in the case of the shudra, in whose case no mantras are UBed; though, barring the mantras, all the rest of the proce­ dure is the same.</p>
+<p>It is in this sense that the mantras are indicative of the sacramental rite of ‘ marriage.’</p>
+<p>Of these ‘ mantras,’ the completion, end, is to be ‘ recog­ nised,’— ‘ at the seventh-step.’</p>
+<p>After the ‘ offering of fried grains,’ the bride is made to go round the fire thrice and then move forward seven steps, the words addressed to her beginning with the words ‘ akapadi hhava ’ and ending with ‘ saptapadi hhama’ and when the ‘ seventh step ’ has been thus taken by the bride, there can be no revoking, either on the part of the bride’s father or on that of the bridegroom.</p>
+<p>So that even though she be insane, she has to betaken a s ‘ wife,’ and cannot be abandoned.</p>
+<p>There can be no such ‘ marriage ’ of a girl, who has already had sexual intercourse; and in her case even though the entire procedure, up to the ‘ offering of fried grains ’ may have been gone through, she does not become a ‘ wife.’ that in this case, a revoking, of the bargain is possible, just as in the case of any other commodity.</p>
+<p>Just as the performance of the rites of ‘ fire-laying,’ if done by a Shudra, cannot make the fire ‘ aliavaniya ’ (sacrificial),— or as the performance of the fire-offerings and other details of the marriage-rite does not make it a regular ‘ marriage,’ if the bride happens to be within ‘ sapinda-relationship ’ to the bride-groom. In fact these cases are regarded as transgressions, as is clearly indicated by the following declaration of Y a s h i s t h a ‘ By reason of having gone through the rites the man becomes liable to expiation and the bride becomes unfit for being married to any one else.’</p>
+<p>“ If a man, after having married a girl suffering from a disease conducive to sterility, does not abandon her, what would be the remedy ? ”</p>
+<p>If he has the wish and the capacity, he shall marry another girl; just as in the case of one who has a sharp-tongued wife and whom ‘ he shall give up at once ’ (Manu, 9, 81).</p>
+<p>In a case where, after she has given birth to a son and the man has set up the tire, the wife happens to be attacked by some wasting disease,—the husband shall not have her super­ seded; specially as the circumstances under which supersession is permissible have been strictly enumerated (9.77-85).</p>
+<p>Even then, if some one were to take to another wife, by reason of the unchaste character of his former wife, we could not prevent him.</p>
+<p>In brief then, the rule relating to girls is that,—even though in the case of other commodities, there is rescission, by mutual understanding, even after ten days, there can be no such revoking in the case of girls who hare been married. Even in cases where girls are given in return lor prices paid, &lt;Wi©y-are to be treated as other commodity only until marriage has been performed.</p>
+<p>While in the case of one who is given away in a purely religious spirit, there can be no revoking at all ; so say the texts.</p>
+<p>Though in such cases also, there is revocation,— as declared by Yajnavalkya (I. 65) £ Even though she has been betrothed, the girl may be taken back if a better bridegroom present himself,’— but only till the ‘ seventh step ’ has been taken.</p>
+<p>Once the ‘ seventh step ’ has been taken, the gift cannot be rescinded; and hence there is no revoking in this case; just as there is none in the case of such gifts as the cow and the like.</p>
+<p>When once a cow has been given to a person, the gift cannot be returned and taken back, even by mutual understanding; because the act of giving has been already accomplished at the time that the gift was made.</p>
+<p>So that when once the gift has been accepted, if it were given again to the original giver,— then this would only be an entirely different act of gift, and not the revoking of the former gift. Similarly in the case where both the bride and the bridegroom are possessed of the requisite qualifications, there can be no rescission (of the betrothal), even before the marriage has been performed. While after the marriage has been performed, there can be no abandonment of even a defective bride.</p>
+<p>Though if she happens to be one who has already had intercourse, and is therefore not a ‘ maiden ’ at all,—she may be abandoned; since marriage is enjoined as to be done with a ‘ maiden.’ Marriage stands on the same footing as using ; and just as the cloth that has been used and worn cannot be returned to the seller even within ten days, so the maiden also who has been married cannot be abandoned.</p>
+<p>This subject we shall deal with again under 9, 47.— (227)</p>
+<p>VERSE CCXXVIII W h e n e v e r a n v person s h o u ld h a v e r e p e n t a n c e in r e g a r d</p>
+<p>TO a n t COMPACT THAT HAS BEEN ENTERED INTO— THE KING</p>
+<p>SHALL BRING HIM TO THE RIGHTEOUS PATH, IN THE MANNER</p>
+<p>JUST DESCRIBED,— (228)</p>
+<p>Bhasya.</p>
+<p>The law relating to rescission within ten days is not res­ tricted to transactions among tradesmen ; it is applicable also to compacts relating to wages, interest and other kinds of transaction.</p>
+<p>The repetition of the pronoun in the phrase ‘ /jasmin yasmin ’ indicates that all kinds of transaction are meant to be included.</p>
+<p>This is an example of ‘ extended application.’</p>
+<p>When a compact has been entered into, and the work agreed upon has been commenced, then it is that repentance sets in. When a compact has been entered into verbally, the parties should therefore wait for ten days, to see if there is repentance on either side.</p>
+<p>In a case however where after money has been borrowed on interest, or a priest has been appointed, and the wages have been paid,— if a quarrel arises in regard to the terms of the compact,—then this case does not come within the rule here laid d o w n s o say some people ; on the ground that what has been done cannot be undone.</p>
+<p>This however is not right.</p>
+<p>It is only when a work has been completed that it is regarded as ‘ done,’—and not only when it has been begun ; because the past-participial affix in the term ‘ done’ does not connote commencement (but accomplishment), and there is no ground for rejecting its primary connotation. As for the argument that ‘ what has been done cannot be undone ’ ;—as a matter of fact, even when an act has been done, if there is any obstruction in the way of the due appearance of its effects, it is regarded to be as good as ‘ undone.’</p>
+<p>Tor instance, when the food that has been eaten is thrown out.</p>
+<p>Even in the case of ordinary things of the world, when they are found to be amenable to the rules laid down in the scriptures, promulgation or revocation must proceed on these same scriptural lines.</p>
+<p>Hence even though the things may have become accomplished, there may be revocation.</p>
+<p>Conse­ quently, even after a money-transaction has been completed and the money has been taken home by the borrower, it shall be brought back, if either party shows signs of repentance. If there has been any deterioration or expenditure, these shall be borne by the party concerned, in accordance with the law laid down in the scriptures.</p>
+<p>It is for this reason that some people hold that by merely receiving the loan, the borrower becomes liable to a month’s interest.</p>
+<p>In cases of mortgage also— when things are mortgaged on the understanding that they shall be used for a stipulated time,— the transaction is revoked if there repentance within ten days.</p>
+<p>As regards the appointment of priests, it is like the marriage of girls.</p>
+<p>There can be revocation after ten days only when there had been a com pact; but only if there is another scriptural text bearing on this subject.— (228)</p>
+<p>XXXIX.</p>
+<p>Disputes between Owner and Keeper</p>
+<p>VERSE CCXXIX I AM GOING TO EXPOUND FULLY THE TRUE LAW RELATING TO</p>
+<p>DISPUTES BETWEEN OWNERS AND KEEPERS ARISING</p>
+<p>FROM</p>
+<p>TRANSGRESSIONS REGARDING CATTLE.— (229)</p>
+<p>Bhasya.</p>
+<p>In regard to ‘ cattle ’— such as cows and the like— there may be some ‘ transgressions ’ ; and from those may arise ‘ disputes between their owners and keepers ’ ;— the owner saying— ‘you have destroyed my cow, give her to me ’ ;— on which the keeper retorts— ‘ There was no neglect on my part.’</p>
+<p>The ‘ true law ’— the established rule— that governs such disputes—that ‘ 1 am going to describe fully.’</p>
+<p>This summing up of the sense of the entire section is put forth for the purpose of securing the attention of the audience.— (229)</p>
+<p>VERSE CCXXX R e s p o n s ib il it y fo r the safe k e e p in g d u r in g th e d a y</p>
+<p>RESTS WITH THE KEEPER, AND DURING THE NIGHT, WITH</p>
+<p>THE OWNER, IF IN HIS OWN HOUSE ; IF OTHERWISE, THE</p>
+<p>KEEPER SHOULD BE RESPONSIBLE.----(280)</p>
+<p>Bhasya.</p>
+<p>If there arises any neglect regarding the safe keeping of the cattle, ‘ during the day,’—such as those going to be des­ cribed under 232,— ‘ the responsibility ’—blame— * rests with the keeper ’ ; and he has to bear the blaim V^y, .^fy-. j ) Uri/ng the night,' the blame lies with the owner,— if the animals die while tied up ;— ‘ i f in his house,'— if they have been safely penned in the house by the keeper.</p>
+<p>‘ I f otherwise,'—i.e., if they have not been brought into the house during the night, and have been kept in the pas­ tures,— the blame lies with the keeper.</p>
+<p>The meaning is as follows :— During the time that the cattle are under the charge of the keeper, if they graze in the cultivated field of a man, or if they are killed,— the fault lies with the keeper ; hut if anything happens after they have been made over to the owner, then it lies with this latter.</p>
+<p>As the blame is in connection with non-safety, the term ‘ yoga-ksema,' ‘safety,' should he taken as figuratively indi­ cating its opposite ; just as the epithet ‘ beautiful-eyed ’ is applied to a blind man.— (230)</p>
+<p>VERSE CC XXXI I f t h e h ir e d c a t t l e- k e e p e r is one p a id w it h m il k,</p>
+<p>SHALL, WITH THE OWNER’S PERMISSION, MILK THE BEST</p>
+<p>OUT OF TEN ; THIS SHALL BE THE ‘ WAGES’ OF THE KEEPER,</p>
+<p>IF HE RECEIVES NO OTHER WAGES.— (231)</p>
+<p>Bhasya.</p>
+<p>The author is going to describe the details regarding the ‘ safe keeping' (mentioned in the preceding verse).</p>
+<p>One who ‘ keeps’ the ‘ cattle’ is the ‘ ca ttle-k eep erthe herdsman.</p>
+<p>Sometimes he is engaged on fooding and other kinds of wages, and sometimes on milk. Of these he who is ‘ paid loith milk shall milk the best—varam— out o f ten’ ;— or the ‘ worst,’ ‘ avaram,’— the initial ‘a’ being mixed up with the preceding vowel.</p>
+<p>The wages are to he commensurate with the labour in­ volved in the keeping.</p>
+<p>If the man receives nothing else,— in the shape of subsistence,— he shall take the milk of one cow.</p>
+<p>The exact wages, more or less, of the man shall he determined according to this rate.</p>
+<p>Thus for the work of looking after milch and non-milch cows, heifers, bulls and calves, the owner shall apportion to the keeper sometimes the third, and sometimes the fourth, part of the entire milkproduce.</p>
+<p>This verse is meant only to afford some indication of the subject.</p>
+<p>In fact in each individual case, local custom has got to be followed.</p>
+<p>If the herdsman of the village omits to look after the cattle, with the idea of having his wages fixed beforehand, then he shall not milk one of the ten cows, without having obtained the owner’s permission.</p>
+<p>‘ With the owner’s permission ’ ;—this has been added for the purpose of precluding the possibility of the keeper taking the milk in lieu of the ‘ fooding ’ on which he has been engaged.</p>
+<p>The meaning is that if he milks the cow without the owner’s permission, he shall bb punished.</p>
+<p>‘ This ’— i.e., what has been just mentioned—‘ shall be the wages........i f he receive no other w ages'; i . e this shall he the wages of the keeper engaged ‘ on milk.’</p>
+<p>‘ llired ’— i.e., he who takes up the work of keeping the cattle for the purpose of making a living, and not for acquiring spiritual merit.</p>
+<p>Or, the meaning of the verse may be that “ if the man, entirely out of his own wish, takes the milk of every tenth cow, he shall be regarded as a thief ; but' if he has obtained the owner’s permission, then it becomes his due ‘ wages," and there is nothing wrong.”</p>
+<p>“ But in the case mentioned in the verse also, if the man took the milk without the owner’s permission, he would be doing something wrong.”</p>
+<p>True ; but in this case he would be only liable to punish­ ment, and he would not be a ‘ thief ’ ; while in the other case he would be either a ‘ thief’ or a ‘ misappropriator of a trust.</p>
+<p>This verse should have gone before ; some people read it later on.— (231)</p>
+<p>VERSE C C X X X II T h e k e e p e r a l o n e s h o u l d m a k e good w h a t h a s s t r a y e d,</p>
+<p>OR b e e n d e s t r o y e d w o r m s, k i l l e d b y d o g s, o r</p>
+<p>HAS PERISHED IN AN UNSAEE PLACE,— IF IT WAS LEFT</p>
+<p>WITHOUT HUMAN A ID .— (232)</p>
+<p>Bhasya.</p>
+<p>' Strayed ’— the cattle that has disappeared from sight, and one does not know where it has gone to.</p>
+<p>‘ Destroyed by worms ’</p>
+<p>Worms called ! arshaka ’ enter through the genital ogans of the cow and kill it.</p>
+<p>Billed by doys j this is mentioned only by way of illustration; so that the same rule applies to the case of cattle being killed by jackals, tigers and other wild animals.</p>
+<p>‘ In an unsafe place ’</p>
+<p>such as holes, pits, stony places and so forth.</p>
+<p>All this ‘ the keeper shall make g o o d ‘ i f it has been left without human aid. — The * human aid ’ in such cases would consist in remaining near the cattle and lighting the stick for keeping away wolves and other animals ; and when they are left without all this care.</p>
+<p>In a case where the man, himself on the point of death, is unable to scare away the tiger— or where if the cattle, running fast, happen to fall into a pit, from which it could not he turned back by the keeper, even when he would he following it,— no fault* can lie with the keeper.— (232)</p>
+<p>VERSE C C X X X III B u t THE KEEPER SHALL NOT HAVE TO MAKE GOOD WHAT HAS</p>
+<p>BEEN TAKEN AWAY BY THIEVES OPENLY,— IF HE INFORMS</p>
+<p>HIS OWN MASTER OF IT AT THE PROPER PLACE AND TIME.</p>
+<p>— (233)</p>
+<p>Ve r s e c c x x x i v : o w n e r a n d k e e p e r</p>
+<p>2 8 3 ^ “ *</p>
+<p>Bhasya.</p>
+<p>‘ Openly ’—publicly, with beat of drums ;— when the cattle is thus taken away by thieves, the keeper is not made to pay for it.</p>
+<p>The term ‘ openly ’ is meant to indicate the helplessness of the keeper;</p>
+<p>the sense being that in a case where there are a large number of thieves, and they have taken away the cattle by force,— the keeper is let o ff; specially if he ‘ at the proper time— i.e., immediately— informs the master,—‘ at the proper place’—i.e., wherever the master may happen to be.</p>
+<p>“ But how could the man know whether the master was on the spot or at his house ? ”</p>
+<p>There is no force in this ; even in a case where the master is not on the spot, some substitute of his is bound to be there, who would inform the king or his officer and would have the thieves pursued.</p>
+<p>‘Bis own ’ ;—this has been added for the purpose of pre­ cluding the possibility of the information being given directly to the king. The keeper’s own master could make every effort to recover his property— on being informed by the keeper;— not so the king ;—and further, it would be extremely difficult for the keeper to convey any information to the king directly.</p>
+<p>If the keeper gives the information after the thieves have gone away after taking the cattle,— the blame would lie with him.— (233)</p>
+<p>VERSE CCXXXIV O n the d e a th op the a n im a l s, he s h a l l m a k e over to the</p>
+<p>OWNER</p>
+<p>THEIR</p>
+<p>EARS,</p>
+<p>SKIN,</p>
+<p>TAIL-HAIRS,</p>
+<p>BLADDER</p>
+<p>AND</p>
+<p>TENDONS AND THE CONCRETE BILE, AND ALSO POINT OUT</p>
+<p>THEIR MARKS.— (234)</p>
+<p>Bhcisya.</p>
+<p>When, on the expiry of their lives, the animals have died, the ears and other limbs should be made over to the owner. .&lt;5--' The ‘ concrete bile ’ is a powder obtained from the horns of cows.</p>
+<p>1 B ladder’—is a particular part of the body.</p>
+<p>‘ Marks ’— such as * cleft ears ’ and the like, which serve to distinguish the animals;— these should be pointed out.</p>
+<p>In this manner, does the keeper become absolved from blame.</p>
+<p>By seeing the marks the particular animal becomes identified.— (234)</p>
+<p>VERSE C C X X X V W h e n g o a t s a n d s h e e p h a v e b e e n s u r r o u n d e d b y w o l v e s,</p>
+<p>AND THE KEEPER DOES NOT COME FORWARD,— IF THE WOLF</p>
+<p>FORCIBLY KILL ANY, THE BLAME SHALL LIE WITH THE</p>
+<p>KEEPER.— (235)</p>
+<p>Bhasya.</p>
+<p>‘ Goats and Sheep,'— ‘ Sheep ’ also includes the wild goat.</p>
+<p>When these have been ‘ surrounded by wolves ’— jackals and the rest— and they are not killed outright at the very first onset,—so that there is tipie to come forward and rescue the animals,—and yet ‘ the keeper does not come forward ’— to rescue them ; under such circumstances, if the wolf should ‘ forcibly kill any,’— the blame lies with the keeper.</p>
+<p>That is, he should be made to make it good to the owner, and also perform an expiatory rite.</p>
+<p>Cows are large animals, and hence cannot be ‘ surrounded by jackals, etc.; hence the present verse has specified ‘ goats and sheep ’ ; it does not follow that the rule applies to these animals only;</p>
+<p>so that this same rule applies to the case of young calves also.— (235)</p>
+<p>Ve rse c c x x x v ii : o w n e r a n d k e e p e r</p>
+<p>VERSE C CXXXVI V HEN HOWEVER, THEY ARE GRAZING TOGETHER IN THE FOREST,</p>
+<p>DULY PROTECTED,----IF A WOLF</p>
+<p>POUNCES UPON ONE AND</p>
+<p>KILLS IT,— THE KEEPER IS NOT TO BLAME.— (236)</p>
+<p>JBhasya.</p>
+<p>In the preceding verse the dual number in ‘ ajaviJce ’ (‘ goats and sheep ’) is based upon the fact that iico kinds of animals are meant ; though in reality, being a copulative compound the names of</p>
+<p>‘ animals,’</p>
+<p>it should have taken the singular ending.</p>
+<p>In the present verse we have the feminine plural, in consideration of the individual animals concerned.</p>
+<p>‘ Duly protected,' ‘ together ’</p>
+<p>kept together, flocked in one place ; having their movements hitherto duly checked ;__ while grazing in the forest, before the eyes of the keeper;__ if a wolf should suddenly emerge out of a thicket and pounce upon and kill one of them;— in tins case the keeper is not to be blamed.</p>
+<p>Because it is absolutely impossible for a man to shut out every little opening in the forest, consisting as it does of endless trees and thickets and creepers; and wolves • are always on the lookout for such openings.</p>
+<p>The addition of the term ‘ together ’ shows that if they are allowed to roam about long distances, then if any is killed, the blame does lie with the keeper.</p>
+<p>The animals are in the hands of the keeper; so that if they come to harm through his carelessness, it should be made good by the keeper himself. It is for the purpose of making this simple fact easily under­ stood that the author has had recourse to these detailed assertions.— (236)</p>
+<p>VERSE CCXXXVII A r ou n d th e v il l a g e t h e r e sh ou ld be a pastu re-g r o u n d,</p>
+<p>FOUR</p>
+<p>HUNDRED ‘ b o w s ’ OR THREE ‘ STICK-THROWS ’ ( in w id t h );</p>
+<p>BUT</p>
+<p>THREE</p>
+<p>TIMES THAT SPACE AROUND THE t o w n .— (237)</p>
+<p>Bhasya.</p>
+<p>T h e 4 b ow ’ is fo u r cu b its in le n g th ; fo u r h u n d red su ch ‘ h ow s.’</p>
+<p>‘ Around ’— on the fo u r</p>
+<p>4 o f the village,’— the sides, ‘pasture-ground ’ sh all be re s e r v e d;</p>
+<p>th a t is, th is m u ch o f<sup id="fnref:p41-1"><a class="footnote-ref" href="#fn:p41-1">2</a></sup><sup id="fnref:p41-2"><a class="footnote-ref" href="#fn:p41-2">3</a></sup><sup id="fnref:p41-3"><a class="footnote-ref" href="#fn:p41-3">4</a></sup><sup id="fnref:p41-4"><a class="footnote-ref" href="#fn:p41-4">5</a></sup></p>
+<p>VERSE CCXL : OWNER AND KEEPER xi%3 .•«fiy</p>
+<p>Bhdsya.</p>
+<p>‘ Enclosure ’—is the name given to a fencing of thorns and twigs that is put up round fields and gardens for the preventing of the entrance of cattle ; in some places this is called ‘ partiikai’</p>
+<p>The height of this enclosure should he such that the camel shall not look over it.</p>
+<p>“ Is the accusative ending in ‘ yam,' ‘ which,' used in the sense of the Instrumental?”</p>
+<p>Our answer is—no.</p>
+<p>“ How then would be the camel not see the enclosure ?”</p>
+<p>If it is very high, its other side being not visible, the enclosure is as good as not seen.</p>
+<p>All the openings should also be closed,— such openings as can be entered by the head of the dog or the hog; i.e, the gaps that may be of the size of the head of these animals: the sense is that every effort should be made so that their head may not be thrust in.— (239)</p>
+<p>After the enclosure has been set up—</p>
+<p>VERSE CCXL I f c attle a t t e n d e d b y th e k e e p e r be fo u n d in a n en closed</p>
+<p>FIELD, ON</p>
+<p>THE</p>
+<p>ROAD-SIDE OR NEAR THE VILLAGE, THE</p>
+<p>KEEPER</p>
+<p>SHOULD</p>
+<p>FINED</p>
+<p>HUNDRED; BUT</p>
+<p>CATTLE</p>
+<p>WITHOUT A KEEPER SHALL BE DRIVEN OFF.— (240)</p>
+<p>Bhasya.</p>
+<p>‘ In an enclosed field, either the road-side, near the village,'— within the pasture-ground ;— the term ‘ anta ’ means near;—if the cattle should eat the crops,— and the keeper be on the spot,— then should ‘ be fined a hundred'-, since no fine could be imposed upon the cattle; so also when the keeper is close by, he is too much engrossed in his family-affairs, and does not send any hired person to see to the cattle,</p>
+<p>Cattle without a keeper ’ should be ‘ driven off” with a stick or some such thing; and they shall not be punished. ‘ Cattle without a keeper ’ that are meant here are such calves as have been set free in connection with certain religious rites. (These belong to no one).</p>
+<p>In the case of other cattle roaming about without a keeper, punishment shall be inflicted upon the owner.</p>
+<p>Or, we may read ‘ apctrivfta,’ ‘ unenclosed’ ‘ unfenced,’ for ‘ parivrta’ ‘ enclosed,’ and ‘ sapala ’ may be taken as standing for ‘ the owner along with the keeper’— the compound ‘ sapala’ meaning a party other than the one denoted by the terms of the compound, i.e., one along with the keeper— and the question arising ‘ who is to be punished in this case ? ’— the answer is that both the owner of the field and the keeper of the cattle should he punished ;— the owner being punished for the fault of having cultivated the field near the road-side and not fencing it; if it had been fenced, how could the crops have been eaten ?</p>
+<p>‘ Cattle without a keeper ’— which may have strayed from the herd— should be driven off. Says Gautama (1 2 .2 1 )— ‘ When there is an unfenced field on the road-side,.punishment shall be inflicted on the keeper and on the cultivator of the field.’— (2 4 0 )</p>
+<p>VERSE CCXLI I n t h e case oe o t h e r f ie l d s , t h e c a t t l e - k e e p e r s h o u l d be</p>
+<p>FINED A ‘ PANA ’ AND A QUARTER ; AND IN ALL CASES THE</p>
+<p>CROP</p>
+<p>SHALL</p>
+<p>MADE</p>
+<p>GOOD</p>
+<p>THE OWNER OF THE</p>
+<p>FIELD ; SUCH IS THE ESTABLISHED RULE.— (2 4 1 )</p>
+<p>Bhasya.</p>
+<p>In the case of ‘ other field s’--i.e., other than those on the road-side or near the village ;—if the crops are eaten, the fine shall be a ‘ puna and a quarter ’</p>
+<p>“ The fine should he a small one, in the case of a field close by, as compared to that in the case of one that can be . reached after traversing a long distance, or which is situated outside the village.</p>
+<p>In the latter case the punishment should he heavy.</p>
+<p>For in this case there can be no excuse for the cattle being allowed to enter the field.”</p>
+<p>There is no force in this; if a heavy fine were not inflicted in the case of fields close by, then every day, when the cattle would be going out or coming in, they would destroy all the fields near the village; while if there is a heavy fine imposed, people would he afraid of it and would take special care to keep them away.</p>
+<p>In the case of remoter fields, it is only seldom that cattle are taken to graze so far for the sake of some particular kind of grass ; hence only a slight fine has been prescribed in this case.</p>
+<p>In the case of these fields also, cattle without a keeper should be driven off.</p>
+<p>In all cases the loss to the owner of the field has to be made good, the exact amount being determined by experts.</p>
+<p>‘ Ksetrika ’ is one who has possession o f the field ; the word being formed with the affix ‘ thak' the original term ‘ ksetra’ belonging to the ‘ vrihyadi ’ group.</p>
+<p>‘ Such is the established rule’— laid down on the subject.</p>
+<p>The use of the phrase ‘ in all cases ’ indicates that in the case of cattle without a creeper also, the loss has to be made good to the owner of the field by the owner of the cattle.</p>
+<p>Though the term ‘ cattle' ‘ pashu,’ includes all such animals as the buffalo, the goat, the sheep, the camel, the ass and so forth,—yet, on the strength of the words of another Smrti, it is restricted to cows only.</p>
+<p>Gautama (12.24-25) prescribes other fines in the case of animals other than the cow— ‘ In the case of the horse and the buffalo, the fine is to be ten, while in that of goats and sheep two each.’— (241)</p>
+<p>VERSE CCXLII B ut M anu u as d e c la r e d t h a t no pu n ish m e n t sh all be</p>
+<p>INFLICTED UPON A COW WITHIN TEN DAYS OE ITS CALVING,</p>
+<p>OR BULLS OR</p>
+<p>DEDICATED</p>
+<p>CATTLE,— WHETHER</p>
+<p>WITH</p>
+<p>WITHOUT KEEPERS.— (242)</p>
+<p>Bhasya.</p>
+<p>The present verse lays down exception to what has been said above.</p>
+<p>Since the text speaks of the ‘ cow,' it follows that, in the case of other animals, such as the buffalo and the like, the wrong? done is cognisable.</p>
+<p>The term ‘ vysah’ stands for bulls.</p>
+<p>‘ Dedicated cattle’— such cattle as have been selected by a sacrificer for being used at an impending sacrificial perform­ ance.</p>
+<p>Or the term ‘ deva ’ may stand for the images of Visnu, Shiva or other Gods installed within brick-structures; and such ‘ cattle ’ as may have been presented to these 1 Gods ’ would be called ‘ dedicated cattle’ ; as in such cases there would be a relation of possession and possessed between the ‘ Gods ’ and the ‘ cattle.’</p>
+<p>What is declared here pertains to such cattle as serve as ornaments of temples ; and not to those that are only brought there for the purpose of their milk being offered to the temple.</p>
+<p>Because in this • case of the latter, it is the keepers that offer the milk to the Gods, and hence are the ‘ owners ’ of the cattle ; so that these have to be regarded as on the same footing as other owners.</p>
+<p>On the other hand, those that serve as ornaments to the temple have been presented to the temple, and as such come to be regarded as being ‘ dedicated cattle.’</p>
+<p>Some people hold that the term 1 vrsah ’ stands for such bulls as have been let off, in connection with the ceremony of Vfsotsarya.</p>
+<p>Such cattle—whether they be * with keepers,’ or not belong­ ing to any one and hence ‘ without keepers’— are not to be penalised.— (242)<sup id="fnref:p45-1"><a class="footnote-ref" href="#fn:p45-1">6</a></sup></p>
+<p>Blidsya.</p>
+<p>If there has been some ‘ transgression ’— fault— on the part of the farmer himself, in connection with his farm,— such as untimely sowing, sowing of unripe seed, damage to the crops by his own cattle, harvesting before ripening, and so forth,— then the man should be fined ten times the amount of the king’s share.</p>
+<p>If without the farmer’s knowledge, the wrong has been done by the servants employed by him— in the shape of nightwatchers and others,— then these servants shall be fined half the aforesaid amount.</p>
+<p>The construction is— ‘ atyaye ksetriyasya dandah.’</p>
+<p>This has been set forth here in the present context, because it deals with cultivated fields.— (243)</p>
+<p>VERSE CCXLIV T h is is t h e r u l e t h a t t h e b ig h j e o h s k in g s h a l l o b s e r v e,</p>
+<p>IN THE CASE OF TRANSGRESSIONS BY OWNERS, BY</p>
+<p>CATTLE</p>
+<p>AND BY THE KEEPERS.— (244)</p>
+<p>Bhasya.</p>
+<p>This verse is easily intelligible.— ,244)</p>
+<p>(J) Disputes regarding Boundaries.</p>
+<p>VERSE CCXLV W h en a d is p u t e r e g a r d in g b o u n d a r ie s a r is e s b e tw e e n</p>
+<p>TWO VILLAGES, THE KING SHALL SETTLE THE BOUNDARY</p>
+<p>DURING THE MONTH OF JYESTHA, WHEN THE LANDMARKS</p>
+<p>ARE DISTINCTLY PERCEPTIBLE.----(2 4 5 )</p>
+<p>Bhaqya.</p>
+<p>‘ Dispute regarding boundaries'—i.e., dispute on account; of boundary ; the particle ‘ prati ' being a preposition, governs the accusative, according to Panini 1. 4. 90: specially as the cause thing also can spoken of as its characteristic feature.</p>
+<p>4 Boundary,— the limit of villages, their division, the exact determination of their extent.</p>
+<p>4 Shall settle i t '— decide it,— ‘ during the month o f Jyestha.'</p>
+<p>The text adds the reason why the boundary should be settled during this particular month</p>
+<p>1 when the land-marks are distinctly perceptible.'—Boundary-marks are going to be described below ; such as those consisting of clods of stone or things of that kind, and also thickets of grass and the like. Before the advent of the said month, while grass is growing on all sides, no difference could be perceived between grounds marked by a stone-piece and other grounds.</p>
+<p>When however, the boundary is marked by a piece of stone, if no grasses are visible, then the boundary is easily determined.</p>
+<p>Similarly in cases where demarcation has been done by creepers and thickets, the boundary should be settled before the advent of spring; for when trees and creepers are burnt down</p>
+<p>292 x , ‘7 VERSE CCXLVII : DISPUTES REGARDING BOUNDARIES forest-fires d u rin g the sp rin g, distin ction could perceived.</p>
+<p>In as much as the text has put forward a reason for settling the dispute during a certain month, it is to be concluded that in a case where the marks are easily perceptible, the king should not wait for any particular month, thereby affording time to the parties concerned.</p>
+<p>It is only for the purpose of finding the necessary marks thal one need wait for any particular month.</p>
+<p>This is the sole purpose served by the mention of the month of Jyestha.— (245)</p>
+<p>VERSE CCXLVI H e SHALL PLAN ! BOUNDARY-TREES,— SUCH AS THE N y AGKODHA,</p>
+<p>THE ASHVATTHA, THE</p>
+<p>KlMSHUKA,</p>
+<p>THE</p>
+<p>Sh ALMALT, THE</p>
+<p>Sa l a a n d t h e T a l a ,— as also p l a n t s w it h m il k y j u ic e.</p>
+<p>-(2 4 6 )</p>
+<p>Bhasya.</p>
+<p>&lt; Padapct ’ is plant.— ‘ Plants with milky-juice '— such as the Arka, the Udimbara and the like.</p>
+<p>These trees are long-lived; hence they should be planted on boundaries ; but never in the midst of the village.</p>
+<p>If they were planted elsewhere also, they could not. be sure indicatives of boundaries.— (246)</p>
+<p>VERSE CCXLVII A lso t h ic k e t s, bam boos of v a r io u s k in d s, th e S h a m i-t r e e,</p>
+<p>CREEPERS AND MOUNDS, REEDS AND KUBJAKA</p>
+<p>THICKETS;</p>
+<p>tubes s h a l l not be o b l it e r a t e d .— (247)</p>
+<p>Bhasya.</p>
+<p>• Thickets'—shrubs growing together in a compact form.</p>
+<p>‘ Bamboos'—ie., such trees as the Casia histula and the like; as there are many varieties of these, the text has added the epithet ‘ o f various kinds.'</p>
+<p>’•— tendrils; those species of grass that have Ibng-ex,tending roots.</p>
+<p>‘ Mound'—is an artificial raised grass-plot.</p>
+<p>The</p>
+<p>Kubjaka being a 1 thicket ’ (already mentioned before), it has been specially singled out, on account of its importance.— (247)</p>
+<p>VERSE CCXLVIII T a n k s, w a t e r -r e s e r v o ir s, ponds a n d f o u n ta in s sh ou ld be b u il t on b o u n d a r y -l in e s ; as also t e m p l e s.— (248)</p>
+<p>Bhasya.</p>
+<p>‘ Tanks ’— large reservoirs of water.</p>
+<p>‘ Ponds ’— pools.</p>
+<p>‘ Water-reservoirs ’— wells and the like.</p>
+<p>* Fountains ’— plots of ground from which small quantities of water trickle out.</p>
+<p>‘ Temples'— houses for the worshipping of Yaksas and other demi-gods.</p>
+<p>All these are such marks as are publicly visible; and cannot be easily obliterated; specially as the destroying of these entails a great sin ; and further, since all men desiring to fetch water, and to visit the deity in the temple, are constantly on the spot, the boundary-line becomes well known to witnesses.— (248)</p>
+<p>VERSE CCXLIX. H e sh all also set up h id d e n b o u n d a r y -m a r k s,— se e in g th a t in the w o r ld t h e r e a r e con stan t tr espa sses, du e to th e ig n o r a n c e of b o u n d a r ie s am o n g m e n .— (249)</p>
+<p>Bhasya.</p>
+<p>1 Other hidden marks’— such as dry cowdung and the like.</p>
+<p>These the king shall set up when he is planning out new villages.</p>
+<p>In this manner, the boundary is never obliterated; other­ wise outward marks might become obliterated by some cultivator ploughing the plot.— (249)</p>
+<p>VERSE CCL -A.S ALSO, SI ONES,</p>
+<p>BONES, COW S HAIR,</p>
+<p>CHAFF, ASHES,</p>
+<p>POT­</p>
+<p>SHERDS, DRV</p>
+<p>COWDUNG, BRICKS, CINDERS, PEBBLES, AND</p>
+<p>SAND. — (250)</p>
+<p>B/iasya.</p>
+<p>‘ Ka rlsa, ’— dry cowdung.</p>
+<p>‘ Cinders’— pieces of wood half-burnt.</p>
+<p>Stones and ‘ pebbles ’—hardened pieces of clay.</p>
+<p>‘ Potsherds ’— pieces of broken jars.— (250)</p>
+<p>VERSE CCLI O l’HER</p>
+<p>SUCH-LIKE</p>
+<p>THINGS</p>
+<p>WHICH</p>
+<p>THE</p>
+<p>EARTH</p>
+<p>MAY</p>
+<p>NOT</p>
+<p>EAT UP IN TIME,</p>
+<p>THESE HE</p>
+<p>SHALL SECRETLY SET UP ON</p>
+<p>JUNCTIONS OF BOUNDARIES.— (251)</p>
+<p>Bhasya.</p>
+<p>The { thicket and other things have been mentioned only by way of illustration ; and not for the purpose of excluding other things; since such trees as the Khadira, the Sara, the Kalanjana and so forth,—as also things similar to the<sup id="fnref:p50-1"><a class="footnote-ref" href="#fn:p50-1">7</a></sup><sup id="fnref:p50-2"><a class="footnote-ref" href="#fn:p50-2">8</a></sup></p>
+<p>VERSE CCLII t h e se s ig n s s h a l l t h e k in g d e t e r m in e t h e b o u n d a r y</p>
+<p>BETWEEN TWO CONTENDING PARTIES ; AS ALSO</p>
+<p>LONG-</p>
+<p>CONTINUED</p>
+<p>POSSESSION</p>
+<p>AND</p>
+<p>PLOWING</p>
+<p>STKEAMS</p>
+<p>WATER.— (252)</p>
+<p>Bhasya.</p>
+<p>When there is a dispute between two persons, inhabitants of two villages, the boundary is ascertained by means of the above-mentioned marks.</p>
+<p>‘ Long-continued possession ’ ;— i.e., possession whose begin­ ning cannot be traced, and not only ‘ possession ’ for three generations-, the validity of the latter having been rejected above, under verse 149 ; and also because th &gt; boundary of a village being public property, it is quite possible for encr oachments being ignored for three generations.</p>
+<p>Some people read verse 149 without the mention of ‘ boundary3; according to these, the validity of ‘ possession’ as a proof is established in all cases ; and yet it has had to be reiterated here, because, in view of the enumeration of the proofs of boundary, it might be thought that ‘ possession’ is not a proof at all.</p>
+<p>“ What is the stream o f water that is mentioned as an indication of the boundary ? ”</p>
+<p>Just as in the case of new settlements, other various boundary-marks are set up, in the same manner, a flowing water-canal also should be built.</p>
+<p>Or, the meaning may be that when a stream of water divides two villages, if, in one part of the village, that stream of water is found to be recognised, as the boundary, and there is dispute in another part,—in this case, the stream should be accepted as the indicative of the true boundary in the latter case also.</p>
+<p>Or, this may be taken as referring to a very large village; the sense being that when a village is located on one side of a river, it cannot be open to any inhabitant of the other bank to assert that he has his lands in the village on the opposite side also.</p>
+<p>Or, the meaning may he that even when a certain part of a village has been cut off by a running stream, that same stream shall continue to serve as the boundary between the two villages,— provided that the portion cut off is a small one.— (252)</p>
+<p>ArERSE CCLIII I f , e v e n on t h e in s p e c t io n of t h e MARKS, t h e r e sh o u ed be</p>
+<p>A DOUBT, THE SETTLEMENT OF THE DISPUTE REGARDING</p>
+<p>BOUNDARIES SHALL BE ENTIRELY DEPENDENT UPON WIT­</p>
+<p>NESSES.— (253)</p>
+<p>Bhasya.</p>
+<p>“ How can there be a doubt, when the marks are there ?”</p>
+<p>If some one were to come and secretly remove the hidden marks to another place, this would give rise to un­ certainty.</p>
+<p>And as for the open public marks— in the shape of the Nyagrodha and other trees,— it is not that these trees are to be found on boundaries only ; as a matter of fact, they grow in other places also. It is for these reasons that the said marks are not always reliable, and hence doubts are likely to arise.</p>
+<p>In a case wheie there is no possibility of such invalidating circumstances, the marks themselves are sufficient proof.</p>
+<p>‘Dependent upon witnesses,’— i.e., due to witnesses.</p>
+<p>The settlement, ascertainment, is such as has the witnesses alone for its basis.</p>
+<p>The meaning of the verse is that in cases where the marks are doubtful, or where there are no marks at all, the dispute regarding boundaries can be settled only by oral testimony.— (253).<sup id="fnref:p52-1"><a class="footnote-ref" href="#fn:p52-1">9</a></sup></p>
+<p>Bhasya.</p>
+<p>Though a village contains innumerable inhabitants, yet, as a rule, only two men—-one from each of the two villagesbecome parties to boundary-dispute; and it is in the presence of these two men, as also in that of ‘ an assembly o f villagers’— i.e., a concourse of the inhabitants of the two villages,— that</p>
+<p>‘ witnesses regarding boundaries should questioned.’</p>
+<p>At the time that witnesses are being examined, all the villagers should be present as interested in the case; and it is not open to either of the two persons to say— ‘ the dispute is between us two persons, why should these men remain here ? ’</p>
+<p>Or, the meaning may be, that, when a few very old inhabi­ tants the neighbouring villages have been called as witnesses, it is necessary that other inhabitants also of those villages should be present; since the latter would have heard of the exact boundaries from the older people, so that, if examined in their presence, the witnesses would not lie.</p>
+<p>‘ Boundary-murks’— When there are marks in support of the contention of both parties, the decision is to be arrived at with the help of the deposition of witnesses.</p>
+<p>And in cases where there are no marks at all, the witnesses are questioned regarding the boundary itself.— (254)</p>
+<p>VERSE CCLV Th e o p in io n t h a t, on b e in g q u e st io n e d , t h e y u n a n im o u s l y</p>
+<p>DECLARE IN REGARD '10 THE BOUNDARY,— ACCORDING TO</p>
+<p>THAT HE SHALL LAY DOWN</p>
+<p>THE BOUNDARY,</p>
+<p>RECORDING</p>
+<p>ALSO THE NAMES OF THEM ALL. — (2 5 5 )</p>
+<p>Bhasya.</p>
+<p>When the witnesses declare an opinion ‘unanimously’— all together ; and there is no difference of opinion among them.</p>
+<p>VERSE CCliVI : DISPUTES REGARDING BOUNDARIES v W l P fir the case of a difference of 'opinion, the opinion of a majority of them should be accepted.</p>
+<p>‘ Lay down ’— write down upon a piece of paper ;— as also the names of the witnesses.— (255).</p>
+<p>VERSE CCLVI P l a c in g e a r t h u pon t h e ir h e a d s, w e a r in g g a r l a n d s a n d</p>
+<p>RED</p>
+<p>CLOTHES,</p>
+<p>AND BEING</p>
+<p>SWORN BY THEIR RESPECTIVE</p>
+<p>MERITORIOUS</p>
+<p>DEEDS,</p>
+<p>THEY</p>
+<p>SHALL</p>
+<p>DECIDE</p>
+<p>HONESTLY.—</p>
+<p>(256)</p>
+<p>Bhasya.</p>
+<p>On their heads the witnesses shall place ‘ earth ’— i.e., clods of earth.</p>
+<p>‘ Wearing garlands ’— wearing chaplets as far as possible of red flowers.</p>
+<p>1 Wearing red clothes'’—dressed in red.</p>
+<p>Though the root 1 ranji ’ (from which the term ‘ rakta ’ is derived) denotes only colouring, i.e., imparting some colour to what is white, yet it is generally used in the sense of red ; as we find in such expressions as ‘ the rakta cow ’ (where the red cow is meant).</p>
+<p>All this is meant to strike terror in the minds of the wit­ nesses ; and also people dressed in red are supposed to be clean.</p>
+<p>In swearing, each man should be made to pronounce the words— 4 whatever merit I may have acquired by my deeds, may all that become, futile ! ’</p>
+<p>4 Respective ’— 4 svaih svaih ’ ;—the repetition is meant to convey the idea that each of them should mention his ‘ meritorious deeds,’— such as the giving away of a daughter, bathing in sacred places, and so forth.</p>
+<p>4 Smianjasani,’ 4 honestly,’ is an adverb.</p>
+<p>The meaning is that they shall decide the case in a way that may be in accordance with truth, straightforward and righteous.</p>
+<p>The term 4 sarnaujasa ’ is synonymous with 4 honest ’ and 4 clear ’; and as a ‘ truthful a ct’ is always 4 clear ’ the text has used the term ‘ sanmhjasam'— (256).</p>
+<p>VERSE CCLVII I f t h e y d e c id e in t h e r ig h t m a n n e r , t h e y , b e in g t r u t h ­ f u l WITNESSES, BECOME PURIFIED ; BUT IF THEY DECIDE</p>
+<p>CONTRARIWISE,</p>
+<p>THEY SHOULD BE</p>
+<p>MADE</p>
+<p>TO PAY A</p>
+<p>FINE</p>
+<p>OF TWO HUNDRED.— (257)</p>
+<p>Bhasya.</p>
+<p>If, on reference to other proofs and to other more reliable witnesses, it is found that the witnesses have not deposed truthfully, each of them shall be fined two hundred ; because each of them is a ‘ witness and that penalty has been prescribed for the ‘ witness ’ ; and all the witnesses not depose collectively.</p>
+<p>* Truthful witnesses ’ ;— i.e., witnesses who lay a great stress upon veracity.</p>
+<p>‘ Become p u r i f i e d i . e . , do not incur the guilt of telling a lie.</p>
+<p>‘ In the right manner ’ ;— i.e., in accordance with facts. This phrase cannot he taken as referring to anything that has been said, (which is what the term ‘ ukta ’ actually denotes); all that is meant is that what they declare is corroborated by other proofs.</p>
+<p>Or, it may mean ‘ in accordance with what has been declared in the scriptures,’ in the way of truthfulness. It has been declared in the scriptures that ‘ bne shall speak the truth ; hence the phrase 1 yatliolctena’ means in a truthful manner.— (257)</p>
+<p>VERSE CCLVIII IN THE ABSENCE OF WITNESSES FOUR HONEST INHABITANTS OF</p>
+<p>NEIGHBOURING VILLAGES SHALL MAKE THE DETERMINATION</p>
+<p>OF THE BOUNDARY,</p>
+<p>IN THE PRESENCE</p>
+<p>OF THE</p>
+<p>KING.—</p>
+<p>(258)</p>
+<p>Bhasya.</p>
+<p>In habitan ts o f n eig h b ou rin g villa ges should be qu estion ed, and decision sh ou ld be arrived at w ith the h elp o f w hat they say.</p>
+<p>‘ Honest-,’— i.e., possessing the qualifications of the ‘ wit­ ness ’ as laid down in the texts.</p>
+<p>« [n t}ie presence o f the king.’—This has been added for the purpose of tilling up the metre ; as neighbours never volunteer to decide disputes, in the manner of kings— (258)</p>
+<p>VERSE CCLIX I n th e absen ce op such o r ig in a l in h a b it a n t s op n e ig h ­ b o u r in g VILLAGES AS COULD BE WITNESSES IN</p>
+<p>REGARD</p>
+<p>THE</p>
+<p>BOUNDARY,</p>
+<p>THE</p>
+<p>KING</p>
+<p>MAY</p>
+<p>EXAMINE</p>
+<p>THESE</p>
+<p>( f o l l o w in g ) FREQUENTERS OF FORESTS ALSO.— (25ft)</p>
+<p>Bhasya.</p>
+<p>‘ Original inhabitants:— The epithet has been added with a view to indicate their importance.</p>
+<p>Those persons who were living in the village at the time of its foundation, and who are co-eval with it, are called ‘ original ’ ; such inhabitants of the neighbouring villages remain on the spot constantly. There would be ‘absence5 of these, on account of their having become dispersed, for some reason or the other.</p>
+<p>W h a t is the rem edy, if these are not available ?</p>
+<p>In that case the king shall question ‘ these’— the persons going to be mentioned in the next verse.</p>
+<p>Or, ‘ niaulah ’ may be taken to mean ‘ experienced.' - ‘ SSmantdh,’ as explained above.</p>
+<p>And the meaning may be ‘ In the absence of experienced people, ordinary neighbours may be regarded as reliable authority, and in tin absi these latter, the frequenters of forests should lie carefully examined.’— (259)</p>
+<p>VERSE CCLX H u n t e r s , F o w l e r s , C o w h e r d s , F is h e r m e n,</p>
+<p>R o o t- d ig g e r s,</p>
+<p>S n a k e - c a t c h e r s,</p>
+<p>G l e a n e r s a n d o t h e r</p>
+<p>F o r e s t e r s ’</p>
+<p>— ( 260)</p>
+<p>Bhasya.</p>
+<p>These persons wander about in the forests surrounding villages, without entering the villages themselves, and might know the exact boundaries.</p>
+<p>Passing by that way, they mi^ht have seen some persons cultivating the fields lying within the disputed area, and might have asked them— ‘ what is this village, in which you are cultivating field s?5 In this manner, it is quite possible for them to have acquired the required experience.</p>
+<p>‘ Hunters ’ ’</p>
+<p>those who live by hunting; these also come into contact with villages, when pursuing game that has escaped from forests.</p>
+<p>Similarly 'fow lers,5 who live by bird-catching, roam about all the villages, in search of birds.</p>
+<p>‘ Cowherds' roam about in search of particular kinds of fodder for their cattle.</p>
+<p>‘ Fishermen; |m sh as,'— those who live by digging tanks, fttc., wander about in search of work.</p>
+<p>‘ Root-Diggers;-t h o s e who dig up the roots of thick grasses and other plants.</p>
+<p>‘ Snake-catchers,'</p>
+<p>those who catch serpents, by wav of hvehhood.</p>
+<p>These men are likely to visit several places, and thus come into contact with the inhabitants of several villages.</p>
+<p>‘ Glea™rs ’ ;~ very Poor people who, after wandering about several villages, earn just enough to serve as food for the day.</p>
+<p>‘ And others — who go about searching fruits, flowers and such things.— (260)</p>
+<p>VERSE CCLXIII : DISPUTES REGARDING BOUNDARIEVSfe|3</p>
+<p>VERSE CCLXI As TREY, ON BEING QUESTIONED IN FAIRNESS, DECLARE</p>
+<p>THE</p>
+<p>MARKS OF BOUNDARY-LINES BETWEEN TWO VILLAGES, EVEN</p>
+<p>SO SHALL THE KING FIX IT.— (261)</p>
+<p>Bhasya.</p>
+<p>Construe ‘ dharmdna,’ ‘ in fairness,’ with ‘ prstall,' ‘ ques­ tioned.’</p>
+<p>‘ Slmdsatidhi ’ is to be construed as an appositional com­ pound—that ‘ sandhi,' ‘ line,’ which is the ‘ Sima,’ ‘ boundary.’ —The ‘ line ’ representing the point where two villages meet, and this being what is meant by ‘ boundary.’</p>
+<p>‘ Mark ’— indicative.— (261)</p>
+<p>VERSE CCLXII I n the case of fields, walls, tanks, gardens and houses,</p>
+<p>THE DECISION REGARDING BOUNDARY-MARKS IS DEPENDENT</p>
+<p>UPON THE NEIGHBOURS.— (262)</p>
+<p>Bhasya.</p>
+<p>‘ Garden ’—stands for park-lands, as well as vegetable yards.</p>
+<p>The neighbours are (lie only source of authority for decisions regarding these.</p>
+<p>This has been added with a view to preclude the evidence of hunters and others (mentioned in the preceding two verses).</p>
+<p>‘ Boundary-marks ’ ;—demarcation of boundary, which is done for the indication of the exact boundary.- (262)</p>
+<p>VERSE CCLXIII I n THE CASE OF MEN DISPUTING ABOUT BOUNDARY-M ARKS,</p>
+<p>THE NEIGHBOURS DEPOSE FALSELY, ALL OF THEM</p>
+<p>SHOULD</p>
+<p>BE SEVERALLY PUNISHED BT THE KING WITH THE ‘ MIDDLE</p>
+<p>AMERCEMENT.’— (263)</p>
+<p>Bluisya.</p>
+<p>The punishment of the neighbours is to be severer than that laid down above (in 257).</p>
+<p>‘ Severally’— This is a mere reiteration, the law on this point having been already declared before.</p>
+<p>The holders of neighbouring fields are sure to know the right boundary; hence if they happen to give false evidence, their punishment should be heavy.</p>
+<p>As for ordinary neigh­ bours (living fn the neighbourhood), it is not necessary that they should be cognisant of the exact boundaries of fields, etc.; hence in their case the fine is to be ‘ two hundred,’ as laid down before (257).</p>
+<p>Hence in the case of the boundaries between two villages, such persons as may have been seeing it, as also the neighbours, are to be fined 1 two hundred ’ (if they give false evidence).</p>
+<p>On the strength of the use of the term ‘ neighbours ’ in the present context, some people have held that the penalty should be the same, both in the case of boundaries between villages and that boundaries between fields.</p>
+<p>But this view is contrary to all reason, and hence should be ignored.— (263)</p>
+<p>VEKSE COLXIV I f a perso n, b y in t im id a t io n , a p p r o p r ia t e s a h ou se, a t a n k, a g a r d e n , or a f ie l d , he s h a l l be f in e d f iv e h u n d r e d;</p>
+<p>BUT ONLY TWO HUNDRED, IF 1IE DOES IT IN IGNORANCE.</p>
+<p>Bhasyo.</p>
+<p>In the course of dealing with fields, etc., this additional law is here added.</p>
+<p>1 Intimidation’— has been mentioned only as an example of the methods of misappropriation employed ; the meaning is that— ‘ if a man knowing the field to belong to another person, takes possession of it, he shall he dued five hundred.’</p>
+<p>305</p>
+<p>VERSE CCLXV : DISPUTES REGARDING BOUNDARIES</p>
+<p>‘Middle amercement’</p>
+<p>(which</p>
+<p>600) having been already mentioned in the preceding verse, its reiteration here is meant to indicate that the amount shall vary according to the methods of misappropriation.</p>
+<p>Or it may be, as some people hold, that in the preceding verse, no significance is meant to be attached to the exact number.</p>
+<p>The man appropriates another’s property by such inti­ midations as— ‘ I shall file a suit and have him punished by the king,’ or ‘ I shall have him robbed by thieves,’ and so forth; and in this case the fine shall be five hundred, while in other cases, it is to be some other form of it.— (264)</p>
+<p>TERSE CCLXV I n t h e e v e n t t h e b o u n d a r y b e in g u n a s c e r t a in a b l e,</p>
+<p>THE</p>
+<p>RIGHTEOUS KING SHALL HIMSELF ASSIGN</p>
+<p>TO THEM</p>
+<p>SUCH IS THE</p>
+<p>THEIR LANDS, ON THE BASIS OF ADVANTAGES.</p>
+<p>ESTABLISHED LAW.----(265)</p>
+<p>Bhagya.</p>
+<p>‘ Unaseertainable’— incapable of being determined, on account of there being no marks or witnesses available.</p>
+<p>‘ The king himself'— of his own will — 1 shall assign'— make over—* their lands ’ ; saying— * this is your land, that is yours.’</p>
+<p>‘ Righteous</p>
+<p>— this is added with a view to point out that the king shall not show partiality to any party.</p>
+<p>1 On the basis o f advantages'— i.e., according to considera­ tions of common good ; i.e., he shall indicate the boundary between the two villages in such a manner as to make the decision equally advantageous to both parties ; so that if the field assigned to one party is less in size, it is of better quality, being more fertile.</p>
+<p>The ablative ending in ‘ upakarat' has the force of the participial affix; the term standing for the expression ‘upakaram a p ek sy a ‘ taking into Consideration the advantages.’</p>
+<p>Or, the text may mean that, the land may he assigned to one party, being taken away from the other party, whose rights over it are doubtful.</p>
+<p>In a case where the complaining village is unable to indicate the boundary, while the other party is able to do it, he shall assign the disputed land to the latter.</p>
+<p>In this way a great benefit would be conferred upon the king himself, also upon large number villages.— (265)</p>
+<p>VERSE CCLXVI T h u s h a s t h e w h o l e l a w r e l a t in g t h e d e m a r c a t io n o f b o u n d a r ie s b e e n p r o p o u n d e d.</p>
+<p>A f t e r t h is g o in g to e x p o u n d t h a t r e l a t in g to v e r b a l a s s a u l t.</p>
+<p>— (266)</p>
+<p>Bhasya.</p>
+<p>This verse sums up the preceding section and intro­ duces the next.</p>
+<p>Under 8. 6, this head of dispute has been mentioned as 5 assault corporal and verbal ’ (Hurt and Defamation) [ ‘ H u rt’ coming first], in the present context, the latter has been taken up first.</p>
+<p>This alteration of the order of sequence is due to considerations of simplicity : In most cases actual physical assault is preceded by verbal assault.</p>
+<p>Further, a copulative compound (as ‘ daiulavachike ’ of verse 6) denotes only mutual relationship, it lays no stress upon the order in which the terms occur.</p>
+<p>bo that both kinds of * assault ’—physical as well as verbal— beifig equally meant, what sort of ‘ alteration of order of sequence ’ is there in the present case ?</p>
+<p>This has been fully explained by the author of the Mah&amp;bhasya on Pauini,</p>
+<p>1.3.10 ; and it is on the basis of th s theory that the two assaults have been mentioned means of a compound.— (266)</p>
+<p>Verbal Assault [Abuse and Defamation]</p>
+<p>VERSE CGLXVII On a b u s in g a B r a h m a n a t h e K s a t t r iy a s h o u ld b e f in e d</p>
+<p>ONE</p>
+<p>HUNDRED;</p>
+<p>AND THE VAISHYA ONE</p>
+<p>HUNDRED AND f i f t y ; o r t w o h u n d r e d ; t h e S h u d r a h o w e v e r d e s e r v e s</p>
+<p>IMMOLATION.— (267)</p>
+<p>Ilhasya.</p>
+<p>‘ Abusing’ is speaking harshly.</p>
+<p>In most cases it takes the following forms :— (a) Causing pain by addressing foul w o r d s (b) cursing without reason— ‘ O low-born one, may you suffer long ’ ;—(&lt;?) giving false information ; e.g,, * your unmarried daughter is pregnant</p>
+<p>(d) defamation, attributing to him serious or non-serious offences.</p>
+<p>The punishment to be inflicted upon the Ksattriya and the Vaishya for abusing a Brahmana is as here laid down. another Smrti (Yajnavalkya, 2.2.10) however we read— 'I f a defamation refers to a heinous offence, the penalty shall consist of the middle amercement ; while if it refer to a minor offence, it shall be the lowest amercement.’</p>
+<p>Eor the Shudra ‘ immolation,’—in the form of beating, cutting off the tongue, actual death, and so forth, to be adjusted in accordance with the exact nature of the abuse. — (267)</p>
+<p>VERSE CCLXVIII E or a b u s in g a K s a t t r iy a , th e B r a h m a n a sh o u ld b e f in e d</p>
+<p>FIFTY; AND IN THE CASE OF A V a ISHYA, THE FINE SHALL BE t w e n t y-f iv e ; a n d in t h a t of a Sh u d r a, t w e l v e .— (2 6 8 )</p>
+<p>M usya.</p>
+<p><em>Scan pages 13–62 of the <a href="https://www.indianculture.gov.in/rare-books/title=Manu_-_Smrti_the_Laws_of_Manu_with_the_Bhasya_o.../nid=241715">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p19-1">
+<p>N o n -p a y m e n t</p>
+<p>o f 'W a g e s ’</p>
+<p>b e e n</p>
+<p>e x p l a in e d.</p>
+<p>A f t e r 'mis I AM GOING TO EXPOUND THE LAW [Skt.] TO C o n t r a c t-b r e a k e r b.— (218)&#160;<a class="footnote-backref" href="#fnref:p19-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-1">
+<p>sp ace sh ou ld be le ft u n cu ltiv a te d , fo r th e roa m in g a b ou t o f cattle.&#160;<a class="footnote-backref" href="#fnref:p41-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-2">
+<p>Shamyd ’ is a s t ic k ; this sh ou ld</p>
+<p>th row n w ith</p>
+<p>g rea t f o r c e ; an d from th e p oin t w h ere it fa lls, it sh ou ld b e th row n a g a in ; and w hen this has b een d o n e th ree</p>
+<p>tim es, th at sh all represen t th e size o f the p a stu re-grou n d.&#160;<a class="footnote-backref" href="#fnref:p41-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-3">
+<p>Three times that around the town ’ ;— the d istin ction b e tw e e n ‘ v illa g e ’ and 4 tow n ’ is w ell k n ow n.&#160;<a class="footnote-backref" href="#fnref:p41-3" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-4">
+<p>Sticlc-throws’— i.e.,</p>
+<p>its b ein g th row n , fa llin g</p>
+<p>on the g rou n d on the m om en tu m b ein g spent up, and so fo rth .— (2 3 7 )</p>
+<p>[Skt.] C C X X X V III I f t h e c a t t l e</p>
+<p>d a m a g e</p>
+<p>t h e</p>
+<p>u n f e n c e d</p>
+<p>c ro ps t h e r e in , t h e</p>
+<p>KING, IN THAT CASE, SHALL NOT INFLICT PUNISHMENT ON</p>
+<p>THE CATTLE-KEEPERS.— (2 3 8 )</p>
+<p>Bhasya.</p>
+<p>A s a ru le, n o crop s sh ou ld be g row n on the pa stu re-lan ds; since if they have been g ro w n ,— w h y sh ou ld fe n ce s h ave n ot been p u t u p ?</p>
+<p>T h e fa u lt th u s lies</p>
+<p>w ith</p>
+<p>th e cu ltiv a to r, and n ot w ith th e ca ttle-k eep ers.</p>
+<p>T h e ca ttle -k e e p e r ca n n o t alw a ys be lea d in g each in d iv id u a l an im a l by th e rop e ; an d th ere is n o other g ra zin g g rou n d fo r th e ca ttle .— (2 3 8 )</p>
+<p>VEIiSE C C X X X IX O n e s h o u l d set u p a n e n c l o s u r e t h e r e w h ic h t h e c a m e l</p>
+<p>c a n n o t</p>
+<p>s e e,</p>
+<p>a n d</p>
+<p>s h u t</p>
+<p>e v e r y</p>
+<p>o p e n in g</p>
+<p>t h r o u g h</p>
+<p>w h ic h</p>
+<p>t h e</p>
+<p>h e a d</p>
+<p>d o g</p>
+<p>r o a r</p>
+<p>c o u l d</p>
+<p>THRUST.— (2 3 9 )&#160;<a class="footnote-backref" href="#fnref:p41-4" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-1">
+<p>VERSE CCXLIII W h e n t h e r e is t r a n sg r e ssio n on t h e p a r t o p th e f a r m e r h im s e l f, h is f in e s h a l l be te n t im e s th e r o y a l s h a r e, — h a l f of t h a t in t h e c ase of s e r v a n t s, i f it is u n ­ k n o w n to th e f a r m e r .— (243)&#160;<a class="footnote-backref" href="#fnref:p45-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-1">
+<p>pebble ’—are also used.</p>
+<p>The text adds what is meant by ‘ such-like ’— ‘ which the earth may not eatup in time.’&#160;<a class="footnote-backref" href="#fnref:p50-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-2">
+<p>Eating-up ’ is used figurative­ ly, for corroding.</p>
+<p>Just as what has been eaten up cannot be differentiated from other things, so also what has become obliterated by the corrosion of the earth.— (251)&#160;<a class="footnote-backref" href="#fnref:p50-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p52-1">
+<p>VERSE CCLIV W it n e s s e s</p>
+<p>r e g a r d in g</p>
+<p>b o u n d a r ie s s h a l l b e q u e st io n e d in r e g a r d to t h e b o u n d a r y -m a r k s,</p>
+<p>th e</p>
+<p>p r e se n c e OF</p>
+<p>a s s e m b l y</p>
+<p>v il l a g e r s</p>
+<p>a n d</p>
+<p>a lso</p>
+<p>th e</p>
+<p>t w o c o n t e n d in g p a r t ie s .— ( 2 5 4 )&#160;<a class="footnote-backref" href="#fnref:p52-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="manusmrti-the-laws-of-manu.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: MANUSMRTI THE LAWS OF MANU">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+MANUSMRTI THE LAWS OF MANU
+</div>
+</div>
+</a>
+<a href="discourse-viii-2.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. DISCOURSE VIII (2)">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. DISCOURSE VIII (2)
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

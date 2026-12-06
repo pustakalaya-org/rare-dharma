@@ -1,0 +1,973 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-ic-241715-text/discourse-viii-10.html">
+<link rel="prev" href="discourse-viii-9.html">
+<link rel="next" href="index-2.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=0342bceaf1"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>10. DISCOURSE VIII (10) - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#101-discourse-viii-10" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+10. DISCOURSE VIII (10)
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Manu - Smrti the Laws of Manu with the Bhasya of Medhatithi (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="manusmrti-the-laws-of-manu.html" class="md-nav__link">
+<span class="md-ellipsis">
+MANUSMRTI THE LAWS OF MANU
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="discourse-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. DISCOURSE VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="discourse-viii-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. DISCOURSE VIII (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="discourse-viii-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. DISCOURSE VIII (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="discourse-viii-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. DISCOURSE VIII (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="discourse-viii-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. DISCOURSE VIII (5)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="discourse-viii-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. DISCOURSE VIII (6)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="discourse-viii-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. DISCOURSE VIII (7)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="discourse-viii-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. DISCOURSE VIII (8)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="discourse-viii-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. DISCOURSE VIII (9)
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+10. DISCOURSE VIII (10)
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="discourse-viii-10.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+10. DISCOURSE VIII (10)
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#101-discourse-viii-10" class="md-nav__link">
+<span class="md-ellipsis">
+10.1 DISCOURSE VIII (10)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (5)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (6)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (7)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (8)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (9)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (10)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#101-discourse-viii-10" class="md-nav__link">
+<span class="md-ellipsis">
+10.1 DISCOURSE VIII (10)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-10-discourse-viii-10">Chapter 10: DISCOURSE VIII (10)<a class="headerlink" href="#chapter-10-discourse-viii-10" title="Permanent link">&para;</a></h1>
+<h2 id="101-discourse-viii-10">10.1 DISCOURSE VIII (10)<a class="headerlink" href="#101-discourse-viii-10" title="Permanent link">&para;</a></h2>
+<p>By acting in this manner, the king accomplishes his own welfare; i.e., he does not relinquish the injunctions of the scriptures.</p>
+<p>In the case of householders, even though they also belong to an ‘ order,’ —yet, the method of laying down the law should he the same as laid down before (and not as declared in the present text, which pertains to the Hermit and the Recluse only).</p>
+<p>'P oints'— i.e.-, doubtful questions regarding the duties; that this .refers to this particular matter of duties is indicated by the mention of the * orders.’— (390)</p>
+<p>VE11SE CCCXCI H aving, with the assistance op Brahmanas, received</p>
+<p>THEM WITH DUE nONUUI!, TUB KING SHALL, AT FIRST, PACIFY</p>
+<p>THEM WITH SOOTHING WORDS, AND THEN EXPLAIN TO THEM</p>
+<p>THEIR DUTY.---(391)</p>
+<p>Bhasya.</p>
+<p>What the king should do under the circumstances is now explained.</p>
+<p>Having received each of the men with such honour as he deserves, by reason of his qualifications,— he should, *with the assistance of Brahmanas'— his ministers and priests,— this ‘ assistance ’ being rendered in the reception, or in the explain­ ing of duties.</p>
+<p>It is only in the latter that the true character of the Brabmana becomes revealed.</p>
+<p>V ith the assistance of these Brahmanas, he shall explain to them their duty.</p>
+<p>The assistance of the Brahmanas having been insisted upon, the declaration that the king shall explain the duties is meant to indicate the predominance of the king, who is to associate the Brahmanas with himself. And this predominance is due to the fact that kings never lose their temper.</p>
+<p>The king should explain the duties to them after having at first pacified them i.e., having soothed their temper— ‘ with soothing words ’— affectionate and complimentary words. -(3 9 1 )</p>
+<p>VERSE CCCXCII I e, a t a f e s t iv a l w h e r e t w e n t y t w ic e -b o r n m e n a r e i n v i t e d, a B r a h m a n a d o e s n o t e n t e r t a in HIS FI!o n t a l a n d b a c k</p>
+<p>NEIGHBOURS, W'HO ARE QUITE WORTHY,----HE DESERVES TO BE</p>
+<p>FINED o n e ‘ MASA.’— (392)</p>
+<p>Bhasya.</p>
+<p>‘ Vesha ’ is that w’here people live, a dwelling-house; the house that is in the front of one’s house is ‘ prativesha ’ ; and he wrho lives in that is the ‘ praliveshya,’ ‘ frontal neighbour.' If we read ‘praliveshya,’ we wmuld add the reflexive affix ‘ an.’</p>
+<p>Similarly ‘ anuveshya ‘ is one duelling at the hack of one’s house.’</p>
+<p>Persons occupying houses ou the two sides also are called ‘ neighbours ’ ; hence the two terms</p>
+<p>‘ prativeshya ’ and anuveshya may be taken as standing for persons occupying houses next, and on both sides, to one’s own house.</p>
+<p>If the man does not entertain these two, after having invited them to the ‘ festival ’ in his house, in the shape of marriage and the like,— ‘ at which twenty other twice-born pei sons are invited,’— then he should be made to pay a fine of one ‘</p>
+<p>That this ‘ masa’ is to he of gold is indicated by its being distinctly specified in another place.</p>
+<p>Worthy ’ ;—if the frontal and back neighbours are both worthy,— i.e., neither inimical, nor absolutely unqualified.__ (392)</p>
+<p>VERSE CCCXCIII The Vedic scholar who does not entertain a worthy</p>
+<p>Vedic scholar at such auspicious kites, should be made</p>
+<p>TO FAY TWICE THE QUANTITY OF THAT MEAL, AND ALSO A</p>
+<p>1 MASA ’ OF gold.— (393)</p>
+<p>Bhasya.</p>
+<p>This text refers to persons who are not neighbours.</p>
+<p>The rule here laid down pertains to fellow-students.</p>
+<p>The Vedie scholar who does not entertain a duly quali­ fied Vedic scholar at such ‘ auspicious rites'— rites performed by virtue of the possession of wealth; such for instance as the feeding of many men and so forth ; or ! rich ’ may be taken as an epithet of the ‘ r i t e s t h e meaning in which case would be the rites, such as marriages and the like, which are performed on a lavish scale ; where more than twenty men are fed ;— if at such times, the Vedic scholar does not feed a fellow-scholar, he should be made to offer twice the quantity of the food that would be offered at the rich rites; and one * mas’i ’ of gold shall be paid to the king as fine.— (393)</p>
+<p>VERSE CCCXCIV A BLIND MAN, AN IDIOT, A CRIPPLE, AN OLD MAN OF SEVENTY,</p>
+<p>AND ONE WHO ATTENDS UPON VEDIC SCHOLARS SHOULD NOT</p>
+<p>BE MADE TO PAY ANY TAXES BY ANY ONE.— (394)</p>
+<p>Bhasya.</p>
+<p>* An old man o f seventy '; — the instrumental ending in ‘ saptatyd’ is on the analogy of such expressions as ‘ prakptya vieupuh.’</p>
+<p>The man who has passed seventy years of age is so called.</p>
+<p>One who ‘ attends upon ’—-serves, either with personal attendance, or as a craftsman.</p>
+<p>These men should not be made to pay any taxes,— such as working for the king for one day in the month, as laid down for craftsman under 7.</p>
+<p>138 ;—by a king, even when his treasury has become depleted.</p>
+<p>This is what is meant by the phrase 1 by any one.’— (394)</p>
+<p>VERSE CCCXCV T he k in g sh o u ld a l w a y s r e s p e c t th e V e d ic s c h o l a r, th e</p>
+<p>SICK AND THE DISTRESSED, THE INFANT AND THE AGED, THE</p>
+<p>INDIGENT, THE MAN OF HIGH FAMILY AND THE GENTLEMAN.</p>
+<p>— (395)</p>
+<p>Bhasya.</p>
+<p>‘ Respecting ’ here stands for kindly treatment;</p>
+<p>veroal rootshaving several meanings.</p>
+<p>No other kind of ‘ respect’ would be possible in the case of the infant and several others. The ‘ Vedic scholar ’ has been held here to mean the</p>
+<p>Brahmana scholar only.</p>
+<p>‘ Distressed,’— by separation from his loved ones or such other causes.</p>
+<p>‘ Indigent ’— in reduced circumstances.</p>
+<p>‘ The man o f high fam ily'—one who is born in a family endowed with fame, wealth, learning, bravery and such other qualities.</p>
+<p>‘ Gentleman'— one who is honest and upright of nature.</p>
+<p>All these should be received with kind treatment, in the shape of gifts and honours.</p>
+<p>Some people explain the term ‘ indigent ’ as qualifying<sup id="fnref:p172-1"><a class="footnote-ref" href="#fn:p172-1">1</a></sup> and c smooth ’ so that when the clothes are beaten upon it, their component parts do not become torn.</p>
+<p>1 Gently ’—so that the clothes being beaten do not be­ come torn.</p>
+<p>The injunction regarding the particular wood is not with a view to any transcendental result; hence there would be nothing wrong in using any other wood, if it satisfied the said conditions.</p>
+<p>‘ Smooth ’— not rough.</p>
+<p>£ Clothes’— belonging to one man,— he shall not ‘ carry ’— tie up and carry to the washing place— ‘ in other clothes ’— belonging to another person;</p>
+<p>so that the clothes may not be torn by the tying, in which they undergo a great strain.</p>
+<p>‘ Nor shall he allow them to he worn ’ ;—he shall not give over, for a consideration, to one man the clothes belonging to another, for wearing.</p>
+<p>This is what is meant by ‘ allowing to wear’ ; the other man does the wearing, and it is the washerman that allows him to do it.</p>
+<p>Since no penalty has been laid down in this connection, we have to take it as consisting of the ‘ masu of gold ’ which has been laid down before.— (396)</p>
+<p>VERSE CCCXCVII T h e w e a v e r s h a l l r e p a y t e n</p>
+<p>‘ p a l a s ’</p>
+<p>w it h o n e ‘ p a l a 5</p>
+<p>ADDED TO IT ; IF HE ACTS OTHERWISE THAN THIS, HE SHOULD</p>
+<p>BE MADE TO PAY A FINE OF TWELVE.— (397)</p>
+<p>JBhaqya.</p>
+<p>The e weaver ' is one who weaves yarns, and makes cloT for garments, etc.</p>
+<p>When he has received ‘ ten palas’ of yarn, he should return a piece of cloth weighing one more ‘ pala.’</p>
+<p>He should make liis repayments at this rate interest.</p>
+<p>Special considerations may be made in regard to the coarseness or fineness of the texture of the cloth, or to the fact of its being wooly and so forth.</p>
+<p>Otherwise there shall be a fine of twelve ‘panas.’</p>
+<p>This punishment is to be inflicted in the case of non­ payment of the interest.</p>
+<p>In the case of non-payment of the principal, he would have to pay according to the rule laid down by the guild.</p>
+<p>Thus in the case of the principal consisting of ‘ twenty palas ’ of yarn, if the man does not pay the interest, his fine shall be double ; and so on, the fine being computed triple, quadruple and so forth.</p>
+<p>Others hold that the fine is to be paid to the king. — (397)</p>
+<p>VEltSE CCCXCVIII T h e k in g s h a l l t a k e o n e-t w e n t ie t h op t h e p k ic e o f s a l e ­ a b l e COMMODITIES, THAT MAY BE FIXED BY MEN WHO HAVE</p>
+<p>EXPERIENCE OF CUSTOM-HOUSES AND ARE EXPERTS</p>
+<p>ALL</p>
+<p>KINDS OF MERCHANDISE.— (398)</p>
+<p>Bhasya.</p>
+<p>‘ Custom houses’ are those places where duties and tolls are realised, as fixed by the king and the merchants in accord­ ance with the special conditions of each country.</p>
+<p>Those who have experience of these are the ‘ custom-house officials ’; these men cannot be hoodwinked by clever rogues.</p>
+<p>Similarly there are men who are ‘ experts in all kinds o f merchandise,’ i.e., who know all about the demand and supply, the good and bad qualities and such details regarding all commodities.</p>
+<p>When things are brought by merchants in boxes from other countries, the said experts fix their prices; and of this price the king shall take the twentieth part.</p>
+<p>What is the use of the valuation?</p>
+<p>It would be enough to say that the king shall receive the twentieth part of each commodity.”</p>
+<p>This would be all right in cases where the king realises his dues in kind.</p>
+<p>But in the case of such cloth-pieces as are used in the form in which they are sold, the twentieth part could not be taken without tearing each piece.</p>
+<p>Hence it is that valuation becomes necessary.</p>
+<p>In the case of unsaleable commodities, or of articles meant for personal use, there are no duties, hence the text adds the term ‘ yatlia-panyam ‘ saleable commodities’</p>
+<p>The valuation has to be done in accordance with several considerations of time, place and other circumstances; for instance, all commodities do not sell at the same price at all times; so that the price of any article cannot be regarded as fixed for all time.— (398)</p>
+<p>VERSE CCOXCIX T hose c o m m o d it ie s t h a t h a v e b e e n p r o c l a im e d t h e</p>
+<p>‘ k i n g ’ s m o n o p o l y,’ a n d th o se t h a t a r e f o r b id d e n ,----IF</p>
+<p>ANY ONE, THROUGH GREED, EXPORTS THESE, THE KING SHALL</p>
+<p>CONFISCATE ALL HIS PROPERTY.---(399)</p>
+<p>Bhaqya.</p>
+<p>Those commodities that have been 1proclaimed ’ to belong to the king’s monopoly,—e.g. elephants in the eastern countries, saffron, silks and woolens in Kashmir, horses among the western countries, precious stones, pearls, etc., among the southern countries ; in fact such articles as are easily obtain­ able in the dominions of the king concerned, but rare in other countries.</p>
+<p>Kings come to a mutual understanding among themselves regarding all such commodities.</p>
+<p>1 Forbidden ’— i.e., those in regard to which the king has ordered that they should not be exported outside his</p>
+<p>VERSE Cl): CIVIC MISDEMEANOURS dominions ; e.g. during famines, the exporting of food-grains is prohibited.</p>
+<p>‘ Through greed,'— if some one exports for sale such commodities to other countries, the king shall confiscate all his property.</p>
+<p>This punishment is meant for one who does the exporting with a view to profiteering, ff they are carried for being presented to a foreign king, then the punishment shall he severer in the form of imprisonment and other forms of corpo­ real punishment.— (399)</p>
+<p>VERSE CD I f o n e w h o h o t s a n d se l ls a v o id s a c u s t o m - h o u s e, a n d</p>
+<p>AT THE IMPROPER TIME,</p>
+<p>MAKES A WRONG STATEMENT</p>
+<p>COUNTING,----HE SHALL BE MADE TO PAY A FINE EIGHT</p>
+<p>TIMES THE AMOUNT EVADED.— (4.00)</p>
+<p>Bhdsya.</p>
+<p>‘ Who bugs and sells ’— i.e., the trader.</p>
+<p>‘ Who avoids the custom-house ’— by taking to unfrequent­ ed roads.</p>
+<p>‘ At the improper tim e’— at night, when the customofficers have gone away.</p>
+<p>1 Who makes a wrong statement in counting,'—when counting the articles, if he mentions a figure larger than the actual one.</p>
+<p>‘ Counting ’ is mentioned only by way of illus­ tration; hence the same rule applies to case of concealment also.</p>
+<p>Such a man should be made to pay a fine * eight times the amount evaded' ;— i.e., eight times the value of the articles that he conceals; or eight times the duty that he tries to evade.</p>
+<p>The former is more reasonable ; as ‘ evading ’ would be more applicable to the articles.</p>
+<p>Others have offered the construction— ‘ '"-ho buys and sells at the improper time ’ ; —this would be a prohibition of carrying on transactions before the duty lias been paid, or in secret.— (400)</p>
+<p>VERSE CDI T h e k i n g s h a l l r e g u l a t e t h e p u r c h a s e a n d s a l e o f a l l</p>
+<p>M ARK ETABLE</p>
+<p>COMMODITIES</p>
+<p>AFTER</p>
+<p>H A T IN G</p>
+<p>TAKEN</p>
+<p>INTO</p>
+<p>CONSIDERATION TH E IR SOURCE, DESTINATION AND DETENTION,</p>
+<p>AS ALSO PROFIT AN D LOSS.— (401)</p>
+<p>Bliasya.</p>
+<p>The vendors in the market should not be allowed to fix their prices at their own w ill; nor should the king buy things at his own arbitrary .price.</p>
+<p>What should be done then ? This is what should be done:— ‘ Source ’ from where a certain commodity comes, from a near or a remote country ;—so also ‘ destination and detention ’— whether it is going to be sold immediately, or will have to be kept?</p>
+<p>When a com­ modity is sold immediately, even a small profit comes very useful, as the profit can be invested in some other commodity and thus bring in another profit;— while from ‘ detention,’ both ‘ profit and loss ’ are possible—and how much more profit will the detention bring in, and what amount of loss it would involve,—all this should be taken into consideration by the king, who should then regulate the sales and purchases in his realm; and the prices should be fixed in such a manner that there may be no oppression caused to the traders, or to the buyers.— (401)</p>
+<p>VERSE CDII A f t e r t h e l a p s e e v e r t f i v e d a y s , o r a f t e r t h a t</p>
+<p>EVERY</p>
+<p>FORTNIGHT,</p>
+<p>THE</p>
+<p>K IN G</p>
+<p>SHALL</p>
+<p>PUBLICLY</p>
+<p>F IX THE</p>
+<p>PRICES OF TH IN G S.— (402)</p>
+<p>Bhdsya.</p>
+<p>In as much as the source and destination and other cir­ cumstances concerning commodities are variable, there are</p>
+<p>VERSE CDIV : CIVIC MISDEMEANOURS several rises and falls in their prices.</p>
+<p>Hence the fixing of the price should be done publicly after every five days; and it should not he regarded as done once for all; nor should entire reliance he placed upon the traders alone; the king himself should he always wide awake.</p>
+<p>In connection with articles that take a long time to he disposed of, the prices should be fixed every fortnight, while in other things it should he done after every five days__ (102)</p>
+<p>VERSE CDIII S c a l e s , w e i g h t s a n d m e a s u r e s s h o u l d d u l y m a r k e d;</p>
+<p>AND TH EY</p>
+<p>SHOULD</p>
+<p>R E -E X A M IN E D</p>
+<p>AFTER</p>
+<p>EVERY</p>
+<p>SIX</p>
+<p>MONTHS.— (103)</p>
+<p>Bhasya.</p>
+<p>‘ Scales’—well known.</p>
+<p>‘ Weights ’— Seer, 2^ seers and so forth.</p>
+<p>‘ Measures ’— whereby gold and other similar things are weighed.</p>
+<p>All this should be duly marked— with the royal signon all sides; the king should himself examine them and mark them with his own seal.</p>
+<p>After every six months he should have them re-examined by his officers, so that no one might tamper with them.— (403)</p>
+<p>VERSE CDIV A t A FERRY-CROSSING,</p>
+<p>CART SHALL</p>
+<p>M ADE TO PA Y ONE</p>
+<p>‘ PA tfA ’;</p>
+<p>ONE</p>
+<p>M A N ’S</p>
+<p>BURDEN HALF A ‘ PA N A,’ AN AN IM AL</p>
+<p>AND A WOMAN A Q UARTER ‘ P A N A ,’ AND AN</p>
+<p>UNLOADED MAN</p>
+<p>ONE HALF OF A QUARTER,----(404)</p>
+<p>Bhaqya.</p>
+<p>At a river-crossing, a ‘ cart ’—a conveyance, in the form of a chariot and other things,—should pay one ‘ pana.</p>
+<p>This is the king’s tax to be paid by all carts that come in loaded with commodities and go out again after having delivered these commodities, for bringing in another supply.</p>
+<p>* One man's burden ’— when one man’s load of commo­ dities is brought in, the duty payable is half-pand.</p>
+<p>‘ Animal ’—.bullock, buffalo and the like ;— as also a ‘ woman ’ —should pay a quarter-pana.</p>
+<p>' The unloaded man,'— who is carrying no load, should be made to pay half of the quarter-pana.</p>
+<p>A small toll is levied from the unburdened man, since he can cross the river by himself, and hence the help accorded to him is comparatively small.</p>
+<p>While a woman, who is unable to cross by herself, is made to pay more.</p>
+<p>‘ On a ferry-crossing ’— for the purposes of crossing.— (404)</p>
+<p>VERSE CDV C a r t s l a d e n w i t h c o m m o d it ie s s h o u l d b e m a d e to p a y t h e</p>
+<p>FERRY-TOLL ACCORDING TO THEIR VALUE ; THOSE NOT LADEN</p>
+<p>WITH COMMODITIES MAY PAY A TRIFLE, AS ALSO MEM WITH­</p>
+<p>OUT LUGGAGE.— (405)</p>
+<p>Bhaqya.</p>
+<p>‘ Commodities’— goods, such as clothes, grains and so forth ; when carts are laden with these, they should be made to pay the ferry-toll, in accordance with their ‘ value.’ they are laden with cloth and other things of great value, they should pay heavily; while if they are carrying only grains and other cheap things, they should pay less.</p>
+<p>Similarly the toll to be paid may be regulated in accord­ ance with the lesser or greater difficulty involved in crossing a particular river.</p>
+<p>Carts not laden with commodities may pay ‘ some little trifle ’— i.e., a papa.</p>
+<p>The term ‘ commodity,’ ‘ bkanda,’ here stands for riches.</p>
+<p>TEHSE CD VI : CIVIC MISDEMEANOURS il^D</p>
+<p>Those men who are without any luggage shall pay, not half of the quarter-pana (as laid in 404), but any little trifle, more or less; and no hard and fast rule can be laid down on this point.</p>
+<p>Such is the sense of the scriptures.— (405)</p>
+<p>VERSE CDVI Eor a long passage, the boat-care should be in proper-</p>
+<p>TION TO THE TIME AND PLACE ; THIS SHOULD BE UNDERSTOOD</p>
+<p>TO BE THE RULE REGARDING THE BANKS OF RIVERS ; IN</p>
+<p>CONNECTION WITH THE SEA, THERE IS NO FIXED RULE.— (406)</p>
+<p>Bhasya.</p>
+<p>The toll mentioned in the foregoing verses is to be paid for the crossing of rivers ; what is now declared relates to the passage by boat from one village to another.</p>
+<p>‘ For a long passage ’—i.e., in a journey that is measured by miles.</p>
+<p>‘ In proportion to the place’—be., according to the freightrates that may have been fixed by the boatmen of the place concerned.</p>
+<p>‘ In proportion to the time,'— the fare payable during the rains, or where there is plenty of water,, shall be different from that payable in a river where there is very little water; in the latter case there is much time taken in going from one village to another, and it involves more labour on the part of the boatmen,—hence the fare in this case would be heavier.</p>
+<p>The term ‘ tara,' which literally means crossing, which is the effect of the fare that is paid, has been used here for this latter.</p>
+<p>The sense is that the amount of fare payable goes on increasing in proportion to the distance traversed.<sup id="fnref:p180-1"><a class="footnote-ref" href="#fn:p180-1">2</a></sup></p>
+<p>MANUSMRTI: DISCOURSE VIII .-tfff / boat has been carried; according to which the distance and the fare could be computed.</p>
+<p>In the case of rivers and lakes, it can be ascertained whether the distance traversed is one Yojana (8 miles) or tw o; because the villages serve as the measuring points ; so that the fare paid for a journey of two would be double of that paid for that of one Yojana.</p>
+<p>In the sea, on the other hand, the boat can be taken with great difficulty, and distances also cannot be measured ; it is for this reason that it has been declared that ‘ as regards the sea there is no settled rule.’— (40b)</p>
+<p>VEESE CDYII B u t a w o m a n w h o is p r e g n a n t t w o m o n t h s or m o r e, a n</p>
+<p>ASCETIC, A HERMIT, AND B r AHMANAS</p>
+<p>HOLY</p>
+<p>ORDERS</p>
+<p>SHALL</p>
+<p>NOT</p>
+<p>MADE</p>
+<p>FAY THE TOLL AT A FERRY-</p>
+<p>CROSSING.---(407)</p>
+<p>Bhasya.</p>
+<p>If two months have elapsed since the last monthly course, it is a sign that the woman is pregnant, such a woman deserves kindly treatment; hence no ferry-toll is to realised from her.</p>
+<p>‘ Ascetic ’—belonging to the fourth order.</p>
+<p>'■ Hermit ’— living in the forest and performing austerities.</p>
+<p>Brahmanas in holy orders’— the term ‘ brahmana’ has been added as a qualification ; hence the rule does not apply to those who only bear the garb of asceticism.</p>
+<p>‘ Toll’— fare for crossing, in the form of a ‘ pana’ and so forth.</p>
+<p>This they shall not be made to pay.</p>
+<p>Having mentioned ‘ toll5 already, the author has added the term ‘ at a ferry-crossing’ only in consideration of metrical exigencies.— (407)</p>
+<p>VERSE CDIX : CIVIC MISDEMEANOURS</p>
+<p>VERSE C D V III I p a n y t h in g on the boat h a pp e n to be d a m a g e d b y the</p>
+<p>FAULT OF THE</p>
+<p>BOATMEN,— IT SHALL</p>
+<p>MADE GOOD</p>
+<p>THE</p>
+<p>BOATMEN</p>
+<p>COLLECTIVELY,</p>
+<p>EACH</p>
+<p>ACCORDING</p>
+<p>TO HIS</p>
+<p>SHARE,— (408)</p>
+<p>Bhasya.</p>
+<p>When a commodity placed on the boat happen, in course of the crossing, to be damaged ‘by the fau lt o f the boatmen,’— i.e., by steering the vessel through pools and eddies, or not anchoring when facing a storm, or by not securely tighten­ ing up the boat with chains of iron or leathern thongs,— then they should make it good,— ‘ each according to liis share,’ — to the owner of the commodity.</p>
+<p>' Collectively ’— i.e., all the boatmen that may be on the boat— (408)</p>
+<p>VERSE C D IX T h is l a w has been l a id d ow n in connection w it h suits</p>
+<p>BY BOAT-PASSENGERS</p>
+<p>RELATING TO</p>
+<p>THE</p>
+<p>NEGLIGENCE</p>
+<p>BOATMEN</p>
+<p>W ATER;</p>
+<p>THERE IS NO PUNISHMENT IN THE</p>
+<p>CASE OF ACCIDENTS DUE TO HEAVEN.— (409)</p>
+<p>Bhasya.</p>
+<p>‘ Boat-passengers ’•—persons habituated to going about n&gt; boats.</p>
+<p>It is with regard to these that this law has been laid down, that ‘ if anything should be damaged by the fault of the boatmen, it shall be made good by them.’</p>
+<p>‘ In the case o f accidents due to heaven’— i.e., when the boat breaks as the result of an accident due to storm or such causes, and commodities happen to be damaged,— no punish­ ment is to he inflicted upon the boatmen.</p>
+<p>This same law applies to the carriers of goods on land also.</p>
+<p>If the carrier walks along with due care, support­ ing himself by a staff, and has duly tied up the bundles, if he happens to tumble down on the road which has suddenly been rendered slippery by rain, and the goods he is carrying become damaged in consequence,—w'hose fault could it be held to be ?— (409)</p>
+<p>VERSE CDX He s h a l l m a k e t h e V a i s h y a to c a r r y on t r a d e , m o n e y - l e n d in g , AGRICULTURE,----AND CATTLE-TRADING ; AND THE</p>
+<p>SlIUDRA</p>
+<p>PERFORM</p>
+<p>SERVICE</p>
+<p>FOR</p>
+<p>THE</p>
+<p>TWICE-BORN</p>
+<p>CASTES.----(4 1 0 )</p>
+<p>Bhasya.</p>
+<p>^ome people explain this text as follows :— “ The Vaishya and Shudra should be made to do the work here mentioned, even though they be unwilling to do so ; since such is thenduty.</p>
+<p>Even though the law is laid down for a visible pur­ pose, yet from the very nature of the restrictive injunction, it has to be regarded as indicating a transcendental result also. Such being the sense of the text, it comes to this that the Brahmana also should be forced to accept gifts.</p>
+<p>If it be held that such acceptance has been held, in certain cases, to be improper, then the same may be said regarding the case in question also.”</p>
+<p>This however is not right. What the injunction contained in the verse does is to lay down the methods to be adopted by certain men if they are desirous of acquiring wealth; and it does not mean that they must act as here laid dow'n.</p>
+<p>iManJs activity is not always determined by injunctions ; i.e., there is no need for an injunction in a case where there is some motive already present.</p>
+<p>It is only the restriction that lies the use of the injunction; and the restriction in the present case is that it is the Vaishya only who should be made to carry on</p>
+<p>VEKSE CDXI: CIVIC MISDEMEANOURS trade ; so that if any other man do that work, except in times of distress, he should be punished by the king.</p>
+<p>Similarly it is the Brahmana only who should accept gifts : but if he happens to be contented, he may desist from receiving gifts, though quite capable of receiving them.</p>
+<p>As regards the statement in verse 412 below, that is purely declamatory. Similarly it is the Shudra only who should be made to perform service ; and so on, the sense of the restriction may easily be explained— (410)</p>
+<p>VERSE CDXI</p>
+<p>B r a h m a n a s h a l l, t h r o u g h c o m p a s s io n, su p p o r t</p>
+<p>V a i s h y a n d a K s a t t r iy a , w h o a r e d is t r e s se d f o r a l iv e l ih o o d, a n d s h o u l d m a k e t h e m h is o w n</p>
+<p>WORK.— (411)</p>
+<p>Bhasya.</p>
+<p>The Brahmana shall support them, if they are * distressed fo r a livelihood,' by giving them food and other things ; i.e., he shall support the Ksattriya and the Vcdshya.</p>
+<p>‘ Through compassion ’— through pity.</p>
+<p>‘ Should make them do his own work.'—The Brahmapa’s * own work ’ consists in the fetching of fuel, water and such things.</p>
+<p>Or, the meaning may be that he should make them per­ form such duties as are the</p>
+<p>Ksattriya's and the Vaishya’s own.</p>
+<p>That is, the Ksattriya should be employed in guard­ ing the village and so forth, and the Vaishya in cultivating the land, tending the cattle and so on.</p>
+<p>This law relates to the Brahmana who is possessed of much wealth and property and is, as such, capable of support­ ing others.</p>
+<p>‘ Own work'!—the phrase implies that ho should not employ them in personal attendance, or in any such mean work as the washing of unclean things and the like.</p>
+<p>( I ll;</p>
+<p>VERSE CD XII t h e</p>
+<p>B r a h m a n a , t h r o u g h t h e se n se of m a s t e r y , a n d</p>
+<p>OUT OF GREED, MAKES SANCTIFIED</p>
+<p>TWICE-BORN</p>
+<p>PERSONS</p>
+<p>DO SERVILE WORK, AGAINST THEIR WILL,----HE SHOULD BE</p>
+<p>FINED BY THE KING SIX HUNDRED.— (412)</p>
+<p>Bhasya.</p>
+<p>‘ Sanctified ’— those for whom the initiatory rite has been performed.</p>
+<p>Though this is already implied by the term ‘ twice-born ’ itself, yet the additional qualification has been added in order to guard against this latter word being taken in the sense of all the three castes promiscuously.</p>
+<p>The sense of the text is that if a Brahmana makes fellow caste-men perform such ‘ servile work ’ as the washing of feet, the re­ moving of offal, sweeping and so forth,— ! against their w ill’; — because he is their master,— i.e., possessed of the rights of the master over them,— ' he should be fined six hundred,’—• if he does it ‘ through greed.’ If he does it through hatred and such other motives, the fine shall be heavier.</p>
+<p>The form ‘ prabhavatya ’ is an abstract noun formed from the present participial term ‘ prabhuv an.’ And since the text speaks of ‘ mastery,’ which implies the idea of master and servant, there would be nothing wrong in the preceptor’s menial work being done by the pupil.<sup id="fnref:p185-1"><a class="footnote-ref" href="#fn:p185-1">3</a></sup> X^-w^x7</p>
+<p>431</p>
+<p>VERSE CDXV: CIVIC MISDEMEANOURS</p>
+<p>Bhasya.</p>
+<p>‘Bought or unbought ’— £.&lt;?., engaged on fooding.</p>
+<p>This is a reference to the law going to be laid down below (under 415).</p>
+<p>‘ It is fo r doing servile work, etc.’— this is purely declama - tory.— (413)</p>
+<p>VERSE CDXIV E v e n t h o u g h set f r e e b y t h e m a s t e r , t h e S h u d r a is no t</p>
+<p>RELEASED FROM SERVICE ; SINCE THAT IS INNATE IN HIM,</p>
+<p>AND WHO CAN RELEASE HIM FROM IT ?— (414)</p>
+<p>Blidsya.</p>
+<p>Even though ‘ set free ’ by the master to whom he belongs, by the seven modes of slavery,— i.e., even though emancipated by him.</p>
+<p>Service is ‘ innate in him,’— is in the very nature of his caste.</p>
+<p>Who can therefore release the Shudra from servitude ? Just as the Shudra-caste cannot he removed from him, so also servitude.</p>
+<p>This is purely declamatory;</p>
+<p>since it is going to be declared later on that under special circumstances, the Shudra does become released from servitude.— (414)</p>
+<p>VERSE CDXV T here are seven kinds of slaves— (1) captured under »</p>
+<p>BANNER, (2) SLAVE ON FOOD, (3) BORN IN THE HOUSE,</p>
+<p>(4) BOUGHT, (5) PRESENTED, (6)</p>
+<p>AND (7)</p>
+<p>HEREDITARY,</p>
+<p>SLAVE BY PUNISHMENT.— (415)</p>
+<p>Bliasya.</p>
+<p>The term ‘ Dhvaja’ ‘ banner ’ stands for the chariot;</p>
+<p>3IANUSMRTI: DISCOURSE VIII hence ‘ Dhvajinl’ means the army; he who captured ‘ under the banner ’</p>
+<p>is the captive of war, who is made a slave.</p>
+<p>“ What is stated here,— does it refer to the Ksattriya,— the meaning being that the Ksattriya made captive in war becomes a slave ? ”</p>
+<p>Not so, we reply ; since it is the Skudra that forms the subject-matter of the context; as is clear from the preceding statement— £ it is for the purpose of servitude that he has been created.’</p>
+<p>What the text refers to is the case where the owner of the slave having been defeated in battle, the slave is brought over and enslaved by the captor.</p>
+<p>“ As a matter of fact, servitude has been declared to be for all Shudras— when for instance it was asserted that servi­ tude is ‘ innate in him.’ ”</p>
+<p>It is not s o ; for in that case there would be a great confusion ; as it would not be ascertained whom a certain slave belongs ; since all the three higher castes would be their masters, to be served by them.</p>
+<p>Hence there would be no restriction.</p>
+<p>Then again, all that has been asserted before (regarding servitude being ‘ innate’ in the Shudra and all that) is not of the nature of an injunction. Further, there is the declaration that ‘ among the castes each of the following shall serve the preceding ’ (Gautama, 10.66),— by which the Ksattriya and the Kaishya also would have to be regarded as slaves.</p>
+<p>All this however is not right.</p>
+<p>‘ Serving ’ is one thing and ‘ slavery’ is another.</p>
+<p>Slavery consists in doing servile work, and in not objecting to going anywhere he may be sent to ; while ‘ service’ may consist in shampooing the body, guarding the family or property and so forth.</p>
+<p>All this has been dealt with in detail by Narada.<sup id="fnref:p187-1"><a class="footnote-ref" href="#fn:p187-1">4</a></sup><sup id="fnref:p187-2"><a class="footnote-ref" href="#fn:p187-2">5</a></sup><sup id="fnref:p187-3"><a class="footnote-ref" href="#fn:p187-3">6</a></sup></p>
+<p>‘ Presented ’— given to one, either through love, or for the purpose of acquiring spiritual merit.</p>
+<p>'Hereditary '— who has belonged to the family through a line of ancestors.</p>
+<p>“ What is the difference between this last and the slave born in the house ? ”</p>
+<p>The latter is one born of a slave-girl that may have been acquired by the master himself, while the other is hereditary.</p>
+<p>‘ Enslaved for punishment ’—one who, being incapable of paying the king’s lines, is made a slave.</p>
+<p>In fact, according to some people, such slaves are possible for the other castes also, in view of what has been said regard­ ing the propriety of repaying a debt even by manual labour.</p>
+<p>But this is not right ; as ‘ slavery ’ is one thing and ‘ doing manual work’ is something totally different.</p>
+<p>Nor is the case cited a case of * punishment,’ whereby it could be included under the present head.</p>
+<p>Then again, when it is said that debts may be repaid ‘ by manual work also,’ it does not necessarily mean ‘ slavery,’ though this also may be one kind of 1 work.’</p>
+<p>“ When the Shudra works as a slave entirely through considerations of his duty, why should there be only seven, kinds of slaves ?”</p>
+<p>There is no force in this objection.</p>
+<p>Because in his case ‘ slavery’ is not innate in hitn; it is purely voluntary with him; he having recourse to it only with a view to acquiring merit. And further, such a slave cannot be given away or pledged;—as the bought and house-born slaves can.</p>
+<p>In fact the Shudra in question is guided by what has been declared (under 10.128) regarding the Shudra ‘ imitating the behaviour of the vir­ tuous, etc., etc. ’ ; and by this it is clearly implied that slavery is not inherent in him; he takes to it only with a view to a definite result.</p>
+<p>Hence there is real * slavery ’ only when it is involuntary.</p>
+<p>So that if a Shudra has property of bis own and lives upon it, not supporting himself by depending upon the Brahmapa and others, he does nothing wrong.— (415)</p>
+<p>VERSE CD XVI T h e w i f e, t h e son a n d t h e s l a v e ,— t h e s e t h r e e a r e</p>
+<p>DECLARED TO HAVE NO</p>
+<p>PROPERTY;</p>
+<p>WHATEVER</p>
+<p>THEY</p>
+<p>ACQUIRE IS THE PROPERTY OF</p>
+<p>HIM</p>
+<p>WHOM</p>
+<p>THEY</p>
+<p>BELONG.— (416)</p>
+<p>Bhdsya.</p>
+<p>These three are without property, even though they may acquire property.</p>
+<p>Property can belong to one loho has possession; while whatever property the said persons acquire is in the possession of him to whom they themselves belong; so that the property of the wife belongs to the husband, that of the son to the father and that of the slave to the master.</p>
+<p>“ Jf these persons have no property, how can they be entitled to the performance of any rites ? So that it would not be right to assert that—' if two sons should have kindled the consecrated fire, they should offer the oblations to those for whom the father offers them.’</p>
+<p>Then again, it is necessary for the husband and wife to perform religious rites jointly, the husband being exhorted not to ignore the wife in matters relating to religious acts, pleasure and wealth ?</p>
+<p>If however the wife has no property, what would be her ignoring in regard to wealth?</p>
+<p>Eurther, the</p>
+<p>Shudra also has got to make certain offerings of cooked food ; and this also would be incompatible with the fact of his having no property.</p>
+<p>There would be no such incompatibility if the injunction regarding these offerings were taken as referring to such Shiidras as are free (and hence possess property).</p>
+<p>But as a matter of fact, slaves also have proprietary rights over their property, which is, on that account, called their own property.</p>
+<p>For these reasons it is wrong to say that ‘ what they acquire is the property o f him to whom they b e l o n g This is exactly like the assertion * she whose son I am is not my mother.’</p>
+<p>Further, if women had no proprietary right, there would be no sense in such shiuti-deelarations as—‘ the wife should obey,’</p>
+<p>‘ the</p>
+<p>VERSE C D X V II : C IV IC M ISDEM EANOURS wife should follow in the footsteps of her marrier and so forth.”</p>
+<p>Our answer to the above is, as follows :—What is meant by the text is only that they are dependent, subservient; the meaning being that ‘ without the husband’s sanction, the wife should not employ her wealth anywhere she may choose.’ Similarly with the son and the slave.</p>
+<p>Others however hold that the ‘ w ife’ and the ‘ son’ have been mentioned only by way of illustrating the status of the slave ; and the latter is mentioned for the purpose of declaring, in reference to him alone, what follows in the next verse, which means that in times of distress the master should feel no hesitation in taking what belongs to the slave; as in reality it is the master’s own property.— (416)</p>
+<p>VERSE CD XVII T h e B r a h m a n a m a y c o n f i d e n t l y h a v e r e c o u r s e t o s e i z i n g</p>
+<p>THE</p>
+<p>GOODS</p>
+<p>THE</p>
+<p>S H U D R A;</p>
+<p>THE</p>
+<p>LATTER</p>
+<p>HAS</p>
+<p>PROPERTY, AN D H IS PROPERTY IS M E A N T TO BE SEIZED</p>
+<p>THE M A STE R .— (417)</p>
+<p>Bhdsya.</p>
+<p>In this connection some people assert that what stated here is in reference to the Shudra who has volunteered, through religious motives, to be a slave.</p>
+<p>This however is not right ; as there is nothing to show that it refers to any particular case.</p>
+<p>Hence what is meant is that the Brahmana may take the wealth of the Shudra who is the slave of all.</p>
+<p>‘ Confidently ’—without hesitation.</p>
+<p>should never have any such doubt as to how he can seize the Shudra’s goods, such seizing being forbidden.</p>
+<p>Since there is no property that really belongs to the Shudra.</p>
+<p>Specially because in such cases the master is not deprived of his possession; since the Shudra acquires property only for the purpose that his master may</p>
+<p>MANUSMRTI i DISCOURSE V III make use of it.</p>
+<p>Hence the Brahmana should seize the goods ‘ confidently.''</p>
+<p>Even where it is presented by the Slmdra, he should use it as if it had been in his own house.</p>
+<p>It is only when there is actual need that this can he right.</p>
+<p>Hence it is only when the Brahmana has no property of his own that he incurs no sin by seizing the goods of his Shudra-slave.— (117)</p>
+<p>VERSE C D X V III T h e k i n g s h a l l m a k e t h e</p>
+<p>V a i s h y a a n d t h e</p>
+<p>S h u d r a</p>
+<p>CAREFULLY TO PERFORM THEIR DUTIES;</p>
+<p>FOR BY SWERV­</p>
+<p>ING FROM 'THEIR DUTIES</p>
+<p>THEY</p>
+<p>WOULD</p>
+<p>DISTURB</p>
+<p>THIS</p>
+<p>WORLD.— (418)</p>
+<p>Bhasya.</p>
+<p>By neglecting their own duties they would ‘ disturb ’— throw into confusion— ‘ this world.’</p>
+<p>Hence the king should carefully see to it that they do not swerve from their duties. Even Vaishyas should he punished, with a heavy fine, even on a slight transgression.</p>
+<p>Though there is to be no imprison­ ment for him, yet money-penalties are quite possible.— (418)</p>
+<p>XLIX.</p>
+<p>Summing-up</p>
+<p>VERSE CD XV IV D a y AFTER DAY HE SHALL LOOK AFTER HIS BUSINESS-CENTRES,</p>
+<p>HIS CONVEYANCES, HIS INCOME AND EXPENDITURE REGU­</p>
+<p>LARLY, AND MINES AND TREASURY.— (419)</p>
+<p>Bhdsya.</p>
+<p>This verse shows the purpose of indicating all the duties of the king.</p>
+<p>‘ Business-centres’— agricultural stations, customs-house and so forth.</p>
+<p>‘ Conveyances ’—elephants and the rest.</p>
+<p>&lt; Inoome and expenditure ’— so much has come in, and so much has been spent. This should be looked into ‘ regularly,' constantly.</p>
+<p>&lt; M ines’— places whence gold and other minerals are brought out.</p>
+<p>&lt; Treasure’— the place where money is deposited.— (419)</p>
+<p>VERSE CDXX T h e KING WHO COMPLETES a l l THIS b u s in e s s , r e m o v e s a l l</p>
+<p>8IN AND ATTAINS THE HIGHEST STATE.— (420)</p>
+<p>Bhdsya.</p>
+<p>In the aforesaid manner the king who completes all the ‘ business ’ relating t° the Nonpayment o f debts and the '’«st, 4 3 8 ilANTJSMIlTI : DISCOURSE VIII — i.e., carries them to their end3—removes all kinds of sin, and attains ‘ the highest state 5 secured by him, in the shape of Heaven and Liberation.— (420)</p>
+<p>Thus ends the Bhasya on Discourse VIII.</p>
+<p>INDEX TO MANUSMRITI, VOL. IV</p>
+<p>(Adhyaya YIII) Abuse—forme of—for Brahmana, 307</p>
+<p>— „ Ksattriya, 308 Acquittance—receipt, 18</p>
+<p>—Non-granting of, 18 Acts</p>
+<p>— Mutually nugatory—not conducive to fulfilment of any useful purpose, 17, 162. Actors—Should not be made witnesses, 87, 88. Address, 114. Adhamarna—means the debtor, 67. Adhvaryu—Shall get a piece of bright gold in the Rajasuya and other similar sacrifices, 255.</p>
+<p>■—Shall get the chariot at the Fire-laying rite, 256. Aehiirya—is the person to whom boys are made over, for training, 88. Adultery, 380.</p>
+<p>.—The fifteenth head of dispute, 18.</p>
+<p>—Causes admixture of castes, 381.</p>
+<p>—Forms of, 384, 385.</p>
+<p>__In cases of the non-Brahmana—deserves death, 885. Affluent people approached by others, 221. Aged persons not admissible as evidence, 95.</p>
+<p>—not to pay taxes, 416. Agent—Character discussed, 125, 129. Agni, 265.</p>
+<p>— Is the world’s spy, 145, „ — Soma, 347. Agnistoma, 846. Agnihotra rites, 265, 362. Amercement—The first—consists of 250 panas, 162.</p>
+<p>—The middling—500 panas, 162, 305.</p>
+<p>—The highest— 1000 panas, 162. Anusara— Is the law laid down by the Scriptures, followed in all matters,</p>
+<ol>
+<li>Appropriation of pledges and deposits is possible when the debtor desists from redeeming them, 171. Architect, 25S. Articles—purchased—which cannot last long—may bo returned the same day or the next, 269,</li>
+</ol>
+<p>— Bought or sold may be returned or taken back after ten days on payment of a fine of 600 panas to the king, 271.</p>
+<p>—description of—which being stolen, the thief is to be punished,</p>
+<ol>
+<li>AsahsSya—in ’’onneelion with renewal of Bonds, 198.</li>
+</ol>
+<p><em>Scan pages 169–194 of the <a href="https://www.indianculture.gov.in/rare-books/title=Manu_-_Smrti_the_Laws_of_Manu_with_the_Bhasya_o.../nid=241715">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p172-1">
+<p>the man o f high fa m ily’— (395)</p>
+<p>VERSE CCCXCVI T he w a s h e r m a n s h a l l w a s h (c lo th e s) g e n t l y on a smooth</p>
+<p>BOARD</p>
+<p>COTTON-TREE</p>
+<p>WOOD;</p>
+<p>HE SHALL NOT CARRY</p>
+<p>[Skt.] IN OTHER [Skt.] ; NOR SHALL HE</p>
+<p>ALLOW THEM</p>
+<p>TO BE WORN.----(39 6)</p>
+<p>Bhasya.</p>
+<p>The ‘ cotton tree’ is a kind of tree ; the board should be made out of this tree ; because its wood is naturally soft&#160;<a class="footnote-backref" href="#fnref:p172-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p180-1">
+<p>This should be understood to be the rule regarding the banks o f rivers.’ 'In regard to the sea, there is no settled rule '—regarding fares.</p>
+<p>Since it cannot be ascertained how many miles the&#160;<a class="footnote-backref" href="#fnref:p180-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p185-1">
+<p>Against their will ’— this shows that if they are willing, the fine shall be very small.— (412)</p>
+<p>VERSE CDXI1I But a S h u d r a,</p>
+<p>w h e t h e r b o u g h t</p>
+<p>or u n b o u g h t , h e s h a l l MAKE TO DO SERVILE WORK ; SINCE IT IS FOR DOING SERVILE WORK FOR THE [Skt.] THAT HE HAS</p>
+<p>BEEN CREATED BY THE SELF-BOBN ONE.— (413)&#160;<a class="footnote-backref" href="#fnref:p185-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p187-1">
+<p>Slave on fo o d '—he who has accepted slavery for obtain­ ing food.&#160;<a class="footnote-backref" href="#fnref:p187-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p187-2">
+<p>Born in the home ’— i.e., born of a slave-girl.&#160;<a class="footnote-backref" href="#fnref:p187-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p187-3">
+<p>Bought ’— from the former master, for a price.&#160;<a class="footnote-backref" href="#fnref:p187-3" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="discourse-viii-9.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 9. DISCOURSE VIII (9)">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+9. DISCOURSE VIII (9)
+</div>
+</div>
+</a>
+<a href="index-2.html" class="md-footer__link md-footer__link--next" aria-label="Next: INDEX">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+INDEX
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

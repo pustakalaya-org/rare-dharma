@@ -1,0 +1,868 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-ic-242429-text/introduction-8.html">
+<link rel="prev" href="introduction-7.html">
+<link rel="next" href="introduction-9.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=0342bceaf1"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION (8) - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction-8_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION (8)
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Sacred Books of the East: The Laws of Manu (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (5)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (6)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (7)
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION (8)
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction-8.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION (8)
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction-8_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (8)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="introduction-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (9)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (10)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (11)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (12)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (13)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (14)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (15)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (16)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (17)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (18)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (19)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (20)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-creation.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE CREATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-creation-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE CREATION (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-creation-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE CREATION (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-creation-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE CREATION (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sources-of-the-law.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. SOURCES OF THE LAW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="studentship.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. STUDENTSHIP
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="studentship-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. STUDENTSHIP (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="studentship-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. STUDENTSHIP (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="studentship-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. STUDENTSHIP (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="studentship-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. STUDENTSHIP (5)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="studentship-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. STUDENTSHIP (6)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-marriage.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. HOUSEHOLDER; MARRIAGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-marriage-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. HOUSEHOLDER; MARRIAGE (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-marriage-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. HOUSEHOLDER; MARRIAGE (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. HOUSEHOLDER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-daily-rites.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. HOUSEHOLDER; DAILY RITES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-sraddhas.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. HOUSEHOLDER; SRADDHAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. HOUSEHOLDER (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-sraddhas-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. HOUSEHOLDER; SRADDHAS (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-sraddhas-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. HOUSEHOLDER; SRADDHAS (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. HOUSEHOLDER (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-sraddhas-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. HOUSEHOLDER; SRADDHAS (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-sraddhas-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. HOUSEHOLDER; SRADDHAS (5)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-subsistence.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. HOUSEHOLDER; SUBSISTENCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-rules-for-a-snataka.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. HOUSEHOLDER; RULES FOR A SNATAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="veda-study.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. VEDA-STUDY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="veda-study-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. VEDA-STUDY (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="veda-study-rules-for-a-snataka.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. VEDA-STUDY; RULES FOR A SNATAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rules-for-a-snataka.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. RULES FOR A SNATAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rules.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. RULES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rules-for-a-snataka-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. RULES FOR A SNATAKA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rules-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. RULES (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lawful-and-forbidden-food.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. LAWFUL AND FORBIDDEN FOOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="impurity.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. IMPURITY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="impurity-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. IMPURITY (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="purification.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. PURIFICATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-hermit-in-the-forest.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. THE HERMIT IN THE FOREST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hermit-in-the-forest-the-ascetic.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. HERMIT IN THE FOREST; THE ASCETIC
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="punishment.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. PUNISHMENT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-king.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. THE KING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-king-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. THE KING (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-king-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. THE KING (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-king-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. THE KING (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-king-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+44. THE KING (5)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction-8_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (8)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction-8">INTRODUCTION (8)<a class="headerlink" href="#introduction-8" title="Permanent link">&para;</a></h1>
+<h2 id="introduction-8_1">INTRODUCTION (8)<a class="headerlink" href="#introduction-8_1" title="Permanent link">&para;</a></h2>
+<p>ciency in the other still surviving Angas, grammar, law, and astronomy is to be found only with those Pa«&lt;Ats who fulfil their duty of studying the Veda by committing to memory a few particularly important sections, such as the Pavam&amp;n'i-hymns of the Rig-veda or the .Satarudriya of the Ya^ur-veda, or by confining themselves to the few verses which occur in the Brahmaya^aa and the Sawzdhyavandana1.</p>
+<p>Their chief aim is to be perfect in one or more of the special sciences which they study, without reference to a particular Vedic school.</p>
+<p>Thus, though a Pavr/it who chiefly devotes himself to the sacred law may belong to the Vedic school of Baudhdyana or Apastamba, he will not make Baudhdyana’s or Apastamba’s Dharma-sutra the starting-point of his studies.</p>
+<p>On the contrary, it will fre­ quently happen that he possesses no knowledge of the Dharma-sutra of his school, except a few passages quoted in the commentaries and digests.</p>
+<p>If he has read the whole work, he will consult it only as one of the many utterances of the ancient sages.</p>
+<p>He will not attribute to it a higher authority than to other Smrztis, but interpret it in accord­ ance with the rules of the secondary DharmayHstras of Manu or YAgviavalkya.</p>
+<p>A good illustration of this state of things is furnished by S&amp;yazza-Madhava’s treatment of Baudhayana in his Vyavahdramhdhava, a treatise on civil and criminal law supplementing his commentary on Par&amp;yara’s Smrzti.</p>
+<p>Though he himself tells us, in the introduction to the Parfuara- smrz'ti -vy&amp;khyh2, that he belonged to the school of Baudhayana, and though he seems to have written a commentary on Baudh&amp;yana’s Sutras, he relies, e. g. for the law of Inheritance, not on Baudhayana’s Dharma-sutra, but on VizpvAnervara’s exposition of Yfto'/Iavalkya. He quotes Baudhdyana only in three places3. As far as the law is concerned, S&amp;yazza follows the theories of the tion I can add to Professor Bha/nfarkar’s statements that Vaidiks of the White Ya^ur-veda are found also in Northern India.</p>
+<p>I have also heard ofVaidiks of the Sama-veda among the Parvatiyas in the Panjab, and of the Atharva-veda ih the Central India Agency,<sup id="fnref:p45-1"><a class="footnote-ref" href="#fn:p45-1">1</a></sup><sup id="fnref:p45-2"><a class="footnote-ref" href="#fn:p45-2">2</a></sup> .BeSjxfcial law school of his time and of his country, without particular reference to the teaching of his Vedic /Tarawa. This depression of the Vedic /Tarawas through special schools, which took over the scientific cultivation of a most important portion of the Angas, is not of modern date. goes back to a time which lies long before the beginning of the historical period of India.</p>
+<p>We have various indications in the ancient books which force us towards this conclusion. Thus Yaska’s Nirukta, a work which undoubtedly belongs to a very early period, quotes Vaiy&amp;karawas, grammarians; Nairuktas, etymological exegetes ; and YA^vtikas, ritualists; and contrasts their conflicting opinions1.</p>
+<p>If these schools were at issue with respect to grammatical or exegetical questions, it follows that the subjects which they taught were no longer cultivated by the same persons as auxiliary branches of the Vedic lore, but that each had received in a special school a separate development as an independent science.</p>
+<p>1 he actual condition in which the various Angas have been preserved, fully agrees with this view.</p>
+<p>It shows that two at least, grammar and astronomy, slipped away from the control of the Vedic /Tarawas in very early times. For not one of those schools, the text-books of which have survived, possesses a grammatical or an astronomical hand­ book of its own.</p>
+<p>M in i’s Ash/adhyAyl is the sole repre­ sentative of the Vyakarawa class of the Angas, and is equally acknowledged by the followers of all Vedas.</p>
+<p>But grammar, as taught by Pawini, is no longer a mere hand­ maiden of the Vedavidya.</p>
+<p>It is an independent science which lays down the laws, applicable to the whole Sanskrit language, and treats what we now call the classical San­ skrit as the standard of Aryan speech, the Vedic forms as anomalies.</p>
+<p>As the numerous quotations of older schools and older teachers in Pacini’s own work, in the Pratijakhyas, and in YAska’s Nirukta clearly show, a very considerable number of more ancient works did precede the Ash/adhyiyl, and the latter is undoubtedly the final outgrowth o a long scientific development2. A good many of the lost ‘ ™ru*‘tah</p>
+<p>\:v,nivii,4ixm,9.</p>
+<p>,-u Muller, History of Ancient Sanskrit Literature, p. 150, who saya works seem to have treated grammar from the same stand­ point as Pawini’s book. But it may be reasonably supposed that the eailiest among them mainly or even exclusively taught the rules applicable to the Vedic texts, studied by the several A arawas to which the authors belonged.</p>
+<p>This stage of grammatical research belongs, however, to a remote past.</p>
+<p>Indian grammar, as it first becomes known to us, is no longer entirely subservient to the wants of the Veda-study, but works, though it still takes account of the Veda for its own ends.</p>
+<p>The science of astronomy is still more loosely connected with the Vedic schools.</p>
+<p>All the traces of its really havingbeen a.n Aiiga consist in the small treatise, entitled Cyotishm of which two slightly different recensions are extant, one belonging to the Rig-veda and one to the Yao-ur-veda.’ All the other works on this subject, even the ancient ones such as the Gargi Sa;«hita, as well as the VasishVza Sawhitd and biddhanta, show no connexion with the Veda or Vedic sc tools, except that their authorship is ascribed to Azshis or descendants of the families of Afshis. As regards the sacred law, the fact that such late offs oots of the Vedic tree, as the Apastambiyas and the lairazzyakeras, possess Dharma-shtras, proves that this subject much longer formed part of the curriculum of the V edic schools.</p>
+<p>But already one of the most ancient grammarians of the historical period of India, Pata/Vali, mnts that in his times the Dharma was taught not only m the Vedic but also in special schools.</p>
+<p>For on the one land he refers to the Dharma-shtras l, on the other he teaches the forgiation of a special word, dharmavidya, which denotes ‘ a person who studies or knows the dharmavidya, the science of the sacred law2.’</p>
+<p>Possibly the^vorV dharmarastra, the Institutes of the sacred law, which occurs most appropriately that the Hindus ought to speak not of the PS,,;,,..* . - j vaiyakarawaA, but of the PS«inyantai.<sup id="fnref:p47-1"><a class="footnote-ref" href="#fn:p47-1">3</a></sup> pccasiunally in his Bhashya1, may also point to manuals, studied by the special schools, which differed from the Dharma-sutras.</p>
+<p>But it is not absolutely conclusive, as a Dharma-sutra too may be called a Dharmarastra, because it teaches the sacred law.</p>
+<p>If we go back to still earlier times we find the existence of special law schools clearly indicated even in some of the Dharma-sutras. The passages which are most explicit on this point are those which describe the constitution of a Parishad or an assembly of learned men, entitled to decide doubtful law cases.</p>
+<p>For we read, Vasish^a III, 20, and Baudhayana I, 1, 8, ‘ Four men who each know one of the four Vedas, a student of the Mimawsa, one who knows the Angas, one who recites (the works on) the sacred law (dharmapa^aka), and three Brahmawas belonging to (three different) orders (constitute) an assembly consisting of, at least, ten (members)2 3.’</p>
+<p>Here the reciter or teacher of the sacred law is named side by side with him who knows the Angas.</p>
+<p>As the two works in which the verse occurs are Dharma-shtras belonging to the Kalpa section of the Angas, it is evident that the teacher of the sacred law must be a person who specially devotes himself to the study of that subject, and knows more than one Dharma-shtra.</p>
+<p>Hence it follows that special law schools must have existed at the time when these two Dharma-sutras were composed*. It may also be that already then these special schools had elaborated<sup id="fnref:p48-1"><a class="footnote-ref" href="#fn:p48-1">4</a></sup><sup id="fnref:p48-2"><a class="footnote-ref" href="#fn:p48-2">5</a></sup><sup id="fnref:p48-3"><a class="footnote-ref" href="#fn:p48-3">6</a></sup> manuals of their own which differed from the Dharma-sutras.</p>
+<p>In favour of this opinion the metrical quotation at Baudhayana II, 4, 14 -15 may be adduced, as it seems to have been taken from a work in Anush Arbh-Slokas1. Though the unsatisfactory state of the text of Baudhayana does not allow us to insist too strongly on this passage, it is undeniable that the formation of special law schools must inevitably lead after a short time to the composition of manuals for their use.</p>
+<p>It is, no doubt, true that their . founders possessed in the Dharma-sfltras, the number of which, to judge from the quotations, must have been very great, plentiful materials on which they could base their investigations.</p>
+<p>But the treatment of a science from a new point of view was in itself an incentive to the production of new manuals, and there were in the case of the special law schools also other reasons which made such a course desirable. Minute as the Dharma-sutras generally &gt; are on the majority of the topics connected with the moral duties of Aryas, their arrangement of the rules is fre­ quently unsystematic, and their treatment of the legal procedure, the civil and the criminal law, with the excep­ tion of one single title, the dayavibh&amp;ga, i. e. the law of inheritance and partition, extremely unsatisfactory.</p>
+<p>With respect to the other titles, the Dharma-sfitras give nothing more than a few hints, intended to indicate the general principles, but they never proceed systematically, and always show most embarrassing omissions.</p>
+<p>From the standpoint of the Vedic schools, a more detailed and orderly treatment of these matters was, of course, irrelevant, as their chief aim was to point out the acquisition of spiritual merit, and to ..guard their, pupils against committing sin.</p>
+<p>Though some of their members might be called upon, and no doubt actually were destined in later life, to become practical lawyers, as Dharmadhi-' karins, i. e. legal advisers of kings and chiefs, or as judges, ‘ and to settle the law between man and man, the few general principles which they had learnt during their epurse of instruction would suffice for their w'ants. For the details<sup id="fnref:p49-1"><a class="footnote-ref" href="#fn:p49-1">7</a></sup></p>
+<p>re settled according to the law of custom, which, as the Dharma-sutras themselves indicate, was in ancient times even a greater power in India than it is in our days. W hen the sacred law became a separate science to which xnen devoted all or the best part of their energy, the case became different.</p>
+<p>However much the specialists might be convinced of the supreme importance of the moral side of the Dharma, they could not possibly shut their eyes against the glaring deficiencies of the old text-books, and they were, of a necessity, driven to remedy them.’ order to effect this, two courses were open to them.</p>
+<p>They might either remodel the old existing works or compose entirely new ones.</p>
+<p>As might be expected from the universal- tendency, observable throughout the whole of the sacred literature of India, they gave preference to the former alternative, and the result of their work was that class of the secondary SnWtis, the chief surviving repre­ sentatives of which are the Dharma^astras of Manu and Ya^viavalkya.</p>
+<p>These works reveal their origin by the following marks.</p>
+<p>'Ihey are the exclusive property of the special law schools, and they show a fuller and more systematic treatment of all legal topics, while, at the same time, more or less clear traces of older redactions, connected with the Vedic schools, are to be found.</p>
+<p>They are free from all signs of sectarian influence, or of having been composed, like many of the later Digests, at royal command.</p>
+<p>They, finally, exhibit unmistakable marks of being school-books.</p>
+<p>If we examine our Manu-srnmi with respect to these points, its connexion with an older Vedic work has been shown above, and the fact that it is, and has been ever since we have any information regarding its existence, in the keeping of the F a rits, who especially devote themselves to the study of law, will be patent to every student of the Dharma^stras.</p>
+<p>That it treats all ega topics more fully and more systematically than the J larma-sutras, and especially devotes much more space to t lose subjects which are briefly noticed in the latter works is no ess evident.</p>
+<p>It will suffice here to point out the act t nit the description of the duties of the king, including</p>
+<p><em>Scan pages 45–50 of the <a href="https://www.indianculture.gov.in/rare-books/title=The_Sacred_Books_of_the_East:_The_Laws_of_Manu/nid=242429">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p45-1">
+<p>Bha«i/£rkar, loc. cit. p. 132 note. a Pararara-smrfti-vyakhya, p. 3, vcr. 7 (Calcutta edition).&#160;<a class="footnote-backref" href="#fnref:p45-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-2">
+<p>Burnell, Dciyavibhaga, pp. 9, 39.41 -&#160;<a class="footnote-backref" href="#fnref:p45-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-1">
+<p>See the remarks on PSnini I, i, 4J-. a See the remarks on PS«ini IV, a, 6o (vol. ii, p. 248, Kielhorn'</p>
+<p>I f n Dr. Kielhorn, who prints the words • vidya HnahgakshatradharmatrinA.J' a remark of Pata^ali, not as a Varttika of KSty&amp;yana.</p>
+<p>a as&#160;<a class="footnote-backref" href="#fnref:p47-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-1">
+<p>See Katyayana’s Varttika 39 on Pfiwini I, a, 64, and Pata/^’ali’s remarks thereon (Kiclhorn, Mah. vol. i, p. 242).&#160;<a class="footnote-backref" href="#fnref:p48-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-2">
+<p>See also Manu XII, i n ; and above, p. xxv.&#160;<a class="footnote-backref" href="#fnref:p48-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-3">
+<p>The significance of the passage quoted comes out still stronger, if we com-' pare Gautama’s rule (XXVIII, 49), which differs very considerably: ‘ They declare that an assembly (parishad, shall consist) at least (of) the ten follow­ ing (members, viz.) four men who have completely studied the four Vedas, three men belonging to the (three) orders enumerated first, (and) three men who know (three) different (institutes of) law.’ Gautama says nothing of men speci­ ally devoted to the study of the sacred law. He requires three persons, knowing three different Dharma-sfitras.</p>
+<p>He and Apastamba are perfectly aware of the fragmentary character of their rules, and particularly refer their pupils (Gaut. X I, 49; Ap. I, 3 ,11, 38) in certain cases to the teaching of other schools, which, being comprised under the general term Sinrfti, have authority, provided the teachers were orthodox Aish/as (Gaut. I, 2 : Ap. 1, 1, 1, 2 ; Vas 1, 4; Baudh.I, , , I)3).&#160;<a class="footnote-backref" href="#fnref:p48-3" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-1">
+<p>Sacred Books of the East, vol. xiv. p, xti. ■&#160;<a class="footnote-backref" href="#fnref:p49-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="introduction-7.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: INTRODUCTION (7)">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+INTRODUCTION (7)
+</div>
+</div>
+</a>
+<a href="introduction-9.html" class="md-footer__link md-footer__link--next" aria-label="Next: INTRODUCTION (9)">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+INTRODUCTION (9)
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

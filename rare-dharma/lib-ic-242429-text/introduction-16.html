@@ -1,0 +1,1072 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-ic-242429-text/introduction-16.html">
+<link rel="prev" href="introduction-15.html">
+<link rel="next" href="introduction-17.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=0342bceaf1"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION (16) - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction-16_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION (16)
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Sacred Books of the East: The Laws of Manu (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (5)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (6)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (7)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (8)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (9)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (10)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (11)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (12)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (13)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (14)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (15)
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION (16)
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction-16.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION (16)
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction-16_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (16)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="introduction-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (17)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (18)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (19)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (20)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-creation.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE CREATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-creation-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE CREATION (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-creation-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE CREATION (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-creation-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE CREATION (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sources-of-the-law.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. SOURCES OF THE LAW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="studentship.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. STUDENTSHIP
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="studentship-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. STUDENTSHIP (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="studentship-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. STUDENTSHIP (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="studentship-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. STUDENTSHIP (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="studentship-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. STUDENTSHIP (5)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="studentship-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. STUDENTSHIP (6)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-marriage.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. HOUSEHOLDER; MARRIAGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-marriage-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. HOUSEHOLDER; MARRIAGE (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-marriage-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. HOUSEHOLDER; MARRIAGE (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. HOUSEHOLDER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-daily-rites.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. HOUSEHOLDER; DAILY RITES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-sraddhas.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. HOUSEHOLDER; SRADDHAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. HOUSEHOLDER (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-sraddhas-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. HOUSEHOLDER; SRADDHAS (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-sraddhas-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. HOUSEHOLDER; SRADDHAS (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. HOUSEHOLDER (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-sraddhas-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. HOUSEHOLDER; SRADDHAS (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-sraddhas-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. HOUSEHOLDER; SRADDHAS (5)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-subsistence.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. HOUSEHOLDER; SUBSISTENCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-rules-for-a-snataka.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. HOUSEHOLDER; RULES FOR A SNATAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="veda-study.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. VEDA-STUDY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="veda-study-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. VEDA-STUDY (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="veda-study-rules-for-a-snataka.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. VEDA-STUDY; RULES FOR A SNATAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rules-for-a-snataka.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. RULES FOR A SNATAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rules.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. RULES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rules-for-a-snataka-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. RULES FOR A SNATAKA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rules-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. RULES (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lawful-and-forbidden-food.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. LAWFUL AND FORBIDDEN FOOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="impurity.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. IMPURITY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="impurity-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. IMPURITY (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="purification.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. PURIFICATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-hermit-in-the-forest.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. THE HERMIT IN THE FOREST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hermit-in-the-forest-the-ascetic.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. HERMIT IN THE FOREST; THE ASCETIC
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="punishment.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. PUNISHMENT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-king.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. THE KING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-king-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. THE KING (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-king-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. THE KING (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-king-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. THE KING (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-king-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+44. THE KING (5)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction-16_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (16)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction-16">INTRODUCTION (16)<a class="headerlink" href="#introduction-16" title="Permanent link">&para;</a></h1>
+<h2 id="introduction-16_1">INTRODUCTION (16)<a class="headerlink" href="#introduction-16_1" title="Permanent link">&para;</a></h2>
+<p>no way differed from that known to us. lie explains, as Pro­ fessor Jolly points out, the curious terms, used Manu V III, 49, for the various modes by which a creditor may recover a debt, as well as the expression asvamin, which occurs in the title of law, called Asvamivikraya. He further mentions that Manu IX, 57-68 first teaches and afterwards forbids the practice of Niyoga, and gives, as it seems to m e1, the correct explanation of this contradiction.</p>
+<p>He also notes that Manu IX, 221-228 forbids gambling, which other writers on law permit under due supervision, and he corrects Manu’s rules regarding the indivisibility of clothes and other objects enumerated IX, 219.</p>
+<p>An apparent contradiction in Brzhaspati’s rules with respect to subsidiary sons 2 proves that he knew and accepted Manu’s teaching on this subject. He declares that the substitutes for a legitimate son of the body are forbidden in the Kaliyuga, and yet admits the rights of a Putrika or appointed daughter, who mostly is reckoned among the substitutes.</p>
+<p>This difficulty is easily solved, if it is borne in mind that Manu, differing from the other ancient law-books, does not reckon the Putrika among the subsidiary sons.</p>
+<p>He separates her, IX, 1 27-140, from the Gau«a Putras, IX, 158-181, and strongly insists on her rights, while he restricts those of the others very much.</p>
+<p>The list of instances .where Brzhaspati alludes to, annotates, or amplifies rules of Manu might, I think, be enlarged still further, and it seems to me that a comparison of those verses of his, which Colebrooke’s Digest contains, with Manu gives one the impression that Brzhaspati’s work is throughout a revised and enlarged edition of the Bhrz'gusa»zhit&amp;, or, to use the Indian expression, a Manuv&amp;rttika or ManukarikS.</p>
+<p>Professor Jolly, finally, has pointed out that this evidence concerning the relation between Manu and Brzhaspati agrees with and gives some weight to the tradition preserved in the Skanda-purA«a, according to which Brz'haspati composed the third of the four versions<sup id="fnref:p105-1"><a class="footnote-ref" href="#fn:p105-1">1</a></sup><sup id="fnref:p105-2"><a class="footnote-ref" href="#fn:p105-2">2</a></sup><sup id="fnref:p105-3"><a class="footnote-ref" href="#fn:p105-3">3</a></sup> is circumscribed by its definition of the value of goldetr v'~~—"tundras, and by the quotations from it which occur already in the oldest commentaries and Nibandhas from the ninth century A.D. downwards.</p>
+<p>Since the latter period it has been considered as a work of divine origin, revealed by the teacher of the gods.</p>
+<p>Hence Professor Jolly’s supposition, that it must have existed some two or three hundred years earlier, places it not too early, but, in my opinion, rather too late. But even if the Brzhaspati-smz-zti dates only about 600 A.D., its statements regarding the high authority of Manu’s teaching show that our version of the latter must have preceded it by many centuries.</p>
+<p>The three points just discussed are, in my opinion, the only ones that are really useful for fixing the lower date of our Manu-smzvti.</p>
+<p>All the other facts known to me which bear on the question are made valueless by flaws of one kind or the other.</p>
+<p>Thus if we find that another metrical Dharma.rastra,the Katy&amp;yana-smrzti,which probably belongs to the same period as the Br/haspati-smHti, repeatedly quotes doctrines of Manu or Bhz-zgu found in our text, it is nevertheless not permissible to assume confidently with Kulluka on Manu V III, 3501, that its author- knew and explained our text.</p>
+<p>For, as Professor Jolly has shown2, there are other cases in which the teaching attributed by K&amp;tyayana to Bhrzgu or Manu differs from the opinion advanced in our Smrzti.</p>
+<p>It is, of course, possible that the author, who assumes the name of K&amp;tyayana, may have made a slip, or may have known several Manu-smz/tis or BhHgu-smrztis, and have referred in different places to different works.</p>
+<p>But, making every allowance for such possibilities, it cannot be said that his references furnish a really conclusive argument.</p>
+<p>Again, it has been pointed o u t t h a t the author of the Bhuvishya-puraz/a has largely drawn on the first three chapters of our Manu, whom he also names, and nobody who carefully compares the two vjTwnf'fPj 11</p>
+<p>- Tagore Lectures, p. 62, 11. 22 and 24, Brrhaspali has been printed twice by mistake for Katyayana.<sup id="fnref:p106-1"><a class="footnote-ref" href="#fn:p106-1">4</a></sup> texts can have any doubt who the borrower is, as the Purawa regularly substitutes easy readings for difficult ones, and adds numerous explanatory verses.</p>
+<p>Besides, Naraya«a, as well as Kulluka1, quotes verses of the Bhavishya-purawa from a section on penances not found in the accessible MSS., which likewise are clearly intended to explain the text of our Sawdiita.</p>
+<p>All this is however useless, as for the present it is impossible to determine the date of the Purd/za even approximatively.</p>
+<p>Professor H. PI. Wilson2, who has a very mean opinion of the book, declares that it cannot lay claim to a high antiquity, and seems to consider it a production of the ninth or tenth century A .D. Professor Aufrecht’s discovery3 that the Matsya-purdzza, which mentions a Bhavishya-purazza in 14,500 verses, con­ tains actually several sections which have been borrowed from the portions of the latter work preserved in the MSS., makes Professor Wilson’s estimate improbable.</p>
+<p>For the Matsya-putM/a was considered a canonical work about the year icoo A. D., and used by Albiruni for his work on India4.</p>
+<p>Though it, therefore, becomes probable that the Bhavishya-purazza is much older than Professor Wilson was inclined to assume, the data thus gained are much too vague for inferences regarding the age of our Manu-smrzti.</p>
+<p>Equally unsatisfactory are the results which an examina­ tion of the quotations from the Manu-smrfti, found in various Sanskrit works, yields us.</p>
+<p>Perfectly indisputable quotations are not very common, and they occur mostly in works of comparatively recent date, e. g. in tire Yarastilaka of the Digambara-Gaina poet Somadeva, 959 A- D-J&gt; *n .S'ankaraAtrya’s Garirakabhashya, 804 A . D .°, and in Kshi-<sup id="fnref:p107-1"><a class="footnote-ref" href="#fn:p107-1">5</a></sup><sup id="fnref:p107-2"><a class="footnote-ref" href="#fn:p107-2">6</a></sup><sup id="fnref:p107-3"><a class="footnote-ref" href="#fn:p107-3">7</a></sup><sup id="fnref:p107-4"><a class="footnote-ref" href="#fn:p107-4">8</a></sup><sup id="fnref:p107-5"><a class="footnote-ref" href="#fn:p107-5">9</a></sup> ".w«*^vamin’s Amarakoshodghaz'ana1.</p>
+<p>Other cases, where we find verses from the Manu-sa;«hita quoted in ancient works, are made inconclusive by the vagueness of the reference or by the circumstance that the same passages occur also in other works.</p>
+<p>Thus we find Manu V III, 416, with a slight verbal difference at the end of the first line2, in the -Saharabhashya on Mim. Sfi.V I, 1, 12.</p>
+<p>Though the exact date of the latter work is uncertain, we know that it preceded Kumarilabhatfa’s Tantravarttika, and its style, which closely resembles that of Pata/ffali’s Mahabhashya, makes it probable that its author lived not much later than the beginning of our era.</p>
+<p>Hence its testimony would be of the greatest interest, provided it were perfectly clear. fortunately the Bhashya introduces the verse merely by the words eva;/2 ka. smarati, ‘ and thus he records or states in the Smi-zti,’ without specifying the author.</p>
+<p>A s the doctrine of the verse which declares a wife, a son, and a slave to be incapable of holding and acquiring property is found, though expressed differently, also in the Ndradasmrfti, Vivddapada V, 39, it may be that .Sahara took the passage from some other work than the Manu-smr/ti. Again, though Pata/Ijjali in the Vydkara7?amahabhashya on Pawini VI, 1, 84 adduces Manu II, 120 without any variant:i, it would be extremely hazardous to conclude that he quotes from our text of Manu.</p>
+<p>For the Mahabharata (X III, 104, 64b~65a) has exactly the same words.<sup id="fnref:p108-1"><a class="footnote-ref" href="#fn:p108-1">10</a></sup><sup id="fnref:p108-2"><a class="footnote-ref" href="#fn:p108-2">11</a></sup><sup id="fnref:p108-3"><a class="footnote-ref" href="#fn:p108-3">12</a></sup> More important are some allusions to the laws of Manu found in several works of considerable antiquity, and in inscriptions. Taken by themselves they would, indeed, not prove much. But considered in conjunction with the results of the three chief arguments, they certainly furnish a con­ firmation of the latter.</p>
+<p>The clearest case, perhaps, occurs in the Kirataiyuniya of Bharavi, a poet, whose fame on the evidence of the Aihole inscription was well established in 634 A. D., and who, therefore, cannot possibly have lived later than in the beginning of the sixth century, but may be considerably older.</p>
+<p>He makes (Kir. I, 9) Yudhish/Zzira’s spy say, ‘ He (Duryodhana), conquering the six (internal) foes, desiring to enter on the path, taught by Manu, that is difficult to tread, and casting off (all) sloth, since by day and by night he adheres to the (prescribed) division (of the royal duties), shows increased manly energy in accordance with the Niti.’</p>
+<p>A t first sight it might seem as if this passage contained nothing more than an expression of the ancient belief according to which Manu settled the duties of mankind, and among them also those of kings. But if we keep in mind the inferences made unavoidable by Medhatithi's statements regarding the ancient commentaries and by the character of the B/'zhaspati-smrz'ti, it becomes more probable that Bharavi alludes to the seventh chapter of Bhrzgu’s version of the Manu-smrz'ti, which declares vinaya, humility or self-conquest, i. e. the conquest of the six internal foes, to be one of the chief qualities requisite for a king, and which carefully and minutely describes the employment of each watch of the day and the night.</p>
+<p>Other much less explicit allusions occur in the land-grants.</p>
+<p>It will suffice to adduce those found in the commencement of the Valabhl inscriptions of Dhruvasena I, Guhasena, and Dharasena II, to which I have called attention some time<sup id="fnref:p109-1"><a class="footnote-ref" href="#fn:p109-1">13</a></sup><sup id="fnref:p109-2"><a class="footnote-ref" href="#fn:p109-2">14</a></sup> of Dronasiwzha, the first Maharaja of Valabhi and the immediate predecessor of Dhruvasena I, that 1 like Dharmarajfa (Yudhishl/zira) he observed as his law the rules and ordinances taught by Manu and other (sages).’</p>
+<p>Strictly interpreted, the passage says nothing more than that in Dronasi/v/ha’s times various law-books existed, one and the chief of which was attributed.</p>
+<p>But, considering what we know from other sources, it is not improbable that it refers to our Sawzhita, which is acknowledged by Brzhaspati as the paramount authority.</p>
+<p>This is all I am able to bring forward in order to fix the lower limit of the Manu-smrzti. But the facts stated are, I think, sufficient to permit the inference that the work, such as we know it, existed in the second century A. r&gt;.</p>
+<p>For an answer to the question whether our Manu-smrzti can go back to a higher antiquity, and how much older it may be, we have at present very scant data.</p>
+<p>Its pos­ teriority to the twelfth and thirteenth Parvans of the Mahabharata teaches us, as already stated, nothing definite. But there is a passage in its tenth chapter, w . 43-44, which has been frequently supposed to convey, and probably does contain, a hint regarding its lower limit.</p>
+<p>There the Kdmbqfas, Yavanas, Takas, and Pahlavas are enumerated among the races which, originally of Kshatriya descent, were degraded to the condition of Tfidras in consequence of their neglect of the Brahmawas1.</p>
+<p>As the Yavanas are named together with the Kdmbo^as or Kabulis exactly in 1 the same manner as in the edicts of Ayoka2 * * * * *, it is highly probable that Greek subjects of Alexander’s successors, and especially the Bactrian Greeks, arc meant. This point, asjvell as the mention of the Takas8 or Scythians, would<sup id="fnref:p110-1"><a class="footnote-ref" href="#fn:p110-1">15</a></sup><sup id="fnref:p110-2"><a class="footnote-ref" href="#fn:p110-2">16</a></sup> indicate that the Nlokas could in no case have been written before the third century B. C.</p>
+<p>This limit would be still further and very considerably contracted if the mention of the Pahlavas were quite above suspicion, and if the deduc­ tions of my learned friend, Professor Noldeke1, regarding the age of this word were perfectly certain.</p>
+<p>Pahlava and its Iranian prototype Pahlav are, according to the con­ current testimony of the most distinguished Orientialists, corruptions of Parthava, the indigenous name of the Parthians2.</p>
+<p>Relying on the fact that the change of the Iranian th to h is first traceable in the name Mehcrdates, mentioned by Tacitus, and in the word Miiro, i. e. Mihira, on the coins of Kanishka or Kanerki3, Professor Noldeke concludes that the form Pahlav cannot have originated among the Iranians earlier than in the first century a . d ., and that it cannot have been introduced into India before the second century of our era.</p>
+<p>If this inference were un­ assailable, the remoter limit of the Manu-smnti would fall together with its lower one.</p>
+<p>But, with all due deference to the weight of Professor Noldeke’s name, I must confess that it appears to me very hazardous. For, first, the foundations of his theory are very narrow: secondly, one of his own facts is not quite in harmony with his assertions.</p>
+<p>Plowever late we may place Kanishka, he cannot be later than the last quarter of the first century A .D.</p>
+<p>Kanishka was not a Parthian, and his coins probably were struck in the North of India.</p>
+<p>Ilence it would appear that Iranian word-forms with the softening of th to h were known in India towards the end of the first century. Moreover, the word Pahlava occurs in the Girnar inscription of Rudradainan 4, which was incised shortly before the year 72 of the era of the Western Kshatrapas. This era, as lias been long ago conjectured, and is now incontestably proved by Mr. Fleet’s important discoveries, is<sup id="fnref:p111-1"><a class="footnote-ref" href="#fn:p111-1">17</a></sup><sup id="fnref:p111-2"><a class="footnote-ref" href="#fn:p111-2">18</a></sup><sup id="fnref:p111-3"><a class="footnote-ref" href="#fn:p111-3">19</a></sup><sup id="fnref:p111-4"><a class="footnote-ref" href="#fn:p111-4">20</a></sup></p>
+<p>3-called Vikramasawivat or, more correctly, the Sa;;/vat of the Malaveras, the lords of Malava, which began in 57</p>
+<p>Rudradaman’s inscription consequently dates from the year 21-22 A. D., and it is thus certain that the word Pahlava was used in India at the beginning of the first century a .D. These circumstances make it impossible to accept Professor Noldeke’s inferences from the occurrence of the softened Iranian forms.</p>
+<p>But the mere mention of the Pahlavas would show that Manu’s verse cannot have been composed before the beginning of the first century B. C.</p>
+<p>The Parthian dynasty of the Arsacides was founded in the middle of the third century B. c., and its sixth ruler, Mithradates I, according to some classical authors, invaded India about the midale of the second century 1.</p>
+<p>Coins of an Arsaces Theos and of an Arsaces Dikaios, who uses also the Prakrit language and the North-Indian alphabet, have been found in the Panj&amp;b, and belong to the same or a little later times.</p>
+<p>A s the Brahmans are ever ready to give foreign nations, with which they come into contact, a place in their ethnological system, it is quite possible that about the beginning of the first century b . C. an Indian origin might have been invented for the Pahlavas.</p>
+<p>But even this reduc­ tion of the remoter limit of the Manu-smrfti is, in my opinion not quite safe.</p>
+<p>For though the evidence for the genuine­ ness of Manu X, 43-44 is as complete as possible, and though the varia lectio for Pahlava, which Govinda offers, probably deserves no credit1, there is- yet a circumstance which raises a suspicion against the latter reading.</p>
+<p>Parallel passages, closely resembling Manu’s two verses, are found m the Mahabharata X III, 33, 21-23“ and X III, 35, 17-18 where the names of the degraded ICshatriya races are like-<sup id="fnref:p112-1"><a class="footnote-ref" href="#fn:p112-1">21</a></sup><sup id="fnref:p112-2"><a class="footnote-ref" href="#fn:p112-2">22</a></sup> " in exactly the same or similar words.</p>
+<p>Both passages name the Yavanas, and one also the -Sahas.</p>
+<p>But neither men­ tions the Pahlavas.</p>
+<p>Hence it becomes doubtful if the original version of these Slokas really did contain the latter name.</p>
+<p>It is further not impossible that its insertion is not due to the first remodeller of the Manava Dharma-sutra, but has crept in later accidentally, in the place of some other name. The Indian PaWits are not strong in ethnology and history, and habitually careless with respect to the names of peoples and countries, which they frequently alter, or substitute in their works one for the other.</p>
+<p>I have, therefore, not the courage to reduce the terminus a quo by more than a hundred years on the strength of this single word, which occurs in a verse that evidently has had originally a different form.</p>
+<p>I think it safer to rely more on the mention of the Yavanas, Kambo^as, and Sakas, and to fix the remoter limit of the work about the beginning of the second century A. D., or somewhat earlier. This estimate of the age of the Bh;*/gu Sawhita, according to which it certainly existed in the second century A. D., and seems to have been composed between that date and the second century B. c., agrees very closely with the views of Professor Cowell1 and Mr. Talboys Wheeler 2.</p>
+<p>It differs considerably from that lately expressed by Professor Max Muller, who considers our Manu to be later than the fourth century3, apparently beccpise a passage quoted fromV/vddha Manu, which he takes to be a predecessor of our Sawhita, mentions the twelve signs of the zodiac.</p>
+<p>I do not think that it has been proved that every work which enumerates the rfUis must be later than the period when Ptolemy’s astronomy and astrology were introduced into India.</p>
+<p>But irrespective of this objection, Professor Max Mtiller’s opinion seems to me untenable, because, according to Professor Jolly’s and my own researches4, the VWddha or Brfhat Manu, quoted in the digests and commentaries, is not earlier, but later than Bhr/gu’s Saw/hita. Whatever may be thought<sup id="fnref:p113-1"><a class="footnote-ref" href="#fn:p113-1">23</a></sup><sup id="fnref:p113-2"><a class="footnote-ref" href="#fn:p113-2">24</a></sup><sup id="fnref:p113-3"><a class="footnote-ref" href="#fn:p113-3">25</a></sup></p>
+<p>2 details of my inferences and conclusions, I believe that the rudimentary state of the legal theories in our Sawhitd, as compared with Ya^vTavalkya and Ndrada (fourth or fifth century A. D.), the fact that the Brzhaspati-smrzti of the sixth or seventh century A. D. was a Varttika on our text, and the assertion of Medhdtithi, that he knew in the ninth century commentaries belonging to a remote antiquity, force us to place it considerably before the term mentioned by Professor Max Muller.</p>
+<p>I II. It now remains to give an account of the materials on which my translation is based, and of the manner in which they have been used.</p>
+<p>Among Sanskrit works the com­ mentaries of Medhdtithi, Govindarag-a, Sarva^vTa-Nardyawa, KullfikabhazVa, Rdghavananda, and Nandand/tarya, as well as an anonymous Tdppawa, contained in a Karmtr MS. of the Manu-sawhitd, are the sources on which I have chiefly relied.</p>
+<p>Among the earlier translations, Sir William Jones’ famous versio princeps and Professor J. Jolly’s annotated German translation1 of chapter V III and chapter IX, iioa have been carefully used.</p>
+<p>Occasionally Mr. Loiseleur Deslongchamps’ well-known edition of the text, the Eng­ fish translation of chapters I—III, 33 by Tard/bind Aakravarti (Afuckerbutty)2, and the Mdrdf/zi translation of Gandrdan Vdsudev G uitar3 have been consulted.</p>
+<p>Sir G. C. Haughton s edition and various Indian reprints of the text have been left aside, because they mostly repeat Kulldka’s readings or give variae lectiones for which no sufficient authority is shown.</p>
+<p>Among the Sanskrit commentaries on the Manu-smrzti the oldest extant is the voluminous Manubhashya of lihatia.<sup id="fnref:p114-1"><a class="footnote-ref" href="#fn:p114-1">26</a></sup> ^^^Isfedhatitlii, the son of BliaiVa Virasvamin.</p>
+<p>As its title, bhashya, indicates, it is not a gloss which paraphrases every word of the text.</p>
+<p>Its aim is to show the general s£nse of Manu’s dicta, to elucidate all really difficult passages,'and to settle all doubtful points by a full discussion of the various possible interpretations, and of the opinions ad­ vanced by others.</p>
+<p>In carrying out this plan Medhatithi displays a great amount of learning and not inconsiderable ability.</p>
+<p>He carefully uses a number of more ancient com­ mentaries on Manu, and shows a full acquaintance with the Aastras requisite for the successful explanation of his 'text, with Vedic literature, grammar, Mimtbwsa, the Dharmasutras1 and other Smrztis, Vedanta, and the Mahabharata. A t the same time he avoids the common fault of Sanskrit commentators,—an undue copiousness in quotations which bear only remotely on the subject under consideration. Moreover, he frequently enhances the value of his explana­ tions by illustrating Manu’s rules by instances taken from every-day life, a point which most Hindu writers on law and on kindred subjects entirely neglect.</p>
+<p>Finally, he fre­ quently takes up a much more independent position towards his author than the other commentators dare to assume.</p>
+<p>Thus he does not shrink from declaring that many verses are arthav&amp;das, without legal force, and that many single words have been inserted merely vrfttaphrawartham, * in order to make up the verse.’</p>
+<p>His chief weakness, oa the other hand, which is not unfrequcntly observable, and which has drawn on him Kulluka s stric­ ture2 that he brings forward ‘ both valuable and valueless’ remarks, consists in a disinclination to decide between con­ flicting interpretations and in his sometimes placing side</p>
+<p>Medhatithi quotes the Dharma-sllfras in general, and Gautama, llaudh'r.ana, Apastamba! and VastshMa, as well as some other lost works, in particular. Among the lost Dharma-sfitras which-he.used, is a Katyayqntya-sfltra,.quoted on Manu VIII, 215, which seems to have treated the civil Ihw in detail, and pro­ bably is the original'of the metrical Kityiyana-smmi^from which th? digests give so numerous extracts.<sup id="fnref:p115-1"><a class="footnote-ref" href="#fn:p115-1">27</a></sup> by side, as equally admissible, widely divergent opinions. ^This vacillation is perhaps justified in a restricted number of passages, where the text is really ambiguous or very obscure.</p>
+<p>But more commonly it seems to be due solely to an excessive veneration for the views of his predecessors 1, whose commentaries, in part at least, possessed a high antiquity and a great reputation, or whom he had personal reasons to respect.</p>
+<p>On several occasions he mentions certain explanations as those of the Purvas or /firaz/ztanas, i. e. of the ancient commentators.</p>
+<p>Thus he remarks on Manu IV, 223, ‘ But the exposition given above is the view of the Ancients ; hence it has also been given by us V another case, when explaining Manu IX, 141 and 147, he notes that his interpretation is that of upadhyaya, i. e. of his own teacher from whom he learnt the Manu-sawhita. Disagreeable as this want of decision may be to those who look to a commentary for a concise and authoritative explanation of its text, yet it is not without advantages. His copiousness in quoting the opinions of his predecessors makes his work extremely important for the student of the history of the Manu-smrzti and of the Hindu law. The Bhdshya clearly proves that Manu’s text had been made for centuries an object of deep research, and that many of its verses had given rise to widely different interpretations. It shows, further, that a good many various readings existed.</p>
+<p>Finally, a comparison of the later still extant commentaries leaves no doubt that these in general are based on the Manubhashya, and that even their divergent opinions and readings are frequently derived from the earlier work.</p>
+<p>Under these circumstances the question of Medh&amp;tithi’s date acquires great importance.</p>
+<p>It is a matter of regret that in this, as in so many other cases, we do not possess any trustworthy historical information, but have to depend on such circumstantial evidence as can be collected from Medhatithi’s own quotations and from the quotations made by other authors from the Bhashya. If we begin with the latter, the lower limit for the com­ position of Medhatithi’s work is fixed by Vi^itane-rvara’s reference to his explanation of Manu IX, 1 1 8 1.</p>
+<p>Vi^vifane- •rvara wrote his commentary on Ya^aavalkya in the reign of the ivalukya king, Vikramaditya VI, who ruled at Kalya/za from .Sakasawvat 997-1048, or 1073-1126-7 a.d. 2</p>
+<p>The manner in which Vi^/iane^vara’s reference is made, shows that in his times the Bhashya possessed an established repu­ tation.</p>
+<p>Hence it may be inferred that it was then not of recent date. To the same conclusion points also a passage in Kullfika’s commentary on Manu V III, 184 3, where, in a remark on the arrangement of verses 181-184, Medhatithi’s name is placed before that of Bho^ara^a.</p>
+<p>As in enu­ merating their predecessors the commentators usually adhere to the natural order, and place the oldest name first, it is very probable that Kullflka means to indicate that Medh&amp;tithi preceded Bho^ara^a.</p>
+<p>If, as again is most likely, the latter is identical with the royal polyhistor who reigned at Dhara during the first half of the eleventh century a . D., it follows that Medhatithi cannot have written later than in the tenth century.</p>
+<p>With respect to the remoter limit for the composition of the Bhashya, I have formerly stated4 that Medhatithi quotes Kumdrila and .Sankaraf-arya, the great authorities on Mimaw.su and Vedanta.</p>
+<p>The former is mentioned by name in the remarks on Manu I, 3, and by his usual title Bhattapad&amp;/z,<sup id="fnref:p117-1"><a class="footnote-ref" href="#fn:p117-1">28</a></sup><sup id="fnref:p117-2"><a class="footnote-ref" href="#fn:p117-2">29</a></sup> . £0*e venerable BhazYa,’ in the commentary on Manu II, 18 1. As regards .SankaraMrya, I find that Medhatithi’s ac­ quaintance with his writings is by no means as certain as I formerly thought. For in the passage where my own copy, a transcript of a Puzza MS., makes Medhatithi quote the ■Sarirakabhashya, the older and better M SS. of the India Office read .Sariraka, which probably implies a reference to the Nariraka-sutras3.</p>
+<p>Under these circumstances it is no longer possible to assert that the Bhashya is later than the works of the great Vedantist, who wrote in the beginning of the ninth century A . D.</p>
+<p>We have now only the quota­ tions from Kumarila to fall back upon, whose date is much less certain.</p>
+<p>We know that Kumarila preceded .Sankara- Mrya 3, but the length of time which lies between them has hitherto not been exactly ascertained.</p>
+<p>Mr. Colebrooke, Dr. Burnell, and Professor Max Muller believe, for various reasons, that he lived in the seventh century or not later than 700 A.D.1</p>
+<p>Though, as far as his quotations go, Me­ dhatithi might have written earlier than the ninth century A.D., I still feel inclined to adhere to my former opinion. For a closer examination of the Bhashya has revealed some other points which speak in favour of my view. Medhatithi repeatedly quotes the metrical law-books of Y&amp;f/7avalkya, Narada, and Pararara, as well as the version of the KfR/zaka Dharma-sfitra, known as the Vish?zu-smrz'ti, and considers all as canonical.</p>
+<p>None of these works has, however, a claim to a high antiquity; and the Vish;zu-sm;-zti, in particular, which mentions the Greek name of a week­ day, cannot be older than the fifth or sixth century A.D.<sup id="fnref:p118-1"><a class="footnote-ref" href="#fn:p118-1">30</a></sup><sup id="fnref:p118-2"><a class="footnote-ref" href="#fn:p118-2">31</a></sup> If Medhatithi, nevertheless, considers it to be an inspired wotk, levealed by the god Vishwu, it is only reasonable to assume that a very considerable interval lies between the date of its composition and his own times.</p>
+<p>This is so much more probable, as the Vish;m-smr/ti was probably written in Kajmir, which, as will be shown presently, was also Medhatithi s home.</p>
+<p>A more definite result with respect to Medhatithi’s date is, I fear, at present not obtainable.</p>
+<p>His references to other works, such as a Vakyapradipa by one—rimirra an Abhidhanakosha 2, Pingala s treatise on metrics 3, a work of the ancient writer on Sawkhya, VindhyavSsin, and so forth, are, in the present state of our knowledge of the history of Sanskrit literature, not particularly useful.</p>
+<p>The Bhashya furnishes, however, two interesting details regarding Medhatithi’s personal history. First, we hear that he wrote a metrical treatise on the sacied law, called Smrztiviveka.</p>
+<p>Secondly, it appears that the valley of Karmlr, which has produced so many Indian men of letters, was his native country. The Smrftiviveka is mentioned repeatedly in the Bhashya as a com­ prehensive work in which difficult legal questions were fully discussed 4.</p>
+<p>As regards the other point, there is no direct statement in the B&amp;lshya which mentions Medha­ tithi’s birthplace.</p>
+<p>But the author refers so frequently to karmir, its laws, its Vedic .Sakha, and even to its language, that the inference that it was his native country becomes unavoidable.</p>
+<p>Thus in explaining the word svarash/re, ‘ in his own kingdom ’ (Manu VII, 32), and the term ^annpada/q<sup id="fnref:p119-1"><a class="footnote-ref" href="#fn:p119-1">32</a></sup><sup id="fnref:p119-2"><a class="footnote-ref" href="#fn:p119-2">33</a></sup><sup id="fnref:p119-3"><a class="footnote-ref" href="#fn:p119-3">34</a></sup><sup id="fnref:p119-4"><a class="footnote-ref" href="#fn:p119-4">35</a></sup><sup id="fnref:p119-5"><a class="footnote-ref" href="#fn:p119-5">36</a></sup></p>
+<p>of K;umir as a.11 illustrationh</p>
+<p>Again, in giving examples of royal monopolies in the remarks on Manu V Ilr&gt; 399, he states correctly that the sale of saffron is a prerogative of the king of Kaymtr.</p>
+<p>Further, he repeatedly lefcrs to the Ka/^aka .Sakha. of the Flack Ya^ur-veda, which for a long time has been confined to Kajmir alone; and, when trying to prove in the notes on Manu I, 58, that the Manava Dharmajastra may be called Manu’s, though it was first taught by Hirawyagarbha, he adduces as an analogous instance the Kanaka, which, though studied and taught by many others, is named after K a^ a.</p>
+<p>Such an illustration would hardly occur to anybody but a student of the K anaka .Sakhd.</p>
+<p>Still more decisive, finally, is his remaik in the commentary on Manu IV, 59, where he says that the rainbow is called in Kaymir vinakhkyt. 2. As legards the history of the text of Medhatithi’s com­ mentary, Mr. Colebrooke states in the preface to the Digest, p. xv (Madras edition), that ‘ the Bh&amp;shya ’ having been p a r t ly lost, has been completed by other hands at the court of Madanapila, a prince of D?gh.</p>
+<p>This assertion probably rests on the authority of a stanza in the -S3rdulavikrk/ita measure, found in a number of copies at the end of a good many chapters, which says that ‘ the Bh&amp;shya being mutilated, prince Madanapala, the son of S a h a r a, biought a MS. from another country and made a ^Jrnoddhara, or restoration of the ruin, by causing copies to be taken from that 3.’</p>
+<p>Considering the wording of the verse,<sup id="fnref:p120-1"><a class="footnote-ref" href="#fn:p120-1">37</a></sup><sup id="fnref:p120-2"><a class="footnote-ref" href="#fn:p120-2">38</a></sup> ^ ^ fc a n 'o q ly ' agree with Professor Jolly (loc.'cit.) that'Madanapala did not cause portions of .the Bhashya to be recom­ posed, but merely completed the defective MS. of his library from a copy purchased in some other'part of India. The place where this jjhv/odclhara was made, was Kaslu'Za, near Delhi.</p>
+<p>For as the -verse says that Madana was the son of Sahara/m, it is not doubtful that this person is identical with Madana or Madanapaia, the patron of irvervarabha//a, who Wrote the Subodhini on the Mitikshara and the Prayoga- or Madanapariyita. Virvervara gives, in the introduction to the latter work, a portion of his patron’s genealogy h and states that Madana belonged to the family of the chiefs of K^sh/M, and was the second son of one Sadharawa.</p>
+<p>It is easy to see that in the verse quoted above the Prakritic form Saharava has been used instead of Sadhhrawafor metrical reasons. This Madana has been identified by Mr. Colebrooke with the homonymous author of the Madanavinoda, which is dated in Vikramasa?«vat 1431 or 1375 A .D ., and Mr. Sarvddhikari2 confirms this identification, by telling us that the Madanavinoda contains the same pedigree of Madana as the Pari^ata. Hence ‘ the restoration ’ of the Bhashya must have occurred about five hundred years ago.<sup id="fnref:p121-1"><a class="footnote-ref" href="#fn:p121-1">39</a></sup><sup id="fnref:p121-2"><a class="footnote-ref" href="#fn:p121-2">40</a></sup> It would, however, seem that it either was not thorough, 01 that its effects were not lasting.</p>
+<p>For all the copies of Medhatithi’s commentary which I have seen or used are throughout more or less corrupt, and in some parts, especially in chapters V III and IX, as well as at the end of chapter X II, in a desperate condition.</p>
+<p>The latter portion is in great confusion, some pieces being missing,</p>
+<p>In chapters V III and others being given twice over. and IX many verses are left out, though it is evident from cross-references, or from remarks made by Kuliuka, that they must have been explained by Medhatithi.' In the parts of the commentary still extant, the cor­ ruptions are often very bad, and the sense frequently doubtful or only to be made out conjccturally.</p>
+<p>Under these circumstances I believe that it would be unwise to attach too much weight to the omission of verses with respect to which the Bhashya stands alone.</p>
+<p>Before we can attempt to come to a decision regarding the exact state of the Manu-smrfti</p>
+<p>Medh&amp;tithi’s times, we require, I think, better MSS. of his work.</p>
+<p>The officers in charge of the search for Sanskrit M SS. in India could render a very great service to the history of the Indian law, if they would direct their efforts to the acquisition of really good MSS. of the Bhashya, and if thus a competent scholar were enabled to publish a trustworthy edition. The MSS. used for the notes to my translation are, my own apograph of chapters I-V I and X -X II; made in 1864 fiom a Pu«a MS., and the copies of the India Office Library, Nos. 934~935&gt; I4° 7- I 4° 9, 1414, 1551-1552.</p>
+<p>All of them go back to one codex archetypus, derived from Madana’s restored copy, and the best is that contained in the Indian Office Library, Nos. 1551-!552, which is dated Sa;«vat 1648, margaMrsha sudi 3, somavasare, or Monday, November 18, 1591 a .D . 1 Next, after the Manubhashya, but probably at a con­ siderable interval, follows the Manu/iki of Govindan^a,</p>
+<p>F °r this and some other calculations of dates I have to thank Dr. Schram<sup id="fnref:p122-1"><a class="footnote-ref" href="#fn:p122-1">41</a></sup></p>
+<p><em>Scan pages 105–122 of the <a href="https://www.indianculture.gov.in/rare-books/title=The_Sacred_Books_of_the_East:_The_Laws_of_Manu/nid=242429">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p105-1">
+<p>of Manu’s Dharma.sd.stra. The age of the Brz'haspati-smriti&#160;<a class="footnote-backref" href="#fnref:p105-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p105-2">
+<p>See also above, p. xciv.&#160;<a class="footnote-backref" href="#fnref:p105-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p105-3">
+<p>Jolly, Tagore Lectures, p. 158,&#160;<a class="footnote-backref" href="#fnref:p105-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p106-1">
+<p>Professor Aufrecht's Catal. Sfanslt. [Skt.] Bodl. Libr. p. 30.&#160;<a class="footnote-backref" href="#fnref:p106-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p107-1">
+<p>See e. g. his remarks on Manu XI, io i, and Narayazza s on XI, 13*.&#160;<a class="footnote-backref" href="#fnref:p107-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p107-2">
+<p>VishHU-purawa, vol. i, pp. Ixii-Ixiv, and Reinaud, M^maire sur l’lnde, P- 396-&#160;<a class="footnote-backref" href="#fnref:p107-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p107-3">
+<p>Catalogue, P-43-&#160;<a class="footnote-backref" href="#fnref:p107-3" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p107-4">
+<p>I owe the knowledge of this fact also to the kindness of Professor Sachatu&#160;<a class="footnote-backref" href="#fnref:p107-4" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p107-5">
+<p>See Professor Peterson's Report on the Search for Sanskrit [Skt.] 1883-84, *&gt;'1° Deussefi, Vedanta, p. 36. Viith respect to the date of Satikariiiarya’s work, I follow the Hindu tradition, which places the birth of the author in 788 According to the statement of the late V aftfervara -Sastri, with whom I discussed the passages which he adduces in the AryavidySsudhakara, p. 126, the sampradaya, referred to in his work, is that of -Srihgcri, where also documentary evi­ dence for its correctness is said to exist. Hence I hesitate to accept Mr. Telang's conclusions, who places .Sankara in the latter half of the sixth century, Mudrarakshasa, Appendix, and Ind. Ant. vol. xiii, p. 95 seqq.&#160;<a class="footnote-backref" href="#fnref:p107-5" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p108-1">
+<p>Aufrecht, Journal of the Germ. Or. Soc. vol. xxviii, p. 107.</p>
+<p>The date of this author, who used to be identified with the teacher of GayapWa of Karmir (779-813 A. D.), seems, according to the latest researches, more recent.&#160;<a class="footnote-backref" href="#fnref:p108-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p108-2">
+<p>See the edition in the Bibl. Ind. vol. i, p. 6 n : [Skt.] tJBTSSl</p>
+<p>k nrq nswq; n At the end of the first line Manu has vpej [Skt.]&#160;<a class="footnote-backref" href="#fnref:p108-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p108-3">
+<p>See vol. iii, p. 58 of Professor Kielhom’s edition.</p>
+<p>I may add that the same work on Ffutini II. 3, 35 (vol. i, p. 457, Kielhorn) quotes another verse, the first line of which agrees with Manu IV, 151", while the second entirely differs. In this case, too, the Mahabharata X III, 104,82 has a version closely resembling that of Manu. ago1. The oldest of them is dated Sazzzvat 2P7, i. e. not later than 526 A. D .2 There it is said in the description&#160;<a class="footnote-backref" href="#fnref:p108-3" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p109-1">
+<p>See West and Biihler, Digest,p. 46, and for the inscriptions,Indian Antiquary, vols. iv, p. 104; ▼, a8 J Yi, U f vii, 67, 69, 71: viii, 30a. For other passages' see Hopkins, Journal of the American Oriental Society, vol. xi, pp. m&#160;<a class="footnote-backref" href="#fnref:p109-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p109-2">
+<p>This is on the supposition that the era of the Valabhl plates began in 319 A. D., the latest date ever assigned to it.</p>
+<p>C2s]&#160;<a class="footnote-backref" href="#fnref:p109-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p110-1">
+<p>The verse contains also the name of the Ainas, which formerly has been taken to be valuable as a chronological landmark.</p>
+<p>More modern researches have proved this view to be untenable; see A. von Gutschmid, Journal of the German Or. Soc. vol. xxxiv, pp. 202-308; Max Muller, India, what can it teach os? p. 131 ; Rig-veda, vol. iv, p. li.&#160;<a class="footnote-backref" href="#fnref:p110-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p110-2">
+<p>^ee c• K* ^le fifth rock-edict, where the Yona-Kawbo^a-Gafwdhdr* or Gamhrt a are mentioned as Aroka‘s neighbours, the most distant being placed first. w Ihe earliest mention of the 6akas probably occurs in a Yarttika of Katyfiyana on PHti.VI, 1, 94, where rakandhu is explained by raka + andhu. According to t re traditional explanation the compound means ‘ the well of the daka king*"&#160;<a class="footnote-backref" href="#fnref:p110-2" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p111-1">
+<p>Weber, History of Indian Literature, pp. 187-8, note 201“.&#160;<a class="footnote-backref" href="#fnref:p111-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p111-2">
+<p>Olshausen, Parthava und Pahlav, Mada und Mah (Monatsbcrichte &lt;ler Berliner Akademie, 1S77), and Noldeke, Journal of the German Oriental Society, vol. xxxi, p. 557.&#160;<a class="footnote-backref" href="#fnref:p111-2" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p111-3">
+<p>Sallet, Die Nachfalger Alexanders des Gr. p. 197.&#160;<a class="footnote-backref" href="#fnref:p111-3" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p111-4">
+<p>Ind. Ant. vol. vii, p. 261.</p>
+<p>Rudradaman’s lieutenant at GiraSr was th Pahlava Kulaipa (Khoraib?), son of Suvirakha. wise enumerated, and the cause of their degradation is stated&#160;<a class="footnote-backref" href="#fnref:p111-4" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p112-1">
+<p>Lassen, Indische Alterthumskunde, II5, 334.&#160;<a class="footnote-backref" href="#fnref:p112-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p112-2">
+<p>Sallet, Die Nachfalger Alexanders des Gr. pp. 51, 156-157.</p>
+<p>*!”; commcnt“tors and [Skt.] nil give the two verses.</p>
+<p>If some [Skt.] of . ct.. I11 u 11 a 1' * *hnava for l’ablava, that is a clerical mistake caused by the sirnt anty of the subscribed Devanagari la and na. Govinda’s var. lect. Pallava is impro able, because the other races mentioned in the second line of verse 44</p>
+<p>■ ong to the North of India, while the Falla vas are, as far as we know confined to the South.&#160;<a class="footnote-backref" href="#fnref:p112-2" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p113-1">
+<p>Elphinstone, History of Tndia, p. 249 (edition of 1874). a History of India, vol. ii, P*&#160;<a class="footnote-backref" href="#fnref:p113-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p113-2">
+<p>India, what can it teach us? p- 366.&#160;<a class="footnote-backref" href="#fnref:p113-2" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p113-3">
+<p>See above, p. xcvii.&#160;<a class="footnote-backref" href="#fnref:p113-3" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p114-1">
+<p>ublished iu the Zeilschrift fur vergleichende Rechtswisscnschaft, vol. iii. - 3 have used the copy of the India Office Library, 19-17. J 7- The name of the author is given by Professor Goldstiicker, On the Deficiencies, &amp;e., p. r note. Published with the text of Mauu, at the Nirwaya.Agnr Frees, Bombay, i8yy.&#160;<a class="footnote-backref" href="#fnref:p114-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p115-1">
+<p>See the concluding verses of KulWka s coniiqehtary. xSir W, Jones’ state­ merit that McdhjHithi’s work is reckoned prolix and unequal ’ (Preface to the Translation, p. xvii, St. Grady) is,probably based on this remark of Kulluka. Though the opinions of 1 others1 are mentioned very frequently, and though sometimes those of three or four predecessors are contrasted, Medhatithi gives only once the name of an earlier commentator, Manu IX, 253, HFnTt tiff'd rtfire^fe HI jfrT (?) [v. 1. 'SfR (?)] fdnmTdTH't I iffffillrf M y *dTd [Skt.] xhc name seems to be Vishnusvamin. But it is uncertain what the corrupt word, preceding it, may hide. J [Skt.] im lfu i Compare also the remark on MauuV, 128, [Skt.] v V Colebtooke,'&#36;tit. I, 7, 13 ..&#160;<a class="footnote-backref" href="#fnref:p115-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p117-1">
+<p>See Journ. Bo. Br. Roy. A s. Sot. vOl.Hx, pp. 13 4 -13 8 , and West and Biihler Digest of Hindu Law , pp. 15 —17, third edition. f h r f # f w : 11</p>
+<p>See also Jolly, Tagore Lectures, p. 8.&#160;<a class="footnote-backref" href="#fnref:p117-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p117-2">
+<p>West and Biibler, Digest, p. v, first edition.&#160;<a class="footnote-backref" href="#fnref:p117-2" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p118-1">
+<p>1,5,</p>
+<p>‘jm frTsnvr. 11 11, is, w b r Hguf?: 1</p>
+<p>r ftpftnT</p>
+<p>[HIT?] I mfsq R fc^ T [Skt.] [rUSTt] RUT [&gt; ] STHU’gfw: 11&#160;<a class="footnote-backref" href="#fnref:p118-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p118-2">
+<p>Maun x i i , i 9, f r g r u fln m u lfic sw i urw fc r c fiR R [ r ] i whit wfqiw jRTflras [v. 1. of my ms. sttUtrtutrJ UR? [Skt.]</p>
+<p>ip'ifw q r w^RLR*iuffw i rwt R?TUT*m»rRf u^uw Rufwuuw II</p>
+<p>1"ruf&lt; vr Cowell’s note to Colebrooke's Essays, I, p. 343. See Professor Max Miiller, ludia, what can it teach us? p. 308, note.&#160;<a class="footnote-backref" href="#fnref:p118-2" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p119-1">
+<p>country or province ’ (Manu V III, 41), he introduces the&#160;<a class="footnote-backref" href="#fnref:p119-1" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p119-2">
+<p>Maim X II, f t f a 'S : f n ^</p>
+<p>^ 1 : 1 gra ^ nuFTmfth 1 h w -'fw ^ tnntfbtnfe 11 Professor KielhoAi informs me that the verse docs not occur in Iiari’s Vakyapadiya, which sometimes is called Vakyapradipa.&#160;<a class="footnote-backref" href="#fnref:p119-2" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p119-3">
+<p>Manu IX , 185-6 ; the words quoted are,&#160;<a class="footnote-backref" href="#fnref:p119-3" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p119-4">
+<p>Manu IX , 42,</p>
+<p>PilW la V III, i ; see Weber, Indische Studieu, V III, 147,&#160;<a class="footnote-backref" href="#fnref:p119-4" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p119-5">
+<p>See e. g. comm, on II, 6,</p>
+<p>I and ibidem, ??T?=r5fiin m T W F^ ; i&#160;<a class="footnote-backref" href="#fnref:p119-5" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p120-1">
+<p>V 1’ 22’</p>
+<p>spsjfttr: ^^TF=5Tvn tNrar: „ Vm, 4,. y w rffrqmiftqftfr w</p>
+<p>I must note that M°n [Skt.] JO lyl Tag°re UclUrC3’ P- 6* ofT« « Afferent opinion, and take, Medhtohl to be a southerner. His reasoos-the termination svjmin in the name of Medhatithi’a father’s name, VirasvUmln, and the attention .mid by the ancient southern authors to the BhSshya—do not seem to me sufficiently s r°ng.</p>
+<p>or, as the karmirian name Kshfrasvamin and scores of Svamins in to mM, ern inscriptions show, the title was, at least, formerly not confined</p>
+<p>e south.</p>
+<p>Further, the intercourse between ICarmtr and soutlicni India in&#160;<a class="footnote-backref" href="#fnref:p120-1" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p120-2">
+<p>lc tune of ]iillia/ra and of Harshadeva accounts for the introduction of a Ka &lt; minan work to the notice of the, southern Pawrfits.</p>
+<p>■ ofessor Jolly states, Tagore lectures, p. 7, that he has found the verse more or less correctly given, in seven old [Skt.] from various parts of India. In my opinion it should be read as follows: [Skt.] Wilfw [Skt.] ^ tptt wmfirw: wr [Skt.] fwfvwiprgif^f'T wroPTWrswnim; i tr? rfl II I differ from Professor Jolly at the end of the second pada, where he reads with a Benares MS. WTO W WfWWfWT»J, and at thc end of the third p&amp;da, where he changes the reading of the [Skt.] or W ^rft to&#160;<a class="footnote-backref" href="#fnref:p120-2" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p121-1">
+<p>Aufrecht, Cat. Sansk. [Skt.] of the Bodleian library, p. 274.&#160;<a class="footnote-backref" href="#fnref:p121-1" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p121-2">
+<p>Tagore Leotures of 1880, p. 389.</p>
+<p>Mr. Sarvidhikari wishes to rand the date brahma (O^rngat (3) yuga (4) indu (1), (Mftgha sudi 6, Monday,) as 1231. He thinks that yaga may also denote the figure 2, and that the reading Vikramasamvat 1231 is necessary, because the Parifata is quoted by AW ervara who wrote in the thirteenth century.</p>
+<p>He is, however, mistaken, as the astronomi 1 calculation shows that Mdgha sudi (1 of Vikramasawvat 1431 did fall 0n° Monday (Jan. 8, 1375), while the same day in V. S. 1231 was a Thursday. The Par(ydta quoted by Aarrofervara mast, therefore, be some other work on hw The title is a not uncommon one.&#160;<a class="footnote-backref" href="#fnref:p121-2" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p122-1">
+<p>nvat-Docu,t of astronomical chronology in the University of Vienna.&#160;<a class="footnote-backref" href="#fnref:p122-1" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="introduction-15.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: INTRODUCTION (15)">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+INTRODUCTION (15)
+</div>
+</div>
+</a>
+<a href="introduction-17.html" class="md-footer__link md-footer__link--next" aria-label="Next: INTRODUCTION (17)">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+INTRODUCTION (17)
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,650 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-ic-241715-text/manusmrti-the-laws-of-manu.html">
+<link rel="prev" href="a-note-on-this-edition.html">
+<link rel="next" href="discourse-viii.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=0342bceaf1"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>MANUSMRTI THE LAWS OF MANU - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#manusmrti-the-laws-of-manu_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+MANUSMRTI THE LAWS OF MANU
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Manu - Smrti the Laws of Manu with the Bhasya of Medhatithi (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+MANUSMRTI THE LAWS OF MANU
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="manusmrti-the-laws-of-manu.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+MANUSMRTI THE LAWS OF MANU
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#manusmrti-the-laws-of-manu_1" class="md-nav__link">
+<span class="md-ellipsis">
+MANUSMRTI THE LAWS OF MANU
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="discourse-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. DISCOURSE VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="discourse-viii-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. DISCOURSE VIII (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="discourse-viii-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. DISCOURSE VIII (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="discourse-viii-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. DISCOURSE VIII (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="discourse-viii-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. DISCOURSE VIII (5)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="discourse-viii-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. DISCOURSE VIII (6)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="discourse-viii-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. DISCOURSE VIII (7)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="discourse-viii-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. DISCOURSE VIII (8)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="discourse-viii-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. DISCOURSE VIII (9)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="discourse-viii-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. DISCOURSE VIII (10)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (5)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (6)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (7)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (8)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (9)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (10)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#manusmrti-the-laws-of-manu_1" class="md-nav__link">
+<span class="md-ellipsis">
+MANUSMRTI THE LAWS OF MANU
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="manusmrti-the-laws-of-manu">MANUSMRTI THE LAWS OF MANU<a class="headerlink" href="#manusmrti-the-laws-of-manu" title="Permanent link">&para;</a></h1>
+<h2 id="manusmrti-the-laws-of-manu_1">MANUSMRTI THE LAWS OF MANU<a class="headerlink" href="#manusmrti-the-laws-of-manu_1" title="Permanent link">&para;</a></h2>
+<p>j T f e i<sup id="fnref:p1-1"><a class="footnote-ref" href="#fn:p1-1">1</a></sup></p>
+<p>M A N U S M R TI THE LAWS OF MAINU WITH THE</p>
+<p>BHASYA OF MEDHAT1THI ii f</p>
+<p>Translated by g a n g a - n a t h a j h a</p>
+<p>Mahamahopadhyaya, M.A., D.Litt.</p>
+<p>Vice-Chancellor, University of Allahabad</p>
+<p>V oL IV</p>
+<p>P a r t II</p>
+<p>Published by the</p>
+<p>University of Calcutta<sup id="fnref:p3-1"><a class="footnote-ref" href="#fn:p3-1">2</a></sup></p>
+<p>v e r s e com : f r a u d u l e n t s a l e</p>
+<p>249</p>
+<p>VERSE CCII I f t h e s o u r c e c a n n o t t r a c e d, t h e p e r s o n</p>
+<p>( b u y e r ),</p>
+<p>WHOSE CONDUCT HAS BEEN CLEARED BY THE</p>
+<p>FACT</p>
+<p>OF THE</p>
+<p>SALE BEING PUBLIC, IS</p>
+<p>LET</p>
+<p>OFF</p>
+<p>W ITHOUT</p>
+<p>PUNISHMENT,</p>
+<p>BUT THE MAN WHO LOST THE</p>
+<p>PROPERTY</p>
+<p>SHALL</p>
+<p>RECEIVE IT</p>
+<p>BACK.— (202)</p>
+<p>Bhasya.</p>
+<p>It has been laid down that purchases shall he made from persons not suspected of dishonesty ; hence where the seller is capable of being produced, the rule just quoted becomes applicable ; but if the man having sold the property goes away,—and ‘ the source,’—the seller— cannot be produced by the man who bought from him the property that is now recognised by its real owner as his own,— then the purchaser has his character cleared by the fact that he made the purchase in the open market,—in the presence of a large number of men ; and on that account he is let off without punishment.</p>
+<p>But the property is restored to the rightful owner, ‘ the fiei son who had lost it and then recognised it as his own.</p>
+<p>The term ‘ nastika/i ’ means he who has lost, derived from the participial noun ‘ nasta ’ with the possessive affix ‘ than ’ and then the reflexive affix ‘ an’ ; or it may be explained as mean­ ing ‘ he who is seeking for his lost property.’</p>
+<p>The sense in brief is this :—In the case of a public sale, there is to be no punishment, but the loss of the price paid ains— (202).</p>
+<p>VERSE CCIII. VNY COMMODITY THAT IS</p>
+<p>M IXED UP W ITH ANOTHER. SHOULD</p>
+<p>NOT BE SOLD ; NOR WHAT IS WITHOUT SUBSTANCE, NOR WHAT</p>
+<p>DEFICIENT, NOR W'HAT IS AT</p>
+<p>A DISTANCE, NOR W7HAT</p>
+<p>IS CONCEALED.---- (2 0 3 ).</p>
+<p>Bhdsya.</p>
+<p>In course of the treatment of ‘ Bale without Ownership,’ the author proceeds to lay down other rules also in connection with sales.</p>
+<p>‘ Any commodity ’— such as saffron— ‘ that is mixed up with another ’— commodity, which is of an inferior quality, and which is only similar to it— such as the kusumbha flower — ‘ should not be sold.'</p>
+<p>‘ Nor what is without substance ’—i.e., which, having been kept closed in a vessel for a long time, has lost its substance, has become defective and decays, though appearing as fresh; e.g. cloth and other commodities.</p>
+<p>‘ Nor what is deficient ’ ;— i.e., less in weight or measure.</p>
+<p>‘ Nor what is at a distance ’— away from the place of sale; and described as 1 clothes or sugar or such things lying in my house in the village.’</p>
+<p>‘ Nor what is concealed ’— tied up and hidden in a piece of cloth; or the real form of which is hidden by the colour of another substance; what is old hut appears to be new is also called ‘ concealed.’</p>
+<p>Commodity of these kinds should not be sold ; it shall be sold after having been fully exposed and described ; sales effected otherwise are invalid; and there would be nothing wrong in such being revoked even after the lapse of ten days.</p>
+<p>Since no penalty in connection with this is here prescribed. it shall be understood to be whal has been laid down in 193 in connection with ‘ fraudulent transactions ’ in general.</p>
+<p>Others, however, hold that since that penalty is laid in another context, that in connection with what is referred i. here must be what has been prescribed for * selling without ownership.’— (203)</p>
+<p>VERSE COV : FRAUDULENT SALE</p>
+<p>251</p>
+<p>VERSE CGIV A f t e r o n e d a m s e l h a s b e e n s h o w n , i f a n o t h e r b e g i v e n t o</p>
+<p>THE BRIDEGROOM, THEN</p>
+<p>HE SHOULD M A RR Y BOTH OF THEM</p>
+<p>FOR THE</p>
+<p>SAME</p>
+<p>SINGLE P R IC E ,— SO M a NU HAS ORDAINED.</p>
+<p>— (204)</p>
+<p>Bliasya.</p>
+<p>Since the present context is dealing with matters relating to sales, it lays down certain rules relating to maidens given in marriage for a price.</p>
+<p>A t the tim e o f receiv in g the p rice, if the m an show s a b ea u tifu l girl, b u t a fter h a v in g receiv ed it, he gives an u g ly one, or on e not o f proper age, or o f in ferior qu alification s,— then fo r that sa m e'p rice, the b rid eg room shall m arry both the girls.</p>
+<p>The rule here laid down pertains to the case of girls only, that relating to similar frauds in connection with the selling of cattle and other goods shall be laid down later on.— (204)</p>
+<p>VERSE CCV T h e g iv e r g ir l w h o in s a n e o r le pro u s o r h as</p>
+<p>SUFFERED</p>
+<p>COPULATION? DOES</p>
+<p>NOT</p>
+<p>DESERVE</p>
+<p>PUNISHMENT,</p>
+<p>IF HE HAS PREVIOUSLY DECLARED H ER DEFECTS.— (205)</p>
+<p>Bhasya.</p>
+<p>By the declaration that one does not deserve punishment by giving a girl suffering from the defects of insanity and the rest, after having openly declared them,— what is meant is that by giving her without declaring the defects,' one does become liable to punishment.</p>
+<p>Not only in the case of the girl given for a price, but also in that of others, who is going to be married by the - 4 Brahma, ’ and other forms,— the betrothal becomes invalidated, and the penalty is that ‘ the man becomes guilty of theft' (verse 198),—if he does it intentionally ; the case in which</p>
+<p>MANUSMRTT : DISCOURSE V III it is done unintentionally does not fall within the scope of the present context (which deals with 1 fraud ’).</p>
+<p>The construction is as follows :— ‘ If the man openly declares, at the time of betrothal, the defect of the ‘ insane' girl, i.e., insanity,— of the 1 leprous' girl— i.e., leprosy— of the girl who ! has suffered copulation,’— i.e., loss of virginity,— by saying * this girl has such and such a defect,’— then he is not liable to punishment.— (205)</p>
+<p>X X X IV .—Joint C oncerns</p>
+<p>VERSE CCVI I f a p r i e s t a p p o i n t e d a t s a c r i f i c e a b a n d o n s h i s w o r k, o n l y s u c h s h a r e a s m a y</p>
+<p>HIS ASSOCIATES s h a l l t a t h i m</p>
+<p>BE IN KEEPING W ITH</p>
+<p>THE</p>
+<p>W ORK</p>
+<p>ACTU ALLY DONE B Y HIM.</p>
+<p>— (206)</p>
+<p>Bhasya.</p>
+<p>This verse introduces the head of ‘ Joint Concerns ': and as an example, the author takes up the case of ‘ Joint action ’ at Vedic rites.</p>
+<p>‘ Sacrifice ’— The Jyotistoma and the rest. For the proper performance of the numerous details of these sacrifices, when a certain ‘ priest has been appointed,’— with the words— ‘ you should perform the duties of the ‘ H o t r or ‘ of the Adhvaryu or ‘ of the U dgatr— and the further condition is made— ‘ you should do the work according to the shrauta-rules ’ ;— if, on account of his inefficiency or other causes, he happens to abandon it after it has been half-done,— then the share of the sacrificial fee payable to him shall be in accordance with the amount of work done by him.</p>
+<p>For instance, if the man goes away after having done only a fourth part’ of his work, he should he paid the quarter of the third part of the entire ‘ fee ’ prescribed in connection with the particular sacrifice concerned.</p>
+<p>This would be * in accordance with the work done.’<sup id="fnref:p8-1"><a class="footnote-ref" href="#fn:p8-1">3</a></sup></p>
+<p>VERSE CCVII H e w h o a b a n d o n s h i s w o r k a f t e r t h e f e e s h a v e b e e n</p>
+<p>PAID, SHOULD RECEIVE HIS FULL SHARE ; AND THE WORK</p>
+<p>SHOULD BE GOT DONE BY AN O TH ER,— (207)</p>
+<p>Bhcisya.</p>
+<p>The sacrificial fees are paid at the ‘ Mid-day Extraction ’; if a priest gives up his work after that, the fee paid to him shall not he refunded ; he ‘ should receive it ’— i.e., he should not be made to refund it.</p>
+<p>The work should be completed by the sacrifice!, through another person, paying him an additional fee.</p>
+<p>This has been added with a view to preclude the following notion— “ Every­ thing in connection with sacrifices should be done by priests,— persons become priests when they have been appointed as such,— this appointment can be made only at the prescribed time, which is before the commencement of the performance, so that if an appointment were to be made during the perfor­ mance, it would become defective,— and yet the performance has got to be finished,— and if it has to be finished in a defective form, I shall get only those details performed which can be done by the priests other than the one who has gone away.?’</p>
+<p>The sense is that only that much of deficiency has to be admitted as cannot be avoided; and every little detail that can be done should be done.</p>
+<p>Some people have held that the verb ‘ should be got done ’ is to be construed with the ‘ priest ’ ; the meaning being that the sacrifice!’ shall pay to the remaining priests higher fees and get the abandoned work done by them, if he cannot do it himself; but, as before the payment of the final fee, the burden of finishing the performance rests with the sacrificer.— (207)</p>
+<p>VERSE CC V III : JOINT CONCERNS iO O</p>
+<p>VERSE CCVIII c o n n e c t i o n w i t h b i t e, w h e n s p e c i f i c</p>
+<p>FEES</p>
+<p>ABE</p>
+<p>PRESCRIBED</p>
+<p>FOB</p>
+<p>ITS</p>
+<p>SEVERAL</p>
+<p>PARTS,</p>
+<p>W IL L</p>
+<p>ONE</p>
+<p>MAN</p>
+<p>TAKE ALL THESE, OR SHALL THEY ALL SHARE THEM ?</p>
+<p>Bhdsya.</p>
+<p>This verse adds something more in connection with Vedie rites, which is relevant to the present context.</p>
+<p>In connection with rites, fees are as a rule prescribed for them as a whole, and not with reference to each priest,— the injunction being in the form ‘ the fee for it shall be twelve hundred ’ ; this same injunction becomes applicable ‘ transference ’ also to such sacrifices as grow out of, and are analogous to, that in connection ivith which the fee has been prescribed;—such sacrifices, for instance, as the Bajasuya and the rest;—now in connection with these latter, if is found that with reference to certain parts of the rite, distinct specific fees have been prescribed as to he paid to a particular priest specifically,— e . g * the bright gold shall be given to the Adhvaryn ’</p>
+<p>these are what are called (in the text) ‘ specific fees fo r its several parts.’</p>
+<p>Now the question arises— Is the gift, like the other sacri­ ficial fees, connected with the Adhvaryu, only in the sense that he is one among four partners, and it belongs to all the priests, the Adhvaryu being only the channel ? or that it belongs to the Adhvaryn alone, the others receiving a share only out of the main fee ? *</p>
+<p>This is the question propounded by the verse.</p>
+<p>The term * pratyghgadakqina ’ means the fees directly prescribed' in so many words in connection with special rites as to be given to particular persons.</p>
+<p>Or the term ‘ pratyahga may mean fo r each several part.</p>
+<p>‘ W ill one man tale all these’— the gift being connected with the chief priest only,—or shall others all 1 share them,’— those, equally with the chief priest, having officiated at the performance;— just as they &#36;o in the case of the main sacri­ ficial fee?— Such is the sense of the question.</p>
+<p>The answer to this is that when a certain fee has been prescribed for a particular person, it is to be taken by him alone; as it is only thus that the prescribed act of ‘ giving * could be regarded as fulfilled.</p>
+<p>The mention of the particular recipient in the rule could not be intended to serve any trans­ cendental purpose (and no other purpose could it serve, if the fee were not actually meant to be received by that person alone).— (208)</p>
+<p>VERSE CCIX A t F fR E -L A Y IN G , THE A D H V A R Y U SHALL TAK E THE CHARIOT, a n d t h e B r a h m a n t h e h o r s e;</p>
+<p>t h e</p>
+<p>H o t r s h a l l</p>
+<p>TAKE THE HORSE ; AND T n E U D G A T R SH ALL TAKE THE CART</p>
+<p>AT THE SO M A-TU RCH ASE.---- ( 2 0 9 )</p>
+<p>Bhaaya.</p>
+<p>At the rite of Eire-laying the Adhvaryu shall take the chariot ; and the Brahman or the Hotr shall take the swift horse.</p>
+<p>In certain rescensional texts, these form the * sacrificial fee ’ for the rite of Fire-laying.</p>
+<p>At the rite of ‘ Soma-purchase,’ there is a cart, which is to be taken by the Udgatr.</p>
+<p>To this cart one calf is yoked, and another unyoked : and it is on this cart that the purchased Soma is carried.</p>
+<p>Others hold that the rites laid down in con­ nection with the ‘ purchase of Soma ’ have some transcendental purpose, and their use does not lie only in the obtaining of the Soma; because there is no new character produced in the Soma by its being purchased in the peculiar manner prescribed.</p>
+<p>This verse has described how the fees prescribed in con­ nection with the subsidiary details are to be distributed among</p>
+<p>257</p>
+<p>VERSE CCX : JOINT CONCERNS the several persons concerned the next verse is going to describe the rule concerning the distribution of the sacrificial fee prescribed in connection with all rites in general.— (209)</p>
+<p>VERSE CCX E kom a m o n g a l l, th e c h ie f m e n s h a l l r e c e iv e h a l f;</p>
+<p>THE NEXT SHALL RECEIVE HALF OF THAT ; THE 1 THIRDERS ’</p>
+<p>THE THIRD FART AND THE ‘ FOURTHEllS ’ THE FOURTH FART</p>
+<p>OF IT.----(210)</p>
+<p>Bhasya.</p>
+<p>From among the priests, ‘ the chief ones receive half’; i.e., they receive half of the fee that is prescribed for the rite as a whole.</p>
+<p>At the Soma-sacrifice there are sixteen priests ; of these the chief ones are four : the Hole, the Adhvaryu, the Brahman and the Udgatr, and these receive one half of the total fee ;— the total fee being one hundred and twelve, fifty-six go to these four men.</p>
+<p>Half of this, that is twenty-eight, go to the ‘ next those four whose appointment comes after that of the four mentioned above ; i.e., the Maitravaruna, the PratiprasHiatr, the Brahmanackchhamsin and the Prastotr.</p>
+<p>The ‘ thirders ’ receive the ! third part.’— The term ‘ part ’ here is synonymous with</p>
+<p>‘ half ’ ; the term ‘ half ’</p>
+<p>does not always stand for two equal divisions ; it is used also in reference to what is very near such equal divisions ; hence the ‘ third part ’ of ‘fifty-six’ is understood to be sixteen; so that each of these four getsfour.</p>
+<p>Some people take the ‘ third part’ as such' that of the total fee; when others take it as that of ffly-six.</p>
+<p>The four ‘ thirders ’ are—the Achchhdvdka, associated with the Hotr, the Nestr connected with the Adhvaryu, the Agnid with the Brahman, and the Pratihartr with the Udgatr.</p>
+<p>The ‘ Fourthers ’—i.e., so called because they perform the fourth part of the rite, and also because they occupy the fourth</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0001.jpg" alt="Page 1 of the scan: a picture, a plate or a page with little text." loading="lazy" width="527" height="840">
+<figcaption><strong>Scan page 1.</strong> Page 1 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 1–12 of the <a href="https://www.indianculture.gov.in/rare-books/title=Manu_-_Smrti_the_Laws_of_Manu_with_the_Bhasya_o.../nid=241715">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p1-1">
+<p>M A N U - S M R T 1 Mi, , jmCfflf:&#160;<a class="footnote-backref" href="#fnref:p1-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p3-1">
+<p>n rffc-A C’A</p>
+<p>HJii&amp;Wi'</p>
+<p>PR IN TE D BY BHUPF.N [Skt.] AT- BA N E U J“ AT THE CALCUTTA U N IV E R S IT Y PRESS, SEN ATE HOUSE, C A I .^ T T * Reg. No. 32B July, W » -« -</p>
+<p>SEE I* &lt;kt&#160;<a class="footnote-backref" href="#fnref:p3-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p8-1">
+<p>By his associates ’—i.e., the other priests, the Hutp, the Udyatp and the rest.— (2 0 6 )&#160;<a class="footnote-backref" href="#fnref:p8-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="a-note-on-this-edition.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: A Note on This Edition">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+A Note on This Edition
+</div>
+</div>
+</a>
+<a href="discourse-viii.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. DISCOURSE VIII">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. DISCOURSE VIII
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
