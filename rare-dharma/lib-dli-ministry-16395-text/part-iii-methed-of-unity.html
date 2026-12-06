@@ -1,0 +1,891 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-dli-ministry-16395-text/part-iii-methed-of-unity.html">
+<link rel="prev" href="part-ii-unity.html">
+<link rel="next" href="glossary.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=0342bceaf1"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. PART III—"Methed of Unity." - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31-part-iiimethed-of-unity" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. PART III—"Methed of Unity."
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">As light on the Anand-Yog (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="light-on-the-anand-yog.html" class="md-nav__link">
+<span class="md-ellipsis">
+LIGHT ON THE ANAND-YOG
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="foreword.html" class="md-nav__link">
+<span class="md-ellipsis">
+FOREWORD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-i-multiplicity.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. PART I—" Multiplicity"
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-ii-unity.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. PART II—" Unity"
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. PART III—"Methed of Unity."
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="part-iii-methed-of-unity.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. PART III—"Methed of Unity."
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-part-iiimethed-of-unity" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 PART III—"Methed of Unity."
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="glossary.html" class="md-nav__link">
+<span class="md-ellipsis">
+GLOSSARY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bibliography-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+BIBLIOGRAPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="errata-of-serious-mistakes.html" class="md-nav__link">
+<span class="md-ellipsis">
+ERRATA OF SERIOUS MISTAKES
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-part-iiimethed-of-unity" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 PART III—"Methed of Unity."
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3-part-iiimethed-of-unity">Chapter 3: PART III—"Methed of Unity."<a class="headerlink" href="#chapter-3-part-iiimethed-of-unity" title="Permanent link">&para;</a></h1>
+<h2 id="31-part-iiimethed-of-unity">3.1 PART III—"Methed of Unity."<a class="headerlink" href="#31-part-iiimethed-of-unity" title="Permanent link">&para;</a></h2>
+<p>Bodeis their Foods and Actions,</p>
+<p>The “real man” is enveloped within three bodies: gross, subtle and causal.</p>
+<p>Grogs-body requires gross food, subtle body requires subtle food, and causal-body requires causal food.</p>
+<p>As is the body, so is the food;</p>
+<p>and as is the food, so 1s the body.</p>
+<p>No body, no food.</p>
+<p>Body is always to be fed, to be nourished, and supported.</p>
+<p>The very idea of body-hood depends on food.</p>
+<p>The aliment of the gros--body is grain or anything that grows in the soil.</p>
+<p>It 1s earthly and therefore it must eat dust or the produce of dust.</p>
+<p>The aliment of the subtle-body is ideas. It idealistic or etherea and therefore, it must eat ether or ideas which are the dust of ether. The aliment of the causal-body 1s super-ethereal, and it must be fed thesuper-ethereal substance,</p>
+<p>Three bodies require three different sorts of food. One food does not nourish all the the three properly; on the other hand, it helps their starvation.</p>
+<p>They may either be reduced to a skeleton or become emaciated;</p>
+<p>for, as bodies, they must have their proper food.</p>
+<p>it is “attention”</p>
+<p>that helps in the eating, the digesting and the assimilating of these three various foods.</p>
+<p>“Attention”</p>
+<p>the “power of applica tion”.</p>
+<p>{t should be studied and applied.</p>
+<p>“Attention helps the growth, improves the circumstances, builds the body with the food offered, opens new fields of activities.</p>
+<p>It is not only the salt of life but Life itself.</p>
+<p>“Attention” is a very important factor even in the little things of Life.</p>
+<p>Never eat with absent.mindedness ; other. wise, the food that you eat breeds disease. “In-A ttention” means “absence of Attention” and it is therefore a defect.</p>
+<p>Food eaten with no attention gives no relish, matter whether it be gross, subtle, or causal.</p>
+<p>Gross-body, with grors food fed with attention, performs its function the Sensual plane; for, the gross-body- is made up of Grosssity.</p>
+<p>Subtle-body, with subtle food fed with attention, performs its function the Mental plane;</p>
+<p>for, itis made Mentality.</p>
+<p>The Causal-body, with causal food fed with attention, performs its function the Causal plane within; for, it is made up of the Essence of Happiness.</p>
+<p>Itis as if Happiness were ite organ.</p>
+<p>Physical-body of the</p>
+<p>The function physical action; the function of the Mentalthinking;</p>
+<p>the body is mental action i.e,</p>
+<p>‘blissful</p>
+<p>Causal-body of the fanction condition.</p>
+<p>Have reverence for food and it will make you revered.</p>
+<p>“ Attention ” is the proper form of respect ‘and “ In-Attention” is the im-proper</p>
+<p>(vile) form of dis-r: spect.</p>
+<p>GLIMPSE Il</p>
+<p>Attention (Again).</p>
+<p>Work, Thought and Bliss are the plea sures of Life.</p>
+<p>They are called the vocabulary of Sanskrit language: ‘Karma’ ‘ Gyana °, and ‘Upisana’. Work and Silence (rest) are the two extremes, and Thought is the mean between them.</p>
+<p>But it is “ absolutely” necessary that Work should be done with fixed attention, Thoughts must be thought with singlemindedness, and Silence should be maintained with point-blartkness.</p>
+<p>If there no attention, no amount of Work, Thought, and Silence will be of any avail.</p>
+<p>Precepts precede examples;</p>
+<p>theories precede practice, and designs preceed development.</p>
+<p>Examples are better than precepts, practices nobler than theories, and developments? more necessary than designs. But the successor follows the predecessor. “Attention is the root of these twos”, without which, neither this nor that isa possibility.</p>
+<p>Here are more concerned with Spirituality than with anything else; and ‘in this, nothing is so important as</p>
+<p>“ attention” The Chief characteristic of a Spiritaalman is Happinesss.</p>
+<p>If he maintains his ‘happy moot of mind in the severest difficulties of the world, may regarded a Spiritual Man.</p>
+<p>is not disturbed or ruffled with trifles as is the case of an ordinary man.</p>
+<p>The Physicalman seeks</p>
+<p>Happiness or Pleasure in the Physical circles around him. The Mental-man seeks</p>
+<p>Happiness or Pleasure in the</p>
+<p>Mental surroundings around him—be they thoughts, ideas, sentiments, or beautiful sceneries of Nature that excite his imigination.</p>
+<p>But the case otherwise with the Spiritual-man, he is contented his poverty.</p>
+<p>pleased his adversity.</p>
+<p>Happiness does not desert him. Be the condition whatever it may, is happy and un-ruffled.</p>
+<p>People think that Spiritual-man should be a “great personality’ with long beard, imposing demeanour and unconcerned with ,the activities of life, wholly bent on the -acquirement of merit for the next world. Nothing could more erroneous, Spiritual-man is a child even in age, lovely and charming even when others lose the charm of Life, and</p>
+<p>‘kindly towards others.</p>
+<p>The sunshine pleasures does never quit him whether he is young or cla. His time is always blessed.</p>
+<p>His very breath is Heaven, and in him there is no desive for any other Heaven.</p>
+<p>He is happy wherever has been placed his destiny,</p>
+<p>The World around him might certainly undergo changes: his surroundings may be altered, he himself may be changed physically and mentally, but in his Spirit there is no change. He is the same as he was before.</p>
+<p>Q. What is it that makes the Spiritual-man so happy ?</p>
+<p>It is nothing but “attention”, the “application of attention ”,and the “exercise of the application, of attention .”</p>
+<p>GLIMPSE Ill</p>
+<p>Fixity of Attention results into Happiness.</p>
+<p>Man-of-attention is he who relies more upon himself than upon others.</p>
+<p>In him there are the attributes self-reliance, self-control, self-respect, and self-confidence.</p>
+<p>Man-of-attention has never been heard either to despise himself or to despise his inferiors.</p>
+<p>One who is true to himself, is true to all.</p>
+<p>He who treats himself well, treats others with consideration well. Respect your-self and you will be respected by others; confide in your “self” and others will confide in you,</p>
+<p>Confidence in oneself is the source of Magnanimity.</p>
+<p>One who trusts in himself, is always to be relied upon by others and he deserves the confidence of every man</p>
+<p>170 ‘with whom he has any sort of dealings.</p>
+<p>creates the</p>
+<p>“attention”</p>
+<p>that in man; andit qualities of confidence why he is always happy in his environments, no matter if they appear unpleasant to others. A heavenly Mind turns Hell into Heaven, a hellish Mind turns Heaven into Hell.</p>
+<p>One who “controls himself”, can control all,</p>
+<p>One who cannot control himself, can control nothing; and it is “attention” that teaches a manthe principle of self-mastery and self-subjugation.</p>
+<p>Power lies in self-restraint and not in the dissipation of Energy.</p>
+<p>The more a man is self-restraind, the more powerful he will be.</p>
+<p>The Jess a man is self-crubbed, the more weak he is.</p>
+<p>Self-restraint springs ‘from the application of attention towards one’s self.</p>
+<p>One who</p>
+<p>“commands attention” happy, and one who lacks this quality must most necessarily be miserable.</p>
+<p>“Happiness is the result of fixity of ‘attention, which is, in truth, what the Yogies aim at.</p>
+<p>Fix the “.attention” on some centre* and you will be happy of the result.</p>
+<p>As “Happiness is the outcome of fixity attention”, so “Painis the result forceful ejectment of attention” from the centre whereon it is fixed.</p>
+<p>Besides this there is no pain.</p>
+<p>One is happy while engaged in playing a game of chess, because his attention is fixed on that play. One is happy while playing hockey, football, tennis etc., simply because his attention is rivetted on that particular sport.</p>
+<p>Upset the chess-board and the players will become uneasy. Why? Because, thei” “attention has been forcibly ejected” from it, and so it caused pain.</p>
+<p>A man goes fully-bent on enjoying the pleasures of a garden-walk, where-in, is sure to amuse himself in various ways. He</p>
+<p>*Vide Chart of Shat-Chakre facing page feels happy because his attention is directly fixed on the garden, its beautiful flowers and green foliage.</p>
+<p>He believes that the garden has proved to be the source of his happiness, but he is mistaken there, All the pleasures that he acquired, came through his “fixity of attention”</p>
+<p>in the garden.</p>
+<p>No sooner a telegram is come, or a letter received, intimating him of the demise some near and dear friend, gloom spreads around him, and his happiness now is changed into pain.</p>
+<p>All his happy attitude has gone and has become miserable. Why is it so?</p>
+<p>Because, h’s “attention has been forcibly expelled” from the seat of its‘ fixity and, this has made him sad.</p>
+<p>This World is neither good nor bad, neither ugly nor beautiful, neither virtuous nor vicious.</p>
+<p>It is only the attitude of Mind that makes it so.</p>
+<p>The elements of our Happiness and Misery are concerned more with the fixity and ejectment of “ attention ” than with anything else.</p>
+<p>GLIMPSE tV</p>
+<p>- Happiness and Misery.</p>
+<p>is happier than a grown-up child man, for his simple mind is easily attractto aned and detached from one article other.</p>
+<p>There is not much force in his “ tixities” or the action of his attention, mature man, as is the case with adults attention acquires more fixity, and the more forcibly it receives jerks, the more saddening effects suffers from it.</p>
+<p>Snatch toy from a child’s hand. He will begin to weep, for his attention has been forcibly called off.</p>
+<p>Give him another toy and thus divert his attention to another object, he will begin to feel happy for he has got a centre to fix his attention on,</p>
+<p>All the many accidents and incidents of life that cause pain or pleasure, are said belong the state of wakefulness. Men generally are more conscious of this than the other states. But pain and pleasure are not confined to this plane alone. The plane of dream-land is also subject</p>
+<p>A man is dreaming a very pleasant dream.</p>
+<p>His attention is fixed on the object</p>
+<p>*Dream, Dreamlessneas and Super-consciousness etc. of hisdream.</p>
+<p>He is pleased with it,</p>
+<p>But unpleasent dream comes along and the scene is changed, the attention is turned away, and he becomes terror-stricken and sad.</p>
+<p>Here too, the same principle holds good,</p>
+<p>The same thing may equally be said about the sleep-land where the attention is fixed on the element of Happiness with-</p>
+<p>There is repose, rest, and peace;</p>
+<p>but a man ‘comes and rudely shakes him up, and his attention is distracted and forcibly expelled.</p>
+<p>The result is pain.</p>
+<p>What is true of this plane, is true of others also, whether they be Physical, Mental, or Spiritual.</p>
+<p>“ Attention’, like other substances, solid. Jiquid, and gaseous,</p>
+<p>Fiom meta-physical point view, it intensifies, runs ike a Current and blows or flows like a vapoury substance.</p>
+<p>In a healthy man's yody the “Currents of attention”</p>
+<p>pass and repass easily form one “centre” te an other, and so there is th&gt; con dition of heath. \~ a cut be made in any limb of the. acdy, the Current while passing. to and fro, is prevented from proceeding further and is forcibly pushed back.</p>
+<p>The result excruciating pain.</p>
+<p>Let some medicine be applied and the vein be made even, then there will be no pain.</p>
+<p>Health depends on the wholesome-ness of the body;</p>
+<p>and bodily pain is nothing but the ejectment of the</p>
+<p>Current within, from the seat of its fixation.</p>
+<p>This “Current of Attention”</p>
+<p>is called “ Spiritual Current ”.</p>
+<p>man suffering from head-ache, stomach-ache, ear-ache, eye-ache, any other ache.</p>
+<p>It is because some sort of ‘foreign element has entered the limb or organ and has prevented the Current's natural and easy flow.</p>
+<p>This accounts for the pain.</p>
+<p>Remove the foreign matter by means of an evacuating medicine or in any other way, smooth the</p>
+<p>Passage the Current, and the result will bs health.</p>
+<p>GLIMPSE V</p>
+<p>Undesirability of Un-Happiness,</p>
+<p>Death is far better than the life of Un-Happiness,</p>
+<p>Poverty, the most despicable condition of existence, is far better than living the life of sorrows,</p>
+<p>Unhappiness afflicts man more than pointed arrows and sharp blades,</p>
+<p>A man who is in the habit of constantly murmuring, creates hell for his life by ejectment of attention.</p>
+<p>One thinks himself superior to others, and whenever that sentiment of superiority assailed or attacked, his attention forced out from that foolish mental-attitude and he becomes miserable.</p>
+<p>A mar endowed with “ Attention ”, need not be down-hearted or down-cast.</p>
+<p>One who makes himself miserable, diffuses his morbid influence around him, and those who come under his influence cannot escape being afflicted.</p>
+<p>Misery, like other ingredients, multiplies ts species; and when the atmosphere gets surcharged with it, it will be all gloomy and dark.</p>
+<p>No one has ever been deprived of the sunshine of Happiness but man of perverse temper, fretful disposition and discontented mini.</p>
+<p>Cultivate easy mvuners, simple habits, and high thinking;</p>
+<p>and the atmosphere round you. then, will be chaste. To be happy yourself is to make others happy; therefore, Happiness is natural and more</p>
+<p>God-like.</p>
+<p>Unhappiness is just the reverse of it.</p>
+<p>The World, being the</p>
+<p>World of contradictions where “pairs opposites” are to be met with abundantly, a man should bear in mind that there is remedy for every evil.</p>
+<p>All mischiefs, all troubles, all miseriss can removed;</p>
+<p>all diseases ean be cured; all wounds can be healed. being so, man needs not to be afflicted by unnecessary sorrows,</p>
+<p>Cultivate the “habit of attention” and the necessary and useful objects of Happinéss will not be far from you.</p>
+<p>GLIMPSE VI</p>
+<p>Where to fix Attention.</p>
+<p>But if “ Attention ” is the sscret key-note</p>
+<p>Happiness, the qu stion arises where and how</p>
+<p>‘one should fix it, and make himself sura of that Happiness.</p>
+<p>Tf one “ fixes attention on worldly objects, be they wholes»me or otherwise, there is danger of its being forcefully turned away at every moment;</p>
+<p>for, Matter changes all the while; and any amount of attention fixed on it, is likely to be withdrawn at any moment, and redemption and exemption from pain will be an impossibility.</p>
+<p>“TInconstancy” is the name of Matter. Nothing is constant in itani its circum. stauces are so variable as to frustrate any efforts to renter it durable.</p>
+<p>Here there is no perfection.</p>
+<p>Perfection, if it is made possible, must be sought somewhere else.</p>
+<p>A man is rich to-day, to-morrow becomes a pauper; astrong healthy man may meet with accidents and be strong no more.</p>
+<p>- There is onslaught on us at each and every turn.</p>
+<p>Nothing exempt from change.</p>
+<p>We are not today what we were</p>
+<p>179 yesterdiy,</p>
+<p>Today's hero will become tomorrow's coward</p>
+<p>The idea that is pleasant at this moment may become insipid another momant,</p>
+<p>It appears if one thin is devouring another.</p>
+<p>Time is a great devourer. Nothing escapes its terrible jaws</p>
+<p>It is as certain as night fol-, lows the day. They say “Time equalizes and adjusts all”.</p>
+<p>This is as false a saying as anything.</p>
+<p>Time is another name for change.</p>
+<p>The Wheel of Providence is ever a-going. Itis in constant motion.</p>
+<p>The spoke that was uppermost will in time be undermost influencing our circumstances.</p>
+<p>That which comes uow, does not stay with us all along. All chat once glittered like gold, has been reduczd to ashes.</p>
+<p>History is nothing but a description of these changes, and it too will fade into a fable in no time.</p>
+<p>Q. Then, where, when, and how to fix one's attention ?</p>
+<p>It is in your own self that the principle of chage and changelessness abides. You are chanzing and you are changeless. It is true, you yourself change;</p>
+<p>andso your words and thoughts. But if you were to study yourself a little more minutely, might be realised that you are changeless as well; and itis there that your attention to ba rivetted. That “cha 1g 3less you”, are ths pivot, round which, the changing wheel of Time, is ever revolving.</p>
+<p>Once a sage said:</p>
+<p>“I am not a child, lam neither young nor cld.</p>
+<p>fam neither man nor woman.</p>
+<p>Thank GodIam whatIam’.</p>
+<p>All these conditions change, but it isthe that is always the same from childhood on to the old age.</p>
+<p>Itis on this changeless “J” that attention is to be fixed.</p>
+<p>GLIMPSE VII</p>
+<p>Immortality.</p>
+<p>That which you are, is immortal; and that which is with you, is immortal,</p>
+<p>That which undergoes change, is mortal, and that which knows change, immortal.</p>
+<p>The ideas of mortality and immortality both exist in a man’s mind. It is self-evident that if there is mortality there is immortality as well; otherwise, there should have been “no conception and feeling of changelessness” in man’s mind.</p>
+<p>Birth and dvath are the conditions of the body, the One which is bodiless, knows no birth or death.</p>
+<p>That One w.s niether born nor will ever die,</p>
+<p>Birth and death, in reality, do not mean that one is born or one is dead, but it is the condition of manifestation or change.</p>
+<p>Creation isa wrong term.</p>
+<p>There is no “creation” at all. Manifestation is the appropriate term. It is Manifestation that is being mis-named as Creation.</p>
+<p>God did not create.</p>
+<p>In truth God manifestated. A carpenter does not create image from the wood, but he manifests it therefrom.</p>
+<p>A manor woman thinks that he or she created or gave birth to child and that the child was born of them. This alsoa mistaken notion. For, the child is another form ofthe manifestation of the existance ofits parents,</p>
+<p>[t was all the while in them.</p>
+<p>A sage was asked “which is the strangest phenomena in the world?’</p>
+<p>His calm and cool reply was: “a man knows that all are liable todeath, all aroin the clutches of death, none can escape from the jaws death. Knowing this, no man has ever thought that he would also die.</p>
+<p>He is conscious of the death of all, while he himself feels exempt from it. This ida» is upper-most in his mind, and this is the strangust phenomena.” man will ever die.</p>
+<p>Notwithstanling a man’s constant affirinition of deuth, in his haart of hearts, he ‘lanies the vary possibility ofit for himself. Thiak of your owa death, if you please. Such thinkiag is an impossibility; for, you will stand apart from ‘it while you think of it. Death will be somewhere and you will ba somewhere, ff death is, a thought and is to ba thought, it is subject to the thinker. The thought of death may itse!f die, but it does not at:ct tha thinker.</p>
+<p>A man s:ems to be a vessel wherein lie hidden ths ileas change and no-change, mortality and iramortality, finiteness and infinitness. limitation aniunlimitition, transieary and etern ality etc.</p>
+<p>Thesa things goto prove that “man something above thesa pairs of opposites” What he is, is a problem which humanity has not been able to solve.</p>
+<p>Unless there is death, one cannothave the idea of Lie, for it is through</p>
+<p>Death that Life is boru.</p>
+<p>Life and Death both pertain to body.</p>
+<p>They do not touch the Soul which is-beyond their reach.</p>
+<p>The body must die and be re-born, and the more it dies the more is the munifestation of Lifa.</p>
+<p>No man can ever comprehend the value of possessions unless he renounces them.</p>
+<p>The more there is of renouncement, the greater he will be able to understand the object of existence.</p>
+<p>Unless there be constant changing conditions, it is impracticuble to com&gt; face to face with changelessness.</p>
+<p>Death, change, renouncement etc., alt these have thsir alvantages.</p>
+<p>Thes&gt; are the smany screens that enshroud the expre-sion of Manifestation,</p>
+<p>Charge is change and must be taken as auch.</p>
+<p>A rapee is changed into the form of annas and pice. We éall it “change”; and change should piss from hand to han; that is its beauty. And there is no reason why one should bewail the “condition of change”. is in-evitable, The Law of Time is inscrutable in this matter, ani it mikes no exception anywhere.</p>
+<p>A post illustrates the condition of various changes in a very beautiful form.</p>
+<p>He siys: “Change running int» walking, walking info standing, stinding int» sitting, sitting into lying, lying int» slesping.</p>
+<p>and sleeping into dying.” Mark for y urself that at every state of change, there is more rest and more comfort; and it therefore follows, that Death is not acalamity or adversity, butit is something at least leading to prosperity and Happiness.</p>
+<p>{tis on that immortal or changeless part of yourself that you should fix attention on.</p>
+<p>GLIMPSE VIII</p>
+<p>Where to fix Attention (contd.)</p>
+<p>A man is made of three elements : Bodr, Mind, and Soul,</p>
+<p>Properly speaking, man comes fromthe Sanskrit word ‘Man’ or "Manés’ (to think).</p>
+<p>The creature that is capable of thinking, is man.</p>
+<p>In man, the Mind-principle has received its utmost development and it isan account of Mind that man has been called “Man”.</p>
+<p>God is the source of Thought. He is the centre of Thought.</p>
+<p>If not anything else, he must-be the Perfect Thought; and hence, to call him Perfect Man and the Greutest, of all would not be derogatory. Sanskrit language, they call him ‘Purush’ (Man).</p>
+<p>‘Purush’ has been derived from the Saaskrit term ‘Puru’ (body) and ‘Us? (to live). One who liveg in body is ‘Purush’, anl ag such, he is “Man”.</p>
+<p>If man is the chief of the Creation, the God-Man or the Man-in- Divinity is the chiefest ofall.</p>
+<p>Thisis</p>
+<p>“the ideal” that religion has been preaching in 1 very guarded language for fear of those wh&gt; do not accept Truth and cling only to the rituality.</p>
+<p>This</p>
+<p>‘Divine-Man”’</p>
+<p>‘Ishwar’ ‘Brahma’ from their particular points of conception, Asisthe ‘Brahma’ so is the ‘Jeeva.’ Asis the drop, so is the Ocean.</p>
+<p>Asis the little, so is the mickle.°</p>
+<p>The ‘Brahma’ or God is Perfection.</p>
+<p>Man salso Perfection.</p>
+<p>The difference between them being only ‘this: that God is Perfect Manifestation while man is “becoming the Perfect</p>
+<p>Manifestation”.</p>
+<p>God is Ideal and man is Idealistic.</p>
+<p>God is the Pervading-principle that exists in all, and man partakes of that Divinity more than anything elses hence, it is in man that God should be sought after.</p>
+<p>He is not without or outside of man but he isin and within man and should be found out inside the man.</p>
+<p>Ideal exists in idea; and the one that holds the Ideal, is idealistic. Ideal is a thing to be worked out and not to be talked out. “Idealistic” is the word appropraite for that man who manifests the Ideal in his personality.</p>
+<p>No idea has ever given resttoa human mind unless it has been reduced to action. The realisation of the abstract is possible only in the concrete.</p>
+<p>Alstract requires to be concretised, idea is to be actioned, and</p>
+<p>Light a are to.be examplified. precepts around. No lamp, let it cast its lisire amount of discussion on Light is necessary.</p>
+<p>yourself, and burn others.</p>
+<p>Bacon? Burn and enlightenad, make others enlightene1; this is an approach of idealisn t&gt; the Goal. Idealism is only a path and Ideal is the Goal.</p>
+<p>Man and God both resemble each other. This rosoinblance is nxt only in their Spirit but in their Body also.</p>
+<p>Man's boly is a Little Universes while God’s body is a Large Universe.</p>
+<p>Everything that is, or that which exists, abidesin both the Universes. Micro. cosm is in no way different from Macrocosm. If man lives in the God of Great</p>
+<p>Universe, God Himself in turn lives in man, and man’s Universe,</p>
+<p>Ifa drop of water is in the midst of an ocean, the ocean itself must bein the drop of witer. There is reciprocality in both. Tf one is possible the other is also possible, And it is why Divinity should be sought in Humanity, or rather, should be found “Man”.</p>
+<p>Having said so far, we should try to decipher the various parts in human brain i.e.</p>
+<p>188 the Little Universe, And its prototype Divine Frame or Big Universe.</p>
+<p>In man there is Trinity,</p>
+<p>He is composed of Body, Mind and Soul.</p>
+<p>Similarly in God also there is Trinity.</p>
+<p>He is composed of Body, Mind and Soul.</p>
+<p>Soul is causal-body, Mind is mental-body and Body 1s corporealbody.</p>
+<p>These are the three in both the frames,</p>
+<p>We should be forgivenif we say that “Soul is a body.”</p>
+<p>It»has never before been said so, but there isno harm in saying now as we do.</p>
+<p>Soul being the causal-body, is Spiritual;</p>
+<p>Mind being the mental-body, is Mental; and body being material-body, Physical.</p>
+<p>Aa is “this’ so is “that.”</p>
+<p>It is in the Spirit that Spirituality should be sought after, and it is there the “perfectionment of man-hood” should be aimed at.</p>
+<p>Our approach to Divinity should be from Humanity,</p>
+<p>Man is in unity with the Divine principle, but he knows it not; and so, this Unity is to be sought, explained, and found out in him.</p>
+<p>If man is born of God, he must be “of God”</p>
+<p>189 and “a God” just as man is begot of a man. [f God is Perfection, that Perfection should be latent in man as well.</p>
+<p>It is from Porfection that Perfection is born.</p>
+<p>Likewise, Im-Perfection begets Im-Perfection.</p>
+<p>One who believes in the im-perfection of man, must also admit that God the creator must also be Im-Perfect. As is the father, so must be the child; and as is the grown up child, s&gt; must the father have been.</p>
+<p>“One who has seen the Son has seen the Father’; “one who knows the Son, knows the Father’, for both must be similar in every way.</p>
+<p>ait wing, qafags, sated qgeat ies, Taare, Tuten Fegae</p>
+<p>Therefore, the fixity of attention should be aimed at where there is “the reciprocality of both the factors’*.</p>
+<p>That is the ‘‘seat of Immortality” where permanent and everlasting Happiness abides,</p>
+<p>GLIMPSE IX</p>
+<p>Unity and its Method man there are desires.</p>
+<p>has *Radhaswami Dham, tke highest centre in the Body.</p>
+<p>190 needs, and fosters wishes.</p>
+<p>God there is- desireless-ness, needlexs-ness and wishless-ness.</p>
+<p>Why is itso?</p>
+<p>Because, one is Perfect, and the other“ whishes to be Perfect. His wish to be perfect or his Im-Perfection will vanish when united with the Perfect.</p>
+<p>Why is a man not at rest with himself?</p>
+<p>Why is there so much restless-ness im him? Why is he given to constant: worries ? .Simply because, he wants to become what is in reality.</p>
+<p>Being an embryo, wants to grow; and the centre of growth is in the Divine-Man.</p>
+<p>Nothing but</p>
+<p>Union will do all, will satisfy all desires, simplify all needs, and abbreviate all wishes.</p>
+<p>It is not to be done from without;</p>
+<p>it should be done from within ; and the moment he realises the Divinity within him, he achieves</p>
+<p>Unity with Divinity.</p>
+<p>And all desires, needs and wishes will vanish in a trice.</p>
+<p>As all the electric wires meet in the fount of electricity, so all the individuals have -their real source in.the fount of Divinity.</p>
+<p>It is from It that they get their Life and sustenance.</p>
+<p>They are attached to each other like so many connections of telegraph, electrograph, or heliograph etc.</p>
+<p>A man’s body is worked-up chiefly by eighteen glands:</p>
+<p>six in the Physical frame, six in the Mental frame, and six in the Spiritual frame; and so are these to be inferred in the Divine-body</p>
+<p>(Big Universe) as well.</p>
+<p>The whole structure of the human body bas its central fountain in the head, where, the combination all nervous systems.</p>
+<p>It is the top-most pinnacle in every man’s head.</p>
+<p>It is from it that nervecurrents run to the different parts down below and give them Life.</p>
+<p>As long as the Life-Current works and pervades the body, long is his life and activity;</p>
+<p>and when it departs and goes back to the fountain-head, all activity and Life vanish at once.</p>
+<p>This is experienced every day as has been said before. When a man gets awakened the Current of Spirituality descends from the top-most fountain of nervous system giving life, zest, and Energy to the whole body; and it is through it that a man is enabled to perform his physical actions and worldly pursuits.</p>
+<p>After this stage, when he returns to dream-land, the Current directed or rather detached from the sensory centres and attached the seats Mentality in the Subtle-body within, rendering the Physical system altogether inert and senseless.</p>
+<p>It 1s here the dreaming takes place.</p>
+<p>And when the Spiritual Current detaches itsalf from the Montal-centres wil procsels to tra Soal-cantres it, realors the Mental-frame inert and senseless in its turn.</p>
+<p>In the condition of wakefulness, the Spiritual Current descending downwards, has had innamerable centres of activity in the plahe of Physicality.</p>
+<p>Withdrawing itself from ‘it goes to the centres of Mentality, and thence to the causal-body, the seat of deep-</p>
+<p>It is a daily occurence within every sleep.</p>
+<p>Current</p>
+<p>When the twenty four hours.</p>
+<p>193 d scends downwards, it is Life, when the Current ascends upwards, it takes away all the life and activity of lower regions with</p>
+<p>This process goes on for a hundred years ormore in a man’s life. This is enough to convince him of the existence of the Life- Current and its ascension and descension.</p>
+<p>In the same way, when a child is born; the Current descends from his top to toe; and when a man dies, it ascends from toe to top, and departing from thence, makes the body altogether senesless.</p>
+<p>It isin the head of a man where lies the joining-link that unites the Human with the Divine*. And it is “there” that the attention should be fixed.</p>
+<p>This “fixity of attention "is the method of devotion which the August RapwaswaMmI taught and prescribed to his Votaries.</p>
+<p>GLIMPSE X</p>
+<p>The Medium of Concentration</p>
+<p>Where there is Current, there is flow or motion.</p>
+<p>Whore there is motion, there<sup id="fnref:p230-1"><a class="footnote-ref" href="#fn:p230-1">1</a></sup></p>
+<p>193 in the form</p>
+<p>Motion is always is Sound.</p>
+<p>The Sound-priciple therefore acts of circles. in the form of circles as well.</p>
+<p>It ascends and d2scends.</p>
+<p>Sound is the prime factor</p>
+<p>Nature, It is, it was, and it will be.</p>
+<p>It pervades everywhere.</p>
+<p>It vibrates even in a vacuum which is a mis-nomer, for there is no real vacuum in Nature.</p>
+<p>Sound is-latent, and sound is patent. Everything</p>
+<p>Sound,</p>
+<p>When</p>
+<p>Sound patent, it assumes names and forms.</p>
+<p>When Sound is latent, it is nameless and formless.</p>
+<p>It is the beginning and end of all, and it is the Alpha</p>
+<p>Omega of creation. And everything, be it what it may, is nothing but</p>
+<p>Sound.</p>
+<p>Sound term which should be explained to the full. is the</p>
+<p>Creator, the Creation and the Creatures.</p>
+<p>It is dependent as well as independent.</p>
+<p>Anything that God made, or otherwise, the so-many living entities, are nothing but Sound “in person” or Sound personified.</p>
+<p>It is Sound that is personal, and it is Sound that is im-personal we'l,</p>
+<p>Sound, when in the conditien of articulation, is a word, a noun, a pronoun etc; . and Sound, when in condition of inarticulation, is different from the above,</p>
+<p>In man there inhabit various kinds of Sounds.</p>
+<p>Most important am ng them the tune which reverberates itself in the words that are spoken through the medium lips and tongue and teeth.</p>
+<p>In the terminolgoy of the RapiaswamMl Faith, these two kinds of Sounds, the articulate and the inarticulate, are called</p>
+<p>‘Dhunitmic’</p>
+<p>and ‘Varnitmic’.</p>
+<p>And it is the ‘Dhunitmic’ Sound only that is prescribed to be listened or to be mentally repeated the devotees.</p>
+<p>Sound is Name and Name is Sound. The real Name of the Deity is not the articulated name, though it has its own importance, but the inarticulated one which is only a tune and nothing else,</p>
+<p>When a devotee of this system of Yog</p>
+<p>196 engages himself in the practice of devotior, he hears the Sound vibrating within, fand is attracted by it to the rents trou) which it proceeds.</p>
+<p>It serves the purpose of a “tru: guide,” leading from one centre to another, and helping the concentration therewith.</p>
+<p>Never confuse</p>
+<p>Sound with word and thought.</p>
+<p>The Sound inherent may be termthe Word of God to express ‘its: importance.</p>
+<p>But it is not</p>
+<p>“word.” terpreted as “The Word,” it serves your purpose, but it should not be confused with what we utter by the movenient of the tongue, lips or teeth, or you would lose ali its signilicance.</p>
+<p>The Sound we speak of, is only the “inarticulated word within”. is the revelation and it is through this that Divinity is revealed to Humanity.</p>
+<p>This system of practice is easy, natural, and effortless; and the devotee is required not to undergo any sort of exertion. Simply bear the “voice of Silence” and it will help your upward ascension,</p>
+<p>Help yourself and then the God will of the the</p>
+<p>Name</p>
+<p>Attend to help you. Deity reverherating in yourself.</p>
+<p>Listen to the Word of God, and Spiritual elevation will fall to your lot.</p>
+<p>The process is simple and easy.</p>
+<p>Give yourself to this work and you will become what you are to become.</p>
+<p>Success here, does not much depend upon zeal or exertion but on the “ability to harness the Mentality’.</p>
+<p>Mind is the iron that is to be rivetted to this magnet.</p>
+<p>Sound is the Essential</p>
+<p>Element.</p>
+<p>and Pervading-principle in Nature, bears sympathy towards the Spirit, and helps the unity of the Spirit with its Fountain.</p>
+<p>Nothing is more powerful than Sound.</p>
+<p>It exhilirates the Spirit, restores its. proper tone to the languid Nature, and attracts attention towards itself, itself becoming the “centre” of attraction at ths same time.</p>
+<p>It is Music, Heavenly Music, Word of God.</p>
+<p>It is the harmonizing Melody and the Song Divine.</p>
+<p>Prophets have heard it: Scers have realised it; Dreamers, no matter be they nocturnal or diurnal dreamers, have ever dreamt of its glory.</p>
+<p>It is the “voice of Silence”, the SoundlessSound of the Saints; and whoever has practised it, be it even for few days) knows full-well, that he cannot give it up unless and until he has attained the goal, achieved the end, and reached the point of ‘its destination.</p>
+<p>“ Awake, arise, tread the path of the Spirit, and do not think of rest till you have attained the</p>
+<p>Ideal,</p>
+<p>Idexlity, and Ideahsticity.</p>
+<p>GLIMPSE</p>
+<p>A Hint to the Front Stage</p>
+<p>As every system of Yog has it sobject in view in furthering the psycological and psychical developm2nt its votarie» so this ‘Anani Y6z’ also has its motive, It prescribes’</p>
+<p>methods attain its end snoothly, pleasantly, ani easily.</p>
+<p>Such facilities are</p>
+<p>{rare in the other systems,</p>
+<p>199 They are in a way hard to be attaind, The ‘Anand Yég,’ as its name signifies, ia the means of attaining Spirituality through the medium of Happiness</p>
+<p>‘ Anand’ which</p>
+<p>13 the last sheath in the human frame.</p>
+<p>RapHaswam1</p>
+<p>Daval paid attention to either Physical or (Mental centres. took the boldest step and traced the system from the stage where all systems end; and advised</p>
+<p>His devotees to follow the Path optimistically without any fear of deranging or endangering either the</p>
+<p>Body, the Mind or the Soul*.</p>
+<p>The outstanding centre at the ‘Anand-mai. Kosh’ isonly an entrance to the Fourth Stage. It is the first step in the ladder of Spiritual- Culture.</p>
+<p>When a follower has attained a little progress, he is gradually led* further and further on.</p>
+<p>Embodied humanity, you must bear in mind, is as much a Trinity as</p>
+<p>It is necessary that the embodied Divinity. one should bridge over the Trinity for the attainment of the Fourth stage.<sup id="fnref:p236-1"><a class="footnote-ref" href="#fn:p236-1">2</a></sup></p>
+<p>200</p>
+<p>Rapaaswam! Faith leaves the lower-plane centres all alone, and alvises ascension into the regions above, where there is “the confluence of Humanity and Divinity *in the human bo.ly *.</p>
+<p>And when the Divine Trinity or</p>
+<p>‘Para. Brahm-Lok’ is passed, then comes the Fourth Stage ofthe RapHaswami Faith, on which mach stress has been laid, for it is the Goal. All the rest is the means to an end and not anend toameans.</p>
+<p>‘his is explained to the initiates at the time of their initiation. Sar PorvusH RapgAswam! Dayal says :— ata arg srt ae adiegrs</p>
+<p>SAA GATE TA Aree I</p>
+<p>(Leaving aside the three regions of Trinity, He made us ascend to the Fourth Stage, and it was there and there only that the elevated Spirit could realise the true purport of ‘Sat-Naim’ and ‘Sat Guru’.</p>
+<p>GLIMPSE XII</p>
+<p>Mora! Teachings of the Radhaswami Faith</p>
+<p>Do un-to others as you wish others do un-to you.<sup id="fnref:p237-1"><a class="footnote-ref" href="#fn:p237-1">3</a></sup></p>
+<p>That action which helps the approach to the Holy Feet of RapHaswaml, is good, and that action which creates separation or distance, is bad,</p>
+<p>Do whatever you like but donot wourd the feeligs of your neighbours with taunting terms and wounding words.</p>
+<p>Religious discussion should be avoided, for there-in is the greater danger of wounding a man’s heart than anything else,</p>
+<p>Do not force your ideas on others.</p>
+<p>It is undesirable.</p>
+<p>Wait till the aspirant has acquired the necessary development of mind,</p>
+<p>Clemency, love, tolerauce and happiness should be the characteristics of a devotee’s life,</p>
+<p>Happy mood. does more work than anything else.</p>
+<p>Love should be centred and concentred in the Ideal.</p>
+<p>Love which is not grounded on the Ideal, leads one astray.</p>
+<p>Love 8 man, but love with unselfishness and warmth of mind.</p>
+<p>Keep your deed, word, and thought under control, lest they wound some One, Deed done to injure an individual is like a sword stabbing hard.</p>
+<p>Foolish words spoken at random, are pointed arrrows which make some man’s heart their target.</p>
+<p>So beware of speaking random words.</p>
+<p>If you are great, neither give an affront nor hear it. Ifyou are small, let humility be thy refuge, but sec that you do not lose your self-respect.</p>
+<p>Man's superiorty lies in the “greatness of his Soul” and not in pomp and public show.</p>
+<p>Be “man”, “entire and whole,”</p>
+<p>and in everything,</p>
+<p>GLIMPSE XIll</p>
+<p>The Best Obiect of Anand-Yog</p>
+<p>The object of ‘Anand-Y5g’ is not simply to confer external Love and Life and internal Light and Happiness on the human beings, by -teaching them the prescribed method of devotion which is to be practiced daily, but to “make them Perfect asthe Divinity Itself.”</p>
+<p>203</p>
+<p>This is to be done after a man has crossed the threshold of Trinity and reached the Fourth Stage.</p>
+<p>When evil has been conquered by good, when lin-Perfection has been subdued by Perfection, when wants have entirely been effaced from the Mind, then alone the condition of Perfection is reached.</p>
+<p>The Goal is neither goodness nor anything akin to it,</p>
+<p>Goodness is only a necessary step, and on reaching the Goal, good and evil both become meaningless.</p>
+<p>God is neither good or bad.</p>
+<p>If He is good then evil must necessarily come out of hin for, in the world of “pairs of opposites”, goodness is always accompanied by evil.</p>
+<p>Good and evil, in reality, have no existenc whatever beyond the plane of “relat vity;"</p>
+<p>and when relaitivity is gone, bot disappear at-once,</p>
+<p>Man, from-time immemorial, has acquire the relative notion of good and evil; andi is not easy for him to wipe them out at-once</p>
+<p>204 Hence the ethical teachings emphasise the importance. of good and evil, and 89 we do here also.</p>
+<p>God and Satan too, are “relative” terms. God isthe affirmation of Reality and Satan is the denial of it. Affirmation is always accompanied by denial, and hence, the idea of God-head in the ordinary religion. is ever alliod with the idea of Satan-hood because they can never.be severed.</p>
+<p>In these teachings. the “Word of Gol” should be understood as something different from what ordinary cultured religions make</p>
+<p>“The Word of Goi” we &amp; man comprehend. refer to, is beyond the good and the wicked.</p>
+<p>To define God-head as it is, is not an easy</p>
+<p>It is Spirit and therefore Spirituality. task.</p>
+<p>The plane of Spirit is beyond the plane</p>
+<p>It is there and Physicality. of Mentality that the Spirit rules supreme.</p>
+<p>How Mentality and Physicality are to be athiag to be transferred into Spirituality, is thought of by a devotee of religion at the very outset, and comprehend as much as his intellectual faculty enables him to do. No</p>
+<p>205 sooner the is satistiel of the truth than the process of Y6g helps his Spiritualisation and the object becomes practically easy.</p>
+<p>Spirit pervates all. In the Spiritual realm itis paramount.</p>
+<p>That the Kingdom.of God.</p>
+<p>The Kingdom of God is neither in the realm .of Mind nor of Matter. It is there where Mind and Matter do not go.</p>
+<p>It is beyond their reach,</p>
+<p>The object of ‘Anand Yég' isto translate or rather to transplant the Kingdom of God on Karth, or bring it down on to the lower plane, and mks a mans life Spiritual rather than Mental or Physical.</p>
+<p>In the realm of Mentality, Mind attains prominence and it is the imost important factorthere.</p>
+<p>Likewise, in the plane of Matter, Materiality has the supremacy,</p>
+<p>Spirit, Mind, and Matter have their respective valuation in their respective spheres, but the most sugreme cf all is the Spirit.</p>
+<p>End of Part III, “Method of Unity.”</p>
+<p>FINIS.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0243.jpg" alt="Page 243 of the scan: a picture, a plate or a page with little text." loading="lazy" width="537" height="760">
+<figcaption><strong>Scan page 243.</strong> Page 243 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 200–243 of the <a href="https://archive.org/details/dli.ministry.16395">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p230-1">
+<p>The ultimate Goal, the Radhaswami Dham.&#160;<a class="footnote-backref" href="#fnref:p230-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p236-1">
+<p>Vide: Article X, Introduction.&#160;<a class="footnote-backref" href="#fnref:p236-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p237-1">
+<p>Sahas-dal-kamal or Third-Pupil Chakre.&#160;<a class="footnote-backref" href="#fnref:p237-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="part-ii-unity.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. PART II—&#34; Unity&#34;">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. PART II—" Unity"
+</div>
+</div>
+</a>
+<a href="glossary.html" class="md-footer__link md-footer__link--next" aria-label="Next: GLOSSARY">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+GLOSSARY
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

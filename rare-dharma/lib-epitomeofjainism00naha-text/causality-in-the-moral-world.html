@@ -1,0 +1,758 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-epitomeofjainism00naha-text/causality-in-the-moral-world.html">
+<link rel="prev" href="will-and-individuality.html">
+<link rel="next" href="classification-of-karmas.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=0342bceaf1"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>25. Causality in the Moral World - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#251-causality-in-the-moral-world" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+25. Causality in the Moral World
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">An epitome of Jainism (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="epitome-of-jainism.html" class="md-nav__link">
+<span class="md-ellipsis">
+Epitome of Jainism
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Table of Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+Preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+Introduction
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="jainism-its-philosophy-and-religion.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Jainism-Its Philosophy and Religion
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="predicaments-by-pre-eminence.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Predicaments by Pre-eminence
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="knowledge-and-its-forms.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Knowledge and Its Forms
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="epistemology-and-logic.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Epistemology and Logic
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pratyaksha-is-really-paroksha.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Pratyaksha is Really Paroksha
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-jain-theory-of-formal-logic.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. The Jain Theory of Formal Logic
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-jain-logic-and-the-nayas.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. The Jain Logic and the "Nayas"
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-doctrine-of-syadvad.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. The Doctrine of Syadvad
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="shankar-and-syadvad.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Shankar and Syadvad
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="examination-of-shankar.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Examination of Shankar
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-doctrine-of-unity-in-difference.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. The Doctrine of Unity in Difference
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-universe-as-a-self-existent-unit.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. The Universe as a Self-Existent Unit
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="theories-of-evolution.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. Theories of Evolution
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sankhya-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. The Sankhya Philosophy
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="causation-and-compound-evolution.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. Causation and Compound Evolution
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="god.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. God
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="soul.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. Soul
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-karma-phenomenology.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. The Karma Phenomenology
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="churchianity-and-the-law-of-karma.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. Churchianity and the Law of Karma
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="belief-in-re-birth.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. Belief in Re-birth
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="re-birth-and-karma-sarira.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. Re-birth and Karma-Sarira
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="karma-sarira-and-oudariika-sarira.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. Karma-Sarira and Oudariika-Sarira
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="free-will-and-fatalism.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. Free-Will and Fatalism
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="will-and-individuality.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. Will and Individuality
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+25. Causality in the Moral World
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="causality-in-the-moral-world.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+25. Causality in the Moral World
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#251-causality-in-the-moral-world" class="md-nav__link">
+<span class="md-ellipsis">
+25.1 Causality in the Moral World
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="classification-of-karmas.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. Classification of Karmas
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="from-metaphysics-to-ethics.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. From Metaphysics to Ethics
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-conception-of-virtue-and-vice.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. The Conception of Virtue and Vice
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-punya-and-its-fruitions.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. On Punya and Its Fruitions
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="papa-vice-or-sin.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. Papa. Vice or Sin
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="asrava-or-the-influx.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. Asrava or the Influx
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bandha-or-bondage.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. Bandha or Bondage
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="samvara-or-stoppage.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. Samvara or Stoppage
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nirjara-or-dissipation.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. Nirjara or Dissipation
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="moksha-or-emancipation.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. Moksha or Emancipation
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="gunasthanas.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. Gunasthanas
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="jain-church.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. Jain Church
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="jain-festivals.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. Jain Festivals
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="jain-places-of-pilgrimage.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. Jain Places of Pilgrimage
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="jain-literature.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. Jain Literature
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="jain-art-and-architecture.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. Jain Art and Architecture
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-a.html" class="md-nav__link">
+<span class="md-ellipsis">
+Appendix A
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-b.html" class="md-nav__link">
+<span class="md-ellipsis">
+Appendix B
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-c.html" class="md-nav__link">
+<span class="md-ellipsis">
+Appendix C
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-d.html" class="md-nav__link">
+<span class="md-ellipsis">
+Appendix D
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-e.html" class="md-nav__link">
+<span class="md-ellipsis">
+Appendix E
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#251-causality-in-the-moral-world" class="md-nav__link">
+<span class="md-ellipsis">
+25.1 Causality in the Moral World
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-25-causality-in-the-moral-world">Chapter 25: Causality in the Moral World<a class="headerlink" href="#chapter-25-causality-in-the-moral-world" title="Permanent link">&para;</a></h1>
+<h2 id="251-causality-in-the-moral-world">25.1 Causality in the Moral World<a class="headerlink" href="#251-causality-in-the-moral-world" title="Permanent link">&para;</a></h2>
+<p>CHAPTER XXV.</p>
+<p>CAUSALITY IN THE MORAL WORLD-</p>
+<p>AVnat docs *Rest&gt;onstl)iltty ImJ&gt;ly — Reward or Punishment UnavotdaLle — Law of 'Karma-Causality Invtolatle — Prayer or WorslitJ) kas no Efiicacy — No Need of Extra-Mundane Moral Providence — Law of 'Karma is more Rational Exl&gt;lanation — An Act of Vice ts not equal to Incurring a DeLt— Tke Tkeory of 'Karma -Pudgal — tkc Distinction between Rigkt and Wrong s not an Absolute Distinction.</p>
+<p>In discussing the question of Free-will and Fatalism, we have seen that man is constitutionally free and essentially an autonomous being with all the potentialities of vision, knowledge, strength and delight infinite. And as such he is wholly and entirely responsible for all his thou'ghts and actions. We have seen also that responsibility for a thought or an act means the liability of the man who thinks or acts to undergo the consequences of his thought or act.</p>
+<p>But to undergo the consequences of a thought or an act is nothing more or less than the enjoyment of a reward for entertaining a good thought or performing a good act or suffering a punishment for giving way to bad thought or condescend-</p>
+<p>Automatic ing to do a bad deed. And however a action of the</p>
+<p>Law. man might wish to taste the sweet fruits of righteous deeds without performing the same or to avoid the bitter ones for practising the vicious acts, he can never escape the firm grasp of the Law of Karma -cdLUSaWiy which is sure to bring him round and round to undergo the consequences of his thoughts and deeds in perfect accordance with their nature and character; for the Law, so to speak, is automatic in action and works with mathematical precision. So there is not the least possibility of escape from its mechanical grip. You may offer up prayers on your knees and assure the Lord of your giving Him a feast with the best and choicest fruits, flowers and sweets or you may shave off your heads at places of pilgrimage and roll yourself on the dust and dirt around the temple ; or you may knock your brains out on the threshold of the shrine of your Lord, and wash his feet by the tears of your swollen eyes ; but alas ! these will not save your from the irongrip of the great law of karma-causality which has been working out from times without beginning.</p>
+<p>Admitting the truth and validity of Liquidation Kamia-causality, however, in a more or of debt. ^ less general way, some suggest that a man will be judged by his actions and be punished and rewarded for these. But this implies evidently that as if there is a judge human or divine, as they hold, who may be prejudiced or partially informed or might be lenient in the administration of Justice in the case of one and strict and uncompromising in the case of another.</p>
+<p>Again, to escape from the undesirable consequences of our thoughts and actions, some interprete that by doing a wrong, the man simply incurs a debt and that this debt can well be paid off by the sinner himself or by some one else for, and on his behalf. The interpretation of the law of Karma in this wise has created a much confusion of thought and anomalies in the performances of religious and social rites. The Srddk ceremony of the Hindus consisting in the offerings of pindas on the death of the father is one amongst many others which partly appears to be resultant of such a line of thinking and ^</p>
+<p>° Responsibireasoning. The crucifixion of Jesus Christ bJi^^y""^ ^^^^ whereby the entire race of sinners was each^othen"^ saved is but another illustration of the same kind of interpretation that can only proceed from Christian bigotry.</p>
+<p>To disown the sequence and own the antecedents is like the denial of attributes to a substance. The attributes inseparably go with the substance ; so does the consequence i.e. responsibility for the thought and act inseparably goes with the thought and act themselves. Doino- an act of vice is not the same as the act of borrowing money and incurring a debt which can well be cleared up, either by the debtor himself, or by another for and on his behalf. It is not like the liquidation of a debt some how or other, and shirking all responsibility thereby ; for,»" not only the man who commits an act of vice, has to undergo the consequence of the same ; but he has also to bear the burden of the Karma-pudgal which clinging to the soul instinctively develops a certain strength and vibratory motion whereby his future nature and career is moulded to some extent. And examination No common of the natural environments wherein the standard. man is ushered into a physical existence, a study of the development of his form and physical constitution as well as his mental inclinations, the colouration of his thoughts and activities in the different spheres of life — all tend to show how he has to still bear the burden of Karma-pudgal of years and ages he passed through.</p>
+<p>But others, remark, there is no common standard whereby we are to judge between good and evil, and act accordingly. What you think to be good to A might be bad to B. What is happiness to you might be a misery to me. What is deadly poison to you might prove a saving nector to me. Besides, we do not see the good accruing from good, and evil begetting evil, always and invariably. Very often the case appears to be reverse to what is generally interpreted according to the law of karma.</p>
+<p>So think the impatient minds labouring under a regrettable short-sightedness to look through Nature, the permanent theater of perpetual changes. But these people seem to have no insiefht into the metaphysics of</p>
+<p>° ' The use and things and thoug^hts and to fomet that the abuse are</p>
+<p>^ ^ ^ the criteria nothing is good in and by itself. It is disti'nction* ^ the use and abuse of things and powers with us that are either good or bad. There is nothing as freaks of nature in our philosophy. What is in the root must come out in the sap. Whatever happens must have a cause and whatever is in the cause must pass into the effect. Right use must result in good effects and bad, bad.</p>
+<p>The law of karma as we hold it, is but an all-embracing interpretation of the law of causation which must work out things inevitably and invariably. If the fall of the apple, before the eyes of Newton who deduced thereof the universal law of gravitation whereby all what is earthly is drawn towards the earth, were but a freak of nature, how things of the world would stand ? Where would be the use of the fall at Niagara — if the torrents were to run down only occasionally without any invariability ? Just as the use and utility of the natural laws and forces lie in their invariability and inexon erability of the phenomena in and through which they present themselves Invariability of the opera- to US : SO it is the invariability and uniformity tion of Karma-causality, of the operation of the law of karma-causality that makes possible the amendment of and atonement for our past and the laying down as well the lines of our action in future. Indeed there is a common adage to the effect, that what is done cannot be undone ; but surely we can neutralize or turn the direction of our past action-currents by quickly setting up a set of counter action-currents. For illustration, you sent a message to B, a message the breaking of which has every likelihood of breaking his heart as well. Immediately after, when you learn that the message you despatched was a wrong one, how would you act ? Surely</p>
+<p>• either you would run yourself to or send one of your chosen men with definite orders either to overtake the man with the message on the way and stop him from delivering the message, or failing which to do something else that would surely neutralize the effect produced by the delivery of the wrong message. And this is how the effect of past actions can be amended or neutralized by our quickly setting up currents of counter Amendment</p>
+<p>. 1 1 r T^ of the past action to run as antidotes to the former. It posibie. is just like setting the ball on motion in a certain direction and stopping the same by a subsequent counter-action which would either neutralize the effects of previous action or divert the ball in motion in another direction determined by the laws of the parallelogram of forces. It is true that we cannot in fact undo what we have already done ; but surely we can thus modify and improve matters to a large extent by setting up new forces to run counter to the older ones and neutralize or divert the currents of the same.</p>
+<p>So we see the law of karma, properly understood, is not so fatalistic that it would send in us a thrill of shudder to think of the firm grasp of the hold it lays upon us. However inexonerable, however death-like might be the grip of the Law to make us undergo the consequences of our own thoughts and deeds, it is not as cruel as Destiny herself • compelling us to do this and that at her own dictates and sweet will. For, just as we know more of the laws of nature, the more intelligently we can use them to our The doctrine ^ of Karma not qwu advantapfe and benefit : so the more we fatalistic. ^ know of the character and working on of the Law of A:«rw^-causality, the more firmly we become convinced intellectually and morally that it is a law that has always been affording us ample opportunities to right the wrong, to remedy the evil, to amend the effects of the past with a view of moulding the inner nature — our character, for a higher form of evolution of a more and more perfect type of organism and for the attainment of greater perfection. And such is the teaching of our sages !</p>
+<p>From what precedes, it seems to follow that every living being, specially the man who always keeps before himself as a goal, the realization of a particular end or idea, is free to think and act as he wills. Will, as we have remarked, consists in determining and selecting between the two or more alternatives. A man with certain object • in his mind to accomplish, invariably<sup id="fnref:p432-1"><a class="footnote-ref" href="#fn:p432-1">1</a></sup> accomplish the end he has in his view. And he is free to determine and select</p>
+<p>Works with view. the one or the other of the alternatives that ^P end in would suit him best. When we ponder over the ways and manners in which a man thinks and acts, we find that his thoughts and activities in the different spheres of life consist in the conscious acceptance of one thing and a similar rejection of another. Of the different alternative means, we freely adopt that course of procedure which we think to be most conducive to the realization of our end, and reject others as being detrimental to the end. We do not live only for the satisfaction of the lower instincts and multiplication of species. We live for progress, for peace and happiness. The highest end of mankind is to live, move and have its being in peace and happiness. No doubt every one desires to live long and to live well also ; but what to live for, if it be not for the enjoyment of autonomy, of peace and bliss } Whatever might be the nature and constitution of this Summum Bonum ; however we may define it, it is ultimately for this end that the drunkard becomes addicted to wine, the criminal becomes habituated to crime, Autonomy is the ultimate or the devotee bends his knees in the shrine. Ideal. Whatever we think and whatever we do, we think and act consciously or unconsciously for the attainment of peace and bliss or autonomy. This really constitutes the Highest End or Idea for which we all live and move and have our being in the universe. And in proportion the nature and character of this Ideal varies with the changes of the angles of vision we take, according to the principles of Naya and that from the different stages of our life, the means we employ for the realization of the ideal in view also vary as well. But in any case, there is no denial of the fact that it is we that are the free agents in the determination, selection and adoption of an alternative course which would be most conducive to the realization of the end we have in view for the time. All the aspirations of life, all our reasons for our living, all that we think, tend in reality to augment this our sense of freedom of thought and action. We can not possibly imagine that we are not free to think, will and act in our</p>
+<p>Liberty canown ways. And with this liberty to think, "°f ^ Z'^-</p>
+<p>' ' united from will and to act in our own ways arises the j^esponsibiquestion of our responsibility for the same.</p>
+<p>Liberty and responsibility go hand in hand. And it is impossible, say the Jain thinkers, to disunite responsibility from the agent who is at liberty to think and act in whichever way he wills for the realization of his ideal. To disown liability originating from responsibility but to enjoy the privileges accruing from liberty is not only a logical absurdity, but is indicative as well of moral depravity. Riches and poverty, fame and obscurity, power and subjection, health and disease, knowledge and ignorance, toil and pleasure, feasting and hunger, are but so many varying consequences of liberty we have and had in this life and in the past.</p>
+<p>To think is to act and to act is to resist. Resistance is action itself which produces changes not only in the thing worked upon but also in the worker as well — for work implies waste in both. Therefore, no thought, not a single deed which</p>
+<p>S75 a man thinks or performs can ever be</p>
+<p>. . disunited from its effect which in the Responsibility brings in nioral world takes the form of responsibility reward or *^ ' punishment, involving the idea of liability of the thinker or the doer to undergo the consequences of his thought or deed. And as what is in the root comes out in the sap ; as the cause passes into effect and the like produces the like, the consequences of a good thought or deed bears out good or bad fruits. It is clear, therefore, that responsibility carries with it the idea of enjoyment of a reward for a good act done or of suffering a punishment for a bad act committed. But so frail is human nature that it only wishes for the fruits of righteous deeds and avoid practising the same, wishes not to reap the harvest of sinful acts whereas wishes only to perpetrate sinful things—</p>
+<p>But the whole aspect of things changes if we were to consider the question, 'Is man in fact so free as to think or do whatever he pleases?" If every man were free, that is to say, if he could act as he pleased, history of the world would have changed into</p>
+<p>' will of man otherwise for the absence of any common bond. '^.J? ^ , ^''^^" If one among: the millions of human beings ^^^v^s po</p>
+<p>^ ^ room for niswho lived and died in the infinite number of ^°"^^^ ^^^^* years that have rolled by, could be found capable of acting purely in conformity with his will and desires, the free movements of this man in opposition to the general scheme of the universe would be enough to annul the possibility of the historical laws for all humanity. Nor the movements of man show that he is free to live and move as he choses. Historical laws regulating the movements of man, are but visible negations to the existence of free-will in man. Far from his being an agent willing and acting freely, observation of his movements and a study of his constitution clearly confirm the belief that he is wholly a dependant being acting in due obedience to Nature and natural laws. No man has ever been found to act in utter disregard of the laws of gravitation nor the phenomena of his cerebral activity have been found wanting in regulating and controlling his will. Man is but subject to these cosmic forces and laws and T. , , . he moves and acts with due reofard and Nature IS not ^ bemgn t o obedience to Nature to whom he owes his man.</p>
+<p>life and looks for light. For, **thus from the war of Nature, from famine and death, the most exalted object which we are capable of conceiving, the production of the higher animal follows. There is a grandeur in this view of life, with its several powers having been originally breathed by the</p>
+<p>Creator into a few forms or into one ; and that whilst this planet has gone cycling on according to the fixed law of gravity, from so simple a beginning, endless forms, most beautiful and most wonderful, have been, and are being, evolved."</p>
+<p>But this aspect of evolution which is being worked out by Nature through her warfares, through the principles of competition, through adaptation to the environment and transmission of acquired qualities through heredity, makes the environment, the maker and moulder of the man. Man, according to this cosmic process of evolution is no more an independent being having any free will of his own to think and act after his own way and exercise his independence in the free choice of things and impressing his individuality ^^^ -the upon the sorroundings. Nature has left man cosmic* evV no option, no free will to act. But the circumstances play the part of Destiny as it were, rough-hewing and moulding him after their own casts. He acts and moves about indeed but only impelled by the forces of Nature. Nor man can be taken as the same individual being who has been running down from eternity through the processes of metempsychoses. It is true that Nature has been working from time without beginning, ushering into existence from the conflict of the aggregative and separaive forces inherent in her, the stars and planets composing the astronomical cosmos ; and as these have been going on revolving round their own orbits according to the fixed and inexonerable laws of motion, a few forms of life have sprung out into being to crawl on earth. The cosmic processes of life and living in the shape of their adaptation to the environment and transmission of the acquired characters to the off-spring at last culminated in the transfiguration and evolution of Man — the mystery, the wonder and the climax of Poetry is not the cosmic evolution. Man thus is but a metaphysics ! product of circumstances and has no free-will. Wherein lies then the possibilities ^ of persistence and re-birth of the same individual running up and down from eternity through the processes of metempsychoses, of undergoing the consequences of his own activities and desires and of reaping the harvest of what he had previously sown ?</p>
+<p>There is a grandeur in this view of life indeed. But the charms of poetry cannot always and everywhere hide the metaphysics of ideas and ideals from the penetrating insight of the unprejudiced philosophers !</p>
+<p>If we deny the very independent existence of man and take him as derived product of matter and material forces working in him we must say that he must have a derivative responsibility for all what he thinks and does. One may owe his existence to something else — to some Higher Power but the fact itself cannot entitle one to shake off responsibility from his shoulder : his existence may be derived ; but with it comes his responsibility as also similarly derived. To r g s p o nillustrate by a concrete instance, the king Naturalism" delegates his certain powers to the minister for the administration of a certain province. But is not the minister responsible for uses and abuses of the power he derived from the king. The Jain view of the point in question is that in the commitment of a murder by a servant at the uncompromising order of his master in whose hand he is but a tool, not only the master alone but the servant also is liable to receive punishment. And this view of liability as involved in responsibility holds good even in matters of evolution through cosmic process. Failures of the organisms in the right adaptation to the environment cause them to be weak and supplanted by other organisms who have been successful in their adaptations. Therefore the organisms who thus become weak and go to the walls, are responsible for their movements and activities in their own spheres of life and struggle, environment being common to them all.</p>
+<p>3S1</p>
+<p>But to view the question from the psychological stand-point. Man is not self-reaiisa- simply a product of matter and material tion testifies ^ -' ^ iTh^ys^l^cTi ^^^^^^ engaged in a terrible conflict in c'^-S- which the weakest go to the walls and the strongest survive to multiply. Man is essentially mind~a thinking being having a soul in him to save ; and the soul is neither matter nor, like sparks of electricity, a product of matter and material forces. Psychologically as we have seen elsewhere, it is something super-physical. If the soul were matter or a product of matter and material forces engaged in a deadly conflict, how would we account for the psychical possibilities infinite of tripartite character viz., vision, knowledge and freedom infinite — the very esse of the soul for the unfoldment of which the mighty minds of all ages and climes have been labouring } The principles of naturalism, of aggression and self-assertion have always been in direct opposition to the teachings of the great minds whose lives have been a perpetual surrender for the good of mankind. For, side by side with this fierce movement of struggle for life and living in which the fittest survive and the weaker ones g^o to the walls „ i«„&gt;.</p>
+<p>^ riuxieys calling forth fearful vengeance upon those ^ i"&gt;ssion. that march trampling upon their dead skulls, there has been a parallel movement in the society of nations of all ages and climes — a blessed movement that seeks to mitigate the evil, to smooth the harshness of behaviour, to rub off the angularities of character, and to soften down the asperities and rigours of life ; to introduce, in short, a reign of ordered harmony where there is discord and to bring in the messages of *'peace and good will, good will and peace, peace and good-will to all mankind". If the evolution of human organism and the progress of humanity were due to the competitive movement which is called cosmic, how are we to account for the origin of this parallel movement which is not only essentially humane and ethical but works as a direct antithesis to the cosmic mode of life and living ? "It repudiates the gladiatorial theory of existence. It demands each man who enters in the enjoyment of the advantages of polity, shall * be mindful of his debt to those who have laboriously constructed it and shall take heed that no act of his, weaken the fabric wherein he has been permitted to live.</p>
+<p>Laws and moral precepts are directed to the end of curbing the cosmic process and reminding the individual of his duty to the community, to the protection and influence of which he owes, if not existence itself, at least the life of something better than a brutal savage" — (Evolution and Ethics pp. 8i-8^).</p>
+<p>Thus from the sharp ' contrast drawn between the operation of the cosmic laws and ethical laws, between natural man and moral man, it is pretty clear that whatever be the angles of our vision as to the constitution of the thoughts and activities of man, d ^^^y ^^^ ^^^ determined partly by his freeparticipating ^^^ ^^ ^'^' ^"^ partly by the operation of acttvity""^^" the laws of necessity. Liberty and necessity both co-operate harmoniously in the production of every human thought and activity.</p>
+<p>Every human life and conduct therefore is but a re-conciliation between liberty and necessity. This has been the case always and everywhere from the days without beginning. We think and act partly of our own accord and partly our thoughts and activity are determined and regulated by the laws of karma in accordance with the merits and demerits of our previous instance. We know this not only by metaphysical speculations or intutions pure and simple ; but also an investigation in the lines of empirical method into the historical events and life-works of the mighty minds of yore, makes it clear that there is in fact a certain amount of liberty and a certain amount of necessity participating in every human thought and activtiy.</p>
+<p>Human life being thus but a reconciliation between liberty and necessity, it be- „ ..^ hoves us to enquire by the way as to how are ^i*^^^n"^*o^f we to calculate and measure the parts played '^!^^^^ *"^ by each in giving shapes and forms to our life and conduct. The Jain philophers hold that greater the liberty, the lesser the necessity, and vice-versa lesser the necessity, the greater the liberty ; or in other words necessity and liberty are inversely related to each other : and the proportion of the part played by the two in a pheno-</p>
+<p>385 menon of life has to* be ascertained from the different points of view we can take in our Liberty and examination and estimation of human connecessity ySserido!"" ^^^^^ "^^^Ix Drahya ^^, (i) BMba {y{^^)</p>
+<p>() Kdla (^T^) and (iv) Kshetra (%©[) and</p>
+<p>(v) Karma (^4|) and (vi) Udyam (^^it) and</p>
+<p>(vii) Niyati (fsrgf??) as already discussed in a previous chapter.</p>
+<p>But instead of entering into the complications involved in the examination of certain phenomenon in the worlds of particulars from the above points of view, we may otherwise for convenience' sake do the same by considering the conduct of the man in the four different relations of, — i. Kshetra — locality or surrounding circumstances in relation to which we can interpret that a man living, moving and having his being in the complexity of society or having a particular profession or calling is subject to the laws of necessity to a greater degree in proportion to the amount of liberty he is supposed to enjoy.</p>
+<p>The more a man lives and moves in the complicated net work of society, the more his movements are mechanical, artificial and he is less free to think or act after his own accord. But the man who stands outside How to deand above the complexity of social organism, the ^amount or in other words, the more he lives in isolation, or seclusion, or wanders awayfrom place to place without any attachment to the pleasures of the world — he is more free to act at his own will and choice without being accountable to any one save himself. But still this wandering monk is not wholly free to will or to act, if we find him speaking to any one or working at his task or breathing in the atmosphere surrounding him and basking in the sun that shines upon. Full liberty of action and will only belongs to Him who is really a Kevaltn and has soared high above time, space and causality.</p>
+<p>ii. K&amp;la — Time is an important factor in forming proper moral judgments, for it is very difficult to discern the motive by which an individual is actually led, just after the accomplishment of the act. A study of the historical, sociological and other antecedents and consequents is neassary to make us sure whether the individual has been impelled by the circumstances and other necessities, or has freely initiated the action himself to serve his own ends and the nature of the moral judgment depends considerably on such decision. Thus time is a potential element in the determination of the participation of fate and free-will in a particular conduct of man.</p>
+<p>The devastating war between the Kurus and the Pandavas which killed the manhood of the nation, seems to have been caused by the free will of several people. The war could have been avoided.</p>
+<p>iii. Karma — or the abiding consequences of deed done in the past either in this life or in prior ones, which determine the inner-nature or character of the man in a posterior incarnation.</p>
+<p>The movements of a man who is placed in very untoward circumstances hardly able to meet his two ends in comparision with the movements of another who is rocking in lap of fortune, are more determined by necessity than the movements of the other who enjoys a more liberty of thought and action.</p>
+<p>iv. Niyati — the concatenation of natural causes and conditions from which a certain j^Qj^^vir on effect must irresistibly follow just as the Liberty, number four follows from the concatenation of two and two.</p>
+<p>In the great battle which was waged against Ravan, the King of Lanka, for kidnapping the beautiful Sita from the forest's solitudes, Ram Chandra's movements seem to have been determined to a greater extent by Niyati, because from the study of the R&amp;mdyan we find that the whole thing was due to the intrigues and instigations of Surpanakha, the sister of R&amp;van.</p>
+<p>Thus in fine, we see no mortal man who lives, moves or has his being within the span of time, space, causation is absolutely free in his actions. His movements take directions in strict conformity with the laws of the parallelogram of forces which follow from the conflict between the constitutional freedom of his will and the determination of the same by necessity or Fate of his own make in the past. And this is the reason why, referring to the doctrine of the Fatalists in the Book I, Lecture i, Chapter 2 of the Sutra- Kritanga we find the venerable Kevalin Mahavira teaching, "they (the necessarians or the fatalists) have no knowledge and do not understand that things depend partly on fate and partly on human exertion."</p>
+<p>CHAPTER XXVI.</p>
+<p>CLASSIFICATION OF KARMAS</p>
+<p>*Karma*-Dclinition, Nature and Ckaractcr of *Karma- — *Karma* or Action-Currents — Two matn Divisions of Actton-Cur rents — Currents or Injury ahcl of Non-Injury — Dr. 6ose and tne "Action- Currents * — Suk-Di visions of Action-Currents of</p>
+<p><em>Scan pages 424–450 of the <a href="https://archive.org/details/epitomeofjainism00naha">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p432-1">
+<p>finds on reflection that there are different alternative means by which he can&#160;<a class="footnote-backref" href="#fnref:p432-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="will-and-individuality.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 24. Will and Individuality">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+24. Will and Individuality
+</div>
+</div>
+</a>
+<a href="classification-of-karmas.html" class="md-footer__link md-footer__link--next" aria-label="Next: 26. Classification of Karmas">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+26. Classification of Karmas
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
