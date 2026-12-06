@@ -1,0 +1,1376 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-in-ernet-dli-2015-94757-text/development-of-jitaka-vatthu-or-prose-story.html">
+<link rel="prev" href="henrik-ibsen-2.html">
+<link rel="next" href="morn-and-eve.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=0342bceaf1"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>18. DEVELOPMENT OF JITAKA-VATTHU OR PROSE STORY - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#181-development-of-jitaka-vatthu-or-prose-story" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+18. DEVELOPMENT OF JITAKA-VATTHU OR PROSE STORY
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Calcutta Review(january-march)1931 (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="german-culture-of-the-present-age.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. GERMAN CULTURE OF THE PRESENT AGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="federalism.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. FEDERALISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="modernism-in-spiritual-culture.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. MODERNISM IN SPIRITUAL CULTURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="shakespeares-sonnets-first-interpretation.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. SHAKESPEARE’S SONNETS: FIRST INTERPRETATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="individual-and-society-in-jainism.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. INDIVIDUAL AND SOCIETY IN JAINISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="henrik-ibsen.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. HENRIK IBSEN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-future-of-our-foreign-exchange-banks.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. THE FUTURE OF OUR FOREIGN EXCHANGE BANKS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tryst-of-the-sun-and-the-moon.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. TRYST OF THE SUN AND THE MOON
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-poets-world.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. THE POET’S WORLD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="reviews.html" class="md-nav__link">
+<span class="md-ellipsis">
+REVIEWS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ourselves.html" class="md-nav__link">
+<span class="md-ellipsis">
+OURSELVES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-calcutta-review.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE CALCUTTA REVIEW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="germanys-foreign-trade-with-particular-reference-to-british.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. GERMANY’S FOREIGN TRADE WITH PARTICULAR REFERENCE TO BRITISH INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mr-sinclair-lewis.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. MR. SINCLAIR LEWIS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="human-geography-of-the-ganges-plain.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. HUMAN GEOGRAPHY OF THE GANGES PLAIN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="amaravati-school-of-sculpture.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. AMARAVATI SCHOOL OF SCULPTURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-financial-proposals-in-the-simon-report.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. THE FINANCIAL PROPOSALS IN THE SIMON REPORT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-romance-of-the-sea.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. THE ROMANCE OF THE SEA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-airplane.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. THE AIRPLANE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="henrik-ibsen-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. HENRIK IBSEN (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+18. DEVELOPMENT OF JITAKA-VATTHU OR PROSE STORY
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="development-of-jitaka-vatthu-or-prose-story.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+18. DEVELOPMENT OF JITAKA-VATTHU OR PROSE STORY
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#181-development-of-jitaka-vatthu-or-prose-story" class="md-nav__link">
+<span class="md-ellipsis">
+18.1 DEVELOPMENT OF JITAKA-VATTHU OR PROSE STORY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="morn-and-eve.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. MORN AND EVE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="problems-of-modern-democracy.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. PROBLEMS OF MODERN DEMOCRACY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="by-spanish-head.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. BY SPANISH HEAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dr-haldane-on-the-immortality-of-the-individual.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. DR. HALDANE ON THE IMMORTALITY OF THE INDIVIDUAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="reviews-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+REVIEWS (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ourselves-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+OURSELVES (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-calcutta-review-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE CALCUTTA REVIEW (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="conditions-of-economic-activity-in-germany.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. CONDITIONS OF ECONOMIC ACTIVITY IN GERMANY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="towards-a-systematic-study-of-the-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. TOWARDS A SYSTEMATIC STUDY OF THE VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="letters-of-miss-florence-nightingale.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. LETTERS OF MISS FLORENCE NIGHTINGALE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="kalinga-nagara.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. KALINGA NAGARA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="john-galsworthy.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. JOHN GALSWORTHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-fool-monarch.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. THE FOOL MONARCH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="western-influence-in-oriya-literature.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. WESTERN INFLUENCE IN ORIYA LITERATURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="financial-proposals-in-the-simon-reportan-estimate.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. FINANCIAL PROPOSALS IN THE SIMON REPORT—AN ESTIMATE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-crisis-of-islam.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. THE CRISIS OF ISLAM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pluralistic-attack-on-the-classic-conception-of-sovereignty.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. PLURALISTIC ATTACK ON THE CLASSIC CONCEPTION OF SOVEREIGNTY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rainbow-of-love.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. RAINBOW OF LOVE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="reviews-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+REVIEWS (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ourselves-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+OURSELVES (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-calcutta-review-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE CALCUTTA REVIEW (3)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#181-development-of-jitaka-vatthu-or-prose-story" class="md-nav__link">
+<span class="md-ellipsis">
+18.1 DEVELOPMENT OF JITAKA-VATTHU OR PROSE STORY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-18-development-of-jitaka-vatthu-or-prose-story">Chapter 18: DEVELOPMENT OF JITAKA-VATTHU OR PROSE STORY<a class="headerlink" href="#chapter-18-development-of-jitaka-vatthu-or-prose-story" title="Permanent link">&para;</a></h1>
+<h2 id="181-development-of-jitaka-vatthu-or-prose-story">18.1 DEVELOPMENT OF JITAKA-VATTHU OR PROSE STORY<a class="headerlink" href="#181-development-of-jitaka-vatthu-or-prose-story" title="Permanent link">&para;</a></h2>
+<p>The term Jataka the sense of a new-born child applies such passages suiting Buddhism as were very appropriately to chosen by its earlier teachers from the floating literature in verse</p>
+<p>(Akkhanan</p>
+<p>Akkhanas or Akkhayika</p>
+<p>Bharata existing Ramayanadi—Buddhaghosa’s</p>
+<p>Commentary on the Digha-Nikafrom the several ways in which</p>
+<p>It will be further evident Jataka nomenclature was made from time to time and from also number some has with varied the the fact that its facts</p>
+<p>1 that overlapping those of others increasingly as time went on, itself was a selected piece was bigger Jataka which</p>
+<p>, reducible to each of which would yet be a Jataka and more than one pieces</p>
+<p>Thus, the Jataka piece known under. the designation vice versa.</p>
+<p>of Bharhut and agreeof Vitura Pupakiya Jataka in the</p>
+<p>Stupa</p>
+<p>* Vidhura Pmjna in the Milinda Panha was</p>
+<p>Jataka ing with</p>
+<p>‘ Vidhura Pandita two Jatakas, divided into viz., eventually</p>
+<p>' Punnaka Jataka</p>
+<p>* in Bud- Jataka’ in Jataka</p>
+<p>Atthakatha and dhaghosa’s Commentary on the Majjhima Nikaya (P.T.S., P. 42, several Jstakas one of combination of Part II).</p>
+<p>Conversely, the which is definitely the Yavamajhakiya Jataka of Bharhut Stupa,</p>
+<p>Mahaummagga</p>
+<p>Jataka of Jataka Atthkatha evident in the</p>
+<p>Our definition the term Jataka (F. VI. P. 365).</p>
+<p>further signification of which few seem corroborated by the fact, the full they are found arranged in Nipatas to be cognizant of, that (collections) not according to the nature or size of the storieB but</p>
+<p>(i.e., number)</p>
+<p>verses each was according to the the size composed of.</p>
+<p>It was the verse portion that was uppermost the minds of old Pali scholars when grouping them in the Jataka</p>
+<p>Atupblmrf</p>
+<p>(No. 628</p>
+<p>F. V. F. 162) and Naiini Jataka (No. 626 F. V.</p>
+<p>Jltaka F. 188).</p>
+<p>Also Pancap&amp;ntji ta jfttaka of F. IV, No. 508, p. 478, single verse up in which book from they vary several is to be found the justification for the hundreds.</p>
+<p>Herein, indeed, repetition of the same stories which having of different verses</p>
+<p>Jatakas and as such are not repetitions types are really different attempt to being the production fools in their of unskilful old for a large number of provide examples existences different the Bodhisatta.</p>
+<p>Leaving sufficient room for amplification and interpolations the number of Jatakas each of could merge into a bigger which would not be one or be subdivided into smaller ones, fixed.</p>
+<p>chanted summing</p>
+<p>‘ the up of the or of an Jataka being story</p>
+<p>’ lost for the most part in oral tradition their collecepisode in it</p>
+<p>Jataka book matter of fact, in the process tion in the has, as a from the earliest time ongone increasing above, indicated</p>
+<p>‘ Culla wards, for example, while it numbered 500 at the time of</p>
+<p>B.C., at the time of Buddha- Niddesa second century in the increased by 50 being 550 ghosa in fifth century the (vide Samantapasadika—Introduction)</p>
+<p>The Jatakas as a collection of selected verses go back to the very origins of the Sakya doctrine and their antiquity will not possibility of a prose interpretation in the light of preclude the them from the very progenitor following beginning. their there is ample Though, evidence ini support the that fact literature was in verse, more so folk-lores called</p>
+<p>Indian ancient Akkhanas, the Buddha, who is said to Have enjoined his disciples practical life (Tam akkhanam yasmin thane not to use them in gantum na vattati—Commentary on the Digha kathiyati tattha Nikaya) could not have entirely done away with their application</p>
+<p>Buddhist literature must have and in the absence of developed such passages from these Akkhanas had recourse to seemed helpful to the propagation of his Doctrine of Ahimsa and Karma mixing them with his own interpretations for safeguarding against<sup id="fnref:p314-1"><a class="footnote-ref" href="#fn:p314-1">1</a></sup><sup id="fnref:p314-2"><a class="footnote-ref" href="#fn:p314-2">2</a></sup></p>
+<p>vulgar ideas and misconceptions.</p>
+<p>These interprethe influx of tations augmented and modified by various other hands supplied the prose of the Jatakas from the time of their origin onwards.</p>
+<p>The J&amp;takas from full which were already known, stories required little effort on the part of the</p>
+<p>Buddhist teachers to conby them vey the moral lesson implied before their respective explanation as to why these interpreaffording an hearers, thus most remained the part implicit rather for tations originally little verbal explanation here and there was than explicit. sufficient to guard against the approach of misconceived vulgarity.</p>
+<p>study of its history in different parts of the</p>
+<p>After a close world it cannot be denied, that Buddhism which primarily grew revolt against blind prejudice and up as a system of intellectual political and reliall spheres conventionalism life social, gious, is a living organism which assimilating the most rational thoughts of every age and clime, has progressed onwards stoutly be stereotyped however much the orthodox refusing to school</p>
+<p>The growth of a vast number of might preach to the contrary.</p>
+<p>nay, commentaries of commentaries on canonical commentaries works is a sufficient testimony to this</p>
+<p>(Vide Pali fact.</p>
+<p>literature in Burma—Mabel Bode.)</p>
+<p>With the passing of days these of stories underwent interpretations on</p>
+<p>Jatakas in the shape modification and had to be written down and definitely explained changing circumstances which to bring to a sucin the light of from time to time provided cessful issue the attempt of scholars development of the JStaka-Vatthu sufficient clue to the gradual or prose.</p>
+<p>Jatakas we have already discussing the function observed in a previous article (Original Nature of Jatakas—C.R., primarily meant they were serve as January,</p>
+<p>1930)</p>
+<p>that</p>
+<p>The docearly Sakya teachers. moral lessons as viewed by the found a in consequence of one’s wilful actions rebirth trine from them and</p>
+<p>Sakya strong support very this fertile found an exuberant growth the seed of this doctrine mentality with the result that to check the growing practice of taking life* being 1 the antidote in the or of a human animal of Karma coupled with that of Ahiiiisa shape the</p>
+<p>Doctrine was once more the holy soil of India and preached sought</p>
+<p>Sakya teachers with a vigour the like of which she per* the</p>
+<p>In all walks of life—social, haps never witnessed before or after.</p>
+<p>a new spirit was infused into the bodyand religious political politic making which vibrated every soul alive to its pulsation harmony with the note that once rang through the perfect ancient India accepting the doctrine of God in sky religious everything and feeling oneness in all fa ?wrat fa eto.).</p>
+<p>The menace was more once materialism life-killing to make room for culture vehemence with unceasing crushed and and progress centered in</p>
+<p>India’s national civilisation averted in what is known and were death the generation renascence of religion that followed in the wake of Buddhism.</p>
+<p>He was</p>
+<p>Man was made entirely responsible for his action.</p>
+<p>according as he did good or bad deeds in this to enjoy or suffer and</p>
+<p>His determining present past his his present world.</p>
+<p>went aimlessly through an endless shaping future his again born as a man he attained ‘Nirround rebirths until vana’ by self-sacrifice and knowledge.</p>
+<p>drawn</p>
+<p>‘Akkhanas’</p>
+<p>from popular served for the</p>
+<p>‘Jatakas’</p>
+<p>renewed phase of the Indian most illustrations of this part</p>
+<p>The Buddha better designated as Bhagava doctrine rebirth.</p>
+<p>merely the spokesman of the Jataka characters was Sftkyamuni who were examples of their past deeds but were also not only mostly among the disciples.</p>
+<p>people of his time with linked also had his place in this system that assigned to him Bhagava a degree of superiority never to be gained by an ordinary mortal.<sup id="fnref:p316-1"><a class="footnote-ref" href="#fn:p316-1">3</a></sup><sup id="fnref:p316-2"><a class="footnote-ref" href="#fn:p316-2">4</a></sup></p>
+<p>preceded him in earlier days and he also Other Bhagavas had passed away them ordinary came and quite unlike like or mental progress having undergo the training individual</p>
+<p>Karma.</p>
+<p>was law kept far above under the fact, Karma which was not necessary so far as the application person was concerned, for it was always devoted to the welhis which regulated his repeated births</p>
+<p>That beings. fare all was his own</p>
+<p>Even long before his birth</p>
+<p>‘abhinihara.’</p>
+<p>will as Gotama he could say with authority</p>
+<p>Ahatp jagarataip sutto, sharp suttesu jagaro sharp patibhanami te aharp etanx vijanami,</p>
+<p>—J. 404 III, p. 404. “ Where active I am inactive and am active where others are</p>
+<p>I know</p>
+<p>This myself not others act sleep).</p>
+<p>(lit.</p>
+<p>Bowing down unto his holy and shall speak to you in return.” feet led to a state of happiness here and hereafter.</p>
+<p>Wat</p>
+<p>WfWJjT WTWl rwt w to %wt h</p>
+<p>—Asvaghosa.</p>
+<p>was exploited to widen the of every description</p>
+<p>Literature consisting of selections from different</p>
+<p>Jataka field of literature types of verses in agreeement with the standpoint of the SSkya</p>
+<p>But, though the J&amp;takas were selections it was not doctrine.</p>
+<p>shape them in every respect conforming to always possible changed up by Buddhism.</p>
+<p>angle taken</p>
+<p>Being the vision mere cuttings they required on this very score an interpretation, thought advisable the</p>
+<p>Buddhist teachers, preserved for the most part by words of mouth and therefore, variable under</p>
+<p>H. Oldenburg has used the J&amp;takas in support of his famous, though now longer accepted " Akkhena-theoiy" (Journal of P. T. S.</p>
+<p>pp. 19 «)</p>
+<p>claiming them</p>
+<p>1910.1918, peeving the existence from Vedic period onwards of a type of narrative poetry, etc., etc.</p>
+<p>—Hi Wintemits, Indian Historical Quarterly, March, 1988, varying</p>
+<p>The circumstances.</p>
+<p>the</p>
+<p>Bodhisattaimportation the J&amp;taka collection as a whole brought PSramita theory into meaning of this about hopeless if not complete distortion of though verses helping thereby the development of the prose in the 5th century A.D. in Ceylon.</p>
+<p>To come case, a comparison between the two to a concrete based on a Jataka as found in the versions the sanie story Dhammapada</p>
+<p>Atthakatha and</p>
+<p>Atthakatha</p>
+<p>Jataka will fully</p>
+<p>The our the development of Jataka prose.</p>
+<p>point illustrate</p>
+<p>Jataka’ so named</p>
+<p>Jataka is ‘Kul&amp;vaka after the first particular word of the verse which runs thus</p>
+<p>Kulavaka Matali Simbalismiqi isamukhena parivajjayassu</p>
+<p>Kamarp cajama asuresu panam ma-y-ime dija vikulav&amp; ahesun ti Now, referring as the passage does to a characteristic of Indra, the king of gods, showing great consideration for the sanctity of animal life, a view accepted in the literature of the pre-also Buddhistic</p>
+<p>India, there can be little doubt as to its being culled from and adapted to illustrate the cult of out floating folklore</p>
+<p>A few Ahimsa in</p>
+<p>Buddhism.</p>
+<p>cognate ideas about Indra early from Puranas may be cited here.</p>
+<p>Indra is represented as creating trouble to stop Prthu from performing celebrated horse his and other animal sacrifices (Bbagavat Puraua). The city of Indra tarnished by the is accessible Only to those whose hearts are not</p>
+<p>Even for his attithoughts of malice, hatred, pride, etc.</p>
+<p>lust, so much by non-Brahmanical schools copied tude</p>
+<p>'Ahiipsa’</p>
+<p>the slur cast on him by</p>
+<p>Brahmanical not escape Indra could writers who various forms he assumed to create say the that difficulties in the sacrifice of Prthu were subsequently adopted by Buddhists, Jains and Kapalic sects (BhSgavat Parana).</p>
+<p>summing up of the chanted</p>
+<p>The question is the verse story of Indra or rather of an episode in it which is in the back-</p>
+<p>The though it is difficult to ground.</p>
+<p>‘Vatthu* it is called, is almost the same in both the works divulge earliest form, its and Dhammapada Atthakatha so far as the J&amp;taka</p>
+<p>Atthakatha main outlines concerned, with this difference that while in are the latter the artistic side has been developed, in the former the impressing the average the descriptive practical side for mind worked with has been conformity the out nicely</p>
+<p>Both are intent upon showing the past merit Bodhisatta ideal.</p>
+<p>dint of which he attained his position of eminence</p>
+<p>Indra which according to Dhammapada Atthakatha is the final culmination and in the Jataka Atthakatha is imperfect and defective.</p>
+<p>the Dhammapada Atthakatha</p>
+<p>Without much ado</p>
+<p>(Yol. I, P. II, pp. 265-280)</p>
+<p>takes us immediately to action the field of Magha, then, the Indra to be, in the beginning of the Yatthu in the following words nama</p>
+<p>Macalagame Magho manavo gama-</p>
+<p>Magadharatthe</p>
+<p>“Atifce titthanatthanam padena painsum kammakaranatlhanain gantva attano viyuhitva ramaniyarp kafcva atthasi”</p>
+<p>when this young</p>
+<p>Jataka</p>
+<p>Atthakatha according But, the Brahman Magha was no other than the person of the Bodhisatta so lightly and was upon not touched career his early description it has the followshort therefore place this ing:</p>
+<p>“ Atite Magadharatthe Rajagahe eko</p>
+<p>Magadharaja rajjana</p>
+<p>Tada Bodhisatto yatha etarahi Sakko purime attabhave karesi.</p>
+<p>Macalagamake Magadharatthe maliakulassa putto hutva nibc’ assa Maghakumaro tv’ eva namam batti namagahana divase vayappatto Maghamanavo pannayittha* Atha akamsu. assa m&amp;tapitaro samanajatiyam kulato darikam anayimsu.</p>
+<p>vacjdamano danapati PuttadhitSrhi ahosi, pancasilani rakkhati. Tasmim ca game eva tinisa kulani honti, te ca kula* tirjisa manussa ekadivasam gamamajjhe thatva gamakammarp karonti. Bodhisatto thitatth^ne padehi pamsuip viyuhitva taip padesatp ramaniyaip katva, atthasi ...”</p>
+<p>(Jataka No. 31, F.I., p. 199.),</p>
+<p>In the first place it pains one to find how heedlessly the upon Jataka Atthakatha the idea of Bodhisatta has been thrust the permanent</p>
+<p>(ajaramara)</p>
+<p>previous existence of</p>
+<p>Sakka, the ruler of gods who did exist in the time of Bhagava himself and can by no stretch of imagination be identified with his Bodhiin the more scholarly work Dhammashunned satta wisely pada Atthakatha.</p>
+<p>In the Jataka lines,</p>
+<p>(1) “Asaa Inda-same raja acoantam ajaramaro”</p>
+<p>—J 433 F. HI, p. 515.</p>
+<p>(2) “Sahassaoetto atulanubhavo na miyyati dhammavaro kadaci</p>
+<p>—J. 417 III, p. 420. the idea about permanent Indra as the ruler of gods is clear and bold.</p>
+<p>find in the extract from the next discrepancy, Dhammapada thirty (tiinsa) there were</p>
+<p>Atthakatha instead tavatiipsa) who grew to be his thirty-three akin</p>
+<p>(tettiipsa after another when he was actually doing the deeds friends one of piety</p>
+<p>“ Tato patthaya deve ahesum, tath</p>
+<p>’eva jana disva tath'eva pucchitva ca sutva ca aparo ti tesam sahayo jato’ evam aparo aparo sabbe pi tetiipsa janajata”</p>
+<p>(Dh. Atthakatha, Vol. I, P. II, pp. 266-267).</p>
+<p>of the city of gods wherein delights grandeur</p>
+<p>Thirdly, the Indra is described in detail in the Dh. Atthakatha which begins</p>
+<p>“Devasura samgame from pana asuresu thus parajitesu...to... evaih mahantaip yasam anubhavanto Sakko devaraja vicarati” (Dh. Atthakatha, V. I, P. II,|pp. 272-274). This compares favour-</p>
+<p>Pura^a (Book</p>
+<p>VIII,</p>
+<p>Bhagavat with the ably that given Chap.</p>
+<p>and proof of the fact that the idea</p>
+<p>15th)</p>
+<p>bears positive of Sakka in Buddhism was derived from pre-Buddhistic times.</p>
+<p>was incompatible with the regulated life of the luxury But,</p>
+<p>Indra been Bodhisatta this description of the city has dismissed in the Jataka Atthakatha in only three or four words</p>
+<p>?f(Bodhisatto)</p>
+<p>pasamsiya bhSvam evatp ftpajjitvS jivitapariyosane Tavatimsabhavane Sakko va devarSja hutvS nibbatti”J</p>
+<p>It is now clearly found that the commission of omission or facts pertaining to a Jataka depended largely on how the authors viewed it from non-Bodhisatta or Bodhisata standpoint.</p>
+<p>however the change in the</p>
+<p>.This the smallest part</p>
+<p>A world been brought character</p>
+<p>Indra.</p>
+<p>difference has the Jataka Atthakatha by painting him as flying from about when Asuras in a battle against them, sustaining after defeat to save the lives of young ‘garulas’ threatened with in his desire</p>
+<p>* Jataka</p>
+<p>* in question, vie., death retreat, he utters the his the Dhammapada 7&lt;Kulfivaka</p>
+<p>But,</p>
+<p>Atthakatha!</p>
+<p>Mstali, etc." puts it under very different circumstances.</p>
+<p>In it the occassion</p>
+<p>Jataka was when was the king gods the victoriously carrying off his bride, a daughter of the Asura chief, to heaven and was pursued by demons in their rage unaided by gods his</p>
+<p>The verse is omitted from the story but it is found to kill him. rendered in prose thus</p>
+<p>“Atha assa (Sakkassa) Simbalivanam sampattakale rathasaddam sutva, Sakko Matalim pucchi ‘ke ete viravanti’ ti TGarula’</p>
+<p>7 Rathasaddam sutvS maranabhayen&amp;’ti ti ‘kimkaranenk ti deva’ ‘Mam nissaya ettako jano rathavegavicuunito m&amp; nassi nivattehi ti’ (Dh. Attha, Vol. I, P. II, p. 279). tathan’</p>
+<p>Evidently, the Dhammapada Atthakatha differs considerably of gods in a from</p>
+<p>Atthakatha presenting king</p>
+<p>Jataka the light quite in keeping with his dignity and character as recorded</p>
+<p>Thus, it was the Bodhisatta ideal which in earlier literature. . was complete somersault of Indra’s again responsible this for work.</p>
+<p>This change in the great outlook character latter can accounted the fact, that while the author only for of J&amp;taka Atthakatha was intent on bringing to light the virtues of the Bodhisatta, that of Dhammapada</p>
+<p>Atthakatha was busy ti sutvS aamuddapittbe java abbhugantvft yujjhamlno</p>
+<p>Sftkkof kira ufthita ftsurfi dijaddhayojanaaatikena Vijayantarathena dakkhina par&amp;jito samuddassa matthakatobi laattbakana palayitamj araddho—J.FM Vol, I, p, 302.</p>
+<p>the power and grandeur of the permanent king oat in pointing</p>
+<p>The eminence former of gods raised to that merit alone.</p>
+<p>perfection while the latter was a stereopicture was yet to reach what had typed been accomplished past fulfilment existence.</p>
+<p>Now, this is only an instance in point to show how wildly on old Jataka speculation was rife as to the interpretations put</p>
+<p>Such instances might be multiplied by legion and need verses. not be cited here.</p>
+<p>The question which arises next is, how far these interpretations might be relied upon as belonging to the</p>
+<p>Jataka original</p>
+<p>And this we have certainly to go back to pre-Budfor story. dhistic conception of Indra and that preserved the scattered Jataka verses.</p>
+<p>As early as the</p>
+<p>Aryans time</p>
+<p>Rigveda, ancient the picture of Indra which was indeed of a had India conceived to him power very lofty nature even the the attributing it dwindled more towards his human Almighty, though at times,</p>
+<p>(Vedic India by Ragozin, than</p>
+<p>199his divine nature</p>
+<p>He was god whose mightiest adoration brought 200).</p>
+<p>the in battles and riches to commonfolk in life.</p>
+<p>warriors victory But no attempt paint previous life preliminary to his his heaven seems to have been made therein though in rulership a particular hymn only a brief hint is given that he was an ordinary man doing good deeds on earth became before</p>
+<p>Indra.</p>
+<p>te Come 0 Indra, The hymn is as</p>
+<p>Here brother follows</p>
+<p>; look now on thy friends have lived from oldest time thy later</p>
+<p>For youngest thou wast our fathers’ friend of the friends old and willingly didst grant them their wishes call thee who dost not make thy ear deaf to our voice but hearst from</p>
+<p>For thou, 0 gracious one, hast always been both afar father the most fatherly of and mother to us fathers.’’</p>
+<p>A few quotations from Jatakas will also testify to the fact</p>
+<p>Vedic</p>
+<p>Indra was that reminiscence the still retained to a time of their composition from folk-lore great extent the fFBfi* 288 are among the most notable points</p>
+<p>The following literature. mentioned in Indra’s character mighty conqueror the</p>
+<p>Indra is recognised the demon Vitra being the father of all victors and has his seat in the<sup id="fnref:p323-1"><a class="footnote-ref" href="#fn:p323-1">5</a></sup><sup id="fnref:p323-2"><a class="footnote-ref" href="#fn:p323-2">6</a></sup><sup id="fnref:p323-3"><a class="footnote-ref" href="#fn:p323-3">7</a></sup><sup id="fnref:p323-4"><a class="footnote-ref" href="#fn:p323-4">8</a></sup><sup id="fnref:p323-5"><a class="footnote-ref" href="#fn:p323-5">9</a></sup></p>
+<p>Prom the above it will be evident that the picture reprein Dhammapada is more akin to the tradisented</p>
+<p>Atthakatha tional Indra than that represented in Jataka Atthakatha though both have considerably deviated from the original.</p>
+<p>With the rise of Buddhism assigning him a status no better than that of a virtuous devotee having the Buddha as his refuge, the high regard became paid tp Indra considerably poorer as will be evident from the post-Jataka Suttanta literature wherein he is depicted in the following manner</p>
+<p>However he might powerful be in the eyes great the earth, he was never tired of seeking for truth and mortals of religion which could give him the mental peace he required most</p>
+<p>‘ Samanas and Brahmaand of meeting for that purpose various who</p>
+<p>(arannaka pantasenasanS) nas living forests to his became, with him, disappointment, conversation after a his</p>
+<p>Finally, in extreme veneration he disciples instead of teachers.</p>
+<p>with caution (lest he be displeased) and approached</p>
+<p>Master the saluting him with bended head asked him regarding questions ‘ Dhamma.’</p>
+<p>Doctrine he became fearless and hearing the as a devout disciple taking refuge with the Master expressed himself thus</p>
+<p>‘ Apariyositasamkappo vicikicchi katham kathi</p>
+<p>Vicari dlgham addhanam anvesanto Tathagatam</p>
+<p>Yasu ma&amp;nami samane pavivitta-viharino</p>
+<p>Sambuddho iti mafliiano gacchami to upasitum</p>
+<p>Katham aradhanahoti katham hoti viradhana</p>
+<p>Iti puttha na sambhonti magg© patipadasu ca</p>
+<p>Tyassu yada maip jananti Sakko devanam agato</p>
+<p>Tyassu marp eva pucchanti kim katva papuni idam</p>
+<p>Tesam yatha sutaip dhammarp desayami jane sutam</p>
+<p>Ten'ass' attamana honti dittho no Vasavo ti ca</p>
+<p>Yada ca Buddhaip addakkhim vicikiccha vitaranam</p>
+<p>So'mhi vitabhayo ajja Sambuddharp payirupasiyuip</p>
+<p>Tanha sallassa hantararp Buddham apatipuggalaip</p>
+<p>Ahaip vande mahaviram vandam’adicca bandhunam”</p>
+<p>—Sakka-panba Suttanta of Digha Nikaya.</p>
+<p>It is however admitted in though the above that extract inquisitive Indra did possess some doctrine which and sceptical</p>
+<p>‘ Samanas</p>
+<p>‘ Brahmauas</p>
+<p>’ and before meeting Buddha pleased maintaining an air of Buddhistic notwithstanding the passage</p>
+<p>The prose portion arrogance runs throughout its length.</p>
+<p>that of this Suttanta admittedly later than the more* verse, stresses the Buddha in the world was fact that the arising over the responsible for increase in the number of gods in Indra’ s heaven</p>
+<p>But were mostly reborn therein after death.</p>
+<p>the disciples it cannot be denied that although bringing in Indra to the field the author of the Suttanta literature was not actuated by a pious desire to laud him up in the same scale as ancient folk-lore and his name with view used popularising the special only aspects of the doctrine of the Master.</p>
+<p>would not</p>
+<p>Therefore, be a matter for surprise if turning on to</p>
+<p>Jataka-Vatthu the of a still later time in both Dhammapada Atthakatha and prose Jataka Atthakatha, we find that the story of Indra is only a peg on which rests the moral of observing the five precepts which come so much in the fore-front that the main story fades into nothing.</p>
+<p>of which was Thus,</p>
+<p>Jataka-story the the original verse the ‘chanted summing up’ illustrating Indra’s greatness and regard for animal life dwindled in the fourth or fifth century A.D.</p>
+<p>into that of his humiliation while advocating the practice of what are</p>
+<p>‘ Panca Silas</p>
+<p>’ in Buddhism. technically known as suffered more or less by the story has</p>
+<p>Almost every Jataka shall cite one more introduction of the Bodhisatta into it.</p>
+<p>In the K&amp;ka Jataka (J.</p>
+<p>pp. 497-98) we example.</p>
+<p>146, Vol. I, crow in the waves of a female perished are told that a certain crows collected on the beach and out of revenge male the sea began to throw beak-fulls of sea-water on the land above in their effort to empty the sea of</p>
+<p>But the water thus thrown all water. out trickled down</p>
+<p>After a time, when their the sea again. jaws began to ache they spoke the Jataka</p>
+<p>For the story please turn to pp. 193-203</p>
+<p>F&amp;usbOll's edition</p>
+<p>Jat*ks'A&#36;hakathi, .Vol. I, and in P.T,S. Dhammapada-Afthakatbft, Vol. I, P. H, pp, 265-280.</p>
+<p>Api nu hanuka santa, mukhan oa parisussafci</p>
+<p>Oramama na parema, purab’ eva mahodadhi ti retire at this stage when the</p>
+<p>Evidently they were about to Bodhisatta who was the sea-god assumed a fearful at that time</p>
+<p>Now, form and them.</p>
+<p>the part played the dispersed Bodhisatta extremely ludicrous not speak here his marring and of the whole story as the the simplicity effect sea would have been dried up poor but for his the intervention to those who advocate by the mighty crows deference all Bodhisattaism in Jatakas may we ask</p>
+<p>‘Did</p>
+<p>Bodhisatta in this</p>
+<p>. work by saving the sea from the existence perform piety onslaught of crows?</p>
+<p>The intrinsic worth of many a Jataka has been irretrievably lost in this way by the introduction of an unwanted</p>
+<p>Bodhisatta</p>
+<p>* Vatthu but for whom main would be the the outlines original and trustworthy.</p>
+<p>growth</p>
+<p>Jataka</p>
+<p>Generally speaking i.e., the the prose, story proper depended largely on two main factors being (1)</p>
+<p>the and (2)</p>
+<p>Jataka its capacity for nature or the type of the itself</p>
+<p>Hence</p>
+<p>Sakya developing the religion diverse aspects.</p>
+<p>its Jatakas varied in size according as they bore on society, politics</p>
+<p>Topics referring to social matters or royal functions or religion.</p>
+<p>small compass possible but were generally cut short propagation those that seemed to help the establishment the Doctrine either by way of support were unduly criticism or lengthened often to the point of exhaustion.</p>
+<p>are Jatakas like Gijjha Jataka</p>
+<p>Examples type the first</p>
+<p>; Sakunagghi Jataka No. 168</p>
+<p>Nakula Jataka No. 165 No. 164 Rohini Jataka No. 45, etc., which are contained in the greater the first, second and third volumes of Fausbdll’s edition part of while those of the second type being Jatakas like Citta-Sambhuta</p>
+<p>498, Sivi Jataka No. 499, Campeyya Jataka No. 506 Jataka No. Hatthipala Jataka No. 509, Sarabhanga Jataka No. 522, etc., etc., comprise bulk of the fourth, fifth and sixth volumes.</p>
+<p>replete with</p>
+<p>The development</p>
+<p>J&amp;taka story into Paccuppannavatthu, Atitavatthu, Gatlia incorporating the J&amp;taka itself, Veyyakaranam and Samodhana as a rule does not seem to the time of Buddhaghosa have taken place even late century A.D. the earlier part of from the 5tli appears his commentary</p>
+<p>Majjhima Nikaya the that the verse portion is reproduced when any reference is made to a Jataka.</p>
+<p>The following are the examples</p>
+<p>Titthiyanam pana</p>
+<p>Baveru-jatake kakassa viya labhasakkaro</p>
+<p>Yath* aha parihayittha.</p>
+<p>Adassanena morassa sikhino manjubhanino</p>
+<p>Atha labho ca sakkaro titthiyanaip ahayatha ti</p>
+<p>(Majjhima N. Atthakatha, P.T.S.,</p>
+<p>Part II, p.</p>
+<p>Kin fce vataip kim pana brabmacariyam kissa sucinnasaa ayam vipako idanca nu dhira mahii vimanan ti imasmiip hi Punnaka Jatake danam brahmacariyan ti vuttam</p>
+<p>(3) Mayan ca bhariya natikkamama amhe ca bhariya natikkamanti aniiatra tahi brahmacariyaip carama tasma ti amharp dahara na miyare</p>
+<p>Maha-Dhammapala Jatake sadarasantoso brahmacariyanti vutto</p>
+<p>(M.N.A., Part</p>
+<p>II, pp.</p>
+<p>Hinena brahmacariyena khattiye upapajjati majjhimena ca devattam uttamena visujjhati ti</p>
+<p>Timi Jatake attadamanavasena kato atthangiko upasatho evaip brahmacariyan ti vutto</p>
+<p>(Do, p. 42),</p>
+<p>The portions from JStakas thus quoted by Buddhaghosa not only testify to their forms being in verse but definitely prove that their avowed, purpose was primarily the setting up of morals for</p>
+<p>One mankind.</p>
+<p>connection is that noticeable feature this whenever Buddhaghosa mentions any of the Bodhisatta as act narrated in a</p>
+<p>Jataka by saying that such a does story thing happened in the time of the born as so and so</p>
+<p>Bodhisatta omitting the word Jataka from</p>
+<p>Thus, his statement.</p>
+<p>referring</p>
+<p>* Gandhara</p>
+<p>‘ Tathagatassa</p>
+<p>Jataka he says the story Bodhisatta kale pi evam</p>
+<p>(M. N. A, Part</p>
+<p>II, pp. 382-84).</p>
+<p>ahosi</p>
+<p>Sarabhanga Jataka he Similarly with reference to the story</p>
+<p>‘ Evam also many</p>
+<p>Sarabhangakale, etc/</p>
+<p>There observes are word examples other besides these two.</p>
+<p>the</p>
+<p>Certainly, ‘ Jataka</p>
+<p>’ had any story it would have birth significance of a</p>
+<p>* Bodhisatta or his name instead of been found attached</p>
+<p>‘ Bodhisatta Jatake</p>
+<p>’ instead * kale.’</p>
+<p>That is, it would have been</p>
+<p>Evidenty a wide distinction was maintained of ‘Bodhisatta kale.’</p>
+<p>‘ Jataka.’ between and the the</p>
+<p>Bodhisatta story life</p>
+<p>’ came to be considered as a</p>
+<p>‘ Jataka Hence the study of how a agglomeration of Paccuppanna story of the Bodhisatta with the and Samodhana becomes Vatthu,</p>
+<p>Vatthu, Veyyakarr.na</p>
+<p>Atlta all the more interesting.</p>
+<p>any</p>
+<p>Doctrine contained natural that aspect the a Udana to have an importance gatha or a Jataka or either of its own must have some context as regards its author, recipiand</p>
+<p>Snttanta developed on these every ent purpose.</p>
+<p>fact, principles making the exposition of some cardinal point or points</p>
+<p>The author of the discourse no the Doctrine the basis.</p>
+<p>himself makes clear some points of the</p>
+<p>Teacher other than the exposition in certain circumstances Doctrine with elaborate that culminate in the conversion of the recipient taking refuge</p>
+<p>Buddha, Dharma</p>
+<p>The desire to preface and Sangha. with the a doctrine with circumstances leading to its prostatement of it by nouncement and concluding recording the for effort was predominant from it produced hearers the very its beginning.<sup id="fnref:p328-1"><a class="footnote-ref" href="#fn:p328-1">10</a></sup></p>
+<p>the development of Jatakas into stories beliterature especial Suttantas known comes evident for the first time in the and Maha Sudassana in the as Maha ApadSna, Maha Q-ovinda</p>
+<p>Though Digha Nikiya and Makhadeva in the Majjhima Nikaya.</p>
+<p>J&amp;taka and the real story in each are greatly modified or the</p>
+<p>The avowed object all the same. lost they are clearly traceable</p>
+<p>Suttantas the previous existences of the of these belittle they might have Teacher however been glorious the past show his as Gotama Buddha order existence the final not uncommon in India or be of them</p>
+<p>This greatest all. said to have been inspired by the Bodhisatta ideal in the least.</p>
+<p>Ever beginning her history India has partisince the one common religious belief that in every age cularly stuck to accepted by his disciples not only a teacher of religion all those who lived simi- God incarnate but as the greatest before him early Sakya disciples were in no and the lar lives much behindhand time-honoured custom. respect this omnipresent God and impersonal explained Believers those who could offer but through the doctrine incarnation in common much less believe in such an idea had but nothing</p>
+<p>This theory was that which one theory to advance their claim.</p>
+<p>* Bodhisatta-Paramita-Cariya.’</p>
+<p>Deeply later on developed as the and the personality teachings engulfed lofty spiritual</p>
+<p>Buddhists time</p>
+<p>Suttantas their master, the early the adhering to the belief that he was the best and the great-while had yet propounded not previous manifestations est of all the philosophy of his arising in the world or his disappearance.</p>
+<p>The taking pains and sacrificing oneself for the infinite good soon stood out to be the most prepondering beings all of Buddhism which the hitherto cherished divine ideal of Sakyamuni was almost forgotten and there emerged origin</p>
+<p>Ten’ ahu Poraoa</p>
+<p>'Mahuttajato va gavampati yatha samehi pidehi phusi yaau.ndb.aram so yikkami satta pad&amp;ni Gotamo out of the the long long period of toilsome rebirths belief through which been making had sacrifices in the cause of others and himself fit for attaining Supreme Wisdom,</p>
+<p>“Kappe ca satasahasse caturo oa asankheyye ettba antare yam caritazp sabbam taip Bodhipucanarp”</p>
+<p>—Cariyapitaka. also</p>
+<p>“Jatikofcisahassehi pamanarahifcam hitam lokassa lokanathena katarp yena mahesina”</p>
+<p>—Introduction to Jatakas. Stories from</p>
+<p>Jatakas illustrating this part of his character were then selected and needless to say that the most enlightened ones</p>
+<p>They constituted the works known were utilised for the purpose.</p>
+<p>and Buddhavamsa and underwent during</p>
+<p>Cariya</p>
+<p>Pitaka as the a thorough the process the next the overhauling.</p>
+<p>stage, Jatakas of were accepted as the ‘cariya’</p>
+<p>extraordinary type</p>
+<p>Teacher without their undergoing any modificathe stories tion as will be evident from Dhammapala’s commentary the</p>
+<p>Once admitted to the Jatakas, Cariya Pitaka (Nidana-Katha).</p>
+<p>became the</p>
+<p>Bodhisatta hero not only the selected stories but under circumstances narrated the introductory also the Jataka Atthakatha given below, came to be recogverses which soon nised the years followed the stereoafter typed hero of them all.</p>
+<p>“Buddhavamsassa etassa icchantena ciratfchitim yacito abhigantvana therena AtthadassinS</p>
+<p>Asarpsatthaviharena sada saddhiviharina tath’ eva</p>
+<p>Buddhamitfcena santacittena vififluna</p>
+<p>Betan ca chattam aoudharayum maru</p>
+<p>GantSvana so satta padani Gotamo disva vilokesi sama aamantato attbangupetam giram abbhudirayi aiho yatbfi pabbatamnddbani fcbito*</p>
+<p>Evam tatha gate ti Tattbagato*</p>
+<p>(M. N. Atthakatha, P. T. S.,pp. 4749).</p>
+<p>F. Vol. I, pp. 45, 46, 47.</p>
+<p>sambhutena nayaMuna</p>
+<p>Mabimsasakavaipsai?ihi</p>
+<p>Buddhadevena ca tatha bbikkhuna suddhabuddhinS</p>
+<p>Mahapurisacariy&amp;iiam anubh&amp;vam acintiyarp,</p>
+<p>Atthavanpanam vijjotayantassa ‘Jatakas’</p>
+<p>tassa</p>
+<p>Mabaviharavasinaip vacanamagganissitaip bhasissam, bbasato tam me sadhu ganhantu sadhavo”</p>
+<p>The author who chooses to remain anonymous says “ Desir-</p>
+<p>Buddha’s births I approaing the permanancy of this history of</p>
+<p>‘thera* Atthadassi, also the calm and wise Buddhamitta ched the from with the pupils apart society leading a secluded life</p>
+<p>‘ bhikkhu men</p>
+<p>Buddhadeva, in like manner, the clever belonging to the Mahimsasaka school and logic and experienced</p>
+<p>I am now going to write as directed by them asked by being</p>
+<p>Mahavihara, a commentary after meditating the residents of the on the Jatakas the ‘cariyas* and the greatness illustration of accept my</p>
+<p>Let</p>
+<p>Great</p>
+<p>Being.</p>
+<p>words of the the virtuous good admits</p>
+<p>Jatakas were faith.”</p>
+<p>that already also rehearsed and put into a collection before him by</p>
+<p>‘Dhamma the</p>
+<p>* cariyas sahgahaka theras illustrate the in their desire to of the Great Sage.</p>
+<p>‘Jtttakam nama sangitam dhammasamgahakehi yam’</p>
+<p>(Introductory verses.—Jataka Atthakatha).</p>
+<p>‘ Dhammasangahakas</p>
+<p>Now as to the identity these may be almost definitely said that they did not belong to either of the first, second or third Councils which are invariably referred to by ancient Pali scholars as ‘pathama,’ ‘dutiya’ and ‘tatiya’</p>
+<p>‘ SangitikSrakas. saihgiti respectively and their authors as</p>
+<p>‘Sasana Vamsa’ informs us that in the reign of king Vattagamini in the last century B. C. (Kern’s</p>
+<p>Manual of Buddhism,</p>
+<p>‘ Tripitaka<sup id="fnref:p331-1"><a class="footnote-ref" href="#fn:p331-1">11</a></sup><sup id="fnref:p331-2"><a class="footnote-ref" href="#fn:p331-2">12</a></sup><sup id="fnref:p331-3"><a class="footnote-ref" href="#fn:p331-3">13</a></sup> cave of iloka at Malaya janapada</p>
+<p>Ceylon and that the council so formed was looked upon as the fourth council</p>
+<p>“pafica-matta mahatherasata Va&lt;itagamanirajanaip nissaya</p>
+<p>Tambapanpidipe padese Malaya janapade Alokalene atthakathSya</p>
+<p>Tam oa yatha vuttasaba pitakattayam potthake aropeaum.</p>
+<p>aaipgitiyo upanidhaya oatuttha sarpgiti yeva nama ti veditabbo” 9</p>
+<p>(Sasana Vamsa, P.T.S., p. 28). Certainly it was this council that our anonymous author of the</p>
+<p>We further learn from the Jataka Atthakatha was referring to. post-script to the ‘Chaddanta Jataka’ (No. 514 Vi pp. 55-56) that the Dhamma the addition of ‘Samodhana’ was made by</p>
+<p>Saflgayika theras in verse only thus bringing with into the line Jataka proper.</p>
+<p>* ‘ Aham vo tena kalena ahosirp tattha bhikkhavo nagaraj a tadahosim evarp dharetha jatakarp ” ima gatha Dasabalassa gune vannentehi dhammasamgayikat-</p>
+<p>(cf. Kurudhamma Jataka, II, p. 381 and Mahatherehi thapita” paduma Jataka No. 472, p. 169 IV).</p>
+<p>It is beyond all pale doubt every</p>
+<p>Jataka that the was not indiscriminately looked upon as a birth story collection</p>
+<p>8 in this council following which and after consultaof the Buddha tion with some of the leading theras of his time our author sets preparing a commentary which task himself the at the very outset enunciates the principle that a Jataka necessarily</p>
+<p>This then affords as the history a birth story of the Bodhisatta. of the agglomeration of Paccuppanna Vatthu, Atitavattbu, Veyyaand Samodhana with real Jataka the karana</p>
+<p>Jataka Atthakatha, edited by Fousb611 in six volumes.</p>
+<p>We have already commented on the gradual development of</p>
+<p>Atita Vatthu or the Jataka story and will now make a few 2d8 of the and observations regarding the importance authenticity Paccuppana Vatthu, SamodhSna and VeyySkarana.</p>
+<p>It may be stated without fear of contradiction that in imitaliterature, Paccupanna Vatthu and Samothe</p>
+<p>Suttanta tion of dhana were added to the Jataka story not much later than when the Bodhisatta-P§ramita theory was read into the Jatakas themselves synchronising with Pali literature being reduced first</p>
+<p>That the ‘Paccuppanna Yatthu’ was not added writing.</p>
+<p>earlier is evident from the very first</p>
+<p>Jataka containing its Paccuppanna Yatthu the following</p>
+<p>“Atha Bhagfwa maya kho gahapati aparimitakalam dasa paramiyo puretva lokassa kamkhiicchedanatthaip eva sabbafiflutafifianam patividdharp ”</p>
+<p>The date of its composition as indicated the passage is certainly in the post-Paramita would period.</p>
+<p>therefore, be idle to expect in it that much love for old facts which it was our misfortune not to have come across in the</p>
+<p>Atita-Vatthu itself. Moreover, on a comparison with that given in different work the Paccuppanna Vatthu of Jataka Atthakatha, smacks of inconsistency and fiction.</p>
+<p>Take for example the</p>
+<p>‘Kulavaka</p>
+<p>Jataka’ the story of which we have dealt with</p>
+<p>J&amp;taka already.</p>
+<p>the Atthakatha the occasion for its moralisation is said to have been caused by the act of a ‘bhikkhu’ compelled to drink water without using a strainer whereby destroying though against his will,</p>
+<p>In the Dhamapada insects living therein.</p>
+<p>Atthakatha on the other hand, the story of the Jataka was told by the</p>
+<p>Teacher his disciple MahSli the desire of enquiring whether the glorification of Indra in the Sskyapanha Suttanta was made by Bhagava with full knowledge or</p>
+<p>Whatever reliance may not. be placed on the latter, the former for taking very seriously what once constituted a minor offence* not quite applicable tfau8,&gt; Vo!. I, p. 198.</p>
+<p>(Db. Atthapatha, Vol. I, P. II, pp. 263-65.<sup id="fnref:p333-1"><a class="footnote-ref" href="#fn:p333-1">14</a></sup> this case, cannot but be looked upon as untrustworthy concoction. But, dwelling exclusively on the facts of the time of the Buddha derived for the most part from the</p>
+<p>Paccuppanna</p>
+<p>Suttantas, the Vatthu of Jataka Atthakatha may be relied upon noteworthy unwisdom for general purposes, though it would sheer which stress the veracity of the relation stands to the corresponding Jataka story in the work.</p>
+<p>The inconsistency of statements found in the Paccuppanna Yatthu and’ Samodhana deserves especial notice connecin this</p>
+<p>Passages in the Paccuppanna Vatthu which introduces a tion. JStaka indicate its purpose to have been general moralisation view of some past happening, while the Samodhana belonging to it brings in, in a formal way, the Bodhisatta quite uncalled for,</p>
+<p>For example in the field as the master o£ the situation.</p>
+<p>the same ‘Kulavaka Jataka’</p>
+<p>Teacher its Paccupanma says the Vatthu ‘Bhikkhu pubbe pandita devanagare rajjam karenta, etc., etc.’ without referring to himself in the least, but, in the ‘Samodhana’ he merges the Pandits of old in the person of the</p>
+<p>Bodhisatta</p>
+<p>“Tada Matali samgahako Anando ahosi, Sakko pana aham evati”—(J., 81, Vol.</p>
+<p>I. p. 206).</p>
+<p>The number of such Jatakas containing inconsistencies</p>
+<p>Jataka Atthakatha quite large and statements the itself would by no means come below</p>
+<p>25 per cent, the whole.</p>
+<p>most Hence, apart from their proving that the</p>
+<p>Jatakas mained as moral stories even after the rehearsal of the ‘Dhamma century</p>
+<p>Ceylon, saiiigayika’ theras in the they last</p>
+<p>‘Samodhana’ show how conventional the the sense the identification of the hero with the Bodhisatta was with respect to a Jataka in the 5th century A.D., when the ‘Atthakatha’ was</p>
+<p>But however unwise</p>
+<p>‘Samodhana’</p>
+<p>the addition compiled.</p>
+<p>Jatakas might have been, there can be no two most the was opinions about the fact that in the beginning it formulated to be added oni to Jatakas of exceptional merit with view inspiring adoration and love for the Teacher</p>
+<p>(Dasabalassa gune the Dhamma was and composed vapnentehi)</p>
+<p>verse saihgSyikas as already referred to.</p>
+<p>Automatically after ‘Samodhana’</p>
+<p>Veyyakarapa came next,</p>
+<p>The for the latter has been greatly influenced the former. Veyyakarana being as it is, a literal explanation</p>
+<p>Jataka the G-athas in bringing out the sense of the archaic words contained in them, is really an adjustment meaning the their old</p>
+<p>And new one in consonance with the Bodhisatta though ideal. there may be left in it much that is our opinion, desirable, utmost inasmuch it seems to be one of the importance but for it much of the meaning them selves would have</p>
+<p>Jatakas mystery been shrouded for substantiate ever.</p>
+<p>will this view by citing a few cases below is used in a Jataka</p>
+<p>(Vol. IV,</p>
+<p>'Potthakaw'</p>
+<p>the p. 251) sense of ‘ghana sakatam’ whereas in word ordinary prose the</p>
+<p>The word</p>
+<p>‘Sattha * signifies a book.</p>
+<p>is found in ordinary prose literature as always meaning the person</p>
+<p>Master but the JStakas its application is met with frequently the sense teacher who show the way to heaven (Sagga can ordinary,</p>
+<p>Sattha—J.</p>
+<p>‘Thupa - maggasa desitatta</p>
+<p>537,</p>
+<p>Vol.</p>
+<p>p. 503). ordinarily denotes a burial mound tomb but</p>
+<p>Jataka (No. 541, Vol. VI, p. 117) the word meaning house used</p>
+<p>The word with a dome (kutagara).</p>
+<p>which</p>
+<p>‘Bhagava’</p>
+<p>prose literature stands for the person of the Blessed One, in the Jataka</p>
+<p>(Ko nute any worthy and teacher love respect signifies etarn vacanam sucim, BhagavS Sattha,</p>
+<p>J. 589, Vol. Vi, kass’</p>
+<p>‘Patimokkha,’</p>
+<p>word found seldom prose the p. 60). literature, means that which is opposed to</p>
+<p>‘mokkha’</p>
+<p>release (tarn sanigaraip patimokkham na muttam, J 513, Vol. V, p. 25).</p>
+<p>the term Patimokkha Herein is to be found the derivation from Patimokkha meaning that (code) which is binding on every one concerned.</p>
+<p>Bahutamajja is a<sup id="fnref:p335-1"><a class="footnote-ref" href="#fn:p335-1">15</a></sup> Tmatakabhattam’</p>
+<p>Jstaka but</p>
+<p>(J. 417, III, p.</p>
+<p>rareJy</p>
+<p>426) in a</p>
+<p>The word Dhamma though used in the</p>
+<p>Jataka found in prose.</p>
+<p>in the (No. 414, III, p. 404) in its general sense, explained Veyyftkarana as being equivalent to nine kinds of transcendental conditions ‘navavidhalokuttara dhammam,’</p>
+<p>term a technical Buddhist philosophy which developed long afterwards.</p>
+<p>terms with and vocabulary of these original fact, especial.meanings in JStakas does by itself form the subject of</p>
+<p>; a few of them however will suffice to maintain in separate thesis that ‘Veyyakaranam’ was essential to the understandour case ing of the text.</p>
+<p>Thus towards the end of the 5th century A.D. a Jataka comprising only the verses of old fledged into a full story in combination with the Paccuppanna Vatthu, Atita Vatthu,</p>
+<p>Veyyakarana and Samodhana as its giving account inseparable parts avowed and with the purpose, the recipients the author, importance of its own forming miniature in fact</p>
+<p>Suttanta</p>
+<p>Jataka form with this difference that while in the Suttanta the was quite lost or modified, in the new it was full-fledged story retained intact.</p>
+<p>We shall now briefly the employment note conclusion</p>
+<p>That</p>
+<p>Jatakas were</p>
+<p>JStakas ancient</p>
+<p>Indian sculpture. an essential feature of the life-history and doctrine of the Teacher</p>
+<p>Bharhut and the evident sculptures</p>
+<p>Safichi.</p>
+<p>clearly Having at our disposal only fragmentary materials not exceeding whole reconstruct the not possible the two-fifths complete story once revealed in the entire railing of the Stupa of</p>
+<p>But, an honest attempt in this direction with what is Bharhut. left has every chance of arriving at what might be looked upon as satisfactory. * A close examination of the labels of the four quadand recorded in order by General Cunningdiscovered rants<sup id="fnref:p336-1"><a class="footnote-ref" href="#fn:p336-1">16</a></sup></p>
+<p>railing was twenty pillars including the coping and return the. really the exponent of an independent story having in the fore-</p>
+<p>* Paccuppanna Vatthu incidents from the front like the lifepast Buddha history of the Master followed by the figure and Jfttaka scenes in the shape of the Atita Vatthu and terminating in representations of inhuman beings standing in reverential stamp postures unmistakably bearing the overpowering the doctrine as Samodhana.</p>
+<p>Master and his Jataka nature the</p>
+<p>S. W. Quadrant we Thus on the first and foremost pillar in the</p>
+<p>‘Thupa have on its three sides representations of</p>
+<p>'Kadapuja,'</p>
+<p>‘ Sakamunino</p>
+<p>* Vijapi</p>
+<p>Vijadharo</p>
+<p>Bodho,’</p>
+<p>nara’, riki</p>
+<p>‘Dhama cakamo,’</p>
+<p>‘turatp devanam’ ‘Sudhavasa devata.’</p>
+<p>also ‘Pasenadi Vandate’ and ‘Bahu hathiko’ all being scenes from the life-history of the Master and subsequent events the sixth</p>
+<p>Kassapassa</p>
+<p>Bodhi’, on the twelfth pillar ‘Bhagavato</p>
+<p>‘Tikotika Cakama’, on the seventeenth ‘Yavamajhakiya Jataka’ and on the among being those discovered ‘Suciloma eighteenth the last Yakkha’ and ‘Sirimadevata’ standing in an attitude of prayer. These may be explained component representing the parts of a Suttanta or more correctly a Sutta containing the exposition of some cardinal points in the Doctrine with an account its</p>
+<p>Thus the and the purpose involved therein. author, recipients Jataka forming an integral part of early Buddhism had some kind and Samodhana attached</p>
+<p>Atita Vatthu of Paccuppanna Vatthu, to it though not as component parts from the very beginning so vividly described in figures on the monuments of ancient India.</p>
+<p>To sum up there were at least five stages in the development of the Jataka Vatthu and they may be stated thus</p>
+<p>Paccuppanna Vatthu</p>
+<p>Encased between the and the Samodhana Jatakas represented the</p>
+<p>Doctrine found the Stupa of Bharhut.</p>
+<p>• Jatakas developing into</p>
+<p>Suttantas wherein Jataka form when applied to</p>
+<p>Buddha was modified lost will be evident from the Suttanta literature.</p>
+<p>improved and as cariya stories</p>
+<p>Jatakas represented found and those and forms ghosts angels poetical the Cariya Pitaka, Peta Vatthu and Vimana Yatthu.</p>
+<p>found</p>
+<p>Jatakas cariya contained the stories</p>
+<p>( Vide</p>
+<p>Nidana-TCathS</p>
+<p>Jataka Cariya Pitaka of later writers. Atthakatha, Vol. I.)</p>
+<p>(5) ..Jatakas in their final garb formed by the Paccupanna</p>
+<p>Atita Vatthu, Gatha, Veyyakarana and Samodhana as Vatthu, in Jataka Atthakatha of the 5th cenuury A.D.</p>
+<p>Thus, as a record of the different stages progress its the student of Buddhism the value of the</p>
+<p>Jataka prose its final stage can hardly be overestimated while impossible to appraise too highly the importance of</p>
+<p>Jatakas themselves a faithful document on ancient</p>
+<p>Indian and history culture piously preserved in the lands of Buddhism.</p>
+<p>Gokuldas De MORN AND EVE</p>
+<p>Mom.</p>
+<p><em>Scan pages 313–338 of the <a href="https://archive.org/details/in.ernet.dli.2015.94757">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p314-1">
+<p>In this boob we are giren—crudely, childishly though</p>
+<p>it be—the</p>
+<p>life history of the individual man;</p>
+<p>... Mts. Rhys Davids, Birth Story of the Buddha, p. 19.&#160;<a class="footnote-backref" href="#fnref:p314-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p314-2">
+<p>Manipulation and Antiquity of Jatakas, *</p>
+<p>R., July,</p>
+<p>1930,&#160;<a class="footnote-backref" href="#fnref:p314-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p316-1">
+<p>Lakkhana Suttanta * of the Digha Nikaya and the J&amp;taka The</p>
+<p>the Mahavastu</p>
+<p>apt</p>
+<p>illustrations</p>
+<p>are</p>
+<p>this</p>
+<p>fact. stories&#160;<a class="footnote-backref" href="#fnref:p316-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p316-2">
+<p>Mayham piyft</p>
+<p>pntt&amp; attahi piyo tumhe ca bhariyayo Saggafi ea patthaySno</p>
+<p>tena*</p>
+<p>Thus expresses a father king when about to maham gh&amp;tayissami ti* (J. 542, VI, p.</p>
+<p>151). sacrifioe his son for his own attainment of heaven, Swetasvatara Upanishad, VI. 17. 18.&#160;<a class="footnote-backref" href="#fnref:p316-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p323-1">
+<p>Sudhamma</p>
+<p>after winning the hands</p>
+<p>of the</p>
+<p>heavenly hall of damsel Alaipbhusa&#160;<a class="footnote-backref" href="#fnref:p323-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p323-2">
+<p>Atha abravi braha Indo Vatrabhu jayataip pita devakafifiam parabhetva Sudhammayarp Alaipbhusaip ”</p>
+<p>523 V, p. 153. (2) He</p>
+<p>as Bhutadhipa</p>
+<p>looked upon</p>
+<p>(the</p>
+<p>lord</p>
+<p>all beings) as known to Narada&#160;<a class="footnote-backref" href="#fnref:p323-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p323-3">
+<p>Ta (asa, saddba, sin, hiri) Naradena</p>
+<p>paramappakopita</p>
+<p>udirita vannamadena matta</p>
+<p>sakase gantvana Sahassa cakkhuno</p>
+<p>pucchiipBU bhutadhiparp</p>
+<p>ka mu seyyasi ti”</p>
+<p>-J. 535 V, pp. 411-12. (3) Indra appears as the custodian of virtue (dhamma)&#160;<a class="footnote-backref" href="#fnref:p323-3" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p323-4">
+<p>Sahassanetto atulanubbavo.</p>
+<p>Na miyyati dhammavaro kadaci</p>
+<p>—J. 417 UIi p. 426. (4) Honour to samarias</p>
+<p>and</p>
+<p>brahmans,</p>
+<p>meek-</p>
+<p>liberality, ness, self-restraint and equality of</p>
+<p>treatment constituted Indra's doctrine which led to a state of happiness after death&#160;<a class="footnote-backref" href="#fnref:p323-4" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p323-5">
+<p>Ye kec’ ime maocharino kadariya</p>
+<p>paribhaaaka eamapabrabmapanam</p>
+<p>idb’ eva nikkbippa sariradehaip</p>
+<p>kayassa bbeda nirayarp vajaoti</p>
+<p>Ye kec’ ime auggatim asasana</p>
+<p>Dbamme &#36;hita samyaipe samvibhige</p>
+<p>Idba zukkhippa sariradehaip</p>
+<p>Kayassa bbeda augatiip vajanti ti -</p>
+<p>585 .V, p. 891,&#160;<a class="footnote-backref" href="#fnref:p323-5" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p328-1">
+<p>This also agrees with our</p>
+<p>the Jatakas</p>
+<p>Milinda Paflba</p>
+<p>observation</p>
+<p>(Bhftrhu- Jatakas in a new light.—C. R.» August, 1929)*&#160;<a class="footnote-backref" href="#fnref:p328-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p331-1">
+<p>with&#160;<a class="footnote-backref" href="#fnref:p331-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p331-2">
+<p>was&#160;<a class="footnote-backref" href="#fnref:p331-2" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p331-3">
+<p>atthakathas p. 120) the whole of the reduced to writing by the great</p>
+<p>numbering</p>
+<p>500</p>
+<p>theras</p>
+<p>the</p>
+<p>conclusion of Chapts. 3rd, 4th and</p>
+<p>5th</p>
+<p>on pp. 20, 27</p>
+<p>and</p>
+<p>Gei-</p>
+<p>SasaoavamBa—Ed. by Mabel Bode, pp. 6, 6 and 10; also cj. ’SangitikireW gar’s edition. on p. 845.</p>
+<p>F. Vol. I, the The central mountain region. 0. F. Mahavamsa, Cb. 33, Gatha No*. 100 and 101. This is proved by the evidence of Dham, Atthakatha.&#160;<a class="footnote-backref" href="#fnref:p331-3" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p333-1">
+<p>Whatever monk ages w.ter knowing that it oontains</p>
+<p>living thing,</p>
+<p>it, oommitl , tin wM&lt;sh rsqmrn expiation—Role, on Kcittiya Dhamma,&#160;<a class="footnote-backref" href="#fnref:p333-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p335-1">
+<p>word used</p>
+<p>the</p>
+<p>sense ‘Bhagava Also bhumip&amp;lo’ the sense respectful 6r kind-hearted landlord. J. 687 V, p. 460,&#160;<a class="footnote-backref" href="#fnref:p335-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p336-1">
+<p>The ham</p>
+<p>monumental</p>
+<p>work,</p>
+<p>Stupa</p>
+<p>Bharhut/</p>
+<p>his</p>
+<p>each</p>
+<p>quadrant</p>
+<p>one</p>
+<p>important</p>
+<p>that</p>
+<p>consisting</p>
+<p>fact reveals</p>
+<p>Oar thanks go to Dr. B. M. Barua, D. Lit.</p>
+<p>(Lond.) and Dr.</p>
+<p>Stella Kramrisch</p>
+<p>for</p>
+<p>in a joint work entitled “Bharut Stone as a story-teller.</p>
+<p>task accomplishing this the real Tbe sculpture o! ‘La,tuva Jataka* is also found in a rail bar in this quadrant. Vide XIII, XIV, Cunningham's ‘Btupa of Bharhut* pp. 134, 135, 136; also- p. 139. Plates XV, XXII, XXIII, XXV, XXVIII, XXX and LIV.&#160;<a class="footnote-backref" href="#fnref:p336-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="henrik-ibsen-2.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 17. HENRIK IBSEN (2)">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+17. HENRIK IBSEN (2)
+</div>
+</div>
+</a>
+<a href="morn-and-eve.html" class="md-footer__link md-footer__link--next" aria-label="Next: 19. MORN AND EVE">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+19. MORN AND EVE
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,810 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-in-ernet-dli-2015-95627-text/is-bergson-a-monist.html">
+<link rel="prev" href="what-is-living-and-what-is-dead-in-hegels-philosophy-of.html">
+<link rel="next" href="intellect-and-intuition.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=0342bceaf1"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>9. Is Bergson a Monist ? - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#91-is-bergson-a-monist" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+9. Is Bergson a Monist ?
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Proceedings Eighteenth Indian Philosophical Congress,1943 (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="madhvas-absolute.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. “Madhva’s Absolute”
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="freedom-and-truth.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Freedom and Truth
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="public-opinion.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Public Opinion
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="muslim-philosophyits-scope-and-meaning.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Muslim Philosophy—Its Scope and Meaning
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-pragmatist-theory-of-truth-and-error.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. The Pragmatist Theory of Truth and Error
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-logic-of-verification.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. The Logic of Verification
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-nature-of-philosophic-thought-in-hegel.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. The Nature of Philosophic Thought in Hegel
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="what-is-living-and-what-is-dead-in-hegels-philosophy-of.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. What is Living and What is Dead in Hegel’s Philosophy of History
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+9. Is Bergson a Monist ?
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="is-bergson-a-monist.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+9. Is Bergson a Monist ?
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#91-is-bergson-a-monist" class="md-nav__link">
+<span class="md-ellipsis">
+9.1 Is Bergson a Monist ?
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="intellect-and-intuition.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Intellect and Intuition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aristotles-theory-of-causation.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. Aristotle’s Theory of Causation
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-conception-of-an-ideaand-an-ideal-world.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. The Conception of an Idea—and an Ideal World
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="subjectivism-in-kant.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. Subjectivism in Kant
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-present-position-in-inductive-logic.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. The Present Position in Inductive Logic
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="some-problems-of-the-mandukya-karika.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. Some Problems of the Mandukya-Karika
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="some-aspects-of-the-philosophy-of-buddha.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. Some Aspects of the Philosophy of Buddha
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="an-examination-of-ramanujas-criticism-of-ego-less.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. An Examination of Ramanuja’s Criticism of Ego-Less-Consciousness
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-jaina-view-of-causation.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. The Jaina View of Causation
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-concept-of-sthayibhavas-in-indian-poetics.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. The Concept of Sthayibhavas in Indian Poetics
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="is-madhva-a-monist.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. Is Madhva a Monist ?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="buddhism-the-conception-of-god.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. Buddhism : The Conception of God
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="socratess-conception-of-civic-duty-and-the-basic-principle.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. Socrates’s Conception of Civic Duty and the Basic Principle of Civil Resistance
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-beginning-of-philosophical-ethics-in-islamic-thought.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. The Beginning of Philosophical Ethics in Islamic Thought
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="what-is-sin.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. What is Sin
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bergsons-ethical-outlook.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. Bergson’s Ethical Outlook
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="crisis-and-delinquency.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. Crisis and Delinquency
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="normative-gestalt.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. Normative Gestalt
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="types-of-sensory-phenomena-in-mystic-life.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. Types of Sensory Phenomena in Mystic Life
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="new-plans-of-examination-a-psychological-approach.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. New Plans of Examination : A Psychological Approach
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#91-is-bergson-a-monist" class="md-nav__link">
+<span class="md-ellipsis">
+9.1 Is Bergson a Monist ?
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-9-is-bergson-a-monist">Chapter 9: Is Bergson a Monist ?<a class="headerlink" href="#chapter-9-is-bergson-a-monist" title="Permanent link">&para;</a></h1>
+<h2 id="91-is-bergson-a-monist">9.1 Is Bergson a Monist ?<a class="headerlink" href="#91-is-bergson-a-monist" title="Permanent link">&para;</a></h2>
+<p>Bergson has been enlisted by many philosophers among the tenants of a Pantheistic evolution, “Dynamical Monism”, or as Jankelevitch it, “Bergsonism appears to us like a monism of substance and puts a dualism of tendencies”.^</p>
+<p>We must admit that texts could be quoted which might seem to bear</p>
+<p>Such this interpretation.</p>
+<p>msiaiice celebrated tor</p>
+<p>"1 simply express passage about tire laea of the genesis of matter. a probable similitude when</p>
+<p>1 speaic of a centre irom wnich worlds shoot out like rockets in a lu’eworks display, provided however that I do not present this centre as a tiling bujL as a continuity of shooting</p>
+<p>God, out;</p>
+<p>thus has nothing already made.</p>
+<p>defined, unceasing life, action, Ireedom”.^ And again;</p>
+<p>“The Absolute thus revealed is very near us, and in a certain measure in us.</p>
+<p>It is of psychological, and not of mathematical or logical essence.</p>
+<p>It lives with</p>
+<p>Like but more certain aspects coninlinitely centrated and more gathered up endures.”*^ itself,</p>
+<p>And as regards creation he affirms “Everything is obscui’e in if we think of things which are created and the idea of creation, a thing which</p>
+<p>Things and states are only views, taken creates. by our mind, of becoming.</p>
+<p>There are no things, there are only actions”.'*</p>
+<p>We understand easily how</p>
+<p>Sir Radhakrishnan has been able main to characterize tendency</p>
+<p>Bergson’s philosophy</p>
+<p>“For there is a universal principle, spiritual in nature, “Monistic”. in •which initial psychical movement all existence is gathered, an</p>
+<p>Jankelevitch “le Bergsonism’e* p. 244</p>
+<p>Creative</p>
+<p>Evolution</p>
+<p>Translation by</p>
+<p>(English</p>
+<p>Arthui*</p>
+<p>Mitchell),</p>
+<p>Iflll, p. 262.</p>
+<p>C. E. 315.</p>
+<p>E. 2i6L which is responsible for the whole of evolution.</p>
+<p>Creative evolution may be literally compared to the spreading of different branches out new of a single goes spreading root.</p>
+<p>‘elan vital’ branches.</p>
+<p>. .Matter, consciousness are such branches”.^ life,</p>
+<p>But with</p>
+<p>Sir Radhakrishnan has shown his usual acuteness, of Bergson’s interpreted from a monistic difficulties position, his monism point of view.</p>
+<p>Bergson makes save matter unreal, he cannot account for the evolution of the world. account for the drama</p>
+<p>, makes universe matter independent his monism existence, then dualism, affected. God is opposed to matter like life to darkness.</p>
+<p>is a suffering</p>
+<p>Pie</p>
+<p>God life and deity.</p>
+<p>author matter.</p>
+<p>Bergson’s logic requires him to make it an impersonal principle from which both matter and</p>
+<p>. “The God spring’ ®</p>
+<p>Bergson only life not immanent in nature, but completely identical with</p>
+<p>But is the Monistic interpretation the only explanation? difficulties to which it gives rise make us suspect that is not the real key to the understanding of Bergson’s theory.</p>
+<p>reinforced when we</p>
+<p>This impression see Bergson himself affirming, “The present essay does not aim at resolving at once greatest problems.</p>
+<p>It simply desires the method, define and to permit a glimpse of some essential points of the possibility so, we too much of its application”.</p>
+<p>are perhaps asking Creative Evolution, which is a Cosmology, when we look to it for a solution of the essential problems of Theodicy.</p>
+<p>All the same we may gather already some affirmations about God:</p>
+<p>“He is freedom, unceasing</p>
+<p>Life as a whole, from the life.</p>
+<p>initial impulsion that thrust it into the world, will appear as a wave which rises, and which is opposed to the descending movement of matter”.*</p>
+<p>So life is the of an impulsion;</p>
+<p>result it must be then distinct from as an effect from its cause.</p>
+<p>Bergson thought it necessary to answer the charges levelled against him, in two letters which have generally not been translated fully into first one he affirmed:</p>
+<p>English.</p>
+<p>In the</p>
+<p>“I speak of Religion in Contemporary Rhilosophy,</p>
+<p>Iteign</p>
+<p>150.</p>
+<p>Reign</p>
+<p>Contemporary</p>
+<p>Religion</p>
+<p>Philosophy,</p>
+<p>213.</p>
+<p>212,</p>
+<p>Reign in Contemporary</p>
+<p>Religion</p>
+<p>Philosophy,</p>
+<p>215.</p>
+<p>Evolution—Introduction,</p>
+<p>Creative of God as the source from which spring by turn, and by an effect of His freedom the currents or ‘the elans’ of whidh each one will</p>
+<p>God remains become a world.</p>
+<p>distinct, and is nof of himself it can be said that “oftener he turns short, or he at the that mercy of materiality, which he has been obliged to give to him-</p>
+<p>The argumentation by which impossibility establish self”. of the Idea of Nothing, is not at all directed against the existence the world ... I have explained on pages cause transcending 209, 301, and 323 that is directed against the Spinozist concept</p>
+<p>It ends ‘in that something has ever of being.</p>
+<p>affirming existed. About the nature of this something it brings, it is true, no positive it has never said in any way that what has always conclusion, but</p>
+<p>The rest of the book says the contrary”.® existed is the world itself.</p>
+<p>And in a second letter he said:</p>
+<p>“I have nothing to add for the «me being, because the philosophical method, as I understand IS absolutely moulded on experience</p>
+<p>(interior and exterior), and does not allow me to further than empirical conclusion upon which is founded.</p>
+<p>. .the considerations of Creative Evolution present creation as a fact.</p>
+<p>From all this we derive the Idea of a God creator, free and generating at once matter and life, whose creative is continued in a effort vital direction, by the evolution of species and the construction of human personalities.</p>
+<p>From all that, springs consequently the refutation of Monism and Pantheism in general”.!® We see a similar affirmation in Louis Levine’s interview in N.Y. February 22, 1941</p>
+<p>(quoted by Sir S. Radhakrishnan) the source of undoubtedly life spiritual.</p>
+<p>personal? Probably.</p>
+<p>Of course, personal in a different way, without all the accidental traits which, in our minds, form parts of personality, and which arc bound up by the existence of a body.</p>
+<p>But personal in a larger sense of the term, a spiritual unity expressing itself in the creative process of evolution”.</p>
+<p>Except for the word ‘probably’ such a statement could be accepted by theists.</p>
+<p>'They have never dreamt of limitation as the essence of the divine person. A free centre of activity and love is what is essential in a person.</p>
+<p>In his second letter Bergson affirmed that “to say more on that subject of God, one should touch problems of another kind, moral</p>
+<p>I am not sure problems.</p>
+<p>to publish anything on that subject,</p>
+<p>284.</p>
+<p>Etudes 1912, p. 515.</p>
+<p>seem which it only reach results shall ‘demonstrable’ or monstrable as those of my other works’’.*^ leave any</p>
+<p>Even affirmations, which do after these not clear all shadows doubt about the intimate conviction author, distinction between God and</p>
+<p>What have not disappeared.</p>
+<p>is the</p>
+<p>Is it a distinction of nature, or only the one between the vital elan? the source from which the river springs and the river ?</p>
+<p>“The two of Morality and Religion”</p>
+<p>sources us a will give more adequate answer. We have not to see there a re-statement</p>
+<p>He himself has said of the position taken in Creative Evolution.</p>
+<p>conclusions we</p>
+<p>“No doubt we beyond are here going</p>
+<p>We wanted to keep reached in Creative</p>
+<p>Evolution.</p>
+<p>close as</p>
+<p>We stated nothing that could not be confirmed po.ssible to facts.</p>
+<p>In fact the conclusions we have just set by the tests of biology. out, complete naturally though not necessarily those of our former</p>
+<p>In what does work”.^2 progress affirming the consist?</p>
+<p>this existence of a God creator, who is love.</p>
+<p>The method by which he comes to that conclusion will be taken from the experience of the Mystics.</p>
+<p>“Mysticism ought to furnish the means treat experimentally the problem of the existence</p>
+<p>For Bergson there is no means and the nature of God”. start the inquiry in any other way, “because an object is real in it can be given in an existence real or possible”.^^ so far as account of this anti-intellectualism the reasoning which reaches the God of the philosophers does not reach the real God of whom the rest of mankind is thinking”.</p>
+<p>“The mystical experience comes to correct all the conceptual mistakes ultimate end of the philosophers.</p>
+<p>In our eyes, mysticism is the e.stablishment of a contact, consequently a partial coincidence, with the creative effort of which life is the manifesta-</p>
+<p>This effort is of God, that is if not God himself”.^*</p>
+<p>There we tion.</p>
+<p>distinction between the again a find effort, the creative cause and manifestation, great mystic effect:</p>
+<p>life. be conceived as an individual who is capable of transcending the</p>
+<p>Etudes 1912</p>
+<p>515.</p>
+<p>219.</p>
+<p>C.E. Pp.</p>
+<p>206, 216.</p>
+<p>210, species by limitations imposed on and material nature, its</p>
+<p>To the objection that the continues ^nd extends the divine action.</p>
+<p>individual and personal, he experiences of the great mystics are replies, that “it is by no means certain that a scientific experiment, or more generally an observation recorded by science can always be repeated and verified”.’-'’</p>
+<p>agree among</p>
+<p>There</p>
+<p>“that mystics generally also fact</p>
+<p>This themselves.</p>
+<p>is striking in the case of Christian mystics. reach the ultimate union with God they go through a series</p>
+<p>These may vary from mystic mystic, but there is a states.</p>
+<p>“probabilities may between</p>
+<p>Then resemblance strong them”.’® sum and accumulate practically equivalent total certainty”.”</p>
+<p>“However the mystical experience alone convince could not if he had not another way to come to altogether the philosopher, know that man can enter into contact with the principle of life”.’* !”ktt this proof has been given;</p>
+<p>there is the possibility of intuition.</p>
+<p>if we must not reach astonished probabilities.’* first “Probabilities may* accumulate, and the sum-total practically equivalent to certainty. We have alluded elsewhere to those lines of facts, each one but indicating the direction of truth, because does not go far enough; truth itself will be reached if two of them</p>
+<p>That God can be prolonged to the point whore they intersect”.^® is a fact which is reached in the mystical exp&gt;erience. exists</p>
+<p>But what is the nature of God?</p>
+<p>Is he a neutral principle from which the world necessarily flows?—No, “God is love, is a person”. Such</p>
+<p>“The mystic does not is the gist of Bergson’s affirmation.</p>
+<p>in God. care about the that reason thinks atributes discovers He affirms one thing, which contains everything;</p>
+<p>God is love and</p>
+<p>What he does state clearly is that divine love the object of love.</p>
+<p>is God Himself”.^’</p>
+<p>But love supposes is not of God, a thing intelligence, supposes that the one who loves is a person; Bergson</p>
+<p>“It is upon this point that the philosopher must affirms the truth.</p>
+<p>211.</p>
+<p>188.</p>
+<p>212.</p>
+<p>212.</p>
+<p>M.R. p. 216.</p>
+<p>M.R. p. 212.</p>
+<p>M.R. p. 216. fasten who holds God to be a person, and yet wishes to avoid anything like a gross assimilation to man”.</p>
+<p>God and Creation.—Creation, and consequently distinction God and creatures is affirmed.</p>
+<p>“Granted the o.Kistence of a creative energy which is love, and which desires to produce for itself beings it might indeed sow space with worlds, whose worthy to be loved, spirituality, would opposite divine simply materiality, express the distinction between being created and creating, and the indivisible emotion from which they sprang.</p>
+<p>into existence who were destined to</p>
+<p>Beings have been called love and to be creative energy loved, since defined</p>
+<p>Distinct from God who this energy itself, they could only love. spring into being in a universe</p>
+<p>No Real Identification with God .—The English edition speaks with</p>
+<p>God, which of the ultimate mystics identification</p>
+<p>One might question the rendering of through a series of states.</p>
+<p>They the words:</p>
+<p>defication present another definitive”. possible meaning, that of union through grace, where creatures and God keep their own personalities.^^</p>
+<p>But since</p>
+<p>“grace”</p>
+<p>has not enter the frame of Bergson’s experience, we are obliged to consult other texts which will make clear the thought of the author, and where the distinction of the mystic even in the act of the mystical union is affirmed.</p>
+<p>“There comes joy... God there, and boundle.ss soul is in God.”24</p>
+<p>To be in God is a distinct state from being God.</p>
+<p>The distincis clearer when we read that “though the soul becomes, tion thought and feelings, absorbed in God, something it remains</p>
+<p>This something is the will.^^ outside.</p>
+<p>Since in this text the mystic has not yet reached the final consummation, let us turn to a text</p>
+<p>And in the supreme which speaks state “the mystic soul</p>
+<p>Now yearns to become God’s instrument.</p>
+<p>is God who is acting through the soul and</p>
+<p>The union soul.</p>
+<p>therefore total, final”.</p>
+<p>M.R. p.</p>
+<p>220.</p>
+<p>(Eng.</p>
+<p>211 p. &lt;263</p>
+<p>Edit.)</p>
+<p>196.</p>
+<p>197.</p>
+<p>“Yet effort remains indispensable, endurance and perseverance they come</p>
+<p>. .But likewise.</p>
+<p>they develop themselves, their own and upon, whose accord, soul acting acted liberty</p>
+<p>They represent a vast expendicoincides with the divine activity.</p>
+<p>of energy, but ture this energy, is supplied as is required, for the superabundance vitality which it demands flows from a spring which the very source life. .. .Nothing remains distinguish such a man, the mystic, from the men about him.</p>
+<p>raised him alone change which has the rank realizes adjutores</p>
+<p>Dei,</p>
+<p>God, pdlients respect agents respect men” .2®</p>
+<p>“How could he be aught but humble, when there has been manifested to him, in mute colloquy, alone with Him who is Alone, through an emotion in which his whole soul seemed to melt away, what we may</p>
+<p>For love which divine humility?”^^ call is no longer simply the love of a man for God, consumes him is the love of God for all men.</p>
+<p>Through God, in the strength of God, he loves all mankind with a divine love”.^®</p>
+<p>This final stage</p>
+<p>All along we find that corresponds to the if there has been first. moral union, intimate penetration will and of the intelligence man by the action of God, there has never been an identification</p>
+<p>Both of them have kept their ontological of nature.</p>
+<p>reality, iron has been penetrated by the fu'e, the light has passed through</p>
+<p>“The soul crystal, one has not been di.ssoived into the other.</p>
+<p>retaining ITS though would be itself pervaded, content feel OWN PERSONALITY, by being immensely mightier than itself, fire which makes is pervaded by the it glow”. just as iron from shows similitude taken instrument also this distinct from the person using instrument distinction; although it receives from him an impulse which makes it co«*perate if left to itself. The in producing effects which are beyond its ken, chisel which cuts the marble under the hand of a Michael Angelo and helped to the creation of the Moses, received an impulse which made and plan elevated it so to say intelligent, remained</p>
+<p>Entitatively distinct intellectual realization.</p>
+<p>(sculptor and tool) had making of the master-piece; each one its</p>
+<p>M.R. Pp.</p>
+<p>198-199.</p>
+<p>M.R, p.</p>
+<p>199.</p>
+<p>p. 181. own activity; the sculptor, the principal cause, the instrument, the work, but cause principal both co-operated chisel, its superiority and distinction even when it moved the sustained instrument.</p>
+<p>We do not insist on the fact that for Bergson Christian Mystics</p>
+<p>His method of Mysticism.</p>
+<p>of taking are the complete realization theological context would not lead them independently from the to any of the mystic certain conclusion about the distinction</p>
+<p>But one may question the legitimacy* of this dichotomy and God.</p>
+<p>any which without considers affirmations mystics intellectual back-ground—this intellectual and reference their dogmatic back-ground prepared and mystical has sustained as we ought, we take consideration experience.</p>
+<p>into context of the lives of the Christian mystics we shall see that the</p>
+<p>St. John most authentic</p>
+<p>Cross, representatives, of Avila had their whole life impregnated, with the ideas Teresa of creating, of absolute ontological separation between creature and Creator.</p>
+<p>Some</p>
+<p>Other flaws can be pointed out in Bergson’s reasoning. expressions put like</p>
+<p>“partial coincidence”, stress divine humanity, “machine to make gods”, seem coincidence, texts in which Bergson has exposed but the fli’st sight startling; ex-professo his theory allows us to affirm that he was not the dupe of his own words.</p>
+<p>He knew too well the difference between the namely even when he likens creation to idea and its expression: a literary composition or to the creation of a symphony.</p>
+<p>There, as often in Bergson, the images are notations, suggestions which have to lead</p>
+<p>They remind his reader to the intuition truth.</p>
+<p>of Plato’s Myths, which were used to make people suspect one convey. We may what clear concepts could not clearly regret, without exaggerating anti-intellectualism of Bergson;</p>
+<p>but we have to take it into account when reading his text.</p>
+<p>One proof more can be</p>
+<p>Rev.</p>
+<p>Gorce</p>
+<p>Review given. ‘Sophia’, Rome 1935 gave what he thought represented the chief</p>
+<p>They were As follows</p>
+<p>God is not a phantom tenets of Bergson. of the human mind, but an</p>
+<p>Each human all powerful creator.</p>
+<p>is free and capable of morality. creature</p>
+<p>Bergson replied on the 16th August, 1935.</p>
+<p>“You have put in of my works. bold relief with great force the significance to the question between realism and idealism, is necessary to choose between those two</p>
+<p>I shall not hesitate a single</p>
+<p>‘isms’, to realism, and to the most radical realism, that moment; attach the totality of my views.</p>
+<p>I have never been able to consider knowledge as a construction”.</p>
+<p>“My approbation</p>
+<p>And he adds:</p>
+<p>of your study is complete”. And this study had placed as one of the cardinal points, creation.</p>
+<p>In these few pages we have let Bergson speak for himself, because it seems to us that the texts quoted show that little doubt can be entertained about the thought this great philosopher, who has summed up his ideas about God in “God is love”, and so a person.</p>
+<p>C, V. Srinivasa Murthy, M.A.,</p>
+<p>College, Mysore</p>
+<p>Maharaja's</p>
+<p>University</p>
+<p>The concepts and have been intuition discussed intellect</p>
+<p>But in threadbare</p>
+<p><em>Scan pages 116–124 of the <a href="https://archive.org/details/in.ernet.dli.2015.95627">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="what-is-living-and-what-is-dead-in-hegels-philosophy-of.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 8. What is Living and What is Dead in Hegel’s Philosophy of History">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+8. What is Living and What is Dead in Hegel’s Philosophy of History
+</div>
+</div>
+</a>
+<a href="intellect-and-intuition.html" class="md-footer__link md-footer__link--next" aria-label="Next: 10. Intellect and Intuition">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+10. Intellect and Intuition
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

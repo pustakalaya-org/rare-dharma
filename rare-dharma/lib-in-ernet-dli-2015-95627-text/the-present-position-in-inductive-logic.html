@@ -1,0 +1,940 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-in-ernet-dli-2015-95627-text/the-present-position-in-inductive-logic.html">
+<link rel="prev" href="subjectivism-in-kant.html">
+<link rel="next" href="some-problems-of-the-mandukya-karika.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=0342bceaf1"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>14. The Present Position in Inductive Logic - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#141-the-present-position-in-inductive-logic" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+14. The Present Position in Inductive Logic
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Proceedings Eighteenth Indian Philosophical Congress,1943 (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="madhvas-absolute.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. “Madhva’s Absolute”
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="freedom-and-truth.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Freedom and Truth
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="public-opinion.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Public Opinion
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="muslim-philosophyits-scope-and-meaning.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Muslim Philosophy—Its Scope and Meaning
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-pragmatist-theory-of-truth-and-error.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. The Pragmatist Theory of Truth and Error
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-logic-of-verification.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. The Logic of Verification
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-nature-of-philosophic-thought-in-hegel.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. The Nature of Philosophic Thought in Hegel
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="what-is-living-and-what-is-dead-in-hegels-philosophy-of.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. What is Living and What is Dead in Hegel’s Philosophy of History
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="is-bergson-a-monist.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Is Bergson a Monist ?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="intellect-and-intuition.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Intellect and Intuition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aristotles-theory-of-causation.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. Aristotle’s Theory of Causation
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-conception-of-an-ideaand-an-ideal-world.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. The Conception of an Idea—and an Ideal World
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="subjectivism-in-kant.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. Subjectivism in Kant
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+14. The Present Position in Inductive Logic
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-present-position-in-inductive-logic.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+14. The Present Position in Inductive Logic
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#141-the-present-position-in-inductive-logic" class="md-nav__link">
+<span class="md-ellipsis">
+14.1 The Present Position in Inductive Logic
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="some-problems-of-the-mandukya-karika.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. Some Problems of the Mandukya-Karika
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="some-aspects-of-the-philosophy-of-buddha.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. Some Aspects of the Philosophy of Buddha
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="an-examination-of-ramanujas-criticism-of-ego-less.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. An Examination of Ramanuja’s Criticism of Ego-Less-Consciousness
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-jaina-view-of-causation.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. The Jaina View of Causation
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-concept-of-sthayibhavas-in-indian-poetics.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. The Concept of Sthayibhavas in Indian Poetics
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="is-madhva-a-monist.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. Is Madhva a Monist ?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="buddhism-the-conception-of-god.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. Buddhism : The Conception of God
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="socratess-conception-of-civic-duty-and-the-basic-principle.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. Socrates’s Conception of Civic Duty and the Basic Principle of Civil Resistance
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-beginning-of-philosophical-ethics-in-islamic-thought.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. The Beginning of Philosophical Ethics in Islamic Thought
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="what-is-sin.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. What is Sin
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bergsons-ethical-outlook.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. Bergson’s Ethical Outlook
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="crisis-and-delinquency.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. Crisis and Delinquency
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="normative-gestalt.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. Normative Gestalt
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="types-of-sensory-phenomena-in-mystic-life.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. Types of Sensory Phenomena in Mystic Life
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="new-plans-of-examination-a-psychological-approach.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. New Plans of Examination : A Psychological Approach
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#141-the-present-position-in-inductive-logic" class="md-nav__link">
+<span class="md-ellipsis">
+14.1 The Present Position in Inductive Logic
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-14-the-present-position-in-inductive-logic">Chapter 14: The Present Position in Inductive Logic<a class="headerlink" href="#chapter-14-the-present-position-in-inductive-logic" title="Permanent link">&para;</a></h1>
+<h2 id="141-the-present-position-in-inductive-logic">14.1 The Present Position in Inductive Logic<a class="headerlink" href="#141-the-present-position-in-inductive-logic" title="Permanent link">&para;</a></h2>
+<p>Mr. W. Lillie</p>
+<p>In his ‘Outline of Philo.sophy’, published in 1927, Mr. Bertrand best examination of induction Russell wrote, ‘The is contained Mr. Keynes’ “Treatise on Probability’’.</p>
+<p>There is a valuable doctor’s late Jean</p>
+<p>Nicod, “Le probleme logique de tty the thesis</p>
+<p>I’induction”, which is very ably reviewed by R. B. Braithwaite in “Mind”,</p>
+<p>A man who reads these three will know most of October 1925.</p>
+<p>is known about induction’.'</p>
+<p>Our ordinary elementary teachwhat ing of inductive logic has been vei*y little influenced by these three writings containing ‘most of what is known about induction’, and in in our Indian Universities at any rate, we the elementary courses tend to follow with little questioning and few additions the doctrines</p>
+<p>The purpose</p>
+<p>Mill and</p>
+<p>Jevons.</p>
+<p>this paper to suggest a background for the teaching of elementary induction in the light of these modern studies.</p>
+<p>With the mathematics of probability, and the more profound with epistemological of the sub-implications ject, the elementary student, or for that matter the ordinary teacher writer, can hardly expect of general philosophy, like the present to make a thorough acquaintance, but there are aspects subject, which might find a place even in an elementary text-book.</p>
+<p>It is convenient to begin with the conclusion of inductive arguis there that modern logic has made ments for its most definite</p>
+<p>An Outline of Philosophy,</p>
+<p>Bussell:</p>
+<p>280, and revolutionary finding.</p>
+<p>earlier logicians seem to</p>
+<p>Mill and the have considered that induction should lead to true universal statements as its conclusions; even when they realised that the practical difficulties were so great it might never be possible to reach that such remained true universal statement certain conclusions,</p>
+<p>On the other hand, modern at which the goal all induction aims.</p>
+<p>all agreed that inductive arguments can only lead to logicians are term has been probable applied conclusions.</p>
+<p>‘probable’</p>
+<p>to propositions and</p>
+<p>It mpy. events in the world, beliefs.</p>
+<p>I’eal probabilities which we study bo agreed in induction do that not belong although events, applications probability the quantum theory in })hysics may suggest that those who ascribe probable relations to events are expressing, however inadequately,</p>
+<p>There has been more cona true fact about the nature of things. fusion between the view logical and that probability objective, altogether apart from our that propositions are probable, attitowards them, and view tude belief disbelief that is psychological and subjective, so that the probability probability of a pi'oposition merely expresses the strength of our belief If, as a logical treatment of the subject would seem to deirulnd, we take the view that propositions are probable, apart from our believwould which ing them, still be the our case that are beliefs, are more themselves probable;</p>
+<p>only propositions, their loss would depend our probability not strength belief.</p>
+<p>speaking the term proposition refers not Strictly</p>
+<p>‘prof)able'</p>
+<p>relation between two of propositions, a itself but logical sets relation by which knowledge of one propositions, set this case the data or premises of tlu' induction), while not proving the a second proposition or this case truth propositions, sol induction), provides some ground conclusion rational this account, taken from Lord</p>
+<p>The emphasis for believing the word rational and the word is on not on Keynes*</p>
+<p>Treatise,</p>
+<p>Lord Keynes goes on to point out that the term ‘probable’ belief.^ is applied derivatively to the degree of rational belief in statements relation, and to the proposition related to the asserting also this original propositions by the probability relation;^ is in this third that we speak of an induction as always of the conclusion sense</p>
+<p>Lord Keynes holds that probability probable, and never certain.</p>
+<p>Treatise on</p>
+<p>Keyne;^:</p>
+<p>Probability,</p>
+<p>Keynes:</p>
+<p>clt., is indefinable,'* so we must regard the above account as a descripthat would not be admitted tion, with a reference in a lielief strict definition.</p>
+<p>Lord Keynes also suggests that certainty</p>
+<p>‘a special case of inuximum</p>
+<p>This probability, being, probability'J’</p>
+<p>fact, suggestion seems to be misleading, and likely to increase the confusion, (which it is very difficult to get rid of)</p>
+<p>, between, psychologibetween and psychological certainty cal logical certainty</p>
+<p>As a matter of experience we Pi'obability and logical probability. often feel certain* about propositions that are not really certain at the present war, Hitler may have been certain stages all; certain that Britain was about</p>
+<p>Similarly a person to be defeated. may is probable, which hold not that particular proposition, a gambler has probable</p>
+<p>I he maJiy slrielly logical all seiise; been ruined hazarding estimate stake wh(&gt;n his</p>
+<p>If we coniine ourselves probabilities had no logical juslilicatiun. to psychological attitudes there can be litlle dLspute that certainty is the maximum probability and, in, so far logical i)robal)ilily;</p>
+<p>belief, oven rational is a matter of it shares this characterisbelief,</p>
+<p>There may be othei* way.s, and</p>
+<p>I shall suggest one in a later tic.</p>
+<p>iii which certainty seems to be the maximum section of this paper, in certain respects, some of which are especially probability, but, seem two order impoi’tant for logic, dillerent</p>
+<p>These include the following altogether.</p>
+<p>A logically certain conclusion based oj), true data is, when reached, ijidependenl can henceforth used data, a,nd its</p>
+<p>A logically probable conclusion without reference to these data. continues to be dependent on its data;</p>
+<p>it is only probable relatively to these data, and only in this form can it be carried on to the next of the argument. stage</p>
+<p>It follows from the view of probability as a relation that the same probable conclusion may have at the same time different probabilities relation but different data;</p>
+<p>sets inconceivable that a certain conclusion should be certain and unat the same time. certain, except in the psychological sense,</p>
+<p>Probability is a matter of degree; and a probable conclusion may be more or less probable, although we may agree with</p>
+<p>Kcj’nes:</p>
+<p>cit.,</p>
+<p>Keynes:</p>
+<p>cit., Lord Keynes that in most cases the probability cannot be measur-</p>
+<p>There are no degrees in the case of logical certainty.</p>
+<p>In a certain inference, conclusion refers logically</p>
+<p>‘all’ or ‘any’ of the members of the class of indifferently either to that ‘any A certain also certain subject. its</p>
+<p>B’s, so that the two forms all and any differ that</p>
+<p>‘all the A’s are in cases where is merely</p>
+<p>Nicod points out only that verball;^. probable that any A it may at the same time be improbable is B,</p>
+<p>Even after meeting’ or even impossible that all the A’s are with a single white crow, and so definitely refilling the statement</p>
+<p>‘all crows are black’, is a con-</p>
+<p>I can still maintain that there that siderable probability that any crow, such as the next crow</p>
+<p>I shall is black. sec,</p>
+<p>Even an infinite probability is not equivalent to certainty. It is infinitely probable that any number taken at random, to quote is by no means Nicod’s example,^ will not be 1324, but certain, it will not be so.</p>
+<p>is conceivable, although not at that all likely under our present conditions of knowledge, that the conclusion of an induction might attain to infinite probability;</p>
+<p>it would still be in a different category from a certain conclusion.</p>
+<p>Those who regard certainty as a special case of probability may point out that the ‘law contradiction’, which is the foundation</p>
+<p>L.ord Keynes by the inferen,ce, has been proved by all certain same argument type prove fundamental uses</p>
+<p>Mr. H. W. B. Joseph considers that the theorems of probability.® Law</p>
+<p>Lord Keynes only on proved</p>
+<p>Contradiction stipulation that ‘no conti’adictions .shall be admitted into the groups relations we study how propositions whose are logical</p>
+<p>Even determine’;® in other words, the argument if the is circular. proof were accepted, it would not establish the fact that certainty</p>
+<p>The same type of argument even dealis one case of probability. ing with relatively similar data may lead to very different conclusions. different in order oi’ even in kind as well as in degree.</p>
+<p>Le problemc</p>
+<p>Nicod:</p>
+<p>logique de</p>
+<p>I’induction,</p>
+<p>Nicod:</p>
+<p>cit.,</p>
+<p>Keynes:</p>
+<p>142.''</p>
+<p>cit..</p>
+<p>Keynes</p>
+<p>Joseph:</p>
+<p>Probability.</p>
+<p>‘Mind’. Vol. XXXll.</p>
+<p>The fact difierent from that logical probability logical certainty is important, because the pursuit of an elusive certainty after the fashion of deductive logic has certainly been one of the tendencies has that inductive led astray.</p>
+<p>Braithwaite logic quotes with a statement by Nicod approval that certainty lacking, the probability remains to be established, and the whole theory of induction must be done over again.'®</p>
+<p>That induction can never the model establish certain conclusions univei'sal after deduction has been demonstrated in a very simple way by Dr. C. D. Broad in an article in ‘Mind’ October 1918."</p>
+<p>Dr. Broad points out that any attempt universal conclusion from to* establish a certain a particular premise,</p>
+<p>(however large the extension of the subject of that premise might be, short of universality), would break the that from a rule particular premise, only particular conclusion that ve are now using can be critic might established.</p>
+<p>reply of proof altogethei- from a dilTerent kind the deductive syllogism;</p>
+<p>We are dealing that we and that position just accept. induction with type proof that leads</p>
+<p>I'clations univeisal statement probability to a is probable that to a certain degree on the basis of particular data, a conclusion very different from the conclusion established as certain by deductive reasoning. The main resemblance between, them it is generally rational is that to believe and to act on both.</p>
+<p>How universal probable reached from conclusion given premises or data?</p>
+<p>older text-books sometimes distinguished inductive which with material logic deals logic, from observed which world, deductive formal logic logic, with deals conditions from valid thinking apart observed</p>
+<p>Others maintained material inducaltogether.</p>
+<p>that was tive formal only logic also character, dealt with methods forms used scientists their and never with world investigations, observed</p>
+<p>The question is whether induction depends on the real scientists.</p>
+<p>in a way that deduction world for the validity its conclusions</p>
+<p>‘All Y</p>
+<p>It would be generally agreed that the syllogism, does not.</p>
+<p>Vol. XXXIV,</p>
+<p>Mind. N.S.</p>
+<p>484.</p>
+<p>Mind. N.S. Vol. XXVII.</p>
+<p>p. 390,</p>
+<p>All X</p>
+<p>All X is Y, valid possible therefore all universes, whatever may be denoted by the symbols X, Y and Z.</p>
+<p>also of an inductive argument, such as the argument Is this true by simple enumeration, that given the premises, ‘This x is y’:</p>
+<p>‘This</p>
+<p>‘This x„ is y,,', therefore the proposition is yi’ 'This Xj is y-’</p>
+<p>Such is y’ has a certain probability in relation to these data. ‘All X if we jjrobability would be v,ery low indeed, treated the argument as purely formal, for we then could have no indication whatof x to whether the n, cases examined are a fair sample ever generally, or what proportio?i n bears to the total denotation of x. When modern of induction must logicians say that the principles probability,^^ we laws to think that they are are apt not depend asserting induction on, the that principles beeau.si^ we world nature real for their validity, that feel of pi'obability are entirely mathematical anfl the principles ftu'aial</p>
+<p>This may in the sen.se that the inineiples of deduction are forrhal. not be the case; (he 'relevance’ which Lord Keynes includes among his definitions does not seem to be an entirely formal notion,’-’ but that we are able logicians have a.ssumed inductive actually all some our probable because reach conclusions induction</p>
+<p>Lord Keynes and Nicod both characteristics of the natural world. point out that abstract numbers must have the same or ccpiivalent chaj acteristics, as we use inductive arguments with equal success about them.’'* identiticatioji of the principles of induction with the laws of probability, however certain, does not by itself take us very far. Lord Keynes has drawn attention to the very definite and restricted his Law conditions under which a principle like of Indifference, (the law of non-sufficient reason of other students of probability), is applicable, and to the fact that other principles, like Berouilli’s theorem, in a like series of events, the a priori probability</p>
+<p>(that, of which is p, the propoidion to occur is not widely different from p) are perhaps never rigidly applicable at all.’^</p>
+<p>In actual experience, probability have been most successful principles their application to the ‘urn’ or box from which balls of different colours may be drawn, but we have little evidence that the conditions of</p>
+<p>I'eal universe resemble the conditions under which halls are in Mind. N.S. Vol. XXXI, p. U.</p>
+<p>e.g. C. D. Broad</p>
+<p>Keynes;</p>
+<p>138.</p>
+<p>cit.</p>
+<p>Keynes;</p>
+<p>eit., p. 244; Nicod;</p>
+<p>cit., p. 56.</p>
+<p>cit., chs. IV and XXIX.</p>
+<p>Keynes; drawn from an urn, or, to use Lord Keynes’ reversion of an, expres-</p>
+<p>'la nature que nous interrogeons, c’est une sion of Quetelet’s, that</p>
+<p>Indeed nature appears to be very diffci’onl from nn urn.</p>
+<p>of the odd resemblance In spite of the proportions as determined and those determined l^Iendel’s lavv’^ principles probability, what could we make of an urn in w'hich the balls not only reproduced lhein.selves in unpredictable numbers, but in which a ball sometimes appeared with the characteristics of a Shakespeare ov a Napolean?</p>
+<p>There are then some characteristics of the real world, in virtue of which we can so apply the principles of probability as to make</p>
+<p>The older logicians labelled the.se characteri.sinductive inferences.</p>
+<p>uniformity, and we shall come back causality and these tics</p>
+<p>Modern logicians however are all agreed in giving the later.</p>
+<p>first place to another principle,—the Principle of Limited Variety. This it was certainly is a principle of long standing in inductive logic, for suggested by Bacon, and it has the merit of being to .some extent</p>
+<p>Lord even elementary comprehen.sible student logic. Keynes states this in the form that the qualities of an object are bound togethei- in a limited number of groups, a sub-cla.ss of each being group, generator properties)</p>
+<p>(that infallible symptom of certain other membei’s of</p>
+<p>Nicod points out also.'** that the number that what necessary induction for not less than some number groups finite but limited or that</p>
+<p>One may doubt with Dr. Broad whether the given in advance.'® much may</p>
+<p>‘generator howevei’</p>
+<p>properties’, nolicai harmony with, the of modprt findings science, is really necos.sary seems enough a.ssume that perceptible induction,^® for</p>
+<p>Dr. Broad himself in qualities of objects tend to occur in bundles. examining four kinds</p>
+<p>Bacon’s philosophy refers limited</p>
+<p>Bacon^';— (1)</p>
+<p>suggested by group small that variety,</p>
+<p>(Lord</p>
+<p>Keynes’</p>
+<p>‘generator properties’)</p>
+<p>.substance, qualities of that the number of different kinds determines the others;</p>
+<p>is comparatively that the various material substances small;</p>
+<p>of the same genus can differences of quality found in the species</p>
+<p>Keyno.s:</p>
+<p>428.</p>
+<p>cit.,</p>
+<p>Keynes:</p>
+<p>419.</p>
+<p>citj,</p>
+<p>Keynes;</p>
+<p>252.</p>
+<p>cit..</p>
+<p>Nicod;</p>
+<p>cit.,</p>
+<p>Mind. N.S. XXXI.</p>
+<p>p. 71 of Francis Bacon,</p>
+<p>Philosophy</p>
+<p>37-39.</p>
+<p>Broad: be reduced to a single principle, for example, differences in colour to wave length:</p>
+<p>(4) however incompatible the qualities of different genera may be, there still a unity among the underlying principles or ‘forms’, as Bacon called them, of these genera; for example</p>
+<p>Modern colour and heat are both explained in terms of motion. science would accept if they were expressed all these statements, in more accurate terms, and all of them would serve to some extent as a basis of inductive argument, although Lord Keynes’ form, as modified by Dr. Broad and Nicod, seems the most useful.</p>
+<p>This the one fundamental assumption of induction; ‘the hypothesis that is fundamentally finite has a finite antecedent probability’ nature</p>
+<p>The other principle commonly accepted as a postulate of inducis that of determinism or causality, although about tion it there more</p>
+<p>Nicod that Lord Keynes difference opinion.</p>
+<p>coasiders does not recognise that elimination presupposes determinism as a that Lord Keynes not examine the true does postulate.^^* hypothesis determinism;</p>
+<p>avoids deliberately fact, metaphysical difficulties which surround the true meaning of the is much in his Treatise term</p>
+<p>Yet there to suggest that</p>
+<p>‘cause’.^'* he would be prepared to accept the postulate of determinism in some form;</p>
+<p>imagine what difficult</p>
+<p>‘(jenerator properties’</p>
+<p>It may be that Lord could mean without some such assumption. Keynes uses the wider conception of ‘negative analogy’ rather than the narrower conception elimination</p>
+<p>‘elimination’</p>
+<p>ju.st becau.se in the ordinary sense of the word does seem to assume determini.sm of a very definite kind.</p>
+<p>'What Nicod points out rightly is that there is no need to assume, as most logicians have done, that the causal principle is universal, that every event in the universe has a cause; all we need to assume is that the event about which we are making a generalisation has in some sense</p>
+<p>Moreover even in cause.^s cases, we need to assume only the probability and not the such</p>
+<p>Mr. Braithwaite thinks that certainty of determinism.</p>
+<p>is necesto any theoi'y aiming sary reasonable at the of the justification that any generalisation has some a oroposition priori probability</p>
+<p>To acto assume that a ‘thorough-going determinism’</p>
+<p>certain.</p>
+<p>full sense would give an inductive argument in this in any cept theory at least all the certainty of a deductive argument, and to do</p>
+<p>Mind N.S. XXX, p, 71</p>
+<p>Nicod.</p>
+<p>cit.,</p>
+<p>Keynes:</p>
+<p>cit., pp.</p>
+<p>263, 275.</p>
+<p>Nicod:</p>
+<p>cit., pp.</p>
+<p>28-30. so would contradict all we have said o£ the difference between the landed themselves two.</p>
+<p>older logicians un-necessary controversy and by assuming the universality and the difficulty necessai’y certainty of the law of causation. A more modest postulate will suffice.-'*</p>
+<p>With regard to the other commonly accepted postulate of induction, the law of uniformity, Lord Keynes maintains that this law that mere in time and space is simply assertion position which always irrelevant</p>
+<p>Generalisations generalisation.^^ tcf space or time are, of course, exceptions to this specifically refer</p>
+<p>It may every-one would make doubted whether this rule. universal judgment of the irrelevance of position in space or time, is an axiom known intuitively. and so whether</p>
+<p>In any case, in dealing with concrete events or differences in position things, and seems accompanied always other space time difl'crcnces, some of which mat) be relevant to the generalisation</p>
+<p>The principle of uniformity is not one of the under consideration. assumptions required for induction, and most logicians will gladly of which has had a most abandon a use principle, careless baneful influence on human thought by giving a pseudo-scientific support to the Preacher’s pessimism, when he said, ‘That which is no new thing under is that which shall be done, and there done the sun’.28</p>
+<p>III methods induction can, gcnei'ally agreed, to scientific induction or elimination and simple enumerareduced</p>
+<p>Nicod uses more general terms, which might well come into tion. general use as names for the two of induction, ‘induction classes by* infirmation’ and ‘induction by confirmation’.</p>
+<p>‘infirmation’</p>
+<p>is the main subject of Lord Keynes’ which section on Induction, and of Nicod’s section called by this name is not the elimination of the methods of scientific induction, as taught by Mill and Jevons. Nicod indeed points out that Mill based his doctrine scientific induction on. the law of causality obtained by simple enumeration.® is however possible to imagine a universe where Mill’s methods scientific induction would give certain universal laws their</p>
+<p>Mind. N.S. XXXIV,</p>
+<p>488.</p>
+<p>Keynes:</p>
+<p>226.</p>
+<p>cit.,</p>
+<p>Eccle.siastes</p>
+<p>Nicod: Op.</p>
+<p>cit.</p>
+<p>the methods used would then be deductive or conclusions;</p>
+<p>only mathematical and at any</p>
+<p>Let not inductive.</p>
+<p>suppose that moment there happens in the universe a finite number of independent events, unrelated to one another; each of these events causes of time another event, and after short interval events this second moment of time are also independent and unrelated; the same effect is always preceded by the same cause;</p>
+<p>there are no complex causes and no plurality of causes; only after a longer series comes back again to one or other or a shorter time, each events with which we frequently started, that* history methods repeats these circumstances, scientific itself. induction would a complete knowledge give universe expressed certain older univer.sal propositions.</p>
+<p>logicians seem consciously or unconsciously to have cherished the hope that fuller knowledge universe would show that, in spite the appearances to the contrary, the universe is really a universe this alone would be what Mr.</p>
+<p>Braithwaite kind;</p>
+<p>this calls ‘thorough-going</p>
+<p>Unfortunately view, determinism’.</p>
+<p>for this universe which we study seems to modern science very different the universe which we have imagined.</p>
+<p>But may from it not be the case that certain parts or aspects of the universe show more resemblance to the completely determined universe which we have</p>
+<p>May it not be the case that in some part's, imagined than others?</p>
+<p>is less plurality of causes, and there causes are less complex, there are more cases where a single cause produces a single effect? may be suggested for example that in physics we study facts with relations than we do more simple causal in biology, and that biology we study facts with more simple causal relations than we is more complexity of</p>
+<p>Or, in other words, there do in psychology. causes and more plurality of causes and perhaps even more events all among fitted into the deterministic scheme at which cannot be the data of psychology than there are among the data of biology</p>
+<p>It may be argued that, is the case, we are or of physics.</p>
+<p>if this away from the deductive of a</p>
+<p>‘thorough-going detercertainties minism’ aided by the methods of scientific induction, and back to</p>
+<p>That true, but the probable relations inductive inference. a probability is a relation between, a conclusion and certain relevant data, and one of the relevant data in any statement of probability about the real world is the extent to which that part or aspect of the world shows the characteristics of thorough-going determinism. If our suggestion about the conclusion sciences correct, physics has its probability increased, in comparison, with a concluthat one virtue data sion biology, fact propositioi^s on which the conclusion is based is that the part of universe with which shows more physics deals of thorough-going determinism than the part with characteristics</p>
+<p>When Nicod maintains thdt the law that X which biology deals. entails A can never have a probability gi’eater than the probability of A’s determinism, he bases this statement on the utterly false view that a conclusion in induction can never have a probability greater than that of its most uncertain premise; Nicod is here con-</p>
+<p>It may be fusing the nature of inductive and deductive argument. the case however that Nicod is expressing in his statement about determinism truth other being factors that, equal, probability of a conclusion will vary to some extent with the amount of determinism among those events, which are referred to in its data.</p>
+<p>There is a parallel argument in, the case of the syllogism, and it has been the contention of the last paragraph that in a universe of a certain kind Mill’s induction by elimination would be just as</p>
+<p>‘all men are mortal, deductive as the syllogism.</p>
+<p>In the syllogism, is a man, therefore Socrates is mortal’, let us suppose that Socrates we had to substitute for the major premise either of the following,</p>
+<p>‘In, my experience, ninety-nine out of every hundred men are</p>
+<p>‘In my experience, fifty out of every hundred men mortal’ or are</p>
+<p>In both cases the argument would no longer be a mortal’. syllogism, and the conclusion would not be</p>
+<p>It would be certain. the case however that a statement about Socrates would have a greater probability with as one of the premises on which is based than with as on,e of the premises on which it is based.</p>
+<p>this seems Tneidontaly to be truth on which the frequency</p>
+<p>Both these arguments may be intertheory of probability is based. preted in such a way as to suggest that certainty</p>
+<p>Is the maximum in the argument by elimination probability increases probability; with the amount of determinism among the data, it reaches until certainty in the case of a ‘thorough-going determinism’, which would admit deductive argument;</p>
+<p>syllogistic argument, the in the extension of the subject of the major premise becomes greater and greater until in the real syllogism this term is completely distributed, and we have a certain conclusion.</p>
+<p>is to be noted that in both cases the degree is not primarily in the probability of the conclusion; in the one case it is in the amount of the determinism</p>
+<p>Nicod:</p>
+<p>cit., given as a premise; in the other case is in the extension of the subject of a premise; and only under certain conditions of the other premises would these increase the probability of the conclusion in inductive argument.</p>
+<p>Both Lord Keynes and Nicod deal mainly with the repetition instances which Lord Keynes calls pure induction and which calls induction by repetition. Nicod</p>
+<p>Lord Keynes argues that in .such repetition of instances, a process of ‘infirmation’ or elimination goes on, by means of what he calls ‘negative analogy’, and this appears to be the main source of the probabilitfy of any conclusion derived from the number</p>
+<p>Nicod holds such instances.</p>
+<p>that invalidation can lead only to a law of ‘mediocre probability’, and</p>
+<p>‘confirmation’ by that the main that additional instances that, even after his own source of probability</p>
+<p>Nicod admits lies. criticism. Lord Keynes’ argument by elimination would give some probability to its conclusion, and in his section on confirmation, he accepts with certain criticisms Lord Keynes’ proof; Nicod himself seems to exaggerate the extent of the differences between his own view and that of Lord Keynes; both seem substantially valid, provided that we do not expect too much probability in, the conclusion.</p>
+<p>When we are dealing in this way with a series of instances in order to discover those characteristics which are universally connected, the appropriateness of Lord Keynes’ term ‘negative analogy’</p>
+<p>in some connection with instances but present characteristics</p>
+<p>The cleare.st statement of Lord Keynes’ absent in others is evident. view known is found a review in ‘The to the present writer</p>
+<p>If we have a given Philosophical Review’ by Mr. C.</p>
+<p>I. Lewis.^^ of objects, their characteristics may be exhaustively set classified those which are common and connected, those which into are common but irrelevant, and those which are present some but absent in others.</p>
+<p>first class are those expressed by</p>
+<p>The probability that this holds not only for the cases iji). examined but for all cases is what is in question.</p>
+<p>This is the .same cases were examined, the proving that, all properties and none under under would be disclosed as genuinely irrelevant by being sometimes all the properties absent, that would be divided</p>
+<p>(1) and those of class into those of class</p>
+<p>Nicod:</p>
+<p>cit.</p>
+<p>Philosophical Review- Vol. XXXI, Assuming then that when a connection holds in the first n cases is some a priori probability of its holding in this probathere all, is increased when the examination of new cases reduces the bility irrelevant, Mr. Keynes commoir properties regarded this calls increasing the negative analogy, and finds in it the chief significance</p>
+<p>To take the familiar text-book example, the concluof induction'.</p>
+<p>‘All men might be based on are propositions, sion mortal', ‘Fielding died; Scott died; Dickens died; Thackei-ay died.</p>
+<p>‘In this</p>
+<p>‘mortality’ would and</p>
+<p>‘humanity’ case characteristics fall</p>
+<p>; the characteristics of ‘mortality’ and ‘being English’ or under</p>
+<p>‘mortality’ and</p>
+<p>‘mortality’ and *‘being</p>
+<p>‘being novelist’</p>
+<p>the number under male’ would, begin with, fall</p>
+<p>Include men, who were neither male nor instances increased and by Engli.sh nor these would fall under novelists, all to Lord Keynes, according increasing negative analogy, all men being mortal would be increased. probability</p>
+<p>The question now if we assume the principle is whether, limited of probability can give to the convariety, the principles of argument by elimination a tendency type clusion this the number wards with infinite pi’obability increaise</p>
+<p>Nicod can reach instances.</p>
+<p>considers that best ,we only mediocre probability,'*-* but Nicod’s argument is based on the view that the probability of a conclusion can never be greater than the probability of the least probable of its premises.</p>
+<p>This is only true, as Mr. Braithwaite points out,"*^ in the case where this premise necessary for the is not cases with conclusion;</p>
+<p>true those which, we are most concerned in induction where the premise supports conclusion without being necessary another argument between</p>
+<p>Nicod’s point rests distinction of an event being determined by an relatively high probability antecedent and the relatively low probability of a character being entailed by one of its concomitants,^® this is a distinction that most it may be the case that by avoiding the people would admit, but, analysis of determinism, and</p>
+<p>.so a distinction, between sequence and concomitance. Lord Keynes has escaped from the force of Nicod’s too draws</p>
+<p>Braithwaite to an criticism.</p>
+<p>attention error Nicod’s probability arithmetic.-*®</p>
+<p>In spite of these defects in Nicod’s</p>
+<p>Nicod:</p>
+<p>cit.,</p>
+<p>Mind N.S. XXXIV,</p>
+<p>485.</p>
+<p>Nicod:</p>
+<p>cit., pp.</p>
+<p>Mind. N.S. XXXIV, p. 486. argument, one wonders whether a similar argument might not be false view assumption without reconstructed of a conclusion being limited to the probability probability its difficult to judge what kind of detercertain premise. least is implied in Lord Keynes argument.</p>
+<p>Mr. Braithminism, if any, course, comes waite</p>
+<p>‘Determinism, establushment says, of the a priori probability of any law by the Principle of Limited it may be suggested it comes italics), but Variety’</p>
+<p>that in an argument by elimination, and that the in other places also will depend to s^ome extent on the probability the conclusion postulated, whether kind of determinism it be limited vei*y postulated by determinism</p>
+<p>Nicod,</p>
+<p>‘thorough-going determinism’ of Mr. Braithwaite, or the complete determinism that we</p>
+<p>Both Lord Keynes in an of this paper. iinaginod earlier section to avoid being drawn and Nicod wish into metaphysics, but most desirable that agreement should bo reached among logicians ns to the kind and degree of determinism which we may assume ns a postulate in induction.</p>
+<p>In dealing with induction by confirmation there seems general agreement that, given the principle of Limited Variety, as modified and</p>
+<p>Nicod, given can principles probability, the number that the mere increase demonstrated instances can give an increase in the probability of the conclusion tending to infinity, under certain conditions.</p>
+<p>The.se conditions are that or law has some initial probability and conclu.sion that, on the hypothesis that the law is false, the probability that the law to O should confirmed instances tends tends</p>
+<p>As Mr. Braithwaite points out,-^® Nicod’s main criticism infinity.-''^ can be avoided here, and we have a statement of the conditions of a valid simple enumeration that can be understood even by the</p>
+<p>.student, however incomprehensible he might elementary find the tTieorems of probability on which</p>
+<p>There is based.</p>
+<p>Ls difference to whether the accumulation, of opinion identical instances adds probability conclusion induction</p>
+<p>It does not do so in an argument by elimination, but confirmation.</p>
+<p>instances would seem the same to have identical usefulness other instances in an argument by confirmation.</p>
+<p>In any case, the argument seems merely academic, because in the real world</p>
+<p>Keynes:</p>
+<p>236.</p>
+<p>cit.,</p>
+<p>Mind. N.S. XXXIV, unlikely that absolutely identical instances ever occur, and, even, should know that we if they unlikely that they</p>
+<p>. are identical.</p>
+<p>are two matters relevant induction which seem</p>
+<p>Thei’e call for a more adequate treatment than they have so far had from logician,—the induction and inductive place intuition corroboration.</p>
+<p>Lord Keynes quotes with approval statement</p>
+<p>Leibnitz so much dealing with need that there not pi’obability mathematical subtlety as of a precise statement of all the circum-</p>
+<p>To know which circumstances are relevant is largely a stances.^* direct judgment matter application intuition.</p>
+<p>depends judgments Principle</p>
+<p>Indillercnce necessarily relevance, and although ‘these judgments may be limited and conperhaps by rules and principles which possc.ss a trolled, logical application’,"** they arc ultimately intuitions or judgments geiieral</p>
+<p>This is no surrender of the validity of inductive of direct insight. arguments, for we use a similar direct insight in judging the validity of a deductive argument.</p>
+<p>direct judgment which Secs this characteristics where analogy and where those there positive in, the argument by elimination.</p>
+<p>is negative analogy</p>
+<p>There there are other places where intuition entei's an inductive argument. The presentation of a set of data may arouse in a subject as his response an ‘intuitive induction’, which Dr. Broad describes as ‘the intuiting of necessary and universal connections between characteristics when presented to the mind’s conjunctions these are characteristics</p>
+<p>Here comes connection with closer intuition into attention’."** induction, for the result of the intuition is not merely a particular statemen,t as in the direct judgment of relevance but a universal (and perhaps even necessary)</p>
+<p>Nicod proposition.</p>
+<p>suggests that, besides the probability which a statement has in virtue of its rela-</p>
+<p>(the view of Russell and Johnson tion to another set of statements, and Keynes), a statement has a</p>
+<p>‘plausibility’ or</p>
+<p>‘intrinsic probability by which a proposition, recommends itself more or less to the mind without being related to any other of the propositions which</p>
+<p>Keynes:</p>
+<p>369.</p>
+<p>cit.,</p>
+<p>Keynes:</p>
+<p>cit.,</p>
+<p>Five Types of Ethical Theory,</p>
+<p>Broad:</p>
+<p>105, happen to be given’.^“</p>
+<p>Such 4&gt;lausibility can obviously be known only by</p>
+<p>There are two that seem worth observations intuition. making in this connection,</p>
+<p>(a) The intuition of an expert is itself suihcicnt to give to a generalisation that a priori probability which can be increased by the observation of instances.</p>
+<p>This appears to be the common scientific practice; the expert sees, perhaps on the ground of ah-eady accepted propositions, perhaps by a mere intuition of plausibility, the probability of some new generalisation; the experimenter goes confirming repeated experiments, this producing new instances, place of .intuition logical thought has been obscured by a widespread view that the statement based on intuition has about it a mysterious certainty, so that to doubt it 'seems a kind</p>
+<p>This attitude intuition of sacrilege. undoubtedly comes from the place given intuition in mystical and of intuition used there religious experience, but the kind which we very different from inductive arguments, use that although it too might benefit from a more critical analysis. Dr. A. C. Ewing points out in a recent lecture on ‘Reason and Intuition’ that we may have ‘an intuitive conviction of the truth of a proposition</p>
+<p>Such an intuition not amounting is the beginning certainty’.'*'* of an inductive investigation into the truth of the proposition, not</p>
+<p>And even the intuition that appears to give us a certain the end. proposition may infallible about any of our is nothing there err;</p>
+<p>that we even</p>
+<p>All suggests psychical processes, intuition.</p>
+<p>this I’equire a much fuller treatment of the conditions in which intuition to have some validity.</p>
+<p>in. which has a part, and is likely</p>
+<p>One of the special features of inductive argument is that, with is the possibility of reaching the help of additional premises, there a conclusion of a higher probability than that of the least certain of</p>
+<p>An attempt to use an analogous but by no means the premises. identical type of argument in, deduction would certainly lead to the corroborative arguments use process. fallacy illicit of the most common forms of reasoning one in practical life. a proposition A has a probability p on the ground of a certain set of propositions B, a probability q on the ground of another set of</p>
+<p>(independent of B), a probability r on the gx'ound propositions C,</p>
+<p>(independent of B and C), then, of another set of propositions D, provided that B and C and D are independent of one another, the</p>
+<p>Njeod;</p>
+<p>cit.,</p>
+<p>Reason and</p>
+<p>C. Ewing:</p>
+<p>Intuition, probability of A becomes very considerabe indeed, at any rate far beyond initial probability with any one of the separate sets of its classical and later arguments for the existence propositions. of God the prdbability that God illustrate this type of argument; exists based on each of them separately is very low indeed;</p>
+<p>and, when one argument with largely another identical but, when Descartes’</p>
+<p>remains proofs, low;</p>
+<p>pi’obability various arguments are more or less independent of one another, that God exists becomes then probability conclusion very considerable. *Perhaps a more familiar example at the present day would be the clues in a detective story; separately they give a very low probability to a statement about the of the identity but, when taken together, they give a conclusion which criminal,</p>
+<p>Lord Keynes’ the not too careful reader will accept certain. theorems on the combination of premises would be applicable here, but he himself admits that his results here are not very valuable, and he refers the reader</p>
+<p>Johnson’s Cumulative Formula, which, it, and that is not very as far as the present writer understands far, shows that such co-operating data continually strengthen their own mutual realm</p>
+<p>Here, elsewhere probabilities. induction, the probability of the conclusion does not depend on the probability, but on principles limited variety of that real to which universe principles are is because applied. sets or ‘groups’ of propositions which can be truly made about the real universe are limited in number that a proposition based on a number of such independent sets has such a high probability.</p>
+<p>This needs investigation by those skilled in the principles of induction, but the hope of a sound metaphysical basis for our subject seems lie in the direction of limited variety.</p>
+<p>Keynes:</p>
+<p>p. 149 k.</p>
+<p>cit.</p>
+<p><em>Scan pages 150–166 of the <a href="https://archive.org/details/in.ernet.dli.2015.95627">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="subjectivism-in-kant.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 13. Subjectivism in Kant">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+13. Subjectivism in Kant
+</div>
+</div>
+</a>
+<a href="some-problems-of-the-mandukya-karika.html" class="md-footer__link md-footer__link--next" aria-label="Next: 15. Some Problems of the Mandukya-Karika">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+15. Some Problems of the Mandukya-Karika
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

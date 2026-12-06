@@ -1,0 +1,858 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-in-ernet-dli-2015-95627-text/subjectivism-in-kant.html">
+<link rel="prev" href="the-conception-of-an-ideaand-an-ideal-world.html">
+<link rel="next" href="the-present-position-in-inductive-logic.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=0342bceaf1"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>13. Subjectivism in Kant - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#131-subjectivism-in-kant" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+13. Subjectivism in Kant
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Proceedings Eighteenth Indian Philosophical Congress,1943 (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="madhvas-absolute.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. “Madhva’s Absolute”
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="freedom-and-truth.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Freedom and Truth
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="public-opinion.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Public Opinion
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="muslim-philosophyits-scope-and-meaning.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Muslim Philosophy—Its Scope and Meaning
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-pragmatist-theory-of-truth-and-error.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. The Pragmatist Theory of Truth and Error
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-logic-of-verification.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. The Logic of Verification
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-nature-of-philosophic-thought-in-hegel.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. The Nature of Philosophic Thought in Hegel
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="what-is-living-and-what-is-dead-in-hegels-philosophy-of.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. What is Living and What is Dead in Hegel’s Philosophy of History
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="is-bergson-a-monist.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Is Bergson a Monist ?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="intellect-and-intuition.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Intellect and Intuition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aristotles-theory-of-causation.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. Aristotle’s Theory of Causation
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-conception-of-an-ideaand-an-ideal-world.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. The Conception of an Idea—and an Ideal World
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+13. Subjectivism in Kant
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="subjectivism-in-kant.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+13. Subjectivism in Kant
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#131-subjectivism-in-kant" class="md-nav__link">
+<span class="md-ellipsis">
+13.1 Subjectivism in Kant
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-present-position-in-inductive-logic.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. The Present Position in Inductive Logic
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="some-problems-of-the-mandukya-karika.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. Some Problems of the Mandukya-Karika
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="some-aspects-of-the-philosophy-of-buddha.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. Some Aspects of the Philosophy of Buddha
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="an-examination-of-ramanujas-criticism-of-ego-less.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. An Examination of Ramanuja’s Criticism of Ego-Less-Consciousness
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-jaina-view-of-causation.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. The Jaina View of Causation
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-concept-of-sthayibhavas-in-indian-poetics.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. The Concept of Sthayibhavas in Indian Poetics
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="is-madhva-a-monist.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. Is Madhva a Monist ?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="buddhism-the-conception-of-god.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. Buddhism : The Conception of God
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="socratess-conception-of-civic-duty-and-the-basic-principle.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. Socrates’s Conception of Civic Duty and the Basic Principle of Civil Resistance
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-beginning-of-philosophical-ethics-in-islamic-thought.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. The Beginning of Philosophical Ethics in Islamic Thought
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="what-is-sin.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. What is Sin
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bergsons-ethical-outlook.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. Bergson’s Ethical Outlook
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="crisis-and-delinquency.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. Crisis and Delinquency
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="normative-gestalt.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. Normative Gestalt
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="types-of-sensory-phenomena-in-mystic-life.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. Types of Sensory Phenomena in Mystic Life
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="new-plans-of-examination-a-psychological-approach.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. New Plans of Examination : A Psychological Approach
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#131-subjectivism-in-kant" class="md-nav__link">
+<span class="md-ellipsis">
+13.1 Subjectivism in Kant
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-13-subjectivism-in-kant">Chapter 13: Subjectivism in Kant<a class="headerlink" href="#chapter-13-subjectivism-in-kant" title="Permanent link">&para;</a></h1>
+<h2 id="131-subjectivism-in-kant">13.1 Subjectivism in Kant<a class="headerlink" href="#131-subjectivism-in-kant" title="Permanent link">&para;</a></h2>
+<p>nated by the latter tendency, the phenomena gain an independent</p>
+<p>As against Kemp Smith, whose opinion derives support existence. from Adamson and a number of other Kantian critics, both British and Continental, is contended by Paton^ is no that there is a whole such conflict in the Critique and that “Kant’s doctrine and humanly speaking a consistent whole.” We find ourselves in agreement with Kemp Smith, and venture to think that Baton’s far from</p>
+<p>“consistent whole”</p>
+<p>of the</p>
+<p>Critique description</p>
+<p>The very fact that Kant found it necessary repeatedly to correct. warn his readers against confusing his philosophy with subjective idealism, shows that he was not entirely unaware of the subjective is where the inexorable logic</p>
+<p>Subjectivism trends in his thought. of his teaching leads, although he makes phenomenalism his aim. No wonder therefore that Jacobi in his perplexity remarked that is impossible to enter Kant, and with “without realism to stay with him.” impossible to expound a type of phenomenalism,</p>
+<p>If Kant’s purpose was it without being involved in inconsistency? was he able to achieve</p>
+<p>Starling with a metaphy- The answer must be in the negative. sical dualism that was common to almost all philosophers of his day, he had succumbed consequences spite all its</p>
+<p>When the Critique subtlety he could summon his succour.</p>
+<p>it was reviewed by Feder and Pure Reason was first published,</p>
+<p>Both of them accused Kant of out-Berkeleying Berkeley. Garve.</p>
+<p>Kant introduced That is why in the second edition of the Critique of Pure</p>
+<p>Reason:</p>
+<p>Commentary</p>
+<p>Critique</p>
+<p>Kanins</p>
+<p>Kant’s Mctophysic</p>
+<p>E.rpcricncc, Vol. a new section entitled The Refutation of Idealism, which unfortunately added nothing new to his previous arguments.</p>
+<p>The very fact that post-Kantian philosophy became ego-centric in the hands of Fichte and Schopenhauer, and that philosophers like Schelling, Hegel and Herbert felt the need of modifying the master’s teachis a weak spot somewhere</p>
+<p>Paton® in Kant. ing, shows that there is now understood much better than he was in his says that Kant matter of fact, even among the critics of our own day.</p>
+<p>But as a own time that Kant’s philosophy reduces the general opinion</p>
+<p>“Kant,” says Caird,^ “eniphasised the relaitself to subjectivism.</p>
+<p>self, but he still maintained to the unity of the tivity of objects the reservation that the objects so related are not in any ultimate to’ which they are related.” sense real apart from the subjectivity to Kant’s attempts to escape from Berkcleian idealism, In regard this end critic observes that “he was unable to achieve the same except by an argument which its consequences, carried all of phenomena from the would have been fatal to the distinction the most things-in-themselves and would thus have transformed</p>
+<p>Paton® does not however, fundamental concept</p>
+<p>Critique.”</p>
+<p>of his</p>
+<p>He accuses him attach much value of interto Caird’s criticism.</p>
+<p>But what about Adamson, Ward preting “Kant in terms of Hegel.” and other modern critics of Kant? According to Adamson® “though yet Kant never subjective idealism, definitely accepts his view from of the sub-that is hardly distinguish possible</p>
+<p>The whole still appears, as in the corresjective idealist to be a mode in which the subject ponding view of Berkeley,</p>
+<p>Ward^ modestly</p>
+<p>JCant s very somehow</p>
+<p>Whilst calls affected.”</p>
+<p>opinion that</p>
+<p>Joseph® philosophy “anthropomorphic,” we understand the real nature of Kant’s phenomena, the difference</p>
+<p>Their similarity, says between Kant and Berkeley whittles down.</p>
+<p>of what the of things reality</p>
+<p>“their accounts Joseph, consists consists in and again of their distinctions between reality and illuview.</p>
+<p>takes similar</p>
+<p>Prichard® also experience.”</p>
+<p>within sion</p>
+<p>Ibid., Vol.</p>
+<p>464.</p>
+<p>British</p>
+<p>(Proceedings the Theory of Knoivledge</p>
+<p>Idealism and Academy, 1903-04, p.</p>
+<p>cit., Pp. 17 &amp; 65.</p>
+<p>The Development of Modern Philosophy,</p>
+<p>233.</p>
+<p>7. A Study of Kant, p.</p>
+<p>8. A Comparison of Kanfs Idealism with that of Berkeley</p>
+<p>(Proceedings of the British Academy,</p>
+<p>217).</p>
+<p>1929, of Knowledge,</p>
+<p>Kants Theory accuses him confusing between exegesis and though</p>
+<p>Paton^®</p>
+<p>No wonder that Kant was driven to subjective idealism criticism.</p>
+<p>his own much and philosophers</p>
+<p>Ferrier like against for will, Green who took their stand upon Kantian grounds were driven to it in the words of the same ego-centric predicament;</p>
+<p>to put and, is apt to be the case with those who go back to Kant Caird,^* and take their start from him.”</p>
+<p>Paton, Ewing, Cushmann and others to Kant’s phenoassign mena the</p>
+<p>Though constructed by of»a tertium quid.</p>
+<p>status the phenomena mind, mind.</p>
+<p>according are not states to Kant, the mind constructs the phenomena out of suitable material given by reality, it must be admitted that he is not a subjective</p>
+<p>But do we have any evidence of such a view in Kant? idealist.</p>
+<p>that we The fundamental can never philosophy tenet his know the real.</p>
+<p>As a concession perhaps, he says that the thingsthe word</p>
+<p>But our in-themselves</p>
+<p>“influence”</p>
+<p>“influence”</p>
+<p>senses. has no intelligible meaning in his system.</p>
+<p>In the absence of a real so much laid on construction, to be stress has that given, much upon the synthesis of the mind, that the distinction of the phenomena from mind becomes nothing but distinction</p>
+<p>Why without should</p>
+<p>“influences”</p>
+<p>thingsdifference.</p>
+<p>which moulds in-themselves, result into intuitions, fit prescribed by our understanding?</p>
+<p>This question put himself by Kant in a letter to Herz, less than two years after his Inauguis adequately answered neither by Kant himself ral Dissertation,</p>
+<p>No doubt Kuno nor by</p>
+<p>Fischer’s famous his defenders.</p>
+<p>saying</p>
+<p>“the mind that does not but create constructs has</p>
+<p>‘nature,’</p>
+<p>vast amount cleared</p>
+<p>But misinterpretation</p>
+<p>Kant. question remains, of what?”</p>
+<p>“construct out is not difficulty peculiar to Kant alone, but all representationists, and is found</p>
+<p>Clifford, Karl Pearson and later thinkers</p>
+<p>In the like others. sequel we shall see how this same representationism is responsiin Kant namely, ble another between for problematic conflict idealism and subjective idealism.</p>
+<p>There may calling Kant our objection representathat Kant being an empirical is true realist maintains tionist.</p>
+<p>105.</p>
+<p>cit., cit., that the objects of experience are directly presented</p>
+<p>But the question arises, what are these objects?</p>
+<p>They are as already what mind stated from constructs</p>
+<p>“influences”</p>
+<p>This description things-in-themselves.</p>
+<p>of the nature of objects if we understand the word “influence,” intelligible only</p>
+<p>(einfluss)</p>
+<p>of something flowing literal sense</p>
+<p>But the the mind.</p>
+<p>into its in the way unknowability of the things-in-themselves stands the word our interpreting literal sense.</p>
+<p>things-inits themselves are unknowable, how it possible for them to</p>
+<p>“flov/</p>
+<p>And into” the mind?</p>
+<p>is not possible for os to have a direct knowledge of the things-in-themselves, does It not follow that the objects of our direct knowledge can only be mental representations things-in-themselves?</p>
+<p>Kant’s central problem as formulated in the Critique of Pure is. How are synthetic a Reason priori judgments possible?</p>
+<p>inference, namely how problem of mediate corresponds that and same novel time conclusion necessary.</p>
+<p>discusses how the propositions in which Kant of pure Aesthetic mathematics and geometry can be synthetic and at the same time one the most subjective parts flagrantly priori, subjectivism by saying that Kant Critique.</p>
+<p>Paton^^ justifies did not want introduce what he while writing the</p>
+<p>Aesthetic was</p>
+<p>But prove going</p>
+<p>Analytic.</p>
+<p>unfortunately, more Analytic phenomenalistic than character Aesthetic.</p>
+<p>Now, how are pure mathematics and geometry possible?</p>
+<p>They if Time and Space are a</p>
+<p>The character- Tare possible only priori.</p>
+<p>necessity and</p>
+<p>But they are are apriority universality. istics is what perplexed Hume never given to us from outside; and this ''pnd made him</p>
+<p>Kant the problem with attacked his sceptic. ijranscendental method, and credit that he found the is to his Answer in the apriority of Space and Time.</p>
+<p>But is the apriority</p>
+<p>Over this question there pf Space and Time temporal or logical? *jis difference of opinion among Kant’s commentators.</p>
+<p>The weight</p>
+<p>From is, however, in favour of the latter alternative. of evidence</p>
+<p>Space and Time does not necessarily priority logical</p>
+<p>But Kant that they follow are subjective character.</p>
+<p>asserts the subjectivity of Space and Time repeatedly in the Aesthetic.</p>
+<p>cit., Vol.</p>
+<p>1, p. they are arises, Are they the question subjective, of the nature of an illusion?</p>
+<p>Kant answers the question by drawing a distinc-</p>
+<p>“When between appearance and tion say illusion.</p>
+<p>that intuition of outer objects and the self-intuition of the mind alike objects and in space and time represent the mind, as they affect our senses, that is as they appear, I do not mean to say that mere these are</p>
+<p>For objects appearance illusion objects, nay even the properties that we ascribe to them are always regarded as something actually</p>
+<p>But are not the given.”</p>
+<p>objects of illusion also regarded as something actually given as long as the</p>
+<p>To meet this objection Kant puts forward his other illusion lasts?</p>
+<p>to bo known as the coherence test of truth, which has come test. But us any guarantee too does not give this reality existing</p>
+<p>It only converts a small-scale illusion into an illusion outside us.</p>
+<p>Kant organized</p>
+<p>Indeed, himself says that scale.</p>
+<p>is due to Bewustseins Ueherhaupt the common nature coherence of our consciousness or understanding.</p>
+<p>In Kant’s own words,</p>
+<p>The problem in the Analytic is different. “a difficulty such as we did not meet with in the field of sensibility presented, namely, how is here conditions of thought subjective have objective validity (Kant attributes receptivity to the sensibility and</p>
+<p>But have spontaneity understanding.</p>
+<p>they not both a common root?</p>
+<p>Do they not both act together?)</p>
+<p>The same is more problem cleai’ly formulated to Herz.</p>
+<p>his letter an extremely difficult problem, specially so, to one in the position of Kant who self and the starts with a dualism that keeps ‘not self in two air-tight compartments, and who yet tries to escape difficulty that taxed Kant’s ingenuity subjectivism.</p>
+<p>this its utmost limits.</p>
+<p>Nevertheless, he failed to defend himself against the charge of subjectivism, because his explanation of the “object” was nothing more than a to borrow an expression</p>
+<p>“reification,” from MacDougall, of the subjective state.</p>
+<p>is easily seen,” says object must be something Kant, thought only</p>
+<p>“that this since outside our knowledge we have nothing which we general, knowledge corresponding could over against set this Thus nothing is knowable about the transcendental object except it there can be no represenis necessary, because without that</p>
+<p>But is there any need of positing the transcendental object tation.</p>
+<p>of knowledge it has been are consobjects said that after of the things-in-themselves, which tructed with the</p>
+<p>“influences” come the form only justification lies intuitions?</p>
+<p>“Nounien^ or things-in-themselves,” Kant’s dualistic predilection.</p>
+<p>it in the words to put of Windelband,^® “are therefore thinkable in the of non-sensuous negative sense objects perception, which to be sure, our knowledge can predicate nothing—they are</p>
+<p>But even such thinkable as limiting conceptions of experience.” negative attitude involves positive knowledge however partial.</p>
+<p>negation has more contends a matter</p>
+<p>Bergson^^ that fact, than an is an content affirmation, because affirmation plus</p>
+<p>Even like Bradley and Bosanquet argue negation.</p>
+<p>that idealists a negation involves at least the suggestion of an affirmation. thing-in-itself may not be known</p>
+<p>And in ah aspects.</p>
+<p>its that are perceived by us now perhaps some of its characteristics may disappear when we have a more adequate perception it under different circumstances. A coin, for or when we perceive when from and appears looked instance, oval distance,</p>
+<p>When round when looked from above.</p>
+<p>appears round, mean from does experience that oval was wrong?</p>
+<p>Roundness among and distance ovalness are all under which different aspects object presented the subject. A complete severance of the object from the subject, of the not-self from the self, has therefore hardly any justification.</p>
+<p>as we have</p>
+<p>Further, already pointed</p>
+<p>Kant’s out, dualistic metaphysic involves him conflict between problematic in a idealism and dogmatic idealism.</p>
+<p>The problematic idealism of Kant at by a number</p>
+<p>As Adamson^® hinted observes, critics.</p>
+<p>its own way the thing-in-itself sums up in general notion of the reflexion as knowledge which is common to Kant ?nd th® Cartesian is subjective and therefore indicative of something School; that not</p>
+<p>“Might</p>
+<p>Ewing, asks entirely not,”</p>
+<p>“reality consist itself.” of human minds?</p>
+<p>Any casual argument for the existence of anyif we think things-inis out of the question; since even thing else themselves in terms of the categories, we certainly cannot according to Kant prove anything beyond the realm of experience by means though expresses of the categories”.</p>
+<p>Prichard,^^ not plainly, the same opinion.</p>
+<p>“If,” says he, “as the theory supposes the cause of sensation is outside or beyond the mind, it cannot be known.”<sup id="fnref:p145-1"><a class="footnote-ref" href="#fn:p145-1">1</a></sup> Kant, in trying to escape subjectivism and to posit the phenomenon as something which is dependent on the mind and yet which not a state of the mind, had to go beyond his own critical princi-</p>
+<p>In the Dialectic Kant says that when we have a sensation, ples.</p>
+<p>conditions that are responsible are not given with all for is an discover all the conditions impossible task for</p>
+<p>Hence when we pure reason.</p>
+<p>transcendental posit object being responsible for the sensation, we are assuming more than we are warranted can at most say transcendental that</p>
+<p>But possible and according to Kant, object possible.</p>
+<p>That being actual coincide in their denotation.</p>
+<p>all that</p>
+<p>I posit to be will become not possible, self-contradictory, actual.</p>
+<p>of men in Mars existence posited possible fact, becomes through</p>
+<p>(and actual fact similar transition becomes an apodeictic certainty) which</p>
+<p>If however the is absurd.</p>
+<p>of knowpossibility of the thing-in-itself is denied, Kant’s theory ledge becomes indistinguishable from subjective idealism.</p>
+<p>There is a similar difficulty in connection with the doctrine of as expounded of the manifold in the edition affinity first the Transcendental Deduction is not</p>
+<p>Categories.</p>
+<p>Affinity a contingent but a necessary fact, in the sense that is a “printo which all phenomena must necessarily conform because ciple otherwise, they could not be experienced by us at all and would phenomena”.</p>
+<p>which however, not therefore case, in a more ultimate be, as Ewing^® says, “contingent will affinity affinity of the manifold from sense,” and Kant’s deduction of the that of our experience must remain problematic.</p>
+<p>Kant argument that his edition failed felt first which demonstrate unity that categories constitute defect was to knowledge.</p>
+<p>In the second necessary edition this rectified to some extent.</p>
+<p>Still Kant’s argument remains obscure.</p>
+<p>Someis due to his laxity in the use of the term “object.” This noumenon, sometimes with with times identified transcendental object, sometimes with the determined object, and circle in the</p>
+<p>According to Prichard^® there is a vicious argument of the Transcendental ' Deduction.</p>
+<p>“First, the possibility is deduced from the possibility of experience of self-consciousness cit., Pp.</p>
+<p>110-111.</p>
+<p>191, cit., and then the possibility of knowledge is deduced from the possi-</p>
+<p>We, however, venture to think that bility of self-consciousness.*' there is no circle here.</p>
+<p>Perhaps it would be more correct to say is here a confusion of psychological and epistemological that there of the argument, namely, first part the deduction accounts.</p>
+<p>from self-consciousness possibility possibility knowledge with our epistemological character.</p>
+<p>starts experience of knowledge as a fact, and by means of the transcenmethod, deduces dental involves that this self-consciousness,</p>
+<p>“I think” accompanies and hcjds together all our because unless</p>
+<p>The second part perceptions, experience will not be possible. the argument, namely the deduction of the possibility</p>
+<p>, of experience from the possibility of self-consciousness is psychological, for what is said here is that knowledge is possible because there the “I think”, the transcendental unity of the subject which accompanies all perceptions, giving all of them the self-same stamp.</p>
+<p>All taken up and perceptions are synthesised self-consciousness according to the categories of the understanding.</p>
+<p>This part thus the two shows genesis and development knowledge. parts, evidently the first is more in harmony with and more essen-</p>
+<p>But the argument reduces tial to the critical philosophy.</p>
+<p>itself to throwing weight subjectivism side self-its consciousness.</p>
+<p>Thus here is in Kant a tangle of threads, and we must pick the</p>
+<p>The general rules of the unity of appercepproper one carefully. tion are the categories.</p>
+<p>“All sensible intuitions are subject to the categories, as conditions under which alone the manifold can come</p>
+<p>Kant could say in one this with together consciousness.”</p>
+<p>confidence because constructed object after all</p>
+<p>On Kant’s own understanding with the help of the categories. grounds, we do not know why the rose is red and not blue, though it as possessing some colour may be explained our perception of is one of the ways in as due to the category of attribute which which the mind works.</p>
+<p>Further, the pure categories are not appliobjects without being schematised by Time;</p>
+<p>and Time, cable as we saw in the Aesthetic, is subjective.</p>
+<p>An answer</p>
+<p>What then error due is found in Kant’s all error must be sought</p>
+<p>“The origin of Introduction to Logic.^</p>
+<p>Abbott’s trans., solely in the unobserved influence of the sensibility on the understanding, or to speak more exactly on the judgment*'</p>
+<p>Although is not clear how the sensibility, which is passive can influence the understanding, nevertheless Kant’s</p>
+<p>Truth intention plain. and error are both in the mind. We have truth, when the underis enabled to function without any unobserved influence standing when and introduces sensibility;</p>
+<p>error, sensibility something clandestinely understanding.</p>
+<p>into spite all this explanation of truth and error, Kant sincerely believed that is not a subjectivist'</p>
+<p>Kant’s argument in the Refutation of Idealism is as follows:— t‘I am conscious of my own existence as determined in time.</p>
+<p>All determinations of time presuppose something permanent in percep-</p>
+<p>But this permanent cannot be an intuition in me.</p>
+<p>For, tion.</p>
+<p>all of my to be met grounds existence which are of determination in me and with they are representations;</p>
+<p>representations, distinct from them, themselves require a permanent relation to which their change and so my existence in time wherein they change may be determined.</p>
+<p>Thus perception of this permanent possible only through a thing outside me and not through the mere representation of a thing outside me; and consequently the deterof my mination in time through existence only possible which existence things perceive actual outside</p>
+<p>But perceive certain changes in time, within as well outside me.</p>
+<p>of change presupposes something permanent with the perception which change permanent reference</p>
+<p>This perceived. cannot be in me, because I have only representations, which them-</p>
+<p>Hence change.</p>
+<p>these representations presuppose thing selves outside me, thing which is permanent and with reference</p>
+<p>Against this argument of Kant we may urge which they change.</p>
+<p>some commentators have rightly several objections.</p>
+<p>First, self? We asked, why the permanent have should not already pointed out how the</p>
+<p>“I think” accompanies all represengives them something more tations, and thereby unity.</p>
+<p>Kant not however persuade than could himself representations. openly to admit that the permanent was the self, because such a proceeding would brand him as an out and out subjectivist. he simply evaded the question by declaring in generaf terms that “all grounds of determination of my existence which are met with in me are representations.”</p>
+<p>Secondly, by creating an unbridgea-</p>
+<p>Kant gulf between self and his forfeited ble not-self, prerogative of looking beyond the self for the permanent.</p>
+<p>Thirdly, the thing that Kant refers to is, as he himself says, regarded as the</p>
+<p>In other words, the distinction of the permanent object of the self.</p>
+<p>the mere representation and in the (or the</p>
+<p>(or the object)</p>
+<p>self is one within experience.</p>
+<p>That within experience there subject)</p>
+<p>is not denied by Berkeley is the distinction of subject and object or any other is functioning long mentali.st.</p>
+<p>.self only when experience.</p>
+<p>there are objects tor subject, its Berkeley and others come to the question concerning the nature of the objects that they designate them as mental.</p>
+<p>If Kant, as he is an empirical are all philosophers. calls himself, too</p>
+<p>I’ealist, is always of something distinct from the thinking self Experience is howno matter whether is introspective or extra-spective. ever noted empirical realism cannot sustained that is the only means without presentationism, which of bridging the gulf between the knower and the known.</p>
+<p>is deriving considerable support from idealists</p>
+<p>Presentationism our own</p>
+<p>Even from well day.</p>
+<p>like dualists realists MacDougall now believe</p>
+<p>The antiquated theointeractioTiism. ries of parallelism and occasionalism should now be cast into the lumber-room; and the problem of knowledge and reality attacked</p>
+<p>Our with more knowledge knowledge instruments.</p>
+<p>effective</p>
+<p>And when of the real, however partial and distorted it might be.</p>
+<p>is known partial knowledge is not real fullness, this its</p>
+<p>We know sublated but sublimated.</p>
+<p>real; but “not only has real object many qualities, probably which are unperceived; the object as perceived has qualities which it does not possess when</p>
+<p>In contemporary philosophy hplped is not being perceived”.^’ by the sciences, of explanation of the relation of knowthis type is bringing idealism and realism ledge to reality closer together.</p>
+<p>We should not blame Kant for not having achieved more than what he did.</p>
+<p>In spite of his towering genius, he was like every other and defect from which individual, child his age;</p>
+<p>his is attributable to the dualism so rampant in his philosophy suffers time among empiricists and rationalists alike.</p>
+<p>The transition from Locke to Berkeley finds its parallel in the developement of Kant’s own</p>
+<p>Knowledge stretches from spring doctrine.</p>
+<p>that like the knower to the known.</p>
+<p>It is hooked on both sides.</p>
+<p>Once it is unhooked on the side of the known, it remains stretched no more, but falls back into the knower.<sup id="fnref:p149-1"><a class="footnote-ref" href="#fn:p149-1">2</a></sup> The Present Position</p>
+<p>Inductive Logic</p>
+<p><em>Scan pages 140–149 of the <a href="https://archive.org/details/in.ernet.dli.2015.95627">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p145-1">
+<p>History of Philosophy, p.</p>
+<ol>
+<li>Creative Evolution,</li>
+</ol>
+<p>304.</p>
+<p>cit., p. 231.</p>
+<p>193.</p>
+<p>cit.,</p>
+<p>cit.,&#160;<a class="footnote-backref" href="#fnref:p145-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p149-1">
+<p>It results in mentalism. Macintosh, The Pilgrimage of Faith in the World of Modem Thought, p. 211.&#160;<a class="footnote-backref" href="#fnref:p149-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-conception-of-an-ideaand-an-ideal-world.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 12. The Conception of an Idea—and an Ideal World">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+12. The Conception of an Idea—and an Ideal World
+</div>
+</div>
+</a>
+<a href="the-present-position-in-inductive-logic.html" class="md-footer__link md-footer__link--next" aria-label="Next: 14. The Present Position in Inductive Logic">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+14. The Present Position in Inductive Logic
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
