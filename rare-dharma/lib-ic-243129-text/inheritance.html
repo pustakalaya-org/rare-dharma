@@ -1,0 +1,994 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-ic-243129-text/inheritance.html">
+<link rel="prev" href="guardian.html">
+<link rel="next" href="partition.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=0342bceaf1"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INHERITANCE - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#inheritance_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INHERITANCE
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Mitacshara Vyavahara Adhyay (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-by-colebrooke.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE BY COLEBROOKE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-commentary-by-vijnyaneswara-on-the-institutes-of-aa-j-n-y.html" class="md-nav__link">
+<span class="md-ellipsis">
+A COMMENTARY BY VIJNYANESWARA ON THE INSTITUTES OF Aa j n y a w a l c y a
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-a-ju-d-ic-ia-l-a-ssem-bly.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. OF A JU D IC IA L A SSEM BLY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="subject-op-a-ju-d-ic-ia-l-proceeding.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. SUBJECT OP A JU D IC IA L PROCEEDING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="op-the-declaration.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. OP THE DECLARATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-the-answer.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. OF THE ANSWER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="recapitulation.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. RECAPITULATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-mesne-process.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. OF MESNE PROCESS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-judgment-i-or-debt.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. OF JUDGMENT I-OR DEBT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="indications-of-falsehood.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. INDICATIONS OF FALSEHOOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-conflicting-claim-s.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. OF CONFLICTING CLAIM S
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="spe-c-ia-l-ru-les-of-pr-o-c-e-e-d-in-g.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. SPE C IA L RU LES OF PR O C E E D IN G
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="effect-of-possession.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. EFFECT OF POSSESSION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-fines-and-other-penalties.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. OF FINES AND OTHER PENALTIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-po-ssessio-n-w-ithout-a-title.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. OF PO SSESSIO N W ITHOUT A TITLE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-a-title-without-possession.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. OF A TITLE' WITHOUT POSSESSION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-appeals-and-other-matters.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. OF APPEALS AND OTHER MATTERS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. CHAPTER / V I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="receipt-of-loans.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. RECEIPT OF LOANS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="repaym-ent-of-loan-s.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. REPAYM ENT OF LOAN'S
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="debts-payable-by-whom-and-when.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. DEBTS PAYABLE BY WHOM AND WHEN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-sureties-c.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. ON SURETIES, &c
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-contribution.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. ON CONTRIBUTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pledges-hypothecation-mortgages.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. PLEDGES, HYPOTHECATION & MORTGAGES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-witnesses.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. OF WITNESSES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-written-proof.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. OF WRITTEN PROOF
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-evidence-by-divine-test.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. OF EVIDENCE BY DIVINE TEST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="op-the-optdeal-by-balance.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. OP THE OPtDEAL BY BALANCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="op-the-ordeal-by-fire.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. OP THE ORDEAL BY FIRE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-ii-the-law-of-inheritance.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. PART II. THE LAW OF INHERITANCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="definition-of-inheritance-sec.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. DEFINITION OF INHERITANCE, Sec
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="partition-after-the-fathers-decease.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. PARTITION after, the FATHER’S DECEASE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rights-op-a-posthumous-son-see.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. RIGHTS OP A POSTHUMOUS SON See
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="allotment-for-widows-c.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. ALLOTMENT FOR WIDOWS &c
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="distribution-after-partition.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. DISTRIBUTION AFTER PARTITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rights-of-the-dwyamusiiyayana-c.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. RIGHTS OF THE DWYAMUSIIYAYANA &c
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sons-by-birti-i-and-by-adoption.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. SONS BY BIRTI-I AND BY ADOPTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="m-o-iit-op-tiie-widow-c.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. m'O.IIT OP TIIE WIDOW &c
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="right-of-the-daughters-o.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. RIGHT OF THE DAUGHTERS &o
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="right-of-tiie-parents.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. RIGHT OF TIIE PARENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="right-of-the-brothers.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. RIGHT OF THE BROTHERS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="succession-of-cognate-kindred.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. SUCCESSION OF COGNATE KINDRED
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="succession-of-a-hermit-c.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. SUCCESSION OF A HERMIT &c
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-exclusion-from-inheritance.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. ON EXCLUSION FROM INHERITANCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-separate-property-oe-a-w-om-an.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. ON separate property oe a w om an
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="synopsis.html" class="md-nav__link">
+<span class="md-ellipsis">
+SYNOPSIS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="abbreviations-used-in-the-appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+ABBREVIATIONS USED IN THE APPENDIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="adoption.html" class="md-nav__link">
+<span class="md-ellipsis">
+ADOPTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="endowments.html" class="md-nav__link">
+<span class="md-ellipsis">
+ENDOWMENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="guardian.html" class="md-nav__link">
+<span class="md-ellipsis">
+GUARDIAN
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INHERITANCE
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="inheritance.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INHERITANCE
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#inheritance_1" class="md-nav__link">
+<span class="md-ellipsis">
+INHERITANCE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="partition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PARTITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="widow.html" class="md-nav__link">
+<span class="md-ellipsis">
+widow
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="will.html" class="md-nav__link">
+<span class="md-ellipsis">
+WILL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-cases-used-in-the-appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+TABLE OF CASES USED IN THE APPENDIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#inheritance_1" class="md-nav__link">
+<span class="md-ellipsis">
+INHERITANCE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="inheritance">INHERITANCE<a class="headerlink" href="#inheritance" title="Permanent link">&para;</a></h1>
+<h2 id="inheritance_1">INHERITANCE<a class="headerlink" href="#inheritance_1" title="Permanent link">&para;</a></h2>
+<p>VII. — Of Brothers, their Sons, fyo.</p>
+<p>VIII. — Of Sisters, their Sons, fyc.</p>
+<p>—-O f other Heirs.</p>
+<p>— Of Pupil, Sj'o.</p>
+<p>XI. —By Customs.</p>
+<p>XII. — To Woman’s Properly.</p>
+<p>XIII. — The Offices.</p>
+<p>XIV. —Exclusion from Inheritance.</p>
+<p>— To Property of Absentee.</p>
+<p>I.— Generally.</p>
+<p>The mere act of performing1 the funeral rights of a deceased Hindu, does not give a title to succession, without</p>
+<p>Dutt Narain Singh, v. Ajeet Singh. 14th Feb. proof of right. 1799. 1 Sel. Rep. p. 21.</p>
+<p>Under the Hindu law, the right to succession vests immediately on the death of the owner of the property, and cannot, under any circumstances, remain in abeyance in ex­ pectation of the birth of a preferable heir not conceived</p>
+<p>Kashab Chunder Ghose, v. at the time of the owner's death. Bishnoopersad Bose. 12th Dec. 1860. 2 S. D. Cal. p. 340; Koylash Nath Bass, v. G-yamonee Dossee.</p>
+<p>30th June 1864, S. H. Rep. p. 314.</p>
+<p>According to Hindu law, the right of inheritance is not suspended (except in certain cases) by pregnancy or until adoption. Buhhina Dassee, v. Rashbehary Mazoomdar.</p>
+<p>6. W . R. p. 221. 11th Sept, 1866.</p>
+<p>Jains are governed by the Hindu law of inheritance applicable in that part of the country in which the property is</p>
+<p>Bulla Muhaleef Per shad, v. Kundim Koonwar. 29 th situate. June 1867. 8 W . R. p. 116.</p>
+<p>Byragees are not excluded from inheritance. Tiluhchunder, v. Shamachurn ProJcash, 24th N ov. 1864. 1 W . R. p. 209.</p>
+<p>i n h e r i t a n c e.</p>
+<p>six</p>
+<p>By tie Hindu law in force in Mitkila or Tirhoot, the right of succession vests in the descendants in the paternal</p>
+<p>Rajender Narain in preference to those of the maternal line. Rai, v. Rutchepntty Butt J/ta.</p>
+<p>2 M. I. App. p. 132. 7. “ Samanodalcas” (or persons allied by a common oblation of water) belonging to the “ gotra” (or race or general family) of a deceased person are, according to the Hindu law, suffi­ ciently cognate to succeed to property in default of parties</p>
+<p>Nursingnamin, v. Bhuttun Laid. nearer of kin.</p>
+<p>29th April 1861. S. H. Rep. p. 191.</p>
+<p>//.—Of Sons and Grandsons.</p>
+<p>Sons share equally in the lauded estate of their deceas­ ed father : the eldest has no claim to a greater portion than the rest on the ground of primogeniture. Gudddhur Surma, v. Ajoodhiaram Chowdoorij. 30th Oet. 1794. 1 Scl. Rep. p. G; Blwyruhchnnd Rai, v. Rusoomonee. 18th Sept. 1799. 1 Ibid, p. 27, Skeo Bulcsh Singh, v. The heirs of Fatted Singli. 18th Augt. 1818. 2 Ibid, p. 2G5. Talwar Singh, v. Pulwan Singh. 2nd Feb. 1824. 3 Ibid, p. 301 ; Tsshiir Chunder Cm for mah, v. Gohind Chand Carformah. Jan. 1823. Macn. Cons. II. L. p. 74.</p>
+<p>Sons by different mothers inherit equally.</p>
+<p>Distribu­ tion is made among them per capita and not per stirpes, not according to the mothers, but with reference to the number of sons Summit Singh, v. Khedun Singh. 27th June 1814. 2 gel, Hep. p. 116 ; Mancha, v. Brij Bhoohm. Sel. Rep. Bom.</p>
+<p>Grandsons inherit pet stirpes and not per capita. Joy. narain Midlick, v. BissumUur Midlick. Augt, 1829. Macn. Cons. II. L. p. 48.</p>
+<p>The son of a Sudra, by a slave girl, is not entitled to share with legitimate sons in the inheritance of an uuele by the father’s side. Nissdr Murtojuh, v. Kowar Dhunuxint Roy. 15th July 1861. 1 Marshall’s Rep. p, 609.</p>
+<p>An illegitimate son of a Khali'in, one of the three .VS^y' regenerate castes by a Sudra woman cannot by Hindu law of inheritance, succeed to the inheritance of his putative father; hut he is entitled to maintenance out of his deceased father’s estate. Chuoturya Ran Murdvn Syn, v. Sa/iub Purlud Syn. 7 M . I. App. p. 18; 2 N . W . P. Rep. p. 235.</p>
+<p>In the case of a Sudra class, illegitimate children being qualified to inherit.— Ibid.</p>
+<p>In the case o f S/iiboo Singh decided on the 17th July 1855,10 N . W . P. Rep. p. 415, which rules that in default of Grandsons of the last male owner, the inheritance can descend no further is erroneous, and the ruling, in accordance with the earlier precedents, that in default o f nearer of kin, Sapindas, or parties related in the seventh degree (the enumeration com mencing from whence the direction of the line diverges), are entitled to inherit. Held, also, that in default of Sapinclas the Samanodahas, or paternal kindred, extending to the four­ teenth degree has latterly disregarded by subsequent prece­ dents. Augur Singh, v. Ram Singh. 18th July 1865. N . W . P. Rep. p. 4 ; W . R. p. c. p. 1.</p>
+<p>Held on appeal that, by Hindu Law, an estate once vested cannot be divested in favour of the son of an ex­ cluded person born after the death of the ancestor.</p>
+<p>Such ruling does not apply to the case of the son of an excluded person, if having begotten, and being in the womb at the time o f the ancestor’s death, he is afterwards born capable of in­ heriting. 10th March 1869. Kalidass, v. Krishen Chunder Rass. 10th March 1869. 2 Bengal L. R , f. b., p. 103. 15a.</p>
+<p>A grandson, his father being dead, shares equally with a son the self-acquired property of the grandfather. 1 W . R. P. 317.</p>
+<p>HI,— Adopted Sons.</p>
+<p>A n adopted son (Daltaka) taking the estate of his adoptive father, is excluded from inheritance in his own fami­ ly. Sreenaih Surma, v. liadhakant. 24th N ov. 1796. 1 Seb Rep, p. 15 j JDutianarain Singh, v. Ajeet Singh, 14th .Feb, 1799'</p>
+<p>sxi 1 Ibid, p. 20 ; Ranee Bliowmi Dahea, v. Ranee Soorujmunee. 12th May 1806. 1 Ibid, p. 135.</p>
+<p>And the same point was de­ cided in Gopee Molmn Deb, v. Rajah Rakishen. 1800. Cited in East’s Notes, Case 75. Macn. Cons. H. L. p. 230.</p>
+<p>An adopted son succeeds collaterally as well as lineally</p>
+<p>Sham CJiunde), v. in the family of his adoptive father. Narainee Dahea. 21st Aug. 1807.</p>
+<p>1 Sel. Rep. p. 203 ; G ou t Kishore Kuberaj, v. Ruttenmrce Dossc. 6 Ibid, p. 203. Sumbooc/iunder Chowdooree, v. Narainee Dahea. 6th Feb. 1835.3 Knap. Rep. p. 55 ; Taramoliun Bhuilacharjee, v. Kripamoye Dahea. 31st March 1858. 9 W . It. p. 423 ; Gokulchund, v. Narain Dass. 21st Jan. 1862. 1 N. W. P Rep. p. 47. adopted son cannot succeed to his adoptive maternal grand­ father’s estate, where there are collateral male heirs. Marunmoyee Dahea, v. Bejoykisto Gossamee. 23rd July 1863. S. F. Ruling, p. 121.</p>
+<p>One adopted by the Kritrima form, which is used in Behar, Trihoot, &amp;e., takes inheritance both in his own family and that of his adoptive father. 1 Sel. Rep. p. 15 note.</p>
+<p>I f one who has been adopted die without issue, the property of the adopter goes to his natural heirs. Mad. S. D. 1859. p. 35.</p>
+<p>An adoption in the Kritrima form does not give colla­ teral heirship, the relation of kritrima for the purposes of inheri­ tance extending only to the contracting parties. Shiho Koeree, v. Jugun Singh. 8th July 1867. 8 . R. p. loo.</p>
+<p>Immediately on the adoption of a son, by a widow, under authority of her husband, the estate to which she succeeded becomes the property of the adopted son. Soolukna, v. Mamdoolall Pandeh. 27th May 1811 1 Sel Rep. p. 434.</p>
+<p>But where no authority was given, the adopted son has no claim to property of adoptive mother, until her death. Luchmun Sahoo, v. Jubona Bye. 15th March 1863. Ilayes Rep. p. 410.</p>
+<p>An adopted sou has all the rights and privileges of .t n X ^ X a son bora, and succeeds to the Stridlun. Tincoree Chatterjee, v. Denonalh Banerjee. 25tb May 1865. 3 W . R. p. 49.</p>
+<p>An adopted son of one wife, would succeed to the Stridhuns of a co-wife. Moharaja Juggurnath Sahae, v. Mukhun Koonwar. 15th May 1865. 3 W . R. p. 24.</p>
+<p>But property which has descended to the adoptive mother from her father, reverts on her death, to her father’s heirs. Gunga My a, v. Klshcn Kishore Chowdri. 17th Dee. 1821. 3 Sel. Rep. p. 170.</p>
+<p>Where the natural son is born after adoption, the adopted son takes one-fourth, and the natural three-fourths of the estate left by the father. Preag Singh, v. Ajoodia Singh. 7th Dee. 1825. 4 Sel. Rep. p. 96.</p>
+<p>IV .— Widows.</p>
+<p>(a) Generally.</p>
+<p>A widow succeeding to the landed estate of her hus­ band takes only a life-interest. Mahoda, v. Kuleani. 14th</p>
+<p>Radhamnnce l)abea, v. Sham March 1803. 1 Sel, Rep. p 82.</p>
+<p>Ibid, p. 113 ; Hijya Dabea, v. Ohunder. 27th Sept. 1801. Unopoorna Dabea. 26th Sept. 1806. Ibid, p. 215 ; Nimd Co'omar JRai, v. Rajendernarain. 2nd Dec. 1808. Ibid, p. 349 ; Bhowani Dabea, v. Solnkna.</p>
+<p>16th April 1811. Ibid, p. 431 ; Hem Ohunder Mozoomder, ■ v. Taramimes. 18th Dec. 1811. Ibid, p. 481 ; Kalipersad Rai, v. Degumber Rad, 28th May 1817. 2 Ibid, p. 305 ; Pookhnarain, v. Seesphool. 5th Nov. 1821. 3 Ibid, p 152 ; Laichee Koonwar, v. Sheopersad Singh. 5th April 1841. 7 Ibid, p. 22 ; Juraon Koonwar, v. Doost Down Singh. 19tli April 1841. 7 Ibid, p. 2 6 ; Kamavadkani Venkata Suhbaiya, v. Joysa Narazingappa. 25th Jane 1866. 3 Mad, II. C. Rep. p. 116.</p>
+<p>I f a Hindu die without issue, leaving two widows, they take his whole estate for life ; and on the death of one, the whole devolves on the other, upon whose death it goes to the collateral heirs of the husband. Brojmary Dassee, v. Bam Kant Butt. 26th July 1816. Easte’s Notes, Case 54.</p>
+<p>According to the Mitacsham law, a widow cannot succeed where the property is joint and undivided Buljeet Singh, v. Sheomanook Singh. 7th Sept. 1802. I Sel. Rep.</p>
+<p>Baja Shumshere Mull, v. Ranee Dilraj Koonwar. p. 79; 31st Jan. 1816. 2 Sel. Rep. p. 216 ; Runjeet Singh, v. Obhoy Naraiti Singh, 26th July 1816. 2 Ibid, p. 315 ; Mnnoruthee Koonwar, v. Raj Bunsee Koonwar. 1st Sept. 1842. 7 Ibid, p. 113 ; Gobind Doss, v. Mo ha Lukshmee. 25th Augt 1819. 1 Borr. p. 241 ; Rangama, v. Atchma. 11th Augt. 1827. 1 Mad. S. D. p. 521; Pokh Narain, v. Seesphool.</p>
+<p>5th Nov. 3 Sel. Rep. p. 152.</p>
+<p>Property accruing to an individual by his own labour devolves under the Hindu law, where there is no son nor adopted son, upon the widow. Harnam Singh, v. Ujnassee. 20th May 1850. 1 Sel. Rep. N . W . P. p. 28.</p>
+<p>By the law of inheritance prevailing in Madras, and throughout the Southern parts of India, separate, and self-acquired estate descends to a widow in default of male issue of the deceased husband. Katima Nachiar, v. Raja S/tuagunga. 27th April 1863. 9 M . I. App p. 539.</p>
+<p>According to the Mitacshard law, widow of the de­ ceased takes the precedence of the brother iu a divided Hindu family. 1862. Haye’s Rep. p. 119.</p>
+<p>A Hindu died, leaving a widow and minor son and daughter.</p>
+<p>The widow remarried after her husband’s estate had vested in her son, the sou subsequently died, and his step­ brother took possession of the property. The widow then brought a suit against the step-brother for possession. Held, that the suit was maintainable, and that she could properly succeed as heir to her son, notwithstanding her second</p>
+<p>Ahora Sufh, v. Boreani. 2. B. L. R. a. c. 8th marriage. Sept. 1868. p. 199.</p>
+<p>A widow succeeding as heir to her owp sou does not lose the right to exercise the power of adoption.</p>
+<p>By mating</p>
+<p>Bpicanfmon.ee an adoption, she diverts her own estate only. Roy, v. Kristo Soonderee Roy. 7 W . R. 15th April 1867. p. 892.</p>
+<p>A childless widow and nearest heir of deceased hus­ band has, under the Miticshara. law, an absolute right over all the moveable property left by him.</p>
+<p>Boorga Bayee, v. Pooreen Boyee. 8th March 1866. 5 W. R. p. 141.</p>
+<p>(b) Of Widows of Sons, Sfc.</p>
+<p>The Hindu law allows twelve years for the reappearance of a missing person in his father’s life-time.</p>
+<p>If three or four years after his disappearance, his father should die, his wife is not immediately entitled to share in the property of his father, the wife of the son not inheriting to the property of the father-in-law; but after a lapse of twelve years, if no tidings be heard of her husband, and '</p>
+<p>i here be no son, grandson, or great grandson, she may claim her husband’s share of his father’s property. Ayabultee, v. Rajkishen Shahoo. 25th April 1820. 3 Sel Rep p. 28.</p>
+<p>Ancestral property of an undivided family having des­ cended to an adopted son, will go, on his death, to his widow; and the widow, of his adoptive father has no claim to share</p>
+<p>Venkata Subumul, v. Vencunmul. in the estate.</p>
+<p>Case 12 of 1818. 1 Mad. S. D. p. 210.</p>
+<p>V .— Of Daughters, their Sons, fyc.</p>
+<p>As between two married daughters the circumstance of having a son is no qualification, on this side of India, giv­ ing the married daughter having a son a prior claim to in­ heritance of her parent’s property over the married daughter not having a son, such priority of claim depending On the several daughters being respectively endowed (sadhan,) or unendowed tnirdhm,) the unendowed daughter having the 1 preference.</p>
+<p>Makubai, v. MancMabai, 8th July 1803. 2 Bom, H. Rep. p. 5, xxv</p>
+<p>Maternal grandsons by different mothers take per capita and not per stirpes. Ramdhun Sen, v. KisJien Kanlh Sen&lt; 17th July 1821. 3 Sel. Rep. p. 133.</p>
+<p>Oudeecli Brahmins, the daughter’s sous</p>
+<p>Amongst cannot inherit their grandfather’s estate during the life-time of his son’s widow. 1luhaluhnee, v. Grandson of Kripashoohil. 2 Borr. p. 557.</p>
+<p>Held, that under the Hindu law a daughter cannot claim her father’s inheritance during her mother’s life-time. Ramjtia, v. Gess. 23rd Dec. 1865. N. W. P. Rep. p. 207.</p>
+<p>A daughter’s son during the life-time of his mother is not competent to challenge the act of his maternal grand­ mother, for the mother is the preferential heir. Radha Kishert, v. Bulchtawur Rail, 18th June 18G0.1 II. C. Rep.N.W. P. p. 1.</p>
+<p>Among the Jumboo Brahmins, a daughter of a man leaving no male issue succeeds to the property of her father, whether divided or undivided, and her daughter succeeds to her. Dessaees Hureeshunber, v. Bases ManJcoovur. 6th Sept. 1838. Sel. Rep. Bom. p. 122; Morly, p, 320.</p>
+<p>According to the Mildcshard law, a maiden daughter does not succeed to her father in preference to her paternal uncle. Toolsee, v. Mohadeb Boat. 0 W. It. 7th Sept. 1S66. p. 197. 45. The author of the Vivada Chintavmni, a Mithila work, has omitted the daughter’s son from the series of heirs; but according to other authorities, including Mithila legal writers, the right of a daughter’s son, next to a daughter, is declared. In a claim by a daughter’s son, the Court held that such daughter’s son is heir, disregarding his omission in the said work; and thus ruling that the position in the Bay a Croina Sangraka, that a daughter’s son, according to the Mithila writers, is not an heir, is erroneous. Surja Kwiari, v. Gan* dharap Singh. 23rd Feb. 1837. C Sel. Rep. p. 142.</p>
+<p>Under tire Hindu law where property is proved to be a separate and divided property, the daughters and daughters’ sons are the legal heirs entitled to it and not more remote re­ lations to the deceased. JBuryar Singh, v. Hunsee. 20th Feb. 1867. 2 H. C. Rep. N. W. P. p. 166.</p>
+<p>Held that according to Hindu law current at Benares, the daughter's sons inherit in default of qualified daughter, and that if there ho sons more than one daughter they take per capita and not per stirpes.</p>
+<p>The widow was incompetent. to modify the terms of the original transaction injuriously to the reversioners.</p>
+<p>Ram Swaruth Pandey, v. Basdeo Singh. 21st Feb. 1867. 2 H. C. Rep. N. W . P. p. 168.</p>
+<p>FI.— Of Parents.</p>
+<p>Held that the father of a donee under a Krishnarpan inherits the property, to the exclusion of the family of the donor. Kaseerarn, v. Ichha. 24th July 1823. 2 Borr. p. 502.</p>
+<p>The mother succeeds to her son, leaving no widow, nor issue, male or female. Gadadhur Senna, v. Ajoodhiaram Chowdoory. 30th Oct. 1794. 1 Sel. Rep. p. 7.</p>
+<p>The right which a Hindu mother has in property in­ herited from her son is the same as that which a widow has in property inherited from her husband : the estate goes, ou her death, not to her own heirs, but to the nearest heir of her deceased son. Bijya Dibea, v. Unapooruah Dibea. 26th Sept. 1806. 1 Sel. Rep. p. 215; Nttfer Miller, v. Ram Coo mar Chatlerjee. 26th May 1828. 4 Sel. Rep. p. 215. 51. A step-mother cannot take by inheritance from her step­ son. Balia Johce hall, v. Deo Banee Koonwar. Sevestre II. C. Rep. p. 439.</p>
+<p>VII.— Of Brothers, their Sons, S fC.</p>
+<p>A brother succeeds to his brother, leaving neither wi­ dow, father, mother, nor issue. Gadadhur Senna, v. Ajoodhia~ ram Chowdoory. 80th Oct. 1794. 1 Sel. Rep p. 7.</p>
+<p>According' to Hindu Law a step-brother cannot inhe­ rit in preference to au uterine brother. Ishen Chunder Chowdoory, v. Bhyrub Cliundcr Clwvdoory. 5 W . It, 9th Jan. 1866.</p>
+<p>xxvu p. S I ; Beer Chunder Joolraj, v. Nil&amp;ishen Thakoor. 26th Sept. 1S64. 1 W. R. p. 177.</p>
+<p>By the law as current in Mithila, a childless widow will not succeed to her husband’s share of a joint undivided estate if he have any brothers him surviving ; they, and not the widow, succeeding to his share. Runjeet Singh, v. Oul/aye Narain Singh. 26th July 1817. 2 Sel. Rep. p. 245 'Joraon Koonvmr, v. Doosht Doivufi Singh. 19th April 1841, 7 Sel. Rep. p. 26 ; Gobind Dass, v. Malta Lukshmee. 25th Augt. 1819. 1 Borr. p. 241.</p>
+<p>The same point was decided in. Rungama, v. Atchamma. 1 Mad. S. D. p. 521 ; Golab, v. Phool. 9th Sept. 1816. 1 Borr. p. 154 ; Phokhnarain, wSeesphool. 5th Nov. 1821. 3 Sel. Rep. p. 152.</p>
+<p>According to Hindu Law, a brother’s son’s daugh­ ters are not heirs. Radha Pearee Rassee, v. Doorgamoonee Rassee. 5 W . R. 6th March 1866. p. 131.</p>
+<p>According to the law as current in Behar, the grandson of a paternal uncle is excluded by a brother’s son, and on the brother’s son’s death, by his widow, if the family were divided. Reepoo, v. Gowreeshunker. 23rd Feb. 1824. 3 Sel. Rep. p. 419.</p>
+<p>Recording to the hMitdcshurd Law, a step-biothei inherits after the widows if he survives them ; otherwise a uterine brother’s son succeeds. Burhum Reo Roy, v. Puuchoo Roy. 2 W. R. 26th Jan. 1865. p. 123.</p>
+<p>The half brothers of a Hindu deceased were held to be entitled to his share of undivided property, excluding from</p>
+<p>Manlcoonwar, v. the inheritance his widow and daughters. Rhugoo. 5th March 1822. 2 Borr. p. 139.</p>
+<p>Under the MUacshard, in default of all heirs, a brother’s grandson can succeed as a Sapindas. Kuveem Chvndy v. Oodung Guraiu.</p>
+<p>6 W . R. 15th Aug. 1866. p. 158.</p>
+<p>A brother’s daughter is not enumerated in the order of heirs as given in the MUdcshard.</p>
+<p>According to Maenaghten’s Hindu law, page 76, 3 Select Reports, page 50, and 2 Strange’s Elements of Hindu Law, page 239, brothers daughter’s son cannot inherit.</p>
+<p>It follows, therefore, that a</p>
+<p>Jugmurut Kour, v. Seetulbrother’s daughter cannot do so. persad Singh. 21th Sept. 1863. 2 Sevestres II. R. p. 433.</p>
+<p>Held in a recent decision of the High Court of Ben­ gal (Full Bench Ruling) that an uncle or brother’s daughter’s son is entitled to be recognized as an heir according to the Hindu law current in Bengal. Guru Gobind, v. Amend Lull. 4th Feb. 1870. 5 B. L. Rep. p. 15.</p>
+<p>Brother succeeds before the mother of a man deceased without separation. Mem Baee, v. Kuhnee Baee, 2 Borr. p. 141.</p>
+<p>VIII.— Of Sisters, their Sons, fyc.</p>
+<p>A sister cannot inherit (except in Bombay) as heir to</p>
+<p>Ramdyal Deb, v. Magnee. 28th Nov. 1864. 1 her brother. W . R. p. 227; Guman Kumari, v. Srikant Neogee. 2 Sevestre H. C. Rep. p. 460.</p>
+<p>According to the law of inheritance prevailing in Bombay, sisters succeed to the estate of their deceased brother. Venayeck Amtndrow, v. Luxm Baee. 9 M. I. App. p. 516; Ichnram, v. Pvrmanund Bhaee. 2 Borr. p. 515; Laroo, v. Sheo, 1 Borr. p. 80.</p>
+<p>A sister’s son does not inherit according to the Mita.esh'ttra.</p>
+<p>Guman Kumari, v. Srifcant Neogee. Sevestre H. C. Rep. p. 460; Thakoorain Sahiba, v. Mo he Lull. 11 M. I. App. p. 386; Kullamul, v. Kwppa Pillai. 1 Stokes, p. 85.</p>
+<p>Held in a recent decision of the High Court of Ben­ gal (Full Bench Ruling) that in the absence of nearer rela­ tives, a man may be heir to his mother’s brother as regards property subject to the Mildcshard. Amrit Kumari Dabee, v. Lukhynarain Chukerbutty. 2 B. L. Rep. f. b., p. 28; see also No. 72.</p>
+<p>IX.— Of other Ileirs.</p>
+<p>According to the law as current in Mithila, claimants to inheritance as far as the seventh, and even the fourteenth in descent in the male line from a common ancestor, are pre-</p>
+<p>XX1X fcrable to the cousin by the mother’s side of the deceased proprietor. GungacluU Jha, v. Sreenarain Rai. 24th April 1812. 2 Sel. Rep. p. 13; Rutcleputty Butt Jha. 2 M. I. App. p. 132.</p>
+<p>In the case of Shiboo Singh, decided on the 17th July 1855, 10 N. W. P. Rep. p. 415, which rules that in default of grandsons of the last male owner, the inheritance can descend no further is erroneous, and the ruling, in accor­ dance with the earlier precedents, that in default of nearer of kin, Sapindas, or parties related in the seventh degree (the enumeration commencing from whence the direction of the line diverges) are entitled to inherit.</p>
+<p>Held also, that- in descents to Samunodocus, or paternal kindred, extending to the fourteenth degree has been latterly disregarded by sub-secpient precedents.</p>
+<p>Aughur Singh, v. Ram Singh. 18th July 1865. N. W. P. Rep. p. 4 ; 14 W. R. p. c., p. 8 ; 5 B. L, Rep. p. c., p. 293.</p>
+<p>The great-grandson of the great-great-grandfather of the deceased is, according to the Mitdcshara, a nearer heir to the deceased than his father’s sister’s sou. 12th July 1870. ThaJcur Jibnath Singh, v. Court of Wards. 5 B. L. Rep. p. 442. 70. Under the Mitdcshara, if there be no kindred belonging to the same general family, and connected by funeral obla*- tions, the successions devolve on kindred connected by liba­ tions of water.</p>
+<p>Gentiles must be exhausted before the cog­ nates can succeed. Big Baye, v. Bhuttun Lull. 11 IT. R. p. 500 ; Nursing Narain, v. Bhuttun Lull. 29th April 1804. S. I I . R . p . 1 9 1.</p>
+<p>Held that a cousin in the third degree has no right of inheritance in the presence of cousin in the second degree, Mahabeer Par shad, v. Ram Surun. 4 IT. C. Rep. N. W. P.</p>
+<p>The enumeration of Bundhus, or cognate kindred given in Mitdcshara Chap. II. Sec. VI. para 1, is not exhaustive. The maternal uncle or father’s maternal uncle will take as</p>
+<p>Gireedhari Ball Boy, v. heirs in preference to the Crown. The Govt, of Bengal. 1 B. L. R. p. c., p. 44'.</p>
+<p>X .— Of Pupil, Sj'e.</p>
+<p>The right of inheritance to the estate of a deceased gnroo, much less of a division of property left by him, whether hereditary or self-acquired, amongst his c/telas, does not exist, but the right of succession depends upon the nomination made by the deceased guroo, confirmed by the mohunts of the sect on the occasion of their assembling for the performance of their duty.</p>
+<p>Skeoram Brommochari, v. Sulshook Brommochari, 24th May 1824. 3 Sel. Rep. p. 477.</p>
+<p>Where A claimed from B a moiety of property of a late Mohunt, judgment was given in IPs favour, on proof that he had been appointed by the late Mohunt, as liis principal pupil, and had been installed as his successor at the celebration of his obsequies. I) hum, Singh Gir, v. My a Gir. 15th Aug. 1806. 1 Sel. Rep. p. 202.</p>
+<p>A pupil whom the late Mohunt had nominated his successor both to his office and lands attached to it in the pre­ sence of his pupils and the order, and who had been duly installed in office by the principal persons of the order, the pupils, and the neighbouring Mohunts was declared to be the heir of the deceased Mohunt in preference to another who alleging himself to have been appointed as his successor by the late Mohunt had produced a Sunnud from the Zemindar, and a Penvannah from the Collector in acknowledgment of his title.</p>
+<p>Haiti Button Dass, v. Sanmali Dass. 15th Dec. 1806. 1 Sel. Rep. p. 226 ; Mohunt Ramanooj Dass, v. Mohunt Delray Doss. 17th June 1839. 6 Sel. Rep. p. 262. 76. On a claim by a Sunnassi to the succession to a deceas­ ed Mohunt, it appearing that the claimant was principal pupil of the deceased, (but was not nominated as bis suc­ cessor,) and was installed as Lis successor at the obsequies by an assembly of Mohunts, judgment given in his favour. Gitiias Gir, v. Ammo Gir, 9th Nov. 1807. 1 Sel. Rep. p. 291,</p>
+<p>The successor to a Gooroo or spiritual teacher in his rights and possession, must, by the law of the religious older of the Sunnasis, or Gossains, be a C/iela, or pupil of the deceased.— Ibid.</p>
+<p>A Byragee is not necessarily such a religious devotee that his goods are inherited by his pupil in the event of intestacy.</p>
+<p>Govind Bass, v. Ramsahoy, 3rd Augt. 1845. 1 Fulton, p. 217.</p>
+<p>Semble.</p>
+<p>The goods of a Yati are inherited by his fthishya, and not by his Chela.—-lbd.</p>
+<p>XI. — By Customs. 80. -Where, by the established usage of any particular country or province, the right of succession may be pieseivcd to illegitimate children, as well as to those born in wedlock or adopted, such usage is to be adhered to. MoJiun Singh, v. Chumun Rai. 20th Nov. 1799. 1 Sel. Rep. p. 37.</p>
+<p>In the case of Sudras the law has been and still is that</p>
+<p>Panbastards succeed their fathers by right of inheritance. daiya Telader, v. Puli Telaver. 3rd Augt. 18G3. 1 Mad, II. Rep. p. 478.</p>
+<p>Where, by the usage of the country and family of parties claiming CQitain prerogatives and property, it. was customary that such should vest in the senior male ot a particular branch of the family ; it was held that a testamen­ tary disposition in favor of any other member of the family, was void and of no effect. Maloskerry, v. Mootheralal. Case 5 of 1825. 1 Mad. S. D. p. 509.</p>
+<p>Among the Jimloo Brahmins, if a man</p>
+<p>Semble. die leavino' a daughter and no male issue, the daughtei and her daughter would inherit his property, even when undivided, and not his cousins, or collateral relatives, who could only succeed on failure of all other heirs , as it is the custom ot the caste for women to succeed, whether the family be divided or undivided. Dessaees tlurreeshunker, v. Paces Mankoovar, 0th Sept. 1838. Sel. Rep. p. 122.</p>
+<p>In cases of inheritance, according to the Hindu law, in order to legalise a deviation from the strict letter of the law, it is necessary that the usage authorising such deviation should have been prevalent during long succession of ancestors in the family, when it becomes known by the name of Kulachar, and has the prescriptive force of law. Sumrun Singh, v. Khedun Singh. 27th June 1814. 2 Sel. Rep. p. 147.</p>
+<p>Hindu families are ordinarily governed by the law of their origin, not by that of the domicil until the adop­ tion of the law of a new domicil is proved.</p>
+<p>Raj Chunder Ret­ rain Chowdoory, v. Gocul Chanel Goh. 22d June 1S01, 1 Sel. Rep. p. 5G; Rucheeputty DiM Jka, v. Rajender Nardin Rai, 12th Feb. 1839. 2 M. I. App. p. 132; Junaruclclun Missar, v. Robin Chunder Perdhan. 30th Dec. 1862. Hay’s Rep. p. 534; lukea Dabea, v. Gunga GobindDobell. 9th Feb. 1864, S. H. R. p. 56; Ram Brama Pandeh, v. Kameenee Soonderee Dassee. 10th Dec. 1866. 6 W . R. p. 295 ; Surendernath Roy, v. Heramunee Birmani, 2d July 1868. 1 B. L. R. p. c., p. 26.</p>
+<p>Where a family of Bengali Sudru Sudyop had migrated to Mitkila at a remote period, and it was proved by the evidence that they bad adopted the laws and customs of Mithila, the Mithila law of inheritance was held to be appli­ cable. Ranee Pudmavate, v. Doolar Singh. 29th June 1847. 4 M. I. App. p. 259.</p>
+<p>Agreeably to the family usage, the succession by primogeniture to an estate in Chota Nagpore, was upheld against a claim for division of the ancestral estate. Chuiterdharee Singh, v. Telukdharee Singh. 22nd May 1839. 6 Sel. Rep. p. 260.</p>
+<p>By the usage of the Zemindar Pachaie, the eldest son was held to be entitled to succeed to the Raj, the other sons, as well as the minor branches of the family, being only entitled to maintenance. Maharajah Gournarain Deo, v. Unnud Lall Singh. 24th Feb, 1840, G Scl, Itep. p. 141 note.</p>
+<p>xxxiii</p>
+<p>89. In the case of an estate in Maunbhoom, held according to the usage of the family, that the succession vested in the eldest son of the deceased Rajah, born of any of his wives, in</p>
+<p>Rajah preference to the eldest son of his pat Ranee. Rughoonath Singh, v. Rajah Hureehur Singh. 8th June 1843. 7 Sel. Rep. p. 126.</p>
+<p>Family usage for fourteen generations by which the succession to the Raj Zemindari of Tirhoot had uniform­ ly descended entire to a single male heir, to the exclusion of the other members of the family upheld. Gunesh Rati Singh, v. Maharajah Moheshshur Singh. 20th June 1855. 6 M. I. App. p. 164.</p>
+<p>In a suit against the son of the late Rajah of Tipperah Zemindaree, there being proof that, by the usage of the family, the person appointed Jobraj is successor to the Zemindaree, in preference to the next kin, such usage was upheld by the Court. Ramgvnga, Reo, v. Roorgamunee Jobraj. 24th March 1809. 1 Sel. Rep. p. 361; Vrjan Manic Thakoor, v. Ramgunga Reo. 21th March 1814. 2 Sel. Rep. p. 177.</p>
+<p>The late Rajah of Tipperah had a full right ac­ cording to the custom of the family to nominate whomso­ ever he chose to be Jobraj and that the person so appointed invariably succeeded to the Raj. Beerchunder Jobraj, v. Rilkishore Thakoor. 26th Sept. 1864. 1 W. R. p. 177.</p>
+<p>Where a party sued to recover the Raj of one of the tributary Mehals of Cuttack, as the son and heir of the late possessor, his claim was dismissed on the ground that his mother being a kept mistress and never having resided in the Mahal Sarai, he was not entitled to succeed, according to tha local and family usuage. Rajah Jenardun Ummur Singh, v. Oliboy Singh. 2nd Sept. 1835. 6 Sel. Rep. p. 42 ; Bulbhudur Bhourbhvr, v. Rajah Juggernath. 29th July 1840. Ibid, p. 296. 94. According to the Pachees Sawol, a brother of the Rajah ' of Attghur, one of the tributary Mehal of Cuttack, has a pre­ ferential title over the Rajah’s son by a PhoolhcbaM wife to succeed to the Raj. Nittanund Murdifaj, v. Sreekurun Juggernoth. 4th July 1865. 3 W. R. p. 116.</p>
+<p>XII. — To Woman’s Property.</p>
+<p>Property given by a Hindu to his daughter on the occasion of her marriage is Stridkun, and passes to her daughter at her death. Prankishen Singh, v. Bhagohuti. 25th April 1793. 1 Sel. Rep. p. 4.</p>
+<p>An adopted son has all the rights and privileges of a son born, and is also entitled to succeed to the Stridkun of bis</p>
+<p>Tmcowree Challerjee, v. mother in the absence of daughters. Benonath Banerjee.</p>
+<p>25th May 1865. 3 W . R. p. 49.</p>
+<p>An adopted son by one wife may succeed to a co-wife’s Stridkun.— Ibid.</p>
+<p>If the deceased left a brother, sister, sister’s son, hus­ band’s brother’s son, brother’s son or son-in-law, any such person is entitled to succeed to the Stridhnn. Sreenarain liar, v. Bhya Jka.</p>
+<p>27th July 1812.</p>
+<p>2 lei. Rep. p. 29.</p>
+<p>According to the law as current in Mithila, the son of the mother’s brother is not the heir to the peculiar pro­ perty of a woman.— Ibid.</p>
+<p>XIII.— The Offices. 100.</p>
+<p>Land endowed for religious purposes is not hereditable : the management devolves on the heirs of the person who made the endowment.</p>
+<p>Elder Widoio o f Rajah Chatter Sein, v. Younger Widoio of Same.</p>
+<p>15th April 1807. 1 Sel. Rep. p. 180.</p>
+<p>XIV.—Exclusion from Inheri tance. 101.</p>
+<p>A son adopted into another family is excluded from inheriting from the family of his natural father.</p>
+<p>Sreenalh Surma, v. liadkakant. 24th Nov. 1796. 1 Sel. Rep. p. 16; Dvttnarain Singh, v. Ajeet Singh. 15th Feb. 1799. Ibid, p. 26; Ranee Bhoumi</p>
+<p>Dabea, v. Ranee Soorujmoonee. 12 th May 1806, 1 Ibid, p. 179. 102. Dumbness, if from birth, is a cause of disinherison xxxy in females as well as in males.</p>
+<p>VallaUiaram Shivnay, v. Bai Ilariganga. 4 Bom. II, C, Rep. a. c., p. 135. 103.</p>
+<p>A widow’s claim to the estate of her husband was disallowed on account of her blindness, hut a maintenance for life was awarded. Daee, v. PoorshiUium Gopal. 1 Borr. p. 453.</p>
+<p>Held, on appeal (by a Full Bench) that, by Hindu 104. law, an estate once vested cannot be divested in favor of the son of an excluded person born after the death of the ances­ tor.</p>
+<p>Such ruling does not apply to the case of the son of an excluded person if, having been begotten, and being in the womb at the time of the ancestor’s death he is afterwards born capable of inheriting.</p>
+<p>Kalidass Bass, v. Kishanchunder Bass.</p>
+<p>2 B. L. R. f. b., p. 103. 105.</p>
+<p>The mental incapacity which disqualifies a Hindu from inheriting on the ground of idiocy is not necessarily</p>
+<p>Tirxiriiamcigal Animal, v. llamasiaxxti utter mental darkness. Ayyangar.</p>
+<p>1 Stockes, p. 214. 106.</p>
+<p>A person of unsound mind, who has been so from birth, is in point of law an idiot.—Ibid. 107.</p>
+<p>The reason for disqualifying a Hindu idiot is his un­</p>
+<p>Ibid. fitness for the ordinary intercourse of life.</p>
+<p>An illegitimate son of a Khairi, one of the three re­ 108. generate castes by a Soodra woman cannot, by Hindu law of inheritance, succeed to the inheritance of his putative father; but ho is entitled to maintenance out of his deceased father’s</p>
+<p>Chuoturya liunmurdun Syn, v. Sa/iub Pur/ilad Syn. estate. 7 M. I. App. p. 18. 109.</p>
+<p>A Hindu having adopted a son cannot disinherit</p>
+<p>Gopee JVLohun Beb, v. Itajah Bcijkishexi. such son by will. Macn. Cons. II. L., p. 230. 110.</p>
+<p>Semble. An adopting father cannot disinherit a son</p>
+<p>Daee, v. Molee properly adopted, even for bad behaviour. Yuthoo,</p>
+<p>6th Oct. 1813. 1 Borr., p. 75.</p>
+<p>XV.— To Property of Absen tee.</p>
+<p>See ‘ Inheritance,’ No. 36.</p>
+<p>M AINTENANCE.</p>
+<p>A Hindu died possessed of no property, but leaving a widow, on his death she left the house of her father-in-law and went to reside at her father's house.</p>
+<p>Her father-in-law was not possessed of any ancestral property.</p>
+<p>Held, that she could not sue her father-in-law for a sum of money on account</p>
+<p>M eter Money Dassee, v. Kaseenatk of her maintenance. Mass. 2 B. L. R. f. b., p. 15.</p>
+<p>The widow of a Hindu who died before his father is entitled to food and raiment only. Bheelu, v. Phulchund. 3 Sel. Rep. p. 298; Shambullul, v. Pranhishna. 3 Sel. Rep. p. 44; Hemleta. 4 Sel. Rep. p. 25. Ujjalmuni, v. Joygopal. S.D. Cal. 1848, p. 4 9 1 ; lluro Soonclery Gupta, v. Arnold Gobind Sen. 1850, p. 422; Ramdlone Bhutdacharjee. S. E. Cal. 1852, p. 796 ; Shamasoondery Dabea, S. D. Cal. 1858; p. 1220; K/iudemoni Dabea, 2 W . R. p. 134; S/iama Soondery Dabea. G W . R. p. 3 7 ; 2 Macnaghten's H. L., Cases 2, 4, 8, 9, and 11; and Kahnalmoni Dassi, v. Bhobender Narain Mozoomdar. 2 Macn. H. L. p. 118.</p>
+<p>The support of a widow by her parents is optional. Should they refuse, her husband's heirs are bound to main­ tain her eyeu though she had not arrived at maturity at the time other husband's death. Mad. S. D. 1858, p. 154.</p>
+<p>The mother or grandmother is entitled to a share •when sons or grandsons divide the family estate between themselves; but she cannot be recognized until the division is actually made; she has no pre-existing right in the estate except that of maintenance.</p>
+<p>Shiv Dyal Tewary, v. Jodoo Math Teivary, 9 W* R. p. 62 ; Pran Koowar, v. Keder Singh. 1865. Dec. N. W . P. Rep. p. 31. 5. An illegitimate son of a Rajput or any of the three superior tribes, by a woman of the Sudra or other iuferioclass, is entitled to maintenance only. Pershad Singh, v. Ran Molfsree. 17th Dec, 1821, 3 Sel, Rep. p, 170.</p>
+<p>MARRIAGE.</p>
+<p>xxxvii</p>
+<p>Under the Hindu law, a wife who, without her husband’ s sanction, leaves him to live with her own family, has no right to ask maintenance from her husband.</p>
+<p>Kulleanessary Dabea, v. Dwarkanath Surma, 27th July 1866. 6 W . R. p. 115.</p>
+<p>A brother’s widow is only entitled to a separate main­ tenance out of ancestral property.</p>
+<p>Bramavarajm, v. Veilkamma. Mad. S. D., 1869, p. 272.</p>
+<p>MARRIAGE.</p>
+<p>The injunction of Menu that “ a man learned in the Veda” can only marry in the Bramha form, is only recom­</p>
+<p>A Sudnt is, therefore, com­ mendatory, and not imperative. petent to marry in that form, and sue his wife’s parents for the value of property left by his deceased wife.</p>
+<p>Shiva Rama Casia Pillay, v. Bay avail Pillaij.</p>
+<p>Mad. S. D. p. 44.</p>
+<p>The union of a Rajput with a Jilts who is Sudra, in mar­ riage is invalid.</p>
+<p>Even among the Jats, as a general rule, the marriage of the widow of a younger brother by an elder</p>
+<p>Gondhee and others, v. Hanuman Singh. is prohibited.</p>
+<p>12th May 1866. N. W. P. Rep. p. 175. 3. .The Hindu law makes no distinction between legiti­ mate children born of mothers of the same caste.</p>
+<p>Rajah Nugender Retrain, v. Ruglmnauth Narain Bey.</p>
+<p>S. H. Rep, p. 20.</p>
+<p>A marriage contract' to be valid must be made with</p>
+<p>Anvnd haul Bhuywandass, consent of parents on both sides. v. Tapcedas Prubhoodas,</p>
+<p>1 Borr., p. 16.</p>
+<p>Contract made by a brother with his mother’s consent for the marriage of bis sister, held valid and binding, Ruliyat, v. Madhowjee Panachand.</p>
+<p>2 Dorr., p. 739.</p>
+<p>According to the Hindu- law, a marriage-once solem­ nized by the ceremonies of Wagdun and'Luptapuddee can never be set aside, although the marriage may have been irregular-</p>
+<p><em>Scan pages 442–461 of the <a href="https://www.indianculture.gov.in/rare-books/title=Mitacshara_Vyavahara_Adhyay/nid=243129">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="guardian.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: GUARDIAN">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+GUARDIAN
+</div>
+</div>
+</a>
+<a href="partition.html" class="md-footer__link md-footer__link--next" aria-label="Next: PARTITION">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+PARTITION
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
