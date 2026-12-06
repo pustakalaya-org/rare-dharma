@@ -1,0 +1,754 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-dialoguesofbuddh00davi-text/lohiyapada-sutta.html">
+<link rel="prev" href="xi-kevaddha-sutta.html">
+<link rel="next" href="tevigga-sutta.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=0342bceaf1"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>13. LOHIYAPADA SUTTA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#131-lohiyapada-sutta" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+13. LOHIYAPADA SUTTA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Dialogues of the Buddha (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sacred-books-of-the-buddhists.html" class="md-nav__link">
+<span class="md-ellipsis">
+SACRED BOOKS OF THE BUDDHISTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="abbreviations.html" class="md-nav__link">
+<span class="md-ellipsis">
+ABBREVIATIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-to-the-digha-nikaya.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION TO THE DIGHA NIKAYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="digha-nikaya.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. DIGHA NIKAYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="i-brahma-gala-sutta.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. I. BRAHMA-GALA SUTTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ii-samana-pahala-sutta.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. II. SAMANA'PAHALA SUTTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ambattha-sutta.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. AMBATTHA SUTTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sonadanda-sutta.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. SONADANDA SUTTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="kutadanta-sutta.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. KUTADANTA SUTTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vi-mahali-sutta.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. VI. MAHALI SUTTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vii-culiya-sutta.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. VII. CULIYA SUTTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="viii-kassapa-sihanada-sutta.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. VIII. KASSAPA-SIHANADA SUTTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="potthapada-sutta.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. POTTHAPADA SUTTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="x-subha-sutta.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. X. SUBHA SUTTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xi-kevaddha-sutta.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. XI. KEVADDHA SUTTA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+13. LOHIYAPADA SUTTA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="lohiyapada-sutta.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+13. LOHIYAPADA SUTTA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#131-lohiyapada-sutta" class="md-nav__link">
+<span class="md-ellipsis">
+13.1 LOHIYAPADA SUTTA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="tevigga-sutta.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. TEVIGGA SUTTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-subjects-and-proper-names.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF SUBJECTS AND PROPER NAMES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-pali-words.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF PALI WORDS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="transliteration-of-oriental-alphabets.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRANSLITERATION OF ORIENTAL ALPHABETS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#131-lohiyapada-sutta" class="md-nav__link">
+<span class="md-ellipsis">
+13.1 LOHIYAPADA SUTTA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-13-lohiyapada-sutta">Chapter 13: LOHIYAPADA SUTTA<a class="headerlink" href="#chapter-13-lohiyapada-sutta" title="Permanent link">&para;</a></h1>
+<h2 id="131-lohiyapada-sutta">13.1 LOHIYAPADA SUTTA<a class="headerlink" href="#131-lohiyapada-sutta" title="Permanent link">&para;</a></h2>
+<p>One hath consented to come.'</p>
+<p>when</p>
+<p>Then</p>
+<p>Brahman, the the</p>
+<p>Lohi/'/C^a [226]</p>
+<p>his own passed, made night had ready at dwellingand and hard said sweet both food, soft, place</p>
+<p>' Come now, good</p>
+<p>Bhesika, go Bhesika the barber the Sama;^a Gotama staying, and on your where</p>
+<p>" It is time, arrival, announce the time to him, saying O Gotama, and the meal is ready." ' Very well,</p>
+<p>Bhesika the barber in assent</p>
+<p>Sir,' said the Brahman;</p>
+<p>and the words of LohlMs.</p>
+<p>did even as he had been enjoined. And the Exalted One, who had robed himself early robed, and early morning, went carrying his the bowl with him, with the brethren of the Order, towards Salavatika.</p>
+<p>the barber walked, 8. Now, as he</p>
+<p>Bhesika went,</p>
+<p>And he said the Exalted One. step by step, behind to him</p>
+<p>' The has occurred wicked opinion following</p>
+<p>" Suppose that a Sama;^a or Lohi/6/{'a the Brahman to some good state (of a Brahma;^a have reached up</p>
+<p>For tell no one else about mind), then he should what can one man do for another ?</p>
+<p>others tell would be like the man who, having broken through an old bond, should entangle himself in a new one.</p>
+<p>Like</p>
+<p>(desire to declare to others)</p>
+<p>say, is this that, if the Exalted One</p>
+<p>'Twere well. Sir, a form of lust."</p>
+<p>For what can one would disabuse his mind thereof. man do for another ?</p>
+<p>' That may well be, Bhesika, that may well be.'</p>
+<p>9. And</p>
+<p>Exalted One went the the</p>
+<p>[227] dwelling-place of LohWca. the Brahman, and sat down</p>
+<p>And the prepared him.</p>
+<p>Lohi/'/'a the seat for satisfied the Order, with the Buddha at Brahman its his own hand, with sweet food both hard head, with is clear from this expression that Bhesika was already a follower of the new teaching.</p>
+<p>And when the and soft, until they refused any more. Exalted One had finished his meal, and had cleansed the bowl and his hands, Lohi/'/§a the Brahman brought</p>
+<p>And to him, thus a low seat and sat down beside him. seated, the Exalted One spake as follows it true, what they say,</p>
+<p>Lohi/^/^a, that the following wicked opinion has arisen in your mind</p>
+<p>[and he set forth the opinion as above set forth] ? ' That is so, Gotama.'</p>
+<p>' Now what think you,</p>
+<p>Are you not</p>
+<p>LohiZ'/J-a ? established at Salavatika ?</p>
+<p>' Yes, that is so, Gotama.'</p>
+<p>' Then suppose,</p>
+<p>Lohi/'/'a, one were to speak thus " Lohi/'/'a the Brahman has a domain at Salavatika.</p>
+<p>and revenue the him Let alone enjoy the all all allowing nothing to anybody produce</p>
+<p>Salavatika,</p>
+<p>Would the utterer of that speech be a dangerelse the men who in dependence maker as touching live upon you, or not ?</p>
+<p>' He would be a danger-maker, Gotama ?</p>
+<p>' And making that danger, would he be a person who sympathised with their welfare, or not ?</p>
+<p>'He would not be considering their welfare, Gotama.'</p>
+<p>' And not considering their welfare, would his heart stand fast in love toward them, or in enmity ?</p>
+<p>' In enmity, Gotama.'</p>
+<p>' But when one's heart stands fast in enmity, is that unsound doctrine, or sound ?</p>
+<p>is unsound doctrine, Gotama.'</p>
+<p>' Now if a man hold unsound doctrine,</p>
+<p>Lohi/^/'a, will be his that one of two future births lot, declare either purgatory or rebirth as an animal.'</p>
+<p>II. 'Now what think you, Loh'dVca?</p>
+<p>Is not</p>
+<p>[228]</p>
+<p>in possession of Kasi and King</p>
+<p>Pasenadi of Kosala Kosala</p>
+<p>' Yes, that is so, Gotama.'</p>
+<p>' Then suppose,</p>
+<p>Lohi/'/C^a, one were to speak thus " King Pasenadi of Kosala in possession of Kasi the revenue and</p>
+<p>Let him and enjoy</p>
+<p>Kosala.</p>
+<p>all all the produce of Kasi and Kosala, allowing nothing to</p>
+<p>Would the utterer ot that speech be a anybody else." dano-er-maker as touching- the men who live in dependence on King Pasenadi of Kosala—both you yourself and others—or not ' He would be a danger-maker, Gotama.' ' And making that danger, would he be a person who sympathised with their welfare, or not ?</p>
+<p>' He would not be considering their welfare, Gotama.'</p>
+<p>' And not considering their welfare, would his heart stand fast in love toward them, or in enmity ?</p>
+<p>' In enmity, Gotama.'</p>
+<p>* But when one's heart stands fast in enmity, is that unsound doctrine, or sound ?</p>
+<p>* It is unsound doctrine, Gotama.'</p>
+<p>' Now if a man hold unsound doctrine,</p>
+<p>Lohi/'/^a, will be declare that one of two future births his lot, either purgatory or rebirth as an animal.</p>
+<p>'So then. Lohi/'/6a, you admit that he who</p>
+<p>12 and 14. should say that you, being in occupation of Salavatika, the revenue and yourself enjoy should therefore all produce thereof, bestowing nothing on any one else and he who should say that King Pasenadi of Kosala, being in power over Kasi and Kosala, should therefore revenue and produce himself enjoy the thereof, bestowing nothing on any one else—would be making all danger for those living in dependence on you or for in dependence upon the those, you and others, living</p>
+<p>And thus make those who danger for King.</p>
+<p>that</p>
+<p>And others, must be wanting in sympathy for them. that the man wanting in sympathy has his heart set</p>
+<p>And that to have one's heart set fast fast in enmity. in enmity is unsound doctrine</p>
+<p>1 5. 'Then just so, Lohi/'/'a, he who should say:</p>
+<p>and " Suppose a Sama/^a or a Brahma//a to have reached</p>
+<p>(of mind), then should he up to some good state tell</p>
+<p>For what can one man do for no one else about tell others would be like the man who, another ? having broken through an old bond, should entangle himself in a new one.</p>
+<p>is this desire</p>
+<p>Like say, that,</p>
+<p>; "—[229] just is a form of lust to declare to others, SO he, who should say thus, would be putting obstacles in the way of those clansman who, having taken upon the Doctrine and Discipline forth by themselves set have HIm-who-has-won-the-Truth, attained great therein—to the conversion, distinction fruit for fruit of once returning, or instance, or the to the or even to Arahatship^-he fruit of never returning, in the way of those who would be putting obstacles are bringing to fruition the course of conduct that will heaven</p>
+<p>But lead rebirth states bliss their way he would putting out obstacles sympathy for their welfare</p>
+<p>; being out of sympathy for heart would become their welfare established his</p>
+<p>; and when one's heart Is established In enmity, enmity</p>
+<p>Now</p>
+<p>If a man hold unsound that is unsound doctrine.</p>
+<p>that one of two doctrine, declare future</p>
+<p>Lohi/^z&amp;a, births will be his lot, either purgatory or rebirth as an animal</p>
+<p>16. 'There are these three sorts of teachers [23o] In the world, Lohi/^/('a, who are worthy of blame.</p>
+<p>And whosoever should blame such a one, his rebuke would be justified, in accord with the facts and the truth, not</p>
+<p>What are the three improper.</p>
+<p>' In the first place, hohli'^a., there</p>
+<p>Is a sort of teacher who has not himself attained to that aim of Sama;/aship his home and adopted for the sake of which he left</p>
+<p>Without havlngf himself attained to the homeless life. it he teaches a doctrine (Dhamma) to his hearers, say-</p>
+<p>"This Is good for you, this will make you happy." ing: Then those hearers of his him, nor neither listen his words, nor become give ear heart stedfast their own their knowledge thereof;</p>
+<p>they go through</p>
+<p>Such way, apart from the teaching of the master. a teacher may be rebuked, setting out these facts, and<sup id="fnref:p325-1"><a class="footnote-ref" href="#fn:p325-1">1</a></sup> adding: "You are like one who should make advances to her who keeps repulsing him, or should embrace her who turns her face away from him.</p>
+<p>that, do</p>
+<p>Like is this lust of yours (to go on posing as a teacher say, of men, no one trust you heeding, they since not). For what, then, can one man do for another ? ' This, the of teacher sort the</p>
+<p>Lohi/'/'a, first</p>
+<p>And whosoever should blame world worthy of blame.</p>
+<p>his rebuke would be justified, such a one, in accord with the facts and the truth, not improper.</p>
+<p>'In the second place,</p>
+<p>Lohi/6/'a, there is a sort of teacher who has not himself attained that aim his home Sama/^aship for the sake of which he left and adopted the homeless</p>
+<p>Without having himlife.</p>
+<p>it he teaches a doctrine to his hearers, self attained to will make you</p>
+<p>"This is good for you; saying:</p>
+<p>that</p>
+<p>And to him happy."</p>
+<p>[23l] they his disciples listen give ear to his words they become stedfast in heart by their understanding what and they go not is said their own way, apart from the teaching of the master. Such a teacher may be rebuked, setting out these facts</p>
+<p>" You are like a man who, neolectine his and addino^ own field, should take thought to weed out his neigh-</p>
+<p>Like that, do bour's is this lust of yours</p>
+<p>I say, field. (to go on teaching others when you have not taught man</p>
+<p>For one what, can yourself).</p>
+<p>then, for another ?</p>
+<p>' This, is the second sort of teacher in the</p>
+<p>Lohi/{'/'a,</p>
+<p>And whosoever should blame world worthy of blame.</p>
+<p>his rebuke would be justified, such one, in accord with the facts and the truth, not improper.</p>
+<p>' And again, Lohi/vJ'a, in the third place, there of teacher who has himself attained that sort aim of Sama/zaship for the sake of w'hich he his left home and adopted the homeless</p>
+<p>Having himself life.</p>
+<p>it, he teaches the attained doctrine to his hearers, saying: "This is good for you, that will make you happy." But those hearers of his neither listen to him, nor give ear to his words, nor become stedfast in heart through they go their own way, apart understanding thereof;</p>
+<p>Such a teacher may from the teaching of the master.</p>
+<p>\: "You be rebuked, setting out these facts, and adding a man who, having broken through an are hke old bond, should entangle himself in a new one.</p>
+<p>Like that, is this lust of yours (to go on teaching when</p>
+<p>I say,</p>
+<p>For what, you have not trained yourself to teach). then, can one man do for another ? ' This, hohWca, sort of teacher In the is the third</p>
+<p>And whosoever should blame world worthy of blame.</p>
+<p>his rebuke would be justified, in accord such a one,</p>
+<p>And these, with the facts and the truth, not improper.</p>
+<p>teachers of which are the three sorts of LohiZ'/('a, spoke.'</p>
+<p>19. And when he had thus spoken, LohiZ'/'a [232, 233] the Brahman spake thus to the Exalted One ' But</p>
+<p>Gotama, any teacher not sort there, worthy of blame in the world ? ' Yes, Lohi/'/^a, there is a teacher not worthy, in the world, of blame.' ' And what sort of a teacher, Gotama, is so ? [The answer the words of the exposiout above the</p>
+<p>Sama;^;Ia-phala, as tion set follows:—</p>
+<p>1. The appearance of a Tathagata (one who won the truth), his preaching, the conversion of his adoption of the homeless a hearer, state. (Above, pp.</p>
+<p>2. The minor details ofme re morality that he practises.</p>
+<p>(Above, pp. 57, 58.)</p>
+<p>3. The Confidence of heart he gains from this practice.</p>
+<p>(Above, p.</p>
+<p>' Guarded 4. The paragraph on is the door of</p>
+<p>(Above, pp. his Senses.'</p>
+<p>79, 80.)</p>
+<p>5. The paragraph</p>
+<p>'Mindful and</p>
+<p>Self-possessed.'</p>
+<p>(Above, pp. 80, 81.)</p>
+<p>6. The paragraph</p>
+<p>Simplicity life, being content with</p>
+<p>(Above, p. 81.)</p>
+<p>little.</p>
+<p>7. The paragraphs on Emancipation from the Five Hindrances—covetousness, ill-temper, laziness, worry, and perplexity.</p>
+<p>(Above, pp. 82-^84.) 8. The paragraph on the Joy and Peace that, as a result of this emancipation, fills his whole being.</p>
+<p>(Above, p. 9. The paragraphs</p>
+<p>Four</p>
+<p>Raptures the</p>
+<p>(Above, pp. 84-86.) (G/ianas).</p>
+<p>10. The paragraphs the</p>
+<p>Insight arising from Knowledge</p>
+<p>(the knowledge of the</p>
+<p>First Path).</p>
+<p>(Above, pp. 86, 87.)</p>
+<p>11. The paragraphs on the Realisation of the Four</p>
+<p>Noble</p>
+<p>Truths, the destruction the lust, delusions, becomings, and Intoxications ignorance—and the attainment of Arahatship. (Above, pp. 92, 93.) The and throughout refrain the closing paragraph is:]</p>
+<p>' And whosoever under the teacher</p>
+<p>Lohi/'Z'a, whom the attains distinction excellent disciple</p>
+<p>Lohi/t'/6a, is a teacher not open to blame as that that,</p>
+<p>And whosoever should blame such a the world. one, his rebuke would be unjustifiable, not in accord truth, without good either with the facts or with the ground.'</p>
+<p>78. And when he had thus spoken, [234]</p>
+<p>Lohi/'/('a the Brahman said to the Exalted One a man had</p>
+<p>Gotama, caught hold</p>
+<p>'Just, a man, falling over the precipitous edge of purgatory, by the hair of his head, and lifted him up safe back on the firm land—^just so have</p>
+<p>I, on the point of falling lifted back on to the land by the into purgatory, been excellent, O Gotama, venerable Gotama.</p>
+<p>Most are the words of thy mouth, most</p>
+<p>Just as excellent! a man were to set up what has been thrown down, or were to reveal what has been hidden away, or were to point out the right road to him who has gone astray, or were to brino- a lioht into the darkness so that those who had eyes could see external forms—^just even so in many a truth been made known has to me, the</p>
+<p>^ U/araw</p>
+<p>See</p>
+<p>'isesa.m adhiga&gt;C'X7zati.</p>
+<p>instance</p>
+<p>Sa/z^yuita for</p>
+<p>154, 5-</p>
+<p>And</p>
+<p>Gotama.</p>
+<p>venerable the even figure, betake myself to the venerable Gotama as my guide,</p>
+<p>May the venerable to the Doctrine, and to the Order, Gotama accept me as one who, from as a disciple this day forth as long as life endures, has taken him as his ofuide</p>
+<p>Here ends the Lohi/'/'a Suttanta.</p>
+<p>TEVIGGA SUTTA.</p>
+<p>is the only Suttanta, among the This translated thirteen in which the discourse does not lead up this volume,</p>
+<p>BraJnna Arahatship.</p>
+<p>only the so-called leads Vihdras—the supreme conditions—four states of mind held result, after death, in a in the heavenly worlds of rebirth it—the</p>
+<p>Why Brahma.</p>
+<p>Buddhist being Arahatship, ideal all—that which leads to no this lower ideal is thus rebirth suddenly introduced ? It would seem that the particular point here discussed was regarded as so important that it could scarcely be out.</p>
+<p>left And when we highest teaching current that the recollect before the Buddha, and still preserved in the pre-Buddhistic with Brahma Upanishads, was precisely about union may, without much danger explain the position error, series of dialogues by this Suttanta by the occupied in the was here the supposition that deliberately inserted Buddhist answer to the Upanishad this respect theory. is noteworthy that the neuter Brahman is quietly ignored.</p>
+<p>is quite in accordance with the method of the Suttantas. That is in them often represented as using, in his own The Buddha sense, words familiar to his interlocutors in a different sense.</p>
+<p>I am The</p>
+<p>Brahman aware, neuter entirely far unknown in the Nikayas, and of course the Buddha's idea of Brahma, in the differs widely from that masculine, really the Upanishads.</p>
+<p>the Buddhist There that nothing belief original man's habit of mind at the time of his death would determine, save only in the one case of the Arahat, the nature of his</p>
+<p>Indian—not exclusively Buddhist rebirth.</p>
+<p>The held by non-theory.</p>
+<p>Buddhist texts represent time, and Buddhists, and already long before the Buddha's</p>
+<p>And as accepted by all as a matter of course.</p>
+<p>is even not</p>
+<p>I have pointed out elsewhere, exclusively</p>
+<p>Indian. ascribed by Plato</p>
+<p>The essentially Buddhist</p>
+<p>Socrates^. parts of the theory are three.</p>
+<p>In the first place, the choice of the particular details they held to such a habit essential mind as would lead to rebirth in the Brahma-worlds secondly,</p>
+<p>' soul there was really any not their doctrine that</p>
+<p>; and ideal was reborn that the highest not thirdly, reborn at all (even only once, and into union with Brahma). The 6"ataka commentary in numerous passages states that the four Brahma Viharas were practised, long before the time of the rise of Buddhism, by the sages of old.</p>
+<p>I have not found</p>
+<p>Nikayas and most such statement the</p>
+<p>6'ataka commentator probable therefore that the ante-</p>
+<p>However this dating the particular meditations in question. may they remained, throughout long the history</p>
+<p>They are Buddhism, an essential part of Buddhist practice. even mentioned in the 6^ataka Mala, a work usually supposed to be Mahayanist, and dated about a thousand years later</p>
+<p>They are well known to-day in Burma, than the Buddha^.</p>
+<p>And interesting to know Siam^ and it would</p>
+<p>Ceylon. whether they still form a part of the regulated meditations are known by Buddhists which</p>
+<p>Thibet, practised</p>
+<p>But they have not been found in any China, and</p>
+<p>Japan. Indian book not a Buddhist work, and are therefore almost</p>
+<p>Even certainly exclusively Buddhist.</p>
+<p>the most determined anti-Buddhist must admit the beauty of the language (in spite</p>
+<p>§§ 76-78), the subtle depth of the ideas, and of its repetitions from the great value of the the point of view practice</p>
+<p>He would probably rejoin, and with ethical self-training.</p>
+<p>are met similar sentiments truth, that with other</p>
+<p>(post-</p>
+<p>But Buddhistic)</p>
+<p>Indian books.</p>
+<p>one thing give views, and expression passages such isolated quite another to have selected just these four as the four cornerstones of habitual endeavour. It should be recollected that the argument here is only an argiimentum ad homincni.</p>
+<p>If you want union with Brahma not want—this you had much the way which better attain to ^ Phaedo 69.</p>
+<p>is given in my<sup id="fnref:p331-1"><a class="footnote-ref" href="#fn:p331-1">2</a></sup></p>
+<p><em>Scan pages 322–331 of the <a href="https://archive.org/details/dialoguesofbuddh00davi">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p325-1">
+<p>Who are making heavenly embryos ripe for rebirth Literally heavenly states.' ^ Paragraphs</p>
+<p>are repeated of the case put about Pasenadi,</p>
+<p>12, 13 king of Kosala.</p>
+<p>translation both</p>
+<p>cases</p>
+<p>are</p>
+<p>included</p>
+<p>the</p>
+<p>the beginning of [Skt.] 12,&#160;<a class="footnote-backref" href="#fnref:p325-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p331-1">
+<p>Hibbert Lectures,'</p>
+<p>The</p>
+<p>full context Appendix</p>
+<p>viii. In the well-known story of the Bodhisattva giving his body to feed a tigress (No.</p>
+<p>i, verse See the remarks above on p. 206.&#160;<a class="footnote-backref" href="#fnref:p331-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="xi-kevaddha-sutta.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 12. XI. KEVADDHA SUTTA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+12. XI. KEVADDHA SUTTA
+</div>
+</div>
+</a>
+<a href="tevigga-sutta.html" class="md-footer__link md-footer__link--next" aria-label="Next: 14. TEVIGGA SUTTA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+14. TEVIGGA SUTTA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
