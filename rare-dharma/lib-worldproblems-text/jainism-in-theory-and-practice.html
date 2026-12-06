@@ -1,0 +1,962 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-worldproblems-text/jainism-in-theory-and-practice.html">
+<link rel="prev" href="comparative-antiquity-of-jainism.html">
+<link rel="next" href="some-misconceptions.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=0342bceaf1"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>18. JAINISM IN THEORY AND PRACTICE - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#181-jainism-in-theory-and-practice" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+18. JAINISM IN THEORY AND PRACTICE
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Jainism and World Problems (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="jainism-and-world-problems.html" class="md-nav__link">
+<span class="md-ellipsis">
+JAINISM AND WORLD PROBLEMS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+TABLE OF CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="jainism-and-world-problems-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+JAINISM AND WORLD PROBLEMS (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ahimsa-as-the-key-to-world-peace.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. AHIMSA AS THE KEY TO WORLD PEACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-four-ashram-as.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE FOUR ASHRAM AS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ahimsa-as-the-key-to-world-peace-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. AHIMSA AS THE KEY TO WORLD PEACE (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ideals-for-a-new-world-order.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. IDEALS FOR A NEW WORLD ORDER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="how-may-man-master-fear.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. HOW MAY MAN MASTER FEAR?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-need-for-the-jaina-doctrine-in-the-world-of-to-day.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. THE NEED FOR THE JAINA DOCTRINE IN THE WORLD OF TO-DAY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-five-labdhis.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. THE FIVE LABDHIS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-equipment-of-will.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. THE EQUIPMENT OF WILL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="jain-a-doctrine-of-ahimsa.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. JAIN A DOCTRINE OF AHIMSA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="some-observations-as-to-food-or-saint-s.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. SOME OBSERVATIONS AS TO FOOD OR SAINT'S
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="evolution.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. EVOLUTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="renunciation-of-yoga.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. RENUNCIATION OF YOGA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-idea-of-goo-in-ja1n18m.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. THE IDEA OF GOO IN JA1N18M
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-indian-problem.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. THE INDIAN PROBLEM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="jainism-as-the-common-platform.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. JAINISM AS THE COMMON PLATFORM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="international-peace.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. INTERNATIONAL PEACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="comparative-antiquity-of-jainism.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. COMPARATIVE ANTIQUITY OF JAINISM
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+18. JAINISM IN THEORY AND PRACTICE
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="jainism-in-theory-and-practice.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+18. JAINISM IN THEORY AND PRACTICE
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#181-jainism-in-theory-and-practice" class="md-nav__link">
+<span class="md-ellipsis">
+18.1 JAINISM IN THEORY AND PRACTICE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="some-misconceptions.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. SOME MISCONCEPTIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="should-we-kill.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. SHOULD WE KILL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vegetarianism-and-health.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. VEGETARIANISM AND HEALTH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-measure-of-all-embracing-knowledge.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. THE MEASURE OF ALL-EMBRACING KNOWLEDGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="reviews.html" class="md-nav__link">
+<span class="md-ellipsis">
+REVIEWS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="correspondence.html" class="md-nav__link">
+<span class="md-ellipsis">
+CORRESPONDENCE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#181-jainism-in-theory-and-practice" class="md-nav__link">
+<span class="md-ellipsis">
+18.1 JAINISM IN THEORY AND PRACTICE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-18-jainism-in-theory-and-practice">Chapter 18: JAINISM IN THEORY AND PRACTICE<a class="headerlink" href="#chapter-18-jainism-in-theory-and-practice" title="Permanent link">&para;</a></h1>
+<h2 id="181-jainism-in-theory-and-practice">18.1 JAINISM IN THEORY AND PRACTICE<a class="headerlink" href="#181-jainism-in-theory-and-practice" title="Permanent link">&para;</a></h2>
+<p>is a simple scientific standpoint.</p>
+<p>substance.</p>
+<p>It is it is partless ; since what is destitute of parts immortal because cannot and broken or destroyed, consequently, eternal.</p>
+<p>Among the attributes of the soul, two are very important knowledge and bliss or happiness. Knowledge or intelligence</p>
+<p>The soul is really only a function of soul-substance.</p>
+<p>and through.</p>
+<p>of knowonly</p>
+<p>Fulness intelligence through ledge is really a characteristic of the soul.</p>
+<p>The soul-substance is also blissful by nature, so that the is Existence, Consciousness and Bliss. soul</p>
+<p>The soul, then, isendowed with Immortality, Omniscience and Bliss.</p>
+<p>These are really the most highly valued of Divine is its own Cod</p>
+<p>Hence, the soul qualities.</p>
+<p>But how is it that the soul in present condition is just its and misery, and only a bundle of ungodliness, pow'crlessness not a God ?</p>
+<p>The answer is</p>
+<p>Divinity owing to robbed that it is its physical body)</p>
+<p>influence of Flesh is to say,</p>
+<p>(that The body is the enemy of the soul, and the source of misfortune, ill-luck and damnation to it.</p>
+<p>Separated from the body, it is anything but a God it is a God ; associated with</p>
+<p>The soul does not, therefore, find anything in the physical assuming that to its maker, it has a body to be thankful for maker of its form and substance.</p>
+<p>How is, and perpetuated and body then, the preserved made? The answ'er is that our Karmas modify our wills (*.«., itself is a summation of disposition or character), and the</p>
+<p>These are occupied with certain subtle in life forces. moving of the hands, the feet, etc. After death they accompany the soul and form and imparting take part in shape to the</p>
+<p>The body is determined by the bodily limbs.</p>
+<p>type type of the will, and because itself is the product of the will Karinas, future incarnation {form etc.) of the therefore, is determined by Karma, in the hnal analysis. soul</p>
+<p>We must, then, destroy tiie body if we are to completely, attain to Godhood.</p>
+<p>But the body is the effect of the activity of the will, and wilt be formed again and again so long as the a body and bodily to matiufacture will is in existence, itself</p>
+<p>The will has, then, to be killed body limbs.</p>
+<p>out before the can be expected to leave the soul alone.</p>
+<p>How</p>
+<p>By complete detachis the will to be out?</p>
+<p>killed ment- from the body, since the will is only interested tire and bodily concerns. body</p>
+<p>Disregard the body', and the will IS got rid of, which, in speedily put an end turn, will its Ihc body itself.</p>
+<p>The ignorant man if he were only looks upiin himself as</p>
+<p>The the body, and nothing more or oilier the body.</p>
+<p>than enlightened householder</p>
+<p>(layman)</p>
+<p>to be a believes himself above, and and distinct from the soul, as defined separate body of matter.</p>
+<p>But he involved in the intoxicating still delusions of the senses, and regards the body as an instrument t he saint upon the body as his of (sensual) pleasure, looks sole enemy in the world, and does his destroy best Right Faith, Right Knowledge and</p>
+<p>Right Conduct, taken</p>
+<p>Freedom and Bliss and the constitute gether, the path Fulness of Knowledge, i.e., Omniscience !</p>
+<p>The narrow space of an article like this will not admit of my going into the conduct that rules of are destructive and the the will body.</p>
+<p>it to say that severe Tapas-</p>
+<p>Suffice chitraiia</p>
+<p>(asceticism)</p>
+<p>needed accomplish that highly</p>
+<p>The desirable end.</p>
+<p>layman observe just tries certain minor vows but the saint’s austere, and v'ows are strictly fully calculated establish his over control three all channels of activity, namely, the mind, speech and the body.</p>
+<p>Kigtit Conduct when perfected leads to the acquisition of</p>
+<p>The soul freed from the bodily Omniscience and true Bliss.</p>
+<p>those who have imprisonment also becomes immortal.</p>
+<p>All attained to perfeclion have become immortal, omniscient and they are now blissful, and the topmost part of the living at them there are and</p>
+<p>Gods.</p>
+<p>Besides universe as full, perfect</p>
+<p>And just because can be no other gods.</p>
+<p>(hey are Gods, they destinies of men or the affairs of the do not meddle with the world, and neither create nor destroy any one.</p>
+<p>system expected to be able to</p>
+<p>Naturally, practical list of the names of those who have benehted by its furnish a many</p>
+<p>Knd</p>
+<p>Jainism of persons wluj doctrine.</p>
+<p>lists have become Gods by following with a wealth its teachings, detail in every case. of biographical was first preached by Kisliablia</p>
+<p>Jainism cycle</p>
+<p>Ihis even acknowledged by Hinduism. Deva whose historicity As a science, however, Jairiism all sciences are is eternal</p>
+<p>; for lost and recovered though might they eternal, really one knew men.</p>
+<p>and again again scientific helore the time of Rishablia Deva doctrine salvation the present cycle of time.</p>
+<p>all religions, and charactis the most tolerant jainism love and mercy in the highest degree.</p>
+<p>Complete erized harmony found between lainism, Hinduism, prevail Muhammadanism, when properly</p>
+<p>Christianity, interetc., seem preted, and the differences whidr, at sight, first very great and insurmountable, are really found to be existing and only on the surface.</p>
+<p>truly, the</p>
+<p>Jainism thus, really reconciler of conflict and dispute among religions.</p>
+<p>It shows the same (scientific) Siddhanta (Philosophy), the same spiritual culture to be the groundwork and basis of all rational religions.</p>
+<p>Jainism lavs great stress on the study' of soul nature, that the Psychology of the soul ts the i&gt;iie sure</p>
+<p>; for say, means of acquiring and one’s own strengthening faith and the Self from the clutches of Divinity, also freeing Matter, in other words, of accomplishing one’s Salvation,</p>
+<p>We are familiar with the and conception the Jttana Karma Indriyas, that is to say, the sensory-motor system or organism, modern</p>
+<p>But that is not enough terminology.</p>
+<p>we must also know the why for our requirements and the working of the senses and the mechanism wherefore of self-initiated movements.</p>
+<p>1 shall now describe as the Jaina view as possible briefly reference to the above matters, and the bearing things of them on the subject which of Release</p>
+<p>[Nirvana), Ideal to be attained.</p>
+<p>To begin with sense perception, which the function of the Jnanendriyas known quite well</p>
+<p>(senses), that the senses merely instruments for the mind, themselves are how but precisely perception achieved involved in much obscurity and systems indefiniteness in different nothing can that explanation like satisfactory from them, modern tained science actually declaring</p>
+<p>The view problem.</p>
+<p>insoluble</p>
+<p>Jaina that knowledge and which comes through excitation the same thing they differ most materially. senses are not The excitation [stimulus) is matter or energy some form perception a state of consciousness.</p>
+<p>other</p>
+<p>States of consciousness are devoid colour, smell, weight, taste, measurement and the other though material they qualities,</p>
+<p>The idea such and represent qualities all material things. of boiling water is not hot nor that ice cold.</p>
+<p>itself, a bulky heavy thing outside in the world, but the ship knowledge or idea</p>
+<p>(or thought)</p>
+<p>ship bulky neither</p>
+<p>What nor heavy happens perception simply itself.</p>
+<p>when the excitation from reaches this:</p>
+<p>object, perceptive centres of the brain (through the sense organs and the nerves of sensation connected with merely gives when a corresponding idea is roused from a state knock, of dormancy in the Soul, and comes the llimelight into again consciousness.</p>
+<p>into of torpor as lapses state</p>
+<p>You create knowledge cannot withdrawn. the sfimtilns is hyany and you cannot transform into conceivable process knowledge which, already excitation stated itself, is only matter or energy in a particular form. above, dormant</p>
+<p>Knowledge and ideas</p>
+<p>All soul.</p>
+<p>lie one and soul are just two words same for thing</p>
+<p>When is released from the bondage of soul in reality.</p>
+<p>full store of knowledge is able to remain constantly flesh its other words, in the slate of manifestation.</p>
+<p>Released Soul is Omniscient.</p>
+<p>Karma-indriyas</p>
+<p>(motor organs) are the hands, the</p>
+<p>Tlie feet, the mouth and the like, which are well known.</p>
+<p>Connecand Kanna-itidnyas a.rc established tions between the and through perception.</p>
+<p>child perceives a thing longs</p>
+<p>His him experiment with carry legs and mouth hands hold then lay determines and from most value utility practically selfish thus opened out in the nervous view.</p>
+<p>path point which the perception becomes matter of the brain, ihrougli with performed in connection associated action that connection, with established with</p>
+<p>Tl)is first much labour tends to become automatic and with effort,</p>
+<p>When subsequent has happened, every repetition.</p>
+<p>this stimulus is made through incoming response well-set in motion independently established connections that are</p>
+<p>Such responses are termed reflex actions.</p>
+<p>But volition. the ego retains the power of control over all automatisms, and may regain it by dint of effort.</p>
+<p>Words, too, become connected with motor mechain the brain by the objects that they represent. nisms set They become capable of setting appropriate bodily thus</p>
+<p>The same is the case actions themselves.</p>
+<p>with thought. When the word ‘cliuculate’</p>
+<p>is pronounced within the hearing of a person who docs not understand it, there is no characternow</p>
+<p>Let him iiis organism. istic reaction told meaning of the word, and we shall iind that he reacts to word in the same manner as he thought did sweetmeat, or the sweetmeat</p>
+<p>Suchpatiis or connections itself. are probably made through the front portion brain, the cortex.</p>
+<p>with the growth of and</p>
+<p>Simultaneously the associations great changes inter-connections of the patlis brain, and the constitution personality take place in will back nerves.</p>
+<p>Personality systemand ranged individual's likes atisation dislikes, means</p>
+<p>This round bodily regard that for self.</p>
+<p>body ego sole cause the conviction that the and sentiments organization growtii into</p>
+<p>'I’lie pure soul has no likes and dislikes for the personality.</p>
+<p>hence</p>
+<p>Right when</p>
+<p>Faith senses; objects foundation of aetjuired by the personality individual, the loosened, andean never here-established perfectly again. Right and keeps on under-</p>
+<p>Right Knowledge is an ally of</p>
+<p>Faith, more every more and mining the foundation oi personality</p>
+<p>Right Action, or Conduct, which really consists in the day.</p>
+<p>outside world and in of attention from withdrawal its being turned inside on to the Kingdom of Divinity of the Soul completely overthrows the structure itself, finally, one day</p>
+<p>This personality and all—of lower ego.</p>
+<p>Release in</p>
+<p>This is all connections are broken off with the flesh. which why</p>
+<p>Right</p>
+<p>Right</p>
+<p>Faith, taught</p>
+<p>Jainism that together, hut not Knowledge and</p>
+<p>Right</p>
+<p>Conduct, taken path to Salvation. singly, constitute the</p>
+<p>Ill between man</p>
+<p>The main difference and animal consists in respect of the power os the former to resist temptation and the appeal to appetites which the animals are not able to do. This enables man to substitute a deliberately chosen response</p>
+<p>Lower tor the automatic or reflex action.</p>
+<p>animals are not</p>
+<p>; but some able to do this do so in a ot the higher animals</p>
+<p>Chakra manner, limited</p>
+<p>TJiere nereoiis</p>
+<p>(plexus) of</p>
+<p>(in the spinal column and eight petals in the ‘Viearl’</p>
+<p>in a line till? heart), which personality and with the seal will.</p>
+<p>so many</p>
+<p>‘petals' of the plexus stand functions of for 'I'he them are intended connect the conscious life.</p>
+<p>P'ive senses and the will, the sixth is for connecting the words and thought with actual perceptions, one is for motor mechanisms and one</p>
+<p>Lower animals not for creative imagination.</p>
+<p>‘ Lotus of the</p>
+<p>Heart,’ and live possess this abject slavery</p>
+<p>The Ingher animals are able, to some extent, to the senses. to make use</p>
+<p>Thought and of Ibis instrument</p>
+<p>Heflection rrt but man's power in this regard he wishes to is very great, make use of</p>
+<p>Whether one full, the advantage is able to utilize, to the placed m his reach by human birth, depends upon his ability to overcome the opposition of the forces of his karma.</p>
+<p>There are eight principal kinds of karmas, which all arise from the spirit and study our sensory-motor union of matter.</p>
+<p>If vve organism we find that man is not able to enjnv,</p>
+<p>(1) the innate unlimited knowledge, and unlimited perception pure</p>
+<p>Soul should which</p>
+<p>* possess.</p>
+<p>This us two of the forces of katma, namely, those gives termed Jnanavarniya, and obstruct knowledge, those that</p>
+<p>The percepUtm, termed</p>
+<p>Darshanavarniya. that obstruct embodied soul is also lacking in respect of the natural energy which is simply in the case of the</p>
+<p>Perfect irresistible</p>
+<p>Soul. We thus force, named have a</p>
+<p>Antaraya third obstructing which</p>
+<p>The fourth that intervenes (literally, interferes). great obstructive force is that which prevents the acquisition</p>
+<p>Faith, and which, after its of Right intervenes acquisition,</p>
+<p>This is known as Alohaniya, and sully conduct. to tarnish that is delusion, since throuj»li the delusions of prejudice and the passions we are unable to acquire live</p>
+<p>Right P'aith.</p>
+<p>the above are the obstructive forces of karma which are</p>
+<p>In addition to these we have four other classes of four kinds. of kar7nas, which are bound up</p>
+<p>These in the flesh.</p>
+<p>aie the forces which (1) regulate the experiences of pleasure and pain, (2) organize the body and the bodily limbs,</p>
+<p>{-J) determine the longevity of the body, and iix the status, that is to say, descent, lineage,</p>
+<p>All the above forces are of the soul.</p>
+<p>etc., the effect of the union of soul and matter, since a pure Soul is absolutely rid of them, and matter is devoid of them. Their sub-divisions are many, but necessary to enumerate is not them here.</p>
+<p>These forces of karma have (o be rlestroyed before Release and Nirx’ana can be .attained but they are easily got rid of by means of Right</p>
+<p>Conduct, in with Faitli and conjunction Knowledge of the right sort, as already shown.</p>
+<p>jainism teaches action of an every kind that with embodied living being there flows a subtle invisible material, known as harma I'argana {karmic molecules), into his soul. This material goes to clog the the proper functioning soul substance, and is in the nature of undesirable clog</p>
+<p>Hence, so long as the soul remains encumbered with it cannot come this foreign load, into the realization its natural Perfection and</p>
+<p>Divinity.</p>
+<p>The effect of Right Conduct is the stoppage fresh influx of matter into the soul</p>
+<p>; and when this is effected matter already in union with the ego can be got rid of easily with Self-contemplation.</p>
+<p>Pure</p>
+<p>Self- contemplation</p>
+<p>Samadki)</p>
+<p>(Togtr signifies the the mind dwelling of continuously, when the soul itself has ceased to look out for pleasure on to the world, through the senses.</p>
+<p>attain except as the ulmination</p>
+<p>It is difficult to of the iiighest kind of self*denying asceticism.</p>
+<p>In Samadhi, laid so much on or rather the attainment is not it, stress posture, breathing and the like, as on purification of the heart from the dirty agitations of sensuality, and the controlworld has to</p>
+<p>Everything ling of appetites.</p>
+<p>relations, clothes—even given up, hearth, home, wealth, remains connect</p>
+<p>If a single link</p>
+<p>(knot) loin cloth. mind with the outer world, the of attention inwards turning is not complete, and salvation is also not possible then.</p>
+<p>The jaina dociriue is known as the Syadvada Siddhanta because</p>
+<p>Standpoints)</p>
+<p>bears reference (Fhiloso[)by o* who</p>
+<p>Unwary metaphysicians, view.</p>
+<p>points diversified standpoints generally conic philosophy ignore the</p>
+<p>They proceed from grief when studying soul nature.</p>
+<p>down and one view, turn point deliberately just all and jainism liowsoever natural forcible. others, you should study</p>
+<p>Teachers the soul advice that sum up the results from all the natural standpoints, and then or ignoring any point without omitting of the investigation,</p>
+<p>Doctrine of Anekantavada view.</p>
+<p>Jainism is called (many-sidedness or relativity) for this reason.</p>
+<p>Sometimes seeming contradictions are encountered in this method, and many an easy-going thinker is turned away from</p>
+<p>The of Jainism to all such advice Truth, because of people is to insert the word</p>
+<p>‘ syat’ {signifying from one point statements, in the summing all contradictory of view) before of conclusions, and the trouble wmuld be ended. For instance, the statement ‘S is P,’ may seem to clash sight first vvitii</p>
+<p>; but if the two are made from two the statement 'S is not P’ different standpoints, they may both be correct and reconcilstand for the soul, and P above</p>
+<p>If S in the sentence able.</p>
+<p>is true to say of the embodied soul, that is for perishability, perishable but naan, particular that say,</p>
+<p>JAIXJS.M AAI) WOliUl PUOilLKMS 173 it is also absolutely true that the real inau, at the same time</p>
+<p>Thus S is P and unperishing.</p>
+<p>its real nature, soul, ill</p>
+<p>The i|uestion one standpoints. also not P.</p>
+<p>is really same one and the from proceed both the statements the</p>
+<p>; but one of them must necessarily be false then standpoint, if they proceed from two different standpoints, as in the not so kinds of statements which above instance, rhere are seven to one anreconcilable but are appear to be contradictory,</p>
+<p>The</p>
+<p>(seven-limbed) pre-</p>
+<p>Sapta-bhan^ii of the chart other.</p>
+<p>which seeming contramarks within dication limits is necessary when</p>
+<p>This chart is not necessarily real. diction</p>
+<p>System</p>
+<p>Jaina</p>
+<p>Metaphysical like studying perfect many from</p>
+<p>(philosophy), which describes tilings Siddhanta is great danger of being lost without and there standpoints its aid.</p>
+<p>the Syadvada Siddbuiiln</p>
+<p>]' or metaphysical I'eijuirenicnts, which once simple ana IS made to rest on</p>
+<p>Logic</p>
+<p>There one and rule of i&gt;nly uneiiing.</p>
+<p>really natural,</p>
+<p>Whenever you have unalter- Logic to be fixed learnt able Law (or rule) to go upon, you may base your deduction it, audit will be always true. If a deduction on the strength of is made in defiance of such a rule, but will false the other to guide the mind, and there be no rule one way or guess-w'ork, and pure a ‘conclusion’</p>
+<p>is hazarded, it will</p>
+<p>For instance, on seeing smoke we may unreliable as siicli.</p>
+<p>near about, because infer the existence and presence of lire is' ail unalterable Law of Nature that smoke always arises if a man say that was born years</p>
+<p>Hut from fifty tire.</p>
+<p>because the is to the rule foolseliood, will old, lliat</p>
+<p>And it will a pure worthcontrary, since no one is born old.</p>
+<p>make less conjecture to say that a certain man will</p>
+<p>100,000 rupees in his trade on his next birth-day.</p>
+<p>SOUL-SUBSTANCE</p>
+<p>'riic word substance used with retercncc soul</p>
+<p>But</p>
+<p>- understood.</p>
+<p>simply appreciated nut generally philosophical term employed means sometliinguess, and a something which depends on denote idea itself which</p>
+<p>All self-existent. for its existence, that say, compounds, from simple distinguished are self-things,</p>
+<p>Perishability eternal. subsisting, hence, indestructible atid is made up of parts that might is associated only with what</p>
+<p>Hence what simple thing</p>
+<p>(partless)</p>
+<p>is a its fall apart. nature cannot be wiped out of existence.</p>
+<p>a something, for we are aware of</p>
+<p>Consciousness, too, is also dependent on itself for its existence, its operations, in Hs nature, as shown non- composite and and parlless elsewhere in my writings.</p>
+<p>is also a substance,</p>
+<p>Therefore, it from the point of view Tiie name been given to has soul of substantiveness.</p>
+<p>a primary nucleus ot tactile</p>
+<p>The materialistic theory that the simple atom of matter, has, in bound sensitivity, evolved out into the highly complex of evolution, the course and man, tenable valid, not consciousness it is of touch can possibly inconceivable how a simple sensation undei standhearing, sight, itself into taste, siueil, transform</p>
+<p>1 he one difference great in*', ratiocination and like. between consciousness and atomic matter is this consciouswhich capable is endowed</p>
+<p>‘interior’ ness with entertaining and developing an infinity of ideas and concepts, accommodate even but the atom of matter has no inside a thought.</p>
+<p>if were not the</p>
+<p>Knowledge nature of the soul.</p>
+<p>nature of the would either nature soul,</p>
+<p>But in the former case, not-soul, or of nothing whatsoever.</p>
+<p>and tile unconscious would become the conscious, soul it would would be unable to know or any oiu- else, (of itself then be devoid of consciousness and, there latter, no knowledge, nor conscious beings in existence, would which, happily, is not the case.</p>
+<p>knowledge, consciousness, or the</p>
+<p>It might be urged that power to know or cognize, quality which, is an independent when it comes in contact with the soul, enables it to perceive and know things, but this is untenable and other itself in substances* and only ground inliere qualities that concrete independently conceived cannot exist mental abstrac-</p>
+<p>The fact pure qualities are is that things.</p>
+<p>; no one has ever seen them existing by themselves. tions is a substance, and at</p>
+<p>The is a wonderful thing soul</p>
+<p>Knowledge knowledge the same time is the repository and memory do not exist in loose images stocked in a like but as the diversified aspects in an album, drawer, or photos of a partless entity, the mutually flashes interpenetrating illumination, or coruscations of a huge undivided conscious as a multitude of inseparable and co-existing notes or rhythms of a unitary intelligent force.</p>
+<p>From the point of view of somethingness, the soul is a sub-is a pure embodiment of stance; from that of consciousness and knowledge, consisting in an infinity of inseparable yet itself, and separalely perceivable, scintillations of intelligence from the point of view of energy it is an unbreakable unit of any means, being eternal force thal cannot be exhausted and unperishing, in its nature.</p>
+<p>is a self-evident truth, for iuheni siibstsuK’es qualities i hilt iti could lead exist, by ihemselves.</p>
+<p>they they eamiot he eouoeived to should have softness, substance, existeiiec inilciieuilently also exisviiig by tlioinselvcs, wliidi manhood and like liiudness.</p>
+<p>leading if qualities were eapahle would be absurd.</p>
+<p>Moi-eiivcr, independent exist euoe of their own, e.‘-inlp.uM also would exist sejiavately make</p>
+<p>Bui would existence itself other qualities.</p>
+<p>this I'lOni all nothing wluitsoover, on the one funetiou attrihute fe!iturelc.ss simply non-exisleut, remaining qualities It and, and ail the other because ex i sic nett would no longer lie .associated vvitb tlieiu.</p>
+<p>otlior, exist apart It follows, therefore, that qualities cannot Iw coiieeiveil to from buhstaiices.</p>
+<p>As shown elsewhere, the soul suffers the loss of function and new dignity</p>
+<p>But association with matter. attributes, which, however, are poor substitutes for the things lost, arise its constitution.</p>
+<p>Sense perception thus replaces knowledge which the full pure Soul enjoys.</p>
+<p>direct</p>
+<p>I he soul also evolves out harmtui appetites and instincts, namely, those of hunger and fear and sex and the love possession. These roots of desire and the feeders of arc its passions, the in the way which stand</p>
+<p>Delusion salvation.</p>
+<p>also its produced</p>
+<p>Ihe inflowing matter in the consciousness of living beings.</p>
+<p>All living beings firmly believe themselves to be identical with the body, and never anything than other</p>
+<p>Only the body.</p>
+<p>few to escape from this are very able</p>
+<p>Incky ones who shall, by and they are the terrible delusi&lt;jn the bondage of treading the Riglit Pa(h, obtain release from file flesh and matter, one day.</p>
+<p>The appetites are the body, even the one that all rooted in kwc called instinct possession.</p>
+<p>these which have to appetites eradicated before can salvation had, gratification additional matter for through their pouring which constantly into perpetuates soul, its bondage.</p>
+<p>Tiie order of the eradication of these instincts is as follows;</p>
+<p>(1) The pious householder conquers virtually the time when he sells off instinct of possession liis belongings and gives them away, and it, when he parts from maining tinge very last vestige of possessions, namely, the loin-strip,</p>
+<p>(3) The is also eradicated sex-instinct the householdcr prior to his parting with his belongings.</p>
+<p>'Hie saint grapples with the instinct of hunger and it before the attainment of omniscience.</p>
+<p>eradicates</p>
+<p>(4) The more is a bit instinct fear to be difiiculf d'he conquers eradicated, saint easily fear of death, but seems to experience a great rleal difficulty bodily well-is to say, the love of disease, that</p>
+<p>In consequence of this he even experiences being,</p>
+<p>Ramadhi of self-contemplation from fall many a time.</p>
+<p>But even fear bit this little combined power of last by self-oinqiiered at the self-con temp I at ion, knowledge and joy reinforcement probably, aided, scrf/eMtTMrt*- 1 bought that enables a face saint calamity with tranquillity. When the physical appetites are all gone the soul is freed the element of desire and speedily and from olitains release wholeness, and once natural</p>
+<p>Divinity is reinstated at its and Godhood.</p>
+<p>flu! next ile,seri]itinii of</p>
+<p>L'olk&gt;wiii“'</p>
+<p>iirticle the l.iie</p>
+<p>ICi'tVi.</p>
+<p>I'lii"</p>
+<p>SOME MISCONCEPTIONS REGARDING JAINISM</p>
+<p>(To the Editor of the " Simla Times,”) Sir,</p>
+<p>I have read in the columns of the “Simla Times” theconcludinsj portion of an article entitled “Jainism" from the pen contrilmlor who of a</p>
+<p>IiimseU ‘A. S. P.’</p>
+<p>subscribes</p>
+<p>I shall if you will permit me to remove some of fhe misfeel ohlic;ed conceptions that ahoimd in that composition.* that the jainas are Hindu to suppose</p>
+<p>It is a mistake dis-</p>
+<p>Had that been senters or that Jainism arose with Mahavira.</p>
+<p>Hindus would have it was never about said so the it that of Nabhiraja, w'ho was founded by Rishabha Deva, the son the Manus is</p>
+<p>The Hindu</p>
+<p>Manu.</p>
+<p>teachinr4 about the third and they appear at the com of them, that there are fourteen is simply latal to the notion menceuient of creation.</p>
+<p>I'his or by Parasvanath, that Jainism was founded by</p>
+<p>Mahavira, who preceded</p>
+<p>Maliavira by years, within (he historical ibit)</p>
+<p>Manus and the</p>
+<p>The Hindu conceptions of creation, times. like may or mav not be or adequate, but scientific correct, the fact remains—and it isaii important fact—that the Hindus</p>
+<p>Deva as know</p>
+<p>Rishabha personage than the other</p>
+<p>Had jainism been established founder</p>
+<p>Jainism, know would it, and, instead of be sure Mahavira, they about origin confirming</p>
+<p>Jaina tradition</p>
+<p>(heir would as untrue.</p>
+<p>have contradicted</p>
+<p>Hally religion, in his “ Kalpa</p>
+<p>Sutra and Nava rattva," the Stevenson says we cannot afford to Hindus and Jainas agree so rarely that when one their agreement actually credence to refuse reached on any point.</p>
+<p>of non-injury.</p>
+<p>The next point practice is about the Jaina hijuself from having a As to this</p>
+<p>P. could not restrain</p>
+<p>'-Sitnlit Times” did not see pains me to liavu to leeoul ikat</p>
+<p>Hic^ its vile attack iii reply to this explanatory letter, its way to publish</p>
+<p>Keligioii and Poniinnnuy.—C. die</p>
+<p>Jaiiia</p>
+<p>He writes:</p>
+<p>commimitj'.</p>
+<p>whole</p>
+<p>Jaina fling at known to have placed them “Devout jainas have been then to have paid some and vermin) on a separate bedstead might have nourislivermin one to sleep it, so that mentl”</p>
+<p>is a malicious libel</p>
+<p>1 can say as only to this that propounded or repeated by A.S. P., quite gratuitously.</p>
+<p>t') one living being pain rule to cause contrary to the Jaina is no</p>
+<p>There to placate or provide nourishment another.</p>
+<p>for</p>
+<p>Pain question of buying off the consent of the victim either.</p>
+<p>justified under any cannot causing of is pain, and the</p>
+<p>No true Shiavaka circumstances, under the |aina doctrine.</p>
+<p>jainas are said to have the way as the devout will ever act in in some</p>
+<p>If there be a story like that current done by A. S. P.</p>
+<p>lliat must be the outcome cheap literature which lie has read, of the lively imagination of an easy-going 'penny-a-liner.'</p>
+<p>would never thought that a responsible writer should have like that at any seek to make capital o»it of a wretched yarn find something funny to time, even though hard put to it to sav to his readers, is really amusing when liesays thatin</p>
+<p>Ilinduisnt</p>
+<p>A.S.P.</p>
+<p>Hrahmans. escape from rebirth was open only to tl»e</p>
+<p>Wliat about Janak who was a Kshatriya, and the iimmnerable other believed some o:</p>
+<p>to be are Kshatriyas ?</p>
+<p>If the</p>
+<p>CZ/jaiiJs/ntits and noted for their</p>
+<p>Kshatriyas wi re these illnsfrious many a way to their</p>
+<p>Brahman wended courts to learn his wisdom divine from them</p>
+<p>We next have encourages accusation</p>
+<p>Jainism that bold</p>
+<p>If A.S.P.</p>
+<p>had read what only is-written in suicide. letters and clear language in one of the Jaina Shastras (Sacred Books) on the subject, he would have found ample food for is how</p>
+<p>This the passage</p>
+<p>(rendered in there. reflection English) runs for him</p>
+<p>" Bhaktapratyakhyana marana not proper life before him, who has no who has many years of saintly afflicted by is not (ear of starvation from a great famine, who who is not faced by any sudden and incurable disease,</p>
+<p>Whoever put an end to his life cause of death.</p>
+<p>desires while still able, with his body, observe rules of the dhanna and from order property true falls path!”</p>
+<p>(See the Bhagwati Aradhana).</p>
+<p>is no questioji here of a recommendation to commit</p>
+<p>There an end to suicide or of putting life, at one’s sweet one’s will and pleasure, when it appears burdensome, or not to hold any</p>
+<p>The true idea of sallekhana charm worth living for.</p>
+<p>is only at last one should know when death does appear this that how to die, a man, not like that is one should die like and panting and making bellowing vain beast, efforts</p>
+<p>Had avoid the unavoidable!</p>
+<p>A. S, P. read anything</p>
+<p>Ihe have known true Science of Religion he would that the soul is a simple substance and as such</p>
+<p>Death immortal.</p>
+<p>is only for compounds, whose dissolution lermcd disintegration, and death, when it has reference to a living organism, tiiat</p>
+<p>By dying in the proper a compound of spirit and matter.</p>
+<p>and way Willis developed, is a great assct fur Ihe future life of the soul, which, as simple substance, will survive and had death.</p>
+<p>A. S. P, the bodily taken dissolution enquire nature trouble into</p>
+<p>Ihe uunieroiis found samadhis which to be are</p>
+<p>(small shrines)</p>
+<p>still would have country, discovered different parts the have of sadhus kinds</p>
+<p>(Saints)</p>
+<p>tried to attain that all</p>
+<p>In Hinduism, too, the form higher death.</p>
+<p>injuncgiven in the Manu Smriti, one may where tion clearly read</p>
+<p>“On the of some disease and the appearance incurable like, facing north-east and maintaining himself only on water and air, and esfabiished firmly in yogic contemplation, lie should move steadily onwards till the body falls down.</p>
+<p>This mode of dying termed makaprasthana, is the one enjoined in forbidden to die in contra-</p>
+<p>Therefore, scripture. vention of the prescribed form 1”</p>
+<p>It may not be news to some of your readers that in Europe itself suicide was legalised and practised, quite freely, in the though now and ancient days, then a was voice raised against the custom to check its prevalence.</p>
+<p>Plato permitted it “ when the law it, and also when men had been required struck down by intolerable calamity.”*</p>
+<p>Epicurus exhorted men to “weigh carefully whether they would prefer death to come to them or would themselves go</p>
+<p>Thus, as to death.”</p>
+<p>has shown Lecky</p>
+<p>{The of European</p>
+<p>History</p>
+<p>Morals), down approval through most suicide ihjated general and who even philosophy, schools those condemned seems have assumed it never its present</p>
+<p>As a general aspect of enormity.</p>
+<p>proposition, the exti'erae law recognized of an individual to put an end it as the right</p>
+<p>Among those who approved to his life whenever he chose.</p>
+<p>who of the practice was</p>
+<p>Musonius delivered himself thus: “just as a landlord who has not received his rciit pulls down the doors, removes the rafters, and lills up</p>
+<p>1 seem the well, so when nature, little body which has to be driven out of this takes away, one eyes and ears, hands it to me, one, let and delay longer, but will cheerwill not, therefore, feet.</p>
+<p>from a banquet.”* is Senecca, however, fully depart whose views come up the jaina sallekhana.</p>
+<p>nearest to</p>
+<p>“He who waits extremity ot old age says:</p>
+<p>is not far removed from a coward ...</p>
+<p>will not relinquish old age leaves my better to shake my</p>
+<p>Bui begins part in tact.</p>
+<p>leaves me one by mind, one, it destroys faculties, its ttie putrid and tottering</p>
+<p>1 will depart from not life but breath, will not death from disease as long as escape edifice. it may be healed, leaves iny mind and unimpaired, will not raise my liand against myself on account of pain, for so</p>
+<p>1 know</p>
+<p>But</p>
+<p>1 must suffer is to be conquered. to die that without hope of relief,</p>
+<p>1 will depart, not through fear of pain it prevents all for which<sup id="fnref:p188-1"><a class="footnote-ref" href="#fn:p188-1">1</a></sup><sup id="fnref:p188-2"><a class="footnote-ref" href="#fn:p188-2">2</a></sup></p>
+<p><em>Scan pages 171–188 of the <a href="https://archive.org/details/WorldProblems">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p188-1">
+<p>itself, but because&#160;<a class="footnote-backref" href="#fnref:p188-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p188-2">
+<p>live.”*</p>
+<p>/li.ilori/ of EwopC'Cn Montfif, Cliap.</p>
+<p>Lcuky's&#160;<a class="footnote-backref" href="#fnref:p188-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="comparative-antiquity-of-jainism.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 17. COMPARATIVE ANTIQUITY OF JAINISM">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+17. COMPARATIVE ANTIQUITY OF JAINISM
+</div>
+</div>
+</a>
+<a href="some-misconceptions.html" class="md-footer__link md-footer__link--next" aria-label="Next: 19. SOME MISCONCEPTIONS">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+19. SOME MISCONCEPTIONS
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,725 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-worldproblems-text/the-indian-problem.html">
+<link rel="prev" href="the-idea-of-goo-in-ja1n18m.html">
+<link rel="next" href="jainism-as-the-common-platform.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=0342bceaf1"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>14. THE INDIAN PROBLEM - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#141-the-indian-problem" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+14. THE INDIAN PROBLEM
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Jainism and World Problems (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="jainism-and-world-problems.html" class="md-nav__link">
+<span class="md-ellipsis">
+JAINISM AND WORLD PROBLEMS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+TABLE OF CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="jainism-and-world-problems-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+JAINISM AND WORLD PROBLEMS (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ahimsa-as-the-key-to-world-peace.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. AHIMSA AS THE KEY TO WORLD PEACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-four-ashram-as.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE FOUR ASHRAM AS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ahimsa-as-the-key-to-world-peace-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. AHIMSA AS THE KEY TO WORLD PEACE (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ideals-for-a-new-world-order.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. IDEALS FOR A NEW WORLD ORDER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="how-may-man-master-fear.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. HOW MAY MAN MASTER FEAR?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-need-for-the-jaina-doctrine-in-the-world-of-to-day.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. THE NEED FOR THE JAINA DOCTRINE IN THE WORLD OF TO-DAY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-five-labdhis.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. THE FIVE LABDHIS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-equipment-of-will.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. THE EQUIPMENT OF WILL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="jain-a-doctrine-of-ahimsa.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. JAIN A DOCTRINE OF AHIMSA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="some-observations-as-to-food-or-saint-s.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. SOME OBSERVATIONS AS TO FOOD OR SAINT'S
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="evolution.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. EVOLUTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="renunciation-of-yoga.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. RENUNCIATION OF YOGA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-idea-of-goo-in-ja1n18m.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. THE IDEA OF GOO IN JA1N18M
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+14. THE INDIAN PROBLEM
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-indian-problem.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+14. THE INDIAN PROBLEM
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#141-the-indian-problem" class="md-nav__link">
+<span class="md-ellipsis">
+14.1 THE INDIAN PROBLEM
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="jainism-as-the-common-platform.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. JAINISM AS THE COMMON PLATFORM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="international-peace.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. INTERNATIONAL PEACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="comparative-antiquity-of-jainism.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. COMPARATIVE ANTIQUITY OF JAINISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="jainism-in-theory-and-practice.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. JAINISM IN THEORY AND PRACTICE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="some-misconceptions.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. SOME MISCONCEPTIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="should-we-kill.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. SHOULD WE KILL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vegetarianism-and-health.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. VEGETARIANISM AND HEALTH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-measure-of-all-embracing-knowledge.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. THE MEASURE OF ALL-EMBRACING KNOWLEDGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="reviews.html" class="md-nav__link">
+<span class="md-ellipsis">
+REVIEWS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="correspondence.html" class="md-nav__link">
+<span class="md-ellipsis">
+CORRESPONDENCE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#141-the-indian-problem" class="md-nav__link">
+<span class="md-ellipsis">
+14.1 THE INDIAN PROBLEM
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-14-the-indian-problem">Chapter 14: THE INDIAN PROBLEM<a class="headerlink" href="#chapter-14-the-indian-problem" title="Permanent link">&para;</a></h1>
+<h2 id="141-the-indian-problem">14.1 THE INDIAN PROBLEM<a class="headerlink" href="#141-the-indian-problem" title="Permanent link">&para;</a></h2>
+<p>non-cooperation by certain politicians of India, it becomes necessary to ascertain what might be the proper significance</p>
+<p>Now, term of the noii-cooperation not politics. end in itself, but the means to an end, which means that it is practised for its own sake, not to be but to obtain</p>
+<p>Swaraj. The most pertinent question, therefore, non-co-will</p>
+<p>? And how, and lead ns hr Swaraj in what operation if so, period of time</p>
+<p>I agree that Swaraj is the proper ideal, true natural alstr agree that we must exert ourselves goal to aspire after.</p>
+<p>If the English will give well and for its attainment.</p>
+<p>it to we shall be thankful good hr them when they do so.</p>
+<p>For pay us and it does not the present is not worthwhile to rely upon any good intentions, the spirit of fairsuch thing as play, or the promises of persons in authority and statements made individually through assembled collectively, parliaments,</p>
+<p>1 also agree that the easiest and the best and the cheapest method gelting rid and undesirable persons institutions non-violent non- cooperation.</p>
+<p>case under consideration, a handful certainly</p>
+<p>English cannot be deemed possibly country rule</p>
+<p>India like</p>
+<p>But against the will inhabitants.</p>
+<p>its this purely all long and theoretical speculation will voice of country not unanimous.</p>
+<p>are practical politics divided opinion only means civil war.</p>
+<p>it will mean</p>
+<p>In our case with the</p>
+<p>English thrown in civil w'ar against the non-co-</p>
+<p>Unanimity, at least, on the part of an appreciable operators. majority, is therefore an essential to success for the non-violent programme.</p>
+<p>mind is</p>
+<p>Another thing even bear in that apart from war which statesmanship</p>
+<p>British will be obliged to aim at comes worst worst, the power last stages of a departing foreign that unwilling vacate can never from usurper's seat free takes two to make a quarrel, blood-shed.</p>
+<p>true that see how you but frankly when not can avoid fly and begin to is applied compel bullets brute force unwilling non-cooperators bidding military</p>
+<p>Does any one imagine that the English will walk dictators. out of the country quietly, without moving heaven and earth so many years what they over for to retain have li&gt;rded We must also in mind bear that with all (heir faults the English purpose have a doggediiess that not will easily cowed down by those who merely intend to stand by</p>
+<p>The English are generally endowed with with folded hands.</p>
+<p>initiative, and every one of them great capacity for not unlikely to acquit himself as a hero in an emergency. On the it seems to me that in a contest between physical brute whole force and non-violent non-cooperation the latter is only liable to come out second unless best,</p>
+<p>Ijeroism non-co-the operators is able to surpass quality, point ttiat is in endurance and the capacity to suffer, the fiendish ingenuity law genius bent of martial newer devising methods grinding down resistance and opposition.</p>
+<p>It seems to me as to this that the whole fabric of our noii-resisting resistance Ibis is really what non-cooperation comes non-violent is constructed upon enthusiasm so far as the ignorant masses</p>
+<p>That these masses in their are concerned.</p>
+<p>present condition capable rising occasion performing are heroic deeds in the moment of need, or even of enduring for nf time the any length hardships that are to be encountered on the path of political freedom, no one can maintain.</p>
+<p>They their own are, poor creatures</p>
+<p>! not even capable of acting on initiative in an emergency.</p>
+<p>I grant their enthusiasm is that not a negligible quantity altogether; but uncontrolled force is a. synonym for fury which the good and destructive of i am sure our dislike of the Bureaucrats the bad both, does not justify our destroying a mad ourselves immediately attempt to be rid of them.</p>
+<p>As for the idea of one the sotil-force of which hears much now-a-days connection the non -cooperation with movement, that unfortunately is not a marketable commodity so that you cannot go and your</p>
+<p>Iwo-anna invest bit its purchase your who</p>
+<p>Those grocer’s.</p>
+<p>it should talk know that in the days gone by there were many more</p>
+<p>Yogis and</p>
+<p>Mahatmas</p>
+<p>India than are to-day, and vet no there soul-force was able keep out hated idol-breaker Ghazni from the Hindu domains or to prevent the subsequent Musalman hordes from down settling</p>
+<p>India complete annoyance chagrin, and every Hindu disgust and the utter sacrilege every thing pertaining his Dharma.</p>
+<p>And it was a case of combined failure on the part</p>
+<p>Hindu and when</p>
+<p>Aluslim soul-force fif llie euw-and-porktating feringkee was suffered to implant his foot in the land. In the face of these facts is idle to talk soul-force and weapon, hope we shall not hear of political it any more.</p>
+<p>I shall have something about say real soulwhen later on come to deal force with the true, i.e., the constructive siile of the programme of non-cooperation for present shall look into the picture (lie that India will pre-if this infant prodigy— Swaraj— is sent ushered in our midst in nine months.</p>
+<p>tiiink many words are needed to</p>
+<p>( do not describe the situation departure</p>
+<p>English tfie will simply mean the departure order, organization and all control from land, with ourselves just lying idle in our non-cooperation beds or addressing monster crowds of gaping rustics on the virtues of movement.</p>
+<p>The goodness “Mr. Tommy ” may allow him to help himself to the not property of the non-cooperator wdien he is departing from Indian shores, but quite apart from the uncertain doings of “Tommy</p>
+<p>Atkins”</p>
+<p>will have been there let loose in the land onIy*too many forces of a type every calculated destroy and than no time. vestige order organization less</p>
+<p>Those who State will rise against state, tribe against tribe.</p>
+<p>make have been neighbour’s wealth jealous will their an immediate dash for and lawlessness will hooliganism</p>
+<p>Hindus and crown order day.</p>
+<p>all, Muhammadans will, notwithstanding all their present highly commendable and amity goodwill, protestations find themselves once more engaged struggle in a life-and-death with each other, with the Afghans themselves preparing descend</p>
+<p>Punjab from the north and the Japanese into cruising about in the Indian Ocean to effect a landing in the south, east and west. We might, no doubt, after the departure ourselves to train up our young men in of the English, apply all kinds of arts, sciences, and occupafitms, including the army but</p>
+<p>1 cannot help thinking, in terms of the old Persian saying, from fiiat while being the distant antidote lirougiit</p>
+<p>’ man shall be dead and gone.</p>
+<p>‘ poisoned Iraq the the terrifile scenes which the awful</p>
+<p>Sucli jncture must ensue if the English are driven out of India in the year</p>
+<p>Is there any sane Indian who thinks that of grace 11121.</p>
+<p>tiiis</p>
+<p>I would have had no hesitais a desirable stale of things ?</p>
+<p>in giving my acquiescence to ten times as much suffertion</p>
+<p>But alas</p>
+<p>! there it could lead to happiness in (he end. ing in jumping more happiness than there this frying pan.</p>
+<p>tire out into the actual tif</p>
+<p>Are we, then, for ever doomed to boil and simmer and broil</p>
+<p>I do not think so, proin (he fryingpan of subjection ? vided we follow the scientiffc means which alone arc capable the successful achievement of leading to the desired goal. For of Our object two things are absolutely essential, namely,</p>
+<p>Intense patriotism, and training in including specialised</p>
+<p>(2) General efficiency, individuals. The first o{ these requires the fullest sense of the term, f&lt;&gt;r all toleration, differences of opinion about and religion other matters spiritual and temporal, love of the country and countrymen, and and capacity personal sacrifice ideals ambitions for the good of (he nation. The second means</p>
+<p>() a strong, healthy, energetic body a strong mind capable of Imowirig its own good iron that refuses to yield to temptation will and</p>
+<p>(d) general practical knowledge the world, inchidtng expert scientific familiarity with department particular will) which one life iiappens to be chiefly concerned.</p>
+<p>Ihe luling nations w'Orld possess these qualiHcations, and imagine that we can is idle tliixiw yoke</p>
+<p>Without</p>
+<p>Isnglish ofi without strong healthy body no one</p>
+<p>The will ever respect our personality. bully and the knave only respect brute</p>
+<p>'Phe average force. European sportsman, and has no for him admiration who slinks away showing amount of witlioul fight. monetary damages can therefore be adecjuate compensation</p>
+<p>The on the spot.</p>
+<p>Englishman lor loss of prestige respects with whom the German and</p>
+<p>Boer even was who helped him to win recently at war, but not the Indian the war for this very</p>
+<p>.^part from is no reason, this, there department or walk where you can hope of life possibly to get on well without a strong healthy body.</p>
+<p>of a strong mind are obvious</p>
+<p>Tlie ach-anlagcs and need no description.</p>
+<p>The same with knowledge is the case but necessary say with third item respect namely, an iron will, t;ilit:iency, soul-force that</p>
+<p>(lie real vaguely talked of by platform is the one thing orators, that it which is almost wholly wanting in</p>
+<p>It is the national</p>
+<p>India. character that a man will sacrifice the whole nation fora trumpery personal advantage or gain.</p>
+<p>This must not be said of the</p>
+<p>To-day generation</p>
+<p>India to be independent. future we do not trust each knows one simply other because when comrade to give him away if will suit his in consi-</p>
+<p>And deration of a bare alphabetical handle to his name.</p>
+<p>it has been like this for too to be changed long a time in the past by a mere</p>
+<p>Nothing but continued resolution paper. experience to the contrary can in the restore this lost faith</p>
+<p>1 have no time to enter into Indian heart.</p>
+<p>details but it will be readily seen that the subjoined programme of work, with conditions and suitable modihcations according to special requirements, prevent will into the "lire"</p>
+<p>falling when and comes confusion time lielpiessness for making a jump from the " frying-pan</p>
+<p>The subjection. time limit is 42 years, that the length of two "minorities". Our children’s swaraj children are certain attain our own satisfaction must according to this scheme, though</p>
+<p>'I'hose who feel having chalked out be limited its path.</p>
+<p>that Rome disappointed remember with this figure should was not built</p>
+<p>Ours in a day.</p>
+<p>chronic complaint and</p>
+<p>Much cannot must needs have slow recovery.</p>
+<p>be expected, shape of physical, and mental moral in the development, from persons born with vitiated by constitutions ill-omened usage of child marriage, lhat has been in vogue for</p>
+<p>Our children, we begin to regulate centuries in the land.</p>
+<p>from mir to day, will per belter than lives cent, fifty but our ourselves constitutionaliy children children’s are certainly expected to shake off the evil effects of this unhappy custom when they grow up to manhood. This gives us roughly two generations of hard building up work with steady unflinching resolution. Under normal conditiotis, then, the will and voice of the country can he effective in a period of</p>
+<p>42 years. It will only be necessary (or our grandsons to res()lvc to put an end to their dependence and to proceed to carry out there will within hours notifying their ruling body</p>
+<p>; for opposition will then be simply out of the question. It is even nay very probable, that conceivable, long before the approach ot time fixed actual here the conditions of life shall have so far changed as to place the Indians on a term of equality in most matters fn anv with the English, case a determination on the part of the nation better its bound to condition to a lead degree greater peace, prosperity and security than the land, and prevails to-day in there is good reason to believe that even the course of justice between the European and the Indian speedily cease will erratic and become straight as soon as</p>
+<p>Indians begin to shame who put those deride tb-day tiieir unflinching straightforwardness and love of truth.</p>
+<p>As for the boycott of educational there can institutions, be no reason to it can lead us to the decry</p>
+<p>Kor goal.</p>
+<p>freedom even national boys must school contribute llicir quota.</p>
+<p>But the time this kind of action has not yet for</p>
+<p>When arrived.</p>
+<p>does arrive the boys must, necessary, withdraw themselves from schools and colleges and work for</p>
+<p>To-day nation's cause.</p>
+<p>and they can only create augment confusion.</p>
+<p>I think what is wanted to-day is not the closing of our educational institutions, but teaching of proper books and two history general literature, which alone may he said to be open subjects objection. Here</p>
+<p>Englishmen also evident that not will write books suitable must these subjects,</p>
+<p>Indians themselves.</p>
+<p>PROGRAMME OF WORK</p>
+<p>Reitgion</p>
+<p>() Practise toleration sense fullest term.</p>
+<p>() Live up to, rather than descant upon, the moral ideal set up in your own faith.</p>
+<p>In any case do not fail to put into practice is common to self-denial which principle all religions.</p>
+<p>lie a learner before yon become a preacher. (e) Study comparative religion as far as possible. Politics</p>
+<p>Inculcate the spirit of patriotism. (i&gt;) Teach men the national ideal of freedom.</p>
+<p>means tn (c) Spread knowledge of the scientific end in view. {(i) Do not unguideu misguided even loose let force,</p>
+<p>Let men learn to think for themselves instead of one or two having thinking clone their individuals.</p>
+<p>Avoid diplomacy—plain speaking is best. (g) Aim at steady progress by self-exertion, but not at instant cataclysms. () Cherish enthusiasm for your cause, but not bitany one against terness else, liatreel especially the Englisb. (») Above ail whirlpool keep out political things and that are helpful institutions national building up. P.ducatioH (&lt;i) Boycott ignorance. {b) Write healthy literature. (c) Carry primary education to villages and huts. (ci) Educate your girls without fail. Social Life (a) Take a vow never to marry yourself one any if a boy and 16 else under 18 if a girl,</p>
+<p>.Acquire good manners and avoid doing things which are offensive spitting others, out /lan-juice everywhere. (c) Adopt simple life. ((f) Do not mimic opulent foreigners. (e) Abolish sub- castes, establishing the lour original varnas.</p>
+<p>down {/) Do not rashly break other religious alt barriers at once.</p>
+<p>Introduce reform where reform is needed slowly, watcliing and studying every effect is taken, step that</p>
+<p>Df) not imagine that all the ancient social rules arc un scicnti he (ir unsound.</p>
+<p>purdah</p>
+<p>Discourage</p>
+<p>Ire destroyed it slmiild evil in 10-li) years completely.</p>
+<p>kespect Indians mote than any foreigners. [k) Do not let your love for Sliakespeare and</p>
+<p>Byron estrange yatii from Tutsi Das and</p>
+<p>Indian the</p>
+<p>Acharyas. (/) Seek no vanities— titles etc.</p>
+<p>Let vulgar abuse become a thing of the past on the 1st of janiiary next year^ Body-building (a) Take to some</p>
+<p>I’orni of body-building, and harmful</p>
+<p>Avoid unsanitary conditions of life and beverages—chillies, foods hot irritating spices, etc. (c) Avoid expensive foreign games that estrange you from the people.</p>
+<p>Build akharas (gymnasiums), keeping them free from politics and hooligans both. (e) Cultivate the spirit of chivalry, Law and Justice {a) Swear not to He willingly or under compulsion. (b) Rouse public enthusiasm perjury and against falsehood,</p>
+<p>Indixce the police and</p>
+<p>11 le bar to remain straight.</p>
+<p>Insist on the atmosphere purification of</p>
+<p>Law courts.</p>
+<p>to no</p>
+<p>Induce the judiciary to yield iiiHuence the administration of unflinching justice.</p>
+<p>(/) Encourage honest private arbitration.</p>
+<p>National Economy</p>
+<p>(«) Adopt Swadeslii, but keep it free from politics.</p>
+<p>Start all necessary industries in the country to be the foreign manufacturer.</p>
+<p>independent of</p>
+<p>Purchase from the British manufacturer, pre-ference to others, what you have piuchase abroad, at norinaliy.</p>
+<p>least</p>
+<p>(d) Do with</p>
+<p>Indian not co-operate fully fail ministers in respect of transferred subjects, pRtStNT DAV PwOBUiMS</p>
+<p>.ibove was composed m wiien the non-cuupera-</p>
+<p>The</p>
+<p>Much tion movement was at water has flown its licight.</p>
+<p>situation has become and under the bridge since then, more pitiable</p>
+<p>There been much talk of a than ever.</p>
+<p>tias and have confahuiations taken conferences constitution</p>
+<p>India and</p>
+<p>England</p>
+<p>But the lot of place in several limes. the Indian has become steadily worse, and the Hindu-Muslim problem is one of the most distressing ones of our times.</p>
+<p>The remedy suggested situation is this let the Hindus observe total abstinence from politics for a period of</p>
+<p>When a man is taken doctors prescribe live years.</p>
+<p>ill some medicine for him, and he is asked to observe complete</p>
+<p>; and he is cured speedily. Parhez parhez from certain things things—meats and drinks and from all those is abstention the like—that are liarraful to health.</p>
+<p>also requires nothing else so</p>
+<p>The political situation to-day the Hindus observe complete parhez much as</p>
+<p>Let parhez.</p>
+<p>such time politics and political chatter as they are from till</p>
+<p>Jfl cured of the disorders caused by the excess of wind and lonjj*</p>
+<p>They windedness.</p>
+<p>should devote period of Parhez to the education of the masses and the elimination of corruption and bribery from their midst.</p>
+<p>Let those who have leisure enough to spend in the inside of public jails exile themselves, voluntarily, neighbouring and apply village, their energies to educate of knowthe elements villagers</p>
+<p>I have no doubt that in the course of a few years they ledge. would raise percentage to a very high figure, of literacy it may though not be easy to induce elderly people to undergo pupilage in old age.</p>
+<p>If corruption and bribery cease, the lot of the poorer people is automatically rendered more agreeable and</p>
+<p>But enjoyable.</p>
+<p>will be in greatest gain two are now rival communities relations</p>
+<p>(hat engaged with each contest other.</p>
+<p>first the</p>
+<p>Ititter Moslems will sneer at (he</p>
+<p>Hindus and jeer at them but the will be turned in a few months, tables as the reason for the community treatment of the ^[uslim as a favoured one shall</p>
+<p>; and within a year Muhammadans will be iiave disappeared begging and praying the Hindus to return to politics.</p>
+<p>In the second year the Muslitn restlessness will become more striking, and they will be willing to do anything to join hands with the Hindus.</p>
+<p>both should combine to</p>
+<p>In the third year they and corruption and eradicate bribery other kinds evil from</p>
+<p>The practices country.</p>
+<p>year should fourth see education and making prosperity long over the strides all</p>
+<p>; and the fifth will be the culminating year when land it will be difficult for any one combined power of the to resist two communities, now united on the basis of an understanding of their true needs as Indians, determined to live together in the united mother-land.</p>
+<p>Such is the programme of work that vvill bring emancipa-</p>
+<p>India from tion to political slavery.</p>
+<p>British co-operation should not be rejected in carrying this out, and we must non-cooperate with our own men who are prone deliver long-winded in time and and at all times, speeches out of time whenever and wherever they</p>
+<p>Parhez must be observed can. carefully—most strictly—and</p>
+<p>1 have not the least doubt that all will be well with us in a surprisingly short space of timi:.</p>
+<p><em>Scan pages 136–147 of the <a href="https://archive.org/details/WorldProblems">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-idea-of-goo-in-ja1n18m.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 13. THE IDEA OF GOO IN JA1N18M">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+13. THE IDEA OF GOO IN JA1N18M
+</div>
+</div>
+</a>
+<a href="jainism-as-the-common-platform.html" class="md-footer__link md-footer__link--next" aria-label="Next: 15. JAINISM AS THE COMMON PLATFORM">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+15. JAINISM AS THE COMMON PLATFORM
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
