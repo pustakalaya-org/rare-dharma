@@ -1,0 +1,716 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-in-ernet-dli-2015-20710-text/the-commentators-introduction.html">
+<link rel="prev" href="introduction.html">
+<link rel="next" href="canto-i-psalms-of-single-verses.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=0342bceaf1"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>THE COMMENTATOR’S INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#the-commentators-introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+THE COMMENTATOR’S INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Psalms Of The Early Buddhists (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="psalms-of-the-early-buddhists.html" class="md-nav__link">
+<span class="md-ellipsis">
+PSALMS OF THE EARLY BUDDHISTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+THE COMMENTATOR’S INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-commentators-introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+THE COMMENTATOR’S INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#the-commentators-introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+THE COMMENTATOR’S INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="canto-i-psalms-of-single-verses.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CANTO I / PSALMS OF SINGLE VERSES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-ii-psalms-of-two-verses.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CANTO II / PSALMS OF TWO VERSES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-iii-psalms-of-three-verses.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CANTO III / PSALMS OF THREE VERSES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-iv-psalms-of-four-verses.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CANTO IV / PSALMS OF FOUR VERSES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-v-psalms-of-five-verses.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CANTO V / PSALMS OF FIVE VERSES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-vi-psalms-of-six-verses.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CANTO VI / PSALMS OF SIX VERSES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-vii-psalms-of-seven-verses.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CANTO VII / PSALMS OF SEVEN VERSES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-viii-psalm-of-eight-verses.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CANTO VIII / PSALM OF EIGHT VERSES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-ix-psalm-of-nine-verses.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CANTO IX / PSALM OF NINE VERSES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-x-psalm-of-eleven-verses.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CANTO X / PSALM OF ELEVEN VERSES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-xi-psalm-of-twelve-verses.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CANTO XI / PSALM OF TWELVE VERSES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-xii-psalm-of-sixteen-verses.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CANTO XII / PSALM OF SIXTEEN VERSES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-xiii-psalms-of-about-twenty-verses.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CANTO XIII / PSALMS OF ABOUT TWENTY VERSES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-xiv-psalm-of-about-thirty-verses.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. CANTO XIV / PSALM OF ABOUT THIRTY VERSES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-xv-psalm-of-over-forty-verses.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. CANTO XV / PSALM OF OVER FORTY VERSES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-xvi-psalm-of-the-great-chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. CANTO XVI / PSALM OF THE GREAT CHAPTER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-the-second-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO THE SECOND EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-i-psalms-of-single-verses-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. CANTO I / PSALMS OF SINGLE VERSES (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-ii-psalms-of-two-verses-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. CANTO II / PSALMS OF TWO VERSES (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-iii-psalms-of-three-verses-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. CANTO III / PSALMS OF THREE VERSES (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-iv-psalms-of-four-verses-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. CANTO IV / PSALMS OF FOUR VERSES (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-v-psalms-of-five-verses-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. CANTO V / PSALMS OF FIVE VERSES (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-vi-psalms-of-six-verses-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. CANTO VI / PSALMS OF SIX VERSES (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-vii-psalms-of-seven-verses-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. CANTO VII / PSALMS OF SEVEN VERSES (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-viii-psalms-of-eight-verses.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. CANTO VIII / PSALMS OF EIGHT VERSES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-ix-psalm-of-nine-verses-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. CANTO IX / PSALM OF NINE VERSES (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-x-psalms-of-ten-verses.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. CANTO X / PSALMS OF TEN VERSES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-xi-psalm-of-eleven-verses.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. CANTO XI / PSALM OF ELEVEN VERSES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-xii-poems-of-twelve-verses.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. CANTO XII / POEMS OF TWELVE VERSES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-xiii-poems-of-thirteen-verses.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. CANTO XIII / POEMS OF THIRTEEN VERSES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-xiv-poems-of-fourteen-verses.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. CANTO XIV / POEMS OF FOURTEEN VERSES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-xv.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. Canto XV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-xvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. Canto XVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-xvii-poems-of-thirty-verses.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. CANTO XVII / POEMS OF THIRTY VERSES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-xviii-psalm-of-forty-verses.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. CANTO XVIII / PSALM OF FORTY VERSES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-xix-psalms-of-fifty-verses.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. CANTO XIX / PSALMS OF FIFTY VERSES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-xx-poem-of-sixty-verses.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. CANTO XX / POEM OF SIXTY VERSES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-xxi-poem-of-seventy-one-verses-called-also-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. CANTO XXI / POEM OF SEVENTY-ONE VERSES: CALLED ALSO ‘THE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="additions-and-corrections.html" class="md-nav__link">
+<span class="md-ellipsis">
+ADDITIONS AND CORRECTIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aspects-of-the-goal-or-good-attha-in-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+ASPECTS OF THE GOAL OR GOOD (ATTHA) IN THE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="thera-verses-not-included-in-this-anthology-nor.html" class="md-nav__link">
+<span class="md-ellipsis">
+THERA- VERSES NOT INCLUDED IN THIS ANTHOLOGY NOR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="works-quoted-or-referred-to-by-dhammapalas.html" class="md-nav__link">
+<span class="md-ellipsis">
+WORKS QUOTED OR REFERRED TO BY DHAMMAPALA’S
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#the-commentators-introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+THE COMMENTATOR’S INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="the-commentators-introduction">THE COMMENTATOR’S INTRODUCTION<a class="headerlink" href="#the-commentators-introduction" title="Permanent link">&para;</a></h1>
+<h2 id="the-commentators-introduction_1">THE COMMENTATOR’S INTRODUCTION<a class="headerlink" href="#the-commentators-introduction_1" title="Permanent link">&para;</a></h2>
+<p>THE COMMENTATOR’S INTRODUCTION Honour to that Exalted One, Arahant, Very Buddha! Now is the occasion come for commenting on the meaning of the psalms of the Sisters. The exposition of their several poems will be made easier and more intelligible, if I first relate the circumstances under which the Bhikkhunis in the beginning came to leave the world and obtain admission into the Order. Of this, therefore, I will give an account in outline. When the Lord of the world had combined the Eight Factors— humanity and the rest of Buddhahood — when, having made his great resolve at the feet of the Buddha ])ipankrira,^ and mastering equally all the Thirty Perfections, according to the prophecy of the Four-and- Twenty Buddha in succession concerning him, he had reached the climax in his progress towards wisdom, knowledge of the world and Buddhahood, then he took rebirth in the Bealma of Bliss (7’c,s*//a). And there, when he had lived the span of life among the ten thousand gods of the Cosmic Circles, he thereupon assented to the request of those gods to. be reborn as a man that he might become a Buddha, according to their words</p>
+<p>‘ The time is now at hand when Thou,</p>
+<p>Great Hero, shouldst as man be born.</p>
+<p>Bearing both gods and men across,</p>
+<p>Do Thou reveal th’ Ambrosial Way!’ ^ One of the twenty-four Buddhas of later Buddhism. Karly<sup id="fnref:p46-1"><a class="footnote-ref" href="#fn:p46-1">1</a></sup> So he made the Five Great Considerations, and then, in the house of King Suddhodana, of the princely clan of the Siikiyas, did he* mindful and self-possessed, enter a mother’s womb ; then, mindful and self-possessed, did he there ten months abide ; then, mindful and self-possessed, did he thence emerge and come to birth in the LumbinI Grove. Beared by divers nurses, surrounded ever in luxury by a gi'eat retinue, he grew up in due course, dwelling in one of three mansions, amid divers bands of naiitch-women, and enjoying honours like a god. Then, anguish being stirred in him at sight of an aged man, a diseased man, and a dead man, he, from the maturity of his insight, saw the danger in the life of the senses and the profit in renouncing it. Mounting his horse Kanthaka, and with Channa as his companion, at midnight, through the gate set open by spirits, he went forth on the Great Renunciation. During the remainder of that night he traversed three kingdoms, and, coming to the bank of the river Anoma, and taking the outward marks of an Arahant, brought to him by the Brahma-god Ghatikara, he left the w^orld. Thereupon, as though he were already an Elder with the eight requisites,^ comely in appearance and of graceful deportment, he came in due course to Eajagaha, and there going round for alms, he ate his meal in the cave of Mount Pandava. There the King of Magadha offered him his kingdom. But he, refusing it, went^ to Bhaggava’s hermitage and learnt his system ; thence to Alara and Uddaka and learnt their systems. Finding all that inadequate, he proceeded to rruvela, and there for six years practised austerities. Then, discerning that this brought no penetration of the Ariyan Norm, he said, ‘ This is not the Path to Enlightenment,’ and, taking solid food, he in a few days recovered strength. So, on full-moon day in the month of May, he ata the choice food given by Sujatii,^ and, casting the golden dish upstream into the river, he, full of his resolve, ‘ To-day will I become a Buddha !’ ascended at eventide the Bo-tree seat— his praises sung by Killa, king of the Nagas —</p>
+<p>' Loc. cit., 87. ^ Ibid., 92/. and there, in a quakeless spot^ facing the eastern worlds seated him cross-legged and indomitable. There, fixing his will in four respects, he vanquished the power of Mara ere the sun went down. In the first watch of the night he recalled his former lives ; in the middle watch he purified the eye celestial ; in the last watch he sounded the depth of the knowledge of the Causal Law. And, grasping in direct and reverse order the formula of causal relation, he developed insight, and reached that perfect enlightenment reached by all Buddhas but shared by no one else. There then abiding seven days in the Fruition which has Niobana as its object, and, in the same manner, abiding yet other seven days on the Bo-tree seat, he partook of sweet food beneath the Eajilyatana tree.‘^ Then, again, seated beneath the Goatherds’ Banyan, he reflected on the depth of the essence of the Norm.-"^ And his mind was disinclined for effort till he was entreated by Great Brahma ; but then he gazed upon the world with the Buddha-Eye, and, seeing all the diverse range of faculties in all beings, he promised Great Brahmfi that he would teach the Norm. Meditating, * Where, now, shall I first teach the Norm ?’ he discerned that Alara and Uddaka had passed away ; but then he thought, ' Very helpful to me were the Five who were attending on me when I broke off from my ascetic struggles. What if I were first to preach to them ?’ So, in the full moon of July, he went from the Great Bo-tree toward Benares. And when he had travelled eighteen leagues, he met halfway the recluse Upaka^ and conversed with him; and so on to Isipatana, where he convinced the Five by means of the Discourse called Turning the Wheel of the Norm,'* beginning ‘ There are two extremes, 0 bhikkhus, which the man who has given up the world ought not to f&lt;^flow ’ . .. thus giving them, beginning with Annakondanna, together ^ Loc. cit,^ 96. 2 r=Kmg’8*stead Tree. ^ See Translator’s Preface, ^ See his story in Ps. Ixviii. ^ Translated by Rhys Davids in Buddhist Suttas^ S.B.E. xi., PP- 146 with eighteen myriads of Brahma-gods, a draught of Truthambrosia. Then on the first day of the next fortnight he established also Elder Bhaddaji in the path of the Stream-winners; on the second day, Elder Vappa ; on the third day, Elder Mahanama; on the fourth, Elder Assaji ; and on the fifth day, by preaching the sermon of the Mark of No-Soul, he established them all in Arahantship. Thereafter he brought over many folk into the Ariyan fokP — to wit, the fifty-five youths led by Yasa, the thirty Bhaddavaggiyans in the Cotton-tree Grove, and the thousand former ascetics on the ridge of Gaya-Head. And when he had established eleven myriads, with Bimbisara at their head, in the fruit of Entering the Stream (conversion), and one myriad in the Three Eefuges, he accepted the gift of the Jkamboo Grove, and there abode. Now, when Sariputta and Moggallana, brought into the First Path through Assaji, had taken leave of Sanjaya (their teacher), had joined the Buddha with their respective followings, and had realized the topmost Fruition, he set them, who had attained the perfection of disciplesliip, over all his disciples. Then, going at the entreaty of Elder Kaludayi to Kapilavatthu, he subdued the proud stubbornness of his kinsmen by the Twin Miracle," and establishing his father in the Path of No-Return, and Great Pajapatr^ in the Fruition of Entering the Stream, and causing the princes Nanda and Rahula'* to renounce the world, he went back to Rajagaha. Now it came thereafter to pass, while the Master was staying at the Hall of the Gabled House near Vesrili, that King Suddhodhana attained Arahantship while under the white canopy,^ and then passed away Then in Great Pajapati arose the thought of renouncing the world.<sup id="fnref:p49-1"><a class="footnote-ref" href="#fn:p49-1">2</a></sup><sup id="fnref:p49-2"><a class="footnote-ref" href="#fn:p49-2">3</a></sup><sup id="fnref:p49-3"><a class="footnote-ref" href="#fn:p49-3">4</a></sup></p>
+<p>COMMENTATOR'S INTRODUCTION Then there came to her the wives of those five hundred young nobles who had renounced the world on hearing, on the bank of the Eohinl river, the ‘ Discourse concerning Strife and Dissension,’ and they told her, saying : * We will all renounce the world to follow the Master.’ ^nd they wished that she should lead them to him. Now Great Paja[»atl had once already asked the Master for admission to his Order, and had not won his consent ; wherefore she now bade her hairdresser cut off her hair, and donning the yellow robes, she took all those Sfikiya ladies with her to Vesilh, and there entreating Him of the Tenfold Power through Elder Ananda, she gained his permission to leave the world and enter the Order by accepting the Eight Rules. ^ And the others, also, were all ordained at the same time. This, in brief, is the story. What is here said has been handed down at greater length here and there in the Pali Canon. Thus ordained, Great Pajiipati came before the Master, and, saluting him, stood on one side. Then he taught her the Norm. She, taking up under him the system of exercise, attained to Arahantshi23. The other five hundred RhikkhuaTs attained it at the end of Nandaka’s sermon. 2 Now the Order of Bhikkhunis being thus well established, and multiplying in divers villages, towns, country districts, and royal residences, dames, daughtersdn-law and maidens of the clans, hearing of the great enlightenment of the Buddha, of the very truth of the Norm, of the excellent practices of the Order, were mightily pleased with the system, and, dreading the round of rebirth, they sought permission of husband, parents, and kin, and taking the system to their bosom, renounced the world. So renouncing and living virtuously, they received instruction from the Master and the Elders, and with toil and effort soon realized Arahantship. And the psalms which they ^ For the oldest account of this, see Ehys Davids and Oldenbcrg, yinaija Texts, iii., 820/. ^ Majjhima Nikdi/a, iii., pp. 210 ff. uttered from time to time, in bursts of enthusiasm and otherwise, were afterwards by the Recensionists included in the Rehearsal, and arranged together in eleven cantos. They are called the Verses of the Elder Women {Thrrigdthd), and they are divided into cantos of single verses, two verses, and so on, as follows</p>
+<p><em>Scan pages 46–51 of the <a href="https://archive.org/details/in.ernet.dli.2015.20710">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p46-1">
+<p>Buddhism reckoned only seven. For this and the following episodes in greater detail, cf, Bhys Davids, Buddhist , Birth StoiitSy pp, 12 f. 27.28; 60, 61; 87; 92.&#160;<a class="footnote-backref" href="#fnref:p46-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-1">
+<p>Lit., territory — i.e., the ‘true faith.’ Cf. Buddhist Birth Stories^ p. 113.&#160;<a class="footnote-backref" href="#fnref:p49-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-2">
+<p>Cf, Buddhist Birth Stories, p. 123 /. ^ The sister and co-wife of the Buddha’s mother. See Ps. Iv.&#160;<a class="footnote-backref" href="#fnref:p49-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-3">
+<p>His half-brother (son of Pajilpati), and his own son. ^ Le., as King and layninn, without renouncing the world.&#160;<a class="footnote-backref" href="#fnref:p49-3" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="introduction.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: INTRODUCTION">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+INTRODUCTION
+</div>
+</div>
+</a>
+<a href="canto-i-psalms-of-single-verses.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. CANTO I / PSALMS OF SINGLE VERSES">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. CANTO I / PSALMS OF SINGLE VERSES
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

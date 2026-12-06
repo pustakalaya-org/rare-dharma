@@ -1,0 +1,934 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-ic-244420-text/appendix-5.html">
+<link rel="prev" href="appendix-4.html">
+<link rel="next" href="../lib-in-ernet-dli-2015-203839-text/index.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=0342bceaf1"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>APPENDIX (5) - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#appendix-5_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+APPENDIX (5)
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Considerations on the Hindoo Law, as it is Current in Bengal (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="considerations-on-the-hindoo-law.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONSIDERATIONS ON THE HINDOO LAW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-inheritance.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. OF INHERITANCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-partition.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. OF PARTITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-partition-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. OF PARTITION (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-partition-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. OF PARTITION (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-partition-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. OF PARTITION (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-reunion.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. OF REUNION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-adoption.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. OF ADOPTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-adoption-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. OF ADOPTION (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-adoption-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. OF ADOPTION (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-adoption-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. OF ADOPTION (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-adoption-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. OF ADOPTION (5)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-adoption-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. OF ADOPTION (6)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-adoption-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. OF ADOPTION (7)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-adoption-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. OF ADOPTION (8)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-adoption-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. OF ADOPTION (9)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-adoption-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. OF ADOPTION (10)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-gifts-and-unequal-distribution.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. OF GIFTS, AND UNEQUAL DISTRIBUTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-gifts-and-unequal-distribution-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. OF GIFTS, AND UNEQUAL DISTRIBUTION (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-gifts-and-unequal-distribution-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. OF GIFTS, AND UNEQUAL DISTRIBUTION (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-gifts-and-unequal-distribution-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. OF GIFTS, AND UNEQUAL DISTRIBUTION (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-gifts-and-unequal-distribution-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. OF GIFTS, AND UNEQUAL DISTRIBUTION (5)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-gifts-and-unequal-distribution-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. OF GIFTS, AND UNEQUAL DISTRIBUTION (6)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-gifts-and-unequal-distribution-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. OF GIFTS, AND UNEQUAL DISTRIBUTION (7)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-wills.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. OF WILLS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-wills-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. OF WILLS (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-wills-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. OF WILLS (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-wills-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. OF WILLS (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-wills-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. OF WILLS (5)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-wills-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. OF WILLS (6)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-wills-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. OF WILLS (7)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-contracts.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. OF CONTRACTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="judicial-proceedings.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. JUDICIAL PROCEEDINGS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-evidence.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. OF EVIDENCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-evidence-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. OF EVIDENCE (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-evidence-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. OF EVIDENCE (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="of-evidence-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. OF EVIDENCE (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="addendum.html" class="md-nav__link">
+<span class="md-ellipsis">
+ADDENDUM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+APPENDIX (5)
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="appendix-5.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+APPENDIX (5)
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#appendix-5_1" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX (5)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#appendix-5_1" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX (5)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="appendix-5">APPENDIX (5)<a class="headerlink" href="#appendix-5" title="Permanent link">&para;</a></h1>
+<h2 id="appendix-5_1">APPENDIX (5)<a class="headerlink" href="#appendix-5_1" title="Permanent link">&para;</a></h2>
+<p>gorodchnnder Corjormah, and my three wives will be the managers of the estate of this Thakoor. These seven persons will be managers as I am myself, and will conduct the business. They will be managers of the business on my behalf.</p>
+<p>6th. Sixth order; Should there arise any dispute amongst yourselves on any account, and should you disagree in any business, you will make<sup id="fnref:p567-1"><a class="footnote-ref" href="#fn:p567-1">1</a></sup><sup id="fnref:p567-2"><a class="footnote-ref" href="#fn:p567-2">2</a></sup> ANCESTOM AL property.</p>
+<p>If immovable can it be disposed of by the possessor in the way of gift or unequal distribution l qu. p. 4, 5.</p>
+<p>See Partition. ANCESTOM AL property. ADOPTION, chapter of, p. IIS, et seq.</p>
+<p>There are distinctions in the rales of, between Sandras and the three ADOPTION.</p>
+<p>first castes, p. 118. ADOPTION might formerly have been made of one of a different caste from the adopter; now absolutely prohibited ; modern writers have not attended to this, although it occasioned a difference in the rights of adopted sons, p. Ho, 119.</p>
+<p>What by Yaska arid Devanda Bhatta, p. 119. ADOPT. Soodras may adopt a daughter’s or a sister’s son; the three superior castes cannot, p. 120,150. ADOPTED SONS.</p>
+<p>The proportion of the estate pf the adopting father, to which they are entitled, p. 120,121. ADOPTION.</p>
+<p>One allied by the funeral cake best for ; brother’s son best, p. 123.</p>
+<p>See Son, and Critrhm, and Daltaca. ADOPTION.</p>
+<p>See Daltaca and Son. ADOPTED SON, rights of as to inheritance. ADOPTION.</p>
+<p>Difficulty of laying down rules for Adoption, pp. 13/</p>
+<p>139 ; cannot be of a boy exceeding the age of five years; exception; qu. p. 139, et seq. In the three superior castes it cannot be of a boy who has been invested with the Poiiah| when that investiture must take place, p. 140,141. ADOPTION of a boy cannot take place after his marriage, this extends to all the classes, p. 141; nor after tonsure, p. 141; nor after the attainment of five years o f age,120, qu. p. 141, et seq. and p. 146.</p>
+<p>Reason* given for early, &amp;c. p. 145. ADOPTER and ADOPTED must he of the same class, p. 146. A man having a son begotten cannot adopt one, p. 146, but exceptions to this rule will be pointed out.</p>
+<p>See p. 149. ADOPTION; oldest son ought not to be; only Son must not be given in adoption, p. 146, 147; considerations respecting the gift of an only son, p. 147, el seq. ADOPT.</p>
+<p>Neither Brahmin, Khittry nor Boice can adopt a son whom it would have been incest in him to beget, p. 149 ; but either may adopt a boy whom he could have begotten without incest, p. 150.</p>
+<p>This not inconsistent with ( ie</p>
+<p>.adoption of a brother’s son; why, p. 149. Son of a wife’s sister may be adopted;</p>
+<p>why, p. 149,</p>
+<p>Man having grandson or great grandson cannot adopt, p. 149.</p>
+<p>Soodras excepted as to great great grandsons, p. 149,150. AD O PTION ; for exceptions relating to the 6th general rule, p. 146, see pp, 149 and 185. ADOPTION by Brahmins of Sgpmdas.</p>
+<p>Saunacja Muni’s opinion, p. 150. ADOPTED SON ; his .share of the estate' if a son lie Afterwards begotten by the adopting father, pp. 150, 151; doubts concerning the adopted-son’s rights, pp. 151»</p>
+<p>152; not considered as a member of, o^rekded tCKhis&gt;mttoaf family ; this does not apply to his marriage-; cannot mtufy w hhin,'^^inj€e£wfes In his own na­ tural family, p. 152, ePseq.</p>
+<p>Supimta, i f pwKurable' bpghV tej-be adopted ; or nearest relation in the male line; spw of a. brother preferred^ l^ a fiy .of the same caste eligible, p. 155, ADOPTION may be made by a widowafter the,death .ofjhe?.lm.s|X»dl but must be in pursuance of bis instructions.</p>
+<p>If pet ..authorized: byjtwip- her adoption will be a nullity; after his death she cannot qive’ns son in adoption,, pi 155,</p>
+<p>I f instructions o f the husband be special, they nwsb bd*strictly pd/aged,.</p>
+<p>She is to follow rules prescribed for the husband ; the safhe latittidh rfliowed.</p>
+<p>. Two wi­ dows, if authorized, may adopt in succession to-each other, p. 1§6.</p>
+<p>Husband may authorize to adopt after the death of a son he leaves living! ma y authorize adoption by one wife for herself, although he had adapted a soli for the other.</p>
+<p>The two adopted sons will jointly share the estate.</p>
+<p>When widow’s adoption ought to take place.</p>
+<p>Child adopted by widow is as if adopted by her husband himself, p. 157. See Sraddha, and p. 157, 158- Child adopted by widow to take estate of her husband’s father, p. 158 and case following.</p>
+<p>See Donation.</p>
+<p>Opinions upon case—appendix. ADOPTION ; case upon, p. 163,165. ADOPTED sister’s son by a Brahmin and held good by the Supreme Court; mani­</p>
+<p>Case, p. 167, et seq.</p>
+<p>festly wrong, p. 166. ADOPTION, case of, Under Lnckynarain Tagores will, p. 169, et seq. ADOPTION. Can a widow receive a son in adoption, if she could not without incest have borne him 1 cm. 173, et seq. Usual to adopt a boy as the son of aparticular wife, p. 174.</p>
+<p>Doubts suggested in consequence of the death of an adopted sou, p. 175, et seq.</p>
+<p>Case stated for Pundits opinions, p. 165.</p>
+<p>See-wife. ADOPTED SON.</p>
+<p>See Succession, and Son.</p>
+<p>His right to a share of his adopting father’s estate, p. 228 et seq. not actually decided. ANCESTORIAL PROPERTY.</p>
+<p>Many decrees of the Supreme Court suppose a right in the possessor of, to dispose of it according to his own pleasure among his sons, p. 297, et seq. Court declares that a Hindoo Testator “ might and could dispose by will, of all his property, movable and immovable, as well ancestorial as otherwise,” ib.</p>
+<p>This decree affirmed on appeal p. 298, considerations on the question, ib.</p>
+<p>It seems sett led that all property except ancestorial immovable may be disposed o f at pleasure, p. 299, Question and Pundits' opinion, ib. et seq.</p>
+<p>See Sadder Dewannee Addwlut. ADOPTION. A widow having adopted a son, and that son so adopted having died, the widow who adopted him, succeeding as his heir, will not thereby have any right more than she succeeded to on her husband’s death—semble, p. 310, et seq. ADOPTION and Marriage ; for further matter relating to, see p. 473, et seq.</p>
+<p>See Heir. ADOPTED SON. ADMINISTRATION. See Supreme Court, BROTHER may succeed to the property held by his sister in Streedhun, but not to property derived by her from her husband, p. 7. BROTHERS, if two or more, any one, or the representative of any one may insist upon a partition of amestorial or jointly acquired properly, p. 38; and in a par­ tition, brothers shall share equally per capita; descendants shall take per stirpes, ib. p. 39.</p>
+<p>See Sons. BROTHERS. BROTHERS, sets of uterine separating from each other, will not entitle the mothers, to a share ; hut any set coming to a partition in itself the mother of that set will be entitled to a share of their proportion of their father's estate, p. 42. BROTHERS possessing movable and immovable property. If they come to a parti­ tion of the movable only, the mother shall take her share of that, but not of the immovable, p. 45. BROTHERS.</p>
+<p>If out of any number, one shall die leaving widows and no son, any one of the widows may enforce a partition which will entitle the mother to her share, p. 46. BROTHERS, possessed of immovable property , and giving one desirous of separat­ ing a sum of money in lieu of his share.</p>
+<p>This will entitle the mother to her share of the immovable est ate, pp. 46, 47. BRAHMAN A, or Brahmin, p. 118. BLAQUIERE’S, Mr. Translation from the Sanscrit of a work on adoption; still in manuscript; author Sri Natha Bhatta; title of the work Dattaca Nirnaya, p. 122. BRAHMINS, KHITTRYS, and BOICES, cannot contract marriage until after their investiture with the Poitah; consequently not until after they have attain­ ed a certain age.</p>
+<p>The Brahmin may be invested with the Poitah in his fifth year, p, 140; the proper age is the eighth year from conception for a Brahmin;</p>
+<p>the eleventh for a Khittry, and the twelfth for a Boice. See p. 140,141- BRAHMIN, sister’s son adopted by, wrong, p. 166, the case, p. 167, et seq. BLAQUIER E, Mr. furnished me with his manuscript translation of the Dattaca</p>
+<p>Nirnaya, p. 122. COLLATERALS themselves shall take the estate; in exclusion of the heirs of Col­ laterals related in an equal degree, p, 3. CONTRACTS made, &amp;c. by the manager of a family, how far, valid and binding on the others, p. 25, CLAIM and Nonclaim, 8tc. the effect of, p. 25, CO-WIDOWS or Sisters, may come to a partition of their joint estates; may be con­ venient ; will not confer a right to dispose of separate share; or vary the rules of inheritance.</p>
+<p>Partition between males has a different effect, p. 55. CSHATJR.IYA or Khettry, p. 118. *, CASTES or Classes of Hindoos, four, p. 11®. ClHTftTMA adoption; does not prevail in Bengal; but does in Mit’Mla.</p>
+<p>See case of Kullean Sing v. Kirpa Sing fy al. p. 126, 127, forms dispensed within; lustra­ tion one of the forms, p. 127. COLEBROOKE, Mr. his opinion o f Jagannatha’s Digest, p. 138. CH UN D AC ARANA, what, p. 141.</p>
+<p>See Tonsure. CIIEETA PIN'DA. what, p. 158. CONSIDERATIONS upon the effect of entrusting property in the hands of women having a life interest only In it, p. 90, et seq. CHARITABLE DONATION.</p>
+<p>A widow giving her husband’s estate to the son of one daughter who was poor, having another who was rich, not such a chari­ table donation as can be supported in law, p. 310, et seq. ‘COLEBROOKE, Mr. His letters relating to the right of a Hindoo to make a will, p. 317, et seq. W ill to be governed by the rule concerning gifts, ib. and partition, p. 318. What property may be disposed of by will, ib, CONTRACTS, chapter of, p. 377, et seq. DESCENT does not extend beyond the great grandson, unless there be an inter­ mediate heir through whom the estate may be conveyed, p. 3. See Collaterals. DAUGHTERS surviving their fathers (who do not leave a widow or male descendant), are his heirs, pp. 4,7. DAUGHTER. The son, but never the daughter, of a daughter shall succeed to her estate, pp. 6, 7. D AUGH TE R. Taking immediately from her father, or mediately through his widow shall have an estate for life only, p. 6. DAUGHTER.</p>
+<p>See Grand-daughter. DAUGHTERS. See Widows. D AUG HTER, if no wido w or son shall take the father’s estate.</p>
+<p>If several daugh­ ters, they shall take equally, p. 7. DATTACA, meaning of, p. 122. DATTACA, different opinions concerning the rights of; some say he is heir to kins­ men generally ; some that he is heir to his adopting father only , p. 128; excluded from heirship to his own natural family, p. 128. So decided in S. D. Ad. p. 129.</p>
+<p>Menu’s arrangement of sons not agreed upon, p. 129. Jagannatha s commentary, p. 130, et seq. Sons legally begotten and sons given in adoption, the only two descriptions known in this (the Kali) age of the world, pp. 129,131.</p>
+<p>Exami</p>
+<p>/ration as to the Dattaca’s right to inherit, pp. 132,133,134,135,136,137. D&gt;U~ taca (if a son aft crwards begotten) entitled to a third part o f his adopting fa­ ther’s property, p. 186,137, sernble.</p>
+<p>See appendix ; the opinions oi Pundits in the case of Gwvrbullub v. Juggemotpersaud Mitter DONATION or acceptance of a son, by a wife without the consent of her husband is invalid, p. 208, et seq. exception said to exist, &amp;c* p. 214, 221.</p>
+<p>Elder, may give younger brother in adoption ; refuted, p. 222, et seq. D ISTRIBUTION.</p>
+<p>See; Unequal. DAY ACE, AM A SANGRAHA, law relating to distribution as it is contained in p. 242, et seq. DISTRIBUTION.</p>
+<p>Can a Hindoo malce an unequal distribution among his sons?</p>
+<p>And if so, of what property can he make it? Can it be made of ancestorial im­ movable property ? p. 247, et seq.</p>
+<p>See Share, and Gift. DISTRIBUTION. DIALOGUE concerning the right of a father to make unequal d iatribution; and the opinions of Pundits thereon, p. 260, el seq. and p. 265, et seq. DEED OF GIFT, not valid if unaccompanied by possession according to the lav* of the Mit'hila school, p. 274, et seq.</p>
+<p>Difference of opinion among the Pundits, p. 277, et seq. Quere---Does this decision admit the right to make unequal distri­ bution by deed unaccompanied by possession in Bengal, p.27-8, et seq. See Une­ qual Distribution. DAUGHTER S.</p>
+<p>See Male issue, not necessary parties to a bill of complaint in a certain case, p, 346. DISPOSAL by a Hindoo of his property by will.</p>
+<p>His abstract right to do so well exemplified by a decision of the Supreme Court, p. 348, et seq.</p>
+<p>It is a general rule that males shall take absolutely, and females for life ESTATES.</p>
+<p>only, p. 7. ESTATE.</p>
+<p>See Property. ECODISTO.</p>
+<p>See Sraddha. EXECUTOR.</p>
+<p>See case which arose out of Luckinarain Tagore's will where exe­ cutor’s executor was recognized as the Testator s executor, p. 168, et seq. EVIDENCE * chapter of; materials for furnished by Mr. William Hay Macnaghten. FATHER having begotten a son, discharges his debt to his own progenitors, p. 121. FILIA TIO N ; Jagankatha’s remarks upon, p. 130. GRAN D-DAUGHTER ; whether by a daughter or a son, shall never succeed to her grandfather’s estate, p. 6. GRANDMOTHER has a right to a son’s share upon partition made between her son and her grandsons, p. 29. GREAT GRAN DMOTHER has a right to a share upon partition made, if one of the partitioning parties be a son or a grandson; although there be great grande mm among the partitioned.</p>
+<p>If a son be among them she will have son’s share;</p>
+<p>if the sons be dead and petition made between grandsons and great grandsons she will have a grandson’s share—semble, p. 3d, et seq. p. 42, rule 13—51, et seq. GREAT GRANDMOTHER.</p>
+<p>See rule 7, p. 40, 41. (GRANDSONS; if they divide the estate the grandmother, as well as the mother shall share with them.</p>
+<p>They shall all share alike, p. 41, rule 9. GRANDMOTHER cannot have less, but she may have more, than a mother upon partition, p. 54. GRANDSON or GREAT GRANDSON; man having cannot adopt a. son; great great grandson may be adopted by a Soodra, p. 149,150. GRANDMOTHER claiming as heir will, upon partition made, take both as heif in her o wn right, and as a partitioner, the partition having been made by descend­ ants or their representatives, p. 67, et vide case of Jeeomony Dossee et ah v. Attaram Ghost ft ah p. 04, et seq.</p>
+<p>Prior decree of the Supremo Court not corres­ ponding with this, p. 74, et seq. &amp; p. 77 particularly. GIFTS and Unequal Distribution ; chapter of, p. 241, et seq.</p>
+<p>Father may make a gift of an ancestorial Talook to .one o f eleven sons; the GIFT.</p>
+<p>gift amounting to one-tenth part in value of the estate; the son receiving it will share with his brothers in the remainder, p. 366, 268, et seq. See Deed.</p>
+<p>See brothers, sisters, estate, wives, widows, maidens, women,. See. HEIRS. HINDOO families. See Union. HINDOO FAMILY. Miuldunmohun Bysaack’s—*litigation. See case from p. 77 to p. 92 HIN DOOS ought to be left in possession of their own laws, religion, usages, and prejudices ; their laws might, if possible, to be made consistent, p. 117. HEIR.</p>
+<p>See Dattaca. H IfSRAND may authorize each of his two wives to adopt a son* p. 182, et seq. and see p. 183. HEIR.</p>
+<p>Widow taking as heir of her adopted son does not thereby acquire any rights more than she would have had as succeeding to her husband, p. 310, et seq. HINDOO.</p>
+<p>His right to dispose of his property by will recognized in the Supreme</p>
+<p>Court, pi 319, et seq.—may dispose of ancestorial immovable property by will, ib. HINDOO disinheri ts by will two sons on account of their misconduct, and makes a small provision for another—he being deaf and dumb, p. 349.</p>
+<p>Hindoo by will may give 10 anna’s share to two of his sons, and 6 anna’s share to the other t wo, p. 350, et seq. See Release—W ill of a Hindoo leaving British subjects Ms exe­ cutors, an 1 a large sum (amounting to two-thirds of his estate) to pious or su­ perstitious purposes established by the Supreme Court, p. 871, et seq, INHERITANCE ; chapter of, p I, et seq. INHERITANCE ; primary rides of, p. 1, el seq. INHERITANCE ; Table of—Appendix.</p>
+<p>vii ) INHERITANCE.</p>
+<p>See Descent. INHERIT A NCE and PARTITION;</p>
+<p>Case concerning, p. (54, 65, 66, 67, 68. JAGANNATHA’S Digest; Mr. Colebrooke’s opinion of. See Colebrooke. INCEST. Neither Brahmin, Kliettry, nor JBoice can adopt a boy whom it would have been incest in the adopter to beget, p, 14R—may adopt one, if, without incest he could have begotten him, p. 150—not inconsistent with adoption of a brother’s son.</p>
+<p>Why, p. I4t&gt;. JAGANNATMA’S remarks upon filiation, p. 130. JONES, Sir William ; Ms opinion of native lawyers, p. 166. IMMOVA BLE property, p.' 4. Widow has a life interest only in, p .ll, movable and immovable on the same footing—semble, p. 16, 18, 20, et seq. 23. INHERITANCE. . Sree Cristina Tarealancara’s recapitulation of, to the property of a deceased man, p. 234, et seq. Remark on the above by Mr. Colebrooke, p.</p>
+<p>237, et seq.</p>
+<p>Summary of the order of succession to the property of a woman, p.</p>
+<p>238, et seq. IMMOVABLE property may be disposed of by a, Hindoo by his will, according to the law as it is administered in the Supreme Court, p. 310, et seq. Case of Ramtonoo Munich 2f al v. Ramgopaul MulKck fy al. p. 340, et seq. IDOL. The whole property of a Hindoo for the support of an Idol declared inopera­ five. This not avowed by the Court as a reason for its declara tion, p. 320, et seq.</p>
+<p>In many instances, the Supreme Court has upheld bequests for the support of</p>
+<p>Idols, p. 322, et seq. Possession o f an Idol severally decreed, where the parties entitled to it could not agree to hold it jointly, p. 323, el seq.</p>
+<p>The whole of a</p>
+<p>Hindoo's property left for the support and worship of his family Idol so applied.</p>
+<p>This seems to have been by consent of all the sons, p. 335, et seq. JUDICIAL PROCEEDINGS; Chapter of; materials for furnished by Mr. William</p>
+<p>Hay Macnaghlen.</p>
+<p>See Talooh IMMOVABLE PROPERTY. J OOG ULKISHOR ADIE’S will, p. 357, et seq.</p>
+<p>Doubts as to the propriety o f the</p>
+<p>Supreme Court’s decision in that case, ib. KIN, (next of to the husband) have an undoubted right to succeed to the estate movable and immovable taken upon his death by the widow, p. 23. LAW (by the Hindoo) that which is declared to be forbidden, immoral, and sinful, may nevertheless be valid if done, p. 24, et seq. p. 33, et seq.—passim. LAW, Hindoo, different in Bengal, from that which prevails in other parts of India, p. 127. LAW YERS, Native. See Jones, Sir William. LAW HINDOO, difficult to distinguish by what is enjoined or prohibited in a mo­ ral, and what is so in a legal, sense, p, 248, et seq. LEGISLATING oower of in India; some considerations on, p. 304, et seq.</p>
+<p>via ) MOTH SB will not be the heir of her son who dies in the life time of his father, p. 6,8. MOTHER ; the heir of her sonPwho, survives his father, and dies unmarried, p. 6. MAE HRAG E.and. Adoption / for further matter relating to, see p. 473, et seq. M O TH ER; if her son shall survive her husband, and then die, leaving neither wi­ dow nor son ; the mother shall succeed as his (her son’s) heir; although widows of her husband, and daughters-of his, be surviving. The mother will take in ex­ clusion of the brothers, widows, and daughters, of her husband, p. S. M AIDENS; succession to their property, p. 9. MOTHER. Upon the death of her husband to manage his estate during the minori­ ty of his sons, p. 26. Mothers of the sons shall manage in exclusion of childless widows or those who may have daughters only, ib. p. 20. M OTH ER; her interest in property taken by her upon partition, the same as that tak­ en by a widow upon the death of her husband, p. 12, et seq. p.81,ef seq. p. 34. MOVABLE, antt Immovable progorty. A distinction made between them in the hands</p>
+<p>Considerations upon this subject, p. 36, et seq.</p>
+<p>of widows and mothers.</p>
+<p>Immovable. MOTHERS,</p>
+<p>See Brothers. MOTHERS.</p>
+<p>If there be three sets of uterine brothers ; ope of three, one offour, and one of five; their mothers being alive.</p>
+<p>If these sets should separate from each o th e r the mother’s will not be entitled to any share; but if they separate, among themselves, the mother of the three will be entitled to &amp; fourth; the mother of the four to &#36; fifth, and the mother of the five to a sixth share o f their estates respectively, p. 43. MOTHERS taking a share upon partition, take an estate for life only, either in movable or in immovable property—semble, p. 43, 44, 45.</p>
+<p>This 1 conceive to be noth beyond doubt. MOTHER cannot in any case enforce partition, p. 45, MO VABLE and- immovable property.</p>
+<p>See Partition. MOTHER.. &gt; See Brothers. MOTHERS entitled to the joint protection of their descendants, p. 47.</p>
+<p>See Partition. MOTH ERS. MOTHER not entitled to proper y acquired by her sons, unless acquired by means of the patrimonial wealth, p. 51.</p>
+<p>See Widows—Partition. MOTHERS. MOTHER, who has one son only cannot be entitled to a share of his estate ; bat if Ms<sup id="fnref:p575-1"><a class="footnote-ref" href="#fn:p575-1">3</a></sup> M AINTENANCE; widow’s right to ; how enforced, p. GO, et seq.</p>
+<p>Not to be left at the mercy of him whose duty it is to maintain fier, p. 63.</p>
+<p>Where she will not be entitled to separate maintenance, p. 62; ordered to be secured to a widow w hen her husband’s sons divided the estate, p. 63. M IT’HILA, law of.</p>
+<p>See Deed. MACNAGHTEN, Mr. William Hay, furnished the materials of Which the tw o last chapters, viz. of Judicial Proceedings, and of Evidence, are composed. MALE ISSUE. The estate of a father passes to his daughters for the sake of male issue, p. 313, et seq. MOTHER.</p>
+<p>The rules affecting property devolving on a widow equally affect property devolving on a mother, p. 314, et seq. MOTHERS take an estate for life only, p. 43, et passim. NEPHEWS. Sister’s sons, succeeding to their uncle’s estate, obtained a new trial &#36;</p>
+<p>having been heirs at law and considered as disinherited by adoption, p. 166. NATIVE LAW YERS.</p>
+<p>See Jones, Sir William. PROPERTY, immovable, given by a husband to his wife, he shall have the dominion over it during his life. Movable property so given shall be at the wile’s absolute disposal from the time of the gift, p. 4. PRO PERTY. No distinction between movable and immovable, if acquired in a cer­ tain manner—semble, p. 4.</p>
+<p>See Ancesiorial. PROPERTY. PUNDITS’ opinion of on the rights of widows taking as heirs of their husbands;</p>
+<p>and mothers taking on partition. No distinction made between them in law, p. 12, et seq. PROPERT Y of deceased persons may be sold for certain purposes, p, 26. PARTITION, chapter of, p. 28, et seq. PARTITION ; great grandmothers have not a right to a share of the property, upon partition made of it by her great, grandsons, p. 28. PARTITION.</p>
+<p>See mother, and grandmother; also great grandmother. PROPERTY.</p>
+<p>See movable and immovable. PARTITIO N ; no distinction now made in the shares of sons upon partition, p. 37, et seq.</p>
+<p>See Brothers. PARTITION ; primary, &amp;c. p. 40, 41—semble. See great grandmother. PARTITION.</p>
+<p>See grandsons, and widows. PARTITI ON may be enforced by any person having a share, derivatively or other­ wise, in an estate, p. 45. PARTITION may be enforced of immovable as well as of movable property.</p>
+<p>ancestorial or jointly acquired, p. 46, PROPERTY.</p>
+<p>See Ancestorial. i A f t f i r K M of an estate if made even against the will of all the,possessors, wilt entitle the mother, &amp;c. to a share,, p, 47. P R O PER TY.</p>
+<p>See Separate. P A R T IT IO N ; no question to be raised upon, by the mother oU daughters only.<sup id="fnref:p577-1"><a class="footnote-ref" href="#fn:p577-1">4</a></sup><sup id="fnref:p577-2"><a class="footnote-ref" href="#fn:p577-2">5</a></sup> REUNION', chapter of,p. 10-7, «# re?. 'Never-heard of an instance of. Raw concert* mg unsatisfactory, undefined and contradictory ; p a ssim ; to the end. RECORDER OF M ADRAS ; -his-declaration concerning the gift of an on ly son in adoption, p. 147, et seq. R E L A T IO N ; nearest in the male line ought to be adopted, p. 148,149. REM ARKS upon the case of Verciperm al P illa y v. N a rr a in P illm j et a l. decided in the Recorder’s Co art at M adras, p, 186, et seq. construction put upon a will in that case, p. 188, et seq. ' RELIGIOUS purposes.</p>
+<p>A very'large sum of A H in d o o 's estate directed by the Su­ preme Court to be applied to, p. 347, et seq. RELEASE given by an Infant H in d o o and his mother on his part, set aside, p.352. SISTERS cannot in any case, succeed to the estate as heirs, but the sons of sis­ ters maty succeed, p. 4. STREED’H UN ; women possessed of property before marriage in their own right, shall hold it independently of their husbands, p. 4. SONS take p e r ca p ita ; their sons p er stirp es, p, 5. SISTER of the half or whole blood, never can succeed to the estate of her brother;</p>
+<p>but the son of a sister may succeed to it, and will succeed in preference to the son of an uncle, p. 7. SISTER cannot succeed- as the heir of a sister; but as h er fa th e r 's h eir, she may suc­ ceed to property derived by her sister from him, p. 7. SISTER.</p>
+<p>S e e Brother. S R A D D H A ; the person whose duty it is to perform it, does not n ecessa rily s u c c e e d to the estate, p. 8. SISTERS succeeding to their fathers estate, p. 10, XI. SONS are of age when they complete six teen years by the H in d o o law.</p>
+<p>This is the rule in the Supreme Court; but by the Regulations of Government, minority Con­ tinues in the M ofu ssil until the eighteen th year has been attained, p. 25. SONS how they shall take upon partition in a given case, p. 40.</p>
+<p>See B roth ers. S EPARATE property may be acquired by individuals of a family living in a joint and undivided state, p. 47, 48, and the case which follows, p. 48, 49, 50, 51. SISTERS.</p>
+<p>See Go-w idow s. SISTERS ; rights of, if so they can he called, p. 55, 56,97,98,99,100,101,102,103,</p>
+<p>104,105. SON, ought to be adopted by him who has not one, p. 118. SOODRA, p. 118. SOODRAS may adopt relations which H in d o o s of the three superior castes are for­ bidden to adopt, p. 119. SOO ORAS are said by V a ch isp a ti to be incapable of adopting a son; this abundant­ ly refuted, p. 119,193. S O N ; eldest begotten from a sense of duty; others are begotten from a love of plea­ sure ; this questionable, p. 121,122.</p>
+<p>xii S A N T A N E E ; his speech to B 'h ism a , p. 122. S O N ; what a man obtains by having one. He delivers his father from the hell called p v t ; adopted, cannot claim the family and estate of his natural family; the fu­ neral oblation of him who has given away his son, is extinct, p. 122. SO N of brother best for adoption; by son of one brother of the whole blood, all bro­ thers become fathers.</p>
+<p>1m es not apply to Soodras but to three superior castes, p. 123; author s conclusion, and G o verd h a n a ’s opinion on the subject, p, 123,</p>
+<p>124. Sister’s son forbidden to be adopted except by Sood ra s, p. 125.</p>
+<p>O n ly son, not to be given in adoption, p. 125. Woman not to give or accept a son without the consent of her lord, p. 126.</p>
+<p>D o n a tio n o r acceptan ce without such consent in­ v a lid , p. 126.</p>
+<p>Gift of eld est son prohibited, p. 126. SO N S ; begotten and given, the only two descriptions recognized in this degenerate of</p>
+<p>K a li age of the w orld, p. 121), 130, e t seq. SOODRAS may marry at any age however early; but the ceremony of tonsure must precede marriage, p. 141. S H U N K S H K A R . What, p. 142. ,S O N.</p>
+<p>A man having one cannot adopt, p. 146, but exceptions will be pointed out.</p>
+<p>See p. 140. SO N ; eldest, gift of forbidden, p. 146. Gift of only son sinful in the extreme, p. 147. SU T H E R L A N D , M r.</p>
+<p>His synopsis of the law of adoption quoted, p. 149. SI STER ; son of a wife’s, may be adopted because the marriage of one man to seve­ ral sisters is permitted, p. 149. SA P IN D A S ; adoption of by Brahmins according to G o verd h a n a who gives the re­ veren d S a u n a ca M u n i’s opinion, p. 150. SO N B E G O T T E N ; if one after adoption, the rule as to inheritance; doubts con­ cerning die rule, p. 150,151. SA P IN D A S ; what included in and discussion concerning, p. 152, et seq. S a p in d a, if procurable ought to be adopted, p. 155. SAU M BU STER.</p>
+<p>See S ra d d h a. SR A D D H A.</p>
+<p>If there be no son begotten or adopted, widow may perform Sra d d h a, i. e. E c.odisto and S a n m bm ter.</p>
+<p>P a rb 'h tm cannot be performed by a woman, p.</p>
+<p>157,158. S ra d d h a s to be performed by nearest male relation by descent. Widow related by the C h eeta p in d a . She to perform till son comes of age, &amp;c. p. 158. SISTE R ’S SONS.</p>
+<p>See N ephew s. SUCCESSION. The succession of one adopted is vested in the other adopted son, as being the nearest collateral, p. 180, el seq. SON ; after the adoption of one by the husband; bis widow having had his autho­ rity, may after her husband’s death adopt another, although the one adopted by him be living ; p. 181, et seq. Authority given to a wife to adopt a son on her oum account, p. 188.</p>
+<p>See H u sb a n d and W ife. SO N cannot be adopted, if there be a son of the body; unless, p. 185.</p>
+<p>Can a son ho adopted, with the begotten son’s consent ?</p>
+<p>Q u . p. 185.</p>
+<p>xiii S H A R E ; causes .which are said to justify, the gift of a greater share to. one son than to another, by his father, p. 252, e l seq. p. 260, e t seq. S UDDER DE'WANNER. A D A W L U T.</p>
+<p>Last decision of that Court regarding the right to. dispose of ancestorial immovable property, p. 283, e l seq. considerations thereon, tb. SISTERS equally entitled on their mother’s death to succeed to the estate of their father.</p>
+<p>The father’s widow cannot give to the son of one daughter, her hus­ band’s estate, although the other daughter had not a son at the time of the gift, p. 310, et seq. SUPREM E COURT.</p>
+<p>Several decisions of involving a right to make au unequal distribution among sons, p. 319, et seq.</p>
+<p>Probates of H in d o o s’ wills; and admi­ nistration to the estates of intestate H in does granted by the Supreme Court, p. 320. SIIIR.</p>
+<p>Soo I d o l SUPER STITIOUS USES.</p>
+<p>Money left by a H in d o o for such purposes, and also lands, decreed to he so applied, p. 323, et passim , throughout the chapter of W ills,</p>
+<p>See N em oy chu rn M id lick ’s will, p. 336, et seq.</p>
+<p>See R elig io u s„ SUPREM E COURT’S decree on partition in this case, not consistent with a subse­ quent decree, p. 75, e t seq. and p. 64, et seq. SEPARATE p ro p erty.</p>
+<p>See P r o p e r ty. TON SU R E, or CJIw ndacarana ; adoption cannot take place after the ceremony of, has been performed. This applies to all the classes, p. 141. Case on the subject decided in S. I). Ad. p. 142, et seq. TONSURE.</p>
+<p>B en a res P u n d its ’ opinion concerning the right of adoption after; erro­ neous, p. 190, et seq. TAN JO R E Case, p. 190, et seq. TO N SU R E must be performed in the adopter’s name and family, p. 192. TALO O K , ancestorial, given by will to his nephews by R a ja h N obkisseri, held good, p. 356, et seq. U N IO N in B o a r d , P r o p e r ty , and p erfo rm a n ce o f R elig io u s cerem onies, is the original state of every H in d o o family; but separation may be effected partially, and in other respects the union will continue, p. 54, 55. V .V YSYA or B o ie e , p. 118. V E T A L A and B H A IR A V A , story of, p. 124,125. TJPANAYANA, what, p. 141. U N D IV ID E D fa m ily ; brothers belonging to, may acquire separate property, p. 47, et seq. UNEQ U AL D IS T R IB U T IO N ; most of the doctrines relating thereto contained in t h ' D a y a cram a S a n g ra h a , p. 242, et seq. UNEQUAL DISTRIBUTION may be made of ancestorial immovable property;, all may be given to one son.</p>
+<p>It is sinful, but valid, p. 271, et seq.</p>
+<p>Opinion of the P u n d its Ja g a n n a th and K erp era m , p. 270. Remark of the Sadder Dewannee Adawlut, p. 274.</p>
+<p>A man may give the whole of his property by deed to his younger son, in exclusion of the elder, p. 280, et seq.</p>
+<p>Pundits’ opinion; such a gift is forbidden, and immoral, but valid, p. 282. The authority of the two above<sup id="fnref:p581-1"><a class="footnote-ref" href="#fn:p581-1">6</a></sup> W ID O W as representative of her husband may insist upon a partition of the es­ tate, p. 39. W IDOWS ; where they will be excluded from a share upon partition made among the sons of their husband, p. 39. W ID O W S ; how they shall take upon partition in a given case, p. 40. See P a r titio n,</p>
+<p>Sons, and B roth ers. W ID O W S ; a case in which they will be entitled to lake a share upon partition made among their own grandsons, although not entitled upon partition among- their husband’s sons, p. 41. W ID O W S childless, or having daughters only, not entitled to a share of their hus­ band’s estate, upon partition made by bis sons, or by their representatives ; such widows entitled to maintenance only, p. 41, 42. W ID O W S . See B rothers. W ID O W S how they share upon partition when made among immediate, and re­ mote descendants, p. 52,53, 54. W O M 1 N . Summary of their rights, &amp;c. p. 50,57. W ID O W S ; n.Q theix, ftc. considerations respecting, p. 57,58, 59. ID O W . Case in which she enforced a provision.</p>
+<p>Compel led the son of her hus­ band by another wife to make her a monthly allow ance, p .60, (11, C2,63,04. Cos© in which widows failed in attempt to enforce a separate provision, p. 02, . Case in which the Sni&gt;«.»«o cun &gt; &lt; ordered « sum of motley to he set apart (when a partition was decreed) for the purpose of securing a childless widow a suitable maintenance, &lt;p. 63, (19.</p>
+<p>Not to be left at the mercy of him, whose duty it is to maintain her, p. 63. W ID O W ’S right upon partition; case concerning, p. 69, 70, 7 1 , 72, 7 3 , 7 4 . Another case, p. 74, 75, 76, 77 ; and see In h erita n ce and P a r titio n. W ID O W ’S right to enforce partition; case concerning, p. 77, cf seq. W IL L by the effect of her husband's, widow deprived of her share-upon partition;</p>
+<p>case concerning, p. 81, et seq. W O M A N not to give or accept a son in adoption, without the assent of her lord, p.</p>
+<p>126. See S o n. W ID O W in pursuance of her husband’s instructions may adopt a son after his death; adoption by a widow without such instructions is a nullity.</p>
+<p>She is not after her husband’s death competent to pine his son in adoption.</p>
+<p>Fxcopied cases will be noticed, p. 155.</p>
+<p>Widow adopting ought to guide herself by the rules laid down for the direction of her husband.</p>
+<p>Some latitude allowed ; but special instructions to be specifically followed.</p>
+<p>T u o widows may adopt in suc­ cession to each other, if authorized by the husband so to do, p. 156. She may be authorized to adopt in case of the death of a son; or to adopt a son ibr herself although .-the husband bad adopted lane for another wile, p. 157.</p>
+<p>When she ou'jht to adopt; a boy adopted by hr, is as if he had been adopted by her hus­ band himself) p. 157, W ID O W.</p>
+<p>See S n td d h a. W IL L } case of adoption under L n ck y n a ra in Tagore’s, p. 168, e t seq, W ID O W.</p>
+<p>Gan she receive a child in adoption-, if without incest he could nofhfwwebeen begotten upon her ? qa. p. 173, e t seq. W IE B j usual to adopt a boy as the son of a particular wife, p. 174 W ID O W S ; two may adopt in succession by virtue of powers from then? deceased husband, p. "177, et seq., W I F E ; power cannot be given to, to adopt a son in case of a disagreem ent between her and the son of her husband’s body, but power to her to adopt may be given in ease of the death of such son, p. 185. W ID O W , during the minority of her sons may sell her husband’s estate for certain purposes, p. 2(y.</p>
+<p>See M o th er, and P io u s P urposes. W IL L ; right of making, not expressly given to 1 Undoes by their own law, p» 241.</p>
+<p>Bight confirmed in the Supreme Court, ib.</p>
+<p>H in d o o may give by will his proper­ ty to his brothers although he leaves a widow surviving, p. 269, e t seq.</p>
+<p>Q u e r e ?</p>
+<p>The right of a H in d o o to dispose of his property by will is virtually denied by a decision of the S a d d er D ew annee A d a w lu t, p. 295, et seq.</p>
+<p>Consequence, p. 296, et seq. W ID O W cannot dispose of land to which she succeeded on the death other hus­ band, p. 305, et seq. She may relinquish in favor of the next heir ot her husband, p. 209.</p>
+<p>Grif t thuJo bjr a widow to Uni rswri of ono d a Tighter, she having another daughter living, void.</p>
+<p>The daughters equally entitled on the death of their too* ther, and their sons after them, p, 310, et seq.</p>
+<p>S e e A d o p tio n.</p>
+<p>S e e H eir.<sup id="fnref:p583-1"><a class="footnote-ref" href="#fn:p583-1">7</a></sup></p>
+<p><em>Scan pages 567–583 of the <a href="https://www.indianculture.gov.in/rare-books/title=Considerations_on_the_Hindoo_Law,_as_it_is_Curr.../nid=244420">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p567-1">
+<p>it known to Sreejoot Gourchnnd Mullick, or to any respectable person, and he will settle tbo</p>
+<p>You will never resort to the Court on your own same, and you will abide by such settlement. private disputes.</p>
+<p>The person who attempts to resort to the Court is net jit for to remain in my Svrcar, but will receive from it the sum ot current (500) five hundred rupees tor subsistence and clothing, and retire, and have no concern w hatever with the Surcarry property,grounds, &amp;c. 7th. Seventh order ; You will consider my reputation, iny instruction, and my writings oi more im­ portance than even the Vedas: one Sotin will never quarrel with the other, nor will one brother</p>
+<p>Having entered into dispute, you will not even pronounce the word division. I with his brother. am repeatedly writing in prohibitive terms thereon, for your welfare. Should you enter into dis­ pute among yourselves and make a division, prosperity will forsake you, and you will be ruin­ ed, on which account I have repeatedly made use of prohibitive injunctions, but should you do so, not attending to them, you will be abandoned by me and have no title in the Surcarry ptoperty, but become entitled to only current (500; five hundred rupees.&#160;<a class="footnote-backref" href="#fnref:p567-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p567-2">
+<p>ake this into consider­ ation and conduct yourselves accordingly.</p>
+<p>8th. Eighth order; I have three wives and four sons, being in all seven powers who are managers, and as the body is the seat both of health and sickness, the survivors will be managers, and if there be any offspring, such will be so, tha well managers of the business of Sree. Sree Connyeloll Thakoor. 9th. .Ninth order; My step-mo­ ther is also in the S'vrcar ; as long as she lives she will receive subsistence and clothing from it; oh her death, you will lake four or five hundred rupees from, the Sunar for her funeral charges and. perform the same. 10th. Tenth order; On my death, should you wish to disburse sums for my ob­ sequies, you will not on any account exceed the sum of two hundred rupees in performing the same. The performance of obsequies is all futile, i on wilt not attend to the censure of the world but disburse only two hundred rupees tor the purpose of purification, and perform the funeral</p>
+<p>11th. Eleventh order ; Should you wish to make an offering to me, whatever eatable, ceremonies, you offer to Sree Sree Connyelolljee Thakoor, on the day of the full moon of h&#36;J,ioolun Jattra, / shall partake of, and if you wish to see me, you will look near Thakoor during the latter part of the night of the said full moon, and you will see me. 12th. Twelfth order; Whenever you are desir­ ous to offer me any thing to eat, you will offer Looch.ee Cochoree, #«. to Sree Sree Cmnyehlfjee, and distribute the same among Brahmins and Voishnavas, and you may be sure X shall partake of the same. 13th. Thirteenth order; I have made this will of my own freewill and pleasure, and you have likewise signed the same ofyour own free will and pleasure. In consequence of which Thakoor Connyeloll becomes proprietor of my own property, ancestorial property, ornaments, the English Company’s bonds, certificates, grounds, gardens, wearing apparel, Sfc. and you seven persons become managers of the business in the same manner as 1 was on behalf of the J hakoot.</p>
+<p>Y&lt; u rv ill lodge all (he Surcarry articles and property in the iron chest within the treasury room, and take, very</p>
+<p>I am your Mahaguru, and re­ great care, whereby you will confer great obligations on me. quest this of you, that you will not make any broils amongst yourselves, that you Will not malic; that you will not make; but if you should, the person who does, will he ruined, and never be competent to make a division.</p>
+<p>I have specified these orders. The year (1205) one thousand two hundred and five, 7th ITgrawn; 1798, 20th November.&#160;<a class="footnote-backref" href="#fnref:p567-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p575-1">
+<p>sons divide after his death, she will then be entitled to a share as grandmother. MOTHER may be entitled to a share upon partition, when grandmother will be ex­</p>
+<p>cluded, p. 54. MOVABLE and IMMOVABLE property; right of widows and mothers in, consi­</p>
+<p>derations concerning, p. 1)3, et seq. MARRIAGE.</p>
+<p>See Brahmin and Soodra. Adoption of a boy cannot take place af­</p>
+<p>ter his, p. 141.&#160;<a class="footnote-backref" href="#fnref:p575-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p577-1">
+<p>See rules 25, 37, p. 51— 55. P A R TIT IO N.</p>
+<p>See W idow s, and p. 77. P A R [Skt.] N S to entitle a mother to a share most b e of ancestmrial wealthy or of</p>
+<p>wealth acquired by means of ancestorial wealth ; hence, the; mother may he en-</p>
+<p>titled to a share upon partition when the grandmother will be excluded n. 51 P A R III IO N and IN H E R IT A N C E ; case concerning, pp, 64, 65&gt; 66, 67, 68. P A R T IT IO N ; "right of widows on ; case concerning, from p. 69 to p. 74.</p>
+<p>Another</p>
+<p>case, From p. 74 to p. 77.</p>
+<p>See In h erita n ce a n d P a r titio n. P A R T IT IO N.</p>
+<p>See w idow ’s rig h t to enforce. P R O P E R T Y ; movable and immovable ; right of widows- and m t t e r * in./ considera­</p>
+<p>tions concerning, p. 93, et seq. PR IN [Skt.] fixed; ought not to be disturbed, p. 106, 117. P O IT A II, what; p. 140.</p>
+<p>When investiture with must take place; consequences of</p>
+<p>omitting, p. 140, 141.</p>
+<p>Poitah belongs to the three superior castes only ; not [Skt.]</p>
+<p>Soodras, p. 140.</p>
+<p>See Sraddha. P A R B ’HUN. [Skt.] opinion upon the rig hts of an adopted son, delivered to the author, p. 161,</p>
+<p>e t seq. observations ori this opinion, p. 162,163.&#160;<a class="footnote-backref" href="#fnref:p577-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p577-2">
+<p>R [Skt.] 1Y ; doubts as to the right of disposing of Ancestorial immovable, p. 259</p>
+<p>e t seq. The question much perplexed—possm. See U n eq u a l D is tr ib u tio n PUN D IT S; contradictory opinions of, p. 291, et seq. Inconsistent and contrary opi­</p>
+<p>nions of, p. 302, et seq.</p>
+<p>Widow or mother may alienate property to a moderate [Skt.] P IO U S [Skt.]</p>
+<p>ten t for pious purposes beneficial to the deceased, p. 314. PR [Skt.]</p>
+<p>S e e Suprem e C o u rt. P A R T IT IO N.</p>
+<p>It would appear that a H in d o o cannot by his will, prevent his de­</p>
+<p>scendants from coming to a partition ofhis property, p. 325, et seq. POSSESSION of an Idol or S h ib decreed, p. 323, et seq. P A R TIT IO N.</p>
+<p>See Suprem e C o u r t. i R O i U R f 1 , Separate, p. 48, e t seq .— Property left by a H in d o o to his brothers, al­</p>
+<p>though his widow survived him, p. 360, et seq. Property so left to a brother al­</p>
+<p>though there were daughters and a widow surviving, p. 365, et seq.</p>
+<p>See p. 269</p>
+<p>e t seq. Q U A D T IE S ; g o o d o r virtuous.</p>
+<p>Seem in this (the Kali) age to be disregarded as</p>
+<p>to the‘effect of giving preference, p. 132,, et passim..</p>
+<p>In p. 132 the observation</p>
+<p>applies to the inheritance of a D a tta ca ; but it will be found throughout that the</p>
+<p>preference formerly gi ven on account of superiority of qualities is now abolished.&#160;<a class="footnote-backref" href="#fnref:p577-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p581-1">
+<p>cases seems to be shaken ; decision turned on the ground of non-delivery of pos­</p>
+<p>session ; if this [Skt.] so a H in d o o cannot dispose of his property by will, p. 283, et</p>
+<p>seq. It is agreed by all that unequal distribution of ancestorial immovable pro­</p>
+<p>perty is forbidden; all agree as to its immora lity. Is it valid or in valid if made X</p>
+<p>p. 21)2, et. seq .-—mode of reconciling differences of opinion, p. 293. U N D IV ID E D H in d o o family, one of receives one-third instead of one-half of an</p>
+<p>estate, he being entitled to half. This is binding on his adopted son, p. 361, e l seq. W ID O W cannot claim any property in right of her husband, except such as her hus­</p>
+<p>band was actually possessed of in his life time, p. I. ID O W S are heirs of their husbands who die not leaving a son, or male descend­</p>
+<p>ants, p. I, 3, 5. W O M E N.</p>
+<p>See Streedhun. W OM EN.</p>
+<p>See P r o p e r ty , and C on sid era tion s. W I F.E.</p>
+<p>See P r o p e r ty. Wl.DC &gt;W ; ii then* be no son shall take her husband's estate (be the family of her hus­</p>
+<p>band d iv id ed or u n d iv id ed ; J after her death, the daughter, or daughters of her</p>
+<p>husband shall take it, p. 5, 6, 9. [WIDOM S. If no son,^hall succeed to the estate of their husband jointly and equal­</p>
+<p>ly ; as they die, their shares respectively shall go to the daughters; no right of</p>
+<p>survivorship among widows, p. G. W ID O W S who take an estate take it for life only, p. 9. W ID O W childless shall take before the daughter of her husband by another wife, p. 9. W IL L made during minority declared void, p. I I.</p>
+<p>See R em arks. ID O W not entitled to more than a life estate in m o va b le property— sem ble— never</p>
+<p>considered entitled to more than a life estate in im m ovable property, p. II to 16</p>
+<p>e t seq. W ID O W 'S right to im m ovable property for life ; two cases in ejectment thereon, p.</p>
+<p>18,19, et seq.</p>
+<p>See M a in ten a n ce. W ID O W ’S right in im m ovable property being lim ited to a n esta te f o r life, never doubt­</p>
+<p>ed by the Supreme Court, p. 18. W O M A N.</p>
+<p>In 1799 the Supreme Court seems to have considered her right to any</p>
+<p>description of property taken under any circumstances (even under the will of</p>
+<p>her husband) confined to a life estate.</p>
+<p>This not reconcilable to subsequent de-</p>
+<p>eisions, p. 20, et seq. W I L L S effect now given, greater than that formerly given to them by the Supremo</p>
+<p>Court, p. 35, e t seq.&#160;<a class="footnote-backref" href="#fnref:p581-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p583-1">
+<p>W IL L S ; 'Chapter of, p. 316, et seq.</p>
+<p>See Colebrooke and H in d oo. f f l L t of a H in d o o declared wholly inoperative by the Supreme Court, p. 320,.et:seq.</p>
+<p>exception as to one bequest.</p>
+<p>Q u ere as to the propriety of this, ib.</p>
+<p>A H indoo*</p>
+<p>cannot by will prevent his descendants from coining to a partition among them­</p>
+<p>selves— cem ble, p. 325, e t seq. See I d o l and S u p erstitio u s uses. H in d o o ’s right to</p>
+<p>dispose o f every description of property declared, p. 340, et seq. W IL L ; H in d o o ’s. See D isp o sa l and H in d o o . See also Joogullcishor A d h, W ID O W.</p>
+<p>See P ro p erty.</p>
+<p>N . /?,— T h is In d ex ex te n d s to the s ix fir s t C h apters o n ly.</p>
+<p>I t w as n ot thought [Skt.]&#160;<a class="footnote-backref" href="#fnref:p583-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="appendix-4.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: APPENDIX (4)">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+APPENDIX (4)
+</div>
+</div>
+</a>
+<a href="../lib-in-ernet-dli-2015-203839-text/index.html" class="md-footer__link md-footer__link--next" aria-label="Next: Overview and preface">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Overview and preface
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
