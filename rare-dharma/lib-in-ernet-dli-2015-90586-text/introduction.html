@@ -1,0 +1,599 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-in-ernet-dli-2015-90586-text/introduction.html">
+<link rel="prev" href="prefatory-note.html">
+<link rel="next" href="the-pali-literature-of-burma-chapter-i.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=0342bceaf1"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>Introduction - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+Introduction
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Pali Literature Of Burma (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="prefatory-note.html" class="md-nav__link">
+<span class="md-ellipsis">
+Prefatory Note
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+Introduction
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+Introduction
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+Introduction
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-pali-literature-of-burma-chapter-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. The Pali Literature of Burma, Chapter I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Chapter II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Chapter III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Chapter IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Chapter V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Chapter VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-to-chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+Appendix to Chapter III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+Index
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+Introduction
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">Introduction<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">Introduction<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>of Burma owes existence to the</p>
+<p>Pali its is many latter was</p>
+<p>India.</p>
+<p>years literature since the pioneers—Fausboll, explored by scholars and the great first</p>
+<p>Childers, Oldenberg—whose Lassen, Rhys Davids, Trenckner, reward has been a gain to Oriental learning vast enough</p>
+<p>With even them.</p>
+<p>time content part the material been has brought within discovered the reach students immense</p>
+<p>Buddhistic editing.</p>
+<p>literature critical quantity and bewildering interest, and it was never in varied than now too much more avoid being the difiicult</p>
+<p>But the of Buddhism who student limits himself specialist. to one language all questions in one or looks for solution orthodoxy own.</p>
+<p>slipping literature risks into his long guided</p>
+<p>Buddhist sounder has principle studies modern gone</p>
+<p>Asoka’s has research forth, like missionaries, and</p>
+<p>French</p>
+<p>Further</p>
+<p>China,</p>
+<p>Japan,</p>
+<p>Siam,</p>
+<p>India,</p>
+<p>Tibet, Indo-China, armed with patience as they were with conviction, as resolutely determined to learn as they were to teach. There is need nowadays to seek further in Burma, or rather, what with been acquainted has already need better</p>
+<p>Among ideas and which found the the countries there.</p>
+<p>of Buddhism inseparably bound up with the are traditions Pali canon Burma possesses a special interest which we hardly for Burma shows how the leaven of Ceylon, feel in the case of Indian thought worked in a race and idiom having none</p>
+<p>India which we with recognize in the relationship close all that is most characteristic of the literature of Ceylon. We may say that the essentially Indian genius, the psychological of Buddhism have the subtleties, and high thoughts forced to grow, deepen, and expand Burmese language continually. When Burmese was at last raised</p>
+<p>(in or about the fourteenth it was by the literary language, century)</p>
+<p>the level addition of a great body of Indian words necessary to express</p>
+<p>Being ideas beyond the scope of that picturesque vernacular. an agglutinative language, Burmese lacks the force, terseness, and delicacy that Pali owes to its nominal and verbal inflections and its power of forming elaborate compounds.</p>
+<p>Thus before of Burmese race had the translating authors studied period, Pali and learned to use ever since the twelfth century has been a tradition of Burmese to produce literary scholars it is with this work only that we are now work in</p>
+<p>Pali, and concerned. A survey of the Pali literature of Burma is not quite a new the year 1879 a report on the subject was undertaking. drawn up for the Government of India by Dr. Emil Forchhammer.</p>
+<p>Rangoon, who begun had</p>
+<p>Professor</p>
+<p>Pali thorough and search for manuscripts in monasteries private collections, and whose premature death cruelly cut short a work</p>
+<p>This and other reports of Forchhammer, on full of promise. the archaeological remains of Arakau and Burma, are Government publications</p>
+<p>; and his studies of Buddhist law</p>
+<p>(published by Sir John Jardine with his own valuable Notes, 1882-3, and are now extremely rare books, and in the Jardine Prize JEs^ai/) the stores of knowledge they contain are not available at every</p>
+<p>And we ought moment.</p>
+<p>profit by the labours of that also to whom we owe scholar Minayelf, and far-seeing brilliant the discovery and publication</p>
+<p>(to mention only one work)</p>
+<p>(‘ Book History ’), written in Burma, a short the Gandhavarnsa literature of Ceylon but interesting account of the earlier</p>
+<p>Pali and Burma.</p>
+<p>The Gandhavarnsa is unfortunately very sparing details, and gives us little information to the period of the works it enumerates, but is most useful in settling its help</p>
+<p>Minayeff, who used some questions of authorship and place.</p>
+<p>book</p>
+<p>BouddJmme, this for his</p>
+<p>Nouvelles llecherches siir ofler any does not date, but from comconclusion its parison with the Sasaiiavarasa and a still more modern Burmese work,</p>
+<p>Pitakatthamain to be a seven-the it appears</p>
+<p>(1006), teenth century production. For both the early and modern periods (from the twelfth to</p>
+<p>I have to thank Professor Barnett for bringing to my notice this useful Burmese bibliograi)by of B^iddhist works.</p>
+<p>centuries) we the nineteenth find great help the Sasanavamsa,^ which, happily, observes the good traditions of Burmese chronicles and cares enables us for chronology.’^ least to sketch in outline a connected story, while but for this record we could only enumerate works of doubtful date and mention authors without knowing what period the of their grf&gt;wtli country and Order had brought them forth.</p>
+<p>The Sasanavarnsa, though a very mine of interest as compared with the arid little Gandhavamsa, has confused, rambling, limitations.</p>
+<p>its</p>
+<p>The author, a high of Min-donand prejudiced.</p>
+<p>ecclesiastic min's reign, belonged by his convictions and traditions all</p>
+<p>Siha]asahgha, an important school or sect having, as the the name shows, a close connexion with the fraternity in Ceylon.</p>
+<p>communities, forefathers the other whose spiritual for to look on the Mahavihara, that famous monastery of refused and very hearth commentators, the centre the old orthodoxy, they interest him only moderately, fie will someauthors with the curtest one times dismiss their driest, the man and while delight mention book, will his more orthodox and writers. with anecidotes details us by to have the picture for would be interesting tilled</p>
+<p>Talaing the the old tradition, biographer influenced</p>
+<p>For this school, known as is, of Lower Burma. tradition, that</p>
+<p>Burma), maintained that the Mrammasahgha,</p>
+<p>(fraternity to Ceylon for teachers in to have recourse there was no need</p>
+<p>’ from the ancient missionaries. the unbroken<sup id="fnref:p13-1"><a class="footnote-ref" href="#fn:p13-1">1</a></sup></p>
+<p>Therefore we must lieware considering the partisanship. Silsanava nsa a complete record of monastic work.</p>
+<p>Nevertheless the author’s own point of view instructive, and we have no</p>
+<p>And if we to say that he does not try to be right impartial. follow only his guidance in our choice of the books to explore we must arrive at some knowledge of what is, after all, of the we can most interest in such rosenrchcs see the intellectual development of Burma through Buddhism and the adaptation the non Indian mind to Indian culture, with the conception science and the standard evolved literary art that adapting process. We caijnot, of course, do justice to these questions in a short</p>
+<p>The of Indian Buddhism on Burmese life and sketch effect has many some can manifestations.</p>
+<p>instance literature law and widely apart as the codified religious art. remote past wc find both Brahmanic and Buddhistic sources of</p>
+<p>And the religious art Burmese the country written law. is by no means without its problems</p>
+<p>(for example, the extent influence), which those who are or Mahayana or ‘Northern^</p>
+<p>So the masters this subject are gradually solving for if we will its fascinating complexity, subject s])reads in let far beyond simpler theme it must our but for this suffice</p>
+<p>(if with less serene confidence) the way marked essay to follow of Burma, who have out by the devout and simple scholars us a literature derived entirely from the Pali canon and left</p>
+<p>Hinayana ^ representing almost invariably the traditions Buddhist belief. Beginning with the study the language consecrated the highest teaching, then com- Ceylon as the instrument</p>
+<p>Pali and meriting and composing last interpreting that teaching in their native tongue, the Burmese monks have left us a complete revelation of their mind.</p>
+<p>Neither the sculpture^ painting, legends, plays, customs, nor law-codes of the Burmese,<sup id="fnref:p14-1"><a class="footnote-ref" href="#fn:p14-1">2</a></sup></p>
+<p>they could show what significant are, serve their unfolds—their manner literature alone religious grapplintj^ with an abstract subject. Buddhism, as any other Indian system would have done, gave them a large opportunity.</p>
+<p>They did their best ith But demanded</p>
+<p>Buddhist theories effort a l)st ruction doubly whose severe for learners lesson</p>
+<p>])hilosophy first was with learned those theories.* where</p>
+<p>India, ecu-tuin</p>
+<p>Upanisads belonged of the to a yet earlier phase thought than the doctrines of Gotama, nicn^s minds were prepared for</p>
+<p>A philosophical language was already Buddhist conceptions. formed in which the teacher or the disputant could lead liis they knew step by in an idiom hearers step conclusions in Burma</p>
+<p>But not unfamiliar their minds.</p>
+<p>the j^rammar first had the Buddhist studied, and when to be texts the the Founder was great legend learned and the code the Order had grown a new was there world familiar, still a new and to conquer, master.</p>
+<p>After the</p>
+<p>Sutta science Vinaya there was the Abhidhamma to interpret.</p>
+<p>Here perhaps of Burmese compositions authors find the</p>
+<p>Pali shall less interesting than their translations into Burmese. The Sanskrit commentaries composed in India on Buddhist texts are enlightening in proportion as the student is familiar all Indian philosophies and can point out parallels and with the Pali commentaries of Burma naturally only lead contrasts</p>
+<p>Sinhalese and</p>
+<p>Indian models us back the faithfully they copy. When we leave Bali and come to Burmese interpretations of Abhidhamma texts we feel that we follow our enmmentators us) somewhat dark adventure but yet the in a effort of their own vernacular interesting these authors to do more than consecrated words the their recite effort</p>
+<p>Here key really given the the sense ancient masters.</p>
+<p>Burmese the key not</p>
+<p>Indian the abstractions, exotic and found where they</p>
+<p>Pali form.</p>
+<p>use the tiaditional ^ A friend has suggested to me a comparison Ixitween these studies in Burma and the gradual mastery by Bede and Alfred and their followers in England of the philosophy of Paul and John.</p>
+<p>It was not until Wyclifs time, six centuries after Bede, that these abstract questions were discussed in English.</p>
+<p>it#, wc have some access curious rewarding^ treasure, scholar familiar with the Burmese tongue, search the the and provided without</p>
+<p>Palist said impiety)</p>
+<p>’— the power endowed with two of the Buddhist</p>
+<p>‘ perfections and</p>
+<p>Knowledge spend himself be very the patient.</p>
+<p>Burma Pali commentaries is the natural beginning of this enterprise, but by no means the end. attractive The (ajmmentaries, though the most important part, are not</p>
+<p>The the whole of the Pali literature.</p>
+<p>technicalities of Indian grammar have attracted Burmese authors from an early period.</p>
+<p>is all but (;anonical among The work of the famous Kaccayana them, and the followers and commentators procession his</p>
+<p>The through stretches eight centuries literary history.</p>
+<p>mind quick-witted Burmese innate the race qualities service of the Word were lent to the religiously respected. The Pali scriptures had not been in Upper a hundred years</p>
+<p>Saddaniti—was composed a grammar—the Burma before Pali that called forth the wondering admiration of the scholars</p>
+<p>Ceylon, though Ceylon was forerunner and the certainly model of Burma in exegesis.</p>
+<p>life was a subject well Again, the practical side of monastic</p>
+<p>We have</p>
+<p>Burma.</p>
+<p>very within the scope the</p>
+<p>Palists work numerous examples field, from the time this controversy</p>
+<p>Ordination</p>
+<p>Narapati^s reign their first (a.d. 1167-1204)</p>
+<p>till the present day. In the secular domain the Pali language has been employed (as we should expect) where solemnity was called for or the sense of an antique tradition was needed to support authority some important and law-codes others for instance, exist, also the language probably</p>
+<p>Pali versions.</p>
+<p>Pali existed, of maxims known</p>
+<p>' Niti chosen for the collections the literature, and can various chronicles instance the for Rajavamsa, Sasanavamsa, and Gandhavamsa). Finally we come to the very limited province of Pali verse there among authors we in Burma.</p>
+<p>Here and our catch of scholars who have a touch of the poet in them a glimpse</p>
+<p>We do not know that they and some of the poet*s ambition. ever approached the fawourite theme of the poets of all ages.</p>
+<p>they have passed the chronicle8 over did, silence.</p>
+<p>sometimes forms part of an edifying love story narrative from Pali sources</p>
+<p>; but the love lyric is the undisputed realm and the poets the vernacular.</p>
+<p>other moral</p>
+<p>Jiitakas were legends material usually chosen the the for</p>
+<p>Palist work upon.</p>
+<p>Sometimes the beauties the glory city king reigning were with the extolled the author's all</p>
+<p>But scholarship in Burma resources of prosody and imagery. has not produced poets worthy to rank with those of Ceylon. The following pages arc but a sketch, and perhaps a sketch</p>
+<p>Our without purpose not again describe the colour. outward aspect of the temple, the monastery, and the village, readers by to Western and presented learned very vividly from</p>
+<p>Bishop</p>
+<p>Bigandct sympathetic onwards.</p>
+<p>writers the charm of Burma—of many Europeans have come under life and religion—that there the Burmese people, is no their need to do more than recall to readers the names of the writers</p>
+<p>We have who have made that charm a familiar thing to us.</p>
+<p>less well-known subject chosen for our study the of the Pali books of Burma.</p>
+<p>The authors were the ancestors and masters of the monks of to-day, through whom we know those old-time scholars and can it were, a far-off picture of their still see, as lives, their schools, and their work.</p>
+<p>CHAPTER I</p>
+<p>Literature— Arrival The Classkal Pali of the</p>
+<p>Pali in Burma Tripitaka</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0018.jpg" alt="Page 18 of the scan: a picture, a plate or a page with little text." loading="lazy" width="537" height="851">
+<figcaption><strong>Scan page 18.</strong> Page 18 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 11–18 of the <a href="https://archive.org/details/in.ernet.dli.2015.90586">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p13-1">
+<p>line of descent</p>
+<p>settle with</p>
+<p>(‘crtainty, after This question, almost impossible</p>
+<p>Saniglia had seen</p>
+<p>in both</p>
+<p>Buddhist</p>
+<p>the the</p>
+<p>that</p>
+<p>vicissitudes</p>
+<p>in Burma with</p>
+<p>sharp</p>
+<p>line of</p>
+<p>Order</p>
+<p>divided</p>
+<p>the countries,</p>
+<p>in 1HU7 by ibe present</p>
+<p>Pali Text Society</p>
+<p>lor the</p>
+<p>Tills text</p>
+<p>(edited</p>
+<p>Other</p>
+<p>supplied much material</p>
+<p>the</p>
+<p>following</p>
+<p>chapters.</p>
+<p>for writer) has</p>
+<p>t:orrcct where</p>
+<p>it has been</p>
+<p>possible.</p>
+<p>verify or sources have been used The whole of the Sasaiiavainsa’s ‘literary information, as far as it concerns Burma, is given in the (;ourso ot the present work.</p>
+<p>best to adopt throughout _tIns essay the chronology</p>
+<p>I have thought of my two principal Burmese authorities, Pahhasami and the author</p>
+<p>But I must remind the reader that their (traditional) the Pitakatthamain. Starting-point, the Nirvana of the Buddha, is no longer placed by scholars</p>
+<p>Dr. Ileet, JR AS.,</p>
+<p>article by</p>
+<p>See</p>
+<p>B.c. but some sixty years later. at 544 April, 1909, The Origin of the Buddha rarsha. ^ See p. vii. vehicle,’ may ^ This employed Buddhist ‘the phrase, lesser a convenient term for the tradition as observed in the southern countries early won to Buddhism, a tradition more sober in its legend and somewhat its morality than the Mahayana (or school more austere and practical in of the&#160;<a class="footnote-backref" href="#fnref:p13-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p14-1">
+<p>greater vehicle ’).&#160;<a class="footnote-backref" href="#fnref:p14-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="prefatory-note.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: Prefatory Note">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+Prefatory Note
+</div>
+</div>
+</a>
+<a href="the-pali-literature-of-burma-chapter-i.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. The Pali Literature of Burma, Chapter I">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. The Pali Literature of Burma, Chapter I
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
