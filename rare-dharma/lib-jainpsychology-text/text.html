@@ -1,0 +1,386 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-jainpsychology-text/text.html">
+<link rel="prev" href="a-note-on-this-edition.html">
+<link rel="next" href="../lib-jstor-25581703-text/index.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=0342bceaf1"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. Text - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#jaina-psychology" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. Text
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Jaina Psychology (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. Text
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="text.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. Text
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#jaina-psychology" class="md-nav__link">
+<span class="md-ellipsis">
+Jaina Psychology
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#11-text" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 Text
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#jaina-psychology" class="md-nav__link">
+<span class="md-ellipsis">
+Jaina Psychology
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#11-text" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 Text
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-text">Chapter 1: Text<a class="headerlink" href="#chapter-1-text" title="Permanent link">&para;</a></h1>
+<h2 id="jaina-psychology">Jaina Psychology<a class="headerlink" href="#jaina-psychology" title="Permanent link">&para;</a></h2>
+<p><em>Scan pages 1–1 of the <a href="https://archive.org/details/JainPsychology">original scan</a>.</em></p>
+<h2 id="11-text">1.1 Text<a class="headerlink" href="#11-text" title="Permanent link">&para;</a></h2>
+<p>Jaina Psychology The subject is vast; but I shall content myself by addressing you on the nature of perception, memory, pleasure, pain, happiness, will, attention and states of consciousness. I shall give you some idea of sin from the Jaina standpoint and of penance and of the how and the why of its action. At the end I shall also explain something of the method that the Jainas recommend for the realization of the end in view.</p>
+<p>To begin with perception, the eyes perceive an object in the outside world, because a sensory stimulus emanating from it impinges on the retinae, and penetrating further calls up a state of consciousness in the perceiver. Modern psychology does not know how perception results on receipt of the stimulus. There is talk about nerves and centres of perception, but how the physical stimulus gives rise to the non-physical, that is the psychic state of consciousness, is a mystery to modern psychologists. In Jainism, the explanation is given that a state of consciousness is not the product of the stimulus in any sense. It was already there, in a latent state in the perceiving consciousness. The stimulus merely served the purpose of a knock from the outside. The dormant state has a natural affinity to the stimulus, and is called into action by the knock. As a man appears in answer to a knock on his door, so does the state of consciousness. The knock does not create the man or the state of consciousness; it merely throws them into a state of excitement, so that they are stirred into showing themselves.</p>
+<p>This means that all ideas are already in existence as states of consciousness in our nature. Is there anything surprising in this? Matter, too, is possessed of many wonderful properties. It is electrical, for instance, without electricity having; been pumped into it from outside. Ideas, knowledge and sciousness similarly abide in consciousness; they have not been placed or packed into it from the outside, by any one.</p>
+<p>It is also necessary to know that these ideas and states of consciousness are not separate or loose bits of intelligence, but a totality or bundle of inseparable and interpenetrating states. They are not like bits of paper held in a handkerchief or bag. For in that case they will be separate from the thing in which they are held. If the states of consciousness were separate from consciousness itself they would be like external objects which could only be known through the states of consciousness which they aroused in us. If they were separate, perception would be an impossibility, for consciousness itself would remain unaffected by the stimulus which would exhaust itself on things which were in no way parts of the understanding and intelligence. If anyone would understand that perception is a feeling or sensation of awareness he would realize how impossible it is to separate it from the perceiving consciousness. Consciousness itself is nothing other than the totality of knowledge, that is, ideas and states of awareness.</p>
+<p>We thus observe that knowledge is something like a well-knit whole of intelligent states, and not a collection of loose and separate items or bits of mind-stuff, if I may so put it.</p>
+<p>We must also try to realize that conscious states, ideas and knowledge are not liable to destruction. They cannot be made from anything and they cannot be destroyed. I can destroy material things, by burning or otherwise. But it is impossible to destroy a state of consciousness or an idea or knowledge. Drugs and poisons do not destroy consciousness; they merely stupefy.</p>
+<p>Now think of an indestructible orb or globe of illuminated conscious states, of a radiant Sun of pure Intelligence or Knowledge, and you have a conception of your soul. And because Intelligence is indestructible and without a beginning and an end, you have the assurance of Immortality for this soul! When the soul is rid of the physical body (which end can be achieved by following the prescribed path), it will be left as a partless agglomeration of all-revealing Light, and will never know death thereafter. All those who have attained to the purity of their soul nature know living like that and are enjoying unlimited Knowledge, unlimited perception and unlimited joy. We can become like them if we do what they did to attain to the state of purity of soul nature.</p>
+<p>Let me now give you some idea of Will, or rather of how it is affected by our perceptions and knowledge. As every psychologist knows, all perceptions and ideas affect the Will by modifying the feeling-tone of the organism. The feeling of pleasure and pain is experienced all over the organism by the soul which is present in every part of it. But its emotional resultant or effect is experienced in the head office of the will, that is in the central organ of mind in the region of the heart. The feeling-tone is another peculiarity of the soul; it is not possessed or enjoyed by Matter. It is a form of excitement, and is either pleasurable or painful. As said already, all perceptions and ideas have the power to throw the Will into excitement. We are not concerned here with the various degrees of these excitements or agitations. They range upward from the mildest, which generally go unnoticed, to the most intense. The Will always remains in a condition of agitation so long as the aspirant is not able to control himself fully but he eradicates this liability on one of the advanced stages on the Path, and attains to unruffled tranquillity.</p>
+<p>The Saved Ones are free from excitement. They always enjoy the Bliss of Gods. Their Bliss does not depend on eating or smelling or tasting or seeing of anything from the world. It is a state of their consciousness or being and for that reason inseparable from the life of a pure soul. When we attain to success in some arduous task we feel something of the inherent joy of Life. That feeling is not the product of any of the senses, and, therefore, comes or arises from within our own being. This means that happiness is a quality of the soul. When the causes which debar us from its enjoyment are eliminated we shall be able to enjoy happiness uninterruptedly and always. To-day we are not able to enjoy the privileges appertaining to our nature, because of our association with the body of matter which is like a prison for the soul but as soon as we dissociate ourselves from matter altogether we shall come into the realization of our soul-nature fully, and then there will be no more trouble or death for us. We die simply because of the body the soul is immortal, altogether beyond the reach of death.</p>
+<p>Let us now look into the nature of the Will a little more closely. I have said that Will is always in a state of excitement, and is constantly being affected by perception and knowledge. Now observe that when the external stimulus emanating from an object knocks against one of the perceiving centres in the brain we have a sensation of one kind or another. For instance, if I place a piece of chocolate in my mouth I know its taste. It is sweet. But sensation has nothing to do with the question whether I like its taste or not. The palate and the tongue can only tell me that it is sweet. Whether it is nice or nasty is not in their province. It is the Will Itself that feels whether a sensation is nice and pleasant or nasty and painful. But this means that there is a farther stage beyond the senses for the penetration of the stimulus from without. When it reaches the senses we get a sensation; when it penetrates further inwards and makes an impression on the Will we feel its pleasure-pain aspect.</p>
+<p>This impression is the basis of Memory; for what does not affect the Will and goes without making an impression on it is not registered by the mind and cannot be reproduced. The eyes fall on a million things in the course of the day, but most of what is presented to them is lost. Only that is retained which has affected the Will; which has made an impression on it. There is a change in the feeling-tone; some of the subtle invisible material of the stimulus from the outside object has been absorbed by the Will and has gone into the making of the impression. When we try to recall a thing we begin with a certain vague feeling—a sort of clue rhythm. This becomes clarified into a recollection later on and we remember it. These impressions are the seeds of powerful passions and continue in the form of likes, dislikes, desires, cravings and the like. They are also the organisers of embodied life, and will continue to produce their 'crop', time and again so long as they are in existence. It is now clear that we have two alternatives before us — to remain subject to internal agitations and excitement and to embodied life which is ever faced with death, misfortune, ill-health and the like; or to acquire immortality and that purity of soul-nature which, means deification and the life of blessedness and bliss. But does it not seem impossible to think of Immortality? It's incredible but nonetheless true! Immortality is actually within our grasp, nay, we are actually immortal by nature. It is the body that is the cause of the trouble. The soul's love of it has thrown the Will into perpetual excitement, and its agitations are renewed from moment to moment, St. Paul simply voices the Jaina belief when he says that flesh is the enemy of the soul, and that immortality can only, be attained by the casting aside of this corruptible and corrupting source of misery and death.</p>
+<p>How to be rid of the body is, then, the one problem of life. The body can only be got rid of if we can escape from matter which is ceaselessly pouring into our being. As I have said before, it comes in through the doorways of the senses in the form of sensory excitation, and combines with the soul. If we desire immortality we have to shut out this terrible influx in some way.</p>
+<p>Now, observation shows that although the senses are constantly letting matter in, it is Attention which is the real culprit. For if Attention is directed elsewhere the piece of chocolate in the mouth remains unnoticed at the time. This shows that matter has no power by itself to overcome the soul; it is Attention that enables it to do so.</p>
+<p>What is Attention? It is the Will at tension, that is in a state of excitement. Attention means interest; we only turn to that which interests us, and ignore all the millions of other things which lie before the eye. When the Will is interested in a thing it is in a state of excitement. When I say you interest me, I only mean that I feel excited by your presence or thought.</p>
+<p>Attention deserves to be studied even more closely still. Its action is very significant and fruitful and it plays a very important part in our lives, if you have a piece of sweet in your mouth, but your Attention is absorbed in something else at the time, you remain ignorant of it, When you turn your Attention to it you become immediately conscious of its presence. As we have already seen, there is a double action of the external stimulus in conjunction with Attention. In the perceptive centres it evokes perception, further Inwards, a change of the feeling tone. Of these the change produced in the feeling-tone is the important thing for us to know at present. The external stimulus is the cause of it. It has now become absorbed into the soul's disposition. This is the chemical effect of the action of Attention. It causes fusion between spirit and matter and changes the disposition of the soul.</p>
+<p>This is the most unfortunate part of the transaction. For this fusion introduces the enemy "matter" into the citadel of the soul, and its consequences are terrible, as I have already stated. The Will is ever in a state of excitement because of its love for the body, wanting to feed it well, clothe it well, and soon. This means that undesirable matter is continually pouring into the soul, and by combining with it under the heat of passion and emotion (which are intenser forms of desire and excitement) perpetuating its misery. In short, Attention is a melting pot in which spirit and matter are melted together and fused into a compound.</p>
+<p>This analysis just gives us the key to the Treasurehouse of Immortality, If we curb our desires and control our wants we shall be able to escape from the power of matter and the flesh, to put it briefly, flesh is the enemy of the soul; it is the offspring of matter: matter combines with the soul through Attention; and Attention is the Will or Soul itself, seeking gratification of the senses from the objects in the outside world. In a word, Attention is harmful turned outward; beneficial when directed inward to the soul itself. This is the law. He who will free his soul from the clutches of matter must withdraw his Attention from running after the senses and make it subside within itself in Self-contemplation.</p>
+<p>The Path, then, consists in becoming desireless. For to be rid of desire is to be rid of excitement; and to be rid of excitement is to be rid of matter. Obviously, it is not so easy as it sounds. Only highly advanced saints are able to control their desires. Saints, however, do not drop from the sky. They rise from the ranks of the laity. Hearing this in mind, the Path has been divided into two sections, preliminary and advanced. The preliminary leads to sainthood; the advanced to Immortality. Ordinary laymen traverse the first; saints the second.</p>
+<p>The principle in operation in the two sections is throughout one and the same, that is detachment of Attention from the physical body and its appetites and needs. This comes quite easily to the advanced saint. He turns his Attention on to his soul, and becomes absorbed in the enjoyment of contemplation and realization of its inherent Bliss. His reward is nothing less than IMMORTALITY and all its divine companion qualities and attributes, and so the saints gain cannot be estimated and valued in material terms where a peaceful end in the grave is the most that man can look forward to in life.</p>
+<p>It must, however, be understood that though the body is the only real enemy of the soul, it is also the only instrument for its own annihilation. It has to be preserved and cared for, for that reason, the householder marries and settles down to a life of useful civic activity, and is required to take his proper share in the advancement of civilization and the defence and protection of his country and culture. The saint has only one ideal before his mind. He does not interest himself in anything other than pure Self-contemplation. If he does not attain his end in one life, he does so in the next, or perhaps a little later. The point to remember is this that the merit of Faith, Knowledge and Conduct is not lost by the intervention of death and accompanies the soul in its future incarnations.</p>
+<p>I shall now explain how penance and confession are effective in wiping out sin. It is well known that a sinful act leaves a stain on the heart which has to be wiped out before a slate of purity can be reached. We have already seen how a subtle invisible material influx accompanies the activity of the senses, and how an impression is the result of the fusion of this material with the soul substance through the intervention of Attention. This impression is the stain that results from sinful action. It forms a sort of filmy coating on the soul, blinding and corrupting it in various ways. This fusion of soul and matter is itself the outcome of Will's excitement. It is only because a man is excited and uncontrollably moved, for the time, for the acquisition of a tiling that he commits an act of sin. Suppose a person steals someone's watch. His will has led him to the act, and probably in defiance of the voice of his Intellect. A filthy stain on his heart is the result of the net. It is filthy because the act is highly selfish, and the fusion of spirit and matter is, therefore, dense and close and black. If the act were of the less selfish kind, that is, a virtuous one, the resulting fusion would be less dense and would not be black. The rule as to this may be stated shortly thus; the greater the excitement, in other words, the more selfish an act, the denser and blacker the stain and, conversely, the less selfish the act, the lesser the excitement, and looser and lighter the stain.</p>
+<p>Now let us suppose that the stealer of the watch regrets what he has done, and restores it to its owner, and confesses his sin. This shows that he is now able to control and subjugate his evil impulse, that is to say, the excitement of his will which was the impelling force. The stain will now naturally be loosened or wiped out, according to the depth of his feeling of disgust for what he has done. In cases where evil habits have to be broken up, penance is required to supplement and re-enforce confession. The object is to remove the stain from the heart. This cannot be done without sincere repentance and regret and penance, where necessary.</p>
+<p>I must now tell you what the Jainas understand by sin. To us it is every act and thought and wish which obstructs us in the realization of our divinity, which keeps us deprived of our Immortality and of the Infinity of perception and Knowledge and Bliss which appertain to our being. This covers every action of men in the world, including what are termed good deeds, for death overtakes and devours also the doers of them all, without exception. The wages of sin is death, according to the Bible also. Now since the obtainment of Immortality is our aim, one day we shall have to avoid them all. They all leave a stain on the soul, and introduce matter into its divine framework. But this does not mean that men will become devoid of virtue. For action is of three kinds: evil, virtuous and deifying. A man first of all gives up evil action, then the doing of good, and lastly applies himself to living his life wholly and solely within his Divine SOUL. He does not then act in the world of men, but all the time within the inner world of the soul, in the Kingdom of Heaven, to use a Biblical expression. He then does neither good nor evil but his example cheers and encourages all those who are afflicted and distressed and broken hearted.</p>
+<p>I think this is all that I have to say to you to-day. Before resuming my seat, however, I must say a word more about the practical value of the Jaina Doctrine. It may be that it strikes you as being too abstruse and a difficult thing to be practised by the average man in the world. We, Jainas, have never found it to be so, and do not find it irksome even to-day. It is merely a question of ideals. There is, however, no man who will not give his all to be allowed to live when faced with the certainty of death.</p>
+<p>Unfortunately, it is generally too late then. We commend a study of the problem of life in the first instance. Thereafter a man may do as much active work as he finds himself ready and able to do. Belief once secured will not let him wander away from the Path. Its acquisition means that half the battle is already won. For belief is the builder of character and life both— I should say also of destiny. It is the unfailing foundation of Right Conduct, and is itself founded on Right Knowledge.</p>
+<p>It must also be stated that the Jaina Doctrine will bring peace and contentment to the greedy quarrelsome world which is threatened with calamitous wars every day. It aims at simple living and high thinking. It will make men contented and just, so that they will not be casting longing eyes at what does not belong to them, nor unjustly keeping back what they have of others in their possession.</p>
+<p>A LECTURE DELIVERED BEFORE THE ENGLISH CLUB AT ALASSIO (ITALY) IN</p>
+<p>JANUARY 1939 BY LATE SHRI CHAMPAT RAI JAIN JI.</p>
+<p><em>Scan pages 1–11 of the <a href="https://archive.org/details/JainPsychology">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="a-note-on-this-edition.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: A Note on This Edition">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+A Note on This Edition
+</div>
+</div>
+</a>
+<a href="../lib-jstor-25581703-text/index.html" class="md-footer__link md-footer__link--next" aria-label="Next: Overview and preface">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Overview and preface
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
