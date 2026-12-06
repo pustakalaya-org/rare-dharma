@@ -1,0 +1,982 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-pointsofcontroversykathavatthu-text/indexes.html">
+<link rel="prev" href="appendix.html">
+<link rel="next" href="../lib-psalmsofearlybud02davi-text/index.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=0342bceaf1"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>Indexes - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#indexes_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+Indexes
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Points Of Controversy (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="points-of-controversy.html" class="md-nav__link">
+<span class="md-ellipsis">
+Points Of Controversy
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-points-of-controversy-according-to-the-canonical-order.html" class="md-nav__link">
+<span class="md-ellipsis">
+The Points Of Controversy According To The Canonical Order
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-points-of-controversy-grouped-according-to-the-subject.html" class="md-nav__link">
+<span class="md-ellipsis">
+The Points Of Controversy Grouped According To The Subject Of Discourse
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-points-of-controversy-grouped-according-to-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+The Points Of Controversy Grouped According To The Dissentient Schools
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="prefatory-notes.html" class="md-nav__link">
+<span class="md-ellipsis">
+Prefatory Notes
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="points-of-controversy-or-subjects-of-discourse.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Points Of Controversy; Or Subjects Of Discourse
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+Appendix
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+Indexes
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="indexes.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+Indexes
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#indexes_1" class="md-nav__link">
+<span class="md-ellipsis">
+Indexes
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#indexes_1" class="md-nav__link">
+<span class="md-ellipsis">
+Indexes
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="indexes">Indexes<a class="headerlink" href="#indexes" title="Permanent link">&para;</a></h1>
+<h2 id="indexes_1">Indexes<a class="headerlink" href="#indexes_1" title="Permanent link">&para;</a></h2>
+<p>I N T H E KATHA-TATTHU I. P A S S A G E S</p>
+<p>Q U O T E D</p>
+<p>P I T A K A S . 1</p>
+<p>F E O M</p>
+<p>T H E</p>
+<p>S U B J E C T S. I I I . P A L I W O R D S</p>
+<p>D E F I N E D</p>
+<p>D I S C U S S E D.<sup id="fnref:p452-1"><a class="footnote-ref" href="#fn:p452-1">1</a></sup></p>
+<p>T H E KATHA-VATTHU P A S S A G E S</p>
+<p>Q U O T E D</p>
+<p>F R O M</p>
+<p>T H E</p>
+<p>P I T A K A S (O. appended to the page number means that the passage is quoted in the Commentary only.)</p>
+<p>PACK JR AGE</p>
+<p>VLNAYA.</p>
+<p>182 iv. 74</p>
+<p>198 i. 213 114 i. 295</p>
+<p>218 C.</p>
+<p>L 34 118 i. 2 (in footnote,</p>
+<p>220 read Fin. Texts,</p>
+<p>239 iii. 219 i. 78)</p>
+<p>240 0.</p>
+<p>iii. 104 128 i. 34</p>
+<p>258 169</p>
+<p>265 i. 70 270 iii. 173</p>
+<p>267 280 i. 10</p>
+<p>329 i. 73 f., etc. 319 iv. 75 f.</p>
+<p>342 319 i. 246</p>
+<p>348 344 ii. 205 ; v. 202 f. 349 f.</p>
+<p>i. 11 354 i. 209</p>
+<p>MAJJHISJIA-' 3610.</p>
+<p>iii. 112</p>
+<p>1 6 f.</p>
+<p>i. 3 4 1 i. 1 3 8</p>
+<p>Digha-NIKAYA.</p>
+<p>6 4 C.</p>
+<p>i . 2 7 1 16 f.</p>
+<p>iii. 232 i. 1 3 9 iii. 274 iii. 1 6 f.</p>
+<p>iii. 175</p>
+<p>1 2 2 i . 3 0 1. '63 0.</p>
+<p>i . 202</p>
+<p>1 2 8 i. 8 5, 119</p>
+<p>1 5 1 146, 277 i. 84, 83 i. 4 8 3</p>
+<p>1 5 8 151 i. 82 i . 1 7 1</p>
+<p>1 6 9 155 iii. 33</p>
+<p>1 9 3 i. 2 5 9 158</p>
+<p>.iii. 132</p>
+<p>2 1 1 i. 7 3 167 iii. 145</p>
+<p>2 1 4 0.</p>
+<p>i . 8 5 T.S. V.</p>
+<p>PAOE PAGE ii. 72; iv. 33</p>
+<p>193 226 iii. 209 i. 33</p>
+<p>202 232</p>
+<p>208 239 iii. 162 i. 221 f.</p>
+<p>211 261 i. 94 279 i. 266</p>
+<p>2 1 2 C.</p>
+<p>i. 16</p>
+<p>215 286 C. i. 53</p>
+<p>225 290 i. 490, 388 iv. 363</p>
+<p>239 305 i. 447 i. 13, 165</p>
+<p>248 Cf. 320 iii. 253</p>
+<p>261 0. 322 iii. 256 iii. 26</p>
+<p>280 324 i. 326 i. 206</p>
+<p>285 346 iii. 182 f.</p>
+<p>ii. 72 f.</p>
+<p>285 368 f. i. 190 iv. Ill</p>
+<p>2 8 8 C.</p>
+<p>290 iv. 307</p>
+<p>291 iv. 393, 401 SAIJYUXTA-NIKSYA.</p>
+<p>295 iii. 114 iv. 28</p>
+<p>320 i. 233 ii. 17; iii. 135</p>
+<p>324 v. 185 i. 134 f.</p>
+<p>324 iii. 140 iv. 54</p>
+<p>336 iv. 296 64 C. i. 120</p>
+<p>363 v. 54 80,117 iv. 47, 107</p>
+<p>368 i. 135 95,100 iii. 47 iii. 71 97 f.</p>
+<p>ANGUTTARA-NIKAYA. 100 iii. 71 i. 152 104 C. v. 184 v. 205 107 v. 141 108 v. 99 i. 22 116</p>
+<p>64 C.</p>
+<p>i. 96 116 v. 434</p>
+<p>64C.,70 iii. 173 117 iv. 17 i. 218 122 iv. 217 iii. 359 123 i. 157 125 iii. 378 128 f. iv. 126 iii. 173 139 0. v. 304 f.</p>
+<p>iv. 396 149 v. 202</p>
+<p>80, 117 iv. 186 153 C. ii. 2, etc.</p>
+<p>i. 231; ii. 89, etc. 170 v. 422 iii. 373 177 C. iii. 225 iv. 105 187 i. 197 188 v. 430 (omitted in</p>
+<p>107 i. 45 footnotes) PAGE</p>
+<p>PAGE v. 133 ; i. 227</p>
+<p>304</p>
+<p>Dhammapada, ver. 123 125 i. 10</p>
+<p>164 i. 286 129</p>
+<p>348</p>
+<p>Dhammapada, ver. 177 C. i. 121</p>
+<p>273 185 C. i. 122</p>
+<p>118</p>
+<p>Uddna, v. 7 199 iv. 236</p>
+<p>129 200 iv. 246</p>
+<p>367 iii. 6 200 iv. 239</p>
+<p>Iti-vuttaka, §§ 16, 202</p>
+<p>105 203</p>
+<p>150</p>
+<p>Iti-vuttaka, § 61 205 iii. 43</p>
+<p>272 215 f. iii. 411, etc.</p>
+<p>273 iii. 415</p>
+<p>Sutta-Nipata, ver. 225 225</p>
+<p>1119 231 iv. 14</p>
+<p>Sutta-Nipata, ver. iv 300</p>
+<p>714 239 240 i. 170</p>
+<p>80, 130 Sutta-Nipata, ver. 246 i. 113</p>
+<p>962</p>
+<p>80, 117 Sutta-Nipata, ver. 260 261 C. i. 286</p>
+<p>231</p>
+<p>80, 119 Sutta-Nipata, ver. 265 266 v. 292 f.</p>
+<p>1064</p>
+<p>315</p>
+<p>Sutta-Nipata, ver. 278 287 v. 348</p>
+<p>654</p>
+<p>321</p>
+<p>Virndna - Vatthu, 291 v. 212</p>
+<p>32. vers. 25-27 296 i. 197</p>
+<p>(error in foot- 313 v. 292 note) 325 i. 133 v. 133 f.</p>
+<p>Theraqdthd, vers. 331</p>
+<p>642-44 341 iv. 11</p>
+<p>129</p>
+<p>Theraqdthd, ver. L 141 346 iv. 247</p>
+<p>220* 363</p>
+<p>152</p>
+<p>Theraqdthd, vers.</p>
+<p>996', 997 KHUBDAKA-NIKAYA.</p>
+<p>306</p>
+<p>Theraqdthd, vers. Khuddaka - jpdtha,</p>
+<p>676-78<sup id="fnref:p455-1"><a class="footnote-ref" href="#fn:p455-1">2</a></sup><sup id="fnref:p455-2"><a class="footnote-ref" href="#fn:p455-2">3</a></sup> PAGE</p>
+<p>PAGE 333</p>
+<p>225 : approximately</p>
+<p>Dhamma-sangani,</p>
+<p>Aug,</p>
+<p>§ 597 v. 292 153 C,</p>
+<p>Vibhanga, 135 f.</p>
+<p>' 318 j 321</p>
+<p>UNTRACED QUOTATIONS.</p>
+<p>3 2 5</p>
+<p>1 343 119 (11. 1-3)</p>
+<p>\: 346 169</p>
+<p>348 197</p>
+<p>S U B J E C T S Abettor, 274</p>
+<p>Aggregate (khandha) : the Abhibliu, 123 material, 14 f., 88; of co- Accumulation of karma, see efficients, 256, 335, and Action; of merit,.see Merit;</p>
+<p>see Mental Co-efficients; disaccumulation, 81 the five, and insight, 257; Action or karma: and transthe five, and individuality, migration, 28 f., 43; and</p>
+<p>31 n. 4; and time, 86, agent, 43 f.; as visible,</p>
+<p>93 f., 98 f., 242; and modes 194 ; and earth, 205 ; and of existence, 109; imper- "• results, 207 f., 267,. 284;</p>
+<p>manence of all five, 132; Vaiid' matter, 225; and four only, 155 ; the imma- Arahants, 228; and self-terial, 210, 236; sequence restraint, 264 ; accumulaof, 243; causes of, 262; tion of, 70, 81, 300; and and duration, 296; and intimation, 308; and everytrance, 298 thing, 314; as rigid, 357,</p>
+<p>Ahoganga Hill, 6 380 f.; and maturity, 1011;</p>
+<p>Ajatasattu, 2 and mind, 153, 241; and</p>
+<p>All, 85 f., 338, 372 f. energy, 313; personified,</p>
+<p>Ambrosial, 107, 233 345 I.; immediate effect</p>
+<p>Analogy, 17 of, see Retribution</p>
+<p>Analysis, 374 f. Activity (sankhdra), 295</p>
+<p>Analyst (Vibhajjavddin), 7 Adept, 174 f.</p>
+<p>Analytic insight, 133 n. 1, Adoption</p>
+<p>(gotrabhu), 148,</p>
+<p>179, 345, 374 f. 173,175</p>
+<p>Ananda, 174, 324 f. Adverting (of attention), 221,</p>
+<p>Ananda Commentator,'371 272, 307 f., 339</p>
+<p>Andhakas, xxix, xli, 104,108,. Age. See Decay</p>
+<p>124,130, 136, 139 Agelong, 272</p>
+<p>Anesaki, M., xliv, 324 n. 4 Animals, 347</p>
+<p>Badness. See Goodness Animist. See Puggalavadin</p>
+<p>Bahussutikas, or -sutakas, Anna-Kondanna, 306 n. 3 or Bahulikas, xlii, 4 Annihilationist, xlv, 62, 340</p>
+<p>Banyan, xxxiii Aparaseliyas, xli, 5, 104</p>
+<p>Barbarians, 73 Apperception, 293</p>
+<p>Barua, B. M., xl, 110 n. 1 Application of thought, 122 f.,</p>
+<p>Becoming, 56, 60 n. 5, 67, 238 i, 241 f.</p>
+<p>97, 260 Arahant, xlv, 52, 269; de-</p>
+<p>Being, 8, 24, 42, 61 scribed, 67, 79, 113; his</p>
+<p>Bergson, H., 182, 295 n. 4, knowledge, 115 f.; insight,</p>
+<p>379, 383 236 f„ 256; as very man,</p>
+<p>Bhadrayanikas, or Bhadda- 160; indifference to sensayanikas, xxxii, xlii, 3 f., 130 tions, 163; and falling</p>
+<p>Bharadvaja, 288 away, 64 f., 228; and lust,</p>
+<p>Bias, latent, 70, 236 f., 253 f etc., 92, 111 f.; and impur-</p>
+<p>279, 287 f. ity, 111 f.; and merit, 312;</p>
+<p>Bodhi. See Enlightenment and death, 313,358; bogus,</p>
+<p>Bodhisat, 166, 275, 366 f. 366</p>
+<p>Bodhi-tree, 72, 168 Arahantship, 65 i, 117,171,</p>
+<p>Brahma, 266 f. 298, 327, 352, 361; and</p>
+<p>Buddha: his humanity, 134, laymen, 157 ; and infants,</p>
+<p>323 f., 326; his life, 72, 158</p>
+<p>327 ; his doctrine, 84, Aristotle, 255 n. 1</p>
+<p>298 n. 1; his knowledge,</p>
+<p>353; his methods, xxxix, Ariyan, xlv, 65, 77, 81, 84,</p>
+<p>63 n. 2; his powers, 139 f.; 142 f., 199, 208, 286 f., his Parinibbana, 54, 84; 375 f., 379; fact, phenomenon, 294, 316; mind, teaches Abhidhamma, 1; 334, 336 ; path, see Path outlines Kathdvatthu, 2;</p>
+<p>truthspeaker, 59 f., 62; Arrow (simile), 76 gifts to him, 321 Artifices, 175, 179 f. Asoka, Kaiasoka, son of</p>
+<p>Buddhas: xlv, as still existing, 94; where appearing, Susunaga, King, 2</p>
+<p>215; persisting, xliv, 354; Asoka, Dhammasoka, Emas differing inter &#36;e, 854. peror, xxxv, xxxix, 5</p>
+<p>Pacceka-0, 72 n. 1, 215 Asoka Park, 6</p>
+<p>Buddhaghosa, xxviii, xliii, 378 Assurance, 167, 177 f., 185,</p>
+<p>Buffalo, 28 f. 274, 275, 340 L, 380</p>
+<p>Burden, 67, 74 4 Asura, 211 Asvaghosa, 338 n. 1 Attainment, 337, 361</p>
+<p>Categories (4 ultimate), 290</p>
+<p>Causal efficacy, 387 f. Attainments, 242</p>
+<p>Causal factor, 384 Attention, '305 Automatic. See Mechanical</p>
+<p>Causal formula, 133 n. 1, Average man, 80 f., 115 f.</p>
+<p>295 n. 1 Causal genesis, 186 f., 262 dreams, 361; counterfeit, Causality, 261 f., 360 n. 1,388</p>
+<p>367; and trance, 298; Causal law, 186 f.</p>
+<p>unconscious life, 153, 300 Causal occasion, 140 f., 383 f.</p>
+<p>Consecution, 282 f. Causal relations, 308, 388</p>
+<p>Conservation of energy, 301 f. Causal significance, 387</p>
+<p>Contact: reaction, 106 n. 2, Cause, as 'food,' 97 personal, 78 Cessation, 136 f., 191, 243,</p>
+<p>Contiguity, 285, 294 and see Truths</p>
+<p>Control, 303 ; self-, 153 Cetiyas. See Shrines</p>
+<p>Conventional usage, 41 n. 1, Cetiya[vadin]s, xxxv, xli, 3 f.</p>
+<p>63 n. 2 Change, 55, 57, 62, 88</p>
+<p>Co-ordinating organ.</p>
+<p>See Channagarikas, xxxvi, xlii, 3 f.</p>
+<p>Mind Charity, 252. See also Giving</p>
+<p>Correlation, 182, 293, 387; Children, 204 reciprocal, 294 f.; by repe- Chimseras, 85 n. 5, 89 n. 2 tition, 362 Chinese pilgrims, xxxii, xli,</p>
+<p>Corruptions, 65 f., 76 f., 92, xliii</p>
+<p>131, 216, 288, 334 Classification, 195 f., 385 f.</p>
+<p>Cosmodicy, 382 Co-efficient. See Mental</p>
+<p>Council: First, 2; Second,xlf., Co-existence, 293</p>
+<p>2 f.; 4; Third, xxix, 2, 6 f. Compassion, 365</p>
+<p>Courtesies, xlvii, n, 251 f. Concentration, 141, 241, 260</p>
+<p>Creation by a god, 43 n. 4 Concept, 195 ; derivative, 33</p>
+<p>Crimes, the cardinal, 80, Conditioned, 21, 33, 54 n. 1,</p>
+<p>274, 340, 343 128, 186, 363; unconditioned, 55, 185 f., 188 f.,</p>
+<p>Davids, Bhys, xxxiii, xli, xliii, 192, 336 f., 395 xliv, xlv Conditions, 98 n. 1, 293,</p>
+<p>Death: decease, 59, 78, 155, 301; moral, 307 f.</p>
+<p>206, 228, 244, 259, 263, Conduct, 251 f.</p>
+<p>272, 297 f.; in trance, 299; Connected, 196 untimely, 313 Consciousness</p>
+<p>(vinndna</p>
+<p>Decay, 206, 259, 263, 297 f., [kkhandha]), 32, 100, 236,</p>
+<p>370 243 ; (eitta), 39 f., 124 f.,</p>
+<p>Deer (simile), 76 237, 2931; {sauna), 153,</p>
+<p>Deliverances, 141 n. 1 155; sub-0 (bhavangacitta),</p>
+<p>Desire : to act, 293; natural, 243; unit of, 261; other's, craving, 67 n. 1, 96, 215 f., 303 f.; self-0, 57,183 n. 1,</p>
+<p>279, 281, 289; worldly, •306; time-aspect of, 86 f.;</p>
+<p>70, 289 n. 2; celestial, 124, 130 n. 2, 259; con-</p>
+<p>310. See also Sense tinuity of, 260; seeking</p>
+<p>Destiny, 154 f., 211, 258,366 rebirth, 284; station for,</p>
+<p>Devas, 1, 28, 105, 152 f.; 212; celestial, 274, 359;</p>
+<p>morals of, 71 f.; life-time and 1 moral, 282, 358;</p>
+<p>of, 126 Determined pre -</p>
+<p>261,</p>
+<p>Energy, karmic, 313; spirit- 895 f; un-°, 368 ual (effort), 16, 148, 170, Dhamrauttari-yas, -lias, xlii,</p>
+<p>293, 342</p>
+<p>Enlightened, the, 94, 164 1 Dhammagutt[ik]as, xlii, 8, 4</p>
+<p>See Buddha Dhamma: the Doctrine, 6 f.;</p>
+<p>Enlightenment, 105, 164 f;</p>
+<p>the 29 (37) factors, 65, and Vinaya, 2 f.</p>
+<p>67, 81, 84, 108, 275, 351 Dhammadinna, 122 n. 1</p>
+<p>Eravana, 847 (cf. D. ii, 258) Dhotaka, 119</p>
+<p>Eternalism, xxxix, 6, 34 n. 4, Dlpavaysa xxxiii, xxxvi, 4 f. Disciple, his power-limits,</p>
+<p>56 n. 2, 62, 3401 139 1, 184, 199</p>
+<p>Evolution, 162.</p>
+<p>See also</p>
+<p>Growth Diseases, 30</p>
+<p>Existence: permanent, 84 f.; Docetism, xliv, 323 f.</p>
+<p>non-existent, 85 1, 334 Dominance, 293 Doom, fourfold, 80, 116</p>
+<p>Exists, 85 1, 99 1, 372 f. Doubt, 60,80, 112,118 1,352</p>
+<p>Experience, 852</p>
+<p>Eye, ' celestial,' 149 f. See Drama, 285, 286 n. 2 also Sight Dreamer, 361 Drinks, kinds of, 319 Duff, C. M., xxix</p>
+<p>Father, parricide, 71, 124 Duration</p>
+<p>(addha), 295 f.</p>
+<p>Feeling, 57, 195, 279, 2981</p>
+<p>(thiti), 55, 124 1, 363, 371</p>
+<p>See also Aggregates</p>
+<p>Fetters, 27, 67, 74, 80, 82,</p>
+<p>921, 105, 115,172, 2321, Ear, ' celestial,' 151. See</p>
+<p>277, 352, 358 also Hearing</p>
+<p>Finality, 840, 389 Earth, 205 f.; artifice, 175;</p>
+<p>Fire, 1*27 1</p>
+<p>-quakes, 325</p>
+<p>Forms, 287 Ecstasy, 120 f.</p>
+<p>Free will, 366 f. Eel-wrigglers, 27 n. 1</p>
+<p>Fruit: fruition, 33, 65, 74, Effect. See Result</p>
+<p>129, 161, 170, 174, 184, Efforts, 143</p>
+<p>191 n. 1, 319, 336 f.; four Eighth Man, 146 f., 148 f.</p>
+<p>fruits of the Path, 53 n. 4, Ekabboharikas, 3; or Eka-</p>
+<p>64, 83, 1301, 208 byoharas, 4</p>
+<p>Future, 100 1, 182, 237, 242, Elements : data, 15, 98, 217,</p>
+<p>381. See Time</p>
+<p>286; primary qualities of matter, 93, 194-287, 307</p>
+<p>Geiger, W., xxxii, xxxvi, xliii Emancipation: freedom, 52,</p>
+<p>Generalizing, xxxix, atten-</p>
+<p>64,68,84,113, 1441,173, tion in, 305 1</p>
+<p>242; how realized, 145 f.;</p>
+<p>Genesis, 55 intermittent, 64, 70</p>
+<p>Giving, 179 ; and gift, 1981, Embryo, 283 1, 3601</p>
+<p>203, 273, 315, 318 1, 321 Emptiness. See Void</p>
+<p>Goal (attha), 56 Endowments, 161, 170 Godhika, 64 n.3 see Moral Gokulikas, xl, 8 I, 127</p>
+<p>Individuality,</p>
+<p>See Person- Good, the, 282 ality Goodness, 43, 202, 221 i,</p>
+<p>Inference, 182; in percep- 254, 276 1, 282, 339 tion, 193 Gotama, 84</p>
+<p>Insight (dassana), 77 f., 117; Graspings, 105, 295</p>
+<p>{nana), 132 f., 141 f., 150 f., Growth, 200 t, 250, 283 f.</p>
+<p>180', 237, 255 f., 344, 349;</p>
+<p>operative, 248; and con- Habit, 362 Hallucination, 175 sciousness, 256 Hankered after, not, 143,335</p>
+<p>Instigation, 43, 78, 275 Happiness, 47 f., 60, 127 L,</p>
+<p>Intention, 216, 343 f. 257, 304 f.; celestial, 45 f.</p>
+<p>Intermediate state, 212 Hare's horn (chimsera), 372</p>
+<p>Intimation, 2211, 251 f., 308 Hatthaka, 168</p>
+<p>Intoxicants, 51, 53 n. 2, 81,</p>
+<p>116, 127, 139 f., 160,297; Hearing or 'ear,' 121, 242; celestial, 50; supramunco-intoxicant, 160, 297 dane, 135</p>
+<p>Introspection and soul, 58 Heaven(s), 202,218, 277 n. 5, 278 n. 3, 289, 309 f.; ani-</p>
+<p>Intuition, 182 n. 2, 379; mals in (?), 347</p>
+<p>(panna), 53; (pativedha), Hemavat[ik]as, xxxvii, xlii, 5</p>
+<p>74; (nana), 150, 345 Heredity, 360</p>
+<p>Investigation, 293 Heresy, 2 L, 7, 43 n. 4, 44 n. 1, 45 n. 4</p>
+<p>Jacobi, H., 110 n. 1 Hetuvadins, xxv, xxxvii, xliii</p>
+<p>Jains, 110 n. 1, 261 Hindrances, 276</p>
+<p>Jars, 63 Hume, 125 n. 3, 126 n. 1,373</p>
+<p>Jataka, 366</p>
+<p>Jhana, 52 n. 2, 68, 76, 81, Ideas, 280, 281, 283; ab-</p>
+<p>124,155,1751,227,242, stract, 195</p>
+<p>291 ; utterance during, Ideation, 193, 195, 237, 247</p>
+<p>120 f. ; hearing during, Identity, 26, 30 f., 40, 89</p>
+<p>331; enjoyment of, 277; Ignorance, 114 n. 2, 294 f., lust for, 289; and death, 352</p>
+<p>299 ; transition in, 327 f.; 111, 43, 61, 74, 84, 116, 120, fivefold. 329 124, 133, 257, 281, 315 f.,</p>
+<p>Jotipala, 167 368. See also Truths Immutable, 74, 81, 355 f.,</p>
+<p>Ivaccayana, 68, 159 363; modes, 108</p>
+<p>Karma (Pali, kamma), See Impermanent, 21, 33 f., 129,</p>
+<p>Action 232, 262, 805 L, 316</p>
+<p>Kassapa Buddha, 167 I Imperturbable, the, 190</p>
+<p>Kassapa Maha, 7, 68, 159 Indeterminate</p>
+<p>(1) unde-</p>
+<p>Kassapikas, xlii, 3, 4 Kevatta, 198</p>
+<p>Materiality, 86 f. Know, coming-to-, 91</p>
+<p>Mechanical—i.e., non-men- Knowledge, 114 f.; popular, tal, 249, 300</p>
+<p>Medium, 149 180; of the future, 182;</p>
+<p>Memory, 105 n. 1 of the present, 183; of</p>
+<p>Mental co-efficients, 15, 38, fruition, 184</p>
+<p>97, 106, 227, 235 f., 241 Kotthita (or -ka), 68, 159 n. 4, 256, 335 f. Kuril, 73</p>
+<p>Mental irradiation, 242 Lakh, 64</p>
+<p>Mental object, 236 f., 279 I, Layman, and Arahant, 157</p>
+<p>308 Learner, 174, 268</p>
+<p>Mental states (dhamma), Ledi SadawMahathera, xxvii,</p>
+<p>104 f., 196, 202, 207 xxxi, 38 n. 1, 61 n.2,112 n.</p>
+<p>c Mentals,' mental properties . 2, 316 n. 1, 375, 377, 378</p>
+<p>(cetasika), 197, 241 Levitation, 361</p>
+<p>Merit, 200 L, 206, 251, 312 Life: here, 62, 78; here-</p>
+<p>Mettevya Buddha, 103 n. 3 after, 62 ; previous, 50</p>
+<p>Middle Country, 72 f. Life-cycles, 75, 272 ; higher,</p>
+<p>Mind, 197, 245, 280 n. 1, 71, 168; religious, 72;</p>
+<p>281, 283 f.; seat of, 90; completing, 358 duration of, 125,146 n. 3; Life-term, 226 f., 258 f.</p>
+<p>Ariyan, 208 Logic, xxxix, xlvi, 94 n. 4;</p>
+<p>Mindfulness, applications in,</p>
+<p>191 n. 3</p>
+<p>58, 65, 104 f., 143 Lumbini, 72</p>
+<p>Miracle, the Twin, 1 Lust. See Passion</p>
+<p>Misery, 47 f., 60. See 111 Magadhese, 73</p>
+<p>Moggallana, 68, 159, 175 Magic, 50 f. See Power</p>
+<p>Moggali, mother of Tissa, 1 f. Mababodhivaijsa, xxvii, xxxvi</p>
+<p>Moment, 296; of consciousness, 124; 4 the moment/ Mahapunnavadins, 318 Mahasanghikas, or Maha-</p>
+<p>128 sangitikas, 3, 4, 64</p>
+<p>Momentary state,40 n. 1,863 Mahasunnatavadins, xlii f.,</p>
+<p>Monkey, 125</p>
+<p>318</p>
+<p>Moral or good, see Goodness; Mahavagsa, xxxvi, xxxix immoral or bad, 34 n. 3, see Mahayanists, xliii f.</p>
+<p>also Goodness ; unmoral, Mahiqsasakas, xxxii f., 34,136</p>
+<p>34, 253 f., 279 f., 361, 390 Mara[s], 66, 111 f.</p>
+<p>Morality, morals, 105, 248 f., Marks (of Superman), 166 f.</p>
+<p>273 Material (quality), matter, 14,</p>
+<p>Mother: the Buddha's, 1;</p>
+<p>86f.; in immaterial world, and soul, 52; matricide,</p>
+<p>220; and ethics, 221,307 f.;</p>
+<p>71,124,135,270</p>
+<p>(as subjective), 235; celes-</p>
+<p>Motive, 253, 293,397 tial, 309 1; immaterial</p>
+<p>Moulton, Professor J. H., (sphere, Ariipa), 24, 220</p>
+<p>355 n. 4 Mundane, 248, 298; supra-*3,</p>
+<p>Panthaka, 68, 159 248, 298</p>
+<p>Parents, 204 Murder, 269 f.</p>
+<p>Passion, or lust (raqa), 66,</p>
+<p>92 f., 144 f., 181, 214,231, Nandaka, 96</p>
+<p>255, 279, 287, 289 Nescience, dulness, 66, 255</p>
+<p>Past, 98 L, 101 f., 237, 242. Nibbana: temporal happi-</p>
+<p>See Time ness or well-being, 6,233 f.;</p>
+<p>Pataliputta, Wanderer, 227 eternal, 32, 63 n. 2, 88;</p>
+<p>Path: Eightfold, 189, 244, one, 137 n. 4; a blessing,</p>
+<p>248, 287, 317 f., 347 f.; 282; as object, 245 ; withof Assurance, 275 f., see out residual stuff of life,</p>
+<p>Assurance : Wrong, 36, 43, 49; without mental</p>
+<p>276; Ariyan Four-Staged, object, 236; non-mental,</p>
+<p>74, 82 f., 124, 130 f., 147, 249, 288; unmoral, 253,</p>
+<p>185, 208, 326 f., 337,340; 280, 290, 339 ; known to</p>
+<p>Topmost, 159 ; -culture, exist, 44, 94; realized,</p>
+<p>245 107; non-intoxicant, 297;</p>
+<p>Patisambhida, 7; cf. Ind. III. unconditioned, 55, 185,</p>
+<p>Patisanibhidamagga, 256 n. 1 387 ; unincluded, 292;</p>
+<p>Patna, 182. See Council void, 335 ; final, 54, 56;</p>
+<p>Patthana, xxviii, 182 n. 3, 38 synonyms of, 137, 185,189</p>
+<p>Penetration, 130 f. Nigrodha Thera, 5</p>
+<p>Percept, 195, 280 n. 1 Norm, 77, 82 n. 4, 83, 119,</p>
+<p>Perception, 122, 193 f.; and 129, 202, 324; eye of the, time, 90 f.; perverted, 175; 80, 117, 134 synthesis in, 42 n. 5; in- Nutriment (cause), 293 ference in, 193; in trance,</p>
+<p>298 f. Object, 104 n. 1, 293</p>
+<p>Person : popular use, 16 n. 2, Objective, 15</p>
+<p>18, 103; entity or soul, Ocean, 133</p>
+<p>1 f., 8, 18 n. 1, 21 n. 1 Oldenberg, H., xxxviii, 4,400</p>
+<p>Personality, 155, 259, 352 Order, 77; purging of the,</p>
+<p>Petas, 203 f., 211, 269 6 f.; as an abstract idea,</p>
+<p>Phagguna, 96 318 f. ; its classes, 318</p>
+<p>Phenomena, 355 f.; as per- Order of the Path, or Eight, sisting existences, 85 f.; 71, 268, see Assurance;</p>
+<p>as realities, 98 n. 3 Wrong, or Vice, 71 n. 4;</p>
+<p>Philosophy, 63 n. 2 cosmic, 381 f.</p>
+<p>Pilinda-Vaccha, 353, 367 Outbursts, 288</p>
+<p>Pitakas, 7</p>
+<p>Pity, 325, 365 Pain, lust for, 279. See. also 111</p>
+<p>Plane. See Worlds Pandi, U., 268 n. 2, 375</p>
+<p>Pleasure, 127 f. ^</p>
+<p>Feeling Pannattivadins, or Pannat-</p>
+<p>Popular. See Conventional tivadins, 3 f.</p>
+<p>Potential, 242 Poussin d. 1. Vallee, xl f, xlv</p>
+<p>Result (in consciousness), Power: supernormal or magic,</p>
+<p>34 1, 48 L, 205 f., 209 f.,</p>
+<p>50 f., 258 f., 272, 358</p>
+<p>249, 265 t, 309, 339, 360; Powers controlling, 16, 38, as matured, 101 f.</p>
+<p>94, 148 f., 170 n. 4, 293,</p>
+<p>Retribution, 272; immedi-</p>
+<p>342; of the Buddha and ate, 213, 274 disciples, 139 f.</p>
+<p>Returner, Once-, No- or Predetermined, 261 f., 395</p>
+<p>Never- (salmdagamin, ana- Present, 242; knowledge of qamin), 52, 65 f., 75, 77 L,</p>
+<p>92, 117, 130 f, 161, 171 the, 183</p>
+<p>Rockhill, W. W., xxxvii, xlv Pubbaseliyas,xli f., 5; on ob-</p>
+<p>Russell, Hon. B., 294 n. 3, ject and subject, 104; on</p>
+<p>386 n. 1,388 modes of existence, 108; on Arahants, 115 Puggalavadin, xlv, 8 f.,41 n. 1</p>
+<p>Sabbatthivadins, xviii, xxxii Punna, 290, 302</p>
+<p>1, xxxvii, 3 f., 372 f. Purgatory, 28, 47, 210, 269,</p>
+<p>Sakka, 320 273 ; guards of, 345 f.;</p>
+<p>Sammiti[ya]s, xxxii, xlii, xlv, the Great, etc., 346 f., 366</p>
+<p>3, 4 Pure Abodes, 74</p>
+<p>Samiddhi, 226 Purification : purging, 77 f.,</p>
+<p>Sankantikas, 3, 4 107; of terms, 85 f., 90 f.</p>
+<p>Sankassa, 2</p>
+<p>Sariputta, 68, 152, 159, 175, Rajagirikas, 5, 104</p>
+<p>211, 363 Real, 8</p>
+<p>Sasana, xxviii, xxxiii f., xlv, Reality, 12 n. 1, 13 nn. 1, 2,</p>
+<p>2, 5 f., 351</p>
+<p>14, 17, 22, 146 n. 3</p>
+<p>SavatthI, 74 Rebirth, 36 f., 66, 77 f., 154,</p>
+<p>Schism, 3 f., 71, 268 158, 209,300, 313 ; seven,</p>
+<p>Schismatic, 344 268 f.; angelic, 283</p>
+<p>Search for truth, 256 Reciprocity, 209, 294 n. 3</p>
+<p>Seniya, 62 Recluseship, 336</p>
+<p>Sensations, 125. 247, 285 Recollections, the 10, 105</p>
+<p>Sense: organs and objects Reflection, 70, 105, 138 of, 15, 61, 163, 236; de- Relations (paccaya), 21 n. 1, sires of, 23, 215, 289; 182, 262 n. 1, 387 ; asympleasures of, 214; five, metrical, 294</p>
+<p>40 f., 128, 245; in other Release, 232 worlds, 218 f.; and karma, Religieux, 73</p>
+<p>267 ; sixth, 267 ; mechan- Religion, 351 ism of, 283 Renunciation, 8C f.</p>
+<p>Setu, 158 Repetition, 362</p>
+<p>Shrines, 270, 312, 365 Resolve, 365</p>
+<p>Siddhatth[ik]as, 5, 104 Respiration, 332</p>
+<p>Sight, or 'eye,' 36, 149 t, Restraint, moral, 152 f., 264 f.</p>
+<p>193 f., 246, 264, 363; and</p>
+<p>Telepathy, 180 matter, 882; celestial, 41 f</p>
+<p>Tendency, 268 149 f.; of the Norm, 80</p>
+<p>Theravada doctrine, xxxvi f. Signless, 143, 335 Sivali, 361 n. 2 Smith, silver, 80</p>
+<p>Theravadin, 8 passim Soul, 1, 7; persisting per-</p>
+<p>Thorn (simile), xxxiii, 5, 331 sonal entity, 8 f., 26 f.;</p>
+<p>Thought, and speech, 242 f. theories of, 6, 19 nn. 2, 3,</p>
+<p>Thought-reading, 181, 303 1 8 f., 80; annihilation of,</p>
+<p>Thrills. See Sound 6 ; double souls, etc., 37 f.</p>
+<p>Thusness, suchness, xliv, 338 Sorrow. See 111</p>
+<p>Time: 392 ; stroke of, 296; Sound, 121, 241 f.</p>
+<p>three divisions, 85 f., 95, Space, Iii, 192 f., 392 ; infin-</p>
+<p>109 f. 2961, 305, 349 1; ity of, 126, 189 f.</p>
+<p>not to be denied, 95 f., 100; Speech, 241 f.</p>
+<p>untimely, see Death Spencer, Herbert, 236 n. 2</p>
+<p>Tissa, Moggalfs son, xxxix, Spiritual, 297</p>
+<p>Iii, 2, 6 f. Static, stationary, 371 f.</p>
+<p>Touch, 264, 283 St ream-winner (sotapanna),</p>
+<p>Trance, 123, 227, 298 f. 30, 52, 65 f., 74, 77 f., 81</p>
+<p>Transmigration, 26 f. n. 1, 92, 117, 130, 145,</p>
+<p>True absolutely, 389 149, 159, 171, 298. See</p>
+<p>Truth, 59 ; the Four Truths, also Path (Fourfold)</p>
+<p>65, 68, 76, 81, 911, 116, Subhadda, 348</p>
+<p>120, 1301, 137, 164, 170, Subject, 104 n. 1</p>
+<p>180, 188, 257, 345, 348 f. Subjective, 15, 235 f.</p>
+<p>Udayin, 305 Suchness. See Thusness</p>
+<p>Ultimate, 8; ultimates, 8, 57 Sunetta, 84</p>
+<p>Unconscious sphere, 153 f., Supernormal, 303</p>
+<p>300 Superstition,# opinions, . ..</p>
+<p>Understanding, 256 practices, 5</p>
+<p>Uniformity in Nature, 356, Suppavasa, 361</p>
+<p>389 Supramundane, 179, 298</p>
+<p>Unincluded, 150, 291 f. Sustained thought, 122 f.</p>
+<p>Universals, 386 Suttas, Suttanta, appeal to,</p>
+<p>Unsolved problems, 291 xxviii, 51 passim</p>
+<p>Upaka, 169 Suttavadins, 3, 5</p>
+<p>Upstreamer, 78 Suzuki, T., 338 n. 1</p>
+<p>Utility, 200 f., 386 1 Symptoms, 299</p>
+<p>Uttarapathakas, xxiii f., xlii, xliv Takakusu, J., 84 n. 2</p>
+<p>Uttiya, 158 Tathagata, 186 f., 351; his treasures, 108; powers,</p>
+<p>Vaccha, 290 139 f.</p>
+<p>Vacchagotta,</p>
+<p>&lt; Wanderer/ Teachers, the 3, 62</p>
+<p>157 Vajira, bhikkhum, 61, 368 ligible, 361 ; the only efficient cause, 389 Vajiriyas, 5</p>
+<p>Wand (simile), 136 Vajjiputtakas, xxxii f.? xl, 2;</p>
+<p>Wassiljew, xxxvii, xlv</p>
+<p>Animists, 8; on Arahants,</p>
+<p>Water-parable, 341</p>
+<p>Watters, T.,xli, 84 n. 2 Vanglsa, 376 n. 1</p>
+<p>Wheel-turner, 94, 107, 166 Vepacitti, 211</p>
+<p>Will. See Volition Yetulyakas, xlii, xliv, 318 f.</p>
+<p>Winternitz, M. xxvii Vibhaj j avadin, xxxiv f., xxx viii</p>
+<p>World, 232 Vibhanga, xxvii f., 376 f.</p>
+<p>Worldling, 65 f., Ill f., 235, Vice, 153, 172</p>
+<p>287. See Average Man Views, 36, 290 f., 367</p>
+<p>Worlds: spheres of exist- Viharas, 5 ence, 155, 212, 289, 352; Vinaya, xxviii, xl, 2 f.</p>
+<p>kamaloka, 71, 81 n. 2, Virtue, 249 f.</p>
+<p>83 n. 3, 328 n. 2; rupa- Vital power, 226 loka, 24, 71, 81 n. 2, 83 Void, empty, xlii, xliv, 58, n. 3, 126, 150, 2181,274,</p>
+<p>61 L, 142, 246, 335 f.</p>
+<p>298, 309 f.; arupa-loka, 24, Volition</p>
+<p>(grouped under</p>
+<p>126, 155, 189, 274, 298,</p>
+<p>Sankhara): aggregate, 195;</p>
+<p>309 f.</p>
+<p>another classification, 221</p>
+<p>Worry, 274 passim, 389 ; in giving,</p>
+<p>198 f.; is karma, 225;</p>
+<p>Yamaha, xxvii f. modes of, 225 ; and result,</p>
+<p>Yasa, clansman's son, 157 265 ; when legally neg-</p>
+<p>Yasa, Kakandaka-putta, 2</p>
+<p>PALI WORDS DEFINED OE DISCUSSED akathitatta, 290 adhippaya, 365 akanittha, 78 n. 2</p>
+<p>I adhimuccamano, 233 n. 1 accanta, 340, 389 ananja, 190 n. 2 * annathattaij, 55 n. 2</p>
+<p>; anupatita, 238 n. 1 annamanna, 294 n. 3 anupavittha, 196 annanag, 114 n. 2</p>
+<p>; anulomapatiloma, xlvii atthamako, 146 n. 4</p>
+<p>; anusaya, 236 n. 2</p>
+<p>I anejag, 190 n. 2 atthanam anavakaso, 114 n. 1 antarika, 137 n. 3 anusahagato, 66 n. 3 attaniya, 61 apabyamato, 268 n. 2 atta, 8, 23 n. 1, 61 f.</p>
+<p>apariyapanna, 293 n. 3 apaya, 47 n. 1 attha, 375 appiyag karitva, 24 n, 3, 87 addha, 295 abbokinnag, 233 n. 1 adhicitta, 277 n. 5 ussadatta, 275 n. 3 abbocchinnai), 233 n. 1 ekaggata, 260 abboharika, 361 n. 4 ekabiji, 77 n. 3, 269 abhimia, 50 n. 1 abhithanani, 80 n. 5 odhisodhiso, 76 n. 2, c/. 127 abhidakkhinaij, 273 n. 3 abhidhamma, 2 abhisamaya eka°, 345 n. 1, opapatika, 283 n. 2</p>
+<p>378 f. # avakkanti, 97 n. 1 kapiiijala (-jara), 158 n. 3 avyakata (abya-), 101 n. 1,290 kappa, 258 f., 272 f. asura, 47 n. 1 kamma, 207 n. 2, 284 n. 1, asekha, 174 n. 1</p>
+<p>381 anantariya kamma, 275 n. 2 kama, 215 ; °dhatu, 214 anisagsa, 232 n. 1 kayo, 24 n. 2, 264 anenjabhisankhara, 358 n. 1 karako, 322 n. 2 apatti, 362 n. 1 karanani, 345 n. 4 abhogo, 22111. 4;</p>
+<p>247 n.2 karnnna, 365 n. 3 ayu-thiti, 226 n. 3 k[i]riya, 243 n. 1, 289 n. 1, arammana, 235 n. 2</p>
+<p>290, 360; °maya, 360 n. 1 avaj jana, avattana, 221 n. 4;</p>
+<p>kilesa, 65 n. 4 282 n. 2 kukkucca, 274 n. 2 asava, 160 n. 1 kusala, 359 n. 3 asevana, 294, 362 koti, 54 n. 2 ahara, 293 koiankolo, 77 n. 3, 269 idappaccayata, 187 n. 2, 388</p>
+<p>Khelasika-vada, 367 n. 4 iddhi, 50 n. 1, 258 f„ 272, 353, 367 ganana, 386 indriya, 194 n. 1, 293, 317, gati, 211 n. 1 ; -anuyogo,</p>
+<p>342</p>
+<p>26 n. 3 Ukkala-vassa-bhanna, 95 n.2 cakkhu, 36 n. 2; dibba, 411 utu, 207 cakkhuma, 36 n. 1 udaharana, xlviii citta, 125 n. 1, 197, 293, uddesa, 386</p>
+<p>359 n. 5, 360 n. 1 uddhacea, 274 n. 2 citrani, 216 tipakaraka, 388 cetana, 199 n.4, 221 n. 4 f., upaeaya, 300 n. 3</p>
+<p>226 n. 1, 387 f., 389 upatthaddai), 149 n. 3 cetasika, 197, 241; acetaupanaya[na], xlviii, 11 n. 1 sika, 249 upalabbhati, 8 n. 3, 9 n. 2, cetiya, 273 n. 2 22 n.2 cetopariyaye nanag, 181 n. 1 npahacca, 159 upadaya, 39 n. 1 ehalupekkho, 163 n. 3 uppadino, 103 n. 3 chaiavada, 244 jara, 371 nirodha, 189 n. 3, 227 n. 1 javana, 282, 293, 358, 385 nlla, 33 n. 3 jivitindriya, 226 n. 3 nekkhamma', 220 n. 2 jivo, 13 n. 1, 25 n. 2 junhaij, 354 n. 1 pakaticitta, 359 n. 5 paccaya, 235 n. 2, 384,387 f. fianarj, 91 n. 1, 124, 236 n. 3, paccayuppanna, 384, 387, 344, 349</p>
+<p>389 nam, 237 n. 1 paccupatthita, 107 n. 3, 168 thapana, xlvi pannatti, 1 n. 1, 23, 377 thanar) thanato, 139 n. 2;</p>
+<p>panna, 53 nn. 1, 3, 256 n. 1 thanaso, 140 n. 4 patikammar), 9 n. 4 thitata, 187 n. 2, 261 n. 5, patibhana, 375 f. 383 f.</p>
+<p>pativedha, 378 thiti, 55, 371 f.</p>
+<p>patisankha, 137 n. 6 patisambhida, 179, 374 f. tanha, 67 n. 1, 96 n. 2, 269 patisaranaij, 140 n. 1, 325 n. 3, 280 tathata, 338.</p>
+<p>patti, 337 titthanti, 355 n. 2 pattidhammo, 161 n. 1, 170 patthana, 222 n. 1 dakkhinaij, 319 n. 2 padesa, 139 n. 3, 166 n. 2 dana, 198 f.</p>
+<p>pabhava, 354 n. 2 ditthigata, 290 n. 4 para, 232 n. 5 ditthisampanno, 269 n. 3 paramata, 268 n. 3 paramattha, 180 n. 1 dukkha, 315 f.</p>
+<p>parampara, 45 n. 2 duggati, 270 n. 4 parinipphanna, 261 n. 6, 368 dhammavicayo, 236 n. 3 paribhoga, 386 parinibbayi, 74 n. 2, 159 n. 1 dhamma, 118 n. 1, 376 pariyaya, 335 n. 3 dhammanusari, 53 n. 3 dhatu, 23 n. 3, 214, 383 f.</p>
+<p>padakathaliya, 251 n. 1 papana, xlvi puggala, 1, 8, 20 n. 4 niggama[narj], xlviii, 11 n. 2 puthujjana, 80 n. 7, 291 n. 3 nimitta, 226 n. 1, 246, 384 f.; a0, 385 niyato, 177, 268, 355 n. 6, phalacitta, 130 n. 2 381 niyama, 268, 275 n. 1, 380 I.</p>
+<p>bibhaccha, 211 n. 4 bodhi, 164 n. 1 niyama, 177, 185, 221 n. 1, brahmacariyavasa, 93 m 2 229 n. 1, 275, 380 f. niyamata, 187 n. 2, 383 f.</p>
+<p>bhava, 56 n. 3 nivyanika, 148 n. 5 bhaveti, 124 n. 2 nirntti, 375</p>
+<p>I vokaro, 154 n. 1 bbedo, 120 n. 1 j voharo, 134 n. 3 magga, 293, 800 mano, 247 n. 2 sakkayaditthi, 66 n. 2 miila, 282 n. 1 sankhata, 54 n. 1 moghapurisa, 367 n. 4 sankhara, 295, 323 n. 4 sankhara, 137 n. 5, 227 n. 2, yana, 347 n. 3 ; °sukhai),</p>
+<p>335 f. 127 n. 4 sa-, a-sankharena, 78 n. 1 yogakkhema, 344 n. 3 sangaha, 195, 385 f. yogavacara, 57 n. 1 sacca, 188 n. 4 raga, 66 n. 1, 254 n. 2 saiiila, 122 n. 2, 153 n. 4 rasi, 356 n. 1'</p>
+<p>sati-patthana, 104 n. 1, 105 rupa, 8 n. 1, , 14 n. 3, 217, 287 n. 1; a°, 217 f.</p>
+<p>satta, 24 n 1, 42 n. 2 ropana, xlvi sattakkhattuparamo, 77 n. 3 sattamabhavika, 269 n. 4 lokafihatu, 272 sadda, 266 n. 3 lokiya, 209 n. 1 santati, 353 n. 3 ; citfca0, lokuttara, 134 n. 4, 297 n. 2,</p>
+<p>260 n. 2 349 n. 3 santitthati, 106 n. 1 lobha, 66 n. 1, 280 sappaccaya, 235 n. 2 vasala, 367 n. 3 sabba, 85 n. 2, 372 f. vasibhava, 854 n. 4 samannagata, 242 n. 1 vikkhepo, 152 n. 1 samannaharati, 201 n. 2 vinnatfci, 120 n. 1 samasamo, 32 n. 1 vinnana, 97 h. 4, 153 n. 4, samadhi, 141 n. 1, 260 212 n. 3 samudayo, 104 n. 1 vitakka, 238 n. ^l samohita, 107 n. 2 vipariyesa, vipanta, 176 n. 2 !</p>
+<p>samkuddho, 62 n, 4 vipallasa, 176 h.2 sammattai], 71 n. 4 vipassaka, 124 samma, 62 n. 4 vipaka, 205 n.3, 207 f., 265 f., sarajag, 97 n. 3 289 n. 1; a0, 101 n. 1;</p>
+<p>saragag, 144 n. 1 °dhamma-dhammo, 209 sarira, 13 n. 1; dhammavinaya0, 2 vipphara, 241 vibhajjavadin, xxxviii f.</p>
+<p>sahajatag, 363 n. 4 vibhava, 280 n. 2 samanna, 45 n. 3 visodheti, 319 n. 1 samayikalo, 64 n. 3 vihaya nittho, 75 n. 1 sarammana, 285 n. 2 vltivatto, 162 n. 4 sufmata, i42 n. 4 vimaijsa, 293 n. 3 sekha, 269 n. 3 vedajata, 320 n. 3 verani, 154 n. 1<sup id="fnref:p468-1"><a class="footnote-ref" href="#fn:p468-1">4</a></sup></p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0451.jpg" alt="Page 451 of the scan: a picture, a plate or a page with little text." loading="lazy" width="509" height="853">
+<figcaption><strong>Scan page 451.</strong> Page 451 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0453.jpg" alt="Page 453 of the scan: a picture, a plate or a page with little text." loading="lazy" width="509" height="853">
+<figcaption><strong>Scan page 453.</strong> Page 453 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0454.jpg" alt="Page 454 of the scan: a picture, a plate or a page with little text." loading="lazy" width="509" height="853">
+<figcaption><strong>Scan page 454.</strong> Page 454 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 451–468 of the <a href="https://archive.org/details/PointsOfControversyKathavatthu">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p452-1">
+<p>The passages are quoted by volume and page of Oldenberg's Vinaya, volume and number of Fausboll's Jutaka, volume and page of the Four Nikayas P.T.S. ed., section and page of KJmddalm-patlia and UdQna, P.T.S. ed., section of Iti-vuUaka and [Skt.] P.T.S. ed., page of Viblianga, and verse of the other works, all P.T.S. ed.&#160;<a class="footnote-backref" href="#fnref:p452-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p455-1">
+<p>(vii.)</p>
+<p>Therigathd, lxvi. 206 Khuddaka - pdtha,</p>
+<p>J at alia, i. No. 22&#160;<a class="footnote-backref" href="#fnref:p455-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p455-2">
+<p>(viii. 9) 366 C.</p>
+<p>v., No. 514 Dhammapada, ver. 279 80,130 Dhammapada, ver. ABHIDHAMMA-PITAKA* 239 196</p>
+<p>Dhamma - sangaui 157 C. Dhammapada, ver.</p>
+<p>[Skt.] 1, etc.&#160;<a class="footnote-backref" href="#fnref:p455-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p468-1">
+<p>hetu, 254 n. [Skt.] 292, 875 BILLING AND [Skt.] LTD., PRINTERS, GUILDFORD, ENGLAND&#160;<a class="footnote-backref" href="#fnref:p468-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="appendix.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: Appendix">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+Appendix
+</div>
+</div>
+</a>
+<a href="../lib-psalmsofearlybud02davi-text/index.html" class="md-footer__link md-footer__link--next" aria-label="Next: Overview and preface">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Overview and preface
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
