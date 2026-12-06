@@ -1,0 +1,641 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-sacredbooksearly09hornuoft-text/the-upanishads-introduction.html">
+<link rel="prev" href="the-atharva-veda-and-brlhmatfas-introduction.html">
+<link rel="next" href="the-mahabharata-introduction.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=0342bceaf1"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. THE UPANISHADS (INTRODUCTION) - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31-the-upanishads-introduction" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. THE UPANISHADS (INTRODUCTION)
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The sacred books and early literature of the East (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="india-and-brahmanism.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDIA AND BRAHMANISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-rig-veda-introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE RIG-VEDA (INTRODUCTION)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-atharva-veda-and-brlhmatfas-introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE ATHARVA VEDA AND BRlHMAtfAS (INTRODUCTION)
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. THE UPANISHADS (INTRODUCTION)
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-upanishads-introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. THE UPANISHADS (INTRODUCTION)
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-the-upanishads-introduction" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 THE UPANISHADS (INTRODUCTION)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-mahabharata-introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE MAHABHARATA (INTRODUCTION)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-hitopadesa-introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE HITOPADESA INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tfakuntala-benediction.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. tfAKUNTALA BENEDICTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bibliography-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+BIBLIOGRAPHY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-the-upanishads-introduction" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 THE UPANISHADS (INTRODUCTION)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3-the-upanishads-introduction">Chapter 3: THE UPANISHADS (INTRODUCTION)<a class="headerlink" href="#chapter-3-the-upanishads-introduction" title="Permanent link">&para;</a></h1>
+<h2 id="31-the-upanishads-introduction">3.1 THE UPANISHADS (INTRODUCTION)<a class="headerlink" href="#31-the-upanishads-introduction" title="Permanent link">&para;</a></h2>
+<p>THE UPANISHADS THE Upanishads are to-day the most studied and the most admired portion of the Vedas. Each one of the four ancient Hymn Vedas has its supplementary " Brahmana," consisting of early priestly commentary ; and each of these has its supplement of later priestly commentary. These final productions, the most advanced and developed thought of all the Vedas, the most daring searches of the unknown achieved by the Hindu mind, these are called the Upanishads. The name means " a sitting down under a master," or perhaps an entering into secret mysteries. The Upanishads, as the name implies, were long the most treasured teaching passed from mouth to mouth among the Brahmanic priesthood. Their total number seems to have approached two hundred, but not all of them have been discovered by European scholars. Perhaps some of them were never written down and are still kept secret by jealous masters. Judging from the language of the known Upanishads, they are of widely varying age; and our Western scholars have thought they could trace in them, as in the Hymn Vedas, the change and growth of Hindu thought. Certainly the Upanishads which are the most primitive in thought are also most ancient in style. So we give the reader here what is perhaps the oldest of the better-known ones, the Aitareya, with its solemn, half-mystic speculation on the creation and the three births of man. After this we present some still more noted Upanishads, first the Mundaka. The Mundaka has at least this claim to age that it is written, like the old Hymn Vedas, in verse, instead of employing the usual Upanishad form of prose. Moreover, the Mundaka serves as a sort of link between the public sacrifices or acts of worship conducted by means of the Hymn Vedas and the private acts of meditation represented by other Upanishads. Indeed, the Mundaka seems once to have been chanted in a public service. If so, it is a strangely deliberate setting aside of the older faith. It begins with kindly appraisal of the worth of what men had worshiped before, and then firmly dismisses this to assert that there is a higher life and knowledge. Following this we give two brief but very celebrated Upanishads, so well known among the Hindus that they are usually called not by their true names but by their opening words. These are the Talavakara Upanishad, called the Kena, and the Vagasaneyi Upanishad, called the Isa. The Kena is the argument for the existence of Brahma or of a Supreme God, and so calls itself the Brahmi-Upanishad. The Isa is the shortest and perhaps the deepest, sternest, and to our warmer life the most unhuman, of all the Indian Sacred Books. It tells how only by ignoring life can we rise above it. Next, our volume gives the Upanishad most widely known to Europe and most noted for its lofty style and grandeur of idea, the Katha Upanishad. It has the form of a narrative in which Yama, the god of death, is persuaded to tell what man may learn through death, though even Yama warns the eager listener that he knows not the innermost truths of being. These lie beyond even death's wisdom. Throughout the Upanishads there is frequent reference to the sacred syllable " Om," or perhaps it will be more clearly understood if spelt " Aum," since it consists of three Sanskrit sounds and so symbolizes the Brahman trinity. The true meaning of " Om " refers in some way to the concentration of the mind ; that is to say, to " meditate on Om " means to make the mind blank to all outer impressions of the senses, to become solely and wholly an embodied thought. This intense concentration is demanded by all the Upanishads as being the first step toward any real knowledge and advance in spirit. The almost equally frequent word " Hari," when used as an exclamation, signifies, " Peace ! " Hence the repeated formula of the brahmins, " Hari ! Oni ! " might be translated as " Let us meditate deeply and in peace." Or when expressed, as it frequently is, as a prayer, it means, " God give us peace and the wisdom won by meditation." This is the idea that pervades all the Upanishads. Hari I</p>
+<p>THE UPANISHADS</p>
+<p>THE AITAREYA UPANISHAD</p>
+<p>FOURTH ADHYAYA 1</p>
+<p>. FIRST KHANDA Adoration to the Highest Self. Hari, Om! 1. Verily, in the beginning 2 all this was Self, one only; there was nothing else blinking 3 whatsoever. 2. He thought: "Shall I send forth worlds?" He sent forth these worlds, 3. Ambhas (water), Mariki (light), Mara (mortal), and Ap (water). 4. That Ambhas (water) is above the heaven, and it is<sup id="fnref:p86-1"><a class="footnote-ref" href="#fn:p86-1">1</a></sup><sup id="fnref:p86-2"><a class="footnote-ref" href="#fn:p86-2">2</a></sup><sup id="fnref:p86-3"><a class="footnote-ref" href="#fn:p86-3">3</a></sup> heaven, the support. The Marikis (the lights) are the sky. The Mara (mortal) is the earth, and the waters under the earth are the Ap world.4 5. He thought : " There are these worlds ; shall I send forth guardians of the worlds ? " He then formed the Purusha (the person),5 taking him forth from the water.6 6. He brooded on him, and when that person had thus been brooded on, a mouth burst forth like an egg. From the mouth proceeded speech, from speech Agni (fire).7 Nostrils burst forth. From the nostrils proceeded scent (prana), from scent Vayu (air). Eyes burst forth. From the eyes proceeded sight, from sight Aditya (sun). Ears burst forth. From the ears proceeded hearing, from hearing the Dis (quarters of the world). Skin burst forth. From the skin proceeded hairs (sense of touch), from the hairs shrubs and trees. The heart burst forth. From the heart proceeded mind, from mind Kandramas (moon). The navel burst forth. From the navel proceeded the Apana (the down-breathing),8 from Apana death.<sup id="fnref:p89-1"><a class="footnote-ref" href="#fn:p89-1">4</a></sup><sup id="fnref:p89-2"><a class="footnote-ref" href="#fn:p89-2">5</a></sup><sup id="fnref:p89-3"><a class="footnote-ref" href="#fn:p89-3">6</a></sup> The generative organ burst forth. From the organ proceeded seed, from seed water.</p>
+<p>SECOND KHANDA 1. Those deities (devata), Agni and the rest, after they had been sent forth, fell into this great ocean.9 Then he (the Self) besieged him (the person) with hunger and thirst. 2. The deities then tormented by hunger and thirst spoke to him (the Self) : " Allow us a place in which we may rest and eat food." 10 He led a cow toward them (the deities). They said: " This is not enough." He led a horse toward them. They said : " This is not enough." He led a man n toward them. Then they said : " Well done,12 indeed." Therefore man is well done. 3. He said to them: " Enter, each according to his place." 4. Then Agni (fire), having become speech, entered the mouth. Vayu (air), having become scent, entered the nostrils. Aditya (sun), having become sight, entered the eyes. The Dis (regions), having become hearing, entered the ears. The shrubs and trees, having become hairs, entered the skin. Kandramas (the moon), having become mind, entered the heart. Death, having become down-breathing, entered the navel. The waters, having become seed, entered the generative organ. 5. Then Hunger and Thirst spoke to him (the Self)<sup id="fnref:p90-1"><a class="footnote-ref" href="#fn:p90-1">7</a></sup><sup id="fnref:p90-2"><a class="footnote-ref" href="#fn:p90-2">8</a></sup> them." Therefore to whatever deity an oblation is offered, hunger and thirst are co-partners in it.</p>
+<p>THIRD KHANDA 1. He thought : " There are these worlds and the guardians of the worlds. Let me send forth food for them." He brooded over the water.13 From the water thus brooded on, matter 14 (murti) was born. And that matter which was born, that verily was food.15 2. When this food (the object-matter) had thus been sent forth, it wished to flee, crying and turning away. He (the subject) tried to grasp it by speech. He could not grasp it by speech. If he had grasped it by speech, man would be satisfied by naming food. He tried to grasp it by scent (breath). He could not grasp it by scent. If he had grasped it by scent, man would be satisfied by smelling food. He tried to grasp it by the eye. He could not grasp it by the eye. If he had grasped it by the eye, man would be satisfied by seeing food. He tried to grasp it by the ear. He could not grasp it by the ear. If he had grasped it by the ear man would be satisfied by hearing food. He tried to grasp it by the skin. He could not grasp it by the skin. If he had grasped it by the skin, man would be satisfied by touching food. He tried to grasp it by the mind. He could not grasp it by the mind. If he had grasped it by the mind, man would be satisfied by thinking food. He tried to grasp it by the generative organ. He could not grasp it by the organ. If he had grasped it by the organ, man would be satisfied by sending forth food. He tried to grasp it by the down-breathing (the breath is The water, as mentioned before, or the five elements. i* Mfirti, for mftrtti, "form" (Colebrooke) ; "a being of organized form," (Roer) ; mdrtih, i.e., "vegetable food" for men, animal food for cats, etc. is Offered food, i.e., objects for the Devatfls and the senses in the body. which helps to swallow food through the mouth and to carry it off through the rectum, the payvindriya). He got it. 3. Thus it is Vayu (the getter) who lays hold of food, and the Vayu is verily Annayu (he who gives life or who lives by food). 4. He thought : " How can all this be without me ? " 5. And then he thought: "By what way shall I get there?"16 6. And then he thought: "If speech names, if scent smells, if the eye sees, if the ear hears, if the skin feels, if the mind thinks, if the off -breath ing digests, if the organ sends forth, then what am I ? " 7. Then opening the suture of the skull, he got in by that door. 8. That door is called the Vidriti (tearing asunder), the Nandana (the place of bliss). 9. There are three dwelling-places for him, three dreams; this dwelling-place (the eye), this dwelling-place (the throat), this dwelling-place (the heart).17 10. When born (when the Highest Self had entered the body) he looked through all things, in order to see whether anything wished to proclaim here another Self. He saw this person only (himself) as the widely spread Brahman. " I saw it," thus he said; Therefore he was Idamdra (seeing this). 11. Being Idamdra by name, they call him Indra myste-<sup id="fnref:p92-1"><a class="footnote-ref" href="#fn:p92-1">9</a></sup><sup id="fnref:p92-2"><a class="footnote-ref" href="#fn:p92-2">10</a></sup></p>
+<p>FIRST KIIANDA 1. Let the women who are with child move away ! 2. Verily, from the beginning he (the Self) is in man as a germ, which is called seed. 3. This seed, which is strength gathered from all the limbs of the body, he (the man) bears as self in his self (body). When he commits the seed to the woman, then he (the father) causes it to be born. That is his first birth. 4. That seed becomes the self of the woman, as if one of her own limbs. Therefore it does not injure her. 5. She nourishes his (her husband's) self (the son) within her. She who nourishes is to be nourished. 6. The woman bears the germ. He (the father) elevates the child even before the birth, and immediately after.18 7. When he thus elevates the child both before and after his birth, he really elevates his own self, 8. For the continuation of these worlds (men). For thus are these worlds continued. 9. This is his second birth. 10. He (the son), being his self, is then placed in his stead for the performance of all good works. 11. But his other self (the father), having done all he has to do, and having reached the full measure of his life, departs. 12. And departing from hence he is born again. That is his third birth. 13. And this has been declared by a Rishi. 14. " While dwelling in the womb, I discovered all the births of these Devas. A hundred iron strongholds kept me, but I escaped quickly down like a falcon." 15. Vamadeva, lying in the womb, has thus declared this. And having this knowledge he stepped forth, after this dissolution of the body, and having obtained all his desires<sup id="fnref:p93-1"><a class="footnote-ref" href="#fn:p93-1">11</a></sup> in that heavenly world, became immortal, yea, he became immortal.</p>
+<p>SIXTH ADHYlYA</p>
+<p>FIKST KHANDA 1. Let the women go back to their place. 2. Who is he whom we meditate on as the Self? Which is the Self? 3. That by which we see form, that by which we hear sound, that by which we perceive smells, that by which we utter speech, that by which we distinguish sweet and not sweet, and what comes from the heart and the mind, namely, perception, command, understanding, knowledge, wisdom, seeing, holding, thinking, considering, readiness (or suffering), remembering, conceiving, willing, breathing, loving, desiring ? 4. No, all these are various names only of knowledge (the true Self). 5. And that Self, consisting of knowledge, is Brahman, it is Indra, it is Pragapati. All these Devas, these five great elements, earth, air, ether, water, fire — these and those which are, as it were, small and mixed, and seeds of this kind and that kind, born from eggs, born from the womb, born from heat, born from germs, horses, cows, men, elephants, and whatsoever breathes, whether walking or flying, and what is immovable — all that is led (produced) by knowledge (the Self). 6. It rests on knowledge (the Self). The world is led (produced) by knowledge (the Self). Knowledge is its cause.19 7. Knowledge is Brahman. 8. He (Vamadeva), having by this conscious self stepped forth from this world, and having obtained all desires in that heavenly world, became immortal, yea, he became immortal. Thus it is, Om.</p>
+<p>SEVENTH ADHYAYA20</p>
+<p>FIRST KHAN DA 1. My speech rests in the mind, my mind rests in speech.21 Appear to me, thou, the Highest Self! You (speech and mind) are the two pins that hold the wheels of the Veda. May what I have learnt not forsake me. I join day and night with what I have learnt.22 I shall speak of the real, I shall speak the true. May this protect me; may this protect the teacher! May it protect me; may it protect the teacher, yea, the teacher!​<sup id="fnref:p95-1"><a class="footnote-ref" href="#fn:p95-1">12</a></sup><sup id="fnref:p95-2"><a class="footnote-ref" href="#fn:p95-2">13</a></sup><sup id="fnref:p95-3"><a class="footnote-ref" href="#fn:p95-3">14</a></sup></p>
+<p>THE MUNDAKA UPANISHAD</p>
+<p>FIRST MUNDAKA</p>
+<p>FIRST KIIANDA 1. Brahma was the first of the Devas, the maker of the universe, the preserver of the world. He told the knowledge of Brahman, the foundation of all knowledge, to his eldest son Atharvan. 2. Whatever Brahma told Atharvan, that knowledge of Brahman Atharvan formerly told to Angir; he told it to Satyavaha Bharadvaga, and Bharadvaga, told it in succession to Angiras. 3. &#36;aunaka, the great householder, approached Angiras respectfully and asked : " Sir, what is that through which, if it is known, everything else becomes known ? " 4. He said to him : " Two kinds of knowledge must be known, this is what all who know Brahman tell us, the higher and the lower knowledge. 5. " The lower knowledge is the Rig- Veda, Yagur-Veda, Sama-Veda, Atharva-Veda, &#36;iksha (phonetics), Kalpa (ceremonial), Vyakarana (grammar), Nirukta (etymology), Khandas (meter), Gyotisha (astronomy) ; but the higher knowledge is that by which the Indestructible (Brahman) is Apprehended. 6. " That which can not be seen, nor seized, which has no family and no caste, no eyes nor ears, no hands nor feet, the eternal, the omnipresent (all-pervading), infinitesimal, that which is imperishable, that it is which the wise regard as the source of all beings. 7. " As the spider sends forth and draws in its thread, as plants grow on the earth, as from every man hairs spring forth on the head and the body, thus does everything arise here from the Indestructible. 8. " The Brahman swells by means of brooding (penbreath, mind, the true, the worlds (seven), and from the works performed by men in the worlds, the immortal (the eternal effects, rewards, and punishments of works). 9. " From him who perceives all and who knows all, whose brooding (penance) consists of knowledge from him (the highest Brahman) is born that Brahman, name, form, and matter (food)."</p>
+<p>SECOND KHANDA 1. This is the truth ;2 the sacrificial works which they (the poets) saw in the hymns of the Veda have been performed in many ways in the Treta age.3 Practise them diligently, ye lovers of truth, this is your path that leads to the world of good works ! 2. When the fire is lighted and the flame flickers, let a man offer his oblations between the two portions of melted butter, as an offering with faith. 3. If a man's Agnihotra sacrifice 4 is not followed by the new-moon and full-moon sacrifices, by the four-months' sacrifices, and by the harvest sacrifice, if it is unattended by guests, not offered at all, or without the Vaisvadeva ceremony, or not offered according to rule, then it destroys his seven worlds.5<sup id="fnref:p97-1"><a class="footnote-ref" href="#fn:p97-1">15</a></sup><sup id="fnref:p97-2"><a class="footnote-ref" href="#fn:p97-2">16</a></sup><sup id="fnref:p97-3"><a class="footnote-ref" href="#fn:p97-3">17</a></sup><sup id="fnref:p97-4"><a class="footnote-ref" href="#fn:p97-4">18</a></sup><sup id="fnref:p97-5"><a class="footnote-ref" href="#fn:p97-5">19</a></sup> 4. Kali (black), Karali (terrific), Manogava (swift as thought), Sulohita (very red), Sudhumravarna (purple), Sphulingini (sparkling), and the brilliant Visvarupi (having all forms), all these playing about are called the seven tongues of fire. 5. If a man performs his sacred works when these flames are shining, and the oblations follow at the right time, then they lead him as sun-rays to where the one Lord of the Devas dwells. 6. Come hither, come hither I the brilliant oblations say to him, and carry the sacrificer on the rays of the sun, while they utter pleasant speech and praise him, saying : " This is thy holy Brahma-world (Svarga), gained by thy good works." 7. But frail, in truth, are those boats, the sacrifices, the eighteen, in which this lower ceremonial has been told. Fools who praise this as the highest good, are subject again and again to old age and death. 8. Fools dwelling in darkness, wise in their own conceit, and puffed up with vain knowledge, go round and round staggering to and fro, like blind men led by the blind. 9. Children, when they have long lived in ignorance, consider themselves happy. Because those who depend on their good works are, owing to their passions, improvident, they fall and become miserable when their life in the world which they had gained by their good works is finished. 10. Considering sacrifice and good works as the best, these fools know no higher good, and having enjoyed their reward on the height of heaven, gained by good works, they enter again this world or a lower one. 11. But those who practise penance and faith in the forest, tranquil, wise, and living on alms, depart free from passion through the sun to where that immortal Person dwells whose nature is imperishable. 12. Let a Brahmana, after he has examined all these worlds which are gained by works, acquire freedom from all desires. Nothing that is eternal (not made) can be gained by what is not eternal (made). Let him, in order to understand this, take fuel in his hand and approach a Guru who is learned and dwells entirely in Brahman. 13. To that pupil who has approached him respectfully, whose thoughts are not troubled by any desires, and who has obtained perfect peace, the wise teacher truly told that knowledge of Brahman through which he knows the eternal and true Person.</p>
+<p>SECOND MUNDAKA</p>
+<p>FIRST KIIANDA 1. This is the truth. As from a blazing fire sparks, being like unto fire, fly forth a thousandfold, thus are various beings brought forth from the Imperishable, my friend, and return thither also. 2. That heavenly Person is without body, he is both without and within, not produced, without breath and without mind, pure, higher than the high Imperishable. 3. From him when entering on creation are born breath, mind, and all organs of sense, ether, air, light, water, and the earth, the support of all. 4. Fire (the sky) is his head, his eyes the sun and the moon, the quarters his ears, his speech the Vedas disclosed, the wind his breath, his heart the universe; from his feet came the earth ; he is indeed the inner Self of all things. 5. From him comes Agni (fire), the sun being the fuel; from the moon (Soma) comes rain (Parganya) ; from the earth herbs; and man gives seed unto the woman. Thus many beings are begotten from the Person (purusha).</p>
+<p>6. From him come the Rig, the Saman, the Yagush, the Diksha (initiatory rites), all sacrifices and offerings of animals, and the fees bestowed on priests, the year too, the sacrificer, and the worlds, in which the moon shines brightly and the sun.</p>
+<p>7. From him the many Devas too are begotten, the Sadhyas (genii), men, cattle, birds, the up and down breathings, rice and corn for sacrifices, penance, faith, truth, abstinence, and law. 8. The seven senses (prana) also spring from him, the seven lights (acts of sensation), the seven kinds of fuel (objects by which the senses are lighted), the seven sacrifices (results of sensation), these seven worlds (the places of the senses, the worlds determined by the senses) in which the senses move, which rest in the cave of the heart, and are placed there seven and seven. 9. Hence come the seas and all the mountains, from him flow the rivers of every kind; hence come all herbs and the juice through which the inner Self subsists with the elements. 10. The Person is all this, sacrifice, penance, Brahman, the highest immortal ; he who knows this hidden in the cave of the heart, he, O friend, scatters the knot of ignorance here on earth.</p>
+<p>SECOND KHANDA 1. Manifest, near, moving in the cave of the heart is the great Being. In it everything is centered which ye know as moving, breathing, and blinking, as being and not-being, as adorable, as the best, that is beyond the understanding of creatures. 2. That which is brilliant, smaller than small, that on which the worlds are founded and their inhabitants, that is the indestructible Brahman, that is the breath, speech, mind; that is the true, that is the immortal. That is to be hit. Hit it, O friend !</p>
+<p>3. Having taken the Upanishad as the bow, as the great weapon, let him place on it the arrow, sharpened by devotion ! Then having drawn it with a thought directed to that which is, hit the mark, O friend, viz.f that which is the Indestructible !</p>
+<p>4. Om is the bow, the Self is the arrow, Brahman is called its aim. It is to be hit by a man who is not thoughtless; and then, as the arrow becomes one with the target, he will become one with Brahman.</p>
+<p>5. In him the heaven, the earth, and the sky are woven, the mind also with all the senses. Know him alone as the Self, and leave off other words! He is the bridge of the Immortal. 6. He moves about becoming manifold within the heart where the arteries meet, like spokes fastened to the nave. Meditate on the Self as Om! Hail to you that you may cross beyond the sea of darkness ! 7. He who understands all and who knows all, he to whom all this glory in the world belongs, the Self, is placed in the ether, in the heavenly city of Brahman (the heart). He assumes the nature of mind, and becomes the guide of the body of the senses. He subsists in food, in close proximity to the heart. The wise who understand this, behold the Immortal which shines forth full of bliss. 8. The fetter of the heart is broken, all doubts are solved, all his works and their effects perish when he has been beheld who is high and low (cause and effect). 9. In the highest golden sheath there is the Brahman without passions and without parts. That is pure, that is the light of lights, that is it which they know who knows the Self. 10. The sun does not shine there, nor the moon and the stars, nor these lightnings, and much less this fire. When he shines, everything shines after him ; by his light all this is lighted. 11. That immortal Brahman is before, that Brahman is behind, that Brahman is right and left. It has gone forth below and above ; Brahman alone is all this ; it is the best.</p>
+<p>1. Two birds, inseparable friends, cling to the same tree. One of them eats the sweet fruit, the other looks on without eating.</p>
+<p>2. On the same tree man sits grieving, immersed, bewildered by his own impotence (an-isa). But when he sees the other lord (isa) contented and knows his glory, then his grief passes away. 3. When the seer sees the brilliant maker and lord of the world as the Person who has his source in Brahman, then he is wise, and shaking off good and evil, he reaches the highest oneness, free from passions; 4. For he is the Breath shining forth in all beings, and he who understands this becomes truly wise, not a talker only. He revels in the Self, he delights in the Self, and having performed his works (truthfulness, penance, meditation, etc.) he rests, firmly established in Brahman, the best of those who know Brahman. 5. By truthfulness, indeed, by penance, right knowledge, and abstinence must that Self be gained; the Self whom spotless anchorites gain is pure, and like a light within the body. 6. The true prevails, not the untrue ; by the true the path is laid out, the way of the gods (devayanah), on which the old sages, satisfied in their desires, proceed to where there is that highest place of the True One.</p>
+<p>7. That (true Brahman) shines forth grand, divine, inconceivable, smaller than small ; it is far beyond what is far and yet near here, it is hidden in the cave of the heart among those who see it even here.</p>
+<p>8. He is not apprehended by the eye, nor by speech, nor by the other senses, not by penance or good works. When a man's nature has become purified by the serene light of knowledge, then he sees him, meditating on him as without parts.</p>
+<p>9. That subtle Self is to be known by thought (ketas) there where breath has entered fivefold; for every thought of men is interwoven with the senses, and when thought is purified, then the Self arises.</p>
+<p>10. Whatever state a man whose nature is purified imagines, and whatever desires he desires for himself or for others, that state he conquers and those desires he obtains. Therefore let every man who desires happiness worship the man who knows the Self. 1. He (the knower of the Self) knows that highest home of Brahman, in which all is contained and shines brightly. The wise who, without desiring happiness, worship that Person, transcend this seed ; they are not horn again. 2. He who forms desires in his mind is born again through his desires here and there. But to him whose desires are fulfilled, and who is conscious of the true Self within himself, all desires vanish, even here on garth. 3. That Self can not be gained by the Veda, nor by understanding, nor by much learning. He whom the Self chooses, by him the Self can be gained. The Self chooses him (his body) as his own. 4. Nor is that Self to be gained by one who is destitute of strength, or without earnestness, or without right meditation. But if a wise man strives after it by those means (by strength, earnestness, and right meditation), then his Self enters the home of Brahman.</p>
+<p>5. When they have reached him (the Self), the sages become satisfied through knowledge, they are conscious of their Self, their passions have passed away, and they are tranquil. The wise, having reached him who is omnipresent everywhere, devoted to the Self, enter into him wholly.</p>
+<p>6. Having well ascertained the object of the knowledge of the Vedanta, and having purified their nature by the Yoga of renunciation, all anchorites, enjoying the highest immortality, become free at the time of the great end (death) in the worlds of Brahma.</p>
+<p>7. Their fifteen parts enter into their elements, their Devas (the senses) into their corresponding Devas. Their deeds and their Self with all his knowledge become all one in the highest Imperishable.</p>
+<p>8. As the flowing rivers disappear in the sea, losing their name and their form, thus a wise man, freed from name and form, goes to the divine Person, who is greater than the great.</p>
+<p>0. He who knows that highest Brahman becomes even Brahman. In his race no one is born ignorant of Brahman. He overcomes grief, he overcomes evil ; free from the fetters of the heart, he becomes immortal. 10. And this is declared by the following Rig-verse: " Let a man tell this science of Brahman to those only who have performed all necessary acts, who are versed in the Vedas, and firmly established in the lower Brahman, who themselves offer an oblation the one Rishi (Agni), full of faith, and by whom the rite of carrying fire on the head has been performed, according to the rule of the Atharvanas." 11. The Rishi Angiras formerly told this true science; a man who has not performed the proper rites does not read it. Adoration to the highest Rishis! Adoration to the highest Rishis !</p>
+<p>THE KENA UPANISHAD</p>
+<p>FIRST KHANDA 1. The Pupil asks: " At whose wish does the mind sent forth proceed on its errand? At whose command does the first breath go forth? At whose wish do we utter this speech ? What god directs the eye, or the ear ? " 2. The Teacher replies : "It is the ear of the- ear, the mind of the mind, the speech of speech, the breath of breath, and the eye of the eye. When freed from the senses the wise, on departing from this world, become immortal.1 3. " The eye does not go thither, nor speech, nor mind. We do not know, we do not understand, how any one can teach it. 4. "It is different from the known, it is also above the unknown, thus we have heard from those of old, who taught us this. 5. " That which is not expressed by speech and by which speech is expressed, that alone know as Brahman, not that which people here adore. 6. " That which does not think by mind, and by which, they say, mind is thought, that alone know as Brahman, not that which people here adore. 7. " That which does not see by the eye, and by which one sees the work of the eyes, that alone know as Brahman, not that which people here adore. 8. " That which does not hear by the ear, and by which the ear is heard, that alone know as Brahman, not that which people here adore.<sup id="fnref:p105-1"><a class="footnote-ref" href="#fn:p105-1">20</a></sup> 9. u That which does not breathe by breath, and by which breath is drawn, that alone know as Brahman, not that which people here adore."</p>
+<p>SECOND KHANDA 1. The Teacher says : " If thou thinkest I know it well, then thou knowest surely but little, what is that form of Brahman known, it may be, to thee ? J; 2. The Pupil says : " I do not think I know it well, nor do I know that I do not know it. He among us who knows this, he knows it, nor does he know that he does not know it.2 3. " He by whom it (Brahman) is not thought, by him it is thought ; he by whom it is thought, knows it not. It is not understood by those who understand it, it is understood by those who do not understand it. 4. " It is thought to be known as if by awakening, and then we obtain immortality indeed. By the Self we obtain strength, by knowledge we obtain immortality. 5. " If a man know this here, that is the true end of life; if he does not know this here, then there is great destruction (new births). The wise who have thought on all things and recognized the Self in them become immortal, when they have departed from this world."</p>
+<p>THIRD KIIANDAS 1. Brahman obtained the victory for the Devas. The Devas became elated by the victory of Brahman, and they</p>
+<p>This verse has again been variously explained. Apparently the train of thought is this: We can not know Brahman, as we know other objects, by referring them to a class and pointing out their differences. But, on the other hand, we do not know that we know him not, i.e., no one can assert that we know him not, for we want Brahman in order to know anything. He, therefore, who knows this double peculiarity of the knowledge of Brahman, he knows Brahman, as much as it can be known ; and he does not know, nor can anybody prove it to him, that he does not know Brahman.</p>
+<p>This khanda is generally represented as a later addition, but its I**** rtyk has more of a Brflhmana character than the verses in the preceding khandas, although their metrical structure is irregular, and may be taken as a sign of antiquity. thought, this victory is ours only, this greatness is ours only. 2. Brahman perceived this and appeared to them. But they did not know it, and said : " What sprite (yaksha or yakshya) is this? " 3. They said to Agni (fire) : " O Gatavedas, find out what sprite this is." " Yes," he said. 4. He ran toward it, and Brahman said to him : " Who are you ? " He replied : " I am Agni, I am Gatavedas." 5. Brahman said : " What power is in you ? " Agni replied : " I could burn all whatever there is on earth." 6. Brahman put a straw before him, saying : " Burn this." He went toward it with all his might, but he could not burn it. Then he returned thence and said : " I could not find out what sprite this is." 7. Then they said to Yayu (air) : " O Vayu, find out what sprite this is." " Yes," he said. 8. He ran toward it, and Brahman said to him : " Who are you ? " He replied : " I am Vayu, I am Matarisvan." 9. Brahman said : " What power is in you ? " Vayu replied : " I could take up all whatever there is on earth." 10. Brahman put a straw before him, saying: "Take it up." He went toward it with all his might, but he could not take it up. Then he returned thence and said : " I could not find out what sprite this is." 11. Then they said to Indra: "O Maghavan, find out what sprite this is." He went toward it, but it disappeared from before him, 12. Then in the same space (ether) he came toward a woman, highly adorned : it was Uma, the daughter of Himavat.4 He said to her: "Who is that sprite?"<sup id="fnref:p107-1"><a class="footnote-ref" href="#fn:p107-1">21</a></sup></p>
+<p>FOURTH KHANDA 1. She replied : " It is Brahman. It is through the victory of Brahman that you have thus become great." After that he knew that it was Brahman. 2. Therefore these Devas, viz., Agni, Vayu, and Indra, are, as it were, above the other gods, for they touched it (the Brahman) nearest. 3. And therefore Indra is, as it were, above the other gods, for he touched it nearest, he first knew it. 4. This is the teaching of Brahman, with regard to the gods (mythological) : It is that which now flashes forth in the lightning, and now vanishes again. 5. And this is the teaching of Brahman, with regard to the body (psychological) : It is that which seems to move as mind, and by it imagination remembers again and again.5 6. That Brahman is called Tadvana,6 by the name of Tadvana it is to be meditated on. All beings have a desire for him who knows this. 7. The Teacher : " As you have asked me to tell you the<sup id="fnref:p108-1"><a class="footnote-ref" href="#fn:p108-1">22</a></sup> TTpanishad, the Upanishad has now been told you. We have told you the Brahmi Upanishad. 8. " The feet on which that Upanishad stands are penance, restraint, sacrifice; the Vedas are all its limbs, the True is its abode. 9. " He who knows this Upanishad, and has shaken off all evil, stands in the endless, unconquerable world of heaven, yea, in the world of heaven."</p>
+<p>THE ISA UPANISHAD 1. All this, whatsoever moves on earth, is to be hidden in the Lord (the Self). When thou hast surrendered all this, then thou ma jest enjoy. Do not covet the wealth of any man! 2. Though a man may wish to live a hundred years, performing works, it will be thus with him ; but not in any other way : work will thus not cling to a man. 3. There are the worlds of the Asuras covered with blind darkness. Those who have destroyed their Self, who perform works, without having arrived at a knowledge of the true Self, go after death to those worlds. 4. That one (the Self), though never stirring, is swifter than thought. The Devas (senses) never reached it, it walked before them. Though standing still, it overtakes the others who are running. Matarisvan (the wind, the moving spirit) bestows powers on it. 5. It stirs and it stirs not ; it is far, and likewise near. It is inside of all this, and it is outside of all this. 6. And he who beholds all beings in the Self, and the Self in all beings, he never turns away from it. 7. When to a man who understands, the Self has become all things, what sorrow, what trouble can there be to him who once beheld that unity ? 8. He (the Self) encircled all, bright, incorporeal, scatheless, without muscles, pure, untouched by evil ; a seer, wise, omnipresent, self-existent, he disposed all things rightly for eternal years. 9. All who worship what is not real knowledge (good works) enter into blind darkness: those who delight in real knowledge enter, as it were, into greater darkness.</p>
+<p>10. One thing, they say, is obtained from real knowledge; another, they say, from what is not knowledge. Thus we have heard from the wise who taught us this. not-knowledge overcomes death through not-knowledge, and obtains immortality through knowledge.</p>
+<p>12. All who worship what is not the true cause enter into blind darkness: those who delight in the true cause enter, as it were, into greater darkness.</p>
+<p>13. One thing, they say, is obtained from knowledge of the cause ; another, they say, from knowledge of what is not the cause. Thus we have heard from the wise who taught us this. 14. He who knows at the same time both the cause and the destruction (the perishable body), overcomes death by destruction (the perishable body), and obtains immortality through knowledge of the true cause. 15. The door of the True is covered with a golden disk. Open that, O Pushan, that we may see the nature of the True. 16. O Pushan, only seer, Yama (judge), Surya (sun), son of Pragapati, spread thy rays and gather them! The light which is thy fairest form, I see it. I am what he is (viz., the person in the sun). 17. Breath to air, and to the immortal! Then this my body ends in ashes. Om! Mind, remember! Remember thy deeds ! Mind, remember ! Remember thy deeds ! 18. Agni, lead us on to wealth (beatitude) by a good path, thou, O God, who knowest all things ! Keep far from<sup id="fnref:p113-1"><a class="footnote-ref" href="#fn:p113-1">23</a></sup><sup id="fnref:p113-2"><a class="footnote-ref" href="#fn:p113-2">24</a></sup> we call them sacrificial, legal, or moral, and yet, at the same time, to recognize, if not the necessity, at least the harmlessness of good works, provided they are performed without any selfish motives, without any desire of reward, but simply as a preparation for higher knowledge, as a means, in fact, of subduing all passions, and producing that serenity of mind without which man is incapable of receiving the highest knowledge. From that point of view the Upanishad may well say, Let a man wish to live here his appointed time; let him even perform all works. If only he knows that all must be surrendered to the Lord, then</p>
+<p>KATHA UPANISHAD</p>
+<p>FIRST ADHYAYA</p>
+<p>FIRST VALLI 1. Vagasravasa, desirous of heavenly reward, surrendered at a sacrifice all that he possessed. He had a son of the name of Nakiketas. 2. When the promised presents were being given to the priests, faith entered into the heart of Nakiketas, who was still a boy, and he thought 3. " Unblessed, surely, are the worlds to which a man goes by giving as his promised present at a sacrifice cows which have drunk water, eaten hay, given their milk, and are barren." 4. He knowing that his father had promised to give up all that he possessed, and therefore his son also, said to his father : " Dear father, to whom wilt thou give me ? " He said it a second and a third time. Then the father replied angrily: " I shall give thee unto Death."</p>
+<p>[The father, having once said so, though in haste, had to be true to his word and to sacrifice his son.] 5. The son said : " I go as the first, at the head of many who have still to die; I go in the midst of many who are now dying. What will be the work of Yama, the ruler of the departed, which to-day he has to do unto me ? 2<sup id="fnref:p115-1"><a class="footnote-ref" href="#fn:p115-1">25</a></sup><sup id="fnref:p115-2"><a class="footnote-ref" href="#fn:p115-2">26</a></sup> 6. " Look back how it was with those who came before; look forward how it will be with those who come hereafter. A mortal ripens like corn ; like corn he springs up again."</p>
+<p>[Nakiketas enters into the abode of Yama Vaivasvata, and there is no one to receive him. Thereupon one of the attendants of Yama is supposed to say :] 7. " Fire enters into the houses, when a Brahmana enters as a guest. That fire is quenched by this peace-offering; bring water, O Vaivasvata ! 3 8. " A Brahmana that dwells in the house of a foolish man, without receiving food to eat, destroys his hopes and expectations, his possessions, his righteousness, his sacred and his good deeds, and all his sons and cattle." [Yama, returning to his house after an absence of three nights, during which time Nakiketas had received no hospitality from him, says :] 9. " O Brahmana, as thou, a venerable guest, hast dwelt in my house three nights without eating, therefore choose now three boons. Hail to thee ! and welfare to me ! " 10. Nakiketas said: "O Death, as the first of the three boons I choose that Gautama, my father, be pacified, kind, and free from anger toward me; and that he may know me and greet me, when I shall have been dismissed by thee." 11. Yama said : " Through my favor Auddalaki Aruni, thy father, will know thee, and be again toward thee as he was before. He shall sleep peacefully through the night, and free from anger, after having seen thee freed from the mouth of death." 12. Nakiketas said: "In the heaven-world there is no fear; thou art not there, O Death, and no one is afraid on account of old age. Leaving behind both hunger and thirst, that he will consign me unto death. What duty has he to fulfil toward Yama which he means to fulfil to-day by giving me to him? There may be no duty; he may only have spoken in haste. Yet a father's word must not be broken." Having considered this, the son comforted his father, and exhorted him to behave like his forefathers, and to keep his word. I do not think this view of flankara's could have been the view of the old poet.<sup id="fnref:p116-1"><a class="footnote-ref" href="#fn:p116-1">27</a></sup> and out of the reach of sorrow, all rejoice in the world of heaven. 13. " Thou knowest, O Death, the fire-saarifice which leads us to heaven; tell it to me, for I am full of faith. Those who live in the heaven-world reach immortality; this I ask as my second boon." 14. Yama said : " I tell it thee, learn it from me, and when thou understandest that fire-sacrifice which leads to heaven, know, O Nakiketas, that it is the attainment of the endless worlds, and their firm support, hidden in darkness." 15. Yama then told him that fire-sacrifice, the beginning of all the worlds, and what bricks are required for the altar, and how many, and how they are to be placed. And Nakiketas repeated all as it had been told to him. Then Mrityu, being pleased with him, said again: 16. The generous, being satisfied, said to him : " I give thee now another boon; that fire-sacrifice shall be named after thee; take also this many-colored chain. 17. "He who has three times performed this Nakiketa rite, and has been united with the three (father, mother, and teacher) and has performed the three duties (study, sacrifice, almsgiving) overcomes birth and death. When he has learnt and understood this fire, which knows or makes us know all that is born of Brahman, which is venerable and divine, then he obtains everlasting peace. 18. " He who knows the three Nakiketa fires, and knowing the three, piles up the E~akiketa sacrifice, he, having first thrown off the chains of death, rejoices in the world of heaven, beyond the reach of grief.</p>
+<p>19. " This, O Nakiketas, is thy fire which leads to heaven, and which thou hast chosen as thy second boon. That fire all men will proclaim. Choose now, O Nakiketas, thy third boon." 20. Nakiketas said : " There is that doubt, when a man is dead — some saying, he is ; others, he is not. This I should like to know, taught by thee : this is the third of my boons." 21. Death said: "On this point even the gods have doubted formerly; it is not easy to understand. That subject is subtle. Choose another boon, O Nakiketas; do not press me, and let me off that boon." 22. Nakiketas said : " On this point even the gods have doubted indeed, and thou, Death, hast declared it to be not easy to understand, and another teacher like thee is not to be found — surely no other boon is like unto this." 23. Death said : " Choose sons and grandsons who shall live a hundred years, herds of cattle, elephants, gold, and horses. Choose the wide abode of the earth, and live thyself as many harvests as thou desirest. 24. " If you can think of any boon equal to that, choose wealth and long life. Be king, Nakiketas, on the wide earth. I make thee the enjoyer of all desires. 25. " Whatever desires are difficult to attain among mortals, ask of them according to thy wish — these fair maidens with their chariots and musical instruments — such are indeed not to be obtained by men ; be waited on by them whom I give to thee, but do not ask me about dying." 26. Nakiketas said : " These things last till to-morrow, O Death, for they wear out this vigor of all the senses. Even the whole of life is short. Keep thou thy horses, keep dance and song for thyself. 27. " No man can be made happy by wealth. Shall we possess wealth, when we see thee ? Shall we live, as long as thou rulest? Only that boon which I have chosen is to be chosen by me. 28. " What mortal, slowly decaying here below, and knowing, after having approached them, the freedom from decay enjoyed by the immortals, would delight in a long life, after he has pondered on the pleasures which arise from beauty and love ? 29. " No, that on which there is this doubt, O Death, tell us what there is in that great Hereafter. Nakiketas does not choose another boon but that which enters into the hidden world." 1. Death said : " The good is one thing, the pleasant another; these two, having different objects, chain a man. It is well with him who clings to the good ; he who chooses the pleasant misses his end. 2. " The good and the pleasant approach man : the wise goes round about them and distinguishes them. Yea, the wise prefers the good to the pleasant, but the fool chooses the pleasant through greed and avarice. 3. " Thou, O Nakiketas, after pondering all pleasures that are or seem delightful, hast dismissed them all. Thou hast not gone into the road that leadeth to wealth, in which many men perish. 4. "Wide apart and leading to different points are these two — ignorance, and what is known as wisdom. I believe Nakiketas to be one who desires knowledge, for even many pleasures did not tear thee away. 5. " Fools dwelling in darkness, wise in their own conceit, and puffed up with vain knowledge, go round and round, staggering to and fro, like blind men led by the blind. 6. " The Hereafter never rises before the eyes of the careless child deluded by the delusion of wealth. ' This is the world,' he thinks, ' there is no other ' ; thus he falls again and again under my sway. 7. "He (the Self) of whom many are not even able to hear, whom many, even when they hear of him, do not comprehend; wonderful is a man, when found, who is able to teach him (the Self) ; wonderful is he who comprehends him, when taught by an able teacher. 8. " That Self, when taught by an inferior man, is not easy to be known, even though often thought upon ; unless it be taught by another, there is no way to it, for it is inconceivably smaller than what is small. 9. " That doctrine is not to be obtained by argument, but when it is declared by another, then, O dearest, it is easy to understand. Thou hast obtained it now; thou art truly a man of true resolve. May we have always an inquirer like thee!" 10. Nakiketas said: " I know that what is called a treasure is transient, for that eternal is not obtained by things which are not eternal. Hence the Nakiketa fire-sacrifice has been laid by me first; then, by means of transient things, I have obtained what is not transient (the teaching of Yama)." 11. Yama said: "Though thou hadst seen the fulfilment of all desires, the foundation of the world, the endless rewards of good deeds, the shore where there is no fear, that which is magnified by praise, the wide abode, the rest, yet being wise thou hast with firm resolve dismissed it all. 12. " The wise who, by means of meditation on his Self, recognizes the Ancient, who is difficult to be seen, who has entered into the dark, who is hidden in the cave, who dwells in the abyss, as God, he indeed leaves joy and sorrow far behind.2 13. "A mortal who has heard this and embraced it, who has separated from it all qualities, and has thus reached the subtle Being, rejoices, because he has obtained what is a cause for rejoicing. The house of Brahman is open, I believe, O Nakiketas." 14-. Nakiketas said : " That which thou seest as neither this nor that, as neither effect nor cause, as neither past nor future, tell me that." 15. Yama said: "That word or place which all the Vedas record, which all penances proclaim, which men desire when they live as religious students, that word I tell thee briefly — it is Om. 16. "That imperishable syllable means Brahman, that syllable means the highest (Brahman) ; he who knows that syllable, whatever he desires, is his. 17. "This is the best support; this is the highest sup- *Yama seems here to propound the lower Brahman only, not yet<sup id="fnref:p120-1"><a class="footnote-ref" href="#fn:p120-1">28</a></sup> port; he who knows that support is magnified in the world of Brahma. 18. " The knowing Self is not born, it dies not; it sprang from nothing, nothing sprang from it. The Ancient is unborn, eternal, everlasting ; he is not killed, though the body is killed. 19. " If the killer thinks that he kills, if the killed thinks that he is killed, they do not understand; for this one does not kill, nor is that one killed. 20. " The Self, smaller than small, greater than great, is hidden in the heart of that creature. A man who is free from desires and free from grief sees the majesty of the Self by the grace of the Creator. 21. " Though sitting still, he walks far ; though lying down, he goes everywhere. Who, save myself, is able to know that God who rejoices and rejoices not ? 22. " The wise who knows the Self as bodiless within the bodies, as unchanging among changing things, as great and omnipresent, does never grieve. 23. " That Self can not be gained by the Veda, nor by understanding, nor by much learning. He whom the Self chooses, by him the Self can be gained. The Self chooses him (his body) as his own. 24. " But he who has not first turned away from his wickedness, who is not tranquil, and subdued, or whose mind is not at rest, he can never obtain the Self even by knowledge. 25. " Who then knows where he is, he to whom the Brahmans and Kshatriyas are, as it were, but food,3 and death itself a condiment ? "</p>
+<p>THIRD VALLI</p>
+<p>1. " There are the two 4 drinking their reward in the dwelling on the highest summit (the ether in the heart). Those who know Brahman call them shade and light; like-<sup id="fnref:p121-1"><a class="footnote-ref" href="#fn:p121-1">29</a></sup> wise, those householders who perform the Trinakiketa sacrifice. 2. " May we be able to master that Nakiketa rite which is a bridge for sacrifices; also that which is the highest, imperishable Brahman for those who wish to cross over to the fearless shore. 3. " Know the Self to be sitting in the chariot, the body to be the chariot, the intellect (buddhi) the charioteer, and the mind the reins. 4. " The senses they call the horses, the objects of the senses their roads. When he (the Highest Self) is in union with the body, the senses, and the mind, then wise people call him the Enjoyer. 5. " He who has no understanding and whose mind (the reins) is never firmly held, his senses (horses) are unmanageable, like vicious horses of a charioteer. 6. "But he who has understanding and whose mind is always firmly held, his senses are under control, like good horses of a charioteer. 7. " He who has no understanding, who is unmindful and always impure, never reaches that place, but enters into the round of births. 8. " But he who has understanding, who is mindful and always pure, reaches indeed that place, from whence he is not born again. 9. " But he who has understanding for his charioteer, and who holds the reins of the mind, he reaches the end of his journey, and that is the highest place of Vishnu. 10. " Beyond the senses there are the objects, beyond the objects there is the mind, beyond the mind there is the intellect ; the Great Self is beyond the intellect.</p>
+<p>11. "Beyond the Great there is the Undeveloped, beyond the Undeveloped there is the Person (purusha). Beyond the Person there is nothing — this is the goal, the highest road.</p>
+<p>12. tf That Self is hidden in all beings and does not shine forth, but it is seen by subtle seers through their sharp and subtle intellect. should keep them within the Self which is knowledge; he should keep knowledge within the Self which is the Great; and he should keep that (the Great) within the Self which is the Quiet. 14. " Rise, awake ! having obtained your boons, understand them! The sharp edge of a razor is difficult to pass over; thus the wise say the path to the Self is hard. 15. " He who has perceived that which is without sound, without touch, without form, without decay, without taste, eternal, without smell, without beginning, without end, beyond the Great, and unchangeable, is freed from the jaws of death. 16. "A wise man who has repeated or heard the ancient story of Nakiketas told by Death is magnified in the world of Brahman. 17. "And he who repeats this greatest mystery in an assembly of Brahmans, or full of devotion at the time of the &#36;raddha sacrifice, obtains thereby infinite rewards."</p>
+<p>SECOND ADHYlYA</p>
+<p>FOURTH VALLI 1. Death said : " The Self -existent pierced the openings of the senses so that they turn forward: therefore man looks forward, not backward into himself. Some wise man, however, with his eyes closed and wishing for immortality, saw the Self behind. 2. " Children follow after outward pleasures, and fall into the snare of wide-spread death. Wise men only, knowing the nature of what is immortal, do not look for anything stable here among things unstable. 3. " That by which we know form, taste, smell, sounds, and loving touches, by that also we know what exists besides. This is that which thou hast asked for. 4. " The wise, when he knows that that by which he perceives all objects in sleep or in waking is the great omnipresent Self, grieves no more. 5. " He who knows this living soul which eats honey perceives objects as being the Self, always near, the Lord of the past and the future, henceforward fears no more. This is that. 6. "He who knows him5 who was born first from the brooding heat (for he was born before the water), who, entering into the heart, abides therein, and was perceived from the elements. This is that. 7. " He who knows Aditi also, who is one with all deities, who arises with Prana (breath or Hiranya-garbha), who, entering into the heart, abides therein, an.d was born from the elements. This is that. 8. " There is Agni (fire), the all-seeing, hidden in the two fire-sticks, well-guarded like a child in the womb by the mother, day after day to be adored by men when they awake and bring oblations. This is that. 9. " And that whence the sun rises, and whither it goes to set, there all the Devas are contained, and no one goes beyond. This is that. 10. " What is here visible in the world, the same is there, invisible in Brahman; and what is there, the same is here. He who sees any difference here between Brahman and the world, goes from death to death. 11. " Even by the mind this (Brahman) is to be obtained, and then there is no difference whatsoever. He goes from death to death who sees any difference here. 12. " The person (purusha), of the size of a thumb, stands in the middle of the Self (body), as lord of the past and the future, and henceforward fears no more. This is that.</p>
+<p>13. "That person, of the size of a thumb, is like a light without smoke, lord of the past and the future, he is the same to-day and to-morrow. This is that.</p>
+<p>14. " As rain-water that has fallen on a mountain-ridge runs down the rocks on all sides, thus does he, who sees a difference between qualities, run after them on all sides. 8 The first manifestation of Brahman, commonly called Hiranyaparbha, which springs from the tapas of Brahman. Afterward only water and the rest of the elements become manifested.</p>
+<p>15. "As pure water poured into pure water remains the same, thus, O Gautama, is the Self of a thinker who knows."</p>
+<p>FIFTH VALLI 1. " There is a town with eleven ° gates belonging to the Unborn (Brahman), whose thoughts are never crooked. He who approaches it grieves no more, and liberated from all bonds of ignorance becomes free. This is that. 2. "He (Brahman) is the swan (sun), dwelling in the bright heaven; he is the Vasu (air), dwelling in the sky; he is the Sacrificer (fire), dwelling on the hearth; he is the guest (Soma), dwelling in the sacrificial jar; he dwells in men, in gods (vara), in the sacrifice (rita), in heaven; he is born in the water, on earth, in the sacrifice (rita), on the mountains ; he is the True and the Great. 3. " He (Brahman) it is who sends up the breath (prana), and who throws back the breath (apana). All the Devas (senses) worship him, the adorable (or the dwarf), who sits in the center. 4. "When that incorporated (Brahman), who dwells in the body, is torn away and freed from the body, what remains then ? This is that. 5. " No mortal lives by the breath that goes up and by the breath that goes down. We live by another, in whom these two repose. 6. " Well then, O Gautama, I shall tell thee this mystery, the old Brahman, and what happens to the .Self, after reaching death. 7. " Some enter the womb in order to have a body, as organic beings, others go into inorganic matter, according to their work and according to their knowledge. 8. " He, the highest Person, who is awake in us while we are asleep, shaping one lovely sight after another — that indeed is the Bright; that is Brahman; that alone is called immortal. All worlds are contained in it, and no one goes<sup id="fnref:p125-1"><a class="footnote-ref" href="#fn:p125-1">30</a></sup><sup id="fnref:p125-2"><a class="footnote-ref" href="#fn:p125-2">31</a></sup> 9. " As the one fire, after it has entered the world, though one, becomes different according to whatever it burns, thus the one Self within all things becomes different, according to whatever it enters, and exists also without. 10. "As the one air, after it has entered the world, though one, becomes different according to whatever it enters, thus the one Self within all things becomes different, according to whatever it enters, and exists also without. 11. "As the sun, the eye of the whole world, is not contaminated by the external impurities seen by the eyes, thus the one Self within all things is never contaminated by the misery of the world, being himself without. 12. " There is one ruler, the Self within all things, who makes the one form manifold. The wise who perceive him within their Self, to them belongs eternal happiness, not to others.</p>
+<p>13. " There is one eternal thinker, thinking non-eternal thought, who, though one, fulfils the desires of many. The wise who perceive him within their Self, to them belongs eternal peace, not to others.</p>
+<p>14. " They perceive that highest indescribable pleasure, saying, This is that. How then can I understand it ? Has it its own light, or does it reflect light ?</p>
+<p>15. " The sun does not shine there, nor the moon and the stars, nor these lightnings, and much less this fire. When he shines, everything shines after him ; by his light all this is lighted."</p>
+<p>SIXTH VALLI</p>
+<p>1. " There is that ancient tree,7 whose roots grow upward and whose branches grow downward; that indeed is called the Bright; that is called Brahman; that alone is called the Immortal. All worlds are contained in it, and no one goes beyond. This is that.</p>
+<p>* Whatever there is, the whole world, when gone forth from the Brahman, trembles in its breath. That Brahman a great terror, like a drawn sword. Those who know it become immortal. 3. " From terror of Brahman fire burns, from terror the sun burns, from terror Indra and Vayu, and Death, as the fifth, run away. 4. " If a man could not understand it before the falling asunder of his body, then he has to take body again in the worlds of creation. 5. " As in a mirror, so Brahman may be seen clearly here in this body ; as in a dream, in the world of the Fathers ; as in the water, he is seen about in the world of the Gandharvas; as in light and shade, in the world of Brahma. 6. " Having understood that the senses are distinct (from the Atman), and that their rising and setting (their waking and sleeping) belong to them in their distinct existence, and not to the Atman, a wise man grieves no more. 7. " Beyond the senses is the mind ; beyond the mind is the highest created Being; higher than that Being is the Great Self; higher than the Great, the highest Undeveloped.. 8. "Beyond the Undeveloped is the Person, the all-pervading and entirely imperceptible. Every creature that knows him is liberated, and obtains immortality. 9. " His form is not to be seen ; no one beholds him with the eye. He is imagined by the heart, by wisdom, by the mind. Those who know this are immortal. 10. " When the five instruments of knowledge stand still together with the mind, and when the intellect does not move, that is called the highest state. 11. " This, the firm holding back of the senses, is what is called Yoga. He must be free from thoughtlessness then, for Yoga comes and goes. 12. " He (the Self) can not be reached by speech, by mind, or by the eye. How can it be apprehended except by him who says : ' He is ' ? 13. " By the words ' He is/ is he to be apprehended, and by admitting the reality of both the invisible Brahman and the visible world, as coming from Brahman. When he has been apprehended by the words 'He is&gt;' then his reality reveals itself.</p>
+<p>14. " When all desires that dwell in his heart cease, then the mortal becomes immortal, and obtains Brahman. 15. " When all the ties of the heart are severed here on earth, then the mortal becomes immortal — here ends the teaching. 8 16. " There are a hundred and one arteries of the heart; one of them penetrates the crown of the head. Moving upward by it, a man at his death reaches the Immortal ; the other arteries serve for departing in different directions. 17. " The Person not larger than a thumb, the inner Self, is always settled in the heart of men. Let a man draw that Self forth from his body with steadiness, as one draws the pith from a reed. Let him know that Self as the Bright, as the Immortal ; yes, as the Bright, as the Immortal." 18. Having received this knowledge taught by Death and the whole rule of Yoga (meditation), Nakiketa became free from passion and death, and obtained Brahman. Tims it will be with another also who knows thus what relates to the Self. 19. May he protect us both! May he enjoy us both! May we acquire strength together! May our knowledge become bright! May we never quarrel! Om! Peace! peace! peace! Hari, Om!​<sup id="fnref:p128-1"><a class="footnote-ref" href="#fn:p128-1">32</a></sup></p>
+<p>THE TEACHING OF SAKDILYA »</p>
+<p>FROM THE KHANDOQYA UPANISHAD 1. All this is Brahma.2 Let a man meditate on that visible world as beginning, ending and breathing a in it (the Brahma). Now man is a creature of will. According to what his will is in this world, so will he be when he has departed this life. Let him therefore have this will and belief. 2. The intelligent, whose body is spirit, whose form is light, whose thoughts are true, whose nature is like ether (omnipresent and invisible), from whom all works, all desires, all sweet odors and tastes proceed; he who embraces all this, who never speaks, and is never surprised, 3. He is my self within the heart, smaller than a corn of rice, smaller than a corn of barley, smaller than a mustardseed, smaller than a canary-seed or the kernel of a canary-seed. He also is my self within the heart, greater than the earth, greater than the sky, greater than heaven, greater than all these worlds. 4. He from whom all works, all desires, all sweet odors and tastes proceed, who embraces all this, who never speaks and who is never surprised, he, my self within the heart, is that Brahma. When I shall have departed from hence, I shall obtain him (that Self). He who has this faith4 has no doubt ; thus said Sandilya, yea, thus he said.<sup id="fnref:p131-1"><a class="footnote-ref" href="#fn:p131-1">33</a></sup><sup id="fnref:p131-2"><a class="footnote-ref" href="#fn:p131-2">34</a></sup><sup id="fnref:p131-3"><a class="footnote-ref" href="#fn:p131-3">35</a></sup> BRAHMA, OR THE UNIVERSAL SOUL5 This universe is Brahma's Self ! A part of him — these creatures all ! In him their birth, they live in him, And into him they end withal ! The mortal ever toils and works, And as he sows upon this earth, In virtue's soil or ways of sin, So reaps he in a future birth ! He is Life — Intelligence pure ! He is Truth and he is Light ! His soul pervades the universe, Like ether — escapes our mortal sight ! From him alone all works proceed, All wishes and all feelings spring, Serene and calm, he never speaks, But in himself holds everything! He is the Self within my heart, The Soul that lives and dwells within, Smaller than the smallest seed, Or kernel of smallest grain ! He is the Self within my heart, Greater than the earth and sky, Greater far than all the worlds, Greater than the heaven on high !​<sup id="fnref:p132-1"><a class="footnote-ref" href="#fn:p132-1">36</a></sup> From him alone all works proceed, All wishes and all feelings spring, Serene and calm, he never speaks, But in himself holds everything ! He is the Self within my heart, He is Brahma ! — holding all, And when I leave this world — to him Will flee my liberated soul I</p>
+<p>THE MAHABHAEATA TRANSLATED BY SIR EDWIN ARNOLD<sup id="fnref:p135-1"><a class="footnote-ref" href="#fn:p135-1">37</a></sup><sup id="fnref:p135-2"><a class="footnote-ref" href="#fn:p135-2">38</a></sup></p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0087.jpg" alt="Page 87 of the scan: a picture, a plate or a page with little text." loading="lazy" width="646" height="1083">
+<figcaption><strong>Scan page 87.</strong> Page 87 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0088.jpg" alt="Page 88 of the scan: a picture, a plate or a page with little text." loading="lazy" width="646" height="1083">
+<figcaption><strong>Scan page 88.</strong> Page 88 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0109.jpg" alt="Page 109 of the scan: a picture, a plate or a page with little text." loading="lazy" width="646" height="1083">
+<figcaption><strong>Scan page 109.</strong> Page 109 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0110.jpg" alt="Page 110 of the scan: a picture, a plate or a page with little text." loading="lazy" width="646" height="1083">
+<figcaption><strong>Scan page 110.</strong> Page 110 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0129.jpg" alt="Page 129 of the scan: a picture, a plate or a page with little text." loading="lazy" width="646" height="1083">
+<figcaption><strong>Scan page 129.</strong> Page 129 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0130.jpg" alt="Page 130 of the scan: a picture, a plate or a page with little text." loading="lazy" width="646" height="1083">
+<figcaption><strong>Scan page 130.</strong> Page 130 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0134.jpg" alt="Page 134 of the scan: a picture, a plate or a page with little text." loading="lazy" width="646" height="1083">
+<figcaption><strong>Scan page 134.</strong> Page 134 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0136.jpg" alt="Page 136 of the scan: a picture, a plate or a page with little text." loading="lazy" width="646" height="1083">
+<figcaption><strong>Scan page 136.</strong> Page 136 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 83–136 of the <a href="https://archive.org/details/sacredbooksearly09hornuoft">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p86-1">
+<p>With this fourth adhyaya of an older Brahmana begins the real Upanishad, best known under, the name of the Aitareya Upanishad, and often separately edited, commented on, and translated. The difference between this Upanishad and earlier thought is easily perceived. Hitherto the answer to the question, Whence this world? had been, From Prana, prana meaning breath and life, which was looked upon for a time as a sufficient explanation of all that is. From a psychological point of view this prana is the conscious self (pragfifltman) ; in a more mytho-</p>
+<p>logical form it appears as Hiranya-garbha, " the golden germ," some-</p>
+<p>times even as Indra. It is one of the chief objects of the prawavidya, or life-knowledge, to show that the living principle in us is the same as the living principle in the sun, and that by a recognition of their identity and of the true nature of prana, the devotee, or he who has rightly meditated on prana during hia life, enters after death into the world of Hiranya-garbha. This, however, though it may have satisfied the mind of the Brahmans for a time, was not a final solution. That final solution of the problem not simply of life, but of existence, is given in this Upanishad which teaches that Atman, the Self, and not Prana, Life, is the last and only cause of everything. In some places this doctrine is laid down in all its simplicity. Our true self, it is said, has its true being in the Highest Self only. In other passages, however, and nearly in the whole of this Upanishad, this simple doctrine is mixed up with much that is mytho-</p>
+<p>logical, fanciful, and absurd — arthavada, as the commentators call it, but as it might often be more truly called, anarthavada — and it is only toward the end that the identity of the self-conscious self with the Highest Self or Brahman is clearly enunciated.&#160;<a class="footnote-backref" href="#fnref:p86-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p86-2">
+<p>Before the creation.&#160;<a class="footnote-backref" href="#fnref:p86-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p86-3">
+<p>Blinking, i.e., living.&#160;<a class="footnote-backref" href="#fnref:p86-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p89-1">
+<p>The names of the four worlds are peculiar. Ambhas means " water," and is the name given to the highest world, the waters above the heaven, and heaven itself. Marikis are rays, here used as a name of the sky, antariksha. Mara means " dying," and the earth is called so, because all creatures living there must die. Ap is "water," here explained as the waters under the earth. The usual division of the world is three-</p>
+<p>fold: earth, sky, and heaven. Here it is fourfold, the fourth division being the water round the earth, or, as the commentator says, under the earth. Ambhas was probably intended for the highest heaven (dyaus), and was then explained both as what is above the heaven and as heaven itself, the support. If we translate, like fifankara and Colebrooke, " the water is the region above the heaven which heaven upholds," we should lose heaven altogether, yet heaven, aa the third with sky and earth, is essential in the Indian view of the world.&#160;<a class="footnote-backref" href="#fnref:p89-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p89-2">
+<p>Purusha ; " an embodied being " ( Colebrooke ) ; " a being of human shape" (Roer).&#160;<a class="footnote-backref" href="#fnref:p89-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p89-3">
+<p>According to the commentator, from the five elements, beginning with water. t Three things are always distinguished here — the place of each sense, the instrument of the sense, and the presiding deity of the sense. s The Apdna, down-breathing, is generally one of the five vital airs&#160;<a class="footnote-backref" href="#fnref:p89-3" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p90-1">
+<p>Allow us two a place." He said to them : " I assign you to those very deities there; I make you co-partners with which are supposed to keep the body alive. In our place, however, ajuina is deglutition and digestion.&#160;<a class="footnote-backref" href="#fnref:p90-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p90-2">
+<p>They fell hack into that universal being whence they had sprung, the first created person, the Virflg. Or they fell into the world, the last cmune of which is ignorance.</p>
+<p>°To eat food is explained to mean to perceive the objects which correspond to the senses, presided over by the various deities.</p>
+<p>i Here punish a is different from the first purusha, the universal per-</p>
+<p>son. It ran only be intended for intelligent man.</p>
+<p>well done, virtue; or, if taken for avakrita, self-made.&#160;<a class="footnote-backref" href="#fnref:p90-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p92-1">
+<p>riously. For the Devas love mystery, yea, they love mystery. "Or, by which of the two ways shall I get in, the one way being from the top of the foot, the other from the skull?&#160;<a class="footnote-backref" href="#fnref:p92-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p92-2">
+<p>Passages like this must always have required an oral interpreta-</p>
+<p>tion, but it is by no means certain that the explanation given in the commentaries represents really the old traditional interpretation. SAyana explains the three dwelling-places as the right eye, in a state of waking; as the throat, in a state of dreaming; as the heart, in a state of profound sleep. Sankara explains them as the right eye, the inner mind, and the ether in the heart. Sftyana allows another interpretation of the three dwelling-places being the body of the father, the body of the mother, and one's own body. The three dreams or sleeps he explains by waking, dreaming, and profound sleep, and ho remarks that waking, too, is called a dream as compared with the true awakening, which is the knowledge of Brahman. In the last sentence the speaker, when repeating three times " this dwelling-place," is supposed to point to his right eye, the throat, and the heart.&#160;<a class="footnote-backref" href="#fnref:p92-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p93-1">
+<p>By nourishing the mother, and by performing certain ceremonies both before and after the birth of a child. &gt;• We have no words to distinguish between pragfid, " state of knowing," and prapfldna, " act of knowing." Both are names of the Highest Brahman, which is the beginning and end (pratishthA) of everything that exist* or seems to exist.&#160;<a class="footnote-backref" href="#fnref:p93-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p95-1">
+<p>This seventh adhyfiya contains a propitiatory prayer. It is fre-</p>
+<p>quently left out in the [Skt.] which contain the Aitareya Upanishad with Sankara's commentary.&#160;<a class="footnote-backref" href="#fnref:p95-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p95-2">
+<p>The two depend on each other.&#160;<a class="footnote-backref" href="#fnref:p95-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p95-3">
+<p>1 repeat it day and night so that I may not forget it.&#160;<a class="footnote-backref" href="#fnref:p95-3" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p97-1">
+<p>1 have translated tapas by " brooding," because this is the only word in English which combines the two meanings of warmth and thought. Native authorities actually admit two roots, one " to burn," the other " to meditate."&#160;<a class="footnote-backref" href="#fnref:p97-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p97-2">
+<p>In the beginning of the second khanda the lower knowledge is first described, referring to the performance of sacrifices and other good deeds. The reward of them is perishable, and therefore a desire is awakened after the higher knowledge.&#160;<a class="footnote-backref" href="#fnref:p97-2" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p97-3">
+<p>The Treta age is frequently mentioned as the age of sacrifices.&#160;<a class="footnote-backref" href="#fnref:p97-3" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p97-4">
+<p>The Agnihotra is the first of all sacrifices, and the type of many others. Oblations to the gods are to be offered. There are two oblations in the morning to Surya and Pragapati, two in the evening to Agni and Pragapati. Other sacrifices, such as those mentioned in verse 3, are connected with the Agnihotra.&#160;<a class="footnote-backref" href="#fnref:p97-4" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p97-5">
+<p>The seven worlds form the rewards of a pious sacrificer, the first is Bhuh, the last Satya. The seven worlds may also be explained as the worlds of the father, grandfather, and great-grandfather, of the son, the grandson, and great-grandson, and of the sacrificer himself..</p>
+<p>VOL. IX.— 6.&#160;<a class="footnote-backref" href="#fnref:p97-5" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p105-1">
+<p>i This verse admits of various translations, and still more various explanations. What is meant by the ear of the ear is very fully explained by the commentator, but the simplest acceptation would seem to take it as an answer to the preceding questions, so that the ear of the ear should be taken for him who directs the ear, i.e., the Self, or Brahman. This will become clearer as we proceed.&#160;<a class="footnote-backref" href="#fnref:p105-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p107-1">
+<p>Uma may here be taken as the wife of 8iva, daughter of Himavat, better known by her earlier name, Parvatf, the daughter of the moun-</p>
+<p>tains. Originally she was, not the daughter of the mountains or of the Himalaya, but the daughter of the cloud, just as Rudra was originally, not the lord of the mountains, girisa, but the lord of the clouds. We are, however, moving here in a secondary period of Indian thought, in which we see, as among Semitic nations, the manifested powers, and particu-</p>
+<p>larly the knowledge and wisdom of the gods, represented by their wives. »I have translated these paragraphs very differently from tfankara and other interpreters. The wording is extremely brief, and we can only guess the original intention of the Upanishad by a reference to other passages. Now the first teaching of Brahman, by means of a comparison with the gods or heavenly things in general, seems to be that Brahman is what shines forth suddenly like lightning. Sometimes the relation between the phenomenal world and Brahman is illustrated by the relation between bubbles and the sea, or lightning and the unseen heavenly light. In another passage lightning, when no longer seen, is to facilitate the conception of the reality of things, as distinct from their perceptibility. I think, therefore, that the first simile, taken from the phenomenal world, was meant to show that Brahman is that which appears for a moment in the lightning, and then vanishes from our sight. The next illustration is purely psychological. Brahman is proved to exist, because our mind moves toward things, because there is something in us which moves and perceives, and because there is something in us which holds our perceptions together (sankalpa), and revives them again by memory. I give my translation as hypothetical only, for certainty is extremely difficult to attain, when we have to deal with these enigmatical sayings which, when they were first delivered, were necessarily accompanied by oral explanations.&#160;<a class="footnote-backref" href="#fnref:p107-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p108-1">
+<p>Tadvana, as a name of Brahman, is explained as " the desire of it."&#160;<a class="footnote-backref" href="#fnref:p108-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p113-1">
+<p>us crooked evil, and we shall offer thee the fullest praise ! * i This Upanishad, though apparently simple and intelligible, is in reality one of the most difficult to understand properly. Coming at the end of the Vagasaneyi-samhita, in which the sacrifices and the hymns to be used by the officiating priests have been described, it begins by declaring that all has to be surrendered to the Lord. The name Is,&#160;<a class="footnote-backref" href="#fnref:p113-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p113-2">
+<p>lord," is peculiar, as having a far more personal coloring than Atman, Self, or Brahman, the usual names given by the Upanishads to what is the object of the highest knowledge. Next follows a permission to continue the performance of sacrifices, provided that all desires have been surrendered. And here occurs our first difficulty, which has perplexed ancient as well as modern commentators. I shall try to justify my own translation. I hold that the Upanishad wishes to teach the uselessness by themselves of all good works, whether the work done by him will not cling to him. It will not work on and produce effect after effect, nor will it involve him in a succession of new births in which to enjoy the reward of his works, but it will leave him free to enjoy the blessings of the highest knowledge. It will have served as a preparation for that higher knowledge which the Upanishad imparts, and which secures freedom from further birtha.&#160;<a class="footnote-backref" href="#fnref:p113-2" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p115-1">
+<p>Anandagiri explains that the cows meant here are cows no longer able to drink, to eat, to give milk, and to calve.&#160;<a class="footnote-backref" href="#fnref:p115-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p115-2">
+<p>I translate these verses freely, i.e., independently of the commen-</p>
+<p>tator; not that I ever despise the traditional interpretation which the commentators have preserved to us, but because I think that, after having examined it, we have a right to judge for ourselves. &#36;ankara says that the son, having been addressed by his father full of anger, was sad, and said to himself : " Among many pupils I am the first, among many middling pupils I am the middlemost, but nowhere am I the last. Yet though I am such a good pupil, my father has said</p>
+<p>VOL.. IX.— 7.&#160;<a class="footnote-backref" href="#fnref:p115-2" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p116-1">
+<p>Vaivasvnta, a name of Yama, the ruler of the departed. Water in the first gift to be offered to a stranger who claims hospitality.&#160;<a class="footnote-backref" href="#fnref:p116-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p120-1">
+<p>the highest. Deva, God, can only be that as what the Old, i.e., the Self in the heart, is to be recognized. It would therefore mean, he who finds God or the Self in his heart. See afterward, verse 21.&#160;<a class="footnote-backref" href="#fnref:p120-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p121-1">
+<p>In whom all disappears, and in whom even death is swallowed up. *The two are explained as the higher and lower Brahman, the former being the light, the latter the shadow.&#160;<a class="footnote-backref" href="#fnref:p121-1" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p125-1">
+<p>beyond. This is that.&#160;<a class="footnote-backref" href="#fnref:p125-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p125-2">
+<p>Seven apertures in the head, the navel, two below, and the one at the top of the head through which the Self escapes. T The fig-tree which sends down its branches so that they strike root and form new sterna, one tree growing into a complete forest.&#160;<a class="footnote-backref" href="#fnref:p125-2" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p128-1">
+<p>The teaching of the Vedanta extends so far and no further. What follows has reference, according to the commentator, not to him who knows the highest Brahman, for he becomes Brahman at once and migrates no more; but to him who does not know the highest Brahman fully, and therefore migrates to the Brahmaloka, receiving there the reward for his partial knowledge and for his good works.&#160;<a class="footnote-backref" href="#fnref:p128-1" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p131-1">
+<p>This is the fourteenth Khanda or chapter of the third part of the Khandogya Upanishad. It forms one of the most quoted teachings of Brahmanism.&#160;<a class="footnote-backref" href="#fnref:p131-1" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p131-2">
+<p>That is, everything is God. s Galan is explained by go,, born, la, absorbed, and an, breathing. It is an artificial term, but fully recognized by the Vedanta school, and always explained in this manner.&#160;<a class="footnote-backref" href="#fnref:p131-2" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p131-3">
+<p>Or he who has faith, and no doubt, will obtain this.&#160;<a class="footnote-backref" href="#fnref:p131-3" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p132-1">
+<p>This is a modern versified rendering of the preceding "Teaching of Sandilya." It is by the Hindu poet and scholar R. C. Dutt.&#160;<a class="footnote-backref" href="#fnref:p132-1" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p135-1">
+<p>Whatever is not in the Mahabharata is not to be found in the land of the Bharata [Indian people]."</p>
+<p>— [Skt.] PROVERB.&#160;<a class="footnote-backref" href="#fnref:p135-1" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p135-2">
+<p>The reading of this Mahabharata destroys all sin and creates</p>
+<p>virtue; The saying of a single stanza is enough to wipe away much guilt. It has bound human beings in a chain of which the ends are Life</p>
+<p>and Death. Who reads the Mahabharata with faith and wisdom, at his death</p>
+<p>is freed From evil Life and rises to the gods."</p>
+<p>— THE MAHABHARATA.&#160;<a class="footnote-backref" href="#fnref:p135-2" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-atharva-veda-and-brlhmatfas-introduction.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. THE ATHARVA VEDA AND BRlHMAtfAS (INTRODUCTION)">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. THE ATHARVA VEDA AND BRlHMAtfAS (INTRODUCTION)
+</div>
+</div>
+</a>
+<a href="the-mahabharata-introduction.html" class="md-footer__link md-footer__link--next" aria-label="Next: 4. THE MAHABHARATA (INTRODUCTION)">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+4. THE MAHABHARATA (INTRODUCTION)
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
