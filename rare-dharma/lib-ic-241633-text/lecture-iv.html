@@ -1,0 +1,716 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-ic-241633-text/lecture-iv.html">
+<link rel="prev" href="lecture-iii.html">
+<link rel="next" href="lecture-v.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=0342bceaf1"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>4. LECTURE IV - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#41-lecture-iv" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+4. LECTURE IV
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Outlines of an History of the Hindu Law of Partition, Inheritance, and Adoption (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+TABLE OF CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. LECTURE I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. LECTURE II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. LECTURE III
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+4. LECTURE IV
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="lecture-iv.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+4. LECTURE IV
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-lecture-iv" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 LECTURE IV
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="lecture-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. LECTURE V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. LECTURE VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. LECTURE VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. LECTURE VIII
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-lecture-iv" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 LECTURE IV
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-4-lecture-iv">Chapter 4: LECTURE IV<a class="headerlink" href="#chapter-4-lecture-iv" title="Permanent link">&para;</a></h1>
+<h2 id="41-lecture-iv">4.1 LECTURE IV<a class="headerlink" href="#41-lecture-iv" title="Permanent link">&para;</a></h2>
+<p>THE HINDU FAMILY SYSTEM ACCORDING TO THE SMRITIS. Comparative Jurisprudence — The Orientalist’s task — Division of the subject —</p>
+<p>Religious character of marriage in India — Marriage a necessity — Wedding customs not mentioned in the Smritis— Reasons to account for this circum­ stance— The eight marriage forms, formerly six, originally three — Origin of the more recent forms — Baudhayana on marriage — Informal marriage —</p>
+<p>Marriage by purchase — The legal position of women— The damsel — The wife — The widow — References to Satf — The position of women in Indian fiction— The truth about Satf — Proprietary rights— The joint-family —</p>
+<p>Position of the father— Position of the mother— Special dignity attaching to her — Gradual restriction of the father’s power— What was left of it —</p>
+<p>Right of primogeniture — Position of the manager — Mode of enjoyment of common property. In this Lecture I propose to discuss some of the leading ComparativeJuris- features of the early family law of India.</p>
+<p>The constitution the family and the collective forms of property in India have been receiving a considerable amount of attention lately from a number of eminent writers in different parts of Europe, who, from the high pinnacle of Comparative Jurisprudence, have been looking out carefully for all vestiges anywhere to be detected of that earlier stratum of legal institutions on which the social system of modern Europe has been raised.</p>
+<p>The results of their researches have in their turn contributed a great deal towards a right appreciation of the growth and origin of a number of legal rules in the Indian law-books, which, but for the torch­ light of Comparative Jurisprudence, might have retained their strange and perplexing appearance to the last. comparing with the Indian Law the institutions exhibited in the ancient legislations of Europe and preserved among some of the Slavonic tribes down to the present day, it has become possible to point out the connecting links between institutions even so widely different as those of modern India on the one hand, and modern England on the other</p>
+<p>HINDU FAMILY SYSTEM. hand</p>
+<p>It is not my intention to expatiate on this theme.. Lecture in auks to the researches of Sir EL Maine and others, the common possession by the Aryan nations of a Humber of,. ancient customs and legal rules has become a truism.</p>
+<p>The task of the Orientalist lies in a different direction.</p>
+<p>His is task.s the historical, and not the comparative method of study. Tot Comparative Jurisprudence trace the remote beginnings ot the modern institutions of India.</p>
+<p>It remains for the Historian and Orientalist to investigate the series of gradual c lauges which have transformed the earliest recorded laws into the rules prevalent in the present day, and to examine ie vast detail of the legal history of India. The general principles of the earlj* Indian family law may Division »e classed under three heads: 1 , marriage laws and the legal position of women; 2 , the relations between male relatives S Jec' m the ascending and descending lines; 3 , the rights and iities of male collateral relatives.</p>
+<p>aniage, according to the old Sanskrit law-books, is not Religious a mere social contract, but a strictly religious institution, manage °f ' ° fVii ° l famous definition of marriage in Roman Law m India. - is "fly applicable.</p>
+<p>It is, indeed, as in ancient Rome, an association for life, and productive of a full partnership, 0 ; m human and divine rights and duties.1 Thus it is 1 at,e&lt;; ^3r Apastamba (II. 10, 27, 1) that the connection (of us band and wife), takes place through the law. The wife |s not merely her husband’s helpmate in all worldly affairs, Jufc, y le assists him in the performance of the regular sacrifices, and helps him to gain heaven.</p>
+<p>A legitimate ,U| e 18 therefore called Dharmapatm, i.e., as the Commena orS explain, Dharmartham patni,—a wife married for the ufhlinent of the Sacred Law.</p>
+<p>An English writer (Grady)</p>
+<p>Carriage as “ the great point to which ^ iiSu US a Hindu Law converges.”</p>
+<p>It is certainly not too much to at Marriage is the one decisive event in the life of a mdu woman.</p>
+<p>No other of the Indian Sanskaras or sacraments than the marriage ceremony cftn be performed or a woman, but the performance of this ceremony for her is obligatory. Nothing, indeed, is better capable of characterizing the Marriage e igious sanctity attributed to marriage in the ELindu uw-books, than the rule that neither any man nor any<sup id="fnref:p83-1"><a class="footnote-ref" href="#fn:p83-1">1</a></sup></p>
+<p>HINDU FAMILY SYSTEM Lectube woman must remain unmarried.</p>
+<p>In order to insure the strict observation of this rule, even after the death of the father, on whom the duty to provide for his sons in mar­ riage devolves in the first place, it is ordained that in such cases the expenses of the marriage and other customary ceremonies have to he defrayed by the brothers.1 regards the marriage of females, the ruling of the Indian Legislators is even more explicit. They enumerate a whole series of Kanyapradah, i.e., persons, on whom it is incum­ bent each, on failure of the preceding one in order, to give a maiden in marriage.</p>
+<p>Manu (Y. 15 1 ), it is true, names the father and brother alone, the brother requiring the paternal assent for giving away a sister; and Samvarta states • that a mother, father or eldest brother, who have failed to give a grown-up girl in marriage, shall go to hell.2 Vyasa, however, refers to the ^father, father’s father, brothers, paternal uncles, relatives (Jnati) and the mother in succes­ sion,3 and analogous enumerations are given in other Smritis.</p>
+<p>According to Kamadeva and Narada, the King is to give a maiden away on failure of relatives.4 The rules of Yajnavalkya, Vishnu, and Narada, on the subject of guardianship over a maiden, which differ slightly inter se, have become the foundation of the modern law and of the difference, of opinion which exists in reference to this subject between the Bengal writers on the one hand, and all the other writers on the other hand.5</p>
+<p>The custom of child-marriages evidently'- was as universal in ancient times as it is now. T}ie sanctity of the marriage tie is further illustrated Wedding wms‘ by the numerous rites which are held essential in a wedding ceremony.</p>
+<p>Many curious details about the ancient marriage rites may be found in the Grihyasutras,6 and the complete publication of these valuable records of the past social life of India, which is a great desideratum, of science, would throw much new light on the history of the marriage ceremonies in India.</p>
+<p>What has hitherto come to light of these works has been sufficient to prove the existence of a surprising similitude between the old vved-<sup id="fnref:p84-1"><a class="footnote-ref" href="#fn:p84-1">2</a></sup><sup id="fnref:p84-2"><a class="footnote-ref" href="#fn:p84-2">3</a></sup><sup id="fnref:p84-3"><a class="footnote-ref" href="#fn:p84-3">4</a></sup><sup id="fnref:p84-4"><a class="footnote-ref" href="#fn:p84-4">5</a></sup><sup id="fnref:p84-5"><a class="footnote-ref" href="#fn:p84-5">6</a></sup></p>
+<p>ACCORDING TO THE SMRITIS. oihfr A,^“ U io “ a and th&lt;! C01'resP°ndbS ^ o f iw r J S ilie Smritis contain little or nothing about the marriage ceremonies, except occasional references to the ceremonies Not • 0 Panigrahana, or acceptance of the bride’s hand, and&gt; of mThe ”K' oaptapadi, or walking of the seven’steps, as also to the Sm?itis* 1 antras to be recited on these occasions.</p>
+<p>Instead of this, most Smritis enumerate and describe eight forms of mar­ riage, five of which are absolutely equivalent to purchase y two kinds), forcible abduction, rape, and illicit eonnec-. tion without parental consent.</p>
+<p>From this it has been Rp„nn, some -imes inferred that the performance *of certain cere- account for monies, or indeed, ot any ceremony, is not necessary to !.!​!!?, s?‘~ constitute a valid marriage according to the Hindu Law.</p>
+<p>eJ, 1 .a niarHage as a mere civil institution is wholly foreign to the-Hindu mind. The silence of the omritis about the marriage ceremonies is easily explained oy considering the origin and nature of these works. It ias i J 0 ® 11 S°# rn, tkafc</p>
+<p>Dharmasutras were not independent workl, but parts of a whole.</p>
+<p>The description-of &gt;e Sanskaras, or sacraments, fell within the province of a eient class of Sutra works, the Grihyasutras; and the tliy J n Z bldl the authors of the Dharmasutras refer j t le, r ai?ska,ras shows that they expected their leaders to know them from the Grihyasutras. The Dharma-</p>
+<p>Apastamba contains several express references to the Grihyasutra of the same school.</p>
+<p>Thus, in the lfc 10,1 ou funeral oblations, the Dharmasutra prescribes t m sacrificer shall eat a small mouthful of the o'nation in the manner described (in the Grihyasutra). einng to the Grihyasutra it is found that a certain i cllllia has to be recited on this occasion.</p>
+<p>Similarly ecause the Dharmasutras fail to give a description of le wedding ceremonies, that description had to be supplied iom the Grihyasutras.</p>
+<p>The metrical Smritis follow the lainiasutras on this as on most other points. forint iUatl!re an:| 0,i^ n of the eight traditional marriage The eight</p>
+<p>&amp; has been the subject of much discussion. Some new marria*° yni ^(k</p>
+<p>Wtdie.r, Indian Wedding- Customs, in the Ind, Studien, Zeikr-ii, bf</p>
+<p>C1 irVh^hes Ehe-und Familieurecht, Vol III of the<sup id="fnref:p85-1"><a class="footnote-ref" href="#fn:p85-1">7</a></sup></p>
+<p>HINDU FAMILY SYSTEM L ecture facts regarding’ the history of this strange classification may be gathered from the recently translated Dharmasutras. formS) Apastamba(II. 5,11,17—20)and Yasishtha (I. 28—35) agree jn referring to six marriage forms only. They omit the Prajaformerly patya and Paigacha1 forms, which are precisely the least intelligible forms of all.</p>
+<p>It is permitted to conjecture, therefore, that the introduction of these two marriage</p>
+<p>Yasishtha differs forms belongs to a subsequent epoch. besides from all other writers as to the names which he assigns to the sale and to the capture of a maiden.</p>
+<p>The latter form of marriage, which is usually styled the Kakshasa rite, die calls the Kshatra rite, i. e. the rite des­ tined for the Kshatriyas or warriors; and the sale of a maiden, usually termed Asura rite, is by him designed as the Manusha rite, i.e. the rite destined for ordinary mortals. The use of these terms, which have a very archaic appear­ ance, renders it highly probable that the origin of this whole classification was closely connected with the Indian Originally caste system. The Brahma, Kshatra and Manusha rites, three. ' ^ &lt;3. the solemn gift of the bride with flhe customary wedding ceremonies, the forcible abduction, and the sale of a maiden, are apparently the three oldest forms, and they were destined for the Brahman, Kshatriya and Yaigya, or Ciidra castes, respectively.</p>
+<p>Now, the term Brahma is ambiguous, and may denote either what relates to the Brahmans, or what relates to the god Brahman.</p>
+<p>The later writers took it in the latter sense, and invented a new and more complete system of classification of the marriage forms, which corresponds to the popular classification of the gods and spirits. The Vasishtha-smriti exhibits a mixture of the two systems, the old and new one.</p>
+<p>The three old# names, which connect the marriage forms with the caste system, are preserved; and this accounts for the fact that Vasishtha does not think it necessary to say which form is suitable for which caste, as is done in the other Smritis.</p>
+<p>All the other Smritis have retained the term Brahma only, and changed the two other forms; most Smritis have moreover introduced two forms of marriage, which were unknown both to Yasishtha and to Apastamba, as has been already noticed.</p>
+<p>ACCORDING TO THE SMRITIS. If this conjecture regarding the origin of the marriage Lecture forms is correct, it tends to account for the existence of special denominations for such slightly differing forms of 0rjrrin marriage, as the Brahma, Daiva and Prajapatya forms. 0f Hie The only raison d’etre for the Daiva and Prajapatya rites is this, that it was held necessary to have as many marriage forms. rites as there were classes of divine beings.</p>
+<p>For similar reasons the Arsba form was added to the list, though it agrees with the Asura form in representing a sale of the</p>
+<p>The Gandharva form might maiden to the bridegroom. have been invented in compliance with the popular tales of love-matches of eminent heroes, which have found entrance into the Indian epics. Some further facts regarding the nature of the eight Bandhayamarriage rites may be elicited from the recently p u b l i s h e d r Dharmasutra' of Baudhayana (I 11,</p>
+<p>2 0 ). This writer, after stating that the four first forms only are lawful for a Brahman, goes on to say that the capture and sale of a maiden agree with the law of the Kshatriya or warrior caste, because power is their attribute, and that love-matches and rape are fit for Vaiijyas and Cudras. The reasons which he assigns for the latter rule is this, that Vaigyas and Cudras are not particular about their wives, because they ^ live by low occupations.</p>
+<p>The opinion of Baudhayana appears to be this, that, among members of the lower castes, even illegitimate methods of obtaining domi­ nion over a maiden are perfectly allowable, because these castes do not stand on the same moral level as the Brahmans. It will be seen further on, that, in the case of Cudras, the right of illegitimate sons to the inheritance is nearly equal to the right of legitimate sons.</p>
+<p>The commentators assert that all the lower forms of informal marriage must be understood to be regularly followed by marna^°* the performance of the ordinary marriage ceremonies.</p>
+<p>1 lie same opinion is expressed by one of the Smriti writers them­ selves, viz., Devala, who states that even in the Gandharva and other low forms of marriage, the performance of the nuptial rites cannot be dispensed with. It may, however, be doubted whether the ancient writers, such as Manu, Baudhayana, and Apastamba would have shared this view. The low estimation in which the lower castes were held by them makes .the contrary highly probable, at least as far as the lower castes are concerned, for which the lower forms, of marriage are principally intended.</p>
+<p>No doubt, the lower</p>
+<p>HINDU FAMILY SYSTEM Lectcee castes used to practise special ceremonies on occasion of a wedding in ancient times as well as now-a-days ; on)}'- the Brahmanical Legislatoi's did not care whether these ceremo­ nies were practised or not.</p>
+<p>It is quite clear, however, that the most common among Marriage chase11” ^ie l°wer forms, viz., the sale of a maiden, was by no means confined to the non-Brahmanical castes.</p>
+<p>The very vehe­ mence of the attacks which are levelled against this prac­ tice by the Brahmans affords evidence in favour of its common occurrence among all castes.</p>
+<p>The following text occurs in two recensions of the Yajurveda, and is quoted by Vasishtha—“She commits sin who unites herself with stran­ gers, though she has been purchased by her husband.” 1 This text seems to indicate a state of society when the payment of a bride-price by the husband was necessary to constitute a valid marriage.</p>
+<p>An analogous text is found in two Grihyasutras and in too Smritis :2</p>
+<p>“ Therefore one hundred (cows) besides a chariot should be given to the father of the bride.” The unpublished Grihyasutra of the Katbaka School contains an interesting description of the ceremonies to be observed in contracting marriage by pur­ chase.</p>
+<p>Strabon relates that, in India, the bridegroom gives a (tvyoQ /3owv to the parents of the bride.</p>
+<p>This is precisely the Arsha wedding, which the Smriti writers have inserted among the laudable marriage rites, perhaps because it was a time-honoured practice and was less objectionable in their eyes than a money stipulation to the same effect.</p>
+<p>The Smritis are full of other indications of the frequency of marriage contracted by purchase. A nation which tolerates this custom is not likely to The ie-^ai position of regard the sex with special favour.</p>
+<p>To this it must be added that the ascetical tendency of the priestly lawyers women. has prevented them from treating the question of woman’s rights in an impartial manner.3</p>
+<p>With the Indian Legis­ lators it is not only an axiom that women are never fit for independence and have to be subject successively to the control of father, husband and sons, but their works con-<sup id="fnref:p88-1"><a class="footnote-ref" href="#fn:p88-1">8</a></sup></p>
+<p>ACCORDING TO THE SMRJTIS. tain a host of passages bearing on the necessity of keeping Lecture a strict watch over them, and on their alleged perverseness, lightness of morals, fondness of pleasure, etc., which is,, supposed to justify such treatment of the sex.</p>
+<p>The birth damsel, of a son redeems his father from hell; but the birth of a daughter is regarded with so much disfavour, that a woman who has been constantly bringing forth female children only is liable to be repudiated.1 In the earliest times the exposition of daughters immediately after their birth appears to have been a very common practice, as it is recorded in the Veda.2 About the condition of un­ married females the Smritis do not say much. This is no doubt because they were married at a tender age, without asking their consent, to a boy-husband, and were delivered to him by their parents on attaining puberty. The sin of the parents or guardians who fail to provide in time a bridegroom for a marriageable damsel, is visited with the most heavy punishments both in this world and. hereafter.</p>
+<p>The parents, by acting thus, forfeit their right over her, and after the lapse of a certain period, she may proceed to choose a husband for herself,3 or, according to another view, the next best man may take her in marriage without paying a nuptial gratuity to her father.4 Which of these two views of the law is the correct one, it is hardly necessary to examine.</p>
+<p>It has been seen before that the Hindu Law, by establishing a whole series of Kanyapradah, or givers of a damsel, has taken cai’e to provide that the case under notice could hardly ever arise. There are also a number of rules about eligible and ineligible wives, but the majority of these rules are in the nature of moral in­ junctions only.. Absolute unfitness of a girl to be taken in marriage does not exist, although in certain cases, not­ ably in cases of relationship within a prohibited degree, a marriage contracted by her with a particular person may he legally void.6 The mutual duties of husband and wife constitute one The wife, of the eighteen topics of litigation ; but from this it must<sup id="fnref:p89-1"><a class="footnote-ref" href="#fn:p89-1">9</a></sup><sup id="fnref:p89-2"><a class="footnote-ref" href="#fn:p89-2">10</a></sup><sup id="fnref:p89-3"><a class="footnote-ref" href="#fn:p89-3">11</a></sup><sup id="fnref:p89-4"><a class="footnote-ref" href="#fn:p89-4">12</a></sup></p>
+<p>HINDU FAMILY SYSTEM Lecture not be inferred, that quarrels between them came as a rule within the cognizance of the Courts. On the contrary, they are expressly forbidden to bring any quarrel that may have arisen between them either before their relations or before the King.1 * * * V Man and wife are designed as the two halves of a body,2 and it is emphatically stated, that between them neither bailing, nor the contracting of a debt, nor bearing testimony for one another,3 nor partition of property is allowed to take place.4 This intimate char­ acter of the marriage union makes it very difficult for a woman to obtain redress for wrongs received from her hus­ band.</p>
+<p>Moreover, the Smritis enjoin strict obedience to her lord as the first duty in a wife, and her absolute inferiority comes out in every way.</p>
+<p>Thus a wife is forced to submit to castigation by her husband, and even when he has been unfaithful to her, she must worship him like a God.5</p>
+<p>The wife on her part may be repudiated not only on account' of adultery, but even on account of such light offences as unkind speeches, drunkenness, extravagance, as also on account of barrenness, sickliness or for bringing forth dur­ ing a long period none but female children.</p>
+<p>The separa­ tion, it is true, need not be complete and lasting,6 and even the adulteress has a claim to maintenance, though she must not be given more than is sufficient to preserve her from absolute starvation.7</p>
+<p>This claim ceases, when she has born</p>
+<p>Her crime is moreover punisha child to the adulterer.8 able as a criminal offence by parading her on a donkey, and other heavy punishments extending to death.</p>
+<p>The religious penances ordained for the adultery of a wife are of an equally aggravated character.6</p>
+<p>Supersession is a special form of divorce, and appears to have been one of the most common forms of polygamy under the Hindu Law. spite of the present which according to Yajnavalkya (IT. 143,148) and Vishnu (XVII. 17) the husband was bound<sup id="fnref:p90-1"><a class="footnote-ref" href="#fn:p90-1">13</a></sup><sup id="fnref:p90-2"><a class="footnote-ref" href="#fn:p90-2">14</a></sup><sup id="fnref:p90-3"><a class="footnote-ref" href="#fn:p90-3">15</a></sup><sup id="fnref:p90-4"><a class="footnote-ref" href="#fn:p90-4">16</a></sup><sup id="fnref:p90-5"><a class="footnote-ref" href="#fn:p90-5">17</a></sup><sup id="fnref:p90-6"><a class="footnote-ref" href="#fn:p90-6">18</a></sup><sup id="fnref:p90-7"><a class="footnote-ref" href="#fn:p90-7">19</a></sup><sup id="fnref:p90-8"><a class="footnote-ref" href="#fn:p90-8">20</a></sup></p>
+<p>ACCORDING TO THE SMRITIS. to make to liis first wife on her supersession, the position of L ecture the'superseded wife was far from enviable.</p>
+<p>Narada, in speaking of a false witness, says, that he will have to spend the night in the same way, i e. sleepless as a super­ seded wife. Another form of polygamy is that in which the first married wife retains the highest rank, the other wives being hardly more than concubines and disabled from inheriting as well as from performing the daily cere­ monies with their husbands.1 As for the number of wives u man may have there is absolutely no limit.2 The ques­ tion as to the existence of polyandry in the Indian law­ books will be discussed in connection with the Law of Adoption. Concubinage was considered as a lawful practice.3 The iniquity of the Indian lawgivers towards women is The nowhere manifested more clearly than in some of their wulowrules about widowhood.</p>
+<p>After the death of her husband, says Vishnu (XXV. 14), the wife must either preserve her chastity or ascend the pile after him ;—that is to say, she has the option of never marrying again and bearing all the hardships incidental on the degraded position of a widow, or ot practising the atrocious custom of Satl, which has been the subject of so much horror among western nations. "V ishnu is the only old Smriti writer who mentions the References custom of Sati.</p>
+<p>But it is also recommended by Para^ara 10 ®atl- (IV. 30, 31), Daksha (IV. 18), Vyasa (II. 5 3 ), and in the lost Smritis of Brihaspati, Angiras, Barita and others.</p>
+<p>The antiquity of Satl is proved by the instances of Sati, which are reported by the Greek writers of antiquity, and by its</p>
+<p>It is true that the alleged being referred to in the Veda. authority for it in the Bigveda has turned out a forgery.4 * * * * * But a hymn in the Atharvaveda (XVIII. 3,1) refers, in some­ what obscure terms, it is true, to a widow who follows her<sup id="fnref:p91-1"><a class="footnote-ref" href="#fn:p91-1">21</a></sup><sup id="fnref:p91-2"><a class="footnote-ref" href="#fn:p91-2">22</a></sup></p>
+<p>HINDU FAMILY SYSTEM Lecture dead husband into his heavenly abode, observing the ancient custom (Dharmampuranam anupalayanti).1</p>
+<p>The degraded position thus assigned to women in the don of°wo- .Smritis presents a strange contrast with the charming and deli catelv del ineated portraits of the heroines of the classical men in' iktion poets of India.</p>
+<p>But a close examination of the law-books shows that the Smritis themselves contain many traces of The truth a different tendency in regard to the position of women, about sati. jn which, as it were, the voice of the living law manifests itself.</p>
+<p>Take, for instance, the case of Sati.</p>
+<p>It has been said that the oldest law-books do not refer to this shockingpractice at all.</p>
+<p>Some of those writers who do refer to it, notably Vishnu and Brihaspati, advocate at the same time the widow’s right to succeed to the property of her husband on failure of sons.</p>
+<p>Now this shows clearly that the self-immolation of widows, to say the least, was not meant as a universally binding precept by these writers.</p>
+<p>Even in regard to remarriage of widows, which is so strongly opposed to modern usage, there are in the Smritis numerous traces of a more liberal view of the law.2</p>
+<p>The ancient custom of Niyoga or appointment of a widow to raise offspring to her deceased husband affords evidence in the same direction. The truth about Sati appears to be this.</p>
+<p>The immolation of widows is an archaic institution, once spread over the whole world, and originating in the notion that a man, in order to feel happy in a future state,must have with him what he had cherished most in this life.</p>
+<p>In India, as everywhere, this custom was practised chiefly in the fami­ lies of Kings and warlike Chiefs. The numerous memorials of Sati that have been found in India, especially in the Northern Provinces, relate mostly to _ the widows of</p>
+<p>Kshatriyas, seldom to the widows of a i 9 yas.3</p>
+<p>Before its abolition by the British Legislation, Sati was specially common among the Rajputs. The latei Smriti writers,<sup id="fnref:p92-1"><a class="footnote-ref" href="#fn:p92-1">23</a></sup></p>
+<p>ACCORDING TO THE SMRITIS. while introducing</p>
+<p>Sati into the Brahmanical system, Lecture mitigated the harshness of this practice considerably bj’ declaring its performance as optional and prohibiting it altogether in certain cases, such as that of a pregnant woman or the mother of an infant child.</p>
+<p>The position of the wife was considerably improved in the time of the later Smriti-writers by establishing the rule that no offence short of adultery was to be considered as a legal reason for abandoning a wife.1</p>
+<p>Even according to the earlier Smritis the right of divorce is not exclusively marital by any means.2 Nothing, however, is better capable of illustrating the Proprictacomparatively friendly disposition of Indian Customaryry n»hls- Law towards the sex than the important proprietary rights which the Indian Jurists were successively forced to grant to women.</p>
+<p>The history of Stridhana and of women’s right to inherit and to a share on partition</p>
+<p>Though there will have to be treated in detail hereafter. is no genuine Yedic authority3 for the general exclusion ot women from inheritance, there is every reason to believe that their right of succession and to a share on partition has gradually developed from their claim to maintenance.</p>
+<p>Now-a-days even the right to be maintained out of the common estate is the only claim which the female members of an undivided family under Mitakshara Law have on the family property, and the main­ tenance of the females and disqualified males constitutes one of the main charges on the family estate, The law regarding the male members of an Indian The Joint family naturally divides itself into two parts, according faim,yns the father or other common ancestor of its members is alive or not. In a half-patriarchal state of society, such as existed in the joint families of ancient India, the power of the father—head of a family—must naturally be very great. Accordingly we learn from the Smritis that a father might castigate, sell, cast off, give away<sup id="fnref:p93-1"><a class="footnote-ref" href="#fn:p93-1">24</a></sup><sup id="fnref:p93-2"><a class="footnote-ref" href="#fn:p93-2">25</a></sup><sup id="fnref:p93-3"><a class="footnote-ref" href="#fn:p93-3">26</a></sup></p>
+<p>HINDU FAMILY SYSTEM. L ecture and disinherit any of his sons at will, and that all acquisitions made by a son had to be given up to the father.</p>
+<p>The hereditary property may be disposed of at will by the Position of head of the family (Grilri), and the sons cannot act for the Father. t]iem seiveg ejt]-ier a8 regards worldly transactions or reli­ gious rites, and in particular, they have no independence in reference to the receipt and giving of property.1</p>
+<p>Death even does not put an end to the obligations of a son towards his father.</p>
+<p>He has to perform the customary</p>
+<p>Craddhas for him, and all legitimate debts contracted by.</p>
+<p>tne father are binding on his sons and grandsons.</p>
+<p>The position of a son under the Indian Law was, therefore, pre­ cisely the same as that of an unemancipated son under the earliest Roman Law. The Roman Jurists compare sons to slaves ; nor is their state of dependence terminable except by the death or degradation of the father or by the solemn emancipation of the son.</p>
+<p>The Smritis declare that three persons—a wife, a son, and a slave—are incap­ able of holding any property, and that during the lifetime of his parents a son remains dependent and equal to a slave, though he be grown old.2 Position of</p>
+<p>The use of the term ‘ parents’ in this text of Narad a the Mother. jmppies that after the death of the father his power was to some extent delegated to the mother, and it is accordingly added by Narada, that on failure of the father, the supreme dignity in the family belongs to the mother.</p>
+<p>Cankha observes that the sons do not possess independence while their father is living, and that this state of dependence continues as long as their mother is alive.</p>
+<p>It is true that the Commentator Apararka, when quoting this text, adds that it relates to a mother, who is really capable of managing the family property.</p>
+<p>The mother certainly has a claim to be maintained by her sons in eveiy case, even when she has been expelled from.</p>
+<p>caste.3</p>
+<p>The metrical Smritis extend her proprietary rights much further than this, as will be seen from the Law of</p>
+<p>Partition and Inheritance.</p>
+<p>It would seem that during the life of the father also the mother was entitled to the receipt of at least the same share of respect from her sons as the Roman rruiterfamilicts.</p>
+<p>The mother is said to have<sup id="fnref:p94-1"><a class="footnote-ref" href="#fn:p94-1">27</a></sup><sup id="fnref:p94-2"><a class="footnote-ref" href="#fn:p94-2">28</a></sup><sup id="fnref:p94-3"><a class="footnote-ref" href="#fn:p94-3">29</a></sup></p>
+<p>ACCORDING TO THE SMRITIS. power like the father to give, sell, and abandon a son j1 Lecture it is added, it is true, that she must not give or receive a son without her husband’s permission.</p>
+<p>She is referred, together with the father and spiritual teacher, among the class of Atigurus, or specially venerable persons ;2 and in special other texts the mother is stated to surpass a thousand flfachW fathers.3 * These maxims have to be interpreted subject to to her. the general rules about the inferiority of the sex.</p>
+<p>I am, however, informed on good authority that in modern India also the position of a mother is more dignified than that of other females.</p>
+<p>Analogous observations have been made among other archaic nations. Though the father’s power is absolute in theory, its Gradual exercise has been’ early hemmed in by restrictions.</p>
+<p>It 1r&gt;fS|[,1ea io !1 would have been unnatural to abandon a son otherwise father’s than in cases of extreme necessity. Vishnu and Manu i10ULIgo further than this, and declare it as punishable in any case if father and son were to forsake one another. Apastamba deliberately forbids the sale and purchase of children.11</p>
+<p>As after the death of the father the brothers were mutually liable for the performance of the Sanskaras (Nar. XIII. 33), so in the father’s lifetime this duty had to be regularly performed by himself.</p>
+<p>Altogether, the restric­ tions on the father’s power occur chiefly in the more recent Smritis, just as the putricc potestcis under Roman Law was successively lessened.</p>
+<p>The attainment of majority on the completion of the sixteenth year5 at first had no influ­ ence on the son’s position towards his parents, gradu­ ally, however, the grown-up sons acquired an influence on the administration of the family estate ; and thus we find it proclaimed by Vishnu, Ynjnavalkya and other<sup id="fnref:p95-1"><a class="footnote-ref" href="#fn:p95-1">30</a></sup><sup id="fnref:p95-2"><a class="footnote-ref" href="#fn:p95-2">31</a></sup><sup id="fnref:p95-3"><a class="footnote-ref" href="#fn:p95-3">32</a></sup><sup id="fnref:p95-4"><a class="footnote-ref" href="#fn:p95-4">33</a></sup></p>
+<p>HINDU FAMILY SYSTEM. Lf.cture writers of the middle period of Indian Law1 that in property inherited from the grandfather the sons possess an equal right with the father.</p>
+<p>In an anonymous metrical text a similar distinction as to the comparative right ot the father and of the sons is made between the gems, pearls, corals and'the like on the one hand, and the whole immovable, estate on the other hand.</p>
+<p>Another text of doubtful origin states that immovables and bipeds, though acquired by the father himself, must not be given away' or sold without convening all the sons, because those who are born, and even those who are yet unbegotten or in the womb, require means of subsist­ ence.</p>
+<p>It is worthy of remark that the tendency to pro­ tect the property against dissipation has led to a restric­ tion of the father’s proprietary right" over immovables, . even in the cases of his own acquisitions.</p>
+<p>It would be a mistake, however, to interpret these texts literally.</p>
+<p>The sons might interfere where the father was about to give • aWay his entire property to the Brahmans or to dissipate it. But the absence of their consent could not invalidate the gift or alienation, whei’e it had been accomplished.</p>
+<p>And so we find it stated that even a single coparcener may give, mortgage or sell immovable property, where the family are in distress, or for a pious purpose." What was</p>
+<p>In spite of all such inroads on the paternal authority, the left oi it. position of the patriarch at the head of a joint family must have constantly remained one of great dignity, even in the middle period of Indian Law.</p>
+<p>Owing to the custom of early marriages, he might find himself a grandfather shortly after thirty, and a great-grandfather before fifty. ■ All his grandsons and great-grandsons would stand in the same relation towards him as his sons; and their wives would be considered as equal to his daughters.</p>
+<p>Thus a daughter-in-law is expected to prostrate herself on the ground before her parents-in-law, who in return of this humble salutation may make her a present of Stridhana (Padavandanika, or Reverence Stridhana). Nor were the ' junior family members likely to emancipate themselves. from this patriarchal despotism by founding separate ■ households.</p>
+<p>Even now-a-days it is the rule that married sons will rather bear with the inconvenience attaching<sup id="fnref:p96-1"><a class="footnote-ref" href="#fn:p96-1">34</a></sup><sup id="fnref:p96-2"><a class="footnote-ref" href="#fn:p96-2">35</a></sup></p>
+<p>ACCORDING TO THE SMI1ITIS. to constant abode at their father’s house than incur the Lecture expense and responsibility of a separate establishment. .But how after the death of the father ? The motives for common residence of the family members would eontmue to operate as before, but who was to succeed to the genimre. dignity of patriarch ?</p>
+<p>It appears that in early times the Law ot Primogeniture used to prevail in that case.</p>
+<p>Several ot the older Smritis1 contain the rule that on the demise oi the father, or of both parents, the right to the estate shall descend to the eldest son, protecting the rest like a father.</p>
+<p>According to Harlta, the Law of Primogeniture obtains even in the lifetime of the father, if he is decayed,2 absent on a journey or diseased.</p>
+<p>The extent of the eldest son’s right is not clearly defined, but his authority was hardly inferior to that of the father. Ac­ cording to an opinion cited by Apastamba the eldest, son is the heir.</p>
+<p>Haiita and Cankhalikhita say that he shall manage the estate, and Manu forbids him to embezzle common property.3</p>
+<p>The traces in the Indian law-books of the special regard paid to seniors are indeed</p>
+<p>Thus it is considered a heavy offence, very numerous. it a younger brother were to marry before his elder brother, or a younger sister before her elder sister; a curious atonement for this offence is prescribed in the Dharmasutra of Vasishtha (XX. 7—10). Both the elder and younger brother shall do penance ; and the younger brother shall afterwards offer his wife to the elder brother, who, however, must at once return her to be once more wedded to the junior brother. An analogous course of atonement is prescribed for the husband of a younger sister married before her elder sister.</p>
+<p>It is also considered as sinful in a younger brother to kindle the sacred fire before that ceremony lias been performed by an elder brother.</p>
+<p>The various modes of unequal distribution ot the estate, according to the relative age of the brothers, will be dis­ cussed in connection with the subject of inheritance.</p>
+<p>All elder relatives are entitled to respect and reverence from their junior relatives. A maternal grandfather, maternal and paternal uncles and other near relatives, together with<sup id="fnref:p97-1"><a class="footnote-ref" href="#fn:p97-1">36</a></sup><sup id="fnref:p97-2"><a class="footnote-ref" href="#fn:p97-2">37</a></sup></p>
+<p>HINDU FAMILY SYSTEM. Lecture their wives, are declared equally venerable as a spiritual teacher, who in his turn is held equal to a father.1</p>
+<p>Though this deep sense of the deference due p ositi of the seniority pervades the Indian Law, the Right of Priittogenimunnger. ture is opposed by such an early author as Apastamba (II. 6, 14).</p>
+<p>Cankhalikhita says that when the father is disabled, the J management of the estate shall be under­ taken by the eldest son or, with his consent, by a younger son.</p>
+<p>Narada (XIII. 5) declares that either the eldest brother shall become the head of the family, or even the youngest brother, if he is capable, because the property of a family depends on ability.</p>
+<p>This is good sense and corresponds to modern practice.</p>
+<p>It nuiy be that some of the texts which I have quoted as relating to the power of an eldest son in general over the family estate have really to be referred to the eldest son in his capacity of manager.</p>
+<p>Narayana, in commenting on Manus prohibition (IX. 214) regarding an embezzlement of common property by the eldest brother, states that this applies to any one among the coparceners to whom the management of the family property has been entrusted.</p>
+<p>Narada says that the manager shall be honoured by his brothers by presents of food, dress and vehicles.</p>
+<p>But this was a matter of favour, and not of right. The proprietary right of the manager stood not a whit higher than that of the other coparceners. He had, of course, a large discretionary power over the common income and expenditure. But to all coparceners alike applies the general maxim of Vyasa, that a single coparcener has no power to sell, or give away coparcenary property, without the consent of the rest. This prin­ ciple is, indeed, subject to the exception stated by Brihaspati, that necessity or a pious purpose justifies such alienations. As a rule every ordinary acquisition that has been made by a single member of the coparcenary, must be delivered into the common chest or purse.</p>
+<p>The charges on the estate, such as the maintenance of minors, females and disabled males, and the marriage expenses of the daughters or sons of any coparcener, are equally binding on all. coparceners.</p>
+<p>The closeness of their union appears from the rule that between undivided brothers bearing testi-<sup id="fnref:p98-1"><a class="footnote-ref" href="#fn:p98-1">38</a></sup></p>
+<p>ACCORDING TO THE SMRITIS. mony, bailing, bestowing gift and accepting presents is Lecture not allowed to take placed</p>
+<p>It may be remarked, in conclusion, that the provisions ^ ' of the Indian Law regarding the mode of enjoyment of enjoyment common property are but scant}7. This may be lamented of common from an European point of view, but it would have been r,roP°rDunnatural in an Indian writer to lose many words about such an universal institution as the joint family, every body being familiar with it from his daily experience. The European student of Indian Law, who does not possess the same advantages, may make up for this deficiency by means of a careful study of the detailed rules on partition. Partition, says Apararka, does not create a new right; it has but the effect to render visible the right of each of the former joint owners to his particular share of the estate."<sup id="fnref:p99-1"><a class="footnote-ref" href="#fn:p99-1">39</a></sup></p>
+<p><em>Scan pages 82–99 of the <a href="https://www.indianculture.gov.in/rare-books/title=Outlines_of_an_History_of_the_Hindu_Law_of_Part.../nid=241633">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p83-1">
+<p>,1- NfPhffi stmfc conjunctio maria eb femiute et consortium omnia vitas, umni et Lumani juris eommunicatio. J Narada, XIII. S3, 34.&#160;<a class="footnote-backref" href="#fnref:p83-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p84-1">
+<p>See Pandit Jib.iuanda’s Dharmasliastrasangraha, I, p. 590, ?1. G7.&#160;<a class="footnote-backref" href="#fnref:p84-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p84-2">
+<p>Ibid, II. 325, &lt;?1. &lt;&gt;.&#160;<a class="footnote-backref" href="#fnref:p84-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p84-3">
+<p>Ind. Stud ion, V. 310 ; Narada, XII. 22, 23.&#160;<a class="footnote-backref" href="#fnref:p84-3" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p84-4">
+<p>See Dr. G. D. Banerjee, Hindu Law of Marriage and Stridlian, 47.&#160;<a class="footnote-backref" href="#fnref:p84-4" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p84-5">
+<p>Ib id , 98—99,287—274.&#160;<a class="footnote-backref" href="#fnref:p84-5" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p85-1">
+<p>ver?lelch- rteohtswissenschaft. V - " [Skt.] v!r Gaut- IV- 6“ 15 i Yfijn., I, 58-61 ; Vishnu, XXIV,</p>
+<p>Baudh-'1- 1I’20; Caukha- 1V’ It may be observed that Agvalayaua s definition of the Paigacha form differs from the ordinary one. According to him, it consists in forcible abduction of a maiden, while her guardians are asleep or intoxicated.&#160;<a class="footnote-backref" href="#fnref:p85-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p88-1">
+<p>See Dr. Biihler’a note on Vasishtha I. 37. It has to be observed indeed that, in the passage of Vasishtha, this test is interpreted differ­ ently by Dr. Biihler, as containing a prohibition of the purchase of a bride. J See Dr. iSiihler’s note on Vasishtha I. 36.</p>
+<p>What follows has been partly taken from the author’s Paper on the Legal Position of Women in Ancient India (Journ. of the Nat. lad. Assoc.. 1877.;&#160;<a class="footnote-backref" href="#fnref:p88-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p89-1">
+<p>Manu, IX, 81; Niirada, XII. 91.&#160;<a class="footnote-backref" href="#fnref:p89-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p89-2">
+<p>Taitthiriya Sanhita, VI. 5. 10, 3 ; Kathaka, XVII, 9. See also Nimkta, III, 4, where it is farther stated that females may bo given away, sobl or abandoned.</p>
+<p>Manu, IX, 90-92 ; Yajn., I. 64 ; Vishnu. XXIV. 40. This is the custom of Svayamvara, so well known from Indian fiction.&#160;<a class="footnote-backref" href="#fnref:p89-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p89-3">
+<p>Vishnu. XXIV, 41 ; Manu, IX, 98.&#160;<a class="footnote-backref" href="#fnref:p89-3" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p89-4">
+<p>Dr. G. I), llaneriee, Lecture I I ; Kohler. Ind. Ehe-und Familicureeh'i, 20-33.&#160;<a class="footnote-backref" href="#fnref:p89-4" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p90-1">
+<p>Narada. XII, 89.&#160;<a class="footnote-backref" href="#fnref:p90-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p90-2">
+<p>Vyasa, II, 13, 14, Brihaspati.&#160;<a class="footnote-backref" href="#fnref:p90-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p90-3">
+<p>Yajn., II, 52.&#160;<a class="footnote-backref" href="#fnref:p90-3" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p90-4">
+<p>Apast.. II. 6, 14, 16.&#160;<a class="footnote-backref" href="#fnref:p90-4" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p90-5">
+<p>Manu, V, 154.&#160;<a class="footnote-backref" href="#fnref:p90-5" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p90-6">
+<p>Narada, XII, 94 ; Manu, IX, 77-78.&#160;<a class="footnote-backref" href="#fnref:p90-6" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p90-7">
+<p>Narada, XII, 91 ; Gaut., XXII, 3o ; Yajn., I, 70 ; Manu, XI, 177; Harita, Brihaspati.&#160;<a class="footnote-backref" href="#fnref:p90-7" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p90-8">
+<p>Parapara, X. 30. “ That degraded and sinful woman who has brought forth a child after adulterous intercourse, her husband being absent, or having been forsaken by her, or being dead, shall be left in another</p>
+<p>Other offences for which a wife may be abandoned country (exiled).” entirely or banished are mentioned, e. y., by Manu (IX. S3), and Narada fXII 92) V » Yasisiitha, XXI, 1-9 : Manu, VIII, 371 ; Gaut., XXIII, 14, etc.&#160;<a class="footnote-backref" href="#fnref:p90-8" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p91-1">
+<p>Vishnu, XXVI. 1 ; Cankha in the Mitaksh, etc. As to remarriage with low-caste wives, see Manu .III. 12-11, etc.</p>
+<p>Thus the 26th chapter of the Vishnu-smriti contains a discussion of the order of precedence among many wives of one man.&#160;<a class="footnote-backref" href="#fnref:p91-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p91-2">
+<p>See o. g., Narada, XII. 78, 79 ; Yajnavalkya, II, 290.</p>
+<p>Ic lias been argued that there is no reason for questioning the correctness of Raghunandanas reading of that textfromthe Rigveda,accord­ ing to which the practice of Sati is inculcated in it. See Trailokyanath -Mittra's Tagore Lectures, pp. 99—106. However, the statements of such a modern author as Raghunandana have no weight in settling a question of reading in Ike text of the Rigveda. which has been handed down unaltered from generation to generation for many centuries, and the. authentic version of which is now universally accessible in several printed editions.&#160;<a class="footnote-backref" href="#fnref:p91-2" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p92-1">
+<p>See Zimmer, Altiml. Leben, 331.</p>
+<p>See particularly Narada, XII. 07 ; Para5ara IV. 28 : Mann IX 115, and the other texts regarding the son of a i unai dhu.</p>
+<p>these texts show that marriage with another than a virginwasnot considered as illegal, but that the offspring of such unions was not considered as equal to ^ M U e / M S :^Burnell, South Indian Palajogr. 2. ed.. 120. The Digest writers are’not agreed about the praiseworthiness of Sati. Thus it is highly extolled in the Mitakshara (Acharadhyaya) and in Cndharacharyae Smi ityarthasHra, but the Smyitichaudrikii ( Vyavaharakanda) declares the performance of Sati to be less meritorious than a chaste life.&#160;<a class="footnote-backref" href="#fnref:p92-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p93-1">
+<p>See the General Note to Jones’s Manu.&#160;<a class="footnote-backref" href="#fnref:p93-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p93-2">
+<p>Vasisht.ha XVII. 76—80 ; Maim IX. 74—76 ; Narada XII. 96—100.&#160;<a class="footnote-backref" href="#fnref:p93-2" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p93-3">
+<p>Manu has also been quoted on the authority of Mitramipra and Haradatta. as asserting the incapacity of women to inherit.</p>
+<p>See Mandlik. 367. But this is due to a false reading' of M. IX. 18 (Adayadiih or Hyadiiya9cha for Amanfcruyelia)</p>
+<p>The reading of the tisaitus receptus is supported by the best [Skt.] and by the Oommentari«sof Medhatithi, Govindariija, Narayana, Nandanacharyaand Raghavaninda.&#160;<a class="footnote-backref" href="#fnref:p93-3" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p94-1">
+<p>Mann VIII. 299 ; Vae. XV. 2 ; Manu VIII. 410; Nar. V. 30 ; Nar. I. 3. 36 : Cankha anti Hiirita.&#160;<a class="footnote-backref" href="#fnref:p94-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p94-2">
+<p>Manu VIII. 416 ; Nar. V. 30 ; Nar. I. 3. 32, 38, 39.&#160;<a class="footnote-backref" href="#fnref:p94-2" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p94-3">
+<p>Apaet. I. 10, 28, 9-10 ; Buudli. II. 2, 3, 42.&#160;<a class="footnote-backref" href="#fnref:p94-3" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p95-1">
+<p>Vas. XV. 2—4.&#160;<a class="footnote-backref" href="#fnref:p95-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p95-2">
+<p>Vishnu XXXI. 1, 2.&#160;<a class="footnote-backref" href="#fnref:p95-2" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p95-3">
+<p>Colebrooke. Dig. Y. 8, ccccxxiv ; Manu II. 14o.&#160;<a class="footnote-backref" href="#fnref:p95-3" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p95-4">
+<p>Vishnu V. 113 ; Manu VIII. 389 ; Apast. II 6,13. U -]2-</p>
+<p>Nar. I. 3, 34. Brihaspati, in a text quoted by Apararka and others, states that males attain majority in the sixteenth year, (Ac; the Sans­ krit, toe Appendix.') This is ambiguous.</p>
+<p>But the phrase</p>
+<p>*4111 SUIT in the text of Narada (I. 3. 32). on which the legal doctrine about majority is usually rested, has to be referred most pro &gt;a 3 0</p>
+<p>K C01n* pletion of the sixteenth year.</p>
+<p>Similarly.</p>
+<p>ishnu XXIV. 10, etc.) means up to the fifth degree (of relationship) inclusive. Some of the Bengal writers, however, take a different view of the matter, and make minority terminate at the beginning of the sixteen!, i jour. Grihaysutras describe a ceremony called Godaua. which was to je per­ formed on coming to man's state, in the sixteenth or eighteenth tear.&#160;<a class="footnote-backref" href="#fnref:p95-4" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p96-1">
+<p>YMinu XVII. 2; Yajnavalkya II. 121 ; Brihaspati, Vyksa. Kiityayaua.&#160;<a class="footnote-backref" href="#fnref:p96-1" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p96-2">
+<p>Lriiiaspati in Borne works, an anonymous writer in others.&#160;<a class="footnote-backref" href="#fnref:p96-2" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p97-1">
+<p>Gant. XXVIII. 1. 3 ; Apasfc. II. o, 6. 14. C,; Manu IX. 10. etc.</p>
+<p>Prodigal according' to the reading of the Vivadatandava, etc. (Kama* dfme for Kiimamdine.)&#160;<a class="footnote-backref" href="#fnref:p97-1" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p97-2">
+<p>Mauu IX. 214.&#160;<a class="footnote-backref" href="#fnref:p97-2" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p98-1">
+<p>Vishnu XXXII. 1—5; XXVIII. 38; TVIanu II. 200, 210, 130-131; Apastamba I. -L H. H&gt; [Skt.]&#160;<a class="footnote-backref" href="#fnref:p98-1" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p99-1">
+<p>Niarada XIII. 39. (For the Sanskrit, see Appendix.) Com. on Yajn. II. 121.&#160;<a class="footnote-backref" href="#fnref:p99-1" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="lecture-iii.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. LECTURE III">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. LECTURE III
+</div>
+</div>
+</a>
+<a href="lecture-v.html" class="md-footer__link md-footer__link--next" aria-label="Next: 5. LECTURE V">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+5. LECTURE V
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

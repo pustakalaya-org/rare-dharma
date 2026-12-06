@@ -1,0 +1,764 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-ic-240431-text/introduction.html">
+<link rel="prev" href="preface.html">
+<link rel="next" href="dhammapada.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=0342bceaf1"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Trubner's Oriental Series. II: Texts From the Buddhist Canon, Commonly Known as Dhammapada (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introductory-remarks.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTORY REMARKS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="dhammapada.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. DHAMMAPADA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="simple-faith.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. SIMPLE FAITH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. SECTION VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="twin-verses.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. TWIN VERSES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-thousands.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE THOUSANDS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-xviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. SECTION XVIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="old-age.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. OLD AGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="buddha.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. BUDDHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="wide-and-diffusive.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. WIDE AND DIFFUSIVE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>? « • C° T ifc a"7 Bin’ t0 d0 g&lt;&gt;H and to purifv one’s « m l this is the teaching of the Awakened; ” he rju V se</p>
+<p>FmctlswS 130 evil way, advancing in' the « e m i o f awl^ m '«*S2£ “ Ron, lust c o r n ^ ^ e f t ’ W * ' ' 1 this’ free W . w</p>
+<p>T ust COmes fear. he who is</p>
+<p>. . Irom lust knows- neither grifef nor fear ”</p>
+<p>; ljan1-^ lust and there will bo'no sorrow and</p>
+<p>(Catena 7 C ? f no sorrow then no guilty fear.” Wit K,ufc quoting, further at length, we will simply note a t e t h e r ^eemonts, ,ycom pare stanza 239 J S k t i L * ^Catena ri&lt;. T ™ 2M ^ the recorr] of Kdsyapa oerSm t f ‘ “47 ( 7 and 111 other eases.</p>
+<p>Bht ™o ™El, i ” ‘“ L r r , r T r r i ' s l° h°</p>
+<p>!°ia d m Z T t t ^ r 1 dlfficf vev3e in l&gt;dli; 1 refer to v v</p>
+<p>]“ Cp ruu thua: “ A true Bmhinaua, though he as killed father and mother and two ™l ant ite ^ rn rllt,tm&lt;)</p>
+<p>though he has killed father and</p>
+<p>7 Mn§Sj and eV&amp;a ;i fifth from ^ n t ’’</p>
+<p>^ free and jir T T '^ n ’S®90 Verses&gt; both ProfeHor Max Miffler</p>
+<p>\: Toif 30r C)lu&lt;iera are inclined to regard them as j f ?.trui holy man wh"</p>
+<p>such Z s ltd -<sup id="fnref:p24-1"><a class="footnote-ref" href="#fn:p24-1">1</a></sup></p>
+<p>in t r o d u c t io n. assertion of the Groat Teacher, if a male or female disciple should commit either of the unpardonable sins, he or she, nevertheless, shall not be cast into hell.</p>
+<p>orld-honouied One ! how can this be, that such a disciple shall escape though guilty of such sins ? ’</p>
+<p>To whom Buddha replied, ‘ Miihfunati! attend, and weigh my words w e ll! . . -. Wjiat are these five unpardonable sins of which you speak ? They are these, to slay father or mother, to wound a paliat, to offend (i.e., to place a stumbling-block in the wfiy of) tho members of the sungba ^church), to draw th&lt;&gt; blood, from the body of a Buddha.</p>
+<p>Mahainati say, then, how a man bojnmitting these sins can be guilt­ less ?</p>
+<p>In this w ay;— is not Love ( Tanhd) which covets pleasure more and more, and so produces ‘ birth is not this the mother (mdld) of all ?</p>
+<p>And is not ‘ ignorance ’ (avidyd) the father (jpitd) of all ?</p>
+<p>To destroy these two, then, .s to slay father and mother.</p>
+<p>And again, to cut off and destroy those ten ‘ Mishas’ (O hshi) which like the rat, or the secret poison, work invisibly, and to get rid of all the consequences of those faults (i .e., to destroy all material associations), this is to wound a liahar.</p>
+<p>And so to cause offence and overthrow a church or assembly,- what .is this but to separate entirely the connection of the five skavtr dhmf (‘ aggregates’ which is the same word .as that used above for the:f Church.’) And again, to draw the blood of a Buddha, what is this hut to wound and get rid of the seven-fold body by the three methods of escape.</p>
+<p>(The seven-fold body, literally ‘ the body with seven kinds of knowledge ’ — the number seven in bids connection evi­ dently runs parallel with the seven Buddhas, whose'-blood. is supposed to be spilt; the three methods of escape are the same as the three ‘ yanas, or vehicles; Viz., Sravakas, Bodhisatwas, Buddhas).</p>
+<p>Thus it. is, Mahamati, the holy male or female disciple may slay father and mother, wound a Bahat, overthrow the assembly, draw the blood of Buddha, and yet escape the punishment of the lowest hell (avtchi).</p>
+<p>And,in order to explain and enforce</p>
+<p>INTRODUCTION. this more fully, the World-honoured One added the following stanzas:—</p>
+<p>*' Last, or carnal desire, this is the Mother,</p>
+<p>/ “ Ignorance/* this is'the Father,</p>
+<p>The. highest point of knowledge, this is Buddha,</p>
+<p>AH the “ Klealtas ” these are the liahats,</p>
+<p>Tile five' Skaiidhas, tKeso are the1 * * Priests,</p>
+<p>To ccmitoit the live unpardonable sins</p>
+<p>Is to destroy these five</p>
+<p>And yet not suffer the pains of hell? ” These comparison;- v. ill be sufficient to show the plan of the work under consideration, and to confirm the statement of the writer of the preface, “ that those stanzas are but choice selections from the various Sutras.” 1</p>
+<p>We shall now understand the remark that “ there are various arrangements or editions of the Ilhammapada % (Chinese Preface;, for it seems plain that these selections from the canonical books were not made at any one time, or generally accepted in their present form, until a much later period than the compilation of the Sutras themselves.</p>
+<p>The language of the Preface is. equally distinct on Ibis point, ‘ It was from these works, viz., the Canonical Scriptures, that the Shamans in after ages copied out, various Gathas, some of-four linos, and some of six lines,2 and attached to each set of verses a title according to the subject therein .explained ” may thus account for the various editions of the .work which, exist in Chino, compiled from original versions in India, shewing that there existed in that country also not one, but several copies of these “ exeerpta.”</p>
+<p>We must accept, Phammapada then in its present form, simply as a redaction made at an early period from canonical books, for the purpose of ready reference, or as a religious “ voder mecum<sup id="fnref:p26-1"><a class="footnote-ref" href="#fn:p26-1">2</a></sup><sup id="fnref:p26-2"><a class="footnote-ref" href="#fn:p26-2">3</a></sup></p>
+<p>The Chinese copies of this work, without exception, refer its first arrangement to the venerable Dharmatrata1 (rid. Julien. sub voce I ’a-kteou, iii. p. 44 i(),</p>
+<p>The diffi­ culty is to find out when Dharmatrata lived.</p>
+<p>He was certainly the author of the Sarnyuktabhidharma Shuster? — but although the Chinese version of this hook is before me, it gives no clue to the time in winch its author flourished.</p>
+<p>Burnouf (Introduction, pp. 566, 567) alludes to the Sthavira Dharmatrfita, otherwise Bhadanta Dhar­ matrata, as one of the most illustrious of the earliest Apostles of Buddhism.</p>
+<p>But there is much confusion in the whole matter.</p>
+<p>Whether Sthavira Dharmatrata is a different personage from Bhadanta Dharmatrata, and when either of them lived is not explained.</p>
+<p>Suffice it to say, that the author of Dhammapada is all along spoken of in our Chinese books as « Tsun-che-fS kioou,” that is, Arya Dharmatrata, and in the preface to the “ Ch’uh-yauking ’’ ho is said to have been the uncle of “ Po-su-meh,” i.e., Wsumitra.</p>
+<p>If this patriarch be the one " who took a principal part in the last revision of the Canon, as the President of the Synod under Kanishka” (Hotel, sub voce, Vammitm), then we have fair ground for assigning him an approximate date.</p>
+<p>Kanishka we assume to have reigned, about 40 B.C., and if so, then Dharmatrata may with much probability be placed some thirty years earlier— or about 70 B.C, The question to be considered now is whether it is likely that a book, compiled at this date would have gained such authority as to be accepted as semi-canonical by the numerous translators who flocked to China some two or three hundred years afterwards.</p>
+<p>(Wo dismiss for the present the consideration of the relation of this work to that known in the South.)</p>
+<p>Considering the wonderful<sup id="fnref:p27-1"><a class="footnote-ref" href="#fn:p27-1">4</a></sup> impetus given to .Buddhist research at the time alluded to, there can be no difficulty in accepting this position. I h e writings of AsaBgha,. Vasubandhu, Mglkjuna, Vasunntra, and others who lived during the first century B c, are accepted in the Northern School of Buddhism as authoritative.</p>
+<p>They have just that weight and character which works written by those called “ Fathers of the Christian Church ” have in Christendom.</p>
+<p>In the Chinese Tnpitaka there is no effort to conceal the human coroposition of these hooks.</p>
+<p>On the title page of every Sinister the authors name is given— they are called, •' Sutras” or “ Shasters but yet with the plain intimation that they were drawn up by men who lived long after the age of what we should call “ inspiration.”</p>
+<p>If, then, these other writers are regarded with reverence, equally so we may assume was the author of the present work. ' In any case it is of importance that we have here provided for us a definite assertion as to Dhammapada, with respect to its date and author— about which the Southern Iiecords, be­ yond the general assignation of this work to a portion of the canon, affirm nothing.</p>
+<p>It now remains to consider what reliance may placed generally on these Chinese versions of the Sacred Books of the Buddhists.</p>
+<p>At the Very outset of this con­ sideration we observe that they were made, if not by .yet under the immediate direction of, Indian priests.</p>
+<p>It would ju as incorrect to refer the originals of the Christian ►Scriptures now used in China to native writers, as to make the Buddhist books found there a part of the native literature</p>
+<p>Buddhism was brought to China by missionaries from India, and the books forming the canon (except where expressly named as Chinese) are transla­ tions made by those men from some Indian vernacular. Ilns leads to another remark in correction of an oft-re­ peated assertion that Chinese Buddhist books are all translations of Sanscrit works found in Nipal.</p>
+<p>It is so plain to any one conversant with the subject that such is not the case, that, any lengthened remarks on the point seem to be on necessary.</p>
+<p>We have already in English a translation of the Patimokkhanl or, as it is known in Sanscr.it, the Pratinjoksha, from the Chinese; and this version is found to agree accurately (except in some additions of a later date) with the translation from the Pali by Mr</p>
+<p>Goge.rly.</p>
+<p>Then again, we have the Samajfitaka in Chinese, agreeing in tins main with the Cali; the Brahmajala Sutra (Case lxxvii. Cata­ logue) ;. the Parinirv&amp;na Sfttra (do.) • the</p>
+<p>Sigalovdda (do.); the S&amp;rdhla Kama Sfitra (Case arxxii.), and many others, which from internal evidence we may certainly conclude were not translated from Sanscrit.</p>
+<p>And that this is so, is corroborated by the fact that many of the Buddhist books known in China wore brought immediately to that country from Ceylon by Fa-hien, and translated into Chinese directly from the sacred language of that country.</p>
+<p>But before the time of Fa-hien there had, been, a continuous .migration of Indian priests into China, who brought with them books from Northern and Central India, written, therefore, in. the dialects of those countries, and which were from them carefully translated. P These remarks will be sufficient to correct the mistake alluded to without going into further particulars,</p>
+<p>Nor would even so much have been necessary if the statements as to the character of Chinese Buddhist translations had not been endorsed by some leading scholars of the time. Take, for example, the remark of Professor Childers (" Contem­ porary Tie view” February 1876), that “ the Northern books (so-called), [which of course include the Chinese,] are of as little value for a critical examination of Buddhism, as works found in Abyssinia bearing on the Christian religion would be for an. exact acquaintance with Christianity.” is plain, however, that the Buddhist works in China, are of great .value for an exact knowledge of .that religion, because<sup id="fnref:p29-1"><a class="footnote-ref" href="#fn:p29-1">5</a></sup><sup id="fnref:p29-2"><a class="footnote-ref" href="#fn:p29-2">6</a></sup><sup id="fnref:p29-3"><a class="footnote-ref" href="#fn:p29-3">7</a></sup><sup id="fnref:p29-4"><a class="footnote-ref" href="#fn:p29-4">8</a></sup></p>
+<p>INTRODUCTION they are faithful versions of works everywhere known in India, not only during the early period of its history, but also throughout its development— or, to put it into plain figures, the hooks found in China afford us a consecutive catena of writings dating from at least ioo B.C. to 6co A.D., that is, during a period of 700 years.</p>
+<p>More than this can scarcely,: be desired for a perfect study of any religions system.</p>
+<p>We come now to a comparison of this earliest transla­ tion with that from the Pali.</p>
+<p>The J a-kheit-king .contains thirty-nine chapters against the twenty-six of the Southern edition, and 7601 stanzas against 423.</p>
+<p>We are told, how ­ ever, in the preface that the original work consisted of twenty-six chapters and 500 stanzas; and as in Buddhist calculations the next highest round number is frequently used, to denote the exact number intended, we have in this statement sufficient evidence to show that the original from which our translation was made consisted of the same chapters, and probably the same number of verses, as that known in the South— in other words, that they were identical.</p>
+<p>If so, the question, arises, Who added the ' thirteen additional sections ?</p>
+<p>It would appear from the wording of the preface that this was the work of the Indian missionary (or refugee) Tsiang-im, who added these sections after due consultation [teg waii], tak­ ing care to verify them from ancient sources, if this be so (the passage is confessedly obscure), it would lead us to suppose that the original manuscript brought to-China was the same as that known in -Ceylon, t.le differences which occur between the two being attri­ butable to special reasons existing at the time of the translation.,<sup id="fnref:p30-1"><a class="footnote-ref" href="#fn:p30-1">9</a></sup></p>
+<p>INTRODUCTION. I win now proceed to give a tabular statement of the chapters and verses which compose the Chinese and Pali versions respectively, so as to render a comparison of the two easy:—<sup id="fnref:p31-1"><a class="footnote-ref" href="#fn:p31-1">10</a></sup></p>
+<p>INTRODUCTION. works contain the same succession of subjects, whilst there are seventy-nine more stanzas in the Chinese than in the Pali throughout the chapters common to each. We may reasonably gather from, the entire considera­ tion that the version of Dhainmapada by I'harmatrfita, which was brought to China by "Wei-chi-lan, was itself a recension of an earlier edition of the same work known in India— that Dharmattata, whilst retaining the number of chapters and their subjects of consideration, added some additional stanzas to them, and that this work so revised, or re-edited, was accepted by the Council held under the presidency of his nephew Vasumitra, during the reign of K anishka, and thus acquired the reputation of a canonical portion of the Tripitaka.1</p>
+<p>If, however, the additions made to the number of stanzas in the differen t chapters can be referred to the Chinese editors (themselves Indians),then we may argue that the copies of Dharamapada, known in the north and south, may both he compilations of Dharmatrfifca, and that he was the first to draw up this collection of texts and to give it (from his own personal authority) the character of a canonical book. With respect to the accuracy of the Chinese version, it will be plain to every Chinese scholar from the following passage, that entire reliance may be placed ott it.</p>
+<p>I will select-the twenty-fifth chapter of the Pali and the thirty-fourth of the Chinese for comparison: the former con­ tains twenty-three stanzas, the latter thirty-two.</p>
+<p>The title in the one case is “ The Shaman,” in the other “ The Bhikshu”<sup id="fnref:p32-1"><a class="footnote-ref" href="#fn:p32-1">11</a></sup><sup id="fnref:p32-2"><a class="footnote-ref" href="#fn:p32-2">12</a></sup> in t r o d u c t io n. Jfci pij1 fsl fib rf i fib</p>
+<p>•tis" INTROD UCTION, Ciii</p>
+<p>'It i t</p>
+<p>&#36; 3i fiij 6ifi Jft</p>
+<p>}jij § iE m f f i</p>
+<p>1il</p>
+<p>II fjg</p>
+<p>|ij f/g sic</p>
+<p>1 jg INTRODUCTION.</p>
+<p>flfc &amp; J§ ft<sup id="fnref:p35-1"><a class="footnote-ref" href="#fn:p35-1">13</a></sup><sup id="fnref:p35-2"><a class="footnote-ref" href="#fn:p35-2">14</a></sup> INTRODUCTION,</p>
+<p>H I i it m n is ffl a r i fill f ilf in ;|i| i • f:i ^ p&gt; cs ft ft b tirl</p>
+<p>INTRODUCTION.</p>
+<p>TRANSLATION FROM THE PA LI</p>
+<p>BY PROFESSOR MAX MULLER.</p>
+<p>THE BHIKSHU (m IW d ic a n t).</p>
+<ol>
+<li>Restraint in the eye is good, good is .restraint in the ear, in the nose restraint is good, good is restraint in the tongue,</li>
+</ol>
+<p>361- In the body restraint is good, good is restraint iu speech, in thought restraint is good, good is restraint in all things.</p>
+<p>A Bhikshu, restrained in all things, is freed from ail pain.</p>
+<ol>
+<li>
+<p>He who controls his hand, he who controls his feet, he vv lio controls bis speech, he who is Well controlled, he who delights inwardly, who is collected, who is solitary and content, him they call Bhikshu.</p>
+</li>
+<li>
+<p>The Bhikshu who controls his month, who speaks wisely and calmly, who teaches the meaning and the .Law, his word is sweet.</p>
+</li>
+<li>
+<p>He who dwells in the Law, delights in the Law, meditates on the Law, follows the Law, that Bhikshu will never fall away from the true Law.</p>
+</li>
+</ol>
+<p>f X T K O B U C T l u i X.</p>
+<p>3 65-</p>
+<p>Let; him not despise what he has received, nor ever envy others: a mendicant who eBViuj others does not obtain peace of mind,</p>
+<p>366,</p>
+<p>A Biukghu who, though he receives little, does not despise what he has received, even the gods will praise hint, if'his life is pure, and if he is not slothful,</p>
+<p>He who never identifies himself with Iris body and sonl, and does not grieve over what is no more, lie indeed is called a Bhikshu.</p>
+<p>368.</p>
+<p>The Bhikshu who acts with kindness, who is calm in the doctrine of Buddha, will reach the quiet place (Nir­ vana), cessation of natural desires, and happiness.</p>
+<p>369.</p>
+<p>0 Bhikshu, empty this boat! if emptied, it will go quickly; having cut off passion and hatred, thou wilt go to Nirv&amp;raa.</p>
+<ol>
+<li>Cud off the five (senses), leave the five, rise above the five ?</li>
+</ol>
+<p>A Bhikshu, who has escaped from the five fetters, he is Called Ogkatijijja, “ Saved from the flood.”</p>
+<p>3 7 1 - Meditate, 0 Bhikshu, and be not heedless!</p>
+<p>I)o not direct thy thought to what, gives pleasure! that thou mavest not for thy heedlessness have to swallow the iron ball (in hell), ami that thou mayest net cry out when burning, “ This is pain.”</p>
+<p>INTRODUCTION-.</p>
+<p>3 72. Without knowledge there is no meditation, without meditation there is no knowledge; he who has knowledge and meditation is near unto Nirvana,</p>
+<p>373- A IVhikshu who has entered his empty house, and whose mind is tranquil, feels a more than human delight when he sees the law clearly.</p>
+<p>374 As soon as he has considered the origin and destruc­ tion of the elements (khandha) of the body, he finds happiness and joy which belong to those who know the immortal (Nirvfwra).</p>
+<p>375- And this is the; beginning here for a wise Bhikshn: watchfulness over the senses, contentedness, restraint under the Law ■ keep noble friends whose life is pure, and who are not slothful,</p>
+<p>376- Let him live in charity, let him be perfect in his duties; then in the fulness of delight he will make an end of suffering.</p>
+<p>377- As the YassiM-plant sheds its withered flowers, men should slied passion and hatred, (3 ye Bhikshua!</p>
+<ol>
+<li>The Bhikshn whose body and tongue and mind are quieted,, who is collected,,and has rejected the baits of the world, he is called Quiet.</li>
+</ol>
+<p>INTRODUCTION.</p>
+<p>379-</p>
+<p>Souse thyself 'by thyself, examine thyself by thyself, thus self-protected and attentive wilt thou live happily 0 Bhikshu!</p>
+<p>380.</p>
+<p>For self is the lord of self, self is the refuge of self; therefore curb thyself as the merchant curbs a good horse.</p>
+<p>381.</p>
+<p>The Bhikshu. full of delight, who is calm in the doc­ trine of Buddha, will reach the quiet place (FTirvarta), • cessation of natural desires, and happiness.</p>
+<ol>
+<li>He who, even as a young Bhikshu, applies himself to the doctrine of Buddha, brightens up this world, like the moon when free from clouds. After looking through this extract, we cannot doubt the fidelity of the. Chinese version of Dhammapada,— and this section is only a fan- sample of the whole. This also helps to clear the way to a fair estimate of the value of Chinese Buddhist boobs generally. The English version which follows is not made from the Text we have just considered, but from another about which I now proceed to speak.</li>
+</ol>
+<p>The “ Fa-kheu-pi-u,” ii.e. parables connected with the book of scriptural textswas translated by two Shamans of the western Tsin dynasty (.v.i 265 to a.d, 3x3).</p>
+<p>As its name denotes, .it contains certain parables, or tales, connected with the verses which follow them, and which prompted their delivery. How far these tales are genuine may be difficult to deter­ mine.</p>
+<p>Professor Max Muller has already observed that<sup id="fnref:p40-1"><a class="footnote-ref" href="#fn:p40-1">15</a></sup></p>
+<p>in t r o d u c t io n. such stories “ may have 'been invented to suit the text of the Dhammapaua rather than vice versa, ” (p. cvi. n.)i and tIus appears to be very probable; but yet tire stories found, m the work before us must have been well known m India prior to the middle of the third century A n., an . ju grng .from the ordinary period occupied in the transmission of such tales, we may reasonably refer them to a date perhaps as early as Dharmatrafca himself.</p>
+<p>The method adopted in this work is to give one or two tales and a J e or more, as the Moral.</p>
+<p>The chapters are identical with the Fa-kheu-king— the only difference being that the •verses or g&amp;thas are fewer— they are, in fact, only a se fic­ tion from the whole to meet the requirements of tne story preceding them.</p>
+<p>This arrangement is m agreement with the orighud design of the work.</p>
+<p>Baddhaghoshu, we are told gives for each verso a parable to illustrate the mean W 'of the verse, and believed to have been uttered by Buddha in his intercourse with his disciples, or in preach­ ing to the multitudes that came to hear him.</p>
+<p>And so here we have a tale for each verse, delivered by .Buddha for the benefit of his disciples, or others.</p>
+<p>As to the character of these stories, some of them are puerile and uninteresting.</p>
+<p>But if I mistake not, they are^ of a description not opposed to the character of the age to which they are assigned by the Chinese.</p>
+<p>The method of teaching by parables, it is plain, was customary in India during the first and second centuries</p>
+<p>The J&amp;takaS, and the stories which occupy such a rrreat part of the ordinary lives of Buddha (md. Eomaimc legend, passim), are illustrations of this.</p>
+<p>We know also from sculptures that these stories were familiar m India, and were, ir fact, the ordinary means for instructing the people, at »t date somewhere about the second century b c„ if not earlier 2 so that I see no reason why the parables in this work, which was brought to China, in the first</p>
+<p>INTRODUCTIO . instance, about 220 A.i). should not be the very ones attributed to Dharmatnita at least 70 u.c.</p>
+<p>I am sorry that I have .not been able to trace any agreement between these stories and those given by JBuddhaghosha. Mr. Fausboll’s notes are mostly mere transcriptions in Pali, but .yet. enough may be. gathered from these, even by one who is not a Pali scholar, to make it clear that the stories to which he refers are not the same as those I have translated; the solution of this difficulty will have to be sought in the hint before alluded to, viz., that the parables were invented to suit the text of Dliarnmapada rather than vice tend (Max Muller’s Dh. evi. n.).</p>
+<p>I shall leave any further observations on the Gathas which, accom­ pany the stories, for the notes that will be found in the book itself. The. third version of Dliarnmapada known m China is entitled “ Clmh-yau-king,” which may signify the Sutra of “ the Dawn,” or " birth of Light.” 1</p>
+<p>This work is very much expanded, consisting, in fact, of seven volumes, comprising twenty Mown or books.</p>
+<p>It is still referred to Ary a Dharmatr&amp;ta as its author; its translator was' Chufo-nicn (or, Fo-nicn (Buddhasmriti ?) the Indian (Oku) who lived during the Yaou-Tsin period, about 410 A.D. In the preface to this version we are told that Dhannair&amp;ta was uncle of Yasumitra, and that he was the original com­ piler of the stanzas and stories known as Ta-kheu- King (Dliarnmapada).</p>
+<p>It informs us, moreover, that the old term “ jn-u” ie., Avad&amp;nas, was the same as</p>
+<p>“ the Dawn,” and that these Avadanas composed the sixth of the twelve sections (angas) that made up the whole<sup id="fnref:p42-1"><a class="footnote-ref" href="#fn:p42-1">16</a></sup></p>
+<p>INTR OD UCT1 Q.N, Budd!listi Caaon-</p>
+<p>The author of the Chinese Preface has mistaken Avaclana (pi-a, i.e„ comparison; although, as Burnout states, it is difficult to account for this explanatKu. o1 the word. Ini. Bud. 64) for Kiuhnaj for it is the y S ' ! 8 fchafc-compose the sixth of the twelve parts of the ouddhist Canon (aiigas), anti as the word Mdanam is con­ fessedly used to signify " the narrative of the circum­ stance,? under which any sermon of Buddha was delivered ' (Childers, Pali Diet, sub voce), it may be very well applied to the narratives or stories which explain the circumstances under which the stanzas composing J 'unumapada were first delivered.</p>
+<p>The title</p>
+<p>“ Tho W ™ " » " Coming fora, of Light," „ . f y , t „ l aM significant one to indicate the “ origin” or “ cause," and m tins sense is a proper rendering of Md&amp;na.</p>
+<p>The pi .- ace goes on to state that a Shaman Safjghhhadanga of vt-])in (Cabul) came to Tohangan (Siganfu) about the mnuteeuth year of the period Kien-Yuen.l</p>
+<p>Haviim travelled back to India, and returned with a copy of pre®eut wort» itj 'Was eventually translated by Fonren,-with the assistance of others.</p>
+<p>Without going viroug</p>
+<p>11s voluminous work, we way observe that the whole of the first volume, comprising seventy-four double pages, is occupied with the. subject “ Impermanency,” in wlacli there are stones on stories, and verses on verses most of which appear to be artificially made for one another ; the second subject is “ Desire.” which occupies twenty-one pages; the third is “ Lust," which occupies</p>
+<p>INTRODUCTION.</p>
+<p>k J i J I'till form by the addition of a simple adjunct “ Won ;” instead of t! Foag-min ” (carelessness) as in the former copies, we have here “ wou-fong-nun,” i.e., “ absence of Carelessness,” or “ Inflection,” as in the Southern copy. Ihis may perhaps show that the original used by TV nien was not altogether uncanonieal.</p>
+<p>We may add that the1 whole number of chapters in this work is thirty-three, and that the last is, like the P&amp;li, on “ the Brhhmana.” There are ample commentaries attached to many of the verses, so that, after all, this work is of considerable value, and deserving of close examination. ( With respect to the last version of the Dhammapada in Chinese, I can only say that it is still assigned to Dharmatrata as its author,1— hut there is no resemblance in it to the earlier translation.</p>
+<p>I shall not attempt, therefore, to institute any comparison between it and the Southern copy, agreement with which alone could make any notice of it in the present work interesting or useful. I have selected the second Chinese version for transla­ tion in preference to the first, because of its completeness. If my object had been to institute, a comparison between the Pali and Chinese copies of Dhammapada, the earlier version would doubtless have been the one to select for the, purpose, but such is not the. aim of the present book. Its purpose is to show the method adopted by the early Buddhist teachers and preachers who were mainly instru­ mental in diffusing a knowledge of this religion through the Eastern world. The simple method of Parable was the one used.</p>
+<p>Doubtless it was this method which, in the first, place, contributed to the wide prevalence of the system, and has since enabled it to keep its hold on the minds of so many millions oi people.</p>
+<p>And when we consider the m the morals drawn from them) we do not wonder at the result; nor can it be questioned that the influence of such teaching must have been beneficial to those affected</p>
+<p>With regard to the critical uses to be made of the expressions herein contained,it will suffice to add that my own conviction expressed many years since respecting the primitive idea of Nirvana, that it was designed to denote a state of rest and peace, resulting from the absence of sorrow and the delusions of cease, is in this work com­ pletely confirmed; nor can I see anything .in Mr. D’Alwis’ remarks on the subject to-weaken this conviction.</p>
+<p>How­ ever, this contention is in the hands of other champions, well able from therr knowledge of the matter and of the language, to conduct it to a fair issue,, and with them i leave i t. . *iy *?°Pe m that some of our younger students (espe­ cially those already grounded in Sanscrit) maybe induced to take up the subject of “ Buddhism in China”</p>
+<p>It is one which has abundant claims on the attention of the student; of religion, but especially on the philanthropist and the missionary,! and it is my firm belief that com­ paratively little will be done either in producing an intelligible version of the Christian Scriptures in countries where Buddhism prevails (especially China and Japan) or .m placing the doctrines of the Christian religion fairly arid clearly before the people of those countries, until Buddhism is studied by every missionary, and its termino­ logy understood, as it ought to be, by those who con- Si.am j use the same terms, in a sense more or less diverse and sometimes directly opposite*? 1 lie books now in England offer a large and open field</p>
+<p>/A TRCDVCTION. for investigation, and the delight which the study of works wholly unknown to the European world must naturally afford, ought to he a sufficient inducement to tempt those who have the leisure to engage in this pur­ suit;, and to prosecute it with determination,</p>
+<p>*^wS5</p>
+<p>FA-KHEU-KIKG TSU.</p>
+<p>(Cod. i.) PR E FA C E TO THE SUTRA CALLED FA-KHEU.</p>
+<p>(Law-verses.</p>
+<p>D eiammapada.)</p>
+<p>[From the Chinese] I HE verses cr. .led Dhammapada (Tan -poIi) are select ions fxorn all the Sutras.</p>
+<p>The expression Tan means law, and the word poh means verse or sentence.</p>
+<p>These are various editions (or arrangements) of this Dhammapada Sutra. There is one with 900 verses, another with 700, and another with 500.</p>
+<p>Now the word for verse, or Gathd, signifies an extract from the Scriptures arranged accordr ;t to metre.</p>
+<p>These are the words of Buddha himself, spoken as occasion suggested, not at any one time, but at a arious times, and the cause and end of their bein ' spoken is also related in the different Sutras.</p>
+<p>Now Buddha, the All-wise, moved by compassion for the wurM, was mani­ fested in the world, to instruct men and lead them into the right way.</p>
+<p>What he said and taught has been in­ cluded in twelve sorts of works.</p>
+<p>There are, however, other collections containing the choice portion of his doc­ trine, such, for instance, as the four works knoWn as the Agomas.</p>
+<p>After Buddha left the world, Ananda collected a certain number of volumes, in each of -which the words of Buddha are quoted, whether the Sutra be large or small,</p>
+<p>PREFACE. with this introductory phrase, "Thus have I heard.”</p>
+<p>The place where the Sermon • was preached is also given, and the occasion and circumstances of it.</p>
+<p>It was from these Works that the Shamans, in after years, copied out the various Gftthas, some of- four lines, some of six lines, and attached to each set a title according to the subject therein explained.</p>
+<p>But all these verses, without- exception, are taken from some one or other of the accepted Scriptures, and therefore, they are called Law-verses (or Scripture extracts), because they are found in the Canon, Now the, common edition used by people generally is the one with 700 Gathas.</p>
+<p>The meaning of these' (Minis is sometimes very obscure (deep), and men say that there is no meaning at all in them.</p>
+<p>'But let them consider that as it is difficult to meet with a teacher like Buddha, so the words of Buddha are naturally hard of explanation. Moreover, all the literature of this religion is written in the language of India, which widely differs from that of China— the language and the books, in fact, are those, of the Devas (Heaven).</p>
+<p>So to translate them faithfully .is not an easy task. The present work, the original of which consisted of 500 verses, was brought from India in the third year of the reign of Hwang-wu (a.d. 223), by Wai-ehi-lan, and, with the help of another Indian called Tsiang-im, was first ex­ plained, and then translated into Chinese.</p>
+<p>On some pbjection being made as to the inelegance of the phrases employed, Wai-ehi-lan stated “ that the words of Buddha are holy words, not merely elegant or tasteful, and that his Law is not designed to attract persons by its pleasing character, but by its deep and. spiritual meaning.” Finally. the work of translation was finished, and after­ wards 13 additional sections added, making up the whole to 732 verses, 14,580 words, and headings of chapters,</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0033.jpg" alt="Page 33 of the scan: a picture, a plate or a page with little text." loading="lazy" width="548" height="836">
+<figcaption><strong>Scan page 33.</strong> Page 33 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0034.jpg" alt="Page 34 of the scan: a picture, a plate or a page with little text." loading="lazy" width="550" height="845">
+<figcaption><strong>Scan page 34.</strong> Page 34 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0036.jpg" alt="Page 36 of the scan: a picture, a plate or a page with little text." loading="lazy" width="554" height="860">
+<figcaption><strong>Scan page 36.</strong> Page 36 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 24–48 of the <a href="https://www.indianculture.gov.in/rare-books/title=Trubner's_Oriental_Series._II:_Texts_From_the_B.../nid=240431">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p24-1">
+<p>S'UiltleS3'</p>
+<p>But in * * ^ ird Boa.usatwa addressed Buddha and said, ■ According u! the&#160;<a class="footnote-backref" href="#fnref:p24-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-1">
+<p>W!ri ch Siitras form the second of&#160;<a class="footnote-backref" href="#fnref:p26-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-2">
+<p>These lines probably correspond the three baskets of the Buddhist</p>
+<p>to those named b y ,Spence Hardy,— Canon.</p>
+<p>{Hast am Manaeb, p. sSJ..&#160;<a class="footnote-backref" href="#fnref:p26-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-1">
+<p>According to l&amp;rnn&amp;tha, Dharma-</p>
+<p>iiahiilais. Ho distinguishes this iihat™a was cotemporary with the Brat-</p>
+<p>Santa Dh. from another Dh., who man K a liu la ; ho, with Choshalca,</p>
+<p>collected the Udtoavarga,</p>
+<p>(Sehiofvasumitra, and Buddhadeva, were</p>
+<p>ner’s Germanttuasl. p. «8 ) the four great Aoh&amp;ryas of the Vaih-&#160;<a class="footnote-backref" href="#fnref:p27-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-1">
+<p>In the present work we have the</p>
+<p>Sanscrit,&#160;<a class="footnote-backref" href="#fnref:p29-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-2">
+<p>Gpdhrakuta,”&#160;<a class="footnote-backref" href="#fnref:p29-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-3">
+<p>Bajaforms. ‘ Gijjhakiito,” “ B&amp;jagaha,” gjiha,”</p>
+<p>Sr&amp;vastt,” &amp;e.&#160;<a class="footnote-backref" href="#fnref:p29-3" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-4">
+<p>Sftvattht,”</p>
+<p>&gt; to represent the&#160;<a class="footnote-backref" href="#fnref:p29-4" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-1">
+<p>Iu the preface it is stated that</p>
+<p>summary of stanzas—there are fve there are only 75.: stanzas.</p>
+<p>The verses more iu the text than in the difference between this and the sum index in that version, and in the</p>
+<p>Chinese eight more (Tide Max Miilof the headings of each chapter must be accidental.</p>
+<p>It is curious that a ler's I)h. ix. 11.) similar discrepancy occurs in the Pali CHINESE, I’ Al i, No. of No. 0{ Verses., Verses. Title of Chapter. Title of Chapter. 1. Impermanence. 2. Inciting to Wisdom. 3. The Srftvaka V i). Simple Faith 5. Observance of Duty. 6; Reflection. 7. Loving .Kindness S. Conversation 9. Twin Verses 1. Twin Verses 10. Carelessness 2. Reflection. rr. Thought 3, Thought 12. Flowers 4. Flowers 13. The Fool. 5. The Fool 14. The Wise Man. The Wise Man. T 5- Tht Rabat 7. The Venerable. 16. The Thousands. 8. The Thousands.&#160;<a class="footnote-backref" href="#fnref:p30-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-1">
+<p>fj 17. Evil. Conduct</p>
+<p>9. Evil. 18. Punishment</p>
+<p>10. Punishment 19. Old Age</p>
+<p>11. Old Age 20. Sell Love.</p>
+<p>12. Self. 21. The World</p>
+<p>13. The World</p>
+<p>14. The Awakened. S3. Rest and Repose</p>
+<p>15. Happiness, 24. Pleasure.</p>
+<p>?6. Pleasure [Skt.] Anger</p>
+<p>17. Anger 26. Impurity. »;• Holding to the Law.</p>
+<p>19. The Just S3. The W ay.</p>
+<p>20, The Way 29. Miscellaneous.</p>
+<p>2.1. Miscellaneous 30. Hell</p>
+<p>22. The Backward Course 31. The Elephant</p>
+<p>23. The Elephant,.</p>
+<p>24. Thirst</p>
+<p>afi 33. Advantageous Service</p>
+<p>[Absent] 34. The Shaman</p>
+<p>a&#36;. The Bhikshu 35. The Brahmach^rin</p>
+<p>26. The Br&amp;hmana. 37. Birth and Death 38. Profit of Religion 39- Good Fortune. , We see, then, that from the ninth chapter to the thirty-fifth (with one exception, viz., the thirty-third) the two&#160;<a class="footnote-backref" href="#fnref:p31-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-1">
+<p>There arc some references to</p>
+<p>Vaibh&amp;shikas.</p>
+<p>It would not be snr- Dhannatrata in M. Waasiliefs work</p>
+<p>prising if we found that the edition&#160;<a class="footnote-backref" href="#fnref:p32-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-2">
+<p>Buddhism,”</p>
+<p>(le Bouddismo,</p>
+<p>of Dharnmaoai i prepared by Di Paris, 1865) viz., in [Skt.] 48, 50, 270.</p>
+<p>msitrafca,belonged to the VaibhAshika Prom these it would seem that he</p>
+<p>school, whilst that known in Ceylou was one of the great leaders of the</p>
+<p>waa compiled by the Sautr&amp;ntikas.&#160;<a class="footnote-backref" href="#fnref:p32-2" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-1">
+<p>[Skt.] &amp; fits</p>
+<p>A ft: II</p>
+<p>£ lib 31</p>
+<p>7fi</p>
+<p>ffi i l l</p>
+<p>Jib&#160;<a class="footnote-backref" href="#fnref:p35-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-2">
+<p>Here ends the Text as found in the PMi.</p>
+<p>I have, however, added the whole of the Chinese. 'IS m [Skt.] « p S P11 [Skt.] ?V' [Skt.] 1</p>
+<p>MmKrmMwfmiStill8^l«l ite '."&#160;<a class="footnote-backref" href="#fnref:p35-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-1">
+<p>In the “ Chi-yuen-tU-pao-kh&amp;n- (Dhaminapada), and it is explained tung-tsung-lti,” Kionen x. fol. i, this in the margin that the verses are work is quoted as “ Fa-kheu-pen-mih mere selections from the beginning king,” i-e.y “ beginnings and endings</p>
+<p>and conclvdon of the original work, from the book of scriptural texts” i Max Muller, .Oh. is. dated by General Cunningham from s XI,e Sculptures at Eharalmt are the time of Asoka, some 3u° B-c-&#160;<a class="footnote-backref" href="#fnref:p40-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-1">
+<p>In the Encyclopaedia known os</p>
+<p>verses, I observe, are repeated in Chi-ynen-fa-pao-klva’u-tung-tsun.g-liu</p>
+<p>each alternate section, as in ». “ re- Catalogue, Case xci), this work is</p>
+<p>train.” The Colophon explains that also called “ Chirh-yau-lun,” Kionen</p>
+<p>this work belongs to the class known 9, fol. Y.</p>
+<p>This book deserves atten-</p>
+<p>as “ In-tou-cho-tsah,” i.e., “ Indian tion. It would well repay translation,</p>
+<p>Miscellanies/* perhaps the Khuddafca if the study of Chinese Buddhist</p>
+<p>nikdya of the South, books over commands notice.</p>
+<p>The</p>
+<p>\: ft j</p>
+<p>v/Am, pp pp PPp.</p>
+<p>P. ■■ p . p P at p!5 e1S.; tiie. *ourfcil section, however, seems to V ue, tiie difference occurring between the Chinese earlier versions and the secoiu of the P&li; in the first the subject is “ Careless- SS1 ln the second it is “ Befiection;" now in the version we are considering the subject is restored to the .Til 1 . ,. rj , y'wclZa, ’; t d Kien-Tuai °B,y ,Mted * - although m the ilal-kwo-tu-chi the peculiar simplicity of these tales, and the truth contained Catalogue of the Chinese Sung dynasty (Soo or 900 a I) ) and Tnp, aka, CaseLXXVII., p. 9S. The is, therefor,/ very corrupt, translation was made so late as the tW d u m “ f ' Tem&gt;lrk3 ***** * re3»&gt;ectin£ incorrect translaf t W wo k 1 [Skt.] n e r . e e tious of religion, phrase., by the late in their work amongst Buddhists, in I»r. BaUanlyne, “ ChristiilitV con t,rstod wi* Buddhism, _ by_M. Ed. Laboulaye, Introduction, pp. viii, H. pp. vm , xvi. Compare also some a The expression used by the Boman Catholic missionaries for “ God ” aries in China, has some expression (tien ehu) is the common term in or other which would convey to the Buddhist books for “ Indra,” or, as mind of the Buddhist, either a perwe should, say, “ Jupiter.** Almost verted idea, or else one repugnant every page of the Now Testament to his' prejudices. ''.'Such expressions version used by Protestant mission* ought, therefore, to be explained.&#160;<a class="footnote-backref" href="#fnref:p42-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="preface.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: PREFACE">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+PREFACE
+</div>
+</div>
+</a>
+<a href="dhammapada.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. DHAMMAPADA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. DHAMMAPADA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

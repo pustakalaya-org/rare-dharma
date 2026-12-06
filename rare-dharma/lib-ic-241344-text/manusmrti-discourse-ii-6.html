@@ -1,0 +1,708 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-ic-241344-text/manusmrti-discourse-ii-6.html">
+<link rel="prev" href="manusmrti-discourse-ii-5.html">
+<link rel="next" href="manusmrti-discourse-ii-7.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=0342bceaf1"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>6. MANUSMRTI: DISCOURSE II (6) - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#61-manusmrti-discourse-ii-6" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+6. MANUSMRTI: DISCOURSE II (6)
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Manu-Smrti: The Laws of Manu with the Bhasya of Medhatithi Vol. I, Part II (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="manusmrti-discourse-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. MANUSMRTI: DISCOURSE II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="manusmrti-discourse-ii-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. MANUSMRTI: DISCOURSE II (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="manusmrti-discourse-ii-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. MANUSMRTI: DISCOURSE II (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="manusmrti-discourse-ii-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. MANUSMRTI: DISCOURSE II (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="manusmrti-discourse-ii-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. MANUSMRTI: DISCOURSE II (5)
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+6. MANUSMRTI: DISCOURSE II (6)
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="manusmrti-discourse-ii-6.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+6. MANUSMRTI: DISCOURSE II (6)
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-manusmrti-discourse-ii-6" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 MANUSMRTI: DISCOURSE II (6)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="manusmrti-discourse-ii-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. MANUSMRTI: DISCOURSE II (7)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="manusmrti-discourse-ii-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. MANUSMRTI: DISCOURSE II (8)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-manusmrti-discourse-ii-6" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 MANUSMRTI: DISCOURSE II (6)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-6-manusmrti-discourse-ii-6">Chapter 6: MANUSMRTI: DISCOURSE II (6)<a class="headerlink" href="#chapter-6-manusmrti-discourse-ii-6" title="Permanent link">&para;</a></h1>
+<h2 id="61-manusmrti-discourse-ii-6">6.1 MANUSMRTI: DISCOURSE II (6)<a class="headerlink" href="#61-manusmrti-discourse-ii-6" title="Permanent link">&para;</a></h2>
+<p>H B SHOP</p>
+<p>ALWAYS SLEEP ALONE;</p>
+<p>NOWHERE</p>
+<p>SKOLLO</p>
+<p>MANHOOD TO RHN OUT;</p>
+<p>BY INTENTIONALLY ALLOW</p>
+<p>MANHOOD TO</p>
+<p>RUN OUT,</p>
+<p>BREAKS HIS</p>
+<p>Bhusya.</p>
+<p>‘ZTe should always sleep alone-, nowhere should he allow his manhood to run out,’ —i.e., not even outside; intercourse with women having been already prohibited.</p>
+<p>Next follows a commendatory statement—‘Intentionally, etc,' ‘ Intention' means wish.......By allowing his manhood to run—by any means—he ‘ breaks ’—destroys—1 his vow ’ of studentship (continence).—(180)</p>
+<p>5ft - ‘</p>
+<p>VERSE CLXXXI T he tw ice-born relig io us student, having u n in t en­ tionally DROPPED HIS MANHOOD DURING A DREAM, SHOULD</p>
+<p>THRICE RECITE THE THREE VEDIC VERSES BEGINNING WITH</p>
+<p>“ PUNARMAM,” AFTER HAVING BATHED AND WORSHIPPED</p>
+<p>THE SUN.— (1 8 1 )</p>
+<p>Bhdsya.</p>
+<p>When one renounces his vow of continence intentionally, then he has to perform the expiatory rite prescribed for the &lt; A vaklrni ’ (11.120 et.seq.)-, the present verse lays down what one should do when he does it unintentionally.</p>
+<p>No significance attaches to the mention of ‘ dream ’; the absence of intention is the only necessary condition; and no intention can be present during dreams.</p>
+<p>Hence this same expiatory rite is to be performed in a case where, even though he may be not asleep, the flow occurs involuntarily, in the same manner as certain other fluids flow out of the body.</p>
+<p>The sense of the verse thus is that—‘if one drops his man­ hood unintentionally, he should perform this expiatory rite that he should recite the three verses, etc., etc.—(181)</p>
+<p>VERSE CLXXXII H e should fetch the ja r of w a ter, flow ers, cowdung, earth AND kusHa-grass,— as much as may be required;</p>
+<p>AND DAY BY DAY HE SHOULD BEG FOR ALMS.</p>
+<p>(182)</p>
+<p>B hast/a.</p>
+<p>He should fetch as much of water in jars and other things as might serve the purposes of the Teacher.</p>
+<p>This is only by way of illustration ; the meaning being that he should do other household-work also,—all that is not abso­ lutely demeaning.</p>
+<p>What this verse is meant to indicate is that the pupil should not be made to do any demeaning work, —such as touching the utensils in which food has been eaten bv persons other than the Teacher himself. For as regards the Teacher himself, his service has been already prescribed in a general way.</p>
+<p>The compound ‘yavadarth'mi' is to be expounded as 4 yavan arthah esam.</p>
+<p>•Bay by day he should bey fo r alms ’ -—‘aims &gt; here stands for a very small quantity of cooked food, just enough for sitstenance.' It would not be right to argue that it stands tor food in general (not necessarily cooked) ; since the generic term 4 anna ’ (food) is found to be used in the prohibition coming later on (in 188) regarding 4 the food of one person; because in view of the injunction 4 having collected the alms he should present il to the Teacher and then eat it,’ where the bringing and eating arc mentioned together, it is clear that cooked food is meant; if dry grains had been brought in, how could they be eaten forthwith ?</p>
+<p>If the ervain were collected and then cooked in the Teacher’s house, the food thus cooked would be one that has the alms for its source, it would not he the alms itself.</p>
+<p>In common usage also it is cooked food that is called 4 alms.</p>
+<p>&lt; Bay by day.’—" The daily begging for alms is alreadyimplied in what follows later on (in 188)—‘ He should live every day on alms,</p>
+<p>In 188, the term ‘ every clay ’ has been added for the purpose of laying down the means of subsistence; while the term ‘ day by day ’ in the present verse is meant to preclude the possibility of some one keeping the food mixed with butter, etc., overnight and then eating it next day; the sense being that he should begjfor alms and eat it day by d a y; and he should never beg on one day and then, having kept it over-night, eat it next day after mixing it with butter, etc.—(182)</p>
+<p>The Author next mentions the persons from whom the alms are to be begged.</p>
+<p>VERSE CLXXXIII T h e R eligious Student, being pu r e, should felch alms</p>
+<p>DAILY FROM THE HOUSES OF PERSONS WHO ARE NOT DEVOID</p>
+<p>OF V eda and sa crifices, and who are famed for t h e ir</p>
+<p>DEEDS.— (183)</p>
+<p>Bhasya.</p>
+<p>‘ Who are not devoid of Veda and sacrifices'-,—who are equipped with Vedic learning, and perform the sacritioes to which they are entitled ; —* not devoid ’ means not loithout, i.e., fully equipped.</p>
+<p>4 Famed for their d e e d s —those who may not be entitled to the performance of sacrifices, but who are accustomed to meritorious acts.</p>
+<p>Or, those persons may be called 4 famed for their deeds5 who are content with their own means of livelihood, and do not go in for such means of living as usury and the like.<sup id="fnref:p225-1"><a class="footnote-ref" href="#fn:p225-1">1</a></sup><sup id="fnref:p225-2"><a class="footnote-ref" href="#fn:p225-2">2</a></sup><sup id="fnref:p225-3"><a class="footnote-ref" href="#fn:p225-3">3</a></sup> ^ ^ ^ / V E H S E CLXXXIV : RULE? OBSERVED BY RELIGIOUS STUDENT</p>
+<p>VERSE CLXXXIV H e SHOULD NOT BEG 10R FOOD FROM HIS TEACHER’S FAMILY;</p>
+<p>N‘OR FROM THE FAMILY OF HIS PATERNAL O'l MATERNAL</p>
+<p>RELATIONS.</p>
+<p>BUT WHEN OTHER HOUSES ARE NOT AVAILABLE.</p>
+<p>HE SHOULD AV5ID THE PRECEDING IN PREFERENCE TO THE</p>
+<p>SUCCEEDING,—(184)</p>
+<p>Bhasya,</p>
+<p>Eveu though the Teacher’s family may fulfil the aforesaid conditions, yet ‘ he should not beg for food ’ from that family. Aula,</p>
+<p>' family,’ stands for ‘ relations ’ ; hence one should not receive alms from the uncle and other relations of the Teacher,</p>
+<p>Paternal relations'—from the family of those related to the student on his. father’s side.—1 Prom his mater* * rela­ tions ’—t.e., from his maternal uncle and others.</p>
+<p>This verse should not be construed in such a way as to connect the words ‘ paternal relations, etc.,’ with the Teacher since the Teacher’s relations have all been included under the term ‘ Teacher's family.'</p>
+<p>“ from whom then is he to beg for food ?”</p>
+<p>From houses other than those here mentioned.</p>
+<p>‘ When other houses are not available '—i.e., not possible ;— wVien, for instance, the entire village is inhabited either by the Teacher’s family, or by his own paternal and maternal relations; and there are no other families;—or even though they are there, they do not give him alm s;—then the student may beg from those just mentioned; when others are uot available, he should first beg from his maternal relations; if these latter he not available, then from his paternal relations ; and when even these are not available, then from the Teacher's family.—(181)</p>
+<p>VERSE CLXXXV I n t h e e v e n t o f a l l t h e a f o r e s a id b e in g n o t AVAILABLE,</p>
+<p>HE AUV WANDER OVER THE</p>
+<p>WHOLE</p>
+<p>VILLAGE,</p>
+<p>REMAINING</p>
+<p>FERE AND HAVING HLS SPEECH' WELL-CONTROLLED ; BUT HE</p>
+<p>SHOULD AVOID PERSONS OF ILL-REPUTE.— (185)</p>
+<p>Bhasya.</p>
+<p>■ All the aforesaid’—i.e., those not devoid of the Veda and sacrifices and so fo r th -'being unavailable’</p>
+<p>he may minder over the whole village’ —lie may go over the whole village, irrespectively of caste and other distinctions, for the purpose oi obtaining his means of subsistence.</p>
+<p>Only ‘ he "should avoid persons of ill-repute ’—i.e., those who are known to have committed serious sins, even though they may never have been seen to commit them.</p>
+<p>Says Gautama (2-35)—‘ The may be done from all castes, save the begging of alms disreputable and the fallen.’</p>
+<p>‘ Having his speetsh well-controlled’</p>
+<p>i.e., till he&gt; obtains the alms, he should not utter any words save those used in the actual begging.—(185)</p>
+<p>VERSE CLXXXVI H aving fetched fu el-sticks from distance</p>
+<p>SUOULD PLACE THEM IN THE</p>
+<p>AIR,' AND</p>
+<p>WITH THESE HF</p>
+<p>•SHOULD, WITHOUT</p>
+<p>FAIL,</p>
+<p>MAKE OFFERINGS TO THE</p>
+<p>FIRE</p>
+<p>MOHNING AND EVENING.— (18(1)</p>
+<p>Uhasya.</p>
+<p>The term ‘ distance ’ is meant to stand for such plots of laud as are not owned by any one; for instance, the forest is distant’ from the village, and it is not owned by any one. U Mlcl&gt; wew not the meaning, and ‘ distance ’ sjmply mWiufc remote places,’—then since the exact degree 0f remoteness is not specified, the meaning of the injunction would remain indefinite. - ‘ Having fetched ’—having brought.</p>
+<p>Should glace ’—should keep.</p>
+<p>‘ In the air ’—i.e., on the roof of the house"; no placin'? is possible in the open air, without some support!</p>
+<p>‘ With these he should mike offerings morning and evening.'</p>
+<p>The fetching of the fuel may he at that or at any other time, according as the student pleases.</p>
+<p>Some people regard the ‘ placing in the air ’ as serving some transcendental purpose.</p>
+<p>Others have however held that the fuel brought fresh from the tree is wet ; and hence it is necessary to place it either on the top of the house or on that of a wall, etc. (for the purpose of drying).—(186)</p>
+<p>YEllSE CLXXXVII H e w h o, w it h o u t b e in g i l l , OMITS for SEVEN DATS, to b e g</p>
+<p>ALMS AND TO OFFER FUEL TO THE</p>
+<p>FIRE, SHALL</p>
+<p>PERFORM</p>
+<p>THE RITES PRESCRIBED FOR THE AVAKlRNTN.— (187)</p>
+<p>Bhdsya.</p>
+<p>* He who, fo r seven days ’—consecutively, ‘ has omitted to beg aims mat to offer fuel to the Fir ",—without being ill'— while not suffering from any disease,—‘shall perform the rites prescribed fo r the Acaklrnin s;—i.e., the expiatory rite the exact form of which is going to lie described in Chap. 11. (verse 118).</p>
+<p>This is said here only for the purpose of showing the gravity of the offence; and it does not mean that the rite mentioned is to lie actually performed in expiation of the omission.</p>
+<p>That this is so is shown by the fact that another much simpler expiation for this SmfH bas laid down omission- viz.: ‘ offering of clarified butter, etc.’</p>
+<p>The following fact also is another indicative of the same conclusion:—If what is mentioned here were a real expiatory rite, then on the occasion of mentioning the conditions under which the * Avakirttin-rites’ are to he performed as an expiatory rite, the author would have mentioned these omissions also, in the same way in which he has mentioned * sexual intercourse With women.’</p>
+<p>Some people interpret this verse to means as follows:— “ It is necessary to do the two acts (of begging alms and offering fuel) for seven days only; having done them for seven days, if one drops them, there is no harm in this; and these seven days are to he the first ones after IT pan ay an a.”</p>
+<p>This however is not right; as it would he in direct con­ travention to the direction that ‘ this should he done till the Pinal Return from the teacher’s house,’—as also to what follows in the next verse.—(187)</p>
+<p>VERSE CLXXXVIII T hf, a v o w e d s t u d e n t s h o u l d s u b s is t o n a l m s ; h e sh o u l d</p>
+<p>NOT (HABITUALLY) EAT THE FOOD GIVEN BY ONE PERSON.</p>
+<p>F o r THE STUDENT, SUBSISTING ON ALMS HAS BEEN DECLARED</p>
+<p>TO BE EQUAL TO FASTING.— (188)</p>
+<p>Bhmya.</p>
+<p>Objection.—“ It has already been laid down that he should sjo about begging alms every day (188).”</p>
+<p>What is there said would show that the begging of alms is meant to serve the visible purpose (of sustaining the body)-; specially as it has been subsequently laid down that &gt; having offered it to the T ea ch er, be should eat it ’; and this * eating' cannot he sanctificatory of the alms; which alone could prevent us from taking it as serving the purely visible purpose of sustaining the body.</p>
+<p>Home people have explained that the re-iteration of the ‘daily begging of alm s’ is made for the purpose of adding the further direction that ‘he should not eat the food given by one person.’</p>
+<p>But this is not right.</p>
+<p>Since the eating of the food given by one person is precluded by the term ‘ alms ’ itself. ‘ Alms ’ stands for an aggregate of ichat is obtained by begging; whence then could there he any possibility of eating the food given by one person ?</p>
+<p>The conclusion on this point is that the whole rule has been re-iterated here with a view to adding (in the next verse) that such eating of the food given by one person is permissible at Shrciddhas.</p>
+<p>‘ He should subsist on aims’ ;—he should nourish his body —sustain his life—by means of food obtained by begging; and he should not eat food received from a single person.</p>
+<p>The verse should not be taken to mean that “ he should not eat what belongs to a single person,—-he should eat what belongs to several owners ; e.g., what belongs to several undivided brothers.”</p>
+<p>For the word in the text means simply ‘one who eats one food—or one person’s food.’</p>
+<p>The term ‘ V rati’ here stands for the Religious Student; and as the fact of the rule pertaining to him is clear from the context, the addition of the word can be taken only as filling up the metre.</p>
+<p>Next follows the commendatory statement:—‘The sub­ sisting—sustaining of the body—of the student on alms only has been declared to be equal to fasting.’—(188)</p>
+<p>VERSE OLXXXIX During a performance in honour of goDs and in honour</p>
+<p>OF ANCESTORS, HE MAY, WHEN INVITED, EAT FREELY, LIKE</p>
+<p>AN ASCETIC,</p>
+<p>IN DUE ACCORDANCE WITH HIS OBSERVANCES.</p>
+<p>BY THIS HIS OBSERVANCES DO NOT SUFFER.— (189)</p>
+<p>Bhasya.</p>
+<p>This verse provides an exception, under certain conditions, to the rules regarding subsisting, on alms.</p>
+<p>‘ In honour of Clods’ -,—&gt;■&lt;&gt;., when Briihnmnas are fed in honour of the gods; and also when they are fed in honour of 4 8 2</p>
+<p>MANUS5IRTI : DISCOURSE II the fathers;</p>
+<p>if he is ‘ invited.'’ requested— ‘he may eat fr e e ly ’ —the food given by one person.</p>
+<p>But he himself should not ask for it.</p>
+<p>This again should he ‘ in due accordance with his obser­ vances ; i.e., he should avoid honey and meat, which are inconsistent with his observances.</p>
+<p>The two phrases— ‘ in due accordance a i/h his observances’ and ‘ like an ascetic’—express the same meaning ; and it does not mean that in a village ho is to eat in accordance with his observances,’ while in the forest he is to eat ‘ like an ascetic.’</p>
+<p>It is with a view to filling up the metre that the two phrases have been used.</p>
+<p>[There is another reason why the phrase ‘ like an ascetic5 should not be taken separately]—‘ Ascetic ’ here stands for the hermit, so if the student were permitted to eat ‘ like the hermit,’ the eating of meat also would become allowed for him ; as the hermit is permitted to eat meat, by such rules as ‘he may eat the flesh of dead animals ’ (Gautama, 3.31).</p>
+<p>‘ hi honour of Gods ’;—i.e., those rites of which gods are the deities; i.e., the feeding of Brahmanas laid down as to be done at the performance of the Agnihotra, the Darsha-Purmnuisa and the other sacrifices offered to the gods ; as we find in such injunctions as ‘at the Agrahayapa and other sacrifices one should feed Brahmanas and make them pronounce</p>
+<p>It is in connection with these that we have the present permission for the religious student.</p>
+<p>Others explain the term ‘performance in honour o f the gods ’ to mean that feeding of Brahmanas which is done in honour of the Sun-god on the seventh day of tire month and so forth.</p>
+<p>This however is not right.</p>
+<p>For the act of eating has no connection with the gods,-being, as it is, not instrumental m the accomplishment of any sacrifice.</p>
+<p>wllrthQ„ n fact of an act being done with reference to a &lt;r r ,A make the latter*.........</p>
+<p>of that »ct, Teacher would have to be regarded as the ‘deity ’’ when one gives a cow to him, and the room will have to he regarded as the ‘deity when one sweeps it.</p>
+<p>Then again, it is "with the X''~--- "VERSE CLXXXIX : RULES OBSERVE!) JJY RELIGIOUS STUDENT 483 eater that the act of eating is directly connected; and the Sun-sod has no active function in the fulfilment of that act (as the Teacher is in the former case); nor is he the thing aimed at (as the room is in the latter case); as the eating is not for his sake.</p>
+<p>Further, the accusative ending (in the term denoting food) denotes that it is meant for the eater, not that it is meant for the Sun-god</p>
+<p>Nor has it been enjoined anywhere that ‘ one should feed Brail manas for the sake of (with reference to) the Sun-god.’</p>
+<p>It might he argued that on the basis of usage Ave assume the existence of such an injunction.</p>
+<p>But this cannot be ; because there is always some scrip­ tural basis found for such assumption of injunctions.</p>
+<p>“ In the present case also we have such basis in the shape of the ‘ external ’ Sniftis.”</p>
+<p>If there were such a Smrti-rule, its meaning would be that ‘one should please the gods by feeding B rah manas.’</p>
+<p>And it would not be right to assume such a meaning ; as scriptural injunctions are aimed, not at pleasing the (tods, but at accom­ plishing what is prescribed by the injunctions.</p>
+<p>Then again if such Avere the meaning of the Injunction, its connection with the Sun-god and others intended to he deities could not be based either upon an object, or upon a desired result; nor again could they be the purpose, as in the case of the act of piercing; nor are they desired for their own sake, like cattle and ot,',''‘ a'JU ‘able things, for the simple reason that they are -aoi something vQ ]je enjoyed.</p>
+<p>Jf it were the satisfaction of the Sun-god (nat vvere desired,—that also, aa ill need a proof for its owe existence ; and there is no such proof available, Such^ thing as the ‘satisfaction of the Sun-god ’ is not known .y Perception or other means of knowledge,—in the way that cattle, etc., are,—whereby it could be desired and connected with the performance of sacrifices.</p>
+<p>If the motive of the man he held to he the idea that “ the Sun-god is my lord and he aa i 11 endow me with a fruit desired by me ” ;—this also cannot be accepted, as there is no proof for this either.</p>
+<p>There is no Injunction in support of</p>
+<p>It is only an Injunction that prompts to activity this idea. the person who is related to a certain well-known result, which also serves to single out the man so prompted ; but it does not point to the presence of the result. What the Injunc­ tion points to is the fact that a certain act known by other means of knowledge as leading to a particular desirable result is related to the performance as his qualifying factor.</p>
+<p>If it be held that the offering is a kind of ‘ sacrifice,’ and the feeding is a kind of disposal of it,—our answer is that that may be so regarded, if such is the usage of cultured people.</p>
+<p>But the feeding cannot be shown to have anv direct connection with the deity; and as for connection through the intervening agency of the sacrifice, that we do not object to. Then again, as a matter of fact, when people undertake the performance of such acts, they have no idea that they are performing a sacrifice; the only idea that they have is that when the Brahmanas have been fed, the particular deity would</p>
+<p>From all this it is clear that the Deity has no be satisfied. sort of action conducive to the act of feeding, nor is it the qualifying factor of any other thing that has such action. Thus then, the Deity is neither the object of the act, nor has it any connection with it.</p>
+<p>Nor again is it possible for the Sun-god and the rest to be regarded as aimed at by the act; for in the act of feeding, it is the person fed that is aimed a t; and it is the Brahmanas that are fed.</p>
+<p>Further, the mere fact of being aimed at does not make one tl'e for in that case, when one gives a cow to the Te^c^ei’! or the room, the Teacher and the room would have regarded as ‘ deities.’</p>
+<p>“ How then is there to be Brahmaga-feeding at apeifo, m* ance in honour of ancestors ?</p>
+<p>There also the fathers com. not be the ‘deities ’ of the act.</p>
+<p>The offerings made into the Fire could not be regarded as made in honour of the ancestor; as other deities are found to be mentioned in connection with them.</p>
+<p>And just, as the ‘satisfaction of the Sun-god,’ so the ’satisfaction of ancestors also, cannot be regarded as the result to be accomplished, by the act; for the very same reason that the connection of such satisfaction with the Injunction is not cognisable by any other means of knowledge.’</p>
+<p>To this some people make the following answer:—The ‘ satisfaction of Ancestors ’ is clearly recognised (as the result to be accomplished).</p>
+<p>That such beings as the ’ Fathers exist is proved by the fact of souls being imperishable; and it is only through their deeds that they become connected with is the physical bodies.</p>
+<p>The feeding of these "Ancestors principal business, of which the reward has been described in the passage—‘ feeding them, one obtains ample reward.’</p>
+<p>This reward could only consist in the satisfaction of the Ancestors; this ‘satisfaction’ again could only be in the form of happi­ ness, mental contentment; it could not be in the form ot physical gratification which follows, in the case of men, from the act of eating.</p>
+<p>This pleasure may sometimes accrue to the fathers during the different conditions of life in which they happen to be born under the influence of their own past deeds.</p>
+<p>The verbal root ‘ trp ’ denotes only satisfaction; physical gratification is something different, and can be known only by other means of knowledge.</p>
+<p>Against this the following objection might be raised “ In as much as the Son is the nominative agent in the act of feeding, how could the result, which should accrue to the a(pent, accrue to the Ancestors,—as people versed in law do not regard actions as bringing rewards to persons other than the ac ual doers.”</p>
+<p>Such an objection cannot be rightly taken.</p>
+<p>Because in this case the Ancestors themselves are the accredited agents; by the mere act of begetting the child, the father has done all this (that the son does on his behalf); in fact the son is begot for the sole purpose that he will confer on the Father benefits, seen as well as unseen.</p>
+<p>Thus then, just as in the Sarvasvara sacrifice—where the performer offers his own life and is thus absent when the subsequent details are performed,— some other persons continue to be regarded as the ‘performer, bv virtue of his having died after having requested the Brahmanas to finish the sacrifice for him, by means of the words ‘ O Brahmanas, please finish the sacrifice for me ’</p>
+<p>so would it also be in the case in question.</p>
+<p>The only difference between the two cases is that in the case of the Sarvasvara, the actual doers are the hired priests doing the act with the totally differ­ ent motive of earning a living, while in the case in question the doer is the son, who has been prompted by that same Injunc­</p>
+<p>.Tust as the Father performs the sacraments fo r his son, tion. being prompted to it by the Injunction of begetting sons, which Injunction extends up to the final admonition addressed to the son (after Upanayana),—similarly the Shraddha and other rites are performed for the father by the son.</p>
+<p>Just as the maintaining of the living father is a necessary duty of the son, as laid down in (11.10A), so is it with the dead father also.</p>
+<p>The performance of the act in question is not purely voluntary, like the Vaishvanara sacrifice, in connection with which we read—‘ On the birth of a son, one should offer the Vaishvanara cake baked on twelve pans; -h e upon whose birth this offering is made becomes glorious, an enjoyer of food and endowed with efficient organs.’</p>
+<p>Here we find that the Father comes to perform the Vaishvanara sacrifice when he desires certain results for his son ; and it is not com­ pulsory, like the Tonsure and other sacramental rites. regards the act under consideration, on the other hand, we have the direction that ‘ the rite in honour of the Fathers should be performed till one’s death,’ which shows that the rite is to be performed throughout one’s life.</p>
+<p>As regards the objection that the result of the act, according to this view, does not accrue to the doer of tin act, —this is explained in a different manner : just as in the case of the ’Vaishvanara sacrifice, the result, in the shape of having a highly qualified son, accrues to the father, who is the doer of the act,—so in the case in question also, the result, in the shape of the ‘ Father’s satisfaction,’ accrues to the son, the doer of the act.</p>
+<p>So that in both ways—whether the result accrue to the father or to the performer of the rite,—there is no incongruity at all.</p>
+<p>For as regards the father also, a result like the one in question is one that is desired by him in the very act of . . ^ A eRSE CLXXXIX : RULES OBSERVED BY RELIGIOUS STUDEX'l' 4 8 7 begetting the child ; so that the father also does not obtain a reward not desired by him.</p>
+<p>“ Tf the ancestors are not the ‘ deities ’ of the Shraddha-rite, how can it be called ‘paifra ’ (in honour of ancestors), which term has been formed by the adding of the affix denoting the deity ? ’ ”</p>
+<p>What we say in answer to this is that the Fathers are regarded as deities on the ground of their being, like deities, the entities with reference to whom the offerings are made.</p>
+<p>The ancestors are referred to in some such form as 4 this feeding of Brahmanas is done for the purpose of benefiting you.’</p>
+<p>In the offering called the</p>
+<p>‘ Pindapitf-Yajnn,' the ancestors are actually ‘ deities but of ahraddhas, the ancestors have not been regarded as ‘ deities.’</p>
+<p>As for this feeding of Brahmanas, it is on the same footing as the offerings that are made into the fire of portions of clarified butter, cake and such other things.</p>
+<p>And in this way the Brahmanas themselves occupy the position of ancestors.</p>
+<p>Hence at the time that the food is served to them, one should think of it being offered to his ancestors, with some such expression in his mind—4 this is offered to you, it is no longer mine.’</p>
+<p>The Brahmanas thus fed attain the position of the 1 Ahavaniya- fire ’ (into which libations are poured) ; the only difference being that into the Ahavaniya the offering is actually thrown, while it is only placed near the Brahmanas, and they take it up themselves.</p>
+<p>Nor will it be right to argue that “ Shi'dddhas cannot be regarded as sacrifice, as in them the syllable ‘ svdhd ’ is not pronounced with reference to the gods.” Because we find the same in the case of the 4 Svistakft ’ offerings (which are regarded as sacrifice).</p>
+<p>Thus then, the Shraddha, even though of the nature of a ‘ sacrifice,’ can be offered to Ancestors. Nor is there any incongruity in the Ancestors being the ‘deities’ (of the offering) and also the recipients of the result.</p>
+<p>We are going to explain more about this matter, which is not directly mentioned in the text, under Ohaptc'r 1 IT.</p>
+<p>From all this it becomes established that the Sun and the other gods are not ‘deities ’ in the feeding of Brahmanas.</p>
+<p>“ The definition of 4 deity ’ as one who is aimed at in a sacrifice is too narrow ; because as a matter of fact, we find the name ‘ deity ’ applied even in cases where there is no connection with any sacrifice; e.g., in such statements as—(a) ‘ the worshipping of deities,’ ‘one should approach the deities.’ But neither worship, nor going forward (which is what is expressed by approaching}, is possible with regard to deities.”</p>
+<p>There is no force in this ; as the worship may be taken as enjoined in connection with those cases where the deity is actually enjoined ; or, ii may refer to the Vishvedeoa deities as related to the Agnihotra and other sacrifices.</p>
+<p>“ Even so, the difficulty does not cease.</p>
+<p>The deity can never be the object of worship ; as that would deprive it of the very character of ‘ D eity’ (which has been defined as consisting in being aimed at in a sacrifice) ; for if it were the object of worship, it could not be the recipient of the sacrifice. has been declared that ‘ the active agent of one act cannot be an active agent of another.’ The ‘active agent’ is a particular kind of force, and this force varies with each particular act ; and as the presence of such force can lie indicated only by its effects, we can reasonably assume only that much of diversity in it as there may be effects. Erom this it. follows that what is the 4 recipient of a gift ’ must remain the recipient, it cannot become the object.—‘ How then do we have such expressions as give this to the cooker, where the nominative of the action of cooking becomes the recipient,__ or having his body wotrnded by arrows, he went away helplessly, being looked upon by the glances of his beloved, [where the object of the act of looking becomes the nominative of the act of going].’—The answer to this has already been explained ;_ such expressions become justified by the difference between the efficiency and the efficient being regarded as secondary and figurative ; as is found to be the case in such expressions as</p>
+<p>Thus then, if the act in question is ‘havingeaten, he goes,’ meant to be a worship, then its object cannot have the charac­ ter of the ‘ Deity ’; while if the Sun and the rest are ‘deities,’ then, the act enjoined cannot be regarded as ‘worship.’</p>
+<p>Nor !V ^ERSK CLXXXCX : RULES OBSERVE)) BY RELIGIOUS STUDENT cau it be held that the Sun being well known as a ‘ deity,’ the present injunction lays down its worship.</p>
+<p>Because the teini ‘ deity ’ is not a common name of the Sun and other gods, in the way in which the term ‘go ’ (cow) is of the ‘ shabaleya ’ and other bovine varieties.’</p>
+<p>To the above we make the following reply</p>
+<p>It is quite true that the Sun and others are not, in their own form, * deities ’; the term ‘ deity ’ is a relative term ; and it is only from an injunction that we can learn that a certain being is the ‘ deity ’ of an act; the fact being that when a certain offering is enjoined with reference to a being, this latter is the ‘ deity ’ of that offering.</p>
+<p>It is for this reason that Agni is not the ‘deity’ of any other offering sa"e that ‘dedicated</p>
+<p>Agni.’</p>
+<p>[All this is quite true]</p>
+<p>but no injunction of ‘ worship ’ is possible without the object to be worshipped; and deities are found to be mentioned as objects of worship.</p>
+<p>Now if the act of ‘ worship ’ is not possible when the term ‘deity’ is taken in its primary sense, then the worship may be taken as being of the nature of ‘ sacrifice.</p>
+<p>Bui, in the absence of any mention fin the injunction of feeding B rah m anas) of the substance to he offered and the deity to whom it is to be offered, the act in question cannot acquire the character of true ‘ sacrifice ’; so that the text in question may be regarded as a descriptive reference for the purpose of prescribing the ‘forenoon as the proper time for it , the sense being that ‘ all acts in honour of the gods should be done during the forenoon.’</p>
+<p>“ Why is it said that the deity is not directly mentioned? ”</p>
+<p>Bor the simple reason that there is no word direct 1 signifying anv deity.</p>
+<p>The term ‘ deity that is actual 1 found is the common name of all deities; so that the injunction refers to the worshipping of Agni, .ditya, Itudra, indra, Visiju, Sarasvatl and so forth ; and during the worship there is offering of incense, light, garland, presents and such other things.</p>
+<p>In the case of Agni, the connection with the act of worship offered is always direct/; as regards Vditya (the Sim* god) since he is far off, his worship consists in the ylhgiug of sandal-paste, flowers, etc., on a clean spot; and as regards Indra and the other gods, since they are not visible, their worshipping is done by the placing of flower, etc., accom­ panied by a reference to their names.</p>
+<p>Though in the act of worship, the beings worshipped form the predominant factor, yet inasmuch as they are subservient to the act to be done, it is the act of worship that comes to he recognised</p>
+<p>If the substance offered were the as what should he done. predominant factor, then the Deity could never form the subject of the injunction.</p>
+<p>All this is made clear in Jaimini’s Mtmansa-Sutra, 2.1.(3 and 7.</p>
+<p>The view put forward on the other hand is perfectly reasonable, the case being analogous to that of the Hymns and Eulogies.</p>
+<p>The Hymn is not made for the sake of the hymn itself; so the worship also is not for</p>
+<p>If might be argued that Hymns the sake of the worshipped. and Eulogies are not mentioned here by name.</p>
+<p>But the</p>
+<p>The accusative has answer to this has already been given. the sense of the instrumental, as in the expression ‘ saktun juhoii,’ where ‘saktun ’ has been taken as ‘ suktubhih.’</p>
+<p>Similarly the sentence ‘ mrdam gam daivatam pmdaksinani kurvlta,’—‘one should have the clay, the cow, the deity to his right,’—lays down the use of the right hand ; the sense being that all acts done in honour of the gods should he done with the right hand; the passage cannot mean that the deities ensouling the clay, etc., should be actually placed on the right; for the simple reason that the deities have no physical form.</p>
+<p>The same holds good regarding the injunction ‘one should move up to the gods.’</p>
+<p>Since it is not possible for one to go near the gods by walking on foot, and since the root ‘ gam ’ (as in</p>
+<p>‘ abhigachehel ’)</p>
+<p>signifies knowledge, why should * ahhigarnana 5 differ from Remembrance ?</p>
+<p>The sense thus is that during the act one should think of the gods; i.e., he should avoid all anxiety or distraction of the mind</p>
+<p>In this way this Smrti is found to lie one whose basis is actually found in the Vedic Injunction, which ^ays—‘One should think in his mind of that deity to whom he may he offering the libation.’ .... ;' VERSE CLXXXIX: RULES OBSERVED BY RELIGIOUS STUDENT</p>
+<p>“ But this thinking of the deity is already implied in the aiming (which has been put forward in the definition of the Deity),—which cannot be done without thinking.”</p>
+<p>This objection has no force; as mere aiming can be done also by a man who is anxious and whose mind is distracted.</p>
+<p>Thus then all such expressions as ‘ the property of the gods,’ ‘the cattle of the gods,’ ‘the substance of the gods’ and the like are to be taken as referring to such cattle and things as have been assigned to (dedicated to) the gods. Some people have held that in the section dealing with penal­ ties to be inflicted upon persons stealing the ‘property of gods,’ if is the image of the god that is meant: as otherwise the regulations bearing upon the subject would become liable to be infringed.</p>
+<p>As regards the images upon whom the character of ‘ gods’ has been imposed, things are called their ‘ property ’ on the basis of an assumed sense of ownership; and it is such property that is referred to as ‘ property of the gods,’ in such passages as—‘ the highest penalty is to be in­ flicted on the stealing of the property of Gods, Brahmanas and Kings.’</p>
+<p>In reality, gods can have no rights of ownership; and hence the literal sense of the expression being inadmis­ sible, it is only right that we should accept the figurative one.</p>
+<p>“In the present case what is the figurative sense ? In every instance of figurative use, the presence of a common function (or quality) forms the basis ; e.g., the expression ‘ the Boy is Fire ’ is used when the boy is found to possess the white resplendence of tire.</p>
+<p>Similarly in very case the figurative or secondary sense is recognised only where there is some common property present ;—the presence of such property being cognised by means of perception and other means of cognition.</p>
+<p>In the case in question however, since the sense of the deity is recognisable only bv the purpose served by it. —and the form of the deity cannot be ascertains! through that purpose,—how could there be any recognition of common properties?”</p>
+<p>Our answer is as follows:- We find particular forms of deities described in the Mantras and Arthavadas ; and all ^-tfie'se descriptions are interpreted as figurative.</p>
+<p>People who do not perceive any basis for such interpretation take the passages in their literal sense and regard Indra and the deities as actually possessing those forms ; and the similarity of such forms they actually perceive in the images ; and in this sense also it is only natural that the description should he regarded as figurative.</p>
+<p>Some people have explained that the feeding of Brahmanas at Shraddm m honour of the Vishvedevas is what is des­</p>
+<p>But such cribed here as being ‘in honour of the gods.' feeding, being part of what is done ‘ in honour of ancestor,’ becomes included under the latter phrase, and the re-iteration of it would he entirely meaningless. Then again, since we have the generic term ‘gods,’ on what grounds could we restrict it to the Vishvedevas only?</p>
+<p>If such restriction be based upon the association of the term ‘pitrya' ‘in honour of ancestors,’— then, since the acts thus spoken of would not he included in ‘tllose (lone in honour of ancestors,’—the two words could be justified on the analogy of the expression ‘go-balibarda,’ bovine bull, which is used even when there is not much diffeience between what is denoted by the two terms.__(189)</p>
+<p>VERSE CLXL This duty has been prescribed by the sages for the</p>
+<p>BRAHMANA ONLY : THIS DUTY HAS SOT BEEN SO ORDAINED</p>
+<p>FOR THE KsATTRIYA AND THE V a TSHYA.— (1 9 0 )</p>
+<p>Bhasya.</p>
+<p>The duty—that one should eat the food given by one person only under certain circumstances—that has just been prescribed, is meant for the Brahmana o n l y i t has been so ordained ‘by the sages'—by the learned, after having learnt it from the Veda.</p>
+<p>They do not intend this to apply to the Ksat I riya and the Vaishya; which means that students belonging to these t wo castes should not eat any food except what they get as alms.</p>
+<p>Objection.—“As a matter of fact, it is only the Brahmana that is entitled to eat at Shraddhas ; as is clear from such declarations as—‘Which Brahmana* are to he fed at Shraddhas, and which to he avoided ?’— £ To 1 he most deserving Brahamana etc.’</p>
+<p>and so forth ; from which it is clear that the Brahmana alone is entitled to receive gifts.</p>
+<p>Further, what we have here is a counter-exception, not an original Injunc­ tion ; and all denials are dependent upon possibility [and in the present case there is, as just pointed out, no possibility the feeding pertaining to any non-Brahmana].</p>
+<p>To the above we make the following reply</p>
+<p>It has been ordained that after the Brahmanas have eaten, the remnant should he disposed of by being made over to ‘relations’ ; and in this there is no restriction as to caste ; the man thus would feed any one who may happen to he his ‘relation’ ; and in this the recipients are indicated, not by the caste-names ‘ Ksattriya’ etc., but simply by the general name ‘relation.’ It is in view of this possibility of non-Brahmanas partaking of the food at Shraddhas that we have the prohibition in the Text.—(190)</p>
+<p>YE USE CLX L1 P rompted by the T each er, or even w hen not pr o m pted,</p>
+<p>HE SHOULD PUT FORTH HIS EXERTION TO STUDY, AND ALSO TO</p>
+<p>DOING WHAT IS HELPFUL TO THE TEACHER.— (191)</p>
+<p>Bhaqya.</p>
+<p>‘ Prompted ’—ordered—* by the teacher, he should put forth his exertion'— make an effort—' to study.</p>
+<p>“ It has been already laid down that ‘one should read when wanted by the Teacher.’</p>
+<p>How then can there he any exertion put forth by one who is not prompted?"</p>
+<p>What is here said refers to the student who has learnt a part of the Veda, and is going to learn the remainder; for this latter the ‘ instruction of the teacher’ is not necessary.</p>
+<p>Similarly he should do, without being told to do so, such helpful acts for the teacher as fetching jars of water, massag­ ing his body whenever he happens to be fatigued, and . so forth.— (191)</p>
+<p>VERSE CLXLII H aving under control his body and iiis speech, as also</p>
+<p>HIS organs of sensation and his m ind, he should stand w ith joined palms, looking at the face his</p>
+<p>T eacher.— (1 9 2 )</p>
+<p>Bhasya.</p>
+<p>On coming from some other place, ‘ he should stand looking at the face o f his Teacher,’—he should not s it:—‘ having under control, his body —i.e., he should not do such acts as the throwing about of hands and feet, laughing and so forth ; nor should he speak anything needlessly.</p>
+<p>He should control his ‘ organs o f sensation,’— i.e, if he finds anything wonderful near the Teacher, he should not think of it again and again.</p>
+<p>He should control the Auditory and other organs also; the control of the visual organ is secured by looking at the Teacher’s face.</p>
+<p>He should control the mind also ; i.e., he should avoid the thought of difficulties pertaining to scriptural matters, or of the building of houses, granaries and the like.</p>
+<p>The prohibition contained under</p>
+<p>288 with regard to ‘ making an effort to control, etc.,’—is meant to prohibit attachment.</p>
+<p>The meaning of all this is that when he is near his Teacher, he should not permit the slightest movement of his organs, even towards such things ns are not prohibited.</p>
+<p>‘ With joined palais' —i.e., with the hands joined together in the shape of a pigeon, turned u pw ards.— (192) VEllSE C L X L III : RULES OBSERVED US’ R EL IG IO U S STUDENT 495</p>
+<p>VERSE CLXLIII H e should always have h is arm RAISED, rem ain w ellb e h a v e d , AND</p>
+<p>W ELL-G U A R D ED;</p>
+<p>W H E N</p>
+<p>ADD RESSED</p>
+<p>W ITH</p>
+<p>THE</p>
+<p>W ORDS</p>
+<p>SEA TED ,”</p>
+<p>SHOULD</p>
+<p>SIT</p>
+<p>FA C IN G</p>
+<p>HIS</p>
+<p>TEACHER.— (193)</p>
+<p>Bhiisya.</p>
+<p>The arm should be raised, not only above the sacred thread, but also out of the upper garment.</p>
+<p>The ad verb ‘ altoays ’ is meant to imply that the arm is to be raised not only while he is standing, nor only while he is reading, but on other occasions also.</p>
+<p>he should have his behaviour—speech</p>
+<p>‘ Well-behaved ’ and other acts—good, above reproach.</p>
+<p>The word 1 ahoa/ys' implies that even when not near the Teacher, lie should not utter indecorous words, or do any such wrongful act.</p>
+<p>‘ Well-guarded’ ; — fully self-controlled, regarding speech, mind and eyes,—he should avoid even the slightest defects.</p>
+<p>The man who follows the bent of his desires (and does not restrain them) is called among people ‘ unguarded ’; and the opposite of this is ‘ t cell-guarded S</p>
+<p>Others explain this to mean that ‘ near his Teacher one should keep his body covered, and lie should not take off his upper garment.’</p>
+<p>In the manner thus described, ‘ he should stand’ (as laid down in the preceding verse); but when the Teacher says to him ‘ he seated ’—either in so many words, or by the gesture of his brows, etc.; the function of the injunction being to convey the direction, and this conveying need not be done only by means of words,—* he should sit.’</p>
+<p>« Facing his Teacher ’—with his fata* towards the Teacher. -(1 9 3 )</p>
+<p><em>Scan pages 223–244 of the <a href="https://www.indianculture.gov.in/rare-books/title=Manu-Smrti:_The_Laws_of_Manu_with_the_Bhasya_of.../nid=241344">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p225-1">
+<p>From the houses of' these people 4 he should fetch alms’—■- i.e., beg and bring it away.&#160;<a class="footnote-backref" href="#fnref:p225-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p225-2">
+<p>Pure ’—Clean.&#160;<a class="footnote-backref" href="#fnref:p225-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p225-3">
+<p>Daily ’—This is a descriptive reiteration.—(183)&#160;<a class="footnote-backref" href="#fnref:p225-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="manusmrti-discourse-ii-5.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 5. MANUSMRTI: DISCOURSE II (5)">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+5. MANUSMRTI: DISCOURSE II (5)
+</div>
+</div>
+</a>
+<a href="manusmrti-discourse-ii-7.html" class="md-footer__link md-footer__link--next" aria-label="Next: 7. MANUSMRTI: DISCOURSE II (7)">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+7. MANUSMRTI: DISCOURSE II (7)
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

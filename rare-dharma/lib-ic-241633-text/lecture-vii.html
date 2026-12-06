@@ -1,0 +1,839 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-ic-241633-text/lecture-vii.html">
+<link rel="prev" href="lecture-vi.html">
+<link rel="next" href="lecture-viii.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=0342bceaf1"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>7. LECTURE VII - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#71-lecture-vii" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+7. LECTURE VII
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Outlines of an History of the Hindu Law of Partition, Inheritance, and Adoption (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+TABLE OF CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. LECTURE I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. LECTURE II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. LECTURE III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. LECTURE IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. LECTURE V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. LECTURE VI
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+7. LECTURE VII
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="lecture-vii.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+7. LECTURE VII
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#71-lecture-vii" class="md-nav__link">
+<span class="md-ellipsis">
+7.1 LECTURE VII
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="lecture-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. LECTURE VIII
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#71-lecture-vii" class="md-nav__link">
+<span class="md-ellipsis">
+7.1 LECTURE VII
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-7-lecture-vii">Chapter 7: LECTURE VII<a class="headerlink" href="#chapter-7-lecture-vii" title="Permanent link">&para;</a></h1>
+<h2 id="71-lecture-vii">7.1 LECTURE VII<a class="headerlink" href="#71-lecture-vii" title="Permanent link">&para;</a></h2>
+<p>THE LAW OF ADOPTION, HISTORICALLY CONSIDERED, ri-icticrtl importance of the subject—The twelve sons in the Burmese law-books and in the Indian law-books-Principle of classification-Fifteen sons -</p>
+<p>The son procreated anywhere — Natural sons—Adopted sons — the appoint­ ed daughter_The son of the appointed daughter—Illegitimate sons of the wife and daughters—The son of concealed birth—The son of a pregnant bride—The damsel’s son—Niyoga—Origin of the Nivoga—The 'evirate—the question as to traces of polyandry in the law-books—Analogies from the laws of other nations—The son of two fathers—Adopted sons in the proper sense of the term—Early abolition of the Niyoga and other primitive modes of adop­ tion_Ti,e modern law—No formalities required—Omission of ceremonies ■</p>
+<p>Restrictions in regard to age—Adoption of a daughter’s son and a sister’s son</p>
+<p>_Supposed prohibition to adopt one whose mother the adopter could not have married—With whom is Niyoga possible ?—The Yaijayantf on adoption</p>
+<p>Niyoga obsolete—The other works on adoption—Doyaniushyayana adoption</p>
+<p>—Conclusion. Practical</p>
+<p>T h e early history of the Law of Adoption may he traced importance n those enumerations of subsidiary or secondary sons, of the sub-</p>
+<p>0Ccupy such a prominent place in the Indian Law­ books.</p>
+<p>Nearly all these substitutes for real sons are now lon'r since obsolete, but they are deserving ot attention, not°only from a historical, but from a practical point of view, because the rules regarding them, being earlier in time, have in a measure formed the basis on which adoption in the proper sense of the term has been framed by the writers of the mediaeval and modern Indian Digests.</p>
+<p>Both this fact, and the interesting new details regarding the lev irate and other ancient forms of adoption which may be elicited from the Dharmasutras, will justify me in going again over ground much trodden and reviewing briefly the statements of the ancient authors regarding the twelve</p>
+<p>The persistency of this classification may he inferred The twelve sous iii the from t}ie fact that it has found entrance into the law-books K o o L of Burma, in spite of the entirely different principles on which the Law of Inheritance in that country is built up.</p>
+<p>The Damathafc agrees with the Indian law-books even as to the names, which it assigns to some of the secondary</p>
+<p>Till? law o f a d o p t io n , HISTORICALLY CONSIDERED.</p>
+<p>145 Rons, in dividing them into two classes of six sons each, Xkctobk the first six being capable of inheritance, but not the</p>
+<p>VI1other six, and in repeatedly urging the superiority of the A u rath a (Aurasa in Sanskrit) or legitimate son of the body over all the other sons.</p>
+<p>this last point comes out very strongly in all the Indian and in the law-books, even in those which, like the Vishnusutra, ^"‘|jasn law' make no difference in principle between the six first and the six last sons as to their right of inheritance.</p>
+<p>Thus hie author of the Vishnu sutra states in the Chapter on Impurity caused by birth and death (XXII. 43), that the n th and death of sons other than a son of the body does not render their relatives impure for more than three days, whereas the ordinary period of impurity caused by the birth or death of near relations extends over ten days at least.</p>
+<p>In all the Smritis the legitimate son of the body is ie iiist of all, and the right of the others to succeed can only arise where he is wanting. Of the other sons also, each following one is precluded Principle of Irom inheriting by the one preceding in order, but the majority of the Smritis, especially the earlier works, divide, luoi cmei, the traditional twelve sons into the beforemenioned groups of six sons each, those of the second group Jcing generally excluded from inheritance.</p>
+<p>As to the names j e sons and as to the rank to be assigned to each son in t ie order of sons, there exists a great deal of variance. . Us «?ay be partly due to diversity of local usage: but m consideration of the fact that many writers, e.g., Narada, ishnu and Yajnavalkya, place none but real sons in the ii,-it group, and refer the adopted sons and other strangers ,? ^ 10 second group, it is perhaps permitted to conjecture &gt;nt this principle of classification, natural as it is, was the</p>
+<p>It has, however, been entirely abandoned miginal one. A such early writers as Gautama, Baudhayana and Manu, ^ io place the adopted sons very high in the series of sons, nml was but partially retained by other writers.</p>
+<p>Some of i e earl.y lists °f sons have been put together for compari­ son m Dr. Mayr’g book “Dasindische Erbrecht” (86-S7), and a very careful tabular synopsis of all the differences ■xisting between fourteen enumerations of this sort has been eeontly given in Mr. Mayne’s Hindu Law and Usage.1 pjftcen nder enumeration than is contained in any of the texts son s."</p>
+<p>bee, too, Rajkumar Sarvadhikari’s Lectures, p. 2.18. 14G</p>
+<p>TH E LAW OF ADOPTION, HISTORICALLY CONSIDERED. L ecture quoted by these two authors may he fo u n d in a SmiiW which is repeatedly quoted, anonymously it tsi tiue, the VII.</p>
+<p>of suck standard authors as HaradatW and Nandapandita.3 It runs as follows</p>
+<p>Hie son of tl body, the appointed daughter (Putnka), the son procreated with another man’s wife (Bijini the son of the wife, t son of the appointed daughter (Putnkaputra), the son of a twice-married woman, the damsel’s son, the son received with a pregnant bride, the son of concealed birth the son o-iven the son bought, the son self-given, the made or arti­ ficial son (Kritrima), the son cast off and the sou procreated anywhere* (Yatrakvachanotpadita) are fifteen classes of sons. In the order here enumerated, each following son slia exclude the son preceding in order as giver of the funeral ball of rice and taker of a share.</p>
+<p>Thus it has been gene­ rally ordained in the Smritis.”</p>
+<p>From the way in which the Smritis are referred to in this text, it may be inferred that the author has made up his enumeration from several older texts.</p>
+<p>In s p i t e of its recent age, the fulness of this text makes it fit to serve as basis for an examination of the Smriti Law on this subject.</p>
+<p>Beginning with the son procreated anyw here, who comes ThP con procreated }n as the last of all, I may observe that the only other text anywhere..</p>
+<p>wh*ch this kind of son is referred to occurs in t ic Yishnu-smriti; coming in, as it does, at the end of the whole list,’ the term Y atrakvachanotpadita seems to mean 'produced in any other manner than the sons previously enumerated,” and may owe its origin to the systematizing Spirit of a later age which wished to exhaust all sorts of sonship that might occur anyhow."<sup id="fnref:p158-1"><a class="footnote-ref" href="#fn:p158-1">1</a></sup><sup id="fnref:p158-2"><a class="footnote-ref" href="#fn:p158-2">2</a></sup><sup id="fnref:p158-3"><a class="footnote-ref" href="#fn:p158-3">3</a></sup><sup id="fnref:p158-4"><a class="footnote-ref" href="#fn:p158-4">4</a></sup><sup id="fnref:p158-5"><a class="footnote-ref" href="#fn:p158-5">5</a></sup><sup id="fnref:p158-6"><a class="footnote-ref" href="#fn:p158-6">6</a></sup><sup id="fnref:p158-7"><a class="footnote-ref" href="#fn:p158-7">7</a></sup></p>
+<p>TRE LAW OF ADOPTION, HISTORICALLY CONSIDERED.</p>
+<p>147 Among all fifteen sons, there are not more than four Lecture who really deserve that designation,—viz., the son of the</p>
+<p>VII. body, i- V; the offspring of a legitimate marriage between N;UX 7 his parents; the Bijiu, i. e., one begotten by a man appointed sons!™ to raise offspring to another, which offspring came after­ wards to be considered as the offspring of both j1 the son of a twice-married woman,or concubine,and of course theYatrak- ^achanotpadita or son begotten. anywhere, whatever may 'e the precise meaning ot this term.</p>
+<p>The case of the Bijin will have to be discussed in connection with the custom of Niyoga.</p>
+<p>The divers positions assigned to the son of a woman twice-married, which vary from the third to the o eventh places, are characteristic of the various opinions icld in regard to the legitimacy of the remarriage of women.</p>
+<p>sok begotten on a Cudra woman or concubine is a nth kind ot real son.</p>
+<p>But he is mentioned by some wiiters only; and some of those writers even who admit nm among the sons, notably Manu, have elsewhere pro­ hibited any marriage union with a Cudra woman. All the other sorts oi sons owe their being styled as Adopted such to a legal fiction, which is either adoption itself, orsousleast closely allied to that ancient contrivance for sup- P }big the want of. natural heirs and satisfying the craving of primitive times for male descendants. Thus the^ case of the appointed daughter and of the son The ot the appointed daughter is as closely analogous to adop- appointed tion as possible.</p>
+<p>An appointed daughter is either one who tluu“lltur' ias been charged by a father devoid of male issue to peroim the customary obsequies to him after his death, and, consequently, to become his heir herself, or one who has wen given in marriage by a father destitute of male issue on the condition expressed or implied that her son shall Je his.</p>
+<p>In the first case, the Putrika herself came to be iegarded as a son and to take a very high rank amoim the twelve sons, as may be seen from a text of Vasisbtha,<sup id="fnref:p159-1"><a class="footnote-ref" href="#fn:p159-1">8</a></sup> 148</p>
+<p>THE LAW OF ADOPTION, HISTORICALLY CONSIDERED. L ectultra in which the appointed daughter is said to he the third .son, and from the text quoted above, which makes her second only to the son of the body.</p>
+<p>It is true, that the majority of ' the Smritis never mention the appointed daughter herself as a son, and this view of the matter has been adopted by several European writers. It is, however, decidedly opposed not only to the above texts and to the analogous texts of Brihaspati and the Brahmapurana, but to the opinion of all the Indian Commentators, whatever may be thought of the philological value of their attempt at explaining the term Putrikaputra in the analogous texts of Manu and Yajnavalkya as denoting at one and the same time the son of a Putrika, and a Putrika considered as a son.1 The difference of opinion between Vasishtha and most other ancient law-writers is apparently due to the fact, that the custom recorded by Vasishtha was confined to a particular locality; and a happy discovery of Professor Bidder renders it possible even to make a plausible guess as to the particular part of India where that locality has to be looked for. When reading the Rajatarangini, the well-known history of Kashmir, with a Kashmirian, lie was told by the latter, that a certain Brahman, still living in Srinagar at the time, had changed the name of his only child, a daughter, into the corresponding masculine form, in order to obtain through her the same religious advantages as if she had been a son.</p>
+<p>The historical instance of the same practice in the Rajatarangini by which the Pandit’s narra­ five2 was suggested, viz., the History of Princess Kalyana-<sup id="fnref:p160-1"><a class="footnote-ref" href="#fn:p160-1">9</a></sup><sup id="fnref:p160-2"><a class="footnote-ref" href="#fn:p160-2">10</a></sup></p>
+<p>THE LAW OF ADOPTION, HISTOIIICALLY CONSIDERED.</p>
+<p>149 (lev! of Gauda, whose name was converted by her royal L ecture father into the male form, Kalyanamalla, makes it certain</p>
+<p>VII. that the custom of substituting by means of a peculiar legal fiction female issue to male, where the latter was wanting, is of considerable antiquity in some parts of India. As regards, however, the attempt on the 'part of the author of the Vasishfcha-smriti to trace it back to the Vedic period, it must be designed as a failure, because the passage from the Rigveda, which he quotes in support ot this view, is shown by the connection to have a totally different sense than that which he assigns to it.1 The son of tire appointed daughter, Putrikaputra, is The son universally mentioned as an heir.</p>
+<p>A number of authors— ®J,JIfnted W2.j Baudhayana, Yajuavalkya, Devala and Brihaspati— daughter, agree in declaring him second only to the legitimate son of the body (Anrasa); and Mann, by means of a copious discussion of the rights and position of the Putrikaputra (IX. 127</p>
+<p>140), arrives at the result that he is perfectly equal to the legitimate son of the body.</p>
+<p>This high posi­ tion of the Putrikaputra among the twelve sons may be taken to account in some measure for the preference which the Hindu Law of Inheritance exhibits for the daughter’s son in general; lie retained his rank at a time when the practice of appointing daughters had long become obsolete 3,1 nearly every part of India.</p>
+<p>There exists some differ­ ence of opinion as to whether it was necessary for the father expressly to reserve his dominion over the future son of a Putrika at the time of her marriage, or whether the duty of offering the funeral oblations to his maternal grandfather and the right to take his property might accrue to the son of any daughter who had no brothers. Solemn formulas, by the recitation of which at the time of tnarriage a sunless father might secure the future male issue ot his daughter to himself and religious rites accom-<sup id="fnref:p161-1"><a class="footnote-ref" href="#fn:p161-1">11</a></sup> 150</p>
+<p>THE LAW OF ADOPTION, HISTORICALLY CONSIDERED. Lecture panying such recitation, are quoted by several authors.1 In Gautama’s Dharmasutra (XXVIII. 19) fcbe opinion that a Putrika and Putrikaputra may be appointed by the implied - intention of the father alone is expressly stated to be the opinion of some—i.e., an opinion which he does not hold himself.</p>
+<p>Maim2 and Vishnu (XV. .6 ), on the other hand, especially the latter, state as distinctly as possible that any daughter who has no brothers may. become a Putrika, even though no formality of any kind has been performed. The prohibition to marry a damsel having no brothers, because her son might be estranged from his natural father and declared a Putrikaputra, occurs in Gautama’s Dharma­ sutra as well as in other law-books.3</p>
+<p>This prohibition would seem to corroborate the opinion that any daughter who had no brothers was liable to become a Putrika and her sou a Putrikaputra, whenever the father might desire it, and without any agreement, formal or tacit, having been entered into at the time of her marriage. is important to notice, that the Indian Law in this instance</p>
+<p>It may be presumed that in does not stand on ceremony. the precisely analogous case of real adoption, the customary ceremonies may likewise be dispensed with without injur­ ing the validity of the act. Iiiegiti- The process by which the appointed daughter and the sou</p>
+<p>^ie aP|)0in*'e(l daughter are raised to the dignity and 'faugh- of sons to their father and maternal grandfather respectively, though unusual, is perfectly consonant with our ters. sense of morals and justice.</p>
+<p>The case is exactly opposite • with regard to all the four sorts of sons that will now be considered.</p>
+<p>There exists a strange contrast between the strict rules of the Indian Legislators regarding the relation to the sex, and their readiness to sanction the rights even 1 Gautama XXVIII. 19-; VasislRha XVII. 17; Vishnu XV. 5; Manu IX. 127.<sup id="fnref:p162-1"><a class="footnote-ref" href="#fn:p162-1">12</a></sup><sup id="fnref:p162-2"><a class="footnote-ref" href="#fn:p162-2">13</a></sup></p>
+<p>151</p>
+<p>THE LAW OF ADOPTION, HISTORICALLY CONSIDERED. of the illegitimate sons of wives and d/Awrliters.</p>
+<p>The L ecture solution of the pi’ohlem lies in that desire ot mart,posterity which comes out so forcibly in the hymns of the Riyveda. So firmly had this desire been grafted on the minds oi She people, that it continued to operate on the theory and practice of the priestly lawyers even a long time after the disappearance of that primitive social organization which had given rise to it.</p>
+<p>It has just been seen that it called forth a form of adoption unknown to most other countries.1 It has given rise equally to some of the most curious notions regarding paternity. I may be brief with regard to the son of concealed birth (Gudhaja Gudhotpanna), i.e., the son of an adulteress ; birth, the damsel’s son (Kanina), who may be traced respectively to the Rahasu2 and Kumariputra of the Vedas;3 and the son obtained through marriage (Sahodha), i. e., received by the husband with a pregnant bride.</p>
+<p>These three may be grouped together as forming an application, unusually wide, it is true, of the Roman Law maxim Pater est quem nuptiar demonstrant.</p>
+<p>He is the father who is proved to be so by the marriage rite. The Gudhaja and Sahodha are both the illegitimate offspring of a married woman, yet the Gudhaja is almost bride, universally reckoned among the first six sons who are capable of inheriting, whereas the Sahodha is usually referred among the second six who, in general, have no such right.</p>
+<p>This difference appears to be due to the special ignominy attaching to a woman who has been married while pregnant, as the nuptial ceremony is expressly reserved for virgins alone. The Kanina, or damsel’s son, is by some authors declared Tiiedamto be the son of him who afterwards marries the mother, 80 a S01V whereas others make him the son of his maternal grand­ father.4</p>
+<p>The later Jurists have devised divers modes of reconciling this contradiction.5</p>
+<p>Arguing the point on<sup id="fnref:p163-1"><a class="footnote-ref" href="#fn:p163-1">14</a></sup><sup id="fnref:p163-2"><a class="footnote-ref" href="#fn:p163-2">15</a></sup><sup id="fnref:p163-3"><a class="footnote-ref" href="#fn:p163-3">16</a></sup><sup id="fnref:p163-4"><a class="footnote-ref" href="#fn:p163-4">17</a></sup> 1 5 2</p>
+<p>THE LAW OF ADOPTION, HISTORICALLY CONSIDERED. Lecture general gro'ud&amp;t, it. must seem strange that the illegitimate VII. son 0f o young woman should be made over to one who may lot even, have known her at the time when the child</p>
+<p>It is possible, therefore, that Nandapandita ' wtb born. may be right in restricting this rule to the case ot a woman who at the time when the child was born had been engaged already to the man who afterwards became her husband and the adoptive father of her illegitimate child ; in every other case, the child shall belong to the maternal grandfather. The case of the Kshetraja, or son of the wife, who is Niyoga. generally mentioned as the second or third in the order of sons’-5 offers a peculiar interest.</p>
+<p>In the early Aredic Schools, and even in the time of the Commentators, the rules regarding the Kshetraja have been the subject of m u c h lively discussion, the results of which are visible in the Treatises on Adoption.</p>
+<p>This discussion has been taken up quite recently, though from a different standpoint, by a number of European writers, who have left no corner unexplored in Sanskrit Literature with a view to discover in it new evidence in favour of their favourite theories reo-arding the polyandry and communal marriage of prime­ val times.</p>
+<p>Before entering on a discussion of these theo­ ries, I must briefly state the facts of the case. The practice, on which the rights of the son of the wife are founded, is generally referred to by the name of Niyoga or Niyogadharma in the law-books.</p>
+<p>Now Ni}roga means order, commission, and this order or commission in which the whole practice centres was to the effect that a brother or other near kinsman (Sapinda), or on failure of such, any member of the highest or Brahman caste was to beget a son and heir to one either deceased without leaving male issue, or alive but incapable of begetting legitimate male issue.8</p>
+<p>A strict line of conduct was prescribed both for the appointed man and woman during the time of their intercourse, and it was to be stopped when a child had<sup id="fnref:p164-1"><a class="footnote-ref" href="#fn:p164-1">18</a></sup><sup id="fnref:p164-2"><a class="footnote-ref" href="#fn:p164-2">19</a></sup></p>
+<p>153</p>
+<p>THE LAW OF ADOPTION, HISTORICALLY CONSIDERED. to free the Niyoga from the taint of sin, which might. Lecture otherwise have been considered to attach to it.</p>
+<p>For the</p>
+<p>V11~ same reason the procreation of several Kshetrajas was ordinarily prohibited, though there was an opinion in favour of the procreation, of a second Kshetraja son, but of not more than two Kshetrajas on any account, in order to secure thus the perpetuation of the race—the real end of the Niyoga.</p>
+<p>The violation of any of the above rules caused the offender to be expelled from caste.</p>
+<p>In the life­ time of the husband, the power to ordain the Niyoga is vested, of course, in him ; but it is natural to ask who may have had the power to give such an extraordinary commission as this after his death.</p>
+<p>This question may now bo satisfactorily answered from Yasishtha’s Dliarmasutra, which states (XVII. 56) that the father or brother of a (soidess) widow shall assemble the Gurus, who taught or sacrificed (for her deceased husband) and his relatives, and shall appoint her (to raise issue to the deceased).</p>
+<p>The Gurus intended here are the teacher, sub-teachers, and officiating priests of the deceased.</p>
+<p>It appears, therefore, that some time—six months according to the statement of Vasishtha—after the death of one deceased without male issue, a sort of family council, consisting of the next-ofkin and the spiritual advisers of the deceased, used to be assembled in order to appoint the person who was to be charged with the office of raising issue to the deceased.</p>
+<p>It is quite probable that the practice of Niyoga was Origin of originally confined to widows, like the well-known Hebrew</p>
+<p>Niyoga.</p>
+<p>This is at least the only form of custom of the levirate. the Niyoga to be met with in the Vedas1 and in the Dharmasutra of Vasishtha.</p>
+<p>Whether Vishnu, Yajnavalkya and Narada were acquainted with the Niyoga practised during the lifetime of the husband, does not become clear, and the remarks of the Commentators do not decide the question.</p>
+<p>Manu speaks of the appointment of the wife in one place (IX. 161), but when discussing in detail the circumstances and results of Niyoga (IX. 55—6 8 ,143—147), he seems to refer to the case of the widow alone.</p>
+<p>His Commentators deny this in order to bring every thing into harmony, but this is not the only inconsistency in Manus statements concerning the Niyoga.</p>
+<p>Gautama shows<sup id="fnref:p165-1"><a class="footnote-ref" href="#fn:p165-1">20</a></sup> 154, t h e law o f a d o p t io n , h ist o r ic a l l y c o n sid e r e d. Lkctube himself acquainted with the appointment ot a wife by her husband, but he only refers to it by way ot an appendix VII.</p>
+<p>Bau- • to the rules relating to the Niyoga of a widow. dhayana and Mann are the only two au th ors who have receiyed the Niyoga of a wife into their debmtion ot the Kshetraia. The levi- The supposition that the levirate is the principal and ouratefilial form of the Niyoga is favoured by the general history of the family relations in India. _ In the earliest times when the joint family existed in its purity, and partition of the family estate was an unknown and uuheard-of pre-ceedino’ the wives of soilless brothers must have formed part o f’the inheritance; they passed into the property ot the survivors together with the chattels of the deceased. Regular marriages of widows with their brothers-in-law in °sorae castes "area very common practice even in the</p>
+<p>There cannot be a more natural way to present day. provide for them in case they are poor than by their con­ tracting a marriage of this kind.</p>
+<p>But the widow ot a rich and powerful man could not be treated in the same manner as a pauper, nor was it consonant with equity that his property should pass to another line than his own. These two difficulties would be met by the Niyoga, i.e., by substituting a temporary intercourse ot the widow with her brother-in-law for a permanent one.</p>
+<p>The offspring ot such connection was declared son and heir to the deceased husband of his mother, and immediately on Ins birth the mother obtained the control over his estate, which she was allowed to keep till he came of age.</p>
+<p>It is true that Vasishtha states no appointment shall be through covetousness, %.e., through a desire to obtain the estates.</p>
+<p>But this is precisely one of those prohibitions affording a glimpse into the real state of things which the Indian moralists tried in vain to alter.</p>
+<p>As the Niyoga may thus b e traced to its origin m the The question as to patriarchal family system ot ancient India, it is not necessary to connect it With those survivals of polyandry which iii the law- have been detected in the ancient epic hteiatuie ot India. On the other hand, I am not prepared to deny that polyboyksandrous customs are actually referred to m the law-books as wep as in the epics, I do not mean the Narada-smriti, thou'di I found that before coming to India 1 have been represented as a strenuous adherent of the polyandrous theory, on the strength of a somewhat ambiguous passage</p>
+<p>155</p>
+<p>THE LAW OF ADOPTION, HISTORICALLY CONSIDERED. in my English translation of that work.1</p>
+<p>That passage, L kcthre I may be allowed to observe, had never been rcibnvsd to before as an argument in favour of that theory, not even by its most jealous advocates, and I have myself attacked the entire polyandrous theory in several papers published both before and after my translation of the Narada-smriti. But I have been led recently to reconsider my views by the investigations of Professor Bidder, who has pointed out to me that a certain sort of polyandry is referred to in two different Smritis. Apastamba (II. 10, 27, 2—4)speaks of the forbidden practice of delivering a bride to a whole family</p>
+<p>Brihaspati refers to the same custom in the same (Kula). terms. Both Apastamba and Brihaspati are known to be averse to the practice of Niyoga, but it is obviously some­ thing quite different from Niyoga that they are referring here.</p>
+<p>The statement attributed to Brihaspati occurs, as I nave found, in a long text in which various forbidden prac­ tices, prevailing chiefly in the south of India, are recorded. From this it might be inferred that this custom prevailed among the Dracidian races only, where it obtains even nowa-day.</p>
+<p>But the text of Apastamba does not warrant this supposition, as it refers to the custom as to an ancient one, which was enjoined by the early sages, but is now obso­ lete. The discovery of these traces of polyandry2 in the Smritis does not prove, however, that the Niyoga has to be ex- laws ofie plained in the same way.</p>
+<p>ltecent researches have proved it other to be a widely-spread custom, occurring amongst many na- naUo113* tions which have never practised polyandry. Distinct traces of its former existence have been discovered, e. g., in the old laws of my own country, Germany.</p>
+<p>Thus an old law­ book of the Province of Westphalia states that an impo­ tent man shall carry his wife out of his house, and shall ask his neighbours to approach her.3</p>
+<p>If his neighbours will not comply with his request, let him send her to the nearest fair and hang a purse tilled with his money round her neck.</p>
+<p>If she return thence relieved, let the devil help her. 1 must not omit to note that the practical character of many of the legal rules contained in that law-book is liable to considerable doul t.</p>
+<p>The curious law just referred to never has been enforced, but the idea underlying it<sup id="fnref:p167-1"><a class="footnote-ref" href="#fn:p167-1">21</a></sup><sup id="fnref:p167-2"><a class="footnote-ref" href="#fn:p167-2">22</a></sup><sup id="fnref:p167-3"><a class="footnote-ref" href="#fn:p167-3">23</a></sup></p>
+<p>THE LAW OF ADOPTION, HISTORICALLY CONSIDERED. 15G Lectuims is very old, and corresponds exactly to the Indian -Niyoga. Before passing to adoption in the proper sense of - the term, I will briefly refer to that special form of the Niyoga by wh'.Jn the son begotten in such intercourse is made to belong to two families at. the same time.</p>
+<p>The annulment of the natural relation between the begetter and his son might seem to be an essential feature of Niyoga. Nevertheless, it was held bv several writers that the son of the wife (Ivshetraja) presents the funeral oblations and succeeds both to his natural father and to the husband of his mother.1</p>
+<p>Others did not reeomiize the continuance of the (Ivshetraja) in his natural family, except when his beget­ ter had no other son than him,2 or where a special compact to that effect had been made between the two fathers,3 or where he had been begotten on a widow ; 4 or it was said that the son of two fathers (Dvyamushyayana, Blj’Vn) suc­ ceeds to half of the property only of each of his two fathers."</p>
+<p>The case of the Dvyamushyayana might arise in every kind of adoption, including the case of the appointed daughter. Nevertheless, it is in connection with the Niyoga that it was noticed most early and discussed most fully by the Indian writers. Adopted</p>
+<p>Of adopted sons in the proper sense of the term, the the proper Smritis enumerate and describe five sorts— the son given sense of (Datta, Dattnka), the made or artificial son (Krita, Kritrima), the tum. tdie son self-given (Svayamdatta), the son bought (Boita), and the son cast-off (Apatjiddha, Apatjiddhaka).</p>
+<p>Both the son sell-given and the son cast-off are such as, being in dis­ tress and deprived of the assistance of their parents and other relations, have offered themselves in adoption to a stranger; they take a very low rank in the order of sons with most writers, and so does the son bought, who, of course, could hardly have been rated more highly than a purchased slave.</p>
+<p>There exists a trace of the artificial son (Kritrima), having been originally acquired by means of a Active purchase.6</p>
+<p>The (Kritrima) form of adoption, as des­ cribed in the Sinritis, may be compared in some respects to the arrogatio, or adoption of adult persons, and in other respects to the adoptio minus plena, or partial adoption of Roman Law.</p>
+<p>The Dattaka form consists of the solemn<sup id="fnref:p168-1"><a class="footnote-ref" href="#fn:p168-1">24</a></sup><sup id="fnref:p168-2"><a class="footnote-ref" href="#fn:p168-2">25</a></sup><sup id="fnref:p168-3"><a class="footnote-ref" href="#fn:p168-3">26</a></sup></p>
+<p>157</p>
+<p>THE LAW OF ADOPTION, HISTORICALLY CONSIDERED. adoption of a boy Who has been voluntarily consigned by Lecture his natural to his adoptive parents.</p>
+<p>The ceremonies to be</p>
+<p>VI1performed on this occasion are described in- the Vasishtha-smriti (XV. 1 , ii), in Caunaka’s Putrasangrahavidhi and in a Parrishta, in the Sutra st3de, to Baudhayana’s Grihyasutra.</p>
+<p>The texts of Caunaka and Baudhayana have been published and translated bjr Dr. Biihler. 1 Nearly the whole of these texts is moreover quoted in the Yyavahara, Mayukliaand other translated Digests.</p>
+<p>The following rules may be deduced from these texts and from a number of shorter texts dispersed through the works of the late Jurists, omit­ ting those which are of doubtful authenticity:—1. Adoption shall only take place on failure of sons.</p>
+<p>2. The adopted son shall be similar2 to the adopter, and shall resemble a natural son like his shadow.</p>
+<p>This is the Roman principle Adoptio imitatus naturam.</p>
+<p>The rules on adoption have been considerably influenced by it both in India and in Rome.</p>
+<p>In particular, he shall be a near relative, or at least a distant relative, if possible.</p>
+<p>He shall not be an only. son.</p>
+<p>5. He may be given by his two parents, or by either of them.</p>
+<p>Vasishtha says that the mother cannot give him without the assent of the father*.</p>
+<p>Whether this extends to the widow as well must seem doubtful.</p>
+<p>G. The same rules hold good in regard to the adopting parents.</p>
+<p>7. The rule that the adopted eon should not be more than five</p>
+<p>But years old occurs in a text of doubtful authority. the definitions given of the Dattaka as opposed to the Kritrima son show that adoption in the Dattaka form was, as a rule, confined to one who had not yet arrived at years of discretion.</p>
+<p>The act of adoption itself consists of the solemn delivery of the child to his new parents, which takes place before witnesses, and should be accompanied by the performance of a sacrifice (Datta-homa) and the recitation of Mantras.</p>
+<p>The Mantras and ceremonies vary according to the particular Vedic School to which the adoptive father belongs.</p>
+<p>The effect of adoption is to make the adopted son pass entirely into his adoptive family, and to give him a full right of succession to all members of it.<sup id="fnref:p169-1"><a class="footnote-ref" href="#fn:p169-1">27</a></sup><sup id="fnref:p169-2"><a class="footnote-ref" href="#fn:p169-2">28</a></sup> 158</p>
+<p>THE LAW OF ADOPTION, HISTORICALLY CONSIDERED. Lecture 10.</p>
+<p>Where a legitimate son is born afterwards, the adopted eon receives a fourth of a share.</p>
+<p>Though adoption is Early ' referred to in the Vedas,1 the low rank originally assigned abolition of to adopted sons in the list of sons, and the high rank and othe°rSa universally accorded to the son of the wife, the sou of the primitive appointed daughter and other natural sons, renders it ■X nt.if highly probable, that in the earliest period of Indian Law the practice of adoption was not often resorted to on failure of male offspring.</p>
+<p>Gradually, however, the other methods for creating substitute sons fell into disuse, and such an early author as Apastamba (II. 5, 13, 1-2, 11), while nowhere referring to the doctrine of the twelve sons, avows his disapproval of the practice of buying and selling children.</p>
+<p>Even before the time of Apastamba, another Vedic teacher, Aupajandhani, as quoted by Baudhayana, had equally opposed the practice of creating substitute sons.</p>
+<p>These attacks were directed particularly to the Niyoga, as being decidedly opposed to the refined sense of morals of an advanced age.2</p>
+<p>Manu himself, immediately after giving detailed rules regarding the performance of Niyoga, declares it to be a practice fit for cattle only, and restricts it to the case of a virgin whose bridegroom died before consummation.3</p>
+<p>This statement, though obviously a subsequent addition, must have been introduced very early into the Code of Manu, as it is quoted from it by Bri has path</p>
+<p>This writer removes the conflict by the usual formula, that the Niyoga is prohibited in the present (Kali) age of sin, and adds generally that the various sorts of sons substitute created by the old sages are now obsolete, though in another text lie recognizes the Putrika as being equal in rank to the legitimate son._ The Digest-writers, however, follow the rule laid down in the Adityapurana and by Gunkha that no other sons deserve recognition than the legitimate and Dattaka sons ; only they sometimes</p>
+<p>Thus it is adhere to a wide interpretation of this rule. observed by Kamalakava in the ivadataudava that the sons bought, self-given and made (Kritrima) have also to he recognized in the present age of the world, on account of their similarity to the Dattaka son.<sup id="fnref:p170-1"><a class="footnote-ref" href="#fn:p170-1">29</a></sup><sup id="fnref:p170-2"><a class="footnote-ref" href="#fn:p170-2">30</a></sup><sup id="fnref:p170-3"><a class="footnote-ref" href="#fn:p170-3">31</a></sup></p>
+<p>THE LAW OF ADOPTION, HISTORICALLY CONSIDERED.</p>
+<p>150</p>
+<p>The Dattakamhnamsa recognizes the Kritrima son by Lecture the side of the Dattaka (I. 65).</p>
+<p>The compiler of the</p>
+<p>VII. Dattaka-Ciromani declares this opinion to be generally received among the writers of Western India, the opposite doctrine of the Dattakafhandrika having come to prevail among the writers of the Bengal School.1</p>
+<p>In the Province of Mithila (Tirhoot) adoption in the Kritrima form is of common occurrence even now-a-days.</p>
+<p>The change wrought on the old text law by some of the Tiip Modern Writers on Adoption, and the diversity of opinion ju",lcm among these writers, is very considerable. The Courts have recognized this fact to a certain extent.</p>
+<p>Thus it is now established that in Bombay no consent of her family is required to adoption by a widow, and it is equally admitted that the prohibition to adopt a bo}r more than live years old, or one on whom the ceremony of tonsure has been performed in his natural family, does not extend to Western India.2</p>
+<p>It is, however, necessary to go much further than the Courts have gone.</p>
+<p>The Law of Adoption as at present administered has been built up almost entirely on the two treatises of Nandapandita and Kubera, alias Devanandabhatta.</p>
+<p>Against this it has been shown in a former Lecture, that these two treatises are far from being the only ones, or even the most important ones, of their kinds, and that they do not possess any authority for Southern India, because their authors were Northerners, not Southerners as has been formerly supposed.</p>
+<p>In this way a number of doctrines have come to be established which are decidedly at variance with popular practice, customs and opinions prevalent especially with the</p>
+<p>Thus the No formaamong the inhabitants of Southern India. Battakamlmamsa (V. 56) and Dattakachaadrika (II. 1 7 ; hT;*are" y 1 .3) declare the performance of the solemn rites prescribed *UU&lt;H ’ in the old texts to be essential to constitute a valid adop­</p>
+<p>But the Daityanirnaya, which is professedly based tion. on the usages of the South, and has acquired very high authority in the Dekhan, pronounces to the contrary.3 The opinion that an adoption is valid without such ceremonies is equally expressed or implied in the Langakshibhaskara, and Kamalakara recognizes popular practice to be to the<sup id="fnref:p171-1"><a class="footnote-ref" href="#fn:p171-1">32</a></sup><sup id="fnref:p171-2"><a class="footnote-ref" href="#fn:p171-2">33</a></sup><sup id="fnref:p171-3"><a class="footnote-ref" href="#fn:p171-3">34</a></sup> 160</p>
+<p>THE LAW OF ADOPTION, HISTORICALLY CONSIDERED. L ecture same effect, though he opposes this practice on principle.1 The Dattakadarpana2 declares the performance of the Honia and other ceremonies unnecessary where the person to be adopted is a near relation, and grounds this proposition on a text of Yaina from the Sarasvativilasa (not in the printed edition of the Dayabhaga from the Sarasvativilasa) to the effect that the performance of Homa is not necessary in the case of a daughter’s son or a brother’s son, a mere verbal transaction being sufficient to establish the validity of the act.</p>
+<p>The term “ a brother’s son” in this text, says the Dattakadarpana, includes Sapindas, but in the case of Samanodakas, Sakulyas and Sagotras, the Honia and other ceremonies have to be performed.</p>
+<p>It is obvious that under this rule the Homa and other ceremonies may be generally dispensed with in an adoption, as nothing is more common than to adopt a near relation. The Dattakanirnaya3 declares an adoption performed without Homa to be valid in the case of Cudras.</p>
+<p>The authorities quoted in favour of the validity of informal adoptions in the Dattakamundi,4 in­ clude Mahepvara’s Commentary (Tika), Bhavadeva’s Dayakata, the Vevadachangarnava, etc.</p>
+<p>It is true that the author of the Dattakamundi does not approve of this view. Jagannatha’s dissertation regarding the superfluousness of Homa may be found in Colebrooke’s Digest.®</p>
+<p>Most of the remaining works on adoption, such as the Dattakadidhlti, Datta^ddhantamanjari6 and Sanskarakaustublia, confine themselves to stating the ceremonies to be performed by members of the different Vedie Schools, such as Rigvedins and Yajurvedins.</p>
+<p>This, of course, can apply to members of the Brahman caste only, and it might be argued, therefore, that these writers tacitly recognize the adoption of Cudras as valid without any formality being performed. Nirnayasindhu, 7 it is true, directs that the customary rites shall be performed by a Brahman in the case of women and Cudras, as they are not permitted to perform themselves. It appears thus that opinions have long been divided Omission of ceremonies, about the necessity of the customary rites to constitute a valid adoption.</p>
+<p>It may be presumed, however, that those writers even who hold the stricter view in regard to this subject would not have objected to a subsequent perform-<sup id="fnref:p172-1"><a class="footnote-ref" href="#fn:p172-1">35</a></sup><sup id="fnref:p172-2"><a class="footnote-ref" href="#fn:p172-2">36</a></sup><sup id="fnref:p172-3"><a class="footnote-ref" href="#fn:p172-3">37</a></sup><sup id="fnref:p172-4"><a class="footnote-ref" href="#fn:p172-4">38</a></sup><sup id="fnref:p172-5"><a class="footnote-ref" href="#fn:p172-5">39</a></sup><sup id="fnref:p172-6"><a class="footnote-ref" href="#fn:p172-6">40</a></sup></p>
+<p>1G1</p>
+<p>THE LAW OF ADOPTION, HISTORICALLY CONSIDERED. ance of the Homa and other rites, where they had been L ecture omitted at the time of adoption, or to the removal of this mistake by a light penance.</p>
+<p>The rules regarding the creation of a Putrika afford a parallel to informal adoption. The restrictions in regard to the age of the person to be adopted have been partly dropped in Western India, but regard to as they are being strictly maintained elsewhere, it will not age. be out of place to examine the state of authorities on the subject.</p>
+<p>The principal text is from the Kalikapurana. states that no boy should be adopted on whom the ceiemony of tonsure has been performed in his natural family, or who is more than five years old.</p>
+<p>However, this text is declared to be spurious, or otherwise explained away m the Mayukha (IV. s. 20), Dattakachandrika (II. 20—23) and other works,. and few writers go the length of rigidly enforcing either of those two restrictions as to the age of the person to be adopted.</p>
+<p>Thus the two rules are fully recognized in the Dattakamimamsa.</p>
+<p>On the other hand, the Nirnayasindhu permits the adoption of one more than five years old, provided that the ceremony of investi­ ture or initiation (Upanayana) has not been performed for him in his natural family.1</p>
+<p>Dattakamundi admits initiated persons even to adoption, but states that such a person becomes a son of two fathers (Dvyamushayana) in consequence of his adoption, and that uninitiated peisons are fitted to be adopted than the initiated.</p>
+<p>The Dattakatilaka does not consider marriage even as a bar to adoption, in case the person to be adopted belongs to^ the same (Gotra) as the adopter; only the author of this work is careful to add, that oue more than five years old must not be adopted against his will. The Dattakasiddhantamanjari declares that it is not lawful to adopt a married man, but that one initiated, or more than five years old, may be adopted, though adoption before that age is pie ter able. The Samskarakanstubha3 does not recognize any restric­ tion as to age, even in the case of those who jo long to a<sup id="fnref:p173-1"><a class="footnote-ref" href="#fn:p173-1">41</a></sup><sup id="fnref:p173-2"><a class="footnote-ref" href="#fn:p173-2">42</a></sup> 162</p>
+<p>THE LAW OF ADOPTION, HISTORICALLY CONSIDERED. L ecture different (Gotra.) than the adopter.</p>
+<p>Modern practice in the VI1-</p>
+<p>Native States seems to correspond to this. Adoption of</p>
+<p>As regards the prohibition to adopt certain near relaadaughter’s tives, there exists certainly a strong feeling against the sister’sson adoption of a daughter’s son and a sister’s son, except in</p>
+<p>‘the case of Cudras, where it is permitted under a text of</p>
+<p>Vriddha-Gautama.</p>
+<p>The views expressed about this point in the Dattakamimamsa are shared by other writers, such as, e.g., the authors of the Dattakakamnudi, Dattakadidhiti, Dattakanirnaya,1 Samskarakaustubha.</p>
+<p>Some of these works state, moreover, that the adoption of a bro­ ther’s son by a sister is equally prohibited.</p>
+<p>This prohibi­ tion is a natural complement of the preceding one, and both rules are clearly traceable to the well-known Indian principle, that the property should never be allowed to go out of the family</p>
+<p>It may, however, be argued that this principle should give way to the more general principle directing the adoption of distant relatives on failure of near kinsmen.</p>
+<p>Besides, the validity of the prohibition to adopt a daughter’s or sister’s son is more than doubtful as</p>
+<p>There is an elaborate far as Southern India is concerned.</p>
+<p>argument against it in Cankara’s Dvaityanirnaya, and the opinion of Cankarahas been adopted by liis son Ndakantha in his well-known composition, the Mayukha (IV. 5,11,36), and by Krishnabhatta in his Commentary on the Nirnayasindhu. 2</p>
+<p>It is expressly observed by Cankara and Nila­ kantha that their personal opinion corresponds to estab­ lished usage, and it is worthy of remark that the text of</p>
+<p>Caunaka,on which the opposite doctrine is prindpallyrested, does not occur in the Southern version ot Caunaka’s Putrasangrahavidhi, which has been published by Professor</p>
+<p>Bidder.3</p>
+<p>Others attribute the same rule to Narada, but it does not occur in either of the two versions of the Narada-smriti.</p>
+<p>The general prohibition to adopt certain relations, as Prohibition one‘whose far as it is enforced in the Courts, rests chiefly on the rule mother the established by Sutherland, that no one can be adopted who could not might not have been the legitimate son of the adopter by have mar- a legal marriage with his mother.</p>
+<p>Howover, a close exa-<sup id="fnref:p174-1"><a class="footnote-ref" href="#fn:p174-1">43</a></sup><sup id="fnref:p174-2"><a class="footnote-ref" href="#fn:p174-2">44</a></sup></p>
+<p>163</p>
+<p>THE LAW OF ADOPTION, HISTORICALLY CONSIDERED. mination of the original authorities shows that there is L ecture very little if anything in the Sanskrit treatises to warrant the formation of such a rule as this.1</p>
+<p>Ihe whole question turns on the real import of a somewhat obscure passage in Nandapandita’s Dattakannmainsa.</p>
+<p>Nandapandita has apparently borrowed the elements of his theory from the Dattakachandrika, and has literally transcribed from that work (II. 8 ) the sentiment that those only are capable of being adopted who might have been begotten by Niyoga and the like.</p>
+<p>This is an interence drawn from the principle that adoption imitates nature, and that the adopted son ought to resemble a natural sOn.</p>
+<p>The reason why connection by Niyoga is referred to, would seem to be this—that the fittest person to be adopted is a brothers son, just as the temporary intercourse called Niyoga has the procreation of a brother’s son for its more ordinary object.</p>
+<p>Nandapandita has connected this theory with the prohibition to adopt a daughter’s son or a sister’s son, and has developed a general theory ot forbidden relation­ ship in adoption, which he compares to forbidden relation­ ship in marriage. This, however, is nothing but an analogy. It is one thing to speak of one who is unlike a son and another thing to exclude everyone from adoption whose mother the adopter might not have legally married. Supposing even the reading translated by Sutherland to be correct, which is doubtful, it was apparently not connection by marriage, but connection by Niyoga, which Nandapandita had primarily in view. He2 agrees on this point with his predecessor lvubera.</p>
+<p>This beiim the true theory of Nandapandita, the next W ith point for inquiry is, who are the relatives with whom connection by Niyoga is possible?</p>
+<p>His opinion on this possible? point may best be gathered from his earlier work, the Vaij ay anti, where he says that the persons eligible tor Niyoga are successively a brother, or a Sapmda, or a<sup id="fnref:p175-1"><a class="footnote-ref" href="#fn:p175-1">45</a></sup><sup id="fnref:p175-2"><a class="footnote-ref" href="#fn:p175-2">46</a></sup> 164</p>
+<p>THE LAW OF ADOPTION, HISTORICALLY CONSIDERED. Lecture Sagotra, or any member of the Brahman caste.1</p>
+<p>This being the case, it would follow, e.g., that a Brahman might adopt the son of a Yai&lt;jya woman, because any Brahman may be appointed to raise offspring to the widow of a Vaigya. Yet this would be opposed to one of the fundamental rules of the Modern Law of Adoption as taught by Nandapandita himself, viz., that no member of a different caste can ever be adopted.</p>
+<p>Other contradictions between the Niyoga theory and the ordinary rules regarding adoption have been noticed by N. V. Mandlik.2 The Vai- It has to be observed, moreover, that the Yaijay anti jayantf on ££Y. 19), whicll contains a short resumd of Nandapandita’s auop ion. 0 p}np-,ns on the subject of adoption,3 does not refer to this rule at all.</p>
+<p>This shows more clearly than anything else can, how little store Nandapandita set on it himself. Finally, the custom of Niyoga, as shown before, was Niyofra obsolete even in the time of some of the oldest Smritiobsolete, writers.</p>
+<p>Its obsolete character is recognized to the fullest</p>
+<p>If, therefore, extent in the Dattakamlmamsa (II. 04—68). Nandapandita makes use of this obsolete custom in order to justify his own opinions in regard to a different practice, it is no better than if in modern Europe a judge would try to settle a question regarding the offspring of an illicit connection by a reference to the jusprimce noctis.<sup id="fnref:p176-1"><a class="footnote-ref" href="#fn:p176-1">47</a></sup><sup id="fnref:p176-2"><a class="footnote-ref" href="#fn:p176-2">48</a></sup><sup id="fnref:p176-3"><a class="footnote-ref" href="#fn:p176-3">49</a></sup><sup id="fnref:p176-4"><a class="footnote-ref" href="#fn:p176-4">50</a></sup></p>
+<p>THE LAW OF ADOPTION, HISTORICALLY CONSIDERED.</p>
+<p>165 Nandapandita’s theoiy had been more than a speculative L ecture development, it must have found entrance into all the principal treatises on adoption.</p>
+<p>Instead of this, it is only in a few other works of recent date—viz., in the Dattakakaumudl, Dattakadidhiti, Dattakauirnaya, Samskarakaustuhha—that a doctrine of this kind is noticed at all; and the authors of these works even confine themselves to general remarks about forbidden relationship and persons unfit to be considered as sons. The so-called Dvyamushyayana Adoption, by which Dvyamfathe adopted son retains at the same time his status in his stv'iyana natural family, affords another instance of the way in x °p 10n‘ which the obsolete custom of Niyoga was introduced into the Law of Adoption by the later Jurists.</p>
+<p>It has been its origin, pointed out before that the earliest texts, in which the position and rights of the Dvyamushyayana, or soil of two fathers, are considered, related to the case of the Niyoga alone. The various doctrines of the Smriti-writers on this subject, which were repeated and developed in the Commen­ taries, appear to have furnished the principal basis of those lengthy disquisitions on the result of an adoption in this form, which are to be found in the Treatises on Adoption both of the Northern and Southern Schools.</p>
+<p>In particular, it had been a point of' contention very early, whether a Kshetraja son becomes a Dvyamushyayana, wherever his natural father has no other son living, or merely in conse­ quence of an express stipulation.</p>
+<p>The same question was raised accordingly in the case of an adopted son. Thus it is declared in the Dattakaclmndrika (II.</p>
+<p>37-38)</p>
+<p>and Mayukha (IY. 4. 28—35), that in order to constitute a true Dvyamushyayana, a stipulation is required at the time of adoption to the effect that the boy shall belong to both A fathers.</p>
+<p>The same opinion is expressed in such an early work as Medhatithi’s Commentary on Manu.1 The Yivadatandava, on the other hand, contains an important passage in which a stipulation of this kind is declared an absurdity.</p>
+<p>The adopted son, says Kamalakara, inherits to his natural father without any previous stipulation, in case he is his only son.2</p>
+<p>That stipulations of this sort were practically unknown in Southern India at all events results from a statement quoted in the Mayukha. 3 “ There.<sup id="fnref:p177-1"><a class="footnote-ref" href="#fn:p177-1">51</a></sup><sup id="fnref:p177-2"><a class="footnote-ref" href="#fn:p177-2">52</a></sup><sup id="fnref:p177-3"><a class="footnote-ref" href="#fn:p177-3">53</a></sup> 16C</p>
+<p>THE LAW OF ADOPTION, HISTORICALLY CONSIDERED. Lecttjee is no rite prescribed for an agi’eemenfc to the effect that the \~VI1, son shall belong to both fathers.”</p>
+<p>I have been informed by Pandit Dundiraj of Benares, that in the N. W. Pro­ vinces also adoptions of the Dvyamushy&amp;yana type are very common now-a-days, though express stipulations to that effect are as unknown as the term Dvyamushyayana.</p>
+<p>The result of this brief review of some of the principal Conclusion.</p>
+<p>doctrines of the Indian Law of Adoption may be summed ^ up in a single sentence</p>
+<p>It is simply a misfortune that so much authority should have been attributed in the Courts all over India to such a treatise as Nandapandita’s Mhnamsa which abounds more in fanciful distinctions than per­ haps any other work on adoption, and it is high time that the numerous other Treatises on Adoption should be thoroughly examined and given their due weight.</p>
+<p>Even hitherto, in spite of the pressure exercised by the authority of Nandapandita, the prevailing tendency of decisions has been in favor of divesting adoption of arbitrary restric­ tions, which have no foundation in equity and justice.</p>
+<p>The history of adoption in some of those European coun­ tries where adoption has been sanctioned by Legislation offers a parallel to this.</p>
+<p><em>Scan pages 156–178 of the <a href="https://www.indianculture.gov.in/rare-books/title=Outlines_of_an_History_of_the_Hindu_Law_of_Part.../nid=241633">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p158-1">
+<p>i n his two Commentaries on Gautama and Apastamba.&#160;<a class="footnote-backref" href="#fnref:p158-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p158-2">
+<p>Subodhini.</p>
+<p>Tioffotnmimamsa.</p>
+<p>In the latter work he does not&#160;<a class="footnote-backref" href="#fnref:p158-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p158-3">
+<p>Vaijayanti and^O^takamnmun ^ ^ attributeg ifc fco Deva]a</p>
+<p>Bofc 'iuote the whole t</p>
+<p>ttrjbuted to Devala. refers to twelve sons only. another text n m v e r ^ y attnbi ^</p>
+<p>Book, p 5(;0) h&#160;<a class="footnote-backref" href="#fnref:p158-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p158-4">
+<p>one born of a&#160;<a class="footnote-backref" href="#fnref:p158-4" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p158-5">
+<p>Sutherland (^x&gt;kess</p>
+<p>tliig translation ia inadmissible, woman of nnkno</p>
+<p>taken by Nandapandita in his Vaijayanti. but&#160;<a class="footnote-backref" href="#fnref:p158-5" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p158-6">
+<p>rJ his is vir</p>
+<p>interpretation also, according to which the terra</p>
+<p>rifcrs'to all sorts of adopted sons only, and is Yatrakvachano^p^^^ them the legitimate sons of their natural father intended</p>
+<p>whort; he has no other sous living, whereas the Bijin, or son in ttioeeco;n another man’s wife, is one begotten on an express mutual negott m</p>
+<p>between the lawful husband and other man, that the undi-q i'1</p>
+<p>begotten by the latter shall not belong to the husband&#160;<a class="footnote-backref" href="#fnref:p158-6" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p158-7">
+<p>ne'hut to the' begettir as well.</p>
+<p>It is possible, thirdly, that Yatrak-&#160;<a class="footnote-backref" href="#fnref:p158-7" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p159-1">
+<p>achanotpiidita means “ begotten in a low place,” i. r.. on a woman of a °w birth, a woman of the Cudra caste.</p>
+<p>This explanation, which is nought forward by Jagannatha, and mentioned by Nandapandita as well, 'oukl make the Yatrakvachanotpiidita identical with the Parn^ara or iMsbada. who is mentioned as the last kind of son by Manu. Baudhayaua ana other authors. A fourth explanation which suggests itself is thisoit xatralcvachanotpiidita may be the offspring oi' illicit intercourse with another man s wife, or with a concubine.</p>
+<p>This is probably the precise meaning of the term Bijin. This kind of n seems to bo identical with the Dvyumusliayityana of other writers.&#160;<a class="footnote-backref" href="#fnref:p159-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p160-1">
+<p>Mitiiksbara I. II. 3; Mayukha, p. 49 (Mandlik); Sarasvativilasa, [Skt.] 362, etc.</p>
+<p>In the first case, the term Putrikaputra is viewed as a T&lt;itpuruska compound, and in the second case, as a Kfirmudhurayri compound.</p>
+<p>The latter interpretation has evidently been called forth by the desire to bring’ all the texts into harmony with one another. There is one text in the Code of Manu (IX. 131) which might seem to lend colour to this interpretation.</p>
+<p>It contains the statement that a Putrika and an after-bornson shall share equally, because there is no Right of Primogeniture in the case of a woman.</p>
+<p>This might he taken to mean, that a Putrika considered as a son has no claim to the addi­ tional share of an eldest son in the case referred to, because the Law of Primogeniture does not apply to women, and this interpretation has been actually proposed by Kulluka. But the Commentators—Medhatithi, Nariiyana and Kaghavananda —state expressly that the absence of the Right of Primogeniture, which is here referred to. does not refer to the Putrika herself, but to her son. and this is no doubt the correct inter­ pretation throughout, as in the whole Section treating of the rights of the Putrikaputra (IX. 127—140), the Putrika is not referred to in her own right, but sis the mother of her son.&#160;<a class="footnote-backref" href="#fnref:p160-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p160-2">
+<p>Buhler, Snored Books, XIV, p. 85. Cruti text quoted by Vasishtha (XVII. 16) is taken from the igveda 1 .124—7. He takes it to mean that a maiden who has no brothers comes back to the male ancestors (of her own family). Sayana in his ommentary on the Iligveda mentions two explanations of this passage; _ 10 second of these agrees with Yasishtha’s interpretation. But the outext shows the true meaning of the passage to be this—that Ushiis,&#160;<a class="footnote-backref" href="#fnref:p160-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p161-1">
+<p>io goddess of the dawn, addresses herself boldly to the men after the 1timer of a woman who has no brother (her natural protector) !</p>
+<p>Seo mi- s Sanskrit texts V. p. 458 ; Mayr. Ind. Erbrecht, 96.</p>
+<p>Nevertheless, •ie interpretation proposed by Vasishtha and Sayana must be Very old, it may be traced to such an early work as Yasakas Nirukla (III. 6).&#160;<a class="footnote-backref" href="#fnref:p161-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p162-1">
+<p>Manu (IX. 136) speaks of the son procreated by a daughter “ no made or made (a Putrika). ’ Jones, following Kulluka, who in his turn follows Gautama (XXVIII. 19), translates,</p>
+<p>that male child "whom a daughter thus appointed, either h,j an implied intention or a plain declaration, shall produce.” The other Commentators, however (Medhatithi Govindaraja, Niirayana. Ragbavananda and Nandauachiirya), give the text its plain meaning.</p>
+<p>Thus, e.g.. Narayana stntes expressly that one not made means “ one not formally declared a Putrika." This rule of course is not intended to give the son of a brotherless maiden an unconditional right to claim the property left by bis grandfather. was to take it, if his grandfather chose to declare him his heir, but not otherwise.&#160;<a class="footnote-backref" href="#fnref:p162-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p162-2">
+<p>Gautama XXVIII. 20 ; Mauu III. 11 ; Yujnavalkya I. S3.&#160;<a class="footnote-backref" href="#fnref:p162-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p163-1">
+<p>As for the old Athenian custom, which may be compared to the Lntrikavidhi, see Fustcl do Coulanges, La cite antique, 8-&gt;.&#160;<a class="footnote-backref" href="#fnref:p163-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p163-2">
+<p>This term refers, however, to the mother of a Gudhaja. as it denotes a Woman who had given birth to a child in secret (Max Muller).&#160;<a class="footnote-backref" href="#fnref:p163-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p163-3">
+<p>Rigvedii II. 29 ; Vajasaneyi ft am hi til XXX. 6. A Mann IX. 172; Vishnu XV. 1 0 -1 2 ; Vasislitha XVII. 22; Narada X 1II. 18; Yajnavalkya II. 129.&#160;<a class="footnote-backref" href="#fnref:p163-3" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p163-4">
+<p>Thus the Milakshara says (I. 11.7), that the Kanina shall be consi­ dered as his maternal grandfathers son in case his mother remains unmarried in her father’s house ; hut if she marries, he shall 'belong to her husband.</p>
+<p>For other interpretations, see Digest V. 6, ceixiii. been conceived, the express object of all these rules being 1 2&#160;<a class="footnote-backref" href="#fnref:p163-4" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p164-1">
+<p>Vaijayanti XV. 11-12.&#160;<a class="footnote-backref" href="#fnref:p164-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p164-2">
+<p>Bribaspati seems to name him as the eighth knul of son. Digest V. (i cc ii • Vttii'vvanbi. See.</p>
+<p>B u t K a m a la k a r a h a s a d iffe r e n t r e a d in g o f t h e Ve t’pvt under which he is mentioned as the third son. ^G autam a XVIII. 1 -1 4 ; XXVIII. 22, 23 ; Vasishtha XVII. 14. 55-66; Baudhiiyana IE 2. 4, 7. 10; II. 2, 3. 17 ; Vishnu XV. 3; Mann IX. 56—63, j.13- 117. 164—167 ; Yiijnavalkya II. 127-12S ; Narada XII. 80—88, etc.&#160;<a class="footnote-backref" href="#fnref:p164-2" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p165-1">
+<p>Itigveda X. 10, 2.&#160;<a class="footnote-backref" href="#fnref:p165-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p167-1">
+<p>Narada XII. t&gt;.&#160;<a class="footnote-backref" href="#fnref:p167-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p167-2">
+<p>See, too, Maim IX. 182 ; Viahyu XV. 42.&#160;<a class="footnote-backref" href="#fnref:p167-2" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p167-3">
+<p>T. Grimeu, Weisthumer, III. 22, 27, 48, 77.&#160;<a class="footnote-backref" href="#fnref:p167-3" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p168-1">
+<p>Bandh&amp;yana II. R. 3, 18-19 ; Uyanas (quoted by Cankkaliklntal • Katya,yana. - Yiijnavalkya II. 127. 3 Mann IX. 53.&#160;<a class="footnote-backref" href="#fnref:p168-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p168-2">
+<p>Harlba. &amp; Karada XIII. 23.&#160;<a class="footnote-backref" href="#fnref:p168-2" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p168-3">
+<p>Mitukehara 1. 11, 17 note.&#160;<a class="footnote-backref" href="#fnref:p168-3" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p169-1">
+<p>Journ. Bong. As. Soc.. Vol. XXXV ; Sacred Books. XIV.&#160;<a class="footnote-backref" href="#fnref:p169-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p169-2">
+<p>Maim IX. 100.</p>
+<p>Medbabithi explains similar as denoting not one simi­ lar in class, but one endowed with qualities suitable to his adoptive family.</p>
+<p>The other Commentators refer this term to one equal in class (Vurna) or caste (Jati). and this interpretation has been adopted by nearly all Digest-writers, in conformity with the usage of their own age.&#160;<a class="footnote-backref" href="#fnref:p169-2" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p170-1">
+<p>The principal instance is the story of Cunahapa, as told in the Litoroya Brahman* and other works&#160;<a class="footnote-backref" href="#fnref:p170-1" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p170-2">
+<p>Apastamba II-&#160;<a class="footnote-backref" href="#fnref:p170-2" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p170-3">
+<p>Manu IX. 04— 7°. &lt; (Fur the Sanskrit, see Appendix.)&#160;<a class="footnote-backref" href="#fnref:p170-3" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p171-1">
+<p>DattakaQiromani, 132.&#160;<a class="footnote-backref" href="#fnref:p171-1" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p171-2">
+<p>Mayne. [Skt.] 99. 123; nn&lt;1 121.&#160;<a class="footnote-backref" href="#fnref:p171-2" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p171-3">
+<p>See the Translation of the Dvaityanirnaya on Adoption, Mandlik, 51— 56. See, too, above p 156.&#160;<a class="footnote-backref" href="#fnref:p171-3" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p172-1">
+<p>Mandlik. 509. \: Dattakagirornaui, 243-241, 258 3&#160;<a class="footnote-backref" href="#fnref:p172-1" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p172-2">
+<p>Ibid. 238-239 ; 258. _2.&#160;<a class="footnote-backref" href="#fnref:p172-2" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p172-3">
+<p>Ibid. 245-240.&#160;<a class="footnote-backref" href="#fnref:p172-3" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p172-4">
+<p>V. 4. cclxxiii.&#160;<a class="footnote-backref" href="#fnref:p172-4" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p172-5">
+<p>Dattukngiromaui, 258. 3.&#160;<a class="footnote-backref" href="#fnref:p172-5" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p172-6">
+<p>Cole, ed., p 1S3. •See Maxull ik, 58.4.471-72. In Kamalakara’a Vivadatylaya._the test from the Kalikapurana is repeatedly quoted with approval; d from that work to his earlier composition, the N i r nay as i nu h u, a ing a full exposition of his opinion on this subject. Besides, in the Krita, Svayamdatta and Kritrima forms is recognized as by Kamalakara, it seems to follow that the adoption o b persons must be permitted in his opinion. See ante, pp. loO-o/,&#160;<a class="footnote-backref" href="#fnref:p172-6" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p173-1">
+<p>See Datbakaciromani, 119, 2—5.&#160;<a class="footnote-backref" href="#fnref:p173-1" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p173-2">
+<p>Benares MS. ried.&#160;<a class="footnote-backref" href="#fnref:p173-2" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p174-1">
+<p>Dattiika&lt;?iromani, 119, 2—4. a Burnell, Tanjove Catalogue; Alandlik, 50 note, as to popular practice in Southern India. See Nelson’s view of the Indian Law, 90.&#160;<a class="footnote-backref" href="#fnref:p174-1" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p174-2">
+<p>See above, p. 157.&#160;<a class="footnote-backref" href="#fnref:p174-2" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p175-1">
+<p>See Mandlik, 481.&#160;<a class="footnote-backref" href="#fnref:p175-1" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p175-2">
+<p>Nandapandita speaks of “ connection by Niyoga and the like (Adi).</p>
+<p>This'•'•and the like” might; be referred to connections of a different sort.</p>
+<p>But the Commentator of the Dattakamimamsa says it relates to the bestowal of a fee on the Brahman who has heeu mvi. to perform Niyoga.</p>
+<p>See Dattaka^iromani, 226.</p>
+<p>Further °u &gt;•« translation is inaccurate, and the reading on which it re^. . _1 See Mandlik. ibid. It has to be observed, however, that the new Be,mu es edition (p. 25) and a good Puna MS. of the Dattakainmnimsa which I have consulted, show the same reading as the late editiop (p. p L&#160;<a class="footnote-backref" href="#fnref:p175-2" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p176-1">
+<p>See the author’s note to his translation of the Vishnu-smriti, G1-G2. Nandapandita’s opinion regarding the eligibility of all members of the Brahman caste to be appointed, which appeared to be the views of VijnaneQvara, is grounded on the text of Vishnu (XV. 3) and on an analogous text of Gautama (XVIII. 6).&#160;<a class="footnote-backref" href="#fnref:p176-1" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p176-2">
+<p>Ibid. 482—83.&#160;<a class="footnote-backref" href="#fnref:p176-2" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p176-3">
+<p>The following rules are laid down in the Vaijayanti:—(1) A son may be given in adoption by both parents, or by the mother alone with the consent of the father. Thus according to Vasishtha XV. 1-2, 5 ; Vishnu XV. 19 5 Manu IX. 168. The text of Manu directs either that the son shall be given in distress only or to one who has no son himself.</p>
+<p>(3) No only (2) No one can adopt who has a son living—Manu, ibid. son shall be given in adoption (Vas. XV. 3, 4) ; nor an eldest son, under the text of Caunaka</p>
+<p>fqrTT I</p>
+<p>(A) The two last rules do not apply to a brother’s son—Vishnu XV. 42. (5) For the rites in an adoption, Vasishtha XV. 6 is quoted. (7) A brother s son is the most eligible person to be adopted— Vasishtha XV. 7, 8. (9) The rite of giving a son is&#160;<a class="footnote-backref" href="#fnref:p176-3" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p176-4">
+<p>identical with the rite to bo performed in making a Putrika, as described by Jabftli.” It may be observed that the prohibition to give an eldest son in adoption does not occur in the Dattakamlmamsa. though it is found in many other treatises. lu the Mitakshara, Sarasvatlvilasa, etc., it is rested on a text of Manu (IX. 100), in other works on the anonymous text&#160;<a class="footnote-backref" href="#fnref:p176-4" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p177-1">
+<p>1. on IX. 142.</p>
+<p>( For SansJtrit, sec Appendix.)&#160;<a class="footnote-backref" href="#fnref:p177-1" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p177-2">
+<p>{For Sanskrit, toe Appendix.)&#160;<a class="footnote-backref" href="#fnref:p177-2" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p177-3">
+<p>IV. 5. 28 ; Mundlik, 61.&#160;<a class="footnote-backref" href="#fnref:p177-3" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="lecture-vi.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 6. LECTURE VI">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+6. LECTURE VI
+</div>
+</div>
+</a>
+<a href="lecture-viii.html" class="md-footer__link md-footer__link--next" aria-label="Next: 8. LECTURE VIII">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+8. LECTURE VIII
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

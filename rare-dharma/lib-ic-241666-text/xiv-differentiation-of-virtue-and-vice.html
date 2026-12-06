@@ -1,0 +1,627 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-ic-241666-text/xiv-differentiation-of-virtue-and-vice.html">
+<link rel="prev" href="x-creation-of-the-gods.html">
+<link rel="next" href="creation-of-mann.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=0342bceaf1"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>6. XIV. Differentiation of Virtue and Vice - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#61-xiv-differentiation-of-virtue-and-vice" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+6. XIV. Differentiation of Virtue and Vice
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Manu - Smrti the Laws of Manu (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="manu-smrti.html" class="md-nav__link">
+<span class="md-ellipsis">
+MANU=SMRTI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="discourse-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. DISCOURSE I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="verse-iv-origin-of-the-world.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. VERSE IV :— ORIGIN OF THE WORLD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="verse-xi-sankhya-theory.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. VERSE XI :— SANKHYA THEORY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ix-creation-of-the-world-from-mahat.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. IX. Creation of the World from ‘ Mahat ’
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="x-creation-of-the-gods.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. X. Creation of the Gods
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+6. XIV. Differentiation of Virtue and Vice
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="xiv-differentiation-of-virtue-and-vice.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+6. XIV. Differentiation of Virtue and Vice
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-xiv-differentiation-of-virtue-and-vice" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 XIV. Differentiation of Virtue and Vice
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="creation-of-mann.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Creation of Mann.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="verse-liv-the-great-dissolution.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. VERSE LIV— THE GREAT DISSOLUTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="verse-viii-origin-of-the-law.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. VERSE VIII :— ORIGIN OF THE LAW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="verse-lxii-manvantara-and-the-seven-manus.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. VERSE LXII :— MANVANTARA. AND THE SEVEN MANUS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xliv-the-yugatime-cycleof-the-gods.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. XLIV. The Yuga—Time-Cycle—of the Gods
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lvi-distribution-of-functions-among-the-several-castes-1-of.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. LVI. Distribution of Functions among the several castes:— (1) of the Brahmana
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xcii-superiority-of-the-brahmana.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. XCII. Superiority of the Brahmana
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ii-selfishness-deprecated.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. II. Selfishness Deprecated
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ii-sources-of-knowledge-of-dharma.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. II. Sources of Knowledge of Dharma
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="verse-vi-sources-of-knowledge-of-dharma.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. VERSE VI: SOURCES OF KNOWLEDGE OF DHARMA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="v-persons-entitled-to-the-performance-of-dharma.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. V. Persons entitled to the Performance of Dharma.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="qualified-countries.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. QUALIFIED COUNTRIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="manu-smriti-discourse-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. MANU-SMRITI: DISCOURSE II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-viii-duties-and-sacraments.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. Section VIII Duties and Sacraments
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="duties-and-sacraments.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. DUTIES AND SACRAMENTS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-xiv-differentiation-of-virtue-and-vice" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 XIV. Differentiation of Virtue and Vice
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-6-xiv-differentiation-of-virtue-and-vice">Chapter 6: XIV. Differentiation of Virtue and Vice<a class="headerlink" href="#chapter-6-xiv-differentiation-of-virtue-and-vice" title="Permanent link">&para;</a></h1>
+<h2 id="61-xiv-differentiation-of-virtue-and-vice">6.1 XIV. Differentiation of Virtue and Vice<a class="headerlink" href="#61-xiv-differentiation-of-virtue-and-vice" title="Permanent link">&para;</a></h2>
+<p>VERSE XX V I F o r t h e d u e d is c r im in a t io n o p a c t io n s , iie d if f e r e n t ia t e d</p>
+<p>V ir t u e an d V i c e ; a n d h e c o n n e c t e d t h e se c r e a t u r e s w it h su c h p a ir s of o ppo site s as P l e a s u r e -P a in a n d t h e l i k e .— (2 6 )</p>
+<p>Bhusya.</p>
+<p>‘ He differentiated Virtue and Vice ’—He fixed their character by due distinction, i.e., as distinct from each other; in such form—‘ this is Virtue, that is Vice.’</p>
+<p>Object ion :—“ In reality however, there is no such hard and fast distinction ; there are several actions that partake of the nature of both and are both Virtuous and vicious f sinful); for instance, they say that the actions (of sacrifice) laid down in the Veda are of mixed character, being accomplished, as they are, by means of animal-slaughter; the</p>
+<p>Jyotistonui sacrifice for instance, is by itself a virtuous or meritorious act, but by reason of animal-slaughter forming one of its factors, it is vicious or sinful.”</p>
+<p>Itis in view of this objection that the text has added the phrase—‘ For the due discrimination of actions the term ‘ action’ here stands for the actual process, the performance of actions; as a matter of fact, the same act, it performed in a different manner, acquires an entirely different character; i.e., an act which is virtuous (when done in one way) becomes vicious (when done in another way), and vice versa-, e.g. the act animal-slaughter itself;</p>
+<p>animal-slaughter, when done apart from a sacrificial performance, is vicious, sinful,... forming as it does the subject of such Vedie prohibitions as ‘One should not kill any animals ; but when done within the sacrificial altar, during the Aguisonnuu offering, it is virtuous, meritorious—being an act that forms the subject of injunctions.</p>
+<p>Similarly, Austerity (in itself) is virtuous; but when it is performed through hypocrisy, or hv a person unfit for performing it, it is vicious.</p>
+<p>Similarly again, for women, intercourse with the husband’s younger brother is sinful; but when under orders from her elders, a woman desiring children has intercourse with her brother-in-law, who is besmeared with clarified butter &amp;c. (as laid down in the scriptures), it is virtuous.</p>
+<p>Thus then, even though the action he one and the same, there is a distinction based upon the way in which it is actually performed.</p>
+<p>The sameness of the action however is only apparent; in view of other sources of knowledge the acts (done in different wrays) are different.</p>
+<p>Further, the term ‘ action ’ may he taken as standing for the effects of the actions,— the cause being figuratively spoken of as the effect.</p>
+<p>Thus the meaning comes to be as follows :— ‘ He differentiated actions for the due discrimination of the effects o f actions.’</p>
+<p>In view of the question as to what is the ‘ discrimination of the effects of actions,’ it is added—* he connected them with pairs of opposites, in the shape o f Pleasure-Pain and the like ’ ;— ‘ Pleasure ’ being the effect of ‘Virtue’ and ‘ Pain ’ of ‘ Vice.’</p>
+<p>It is thus that people performing both kind of actions become associated with these pairs of opposites; by performing virtuous acts they become associated with pleasure, and by performing vicious acts they become connected with pain.</p>
+<p>The term ‘ dvandva ‘ Pair of opposiies,’ is, by usage, applied to such mutually contradictory sources of pain as ‘ Heat- Cold,’ ‘ Rain-Hotweather,’ * Hunger-Satiation,’ and so forth.</p>
+<p>The phrase ‘ and the tike ’ refers to the general and special forms of the said sources of pain.</p>
+<p>For instance, the terms<sup id="fnref:p70-1"><a class="footnote-ref" href="#fn:p70-1">1</a></sup><sup id="fnref:p70-2"><a class="footnote-ref" href="#fn:p70-2">2</a></sup> and the ‘ being deprived of these5; all these being implied by the terms *Adi,’ ‘ and the like’</p>
+<p>The creation of Actions having been described before (in Verse 18 el seq.), what is described in the present verse is that Prajapati brought about the distinction in their actual performance, as also the discrimination of their effects; thus there is a difference between what was said before and what is said now.— (26)</p>
+<p>XV. Creation of Gross and Subtile things</p>
+<p>VERSE X X V II T h e e v a n e s c e n t s u b t il e c o n s t it u e n t s t h e h a l f -t e n</p>
+<p>( E l e m e n t a l S u b s t a n c e s) t h a t h a v e b e e n d e s c r ib e d ,—</p>
+<p>ALONG W ITH THOSE,</p>
+<p>THIS WHOLE (W O RLD) COMES FORTn, IN</p>
+<p>DUE ORDER.— (27)</p>
+<p>Bhasya.</p>
+<p>This verse sums up what lias gone before.</p>
+<p>‘ O f the half-ten’— i.e., of the five elemental substances;— ‘the subtile,’—minute,— £constituents,’— parts;i.e.,the ‘ Rudimen­ tary substances’ ; these are ‘ evanescent ’ ;— they are called ‘ evanescent ’ (liable to destruction) in the sense that, being liable to undergo modifications, they take up grosser forms.— ‘ along with those,’ ‘ this whole ’— world,— ‘ comes forth,’—-is pro­ d u c e d ‘ in clue order,’— in proper sequence;'i.e., from the subtile the gross, and from the gross the grosser; or in the order in which they have been described (in the foregoing verses).— (27)</p>
+<p>XVI. Creation dependent upon ‘ Karma’</p>
+<p>VERSE X X V III E a c h b e in g , w h e n c h e a t e d a g a i n a n d a g a i n , n a t u r a l l y</p>
+<p>CONFORMED</p>
+<p>THAT SAME</p>
+<p>ACT</p>
+<p>WHICH</p>
+<p>THE</p>
+<p>LORD</p>
+<p>HAD, AT FIRST, DIRECTED HIM.— (28)</p>
+<p>Bhcisya.</p>
+<p>The meaning of this verse is as follows:— Even though Prajapati, being the supreme director of the creation of things, can create living creatures just as he chooses, yet, as a matter of fact, he creates them, not without reference to the actions done by them during the preceding cycles; he makes the creature born in that family of creatures which is indicated by the act done by it during the previous cycle,— and never in any other family ; if the creature has, in the past, done a good act, it is led to be born in a family in which it would be enabled to experience the good results of that act,—in such families for instance, as ‘ God,’ ‘ Man ’ and so forth ; if, on the other hand, the acts of the creature have been bad, it is born in such families as ‘ animals,’ ‘ evil spirits ’ and the like.</p>
+<p>What happens is that at the beginning of each new creation, the acts done by creatures in the previous cycle come out, after having, during Dissolution, lain latent within their source; just in the same manner as the Elements, the Organs and the Constituent Attributes come out at the beginning of each creation, after having lain latent within their source, in the Root Evolvent.</p>
+<p>And the reason for this lies in the fact that the law relating to the ‘ residue of the past’ (affecting the future) applies with equal force to the case in question also.</p>
+<p>Question</p>
+<p>If the coming into existence (of a creature) is dependent upon its own past acts, wdiere then does the almighty power of Prajapati come in?</p>
+<p>Of what sort too would be the almighty power which is dependent upon extra­ neous influences ? ”</p>
+<p>Answer:— It is only when the said almighty power is there and (active) that the world comes into existence; how then can the said power be said to have no effect at all ? In fact, neither continuance, nor production, nor dissolution (of the -world) is possible except when that power is present,—the power of God being ever present, at all times.</p>
+<p>In reality, what lead to a creature being born are (1) acts done by itself, (2) the will of Prajapati and (3) the evolution of the Root Evolvent. is by all this set of causes that this world is produced, exists and becomes dissolved.</p>
+<p>The mere fact of Prajapati being influenced by the things does not deprive him of his almighty power.</p>
+<p>The case stands upon the same footing as a king bestowing upon his servants and dependents the rewards for acts done by them ; exactly in the same manner Prajapati assigns to each creature what is in accordance with its pre­ vious acts ; and yet neither the King nor Prajapati cease to be ‘ all-powerful.’</p>
+<p>Objection :— “ The meaning assigned to the verse does not appear to be its right meaning at all.</p>
+<p>What appears to be its right meaning is that the Creator is entirely independent in assigning their work to the creatures.</p>
+<p>The verse thus means as follows:— ‘ Every creature conformed to,— i.e., carried onthat same action—in the form either of doing harm to others, or its contrary,— to wh ich the Lord had directed it at first,— at the beginning of creation ’ ; that is, man does not have recourse to actions, either entirely on the advice of his father and other elders, or by his own w ill; in fact, whatever good or bad action he performs, he does wholly in accordance with Prajapati’s directions, entirely uninfluenced by the advice of any other person.</p>
+<p>‘ When created again ’—i.e., when born again, whether in another cycle, or in this same cycle,—it is Prajapati alone J * I VBllSE X X V III:— CREATION DEPENDENT UPON ‘ KARMA ’ x'"~ '^who directs all animate beings to be the doers of actions; hence even past good and bad acts are done by them only in obedience to the directions of Prajapati ; this has been thus declared:— ‘ They become agents without being masters of their own actions; to the good or the bad act they are led on by God ’ ; and again ‘ this ignorant creature has no control over his pleasure and pain ; it is only as led on by God that he goes to heaven or to hell.’ ”</p>
+<p>To the above we make the following reply:—If the sug­ gested explanation were accepted, (1) it would mean the abandoning of the idea of an inseparable connection between Actions and their results,— (2) it would also mean that all human effort is useless (everything being determined entirely by the independent will of God),—(3) and it would mean that the injunctions of the Agnihotra and such acts, as well as the worshipping of Brahman, are entirely futile; in fact it ivould come to this that actions for visible or invisible results would be undertaken hv only such men as are ignorant of the nature of God ; while those who are of opinion that the doing of actions and the enjoying of their results are depen­ dent on the will of God ivould never engage in any form of activity; they would keep away from activity under the im­ pression that ‘ even though an action may be done, its result may not follow (if God so wished it), and even though we may not do the act, we may enjoy its results (if God sobvilled it).’ Especially because the desire for being the doer of a certain act does not arise in the man forcibly through the prompting °f God, as illness arises from unwholesome1 food ; on the other hand, if the said desire is held to be determined by the 'con­ nection between the action and its result,-—the idea being that ‘ this result follows from this action ’— then it would not be true that ‘ the Lord directed the man to the act ’ (as the text says).</p>
+<p>The direction by God, spoken of in the text can be ad­ mitted o n ly on the authority of the scriptures; and in the statement<sup id="fnref:p75-1"><a class="footnote-ref" href="#fn:p75-1">3</a></sup> Xv^!i^2&gt;xsince the world is beginningless (so that ‘ at first ’ could not mean at the beginning o f creation); and as regards the ‘ direction ’ or ■ supervision ’ by the Lord, this extends over all things (not only to Actions), he being the efficient cause of Time and Space (within which all things have their being). [In this way the idea of God’s supervision is not incompatible with the theory that results accrue to men from their own acts.]</p>
+<p>Other people offer the following explanation of the verse :— When a personality happens to be born in a different animalspecies (from that in which it was born in its former life), it does not require the effects of its former conditions ; nor is there the resultant continuity of its former nature; When, for instance, a certain personality happens to be born in the feline species, which species God originally prompted to such acts as the killing of others and the like,— it renounces the quality of mercy which it may have practised during its human existence, and acquires the quality of that species in ■which it is born, even though this latter quality may not have been taught by any one.</p>
+<p>What is meant is that the actions due to the nature of the personality being ordained by God are extremely potent, and make the personality forget its former habits.</p>
+<p>The idea contained in this verse is further expanded in the following verse.— (28)</p>
+<p>VERSE X X IX H ij r t f u l n e s s</p>
+<p>H a r m l e s s n e s s,</p>
+<p>T e n d e r n e s s</p>
+<p>H a r d ­ h e a r t e d n e s s , V ir tu e on V ice, T r u t h f u l n e s s o r T ru th­ l e s sn e s s,— EACH OF</p>
+<p>THESE ACCRUED TO</p>
+<p>THAT BEING IN</p>
+<p>WHICH HE IMPLANTED IT AT CREATION. — (29)</p>
+<p>JBhasya.<sup id="fnref:p76-1"><a class="footnote-ref" href="#fn:p76-1">4</a></sup> several species of the Deer, the Burn,, the Prsat and the like;— ‘ Tender ’</p>
+<p>that which kind, which causes suffering any one;— ‘ Hard-hearted ’</p>
+<p>that which causes pain to others ;— the rest are well known.</p>
+<p>Out of the said pairs of the line of actions, that which £ he,’ Prajapati, in accordance with its previous conduct, ‘ implanted,’ assigned, ordained,—in a being,— ‘ at creation ’— at the beginning of creation,— that line of action the created living being acquires by itself.</p>
+<p>No significance is meant to be attached to the past tense in ' accrued ’ : for even now-a-days we find the qualities inherent in a certain class of beings coming to the individual without teaching, spontaneously.— (29)</p>
+<p>VEliSE X X X J u st a s t h e a p p r o a c h t h e t u r n o f t h e S e a s o n s,</p>
+<p>EACH</p>
+<p>SEASON,</p>
+<p>ITSELF, ACQUIRES ITS OWN</p>
+<p>SEASONAL</p>
+<p>C H A R A C T E R IS T IC S ,— SO IN T H E SAME MANNER LIVING BEINGS</p>
+<p>TAKE UP TlIEIlt RESPECTIVE LINES OF ACTION.— (30)</p>
+<p>Bhasya.</p>
+<p>In support of what has been said in the foregoing verses, an illustration is cited.</p>
+<p>Just as even inanimate things have their character fixed by the law of God,—so animate beings also do not go beyond the law laid down by Prajapati, in accordance with the past acts of m en; they have recourse to that same line of action which has been assigned to the family of beings in which they are born ; any other line of action they cannot take up, eien though they may wish to do so.<sup id="fnref:p77-1"><a class="footnote-ref" href="#fn:p77-1">5</a></sup> mango-blossoms bloom forth by themselves, and they do not stand in need of watering at the roots.</p>
+<p>In the same manner the ‘ lines of action ’ of men—which exist in their ‘ unseen ’ or latent form—[operate by themselves].</p>
+<p>As a matter of fact, there is no such thing as is not affected by the ‘ acts ’ (of men) • for instance, it is in the nature of the Rainy Season that there should be rain, and yet on account of the faulty action, either of the king or kingdom itself, there is sometimes drought.</p>
+<p>From all this it follows that the force of ‘ action ’ is irrepressible.</p>
+<p>The frequent repetition of the term ‘ rtvf season,’ is due to the exigencies of metre.</p>
+<p>Others offer a different explanation o f these three verses .-—They assert that these verses describe the limitations of the powers of action.</p>
+<p>A definite result having been assigned by Prajapati to an action, whenever that particular action is brought into existence, that is, performed, it naturally bears, i.e., imparts, that same result.</p>
+<p>This means that whenever a sacrifice that has been performed bears its fruit, it does not4 stand in need of anything else.</p>
+<p>Even the case of kings (who arc supposed to be all-powerful), [such ordinary acts as] Service, even though done well, depends (for its fruition, in the shape of rewards from the Master, the King) upon the words (favourable reports) of Ministers and Priests :— not so the act of</p>
+<p>Sacrificing ; all that it inquires is the isible a ct; that is to say, though all effects are found to be introduced by two sets of causes,—seen and unseen— the effect brought about by the sacrifice does not require (for its fruition)</p>
+<p>any other unseen cause.</p>
+<p>( Verse « « ).— Actions bringing about desirable results form the subjects of Injunc­ tions, while those leading to undesirable results are the subjects of Prohibitions; these two kinds of- Actions are described in verse 29, beginning with</p>
+<p>1 Hurtfulness Harmtessness.’</p>
+<p>‘ Hurt fulness’ is prohibited ; and it is known that it must lead to hell, as we gather from such sentences as—‘ lie who threatens the Bralnnana, and who threatens my people, should he punished with a hundred,’ and so forth ; and the act of ‘ hurtfulness ’ never renounces its character of leading to the undesirable results.</p>
+<p>In fact, the several actions mentioned in the verse are only particular forms of ‘ Virtue’ and ‘ V ice’ ; what is enjoined is ‘ Virtue,’ and what is prohibited is ‘ Vice,’ and ‘ Truthfulness and Truthlessness’ and the rest are only particular forms of Virtue and Vice : ‘.-Truthfulness’ is what is enjoined and ‘ Truthlessness’ is what is prohibited; similarly in each of the several pairs mentioned, the former is a particular form of what is prescribed, and the latter a particular form of what is prohibited.</p>
+<p>(Verse 29).— That Actions are never found to fail in their causal operations is described by means of an example (in Verse 30)—Just as at the approach oj Hie turn o f the reasons §’C.</p>
+<p>The rest is as already explained.— (30)</p>
+<p>XVII. Creation of the Brahmana and other castes</p>
+<p>VEB8E X X X I W it h a. v i e w to t h e d e v e l o p m e n t o f t h e (t h r e e ) r e g io n s, b r o u g h t in t o e x is t e n c e t h e</p>
+<p>B r a h m a n a, t h e</p>
+<p>K s a t t r iy a , t h e V a i s h y a a n d t h e S h u d r a , f r o m o u t of</p>
+<p>H is m o u t h , a r m s , t h ig h s a n j ) f e e t ( r e s p e c t iv e l y ).— (3 1 )</p>
+<p>Bhdsya.</p>
+<p>‘ With a view to the development o f the regions,'' terrestrial and the rest;— ‘ development’ stands for Nourishment and expansion; it is only when the four castes, Brahmana and the rest, are there that there is development of the three regions; for the Gods live upon offerings made by these castes, — these castes alone being entitled to the performance of sacrifices; so that the action done by these nourishes the two regions (celestial and subterranean); then again, the Gorls also are prompted by men’s action to act; from the Sun- God comes rain ; and thus the said creation (of the Brahmana) tends to the nourishment of this (terrestrial) region also.</p>
+<p>‘ He brought unto existence,’— i.e., produced, the Brahmana and other castes,— ‘fro n out o f his month, arm--, thighs and feet,’ respectively ; i.e., the Brahmana from out of his mouth, the Ksattriya out of his arms, the Vaishya out of his thighs and the Shudra out of his feet.—The affix ‘ Iasi ’ (in ‘ mukhabdharupadatah’) has the sense of the Ablative ; the effect is, as it were, drawn out of the cause; and this implying a sort of separation, 1 he use of the Ablative becomes fully justified.</p>
+<p>was only certain primeval Brahmana whom ih'ajapati produced, bv his divine power, out of the com­ ponent particles of his own month; because so far as the VERSE XXXI :— CREATION OF THE BRAHMANA AND OTHER CAsI Eh /O Brahmanas of the present day are concerned, they are all actually found to he produced by intercourse between human couples, out of the material principles.</p>
+<p>In reality however, what is stated here is merely commend­ atory, intended to show the relative superiority and inferiority of the castes the meaning being— ‘ of all beings Prajapati is the highest,— among all the limbs of Prajapati, the mouth is the highest,—similarly the</p>
+<p>Brahmana the highest, most praisen orthv, of all the castes, and on the basis of this similarity the Brahmana is described as produced out of Brahma s mouth.</p>
+<p>Or, the description of the Brahmana coming out Brahma’s mouth may be due to the fact that the woik of the mouth, such as teaching and the like, belongs pieeminently to the Brahmana; to the Ivsattriya belongs the work of the arms, lighting ; to the Vaishya the work Oi the thighs, such as wandering about with the cows, vlion tending cattle, and also travelling for trade on land and water; and to the Sliudra belongs the work of the feet, /•.&lt;?., service.— (Ml)</p>
+<p>XVIII.</p>
+<p>Creation of the Male and the Female</p>
+<p>VERSE X X X II H a v i n g d i v i d e d i i i s r o d y i n t o t w o h a l v e s, w i t h t h e o n e h a l f, t h e L o u d b e c a m e M a l e, a n d w i t h t h e o t h e r h a l f , F e m a l e;</p>
+<p>f r o m h e r h e p r o d u c e d V i h a j .— (3 2 )</p>
+<p>Bhasya.</p>
+<p>The creation described here is apparently of another Being; hut others have held that it is of the same Brahma ; the meaning being that the body that came out of the Egg being divided into two halves, ‘ with one half he became Male '— i.e., he became a male being, capable of instilling semen—and £ with the other half he became the Female ’ ; that is, his body assumed the form of the Hermaphrodite, like G awn-Shankar a. (combined in a single body).</p>
+<p>Or, it may mean that he created the Female apart (from the Male).—Having created her, he produced, from her, by the act of procreation, that being whose well-known name is ‘ Viraj. ’</p>
+<p>What is meant is that Prajapati had recourse to his own daughter.</p>
+<p>This mention of the bifurcation of Prajapati’s body is based upon the fact that the husband and wife differ only in their bodies, and in all functions they are entirely united.— (32) * Creation of Mann.</p>
+<p><em>Scan pages 69–82 of the <a href="https://www.indianculture.gov.in/rare-books/title=Manu_-_Smrti_the_Laws_of_Manu_with_the_Bhasys_o.../nid=241666">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p70-1">
+<p>Pleasure-Pain,’ in their general form are denotative either of&#160;<a class="footnote-backref" href="#fnref:p70-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p70-2">
+<p>Heaven-Hell,’ or of ‘ excessive joy and sorrow7</p>
+<p>w hile in their special form, they stand for the ‘obtaining of heaven, of landed property, of sons, of cattle and so forth’ (‘ Pleasure ’)&#160;<a class="footnote-backref" href="#fnref:p70-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p75-1">
+<p>that action to which the Lord directed him at first,' the phrase ‘ at first' is used in reference to the present,&#160;<a class="footnote-backref" href="#fnref:p75-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p76-1">
+<p>Hurtful ’ is that which deprives living beings of life, such for instance, as the Serpent, the Lion and the Elephant;— the opposite of this is the ‘ Harmless ’ ; for instance, the&#160;<a class="footnote-backref" href="#fnref:p76-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p77-1">
+<p>The seasons ’— Spring and the r e s t ‘ its oivn seasonal characteristics ’— in the form of leaves, flowers, cold, beat, rain and so forth.— ' at the approach o f the turn ’— when the turn, the occasion for functioning, of a particular season arrives,— that season acquires its character, by itself; and it does not stand in need of any act of man. For instance, at the advent of spring,&#160;<a class="footnote-backref" href="#fnref:p77-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="x-creation-of-the-gods.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 5. X. Creation of the Gods">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+5. X. Creation of the Gods
+</div>
+</div>
+</a>
+<a href="creation-of-mann.html" class="md-footer__link md-footer__link--next" aria-label="Next: 7. Creation of Mann.">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+7. Creation of Mann.
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

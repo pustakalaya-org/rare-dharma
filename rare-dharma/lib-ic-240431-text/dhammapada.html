@@ -1,0 +1,669 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-ic-240431-text/dhammapada.html">
+<link rel="prev" href="introduction.html">
+<link rel="next" href="simple-faith.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=0342bceaf1"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. DHAMMAPADA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-dhammapada" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. DHAMMAPADA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Trubner's Oriental Series. II: Texts From the Buddhist Canon, Commonly Known as Dhammapada (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introductory-remarks.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTORY REMARKS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. DHAMMAPADA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="dhammapada.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. DHAMMAPADA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-dhammapada" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 DHAMMAPADA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="simple-faith.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. SIMPLE FAITH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. SECTION VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="twin-verses.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. TWIN VERSES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-thousands.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE THOUSANDS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-xviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. SECTION XVIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="old-age.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. OLD AGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="buddha.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. BUDDHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="wide-and-diffusive.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. WIDE AND DIFFUSIVE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-dhammapada" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 DHAMMAPADA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-dhammapada">Chapter 1: DHAMMAPADA<a class="headerlink" href="#chapter-1-dhammapada" title="Permanent link">&para;</a></h1>
+<h2 id="11-dhammapada">1.1 DHAMMAPADA<a class="headerlink" href="#11-dhammapada" title="Permanent link">&para;</a></h2>
+<p>M B T C 'W O T ;l W</p>
+<p>D IT A M M A P A D A,</p>
+<p>V E R S E S F R 0 M TIIE L A W, tVJ TIT A CCOMPANYING PARA BLES.</p>
+<p>A oi'trv (Cod, 2.)</p>
+<p>TRANSLA TED B Y THE SHAMANS FA-tCHEU A AD FA-LIH,</p>
+<p>OB' T H E W E S T E R N T S iN D Y N A S T Y.</p>
+<p>S E C T IO N I.</p>
+<p>IMPEJttlAKRNCy' (ANICCATA). I. T he first parable t in this section relates that Sakra having on one occasion been, conceived in the household of a potter, as the offspring of the female ass that turned the mill, the ass, overjoyed at the prospect of progeny, kicked her heels up, and broke all the pitchers and pots which the master had, made.</p>
+<p>On this the man, taking a stick, belaboured the beast to such a degree, that, the newly-formed, foetus was destroyed, and the prospect of<sup id="fnref:p49-1"><a class="footnote-ref" href="#fn:p49-1">1</a></sup></p>
+<p>; ffr m ; * r rakts &lt; « « * m</p>
+<p>* "* h o u t l y , g -</p>
+<p>A m a n 18 b o m a n d t h e n d i e,</p>
+<p>*w t t ^ S Z u ^ V Z<sup id="fnref:p50-1"><a class="footnote-ref" href="#fn:p50-1">2</a></sup><sup id="fnref:p50-2"><a class="footnote-ref" href="#fn:p50-2">3</a></sup></p>
+<p>IMPERMANE.NCV. tb.e life of man.</p>
+<p>That which is gone knows not any return.”</p>
+<p>.Buddha having farther expounded this subject, the King and his attendants dismissed their grief, and, filled with joy, entered the “ Paths.” i , b •0n » certain occasion, when Buddha was dwelling in the .Bamboo Garden near Eijagriha, lie had been preach­ ing m the city, and was returning homewards with his followers when he met a man dri ring a herd of fat and sleel. cattle towards the gates of the town.</p>
+<p>On this the Honoured of the world took up the subject, and spake as follows:—</p>
+<p>\:: A s a man w ith his staff in his hand2 goes along tending and pasturing the cattle, so are old a-e and death, they also watch over the life that perishes; and of ill they watch o ver, there .is not one. of w hat­ ever class, man or woman, rich or poor, but in the end shall decay and disappear.</p>
+<p>E ver” day and night takes from the little space given to each one bom , there is the gradual decay of a few years and all is gone, as the waters o f a pool are cut, off for exhausted).” Buddha having arrived at the grove, and h a v in g washed Jus feet and arranged ids robes, sat down; on this occasion Ananda respect,fully asked him to explain the verses he had just repeated, on which the Honoured of the world related that the master of the oxen he had just seen s e n t them forth day by day to pasture and feed, in order t hat when fattened and well conditioned they might be killed</p>
+<p>D H A M M . i l ’ A D A, one Ly one.</p>
+<p>'Such,” lie added, "is the fate of all that lives . it is thus &gt;t flourishes for a moment and then dies.” On this upwards of two hundred of the hearers obtained spiritual powers.1 and became Rahats.” 4. On one occasion when Buddha was residing at Srfivasti, in the Garden of Annthap.udada,2 * * * * * a certain Brahumchfinn,* who had lost an only daughter, about fourteen or fifteen years of age, very beautiful and much beloved, being nearly deprived of reason, through grief, having heard tidings of the wisdom of the holy one (Buddha),, came to hint where he was, and laid hare the cause of his unhappiness, on which the teacher took up his discourse,'and said— “ There are four things in the world, 0 Brahmarddmn! which cannot permanently last, and what are the four ?</p>
+<p>Thinking we have obtained some­ thing that w ill last, it must needs' be we find that it w ill not continue.</p>
+<p>Being rich, it must needs be poverty will come.</p>
+<p>Being united and agreed, there will be division and separation.</p>
+<p>Being strong and hale, yet there will come death.”</p>
+<p>And then 'im Honoured of the world added these lines—- “ That which appears permanent will perish ; that which is high will he brought lo w ; where (here is agreement, there will come division; and where there is birth, there w ill be death.”<sup id="fnref:p52-1"><a class="footnote-ref" href="#fn:p52-1">4</a></sup><sup id="fnref:p52-2"><a class="footnote-ref" href="#fn:p52-2">5</a></sup></p>
+<p>IMPERMANENCY.</p>
+<p>On this the BrahmacMriu received enlightenment, and haying assumed the robes and tonsure of a Bhikshu ho quickly became a Bahai;.</p>
+<p>5■ 0nce when fhiddha was residing in the Gridhrakuta Mountain, near Pdijagriha, there was a certain famous courtezan in the city, called “ Lien-hwa ” (Pundart, or Padnaa) most beautiful in form, and incomparable for</p>
+<p>This woman, wearied of her mode of life, resolved grace. to join herself to Buddha and become a Bhikshtmi. Accordingly she proceeded towards the place where he was, and having half ascended the mountain, she halted awhile at a fountain of water to drink; whilst lifting the water to her mouth she saw her face reflected in the fountain, and she could not but observe her own incom­ parable beauty, the delicacy of her complexion, her rosy hair, her graceful .figure.</p>
+<p>On seeing herself thus she altered her mind, and said— “ Shall one born so beautiful as J. am go out of the world and’ become a recluse ?_no! rather let me have my fill of pleasure and be satisfied on this she made ready to turn back and go home.</p>
+<p>But in the meantime Buddha, seeing the circumstance, and knowing that Pundart was in a condition to be saved (converted), transformed himself at once into a beautiful woman, infinitely more charming than Pundart.</p>
+<p>Meeting as they went, the courtezan was amazed at the beauty of the strange woman, and asked her, “ Whence come you, fair one ? and where dwell your kindred ? and why do you travel thus alone without attendants</p>
+<p>On which the stranger replied, " 1 am returning to yonder city, and though, we he not acquainted, let us join company and go together.”</p>
+<p>On this they went on their way till they came to a certain fountain on the road, where they sat down. A t length, the conversation having ceased, the strange beauty,, resting herself against the knees of Pundart, fell asleep.</p>
+<p>Alter a time the courtezan, looking down on her friend, was amazed to behold her form entirely changed; she had become loathsome as a corpse, her face g ulid, her teeth gone, she hair fallen from her head, hateful insects feeding on her flesh.</p>
+<p>Frightened and aghast at the sight, Pundari hastened away from the spot, and as she ex­ claimed “ How transient is human beauty!” she hurried hack again in the direction of Buddhas dwelling'-place, and having arrived, cast herself prostrate at his feet, and related to him what she.had seen, on which Buddha addressed her thus— “ There are four tilings, lundarx, which mint ever cause sadness and disappointment. That one, however beautiful, must yet become old; that one, however firmly established, must die; that one hound in closest ties of relationship and affection, must yet be separated from those he loves; and that wealth, heaped up in ever such profusion; must yet be scattered and lost.”</p>
+<p>And the 1 the World-honoured, added these lines, and said—</p>
+<p>Old age brings with it loss o f all bodily attrac­ tion ; through decay and disease a man perishes, his body bent, and his flesh withered, this is the end of life.</p>
+<p>What use is this body when it lies rotting beside the flowings of the G an g# ? _ but the prison -house of disease, and of the pains o f old „ age. arid death.</p>
+<p>To delight in pleasure, and to be greedy after self-indulgence, is but to increase the load of sin, forgetting the great change that must come, and the inconstancy of human life-</p>
+<p>W ith no son to depend upon, without father or brother; Death pressing at the door— without a friend (rela­ tion) to look to for aid.”</p>
+<p>The courtezan having hoard these words, was aide to see that life is hut as the flower, that there is nought permanent but Nirvana, and so she requested permission</p>
+<p>^PER M A N EN CY to become a Bhikshuni, which Being' readily granted slip S ! w 6d ? 6ir br an&lt;1 the tons"re’ and aoon became a w re</p>
+<p>6 leSt W}'° heard tha words of Buddha ^veie filled with inexpressible joy,</p>
+<p>°f d d f e Buddha was dwelling in the d,nho° txan.en near Rajagriha, preaching the Law there was a certain Brahmach4rin and his three brothers’</p>
+<p>10 had obtained spiritual perception, and thereby knew the / i i d “ I p dayS the7 would fcare to die,</p>
+<p>On which</p>
+<p>' t y our spiritual power we can overturn Haven and earth, touch the sun and moon, move mourn tain,, and check the flowing torrent, hut yet after all we n Sn °M Sai(1’ 1 1 will ^ek out in the depths of ocean tins Demon of inconstancv and n twain'7 i rend Mounfc 4</p>
+<p>»eru t0 S6ek tlliR I)emon of mcon-</p>
+<p>C.y to destroy him.</p>
+<p>Another said, “ l will mount</p>
+<p>H° S6ekf</p>
+<p>°f inc^ ta n c y and e Z i t</p>
+<p>( Wili bowels of fcl fc0 seek hlm destroy him.”</p>
+<p>The King of the country having heard of these men, came to Buddha to uniuxre respecting the point, on which the Honoured of the m h ^ r tbn 'herf W°re f0ur tllin"s 'Hllich&gt; ar0,11r‘l the y ° rld (Vm)&gt; cannot-be escaped, xst, It is impossible to avoid birth in some form or other- 2d’ ilavmg been born it is impossible to escape old W d i t i s e - 'l l f V 'd 1RU!JpossibIe t0 escaPe infirmity and disease , 4lh, tinder these circumstances, it is impossible to ^suape death— and then he added these v L and<sup id="fnref:p55-1"><a class="footnote-ref" href="#fn:p55-1">6</a></sup><sup id="fnref:p55-2"><a class="footnote-ref" href="#fn:p55-2">7</a></sup> nor in the hidden fastness of the mountain, nor m any other place can death be escaped it is b&gt; knowing this and r e f l e c t i n g upon it shu is able to overthrow the army of Mara and obtain deliverance from birth and death.' g0 to H earn. persereremihe sorIowand pain.] As a further in* oat »»T remnants^ (of ■ • stlttloe flf epigram in these ?erses,d wUl enter Ntrytoa.</p>
+<p>n„ meTO1JS d refer to Cod, iii. K. II. ¥-<sup id="fnref:p56-1"><a class="footnote-ref" href="#fn:p56-1">8</a></sup><sup id="fnref:p56-2"><a class="footnote-ref" href="#fn:p56-2">9</a></sup><sup id="fnref:p56-3"><a class="footnote-ref" href="#fn:p56-3">10</a></sup></p>
+<p>s e c t i o n rr.</p>
+<p>INCITING t o w is d o m . 1' ll Tlf + SOeti.on consisting of twenty-nine verses a is des gneu to excite ' listless mendicants to renewed exertion l r T The were spot4 S s T w t t 16 h1 - left the « W of his S e r s ers nV off f mS ° n th&amp; necess% of exertion in o sfcmg off the hindrances and trammels that prevent ^ Ivanee m a religious life.</p>
+<p>Having retired to the interior tZ ?Jfy</p>
+<p>“ ** »&lt;i iSSZ</p>
+<p>X1° .^At after seven days lie would die hereupon Enddlia addressed him thus.</p>
+<p>5 th0Ui ! 3 Wbyi 8leeping there ? a C0I«- P 'tn b n 1'o f T f tlj° HphU:r&gt; tbo creeping insect hd h nJrom sight, practising impurity, miserable deceived with regard to the character of the body (Jr mie), even as one who dreads the amputation o f a i&amp;eascd limb, ins heart heavy, and his affliction</p>
+<p>Soeks ^gefcfalness in sleep, but nevertlie- .js cannot escape the recollection of his coming calami t} --such is your case.</p>
+<p>But the man who</p>
+<p>T C true wiwlo&lt;<sup id="fnref:p57-1"><a class="footnote-ref" href="#fn:p57-1">11</a></sup> X ^ jr ^ X</p>
+<p>DHAM M AP A D A. possessed of righ t apprehension of Truth he :n crease in. wisdom daily, he becomes a ligh t in the world ; however born.,1 his happiness is a thousand fold greater, and in the end he shall escape every * ,ril mode of existence.”</p>
+<p>Hearing these verses the mendicant arose and came before Buddha, and prostrated himself in his presence; on which the World-honoured 'ashed him if he knew his former states of existence:, the mendicant confessed that owing to die indulge mi' of his carnal desires, he was unable to penetrate such mysteries— on which the teacher explained how in the time of a former Buddha he had been a dis- 1 'pie, but had given way to self-indulgence and sleep— on account of which he had beep born for many thousand years, as an insect, and in other similar forms— but now his evil Burma exhausted, he had. again been born as a man and become a mendicant</p>
+<p>On hearing tins the Shaman, struck with remorse, repented of his sin and became a Bah at.</p>
+<p>Formerly, when Buddha was residing at Sr&amp;vasti. in the Jetavana, whilst preaching for the benefit of the four orders of his followers, there was a young Bhikshu, who 'being overcome by foolish thoughts, was unable to restrain his desires.</p>
+<p>Grieved at this, he resolved to dismember himself, and for that purpose he went to the house of his Patron (dfmapati), and having procured a knife he pro­ ceeded to Ms cell, and sitting on his couch he began to reflect on the evil which resulted from the power of gratifying desire.</p>
+<p>Buddha knowing, his thoughts, and perceiving him to be deceived by ignorance of the. true cause of his conduct, an ill-restrained mind, proceeded to his cell, and inquired what he was going to do.</p>
+<p>On this the Bhikshu. explained that as he was unable to check<sup id="fnref:p58-1"><a class="footnote-ref" href="#fn:p58-1">12</a></sup> desire,’ and m consequence to advance in religious exercise, lie,w;'K about to dismember himself.</p>
+<p>On this Buddha 6Kj»Jamed that uncertainty and doubt were the cause,, of .• f elay 111 rcl,- ious P ^ ress, that the first thing to do was mind&gt; anrl ^ tram the thoughts, without uoh merely to get rid of the external instrument of evil was useless, and then he added these lines-— , ' Lei™</p>
+<p>S hrst to Cllt off the Mother, and ten follow the one true guide (Minister), dismissing all ' . “I? subortlmate plaoe-holdera, this is (the conduct ° v !ije ti'uiy enlightened m an.” an(tT L ,il:eni eXpJainiDg tll0t “ IJo,,U ”</p>
+<p>the Mother,</p>
+<p>2 °air</p>
+<p>S and effects” 1 th0 subordurates, iS&lt; °rf TOS, the one Minister, the Bhifcshu obtained enlightenment, and was at rest,</p>
+<p>3- bormerJy, when Buddha was residing in the Gridhrr-</p>
+<p>1&lt;af^ a p r e a c h in g the Law of Eternal n ' ,ina) to the assembled multitudes,: there -was thn</p>
+<p>P 311^ 1^</p>
+<p>6n6d Bhikshu * " * » “ * ™ whom the voids of the Preacher had no effect.</p>
+<p>On this Buddha sent him to the back of the mounlneditate beneath a tree in the middle of the to bk</p>
+<p>“ thafc,°fth e “ Evil S p irits'-w ith a view from f nS a x r '</p>
+<p>Jmpediments that R e n t e d him hoiL attaining. .Nirvana.</p>
+<p>Arrived at the spot he was</p>
+<p>. a'u '’“ I ' f iot'“m 'pted V til. M r i . of tie y ’ though he saw no form, and so instead of</p>
+<p>8tate °f COmPrather d ^ J§. hack to the place whence he came— but on reflecting who wMre°iin " •J,e1heat Were cm]y fchose of evil spirits fr°m Ms ho Stayed where</p>
+<p>J,jddha coming near him. as he sat, took<sup id="fnref:p59-1"><a class="footnote-ref" href="#fn:p59-1">13</a></sup><sup id="fnref:p59-2"><a class="footnote-ref" href="#fn:p59-2">14</a></sup> first when I had Scarcely yet entered on this part o f the Mountain, I was for a moment filled with fear— hat tlijen a wild elephant coming to the place were I was, and lyir»&gt;g down close to me under a Tree, went to sleep, as though ho were perfectly rejoiced to get away from the rest1 of the herd, and he at peace (and so I was re-assured).” Then Buddha, knowing perfectly the circumstances of the case, said, “ That elephant was hut one of a herd of five hundred, who from fear that he might be captured with the rest, found his joy in separation, and a solitary lifehow much more, then, should you seek for happiness in leaving your home, and practising in solitude the rules of an ascetic life ?” and then he added these verses—</p>
+<p>“ Perceiving that the ignorant herd can never attain true Wisdom,1 the wise man prefers in soli­ tude to guard himself in virtuous conduct, not asso­ ciating with the foolish; rejoicing in the practice of moral duties ( s i l a ) , and pursuing such conduct as becomes this mode of life, there is no need of a companion or associate in such practice— solitary in virtue, without sorrow, a man rejoices as the wild elephant (escaped from the herd).” On hearing these words the Bhikshu obtained rest, and the “ Evil Spirits ” also, who listened and understood them, were so awed that they vowed never again to molest soli­ tary ascetics, and then Buddha and the mendicant returned to their place. 4 4. On a certain occasion when Buddha was residing in the Jetavana at Srfivastl, preaching for the good of Devos and men, two new disciples from Eftjagriha desired to go to the place where he was to see him. Between the two countries there was an uninhabited and inhospitable desert. Parched with the heat and utterly exhausted, they came<sup id="fnref:p60-1"><a class="footnote-ref" href="#fn:p60-1">15</a></sup></p>
+<p>INCITING TO WISDOM. at length to a pool of water and sat down, eagerly desiring to slake their thirst.</p>
+<p>But they perceived that the water was full of insects; and so hesitated to drink.</p>
+<p>A t length one said, “ If I drink not I shall not be able to see Buddha, the end justifies the means,” and so he drank of the water. The other, considering that the Law of Buddha, was one of universal love, which, forbade the taking of life, refused to dibit, and as the other went on his way alone, the latter died and was born in Heaven.</p>
+<p>Then considering, the cir­ cumstances of his former life, he quickly descended and came to the place where Buddha was and saluted him in a Short time the first also arrived at the place, and on Buddha..asking him whence he came and where his com­ panion was, he related with tears all the circumstances of the case, on which the Teacher, pointing to the bright Deva come down from Heaven,, assured the other that this was his former companion, he had kept the Law and was born in Heaven, and was the first to behold the .form of Buddha; bat you “ who say you see me, and yet have transgressed my Law, are not seen by me, hut are as though you were distant' ten thousand li, whereas this man, who has kept the La w, dwells ever in my sight,” and the World-honoured one added these lines, and said—</p>
+<p>“ -Km obedient disciple who follows the pre­ cepts without .fail, in. either world (Heaven or earth) exalted, lie -.shall obtain his desire and aim (his prayer).</p>
+<p>But, on the other hand, the disciple who is stint it), obedience, not keeping the precepts in their strictness, in either world grievously afflicted, mourns for his former rows (unaccomplished).</p>
+<p>Yet both,1 if they persevere in their inquiries and search, shall be, saved from error, although with difficulty.” On hearing these words the disciple who had erred was overjoyed, and arrived at enlightenment.</p>
+<p>J It is possible the expression may refer to the second only.</p>
+<p>SECTION III,</p>
+<p>THE DISCIPLE, OR “ SKAVAKA.” I. Oscs on a time in Srhyastl there was a, certain housewife, poor, though she was, who .had no religious principle,-'and was without faith.</p>
+<p>Buddha seeing her condition was moved with pity.</p>
+<p>He saw that, whenever his followers went begging through the city, they met with nothing but abuse at the door of this woman’s house. On a Shaman expostulating with her, on the ground that he only sought alms as a religious duty, she said," If you were dying I would give you nothing, much less now that you are hale and well.”</p>
+<p>On this the Shaman, standing before her, assumed the condition of one who was really dead.</p>
+<p>The various functions of his body ceased, and from his mouth and nose crept in and out the hateful insects that accompany death.</p>
+<p>On seeing this ghastly sight, the ■woman fell down, in a swoon, and so remained. Meanwhile the-Shaman, by Ms spiritual power, transported himself thence a few In, and, sitting beneath a tree, composed himself to contemplation. Meantime the husband of the woman returning, and finding his wife in the condition related, inquired the reason of It, on which she replied that she had been frightened by a rascally Shaman.</p>
+<p>On this the husband in a rage seized, his bow and Iris sword, and, set out to pursue and avenge himself on the mendicant.</p>
+<p>Coming to where he was, the Shaman, by bis spiritual power, surrounded himself with a wall, through which there were gates of approach, but all were closed.</p>
+<p>The incensed husband, being unable to get at the mendicant, asked him to open the.gates; on'-which he replied, “ Lay aside your bow and your sword and you.</p>
+<p>THE n/SCIPLE, OR “ LffH VAKA * may enter.”</p>
+<p>On this, the man thought, “'Even if I leave my weapons behind me I shall be able to maul him with my lists.</p>
+<p>On this he put down his bow and sword, and asked again for admission.</p>
+<p>But the Shaman said'!</p>
+<p>Ihe gate cannot be opened, for the, bow and the sword which you must lay aside are not those weapons you car­ ried in your hand, but th.e enmity and malice that fill your heart; lay these aside and you may enter."</p>
+<p>On this the man, struck with the conviction of his sin, both he and his wile repented of their evil designs and became discipleson which occasion the enlightened follower of Buddha (man of Bbdhi, or religious man) added these words, and saidliie disciple (.Snivaka) who is' able to hold (the precepts) firmly, like a wall, difficult to be overturned, surrounds himself with the protection of the Law, and thus persevering perfects himself in saving wisdom.</p>
+<p>The disciple, with his mind enlightened, by this enlightenment adds yet to his store o f wis­ dom, and so obtains perfect insight into the mysteries of Religion (Truth), and thus illumined, he practises the duties of his calling in peace.</p>
+<p>The disciple, able to cast away (the causes of) sorrow, in perfect rest enjoins happiness, and by virtuously preaching the Law of Eternal Life, himself obtains Nirvana. hearing, he acquaints himself with the Rules o f a H oly Life ; he shakes off doubt and becomes settled m faith.</p>
+<p>By hearing, he is able to resist all that is contrary to the Law (Truth, or Religion), and so advancing, he arrives at the place where there is no more Death.” On hearing these words the man and his wife, beholding the wonderful signs of Buddha displayed in the person of this disciple, smote on their breasts in penitence, and</p>
+<p>DEAMMAPAD4. countless thousands, like themselves, throughout the world, were converted and saved.</p>
+<p>.... In old time, when Buddha was residing in the country of Kuusamhi, in a certain. Vilinra called Mei-yin (beautiful voice), and preaching for the sake of the four orders, there wn.3 a certain Brahmacharin, unrivalled for knowledge of Scripture, who being unable to find any one equal tohirnself in argument, was accustomed to carry, wherever he went, a lighted Torch in his hand.</p>
+<p>One day a. man in the market-place of a certain town, seeing him thus, asked him the reason of his strange conduct, on which he replied — “ The world is so dark, and men so deluded, that I carry this Torch to light it up so far as I can.” 1</p>
+<p>At this time Buddha transformed himself into a man of eminence (magistrate), who, sitting on his chair of office in the market-place, forthwith called out to the BralimacMrin, “ What ho there! what are you about (with that Torch) V’ To whom the Brahmacharin replied, “ A ll men art: so wrapped in ignorance and gloom, that I carry this Torch to illumine them.” Then the magistrate asked him again, “And are you so learned as to be acquainted with the four treatises (vidy&amp;s) which occur in the midst of the Sacred Bootes, to wit, the treatise on Literature (Sabdavidyd); the treatise on the “ Heavenly Bodies and their Paths;” the treatise bn “ Government” and the treatise on “ Military Art ” ? the Brahmacharin being forced to confess he was unac­ quainted with these things, he flung away his Torch, and Buddha appearing in his glorious body, added these words—</p>
+<p>“ i f any man, whether he be learned or not, con­ sider himself so great as to despise other men, he is like a blind man holding a candle— blind himself, he illumines others,” On hearing these words the BrahmacMiin Sought to be­ come a disciple of Buddha, and was accordingly admitted.<sup id="fnref:p64-1"><a class="footnote-ref" href="#fn:p64-1">16</a></sup></p>
+<p>THE DISCIPLE, OR “ SRAVAKA.” 3. There was in former days a certain nobleman, called. Su-ta (Sudafcta ?), residing at Srlvaati, who had become a disciple of Buddha, and entered on the first path.</p>
+<p>He had a friend called “ Hau-shi” (Sudana ?), who was not a be­ liever." On this latter falling sick, and finding no help in any one for whose advice he sent, his friend Sudatta resolved to send for Buddha, and ask him to visit his friend.</p>
+<p>In compliance' with the request Buddha came; and, with his body glorious as the sun, entered the house of Sudana, and sat down.</p>
+<p>[He then preached a sermon on the moral diseases to which men are liable, and afterwards added, these lines]:</p>
+<p>The office of the Sun is to give light; the office of a Father, to bo kind and compassionate ; the office of, a Euler is to restrain and govern; the office of a Man of Beason (religious man) is to listen to in­ struction ; a physician concerns himself with pro­ longing the life of men; a warrior desires victory; and so .Religion (the Law) resides in the possession of wisdom.</p>
+<p>A happy walk through life is the glad­ ness of the world ; a, friend is for consultation; the choice of a companion is- for the occasion which requires him ; to behold the beauty of women is the joy of the chamber; the proof of wisdom is in speaking; to be a Ruler one must be able to dis­ criminate rightly; to dispel doubt and. error, one must exercise the light of supreme wisdom (Bodhi); to search out the foundation of rest and quiet, one must be able faithfully to hold (observe) the Treasures of the Law (the Scriptures).</p>
+<p>He who hears is able to be of advantage to the present world, his wife, children, and. friends, and in the next world to arrive at perfect happiness.</p>
+<p>Still hearing, he arrives at the perfection of sacred know­ ledge, and. is able to discriminate and explain the secrets of Truth ; and thus he governs himself with­ out transgression ; receiving the Law, he extols that which is right, and so obtains release from all (moral) disease, he dissipates all tile causes of sorrow and pain, he excludes all possibility of misfortune or calamity, he is always successful in finding a ground for peace and com fort: such are the conse­ quences following in the life o f one who ‘ hears much ’ (the oravaka).” On hearing this sermon, the sick man was convinced of the Truth and became a disciple.</p>
+<p>In times gone by, there was to the south of Edjagrika a great mountain, distant from the city about 200 li. Through this mountain there was a pass deep and lonely, through which the road to South India lay.</p>
+<p>Five hundred robbers had taken up their abode in this detile, who used to murder and spoil all travellers that passed that way.</p>
+<p>The king. had vainly Sent to capture then), but they always escaped. Buddha, residing in the neighbourhood, and considering the case of these men, that they understood not the nature of their conduct, and that although he had come into the world to teach men, yet their eyes had not seen him, nor their ears heard the tidings of his Law, he resolved to go to them.</p>
+<p>Consequently he transformed himself into a man richly (light, on a well-caparisoned steed, with his sword and bow, with bags of silver and gold on bis saddle-bow. and precious stones studding his horse's bravery. On entering the defile loud neighed his steed. hearing the sound the 500 robbers' started up, and spying the traveller, exclaimed, “ Never have we had such prospect of booty; let us up, and capture him! ”</p>
+<p>So they proceeded to surround the traveller, with a vie w to prevent his escape;</p>
+<p>T m Z D IS C IP L E .O R V sfA vA K A .- but he, with one shot of his bow, pierced the 500, end with one stroke of his sword wounded them. ^ On their falling to the ground, they exclaimed, “ What God is this ? Oh that he would draw out these arrow's, and assuage the bitter pain of such wounds as ours ! ”</p>
+<p>On this the traveller began to explain that such hurts as these wore trivial compared with the pain caused by the sorrow that rules the world, and the wounds of unbelief and doubt, and that nought hut the wisdom resulting from earnest attention (hearing) to the Scriptures could heal such wounds ; and then he, added these words and said:</p>
+<p>There is no painful wound so bad as sorrowno piercing arrow so sharp as folly.</p>
+<p>Nothing can remedy these but an. earnest attention to religious instruction.</p>
+<p>From this the blind receive sight, the deluded are enlightened.</p>
+<p>Men are guided and led by this, as eyes given to him without eyes.</p>
+<p>This, then, is able to dispel unbelief, to remove sorrow, to impart jo y; the highest wisdom is the lot of those who hear,,</p>
+<p>This is the title of him who has acquired the greatest merit (most to be revered).” On hearing this the robbers repented of their evil lives, and the arrows, of themselves, left their bodies, and their wounds were healed.</p>
+<p>They then became disciples, and obtained rest and peace.</p>
+<p>S E C T I O N ' IV.</p>
+<p>SIMPLE FAITH. i ijr the days of old, to the south-east of fer&amp;vasti, there was a great River, very deep and wide, on the banks of which there was a hamlet, consisting of some 500 houses, the inhabitants of which had not yet heard the news of Salvation, and were consequently immersed entirely in worldliness and selfish pursuits. The Honoured of the world, ever thinking oft the salva­ tion of men, resolved to go..to this village and preach to the people.</p>
+<p>Accordingly, he came to the river-side, and sat down beneath a tree.</p>
+<p>The village people, seeing the glory of his appearance, approached with reverence to worship him.</p>
+<p>After they had so done, Buddha began to preach to them, hut they believed him not.</p>
+<p>On this Buddha caused the appearance of a man corning from thesouth side of the, river, where the water was very deep and the current strong, walking on the surface of it; and so coming, he approached Buddha, and, bowing down, wor­ shipped him.</p>
+<p>A ll the people, seeing this appearance, asked, the man m astonishment, whence he had come, “ for we never in all our lives have seen such a sight as this, a man Walking on the surface of the water.</p>
+<p>Tell us, then, by what artifice has this been done, and how it was you were not enguiphed in the stream.”</p>
+<p>On which the man replied: “ I reside on the southern bank of the river, and had ever lived in ignorance and folly till I heard that Buddha was here teaching the way of deliverance, on which, coming to the bank of the river, and not having time to wait to he carried</p>
+<p><em>Scan pages 49–68 of the <a href="https://www.indianculture.gov.in/rare-books/title=Trubner's_Oriental_Series._II:_Texts_From_the_B.../nid=240431">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p49-1">
+<p>This parable is the same in Cod. i</p>
+<p>equipages of the youths of VaisMi, anrlii.</p>
+<p>It differs in Cod. iii.</p>
+<p>In the</p>
+<p>who drove to the Vih4ra where Budlast name, the scene of the story is at</p>
+<p>dim was (the Monkey-tank VihAra) Vais,&lt;lit lire sermon was .designed to</p>
+<p>in their variously-adorned chariots, sluev the comparative worthlessness</p>
+<p>[But in Cod. iii. the verse occurs after of all earthly grandeur, th e argu-</p>
+<p>the third story.] menti was derived from the gaudy de- in Pot^ » “ ill; formed with ^ h “ are a-d destined to destruction.” Sakra, having heard these verses was- enabled +. on the first path of the Buddhist pi-ofessio " ding be“ celebrating the funeral obsequies of'the q^en-m JtW t a r e ^ tC 'J life °Jfd°athj an&lt;! 0f grief coaM9Uent on death. Alas f ourod of the world e ^ l f e i w L s flowt!6 [Skt.] ° f a XiVer 6Ver haattn and i.ow away, and once gone, never return, such is&#160;<a class="footnote-backref" href="#fnref:p49-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-1">
+<p>Oh„ king. The Chinese f«, as is well known,&#160;<a class="footnote-backref" href="#fnref:p50-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-2">
+<p>Pf the Punjab ? patba ’ a re tho four stages = This Verse seems to agree with m the pregrew towards complete No. 135 of the Phli. (Catena, p. emancipation. (Compare Max Miffier, ■Dkammapada, cix., n.)&#160;<a class="footnote-backref" href="#fnref:p50-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p52-1">
+<p>Miraculous power, or, the power with, those found in the south, (Com* to work miracles.</p>
+<p>pare the Chinese copy of Mahdvastu.,&#160;<a class="footnote-backref" href="#fnref:p52-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p52-2">
+<p>As is well known this person bought for Buddha a site near</p>
+<p>8The wordu Brahmachfirm” occur- Sr&amp;vasti, on which the celebrated</p>
+<p>ring throughout this work corre- Jetavana Vih&amp;ra was built.</p>
+<p>There</p>
+<p>spends to the “ Bukhman a</p>
+<p>of the are full accounts in the Chinese</p>
+<p>Southern version. Canon of his history, which agree&#160;<a class="footnote-backref" href="#fnref:p52-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p55-1">
+<p>‘ Neither in space, .nor in the depths o f ocean/ t h e ^ i Z S agr&lt;!e3</p>
+<p>v&gt; 128 °* Dliammapada are; take e a</p>
+<p>the ZmTi 7oTT ils i™ notice (by the&#160;<a class="footnote-backref" href="#fnref:p55-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p55-2">
+<p>Duin*&#160;<a class="footnote-backref" href="#fnref:p55-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-1">
+<p>If1 t;oA. ui. V-</p>
+<p>H/pu Stm which slimes to-dny once</p>
+<p>1&lt;St ^</p>
+<p>- J o m</p>
+<p>S s s o f i i f o —</p>
+<p>l Ah! Chapter, among which l onsetve</p>
+<p>be jn this cou-&#160;<a class="footnote-backref" href="#fnref:p56-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-2">
+<p>“ .Wiorac</p>
+<p>[Witt *«!»W&#160;<a class="footnote-backref" href="#fnref:p56-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-3">
+<p>4 bdeepest gloom, why - c k ye</p>
+<p>sm-consult v. *3&amp;, n. Max Muller, riot the Light?" [The &gt;‘ *voriwtirg Dh.j fefla no such sorrow, a w,ms reflecting on religion, he forgets himself— - [Skt.] Chines “ W»n hiolv.” We ob-&#160;<a class="footnote-backref" href="#fnref:p56-3" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p57-1">
+<p>Thati« in r,.&lt; •• servo that in Cod, iii, the title of this secoii.l chajrte • is “ Desire” or “ L in t”</p>
+<p>-1 - o ' * ? ’* *#“ *e similarity here with (Tan.,.,), m d i U te r m ag ee</p>
+<p>copy. .M. of the Pali.</p>
+<p>, naerally</p>
+<p>understand., the char-</p>
+<p>aotcr (outline) of virtue,’&gt;&#160;<a class="footnote-backref" href="#fnref:p57-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p58-1">
+<p>Or, “ whatever is.born, its happiness' is a thousandfold greater,” i.6, in' consequence of his virtue.&#160;<a class="footnote-backref" href="#fnref:p58-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-1">
+<p>• , !' e uf and said“ -“ Have you no fear dwellfe alone m this solitary place ? ” to which he replied— - A t&#160;<a class="footnote-backref" href="#fnref:p59-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-2">
+<p>Xlia Xid&amp;tiua&#160;<a class="footnote-backref" href="#fnref:p59-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-1">
+<p>The expression ‘' Sheri yau ” is used in a Buddhist sense for “ Bftdbi.”&#160;<a class="footnote-backref" href="#fnref:p60-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p64-1">
+<p>This recalls the story of. Diogenes and his lantern.&#160;<a class="footnote-backref" href="#fnref:p64-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="introduction.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: INTRODUCTION">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+INTRODUCTION
+</div>
+</div>
+</a>
+<a href="simple-faith.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. SIMPLE FAITH">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. SIMPLE FAITH
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

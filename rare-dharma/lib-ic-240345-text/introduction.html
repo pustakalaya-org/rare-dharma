@@ -1,0 +1,810 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-ic-240345-text/introduction.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="on-marriage.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=0342bceaf1"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">A Treatise on the Hindoo Law of Inheritance (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-treatise-on-the-hindoo-law-of-inheritance.html" class="md-nav__link">
+<span class="md-ellipsis">
+A TREATISE ON THE HINDOO LAW OF INHERITANCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="on-marriage.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. ON MARRIAGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-adoption.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. ON ADOPTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="charges-on-property.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHARGES ON PROPERTY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="unequal-fixation-for-inheritance.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. UNEQUAL FIXATION FOR INHERITANCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="alienation.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. ALIENATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="inheritance-or-succession.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. INHERITANCE OR SUCCESSION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="partition.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. PARTITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p><em>Scan pages 39–74 of the <a href="https://www.indianculture.gov.in/rare-books/title=A_Treatise_on_the_Hindoo_Law_of_Inheritance/nid=240345">original scan</a>.</em></p>
+<p><sup id="fnref:p39-1"><a class="footnote-ref" href="#fn:p39-1">1</a></sup></p>
+<p>INTRODUCTION. t h e M a h o m f n e d a n s w i s e l y p e r m i t t e d t h e H i n d o o r e v e n u e s y s ­ t e m t o e x i s t , a n d g r a d u a l l y i n t r o d u c e d s u c h c h a n g e s a s t h e r e q u i r e m e n t s o f t h e t i m e s d e m a n d e d. S o m e y e a r s a f t e r t h e B r i t i s h h a d b e e n c a l l e d u p o n t o e x e r ­<sup id="fnref:p40-1"><a class="footnote-ref" href="#fn:p40-1">2</a></sup> Nvx ^ f r . . « ^ y</p>
+<p>INTBODUCMON.</p>
+<p>x li R e je c t e d f r o m w r i t e r s o r c i v i l s e r v a n t s , w h o o r i g i n a l l y o b ­ t a i n e d t h e i r a p p o i n t m e n t s f r o m t h e D i r e c t o r s o f t h e E a s t I n d i a C o m p a n y.</p>
+<p>T h o s e o f f i c i a l s h a d p r o b a b l y r e c e i v e d t h e t h e p r i o r s y s t e m o f a p p o i n t m e n t , f a m i l y c o n n e x i o n , ' i t i s t o b e f e a r e d , i n f l u e n c e d t h e a d m i n i s t r a t i o n o f t h e c o u n t r y m o r e t h a n a f e e l i n g f o r t h e g o o d o f t h e p e o p l e.</p>
+<p>H i t h e r t o i t h a s b e e n t h e c u s t o m , a l t h o u g h a c h a n g e i n p u b l i c o p i n i o n h a s a l r e a d y t a k e n p l a c e , t o l o o k d o w n u p o n t h e c o m p e t i t i o n W a l l a h a s o f a c l a s s<sup id="fnref:p42-1"><a class="footnote-ref" href="#fn:p42-1">3</a></sup><sup id="fnref:p42-2"><a class="footnote-ref" href="#fn:p42-2">4</a></sup><sup id="fnref:p42-3"><a class="footnote-ref" href="#fn:p42-3">5</a></sup></p>
+<p>WTRODUOTION.</p>
+<p>Xliii codes of other countries.</p>
+<p>Guided by experience when adopt­ ing the laws of England, they are able to avoid difficulties which English legislators have been unable to surmount; and if they continue to persevere in the same spirit, probably the Indian codes may in time become models of imitation for other countries. A code of civil procedure, simple and inex­ pensive, has been introduced ; and although on the amalgama­ tion of the Courts it was feared that it was Hot sufficiently elastic to embrace the classes of business falling within the original jurisdiction of the High Courts, its powers of expan­ sion have falsified the fears entertained of their efficacy. A penal code has likewise been introduced which will bear a lair comparison with that of any other state.</p>
+<p>A criminal procedure code has been passed; its application, however, is confined to the Mofussil, and has not yet been extended to the Presidency towns.</p>
+<p>Other codes are in course of prepara­ tion, and in progress of time it is to be hoped that a complete code of Jaws will be provided, thus obviating tire necessity of relying on analogies, often forced, for principles whereon to base a judgment. The laws administered in India are therefore:—</p>
+<p>1. The Hindoo, which is divided into,</p>
+<p>1. The Gauriya School, or that of Bengal.</p>
+<p>2. Mithila School, or that of North Bebar.</p>
+<p>3. The Benares School.</p>
+<p>4. The Mahratta School.</p>
+<p>5. The Dravada School, or that of Madras.</p>
+<p>2. The Mahommedan, which is divided into,</p>
+<p>1. The Sunni.</p>
+<p>2. The Shiya.</p>
+<p>3. The common law as it prevailed in England in the year 1726, and which has not subsequently been altered by statutes expressly extending to India, or by the acts of the Legislative Council o f India.</p>
+<p>4. The Statute law which prevailed in England in 1726, and which has not been subsequently altered by statutes especially extending to India, or by the acts of the Legislative Council of India. 5 . A c t u o f P a r l i a m e n t e x p r e s s l y r e l a t i n g t o I n d i a w h i c h h a v e b e e n e n a c t e d s i n c e 1 7 2 6 a n d h a v e n o t s i n c e b e e n r e p e a l e d , a n d s t a t u t e s w h i c h h a v e b e e n e x ­ t e n d e d</p>
+<p>I n d i a b y t h e a c t s o f t h e L e g i s l a t i v e<sup id="fnref:p44-1"><a class="footnote-ref" href="#fn:p44-1">6</a></sup><sup id="fnref:p44-2"><a class="footnote-ref" href="#fn:p44-2">7</a></sup><sup id="fnref:p44-3"><a class="footnote-ref" href="#fn:p44-3">8</a></sup><sup id="fnref:p44-4"><a class="footnote-ref" href="#fn:p44-4">9</a></sup><sup id="fnref:p44-5"><a class="footnote-ref" href="#fn:p44-5">10</a></sup><sup id="fnref:p44-6"><a class="footnote-ref" href="#fn:p44-6">11</a></sup></p>
+<p>JO T B O D tJC T IO N.</p>
+<p>x l v i n g a n d d e f i n i n g t h e p o w e r s a n d j u r i s d i c t i o n s o f t h e S u p r e m e C o u r t a t P o r t - W i l l i a m i n B e n g a l , b y s e c t i o n 1 7 e n a c t e d t h a t i n d is p u t e ' s b e t w e e n t h e n a t i v e i n h a b i t a n t s o f C a l c u t t a , t h e i r i n h e r i t a n c e a n d s u c c e s s i o n t o l a n d s , r e n t s , a n d g o o d s , a n d a l l<sup id="fnref:p45-1"><a class="footnote-ref" href="#fn:p45-1">12</a></sup><sup id="fnref:p45-2"><a class="footnote-ref" href="#fn:p45-2">13</a></sup> .•gy^ x f o r t h e e x e c u t i o n o f t h e i r j u d g m e n t s , s e n t e n c e s , o r d e c r e e s , a s s h a l l b o m o s t c o n s o n a n t t o t h e r e l i g i o n s a n d . m a n n e r s o f t h e s a i d n a t i v e s , a n d t o t h e s a i d l a w s a n d u s a g e s r e s p e c t i v e l y , a n d t h e e a s y a t t a i n m e n t o f t h e e n d s o f j u s t i c e , a n d s u c h m e a n s s h a l l b e a d o p t e d f o r c o m p e l l i n g t h e a p p e a r a n c e , o f w i t n e s s e s iNTRoin'cmiK.</p>
+<p>xlvii a n d f o r w h i c h h o . n m y h a v e h a d u u . p r e v i o u s , o r .' a t l e a s t , m e r e p r e l i m i n a r y p r e p a r a t i o n.</p>
+<p>I t i s t r u e t h a t t h e y o u n g c i v i l i a n w i l l h a v e t o p a s s o n e o r t w o e x a m i n a t i o n s p r e v i o u s t o h i s b e i n g e n t r u s t e d w i t h t h e d i s c h a r g e o f a n y<sup id="fnref:p47-1"><a class="footnote-ref" href="#fn:p47-1">14</a></sup><sup id="fnref:p47-2"><a class="footnote-ref" href="#fn:p47-2">15</a></sup> x l v i i l</p>
+<p>INTRODUCTION. B h a g a . ”</p>
+<p>T h e D i g e s t o f H i n d o o L a w o n c o n t r a c t s a n d s u e - c e s B io n s , w i t h a c o m m e n t a r y b y J u g g a n a t h a T e r c a p u n c h a n a n a, w a s l i k e w i s e t r a n s l a t e d</p>
+<p>C o l e b r o o k o , a n d a n o t h e r a u t h o r i t y r e f e r r e d t o b y a l l s c h o o l s a s c o n t a i n i n g a c o l l e c t i o n<sup id="fnref:p48-1"><a class="footnote-ref" href="#fn:p48-1">16</a></sup><sup id="fnref:p48-2"><a class="footnote-ref" href="#fn:p48-2">17</a></sup><sup id="fnref:p48-3"><a class="footnote-ref" href="#fn:p48-3">18</a></sup></p>
+<p>I N T B O D i r c T I O K, x l i x T h e " V i v a d a C h i n t a m a n i ” r e p r e s e n t s t h e d o c t r i n e s o t t h e</p>
+<p>T h e a u t h o r , VecJiaspatimwrci, i s s t a t e d t o M i t h i l a s c h o o l. h a v e w r i t t e n a t a b o u t f o u r h u n d r e d a n d f i f t y y e a r s a g o. h a s b e e n t r a n s l a t e d b y t h e H o n , P r o s s e n o C o o m a r T a g o r e<sup id="fnref:p49-1"><a class="footnote-ref" href="#fn:p49-1">19</a></sup><sup id="fnref:p49-2"><a class="footnote-ref" href="#fn:p49-2">20</a></sup></p>
+<p>in t r o o u c t jo n. w h i c h w o u l d e n a b l e a s t u d e n t t o o b t a i n a f a m i l i a r i t y w i t h i t. I n m a k i n g t h i s o b s e r v a t i o n , i t is n o t o u r i n t e n t i o n t o d i s p a r a g e t h e e r u d i t i o n , o r t h e l a b o u r o f t h e l e a r n e d t r a n s l a t o r,</p>
+<p>P r o ­ lffTRODWHOH. o r B e n g a l f o r a g e n u i n e C o p y.</p>
+<p>A n d i f h e h a d f o u n d t h e d i f f i c u l t y o f r e c o n c i l i n g “ c l e r i c a l e r r o r s ” a n d “ i n c o n s i s t e n t r e a d i n g s ” i n s u p e r a b l e , w e t h i n k i t w a s t h e d u t y o f a c a n d i d<sup id="fnref:p51-1"><a class="footnote-ref" href="#fn:p51-1">21</a></sup><sup id="fnref:p51-2"><a class="footnote-ref" href="#fn:p51-2">22</a></sup> lii</p>
+<p>INTEOIU'CTTON. t h e s u b j e c t o f A d o p t i o n.</p>
+<p>W e s h a l l c lo s e o u r r e m a r k s o n t h e H i n d o o t r e a t i s e s o n H i n d o o l a w b y a r e f e r e n c e t o M e n u s I n s t i t u t e s , t h e g r e a t f o u n t a i n o f t h a t l a w.</p>
+<p>T h i s c e l e b r a t e d b o o k h a s b e e n t r a n s l a t e d b y S i r W . J o n e s , a n d e d i t e d<sup id="fnref:p52-1"><a class="footnote-ref" href="#fn:p52-1">23</a></sup></p>
+<p>INTKOOUCTION.</p>
+<p>hit M r E l b o r l i n g , o f t h e D a n i s h C i v i l S e r v i c e , h a s p u b l i s h e d a s u c c i n c t , a n d a t t h e s a m e t i m e c o m p r e h e n s i v e t r e a t i s e o n H i n d o o , M a h o m m e d a n , a n d o t h e r l a w s a d m i n i s t e r e d i n I n d i a. T h e p a r t d e v o t e d t o H i n d o o k w d r a w s a c l e a r d i s t i n c t i o n b e ­ liv</p>
+<p>INTRODUCTION. H i n d o o s o c i e t y , u n c o n t a r a i n a t e d b y t h e a d m i x t u r e o f f o r e i g n i n f l u e n c e , w h e t h e r p r e t e n d i n g t o b e a c t u a t e ! b y C o n s t r u c t i o n o f w h a t t h e l a w s h o u l d h e o r w i t h r e f e r e n c e t o m o d e r n p r o ­</p>
+<p>INTKODTJCTION. o n e, b e c a u s e i t i s o f, s o m e a n t i q u i t y , t o a b u s e t h e P u n ­ d i t s , t o a c c u s e t h e m o f c o r r u p t i o n , i g n o r a n c e , a n d i m b e c i l i t y. B u t i t ■w ill b o o b s e r v e d t h a t f e w o f t h o s e w h o h a v e h a d m u c h i n t e r c o u r s e w i t h t h e m i n d u l g e i n t h e i r c o n d e m n a t i o n. I v i</p>
+<p>T O T E O O U C T IO N. e r n m e n t o f t h a t P r e s i d e n c y h a v e c o n s i d e r e d i t d e s i r a b l e t o p e r p e t u a t e t h e i r o p i n i o n s , a n d f o r t h a t p u r p o s e c o n s i g n e d t h e l a b o u r o f s e l e c t i o n t o m e n d u l y q u a l i f i e d f o r t h e t a s k.</p>
+<p>T h e P u n d i t s w e r e a c q u a i n t e d w i t h S a n s c r i t , a n d w e r e a b l e t o r e f e r</p>
+<p>INTRODUCTION. a u t h o r h a s , t h e r e f o r e , e n d e a v o u r e d t o c o m p i l e a b o o k W h i c h w i l l s e t f o r t h n o t o n l y t h e t e x t s a n d e x p o s i t i o n s o f H i n d o o s a g e s a n d g l o s s a t o r s , b u t a l s o t h e c o n s t r u c t i o n p l a c e d u p o n d o u b t f u l t e x t s b y j u d g e s o f t h e S u d r , S u p r e m e , a n d H i g h C o u r t s</p>
+<p>INTHODT7CTION. W li h a s a d o p t e d t h e o r t h o g r a p h y w h i c h t h e s o u n d o r p r o n u n c i a t i o n s u g g e s t e d B e f o r e c o n c l u d i n g t h e s e r e m a r k s h e w i s h e s t o e x p r e s s h i s a c k n o w l e d g m e n t s t o M r G e o r g e E . F . S h a d w e l l o f t h e j u d i c i a l<sup id="fnref:p58-1"><a class="footnote-ref" href="#fn:p58-1">24</a></sup></p>
+<p>X r ' f«;i ‘r</p>
+<p>S O U R C E S O F T H E L A W. S i a m a n d S m r i t i . — T h e H i n d o o s b e l i e v e t h e i r l a w s , b o t h c i v i l a n d r e l i g i o u s , t o b e f o u n d e d o n r e v e l a t i o n , a p o r t i o n o f w h i c h h a s b e e n p r e s e r v e d , a s t h e y b e l i e v e , i n t h e v e r y w o r d s r e v e a l e d , a n d c o n s t i t u t e s t h e V e d a s , a n d a r e e s t e e m e d b y t h e m a s s a c r e d w r i t.</p>
+<p>T h e y c o n c e r n r e l i g i o n c h i e f l y , a n d a r e t e r m e d Sruti, t h a t w h i c h i s h e a r d o r r e v e a l e d , o r t r a d i ­</p>
+<p>A n o t h e r p o r t i o n i s t e r m e d Smriti r e c o l l e c t i o n, t i o n a l l a w.</p>
+<p>t o Sruti, 1 Stra. ( r e m e m b e r e d l a w , )</p>
+<p>i n c o n t r a d i s t i n c t i o n H, L. 3 1 5 , Caleb.; Stra. Man. II. L. § 1 ; 1 Mori. Dig. c l x x x v i i i. T h e Smritis c o m p r i s e f o r e n s i c l a w , o r t h e Dliarrm Shastra, a n d a r e b e l i e v e d t o h e r e c o r d e d i n t h e v e r y w o r d s o f B r a h m a. T h e V e d a s c o n t a i n b u t f e w p a s s a g e s d i r e c t l y a p p l i c a b l e t o j u r i s p r u d e n c e. T h e Smritis o r Dharrna Shastra a r e t h e o r i g i n a l t e x t ­ b o o k s o f t h e l a w.</p>
+<p>T h e l a w , c i v i l a n d c r i m i n a l , i s t o b e f o u n d i n t h e Smritis.</p>
+<p>A l t h o u g h a p o r t i o n r e l a t e s t o r e l i g i o u s o b ­ s e r v a n c e s , y e t w h e n Dharrna Shastra i s s p o k e n o f , f o r e n s i c l a w i s m o r e p a r t i c u l a r l y u n d e r s t o o d. A uthorities of H indoo la w .— T h e Dharma Shastra o r f o r e n s i c l a w i s t o h e f o u n d p r i m a r i l y i n t h e i n s t i t u t e s o r c o l ­ l e c t i o n s ( s a n h i t a s ) , Smritis o r t e x t - b o o k s a t t r i b u t e d t o h o l y s a g e s u n d e r t h e a s s u m e d n a m e s o f Menu, Yojnavahhya, Vishnu, Parasara, Ouatama, &amp;c., w h i c h a r e i m p l i c i t l y r e c e i v e d b y H i n d o o s a s a u t h e n t i c w o r k s o f t h o s e p e r s o n a g e s.</p>
+<p>T h e n u m b e r o f s a g e s r e p u t e d t o h e a u t h o r s i s g r e a t , v a r y i n g f r o m e i g h t e e n t o t h i r t y - s i x , a n d e v e n m o r e.</p>
+<p>O n t h e s e , g l o s s e s a n d c o m m e n t a r i e s a n d d i g e s t s h a v e b e e n w r i t t e n , e m b r a c i n g t h e w h o l e s y s t e m o f l a w , o r p o r t i o n s t h e r e o f.</p>
+<p>T h e s e t w o l a t t e r</p>
+<p>SOURCES OP THE LAW. s o u r c e s o f i n f o r m a t i o n a r e t e r m e d Vynkkyana a n d Niband-■ ham Grcmdha, Stra. Man. II. L. c b . i, § 2. O f t h e i n s t i t u t e s , t h o s e o f Menu a r e o f t h e h i g h e s t a u t h o r i t y, a n d e a r l i e s t i n d a t e.</p>
+<p>A s w o h a r e s e e n , t h e w o r k h a s b o o n t r a n s ­ l a t e d b y / .n r W. Jones a n d M r , a f t e r w a r d s Sir Graves Enlighten, Introduction x i v.</p>
+<p>T h e o t h e r Snirifis r e s e m b l e t h a t o f Menu i n f o r m a n d d o c t r i n e , h u t n o n e a r e n o w e n t i r e s a v e Menu’s</p>
+<p>Menu i s t h e a u t h o r i t y f o r t i r e e a r l i e s t a g e , o r t h e Krill w o r k. Yuga, a n d e a c h o f t h e o t h e r Yugas h a s i t s a p p r o p r i a t e Hhnriii. Mr Strange, e h . i . § 3 , s a y s , “ U s a g e h a s , h o w e v e r , i n t e r f e r e d w i t h t h e p r e c e p t s o f t i r e Smritis, a n d t i m e h a s r e n d e r e d t h e i r l a n g u a g e o b s c u r e . "</p>
+<p>H e n c e t h e c o m m e n t a r i e s a n d d i g e s t s a r e n o w l o o k e d t o a s t h e t r u e e x p o s i t o r i e s o f t h e l a w.</p>
+<p>Five schools op law.— T h e s e c o m m e n t a r i e s h a v e g i v e n r i s e t o t h e l i v e s c h o o l s o f l a w n o w p r e v a l e n t i n I n d i a , i n c o n ­ s e q u e n c e o f t h e p r e f e r e n c e g i v e n t o e a c h.</p>
+<p>A s w e h a v e s e e n i n t h e i n t r o d u c t i o n t o t h i s w o r k , t h e s e s c h o o l s a r e t h e G a u c l a o r B e n g a l , t h e M i d h i l a ( M i t h i l a ) o r t h a t o f N o r t h B e h a r , t h a t o f B e n a r e s a d m i n i s t e r e d i n C a l c u t t a , t h e M n h r a t t a l a w , ( B o m ­ b a y , ) t h e D r a v a d a , ( D e c c a n o r M a d r a s , ) t o w h i c h m a y b e a d d e d t h a t o f C a n a r a a n d M a l a b a r , Maamghtcn, Strange, Strange, J., Morley’s Introduction. Difffbbence in the schools.—</p>
+<p>T h e s e s c h o o l s d i f f e r b u t l i t t l e f r o m e a c h o t h e r , w i t h t h e e x c e p t i o n o f B e n g a l , w h e r e, u p o n i n h e r i t a n c e , t h e l a w v a r i e s f r o m t h e o t h e r s c h o o ls , 1 Mori. Dig. o l x x x i x . - e x c i . ; Stra. Man. H. L. c h . i. § 4. Mr J. Strange, Man. II. L., § 5 , s a y s , 11 T h e s c h o o l o f B e n a r e s i s t h e f o u n d a t i o n o f t h e M i d h i l a,</p>
+<p>M a h r a t t a , a n d D r a v a d a s c h o o l s . ”</p>
+<p>T h u s t h e i n t e r p r e t e r s o f t h e l a w a r e r a n g e d u n d e r t w o g r e a t d i v i s i o n s — t h a t o f B e n g a l a n d t h a t o f B e n a r e s.</p>
+<p>I n t h e B e n g a l s c h o o l t h e l e t t e r o f t h e l a w i s m o d i f i e d b y i n f e r e n t i a l r e a s o n i n g s , w h i l e i n t h e B e n a r e s s c h o o l t h e t e x t i s m o r e c l o s e l y f o l l o w e d. Mr Morlcy, 1 Dig. c l x x x i x . , s a y s , I t w o u l d b e a l m o s t i m ­ p o s s i b l e t o d e f i n e w i t h a c c u r a c y t h e l i m i t s o f t h e s e s e v e r a l s c h o o l s , n o r i n d e e d i s t h e r e - t h a t d i s t i n c t i o n b e t w e e n t h e m w h i c h s o m e s u p p o s e.</p>
+<p>T h e B e n g a l , i t i s t r u e , s t a n d s n e a r l y a l o n e , p a r t i c u l a r l y w i t h r e g a r d t o t h e l a w o f i n h e r i t a n c e , i n</p>
+<p>SOURCES OF THE LAW. w h i c h t h e r e i s a w i d e d i f f e r e n c e i n d o c t r i n e b e t w e e n t h e n o r t h e r n a n d o t h e r s c h o o l s , t h e l a t t e r r e c e i v i n g s o m e t r e a t i s e s i n c o m m o n w h i c h a r e t o t a l l y r e j e c t e d b y t h e G - a u r i y a l a w y e r s. T h e B e n g a l s c h o o l a s s i m i l a t e s i n s o m e r e s p e c t s w i t h t h a t o f<sup id="fnref:p61-1"><a class="footnote-ref" href="#fn:p61-1">25</a></sup> lx ii</p>
+<p>BOtHC.ES OF THE IAW. b y a l i n o d r a w n f r o m N a n d o d t o D a m a n , a n d t h e n c e a l o n g t h e s e a - c o a s t t o G o a.</p>
+<p>T h e M a h a r a s h t r a s c h o o l p r e v a i l s w h e r ­ e v e r t h e M a h r a t t a l a n g u a g e i s s p o k e n b y t h e n a t i v e s.</p>
+<p>T h e D r a v a d a s c h o o l c o n s i s t s o f t h e w h o l e o f t h e s o u t h e r n p o r t i o n o f t h e . P e n i n s u l a , b u t i t m a y b e s u b d i v i d e d i n t o t h r e e d i s t r i c t s , i n e a c h o f w h i c h s o m e p a r t i c u l a r l a w t r e a t i s e s h a v e m o r e w e i g h t t h a n o t h e r s ; t h e s e d i s t r i c t s a r e , D r a v a d a , K a r n a ­ t a k a , A n d h r a,</p>
+<p>D r a v a d a p r o p e r i s t h e c o u n t r y w h e r e T a m i l i s s p o k e n , a n d o c c u p i e s t h e e x t r e m e s o u t h o f t h e P e n i n s u l a, i t s b o u n d a r i e s m a y b e t r a c e d b y a l i n e d r a w n f r o m P u l i c a t t o t h e G h a t s , b e t w e e n P u l i c a t a n d B a n g a l o r e , a n d t h e n f o l l o w ­ i n g t h e G h a t s w e s t w a r d , a n d a l o n g t h e b o u n d a r y b e t w e e n M a l a b a r a n d K a n a r a t o t h e s e a , i n c l u d i n g M a l a b a r.</p>
+<p>T h e K a r n a t a k a i s b o u n d e d o n t h e w e s t b y t h e s e a c o a s t a s f a r a s G o a , t h e n c e b y t h e W e s t e r n G h a t s u p t o K o l a p u r ; t o t h e n o r t h b y a l i n e f r o m K o l a p u r t o B i d r , a n d o n t h e e a s t b y a l i n e f r o m B i d r t h r o u g h A d o n i , A n a n d p u r , a n d N a n d i d r u g , t o t h e G h a t s b e t w e e n P u l i c a t a n d B a n g a l o r e ; h e r e t h e K a r n a ­ t a k a l a n g u a g e i s s p o k e n.</p>
+<p>T h e t h i r d d i s t r i c t , A n d h r a , w h e r e t h e T e l i n g a o r T e l u g u i s s p o k e n , e x t e n d s f r o m t h e b o u n d a r y l i n e l a s t m e n t i o n e d , a n d w h i c h , p r o l o n g e d t o C h a n d r a , w i l l f o r m i t s w e s t e r n l i m i t ; o n t h e n o r t h , i t is b o u n d e d i n d i s t i n c t l y b y a l i n e r u n n i n g e a s t w a r d t o S o h u n p u r , o r t h e M a h a n a d d i r i v e r , a n d o n t h e e a s t b y .a l i n e d r a w n f r o m S o h u n p u r t o O i c a - e o l e , a n d t h e n c e t o P u l i c a t , w h e r e t h e T a m i l c o u n t r y b e g i n s. T h e s e a r e t h e l i m i t s o f t h e v a r i o u s s c h o o l s o f l a w , a s f a r a s t h e y c a n b e a p p r o x i m a t e l y d e f i n e d. H indoo L aw B ooks.— T he Dliarma Shasha m ay be d i­ vided into t h r e e classes— 1 . T h e Smriii, o r t e x t - h o o k s , w h i c h a r e t h e f o u n d a t i o n o f a l l H i n d o o la w ,, a n d w h i c h a r e a t t r i b u t e d t o v a r i o u s r i s h i s , o r s a g e s , w h o a r e s u p p o s e d t o h a v e b e e n i n s p i r e d.</p>
+<p>T h e y a r e a l l, w i t h s l i g h t v a r i a t i o n s i n f o r m a n d d o c t r i n e , t h e s a m e w i t h t h e Institutes of Mem. 2 . T h e Vyakliyam, o r g l o s s e s a n d c o m m e n t a r i e s o n t h e s e Smritis, m a n y o f w h i c h p a r t a k e o f t h e n a t u r e o f d i g e s t s. 3 . T h e JsihmdJiana Chanda, or d i g e s t s p r o p e r l y s o c a l l e d, e i t h e r o f t h e w h o l e b o d y o f t h e l a w , o r o f p a r t i c u l a r p o r t i o n s</p>
+<p>Ixiii</p>
+<p>SOUEOEB OF THE LAW. t h e r e o f c o l l e c t e d f r o m t h e t e x t - b o o k s a n d t h e i r c o m m e n t a ­ t o r s. T h o s e , w o r k s b y E u r o p e a n a u t h o r s , m a y b e a d d e d. h a v e a l r e a d y r e f e r r e d t o t h e m i n t h e “ I n t r o d u c t i o n . ” T h e Smriti t e x t - b o o k s , i n s t i t u t e s , o r c o l l e c t i o n s a t t r i b u t e d t o v a r i o u s r i s i n g , a r e a l l d i v i d e d i n t o t h r e e k a n d o s , o r s e c t i o n s; t h e f i r s t , Achara, t r e a t i n g o f r e l i g i o u s c e r e m o n i e s a n d d a i l y o b s e r v a n c e s ; t h e s e c o n d , Vyavahara, o f l a w a n d t h e a d m i n i s ­ t r a t i o n o f j u s t i c e ; a n d t h e t h i r d , Prayawhitta, r e l a t i n g t o p e n a n c e a n d e x p i a t i o n. T h o s e , b o o k s a r e a l l v e n e r a t e d b y t h e H i n d o o s a s n e x t i n s a n c t i t y t o t h e V e d a s t h e m s e l v e s . * T h e Mamma Pharma Shastra, o r Institutes of Menu, t h e h i g h e s t a u t h o r i t y o f m e m o r i a l l a w , i a u n i v e r s a l l y a l l o w e d b y t h e H i n d o o s , n o t o n l y t o b e t h e o l d e s t w o r k :, b u t a l s o t h e m o s t h o l y a f t e r t h e V e d a s ; a n d a s i n a d d i t i o n t o t h i s , t h e o t h e r t e x t - b o o k s a r e , a s i t w e r e , f o r m e d o n t h e s a m e m o d e l , i t m a y h e f a i r l y c o n s i d e r e d a s t h e b a s i s o f t h e w h o le p r e s e n t s y s t e m o f H i n d o o j u r i s p r u d e n c e.</p>
+<p>T h i s w o r k , a s w e h a v e a l r e a d y s a i d, h a s b e e n t r a n s l a t e d b y Sir W. Jones, Sir Graves Haughim, a n d a n a n o n y m o u s w r i t e r , a n d i n F r e n c h b y M. Loiseleur Deslongchamps.</p>
+<p>T h e s e v a r y v e r y l i t t l e.</p>
+<p>T h e y a r e a l l a c c o r d ­ i n g t o t h e g l o s s o f Kooloolta Bhutto,. Atri, t h e s e c o n d w r i t e r o f a t e x t - b o o k , a c c o r d i n g t o Yajnavalchya, b u t w h o i s n o t m e n t i o n e d i n t h e Padina Pur ana,</p>
+<p>Vishnu i s c o m p o s e d a l a w t r e a t i s e i n v e r s e , w h i c h i s e x t a n t. a l s o s a i d t o h a v e w r i t t e n a n e x c e l l e n t t r e a t i s e i n v e r s e , a n d Harita o n e i n p r o s e.</p>
+<p>T h e Yajnavalchya Pharma Shastra ( o r Institutes of Yajnavalchya') c o m p r i s e s t h r e e b o o k s. Colebrooke, Dig. Pref, x v i . et scq. 2 d E d . , e n u m e r a t e s o t h e r Smritis, v i z . : — T h e Institutes of Usanas i n v e r s e. A s h o r t T r e a t i s e b y Angiras, A s h o r t T r a c t b y Yama.<sup id="fnref:p63-1"><a class="footnote-ref" href="#fn:p63-1">26</a></sup> IXIV'</p>
+<p>SOURCES OF THE LAW, A w o r k i n p r o s e b y Apastamfxi. A m e t r i c a l a b r i d g m e n t o f t h e Institutes of Sammrta. A T r e a t i s e b y Katyayana. A n a b r i d g m e n t o f t h e Institutes of Vrihaspati. A w o r k b y Parasura.<sup id="fnref:p64-1"><a class="footnote-ref" href="#fn:p64-1">27</a></sup></p>
+<p>SOtTBCES OF THE I AW.</p>
+<p>IXV t h e a u t h o r , p a r t a k e s o f a r o f t h e n a t u r e o f g e n e r a l D i g e s t s a r e r e f e r r e d t o f o r t h e final d e c i s i o n o f q u e s t i o n s.</p>
+<p>T h e Miiaeshara is a r e m a r k a b l e i n s t a n c e o f t h i s , s i n c e , t h o u g h p r o ­ f e s s e d l y a c o m m e n t a r y o n t h e Smriti o f Yajnavalchya, i t i s c o n s u l t e d a s a f i n a l a u t h o r i t y o v e r t h e w h o l e o f I n d i a , B e n g a l a l o n e e x c e p t e d.</p>
+<p>T h e Mcmava Dhamna Shastra h a s b e e n t h e s u b j e c t o f s e v e r a l c o m m e n t a r i e s.</p>
+<p>A m o n g s t t h e s e t h e m o s t c e l e b r a t e d a r e b y Midhatithi, s o n o f Virasvami Bhalta ; t h e c o m m e n t b y Govinda liaja ; a n o t h e r b y DharanidJham ; t h e f a m o u s g l o s s o f Koolooka Bhattu, e n t i t l e d Manvnrtha Mooldamli. I t is a c o m m e n t a r y o n Menu, a n d i s h e l d i n t h e h i g h e s t r e p u t e o f a n y.</p>
+<p>I n a d d i t i o n t o t h e s e , M. Deslongchamps m e n t i o n s , t h a t i n p r e p a r i n g h i s e d i t i o n o f t h e I n s t i t u t e s , h e m a d e u s e o f o n e b y Ragliavananda, e n t i t l e d Manvarta Chandrlka, w h i c h s t a t e s t o b o , i n m a n y i n s t a n c e s , m o r e p r e c i s e a n d c l e a r t h a n Koolooka.</p>
+<p>Bhaguri i s a l s o s a i d t o h a v e w r i t t e n a c o m ­ m e n t a r y o n t h e Manava JDh.o-.ma Shastra. Steele m e n t i o n s t w o o t h e r g l o s s e s o n Menu, a s k n o w n a m o n g t h e M a h r a t t a s — t h e Madhava, b y Sayanacharya, w h i c h i s s t a t e d t o b e o f g e n e r a l a u t h o r i t y , e s p e c i a l l y i n t h e Carnatic ; a n d t h e No.ndarajkrit, b y Nandaraja.</p>
+<p>Colehrooke m e n t i o n s a n o t h e r c o m ­ m e n t a r y o n Menu, Mori. Dig. c c i i i.</p>
+<p>T h e s e a r e a l l m e r e l y e x p l a n a t o r y o f t h e t e x t , a n d m u s t n o t b e c o n s i d e r e d a s f i n a l</p>
+<p>T h e c o m m e n t a r y o n t h e Institutes of Vishnu, a u t h o r i t i e s. e n t i t l e d , Vaijaymti, b y JSranda Pandita.</p>
+<p>w r i t t e n</p>
+<p>T h e c o p i o u s g l o s s o f Aparaka s u p p o s e d t h e m o s t a n c i e n t c o m m e n t a r y o n t h e Institutes of Yajnavalchya, a n d t o b e t h e r e f o r e e a r l i e r t h a n t h e m o r e c e l e b r a t e d c o m m e n t</p>
+<p>T h e Mitacshara o f Vijnancsivara o n t h e s a m e t e x t.</p>
+<p>o n Yajnavalchya Dharma a s w e h a v e o b s e r v e d , a g l o s s Shastra.</p>
+<p>I t a b o u n d s w i t h a p p o s i t e q u o t a t i o n s f r o m o t h e r l e g i s l a t o r s , a n d e x p o s i t i o n s o f t h o s e q u o t a t i o n s , a s w e l l a s o f t h e t e x t w h i c h i t p r o f e s s e s t o i l l u s t r a t e . Vignyaneswara f o l l o w s t h e a r r a n g e m e n t o f Yajnavalchya Dharma Shastra.</p>
+<p>I t i s d i v i d e d i n t o t h r e e p a r t s , o r k a n d a s — v i z . , t h e Achara Kanda, w h i c h t r e a t s o f s o c i a l a n d r e l i g i o u s d u t i e s ; t h e Vyavahara lx v i</p>
+<p>SOURCES OF THE I.AW. Ranch, w h i c h t r e a t s o f j u r i s p r u d e n c e , o r t h e l a w s o f t h e p e o p l e , t h a t i s , o f p r i v a t e c o n t e s t s a n d a d m i n i s t r a t i v e l a w ; a n d t h e Prayaschitki Kanda, w h i c h t r e a t s o f p e n a n c e , d e v o t i o n, a n d p u r i f i c a t i o n.</p>
+<p>T h e Mitaeshara i s o n e o f t h e g r e a t e s t , a n d i f w e t a k e i n t o c o n s i d e r a t i o n t h e e x t e n t o f i t s i n f l u e n c e , t h e g r e a t e s t o f a l l t h e H i n d o o l a w a u t h o r i t i e s , f o r i t i s r e c e i v e d , a s Colebrooke o b s e r v e s , i n a l l t h e s c h o o l s o f H i n d o o l a w , f r o m B e n a r e s t o t h e s o u t h e r n e x t r e m i t y o f t h e P e n i n s u l a , a s t h e c h i e f g r o u n d ­ w o r k o f t h e d o c t r i n e s w h i c h t h e y f o l l o w , a n d a s a n a u t h o r i t y f r o m w h i c h t h e y r a r e l y d i s s e n t , Mori. Dig. e e i v.</p>
+<p>T h e w o r k s o f o t h e r e m i n e n t w r i t e r s h a v e , c o n c u r r e n t l y w i t h ( l i e Mitaeshara, c o n s i d e r a b l e w e i g h t i n t h e s c h o o l s o f l a w, w h i c h h a v e r e s p e c t i v e l y a d o p t e d t h e m , a s t h e Smriii. Cimidrika i n - t h e s o u t h o f I n d i a.</p>
+<p>T h i s i s a t r e a t i s e o n j u d i c a t u r e, b y Devmnct Bhut, a n d i s a w o r k w h i c h Colebrooke c o n s i d e r s o f u n c o m m o n e x c e l l e n c e.</p>
+<p>I t i s a n e s p e c i a l a u t h o r i t y i n t h e M a d r a s s c h o o l , a n d s t a n d s n e x t i n e s t i m a t i o n t o t h e Mitaoshara.</p>
+<p>I t d i f f e r s , h o w e v e r , i n s o m e f e w p o i n t s f r o m t h e</p>
+<p>Mr T. Rristmsmvmy Iyer h a s r e ­ d o c t r i n e s o f t h a t w o r k. c e n t l y p u b l i s h e d w h a t p r o f e s s e s t o h e a t r a n s l a t i o n o f i t. S e e I n t r o d u c t i o n , p . x i.</p>
+<p>T h e Vivada (Jhintamani, r e c e n t l y t r a n s l a t e d b y Mr Prossotrn Coomar Tagore ; t h e llatnacara a n d Vivada Chandra a r e a u t h o r i t i e s i n M i t h i l a. T h e Viramitrodaya a n d Kamukdcam i n B e n a r e s. T h e Vyavahara Mayukha i n t h e M a h r a t t a c o u n t r y.</p>
+<p>t h e Mitaeshara, ir. A l l , h o w e v e r , a g r e e i n d e f e r r i n g t o f r e q u e n t l y a p p e a l i n g t o i t s t e x t ; a n d i n r a r e l y , a n d a t t h e s a m e t i m e , m o d e s t l y d i s s e n t i n g , f r o m i t s d o c t r i n e s o n p a r t i c u l a r q u e s t i o n s , Colebrooke, Mori Dig. c e i v. T h e Mitaeshara m u s t t h e n b e c o n s i d e r e d a s t h o m a i n authority for all the schools of law, with the sole exception of that of Bengal. A s t h e Mitaeshara i s a c o m m e n t a r y o n Yajiuivakhya, so t h e Mitaeshara h a s i n i t s t u r n b e e n c o m m e n t e d u p o n b y</p>
+<p>Colebrooke r e f e r s t o f o u r , a n d d e s c r i b e s t w o ; o n e t h e o t h e r s. Subodhini, b y Fisvesvara Bhatta, a n d t h e o t h e r b y Balaam</p>
+<p>SOURCES OF THE LAW.</p>
+<p>I x v i i lihnttn.</p>
+<p>T h e f o r m e r i s a c o l l e c t i o n o f n o t e s i l l u s t r a t i n g t h e o b s c u r e p a s s a g e s c o n c i s e l y b u t p e r s p i c u o u s l y.</p>
+<p>T h e l a t t e r i s a r u n n i n g , c o m m e n t e x p o u n d i n g t h e o r i g i n a l w o r d b y w o r d. T h e a u t h o r f o l l o w s t h e Subodfdni a s f a r a s i t e x t e n d s , Mori Dig, coy, *Wanda Pandita i s m e n t i o n e d b y Mr Sutherland, a s t h e a u t h o r o f a c o m m e n t a r y o n t h e Mita-.dha.ra, e n t i t l e d Pralitakshara, Sutherland o n “ A d o p t i o n s , ” p r e f . p . 2. V a r i o u s e d i t i o n s o f t h e Mitacshara h a v e b e e n p u b l i s h e d. T h e s i x t h c h a p t e r , w h i c h t r e a t s o f i n h e r i t a n c e, h a s b e e n t r a n s l a t e d b y Colebrooke, w i t h n o t e s a n d g l o s s e s f r o m h i s o w n pen. I n a d d i t i o n t o t h e c o m m e n t a r i e s a l r e a d y r e f e r r e d t o , t h e r e a r e o t h e r s b y Devabodlia a n d Visvarvpa, a n d b y Sulapani, e n ­ t i t l e d DipakaKka, i n r e p u t e i n t h e G a u r i y a s c h o o l. Yanm’s t e x t - b o o k i n v e r s e h a s b e e n i l l u s t r a t e d b y Koolooha Bhatta, t h e a u t h o r o f t h e g l o s s o n Manava Dhenna Shastra. Narnia Pandita w r o t e a c o m m e n t o n t h e Parasara Smriti. T h e Madhaviya o f Vidyaranyasimni, n a m e d a f t e r Madhavd Acharya, t h e b r o t h e r o f i t s a u t h o r , i s a n a u t h o r i t y i n t h e s o u t h e r n s c h o o l s , b u t e s p e c i a l l y i n t h e K a r n a t a k a.</p>
+<p>I t i s, i n f a c t , a d i g e s t o f t h e l a w p r e v a l e n t i n t h e s o u t h e r n p o r t i o n</p>
+<p>Vidyat anyasvami w a s t h e v i r t u a l f o u n d e r o f t h e P e n i n s u l a. o f t h e V i d y a n a g a r a e m p i r e , a n d h i s w o r k b e c a m e t h e s t a n d a r d o f i t s l a w.</p>
+<p>I t i s o f s o m e a u t h o r i t y i n t h e B e n a r e s s c h o o l, Gautama!s t e x t - b o o k w a s c o m m e n t e d o n b y Haradattacharya, w h o r e s i d e d i n P r a v a d a.</p>
+<p>H i s w o r k i s c a l l e d Mitacsheira, b u t m u s t n o t b e c o n f o u n d e d w i t h Vijncmmmras.</p>
+<p>T h e Varadorajya b y Varadaraja, i s a g e n e r a l d i g e s t , b u t i t m a y b e p l a c e d a m o n g t h e c o m m e n t a r i e s , s i n c e i t i s f r a m e d o n t h e Narada Smriti.</p>
+<p>I t i s o f a u t h o r i t y i n t h e s o u t h e r n s c h o o ls, e s p e c i a l l y i n D r a v a d a. T h e r e i s a n o t h e r c o m m e n t a r y e n t i t l e d , Ghatur Vinsati Smriti Vyahhya. T h e Smriti Ghondrika, a l r e a d y r e f e r r e d t o a s a M i t h i l a a u t h o r i t y , i s a n a u t h o r i t y i n t h e M a d r a s s c h o o l, a n d h a s s t o o d n e x t i n e s t i m a t i o n t o t h e Mitacshara.</p>
+<p>I t d i f f e r s , h o w e v e r , i n d o c t r i n e f r o m t h e Mitacshara i n s o m e f e w p o i n t s. x ^ S S &gt; / I x v i i i</p>
+<p>S O T O C K S 0 ® T H E I.A .W. T I i c Sarama'tee Vilasa, l* y Pmthapa Itoothroodoo.</p>
+<p>T h e Vyavahara Mayukha,, b y Nedakaniha, t r a n s l a t e d b y Jfr li‘&gt;r~ rodaile, i s a n e s p e c i a l a u t h o r i t y a m o n g t h e M a h r a t t a s.</p>
+<p>T h e Madhaveum, t h e Mitacshara, a n d t h e Smriti Chandrika a r e f i v e w o r k s w h i c h a r e a c c o u n t e d o f p a r a m o u n t a u t h o r i t y , a n d a r e r e f e r r e d t o a s Punchit Grandhi, o r f i v e b o o k s , Sira. Man, H. L. c h . i . § 5. Digests, or Nibcmdhana Grantha are the th ird chief authority of Hindoo law. T h e y a r e e i t h e r g e n e r a l , o r a r e c o n f i n e d t o s e p a r a t e o r d i s ­ t i n c t s u b j e c t s o f l a w , a n d c o n s i s t o f t e x t s t a k e n f r o m t h e Smriiis w i t h e x p l a n a t o r y g l o s s e s r e c o n c i l i n g t h e i r a p p a r e n t c o n t r a d i c t i o n s , 1 Mori. Dig. c c v l i i. F o r t h e f o l l o w i n g s u m m a r y o f t h e d i g e s t s , a s i n d e e d t h e p r e c e d i n g a c c o u n t o f t h e o r i g i n a l s o u r c e s o f t h e l a w , a n d t h e v a r i o u s c o m m e n t a r i e s u p o n t h e m , t h e a u t h o r i s i n d e b t e d t o Mr Morley, w h o , i n h i s I n t r o d u c t i o n t o t h e f i r s t v o l u m e o f h i s D i g e s t , e n t e r s v e r y f u l l y i n t o t h i s b r a n c h o f h i s s u b j e c t. Mr Morley a d d s , S e v e r a l o f t h e m , i n c o m m o n w i t h s e v e r a l o f t h e g l o s s e s a n d c o m m e n t a r i e s a b o v e m e n t i o n e d , a r e o f l e s s a u t h o r i t y t h a n o t h e r s , a n d i n m a n y c a s e s t h e i r n a m e s e v e n m a y n o t o f t e n h e h e a r d i n a n I n d i a n c o u r t o f j u s t i c e. T h e Dharma Patna o f Jim. Vahana i s a d i g e s t o f t h e l a w a c c o r d i n g t o t h e G u a r i y a s c h o o l.</p>
+<p>T h e c h a p t e r o n i n h e r i t a n c e, t h e c e l e b r a t e d Daya Bhaga, i s t h e s t a n d a r d a u t h o r i t y o f t h e l a w i n B e n g a l.</p>
+<p>I t i s o r i a l m o s t e v e r y d i s p u t e d p o i n t o p p o s e d t o t h e Mitacshara, a n d i t i s i n d e e d o n t h i s v e r y b r a n c h o f t h e l a w — v i z . , i n h e r i t a n c e — t h a t w e f i n d t h e g r e a t e s t d i f f e r e n c e i n d o c t r i n e i n t h e v a r i o u s s c h o o l s. Colebrooke t r a n s l a t e d Jim. Vahana s c h a p t e r o n i n h e r i t ­ a n c e a s w e l l a s t h a t o f t h e Mitacshara, w i t h n o t e s a n d c o m ­ m e n t s. T h e e a r l i e s t c o m m e n t a r y u p o n t h e Daya Bhaga i s t h a t o f Srimtha Acharya Chudamani.</p>
+<p>T h e n e x t i s t h a t o f Axkyuta Chakravarti, ( a u t h o r a l s o o f a c o m m e n t a r y o f t h e Sirudha Vivelca:) i t c i t e s f r e q u e n t l y t h e g l o s s o f Chudamani, a n d i s q u o t e d b y Mahcsvara. T h e c o m m e n t a r y b y Srikristim Tarkalanlcara is t h e m o s t</p>
+<p>SOUliCES OF T1IK LA V.</p>
+<p>] xi X c e l e b r a t e d o f a l l t h e t r e a t i s e s o n t h e t e x t o f Day a Bhaga. A n o t h e r g lo s s b e a r s t h e n a m e o f Baghunandana, kamanatha Vidya Vachespati h a s a l s o w r i t t e n a c o m m e n t a r y o n t h e Daya Bhaga. Srikristna Tarkalanchara h a s w r i t t e n e p i t o m e o f t h e l a w o f i n h e r i t a n c e , e n t i t l e d Daya Krama Sangmha.</p>
+<p>T h i s h a s b e e n t r a n s l a t e d b y Mr Wynch.</p>
+<p>T h e Smriti Tatwa o f Baghumndam Vandyaghatiya, t h e g r e a t e s t a u t h o r i t y o f l a w i n t h e G u a r i y a s c h o o l, i s a c o m p le t e d i g e s t o f t w e n t y - s e v e n v o l u m e s.</p>
+<p>T h i s g r e a t w r i t e r i s o f t e n c i t e d a s Smarta Bhattachorya.</p>
+<p>T h e Daya Tatwa, o r t h a t p o r t i o n o f t h e Smriti Tatwa o f Rhaghnnandana, w h i c h r e l a t e s i n h e r i t a n c e, h i g h l y s p o k e n o f b y Colcbrookc.</p>
+<p>Kashirama t h e Daya h a s w r i t t e n c o m m e n t a r y Tatwa.</p>
+<p>T h e Daya Rahasya, o r Smriti Ratnavdli, b y Hamath&#36; Vidya, i s o f c o n s i d e r a b l e a u t h o r i t y i n s o m e d i s t r i c t s o f B e n ­</p>
+<p>I t d i f f e r s f r o m Jim. Vahana a n d Bcighunandana, a n d g a l. I b i s t e n d s t o c r e a t e u n c e r t a i n t y. Dvaita Nimaya o f VachespaM Bhattachmya, a t r e a t i s e o n g e n e r a l l a w , a n d t h e Daya Nimaya o f t h e s a m e a u t h o r, w h i c h t r e a t s o f i n h e r i t a n c e , b e i n g t i t t l e m o r e t h a n a n a b r i d g ­ m e n t o f t h e Daya Bhaga a n d Daya Tatwa, a r e a l s o B e n g a l a u t h o r i t i e s. Kesava Mi.m%, a n a t i v e o f M i t h i l a , i s t h e a u t h o r o f t h e Chhandoga Farisishta a n d t h e Dvaita Farisishta ; t h e f o r m e r, t o g e t h e r w i t h i t s c o m m e n t a r y , t h e Farisishta Frakasa, a r e w o r k s o f g r e a t a u t h o r i t y , a n d t r e a t o f t h e d u t i e s o f p r i e s t s; t h e l a t t e r i s a m o r e g e n e r a l t r e a t i s e. MrrniLA.—The Vivida Ratnakara, a general digest, com­ piled under the general superintendence of Chandeswara,</p>
+<p>T h e Vivida M i n i s t e r o f H n r a s i n h a d e v a , K i n g o f M i t h i l a. Chinlamani, t h e Vyavaham (Jhintamani, a n d t h e o t h e r w o r k s o f Vachespati Misra, a r e a l l c o n s i d e r e d o f g r e a t a u t h o r i t y i n M i t h i l a ; a s a r e a l s o t h e Vivada Chandra a n d o t h e r t r e a t i s e s b y t h e l e a r n e d Lady Lachimadevi, w h o w r o t e u n d e r t h e n a m e o f h e r n e p h e w , Misaru Misi-a. Sri Karacharya a n d h i s s o n , Srinatliacharya, w e r e a l s o c e l e b r a t e d i n t h e M i t h i l a I x X</p>
+<p>S O U R C E S O F T H E L A W, s c h o o l o f l a w ; t h e f o r m e r w r o t e a t r e a t i s e o n i n h e r i t a n c e j t h e l a t t e r , t h e Acharya Chandrika, a t e x t o r i t h e d u t i e s o f t h e f o u r t h c l a s s.</p>
+<p>T h e Smritisara, o r Srnrityarfhamra, b y Srulharacharya, a t r e a t i s e o n r e l i g i o u s d u t i e s , b u t m e n t i o n i n g c i v i l m a t t e r s i n ­ c i d e n t a l l y , i s a c c o r d i n g t o t h e M i t h i l a s c h o o l ; i t q u o t e s t h e Pradipa, Kalpadruma, a n d Kalpalata, w o r k s o t h e r w i s e u n ­ k n o w n. T h e r e s e e m t o h e s e v e r a l, Smritisaras. Sir W, Macnaugh-■ ten m e n t i o n s o n e b y Harinathopadhyaya, w h i c h i s o f a u t h o ­</p>
+<p>T h e r e i s a n o t h e r b y Yadavendra. r i t y i n M i t h i l a.</p>
+<p>T h e Smriti Samuchchaya, o r Smriti Sara Sammhxdiaya, i s a l s o o, M i t h i l a a u t h o r i t y , a n d i s k n o w n a m o n g t h e M a b r a t t a s. T h e Madam Pcmjata, a t r e a t i s e o n c i v i l a n d r e l i g i o u s d u t i e s , b y Visvesvara Bhatta, b u t c o n t a i n i n g a c h a p t e r o n i n h e r i t a n c e , i s a M i t h i l a w o r k , a n d p r e v a i l s a l s o a m o n g t h e M a h r a t t a s ; i t q u o t e s t h e Sapararka, t h e Smriti Chandrika, a n d t h e Eemadri.</p>
+<p>T h e w o r k w a s c o m p o s e d b y o r d e r o f Madcvna, Pdla, a n d i s s o m e t i m e s c i t e d i n h i s n a m e.</p>
+<p>Sir W. Macmughten c a l l s t h e a u t h o r Madam Padhyaya. Sutapcmi w r o t e a t r e a t i s e o n p e n a n c e a n d e x p i a t i o n , w h i c h i s a n a u t h o ­ r i t y i n B e n g a l a n d M i t h i l a. T h e Virasmitrodaya o f Mitra Misra i s a t r e a t i s e o n Vyo.vahara i n g e n e r a l , a c c o r d i n g t o t h e d o c t r i n e s o f t h e B e n a r e s s c h o o l , a n d s y s t e m a t i c a l l y e x a m i n e s a n d r e f u t e s t h e o p i n i o n o f dim. Valiana a n d Baglmnandana.</p>
+<p>T h e Vivatla Tandava o f Kamalakara, y o u n g e r b r o t h e r o f Dinal-ara Bhatta, a n d s o u o f Bwnaknstna Bhatta, d e f e n d s t h e d o c t r i n e s o f Vignyanesioara i n o p p o s i t i o n t o . t h e w r i t e r s o f t h e G a u r i y a s c h o o l. T h e Nirnaya Sindhu i s o f a u t h o r i t y a t B e n a r e s a n d w i t h</p>
+<p>I t i s b y Kamalakara. t h e M a h r a t t a s,</p>
+<p>I t t r e a t s o f r i t e s a n d c e r e m o n i e s , t o u c h i n g i n c i d e n t a l l y o n l y o n q u e s t i o n s o f a l e g a l n a t u r e. N e i t h e r Mitra Misra n o r Kamalakara d i f f e r f r o m t h e Mitacshara o n a n y i m p o r t a n t p o i n t.</p>
+<p>a h k a t t a S c h o o l . — T h e Vyavahara Mayukha o f Neelakantha i s t h e g r e a t e s t a u t h o r i t y , a f t e r t h e Mitacshara i n t h i s s c h o o l , a n d i s o n e o f t h e t w e l v e t r e a t i s e s b y t h e s a m e a u t h o r,</p>
+<p>SOURCES OF THE LAW. a l l b e a r i n g t h e t i t l e o f Mayulcha, a n d t r e a t i n g o f r e l i g i o u s</p>
+<p>T h e Mayukhas a r e d e s i g ­ d u t i e s , p e n a n c e , a n d e x p i a t i o n. n a t e d c o l l e c t i v e l y t h e Bhagavat Bhaskura.</p>
+<p>T h e Vyarahara Mayulcha, w h i c h i s t h e s i x t h i n t h e l i s t , i s d e v o t e d e x c l u s i v e l y t o l a w a n d j u s t i c e , a n d i s a g e n e r a l d i g e s t a n d c o l l e c t i o n o f</p>
+<p>Mr Borrodaile, a s w e b e f o r e o b s e r v e d , h a s t r a n s l a t e d t e x t s. tin ’ s w o r k , t o w h i c h h e h a s a d d e d n o t e s r e f e r r i n g t o p a s s a g e s o n o t h e r w o r k s o n H i n d o o l a w. T h e Smriti Kmtubha, b y Anandee Bern Kasikar.</p>
+<p>I t i s o n e o f t w e l v e w o r k s b e a r i n g t h e t i t l e o f Kustubha, a l l o f w h i c h a r e t o b e m e t w i t h a t B e n a r e s ; i t i s k n o w n a t P o o n a h, a n d t r e a t s o f Achara, Vyavahara, a n d Prayasohitta, T h e Hemadri, b y Hemadri Bhaita Kasikar, i s o f a u t h o r i t y i n B o m b a y. S o i s t h e Dyot, b y Gaga Bhatta Kasikar.</p>
+<p>I t c o n s i s t s o f t w e l v e d i v i s i o n s , a n d t r e a t s o f a l l s u b j e c t s. T h e Purmram Prutnp i s a g e n e r a l d i g e s t. T h e Prithi Ghandroa i s a l s o a g e n e r a l d i g e s t o f Achara, Vyavahara, a n d PrayUsehitta,.</p>
+<p>T h e Vyavahara Sakar, b y Nagojee Bhatta, i s a w o r k o f g e n e r a l a u t h o r i t y.</p>
+<p>T h e Bar Sangraha i s a w o r k t r e a t i n g o f Prayaschiita Smarta, Vyavahara, &amp;c. T h e Madam Patna, b y Madana Sincjh, i s a t r e a t i s e o n Achara, Vyavahara, a n d Prayaschitta, o f n o t o r i e t y. T h e Achararcha, b y Sunkur Bhatta Kasikar, i s a w o r k o n Achara a n d Vyavahara, o f g e n e r a l n o t o r i e t y. T h e Surasvati VUasi, a g e n e r a l d i g e s t , i s o n e o f t h e c h i e f a u t h o r i t i e s , a f t e r t h e Mitacakara, i u t h e w h o l e o f t h e s o u t h e r n p o r t i o n o f I n d i a.</p>
+<p>I t w a s t h e s t a n d a r d l a w - b o o k i u t h e e n t i r e A n d h r a c o u n t r y , a n d i s s t i l l o f a u t h o r i t y t o t h e n o r t h w a r d o f t h e P e n n a r , w h e r e m a n y c u s t o m s e x i s t , e s p e c i a l l y r e g a r d i n g</p>
+<p>B u t o v e n t h e r e t h e Mitacl a n d , w h i c h a r e d e r i v e d f r o m i t. shara i s o f p a r a m o u n t a u t h o r i t y.</p>
+<p>T h e Smriti Ghandrilca w e h a v e a l r e a d y r e f e r r e d t o.</p>
+<p>I t is a n authority i n t h e D r a v a d a s c h o o l, a n d i s , a s w e l l a s t h e p r e c e d i n g w o r k , o f a u t h o r i t y i n t h e A n d h r a c o u n t r y.</p>
+<p>T h e Dhnresvariya i s a g e n e r a l d i g e s t , a n d i s a n a u t h o r i t y i n t h e s o u t h. ix x i'1</p>
+<p>SOURCES OF TEE LAW,</p>
+<p>T h e BaUaiea Mimansa o f Nanda’ Pandata</p>
+<p>A doption. ( w lo s e o t h e r w o r k s w o h a v e a l r e a d y a l l u d e d t o ) i s u p o n t h e s u b j e c t o f a d o p t i o n.</p>
+<p>li e Dattaha Chnndrika i s a l s o o n a d o p t i o n.</p>
+<p>I t is o f g r e a t a n d g e n e r a l a u t h o r i t y ,, a n d i s s u p p o s e d t o b o t h e b a s i s o f Panda Band da's w o r k.</p>
+<p>T h e Mimansa a n d Ohandnlca luivo b o o n t r a n s l a t e d b y Mr Sutherland. M. Oricmne h a s t r a n s l a t e d t h e l a t t e r i n t o F r e n c h. Mr Ellis, o n t h e L a w B o o k s o f I n d i a ( p p . 2 1 , 2 2 ) , m e n t i o n s w o r k s b e a r i n g t h e s a m e n a m e s b y o t h e r a u t h o r s , a s w e l l a s w o r k s h e a r i n g d i f f e r e n t t i t l e s , a s g e n e r a l d i g e s t s o f t h e L a w o f a d o p t i o n. O n t h e l a w o f a d o p t i o n t h e r e is l i t t l e d i f f e r e n c e in t h e s e v e r a l</p>
+<p>T h e Mimansa a n d Chandrika a r e g r e a t l y r e s p e c t e d s c h o o ls. a l l o v e r I n d i a.</p>
+<p>W h e r e t h e y d i f f e r , t h e d o c t r i n e o f t h e h i t t e r<sup id="fnref:p72-1"><a class="footnote-ref" href="#fn:p72-1">28</a></sup> VI224*2/</p>
+<p>SOURCES OF THE LAW.</p>
+<p>Ixxili o f B e n g a l.</p>
+<p>T h e p r i n c i p l e s a d v a n c e d a r e s u p p o r t e d b y q u o t a ­ t i o n s i n S a n s c r i t f r o m w o r k s o f a u t h o r i t y,</p>
+<p>I t c o n t a i n s a s u c c i n c t v i e w Of t h e l a w o f i n h e r i t a n c e a c c o r d i n g t o t h e d o c t r i n e s o f Jim. Vahana c o n t r a s t e d w i t h t h o s e o f t h e Mitacsham, t o g e t h e r w i t h a s h o r t t r e a t i s e o n A d o p t i o n.</p>
+<p>Mr Morley ( p . c o x x i . ) r e c a p i t u l a t e s t h e w o r k s t h a t a r e r e c e i v e d a s f i n a l a u t h o r i t i e s i n t h e d i f f e r e n t s c h o o l s e x c l u d i n g t e x t , b o o k s a n d e x p l a n a t o r y c o m m e n t s — v i a .,</p>
+<p>Bengal, or Gal hit a . — D h a n a a , B a t n a , D a y s B h a g a , a n d i t s c o m m e n t a t o r s ; S r i k r i s h n a T a r k a l a n k a r a a n d S r i n a t h a A c h a r y a C h i n d a m a n i ; D a y a K r a m a S a n g r a h a ; S m r i t i T a t w a; G a y a T a t w a ; V i v a d a m a v a S e t a ; V i v a d a , S a r a m a v a ; V i v a d a B l m n g a r n a v a. M i t h u l a .— M i t a c s h a r a , V i v a d a R a t n a k a r a , V i v a d a C h i n t a - m a n i ; V y a v a h a r a C h i n t a m a n i ; D w a i t a P a r i s i s h l a ; V i v a d a C h a n d r a ; S m r i t i S a r a S a m u e h c h a y a M a d a n a P a r i j a t a.</p>
+<p>B e n a r e s ,— M i t a c s h a r a , V i r a m i t r o d a y a M a d h a v i y a ; V i v a d a T a n d a v a ; N i r n a v a S i n d h u. Maharashtra.— M i t a c a s h a r a , M a y u k h a , N i r n a y a S i n d h u; l l e m a d r i ; S m r i t i K u s t u b h a ; M a d h a v y a.</p>
+<p>Dravada ( i n c l u d i n g the d i v i s i o n o f t h a t name, t h a t of t h e K a r n a t a k a a n d A n d h r a ) . — M i t a c s h a r a , M a d h a v i y a , S a r a s v a t i V i l a s a ; V a r a d a r a j y a , S m r i t i C h a n d r i k a , S a r a s v a t i V a l a s a. T h e Dattaka Mi-manga, i s p r e f e r r e d i n B e n g a l a n d i n t h e</p>
+<p>T h e Dattaka Chandrika i n M i t l i i l a a n d B e n a r e s , supra. s o u t h. T h e a b o v e w o r k s a r e q u o t e d m o s t f r e q u e n t l y , b u t t h e y d o n o t i n c l u d e a l l t h a t a r e c i t e d b y l a w y e r s i n t h e s e v e r a l s c h o o ls. N o r a r e t h e y all c o n s t a n t l y r e f e r r e d t o.</p>
+<p>I n B o m b a y Chief Justice. Sausse, i n Pranjcevandas Toolseydas v. Dciccooverbaee, 1 B o m b a y , HOB, p . 1 3 1 , post, p . 2 7 3 , s a y s t h a t Menu Mitacshara a n d Mayukha a r e t h e a u t h o r i t i e s i n t h a t p r e ­ s i d e n c y ( s e e Bor. Bomb. Bep. Pref. i i i . ) , a n d i n B e n a r e s t h e P u n d i t s w e r e r e q u i r e d t o c o n s u l t t h e Mitacshara, a n d r e p o r t t h e e x p o s i t i o n o f l a w t h e r e f o u n d a p p l i c a b l e t o t h e c a s e.</p>
+<p>W i t h t h e e x c e p t i o n o f t h e l a w o f a d o p t i o n , t h e w o r k s o f t h e B e n g a l s c h o o l a r e o f n o a u t h o r i t y o u t o f t h e l i m i t s w h e r e B e n g a l i * i s t h e l a n g u a g e o f , t h e p e o p le.</p>
+<p>B u t w i t h t h i s e x c e p t i o n , t h e r e lx x iv</p>
+<p>SOUKCES OF THE LAW, s e e m s t o b e n o r e a s o n w h y i n t h e o t h e r s c h o o l s t h e a u t h o r i t i e s s h o u l d n o t b e r e c e i v e d i n d i s c r i m i n a t e l y.</p>
+<p>e h a v e a l r e a d y r e f e r r e d t o t h e E n g l i s h a u t h o r i t i e s , i t o n l y r e m a i n s t o m e n t i o n Steele’s “ S u m m a r y o f t h e L a w o f C a s t e , ” p r i n t e d b y o r d e r o f t h e G o v e r n o r i n C o u n c i l o f B o m b a y.</p>
+<p>HINDOO LAW,</p>
+<p>I ntroductory R emarks, Introductory remarks— The law of property and the fam ily rela­ tion— Reserved by charters o f justice for India— Collateral sub­ jects where necessary discussed— The Hindoo law o f inheritance hinges on the ‘‘fam ily relation"— Subjects discussed.</p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p39-1">
+<p>INTRODUCTION.</p>
+<p>h e n t l i o D i r e c t o r s o f T h e H o n o u r a b l e B a s t I n d i a C o m ­ p a n y f o u n d t h e m s e l v e s c o m p e l l e d , b y a c o u r s e o f e v e n t s o v e r w h i c h t h e y c o u l d e x e r c i s e b u t l i t t l e c o n t r o l , t o u n d e r t a k e t h e g o v e r n m e n t o f t h e d i f f e r e n t p r o v i n c e s o f t h e c o u n t r y , o f w h i c h t h e y o r i g i n a l l y b e c a m e m a s t e r s , t h e i r f i r s t i n q u i r y w a s n a t u r a l l y d i r e c t e d t o a c o n s i d e r a t i o n o f t h e l a w s a d m i n i s t e r e d a m o n g t h e n a t i v e s o f I n d i a.</p>
+<p>I g n o r a n t a s t h e B r i t i s h w e r e , a t t h e c o m m e n c e m e n t o f t h e i r c a r e e r , o f t h e m a n n e r i n w h i c h t h e a d m i n i s t r a t i o n o f t h e c o u n t r y h a d b e e n c o n d u c t e d b y t h e n a t i v e G o v e r n m e n t s , t h e w i s e s t c o u r s e t h a t p r e s e n t e d i t s e l f w a s t o l e a v e m a t t e r s , a s f a r a s p o s s i b l e , i n statu quo.</p>
+<p>T h i s w a s t h e c o u r s e p u r s u e d ; g r a d u a l l y , h o w e v e r , a l t e r a t i o n s w e r e i n t r o d u c e d , a s a r t i f i c i a l a s a n y t o b e f o u n d i n c i v i l i s e d E u r o p e. N o t w i t h s t a n d i n g t h e l e n g t h o f t i m e d u r i n g w h i c h t h e M a - h o m m e d a n s g o v e r n e d t h e c o u n t r y , t h e y a b s t a i n e d f r o m i n t e r f e r ­ i n g w i t h t h e c i v i l l a w s o f t h e H i n d o o s , b u t s u p e r s e d e d t h e i r c r i m i n a l l a w s b y t h o s e o f t h e K o r a n.</p>
+<p>.A n a p p a r e n t l y a r t i f i c i a l, h u t w h e n u n d e r s t o o d , i n r e a l i t y a s i m p l e r e v e n u e l a w h a d b e e n i n t r o d u c e d b y t h e E m p e r o r A k b e r.</p>
+<p>i n s t a t e s g o v e r n e d</p>
+<p>H i n d o o p r i n c e s , b o t h</p>
+<p>t h e H i n d o o c i v i l a n d</p>
+<p>c r i m i n a l l a w s w e r e , o f c o u r s e , t h e l a w s o f t h e l a n d.</p>
+<p>W h e t h e r t h e r e v e n u e l a w , f o u n d t o e x i s t o n t h e a s s u m p t i o n o f p o w e r b y t h e B r i t i s h , o w e d i t s o r i g i n t o t h e M a h o m m e d a n s , o r w a s s i m p l y a n a d a p t a t i o n o f t h e H i n d o o r e v e n u e l a w e x i s t i n g a t t h e c o n q u e s t o f t h e c o u n t r y b y t h e M a h o m m e d a n s , i s a q u e s ­ t i o n w h i c h w o u l d b e d i f f i c u l t o f s o l u t i o n ; b u t f r o m t h e c i r ­ c u m s t a n c e t h a t t h e r e v e n u e s y s t e m t h r o u g h o u t t h e c o u n t r y, e v e n i n t h o s e p a r t s w h e r e t h e M a h o m m e d a n s n e v e r e x e r c i s e d s o v e r e i g n t y , i s n e a r l y t h e s a m e , w e a r e i n c l i n e d t o t h i n k t h a t c i s e t h e d u t i e s o f s o v e r e i g n s , t h e y a l l o w e d t h e a d m i n i s t r a t i o n o f t h e c o u n t r y t o b e c o n d u c t e d o n t h e n a t i v e m o d e l I t w a s n o t u n t i l t h e t i m e o f W a r r e n H a s t i n g s — o n e o f t h e g r e a t e s t G o v e r n o r - G e n e r a l s t h a t I n d i a h a s o v e r s e e n — t h a t a n a t t e m p t w a s m a d e t o p l a c e w i t h i n t h e r e a c h o f E u r o p e a n i n t e l l i g e n c e a k n o w l e d g e o f t h e n a t i v e l a w s. I t w a s i n h i s t i m e t h a t a&#160;<a class="footnote-backref" href="#fnref:p39-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-1">
+<p>D i g e s t o f t h e H i n d o o L a w ” w a s c o m p i l e d a n d t r a n s l a t e d b y M r H a i l e d , a n d a t r a n s l a t i o n m a d e o f t h e “ I l i d a y a h ” — a c o m ­ m e n t a r y o n t h e M a h o m m e d a n l a w s , c i v i l a n d c r i m i n a l — b y M r H a m i l t o n.</p>
+<p>T h e s e t w o w o r k s g a v e E u r o p e a n s i n t r u s t e d w i t h t h e a d m i n i s t r a t i o n o f j u s t i c e s o m e i d e a o f t h e l a w s t h e y w e r e r e q u i r e d t o a d m i n i s t e r.</p>
+<p>L o r d C o r n w a l l i s , i n t h e y e a r 1 7 9 3, i n t r o d u c e d i n t o B e n g a l a c o d e o f r e g u l a t i o n s p r o v i d i n g f o r t h e a d m i n i s t r a t i o n o f c i v i l a n d c r i m i n a l j u s t i c e a n d f i s c a l l a w, a l t e r i n g a s l i t t l e a s p o s s i b l e t h e e x i s t i n g n a t i v e l a w s , b u t i n t r o d u c i n g c o u r t s o f v a r i o u s g r a d e s , a n d a s y s t e m o f p r o ­ c e d u r e.</p>
+<p>T h e s e r e g u l a t i o n s w e r e</p>
+<p>s u b s e q u e n t l y a d o p t e d a s m o d e l s b y t h e M a d r a s a n d B o m b a y G o v e r n m e n t s • c o n s e ­ q u e n t l y , a t t h e c o m m e n c e m e n t o f t h e n i n e t e e n t h c e n t u r y t h e l a w s a d m i n i s t e r e d i n I n d i a w e r e t h e H i n d o o l a w s t o H i n d o o s, t h e M a h o m m e d a n l a w s t o M a h o m m e d a n s ; a n d i n t h e P r e s i ­ d e n c y o f C a l c u t t a , M a d r a s , a n d B o m b a y , t h e l a w s o f E n g l a n d t o E n g l i s h m e n.</p>
+<p>I n t h e M o f u s s i l t h e c r i m i n a l l a w a d m i n i s t e r e d t o H i n d o o s a n d M a h o m m e d a n s w a s t h e c r i m i n a l l a w o f t h e K o r a n , a s m o d i f i e d b y R e g u l a t i o n. T h e j u d g e s o f t h e P r e s i d e n c y t o w n s w e r e b a r r i s t e r s s e n t o u t f r o m E n g l a n d , f o r t h e p u r p o s e o f o c c u p y i n g t h e b e n c h o f t h e S u p r e m e C o u r t s , a n d a d m i n i s t e r i n g j u s t i c e w i t h i n t h e c i r ­ c u m f e r e n c e o f t h e s m a l l e x t e n t o f t e r r i t o r y c o m p r i s e d w i t h i n t h e i r j u r i s d i c t i o n.</p>
+<p>A l t h o u g h t h e y w e r e r e q u i r e d t o a d m i n i s t e r b o t h t h e H i n d o o a n d M a h o m m e d a n l a w s , o r s y s t e m s o f l a w, w h a t t h e y r e a l l y d i d a d m i n i s t e r w a s c h i e f l y t h e l a w o f E n g ­ l a n d ; a n d</p>
+<p>w i t h r a r e e x c e p t i o n s , f e w o f t h e s e j u d g e s k n e w m u c h o f a n y o t h e r.</p>
+<p>T h e j u d g e s o f t h e M o f u s s i l C o u r t s w e r e o r d i n a r y e d u c a t i o n o f E n g l i s h g e n t l e m e n. A l t h o u g h , h o w ­ e v e r , t h e y w e r e r e q u i r e d t o p a s s s e v e r a l e x a m i n a t i o n s i n l a w p r e v i o u s l y t o p r o c e e d i n g t o I n d i a , b u t f e w o f t h e m h a d a n y p r a c t i c a l k n o w l e d g e o f t h e l a w b e f o r e t h e i r e l e v a t i o n t o t h e B e n c h. P r i o r t o t h e y e a r 1 8 4 6 , E n g l i s h b a r r i s t e r s w e r e n o t a t l i b e r t y t o p r a c t i c e b e f o r e t h e M o f u s s i l C o u r t s. T h e i r e x ­ c l u s i o n w a s a t t e n d e d w i t h a t w o f o l d d i s a d v a n t a g e ;— t h e k n o w l e d g e o f t h e p r i n c i p l e s o f l a w c o u l d n o t h e b r o u g h t t o b e a r u p o n t i r e i n t e l l i g e n c e o f t h e M o f u s s i l j u d g e , a n d t h e y t h e m s e l v e s w e r e d e p r i v e d o f t h e i n d u c e m e n t t o s t u d y t h e H i n d o o a n d M a h o m m e d a u l a w s w i t h t h a t d e g r e e o f a t t e n t i o n w h i c h m i g h t t e n d t o e l u c i d a t e t h e i r p r i n c i p l e s. I n 1 8 5 5 t h e m e t h o d o f s e l e c t i o n f o r t h e I n d i a n C i v i l S e r v i c e w a s c h a n g e d , a n d t h e c o m p e t i t i v e s y s t e m o f e x a ­ m i n a t i o n i n t r o d u c e d. B e f o r e t h i s , a p p o i n t m e n t s t h e s e r v i c e w e r e i n t h e g i f t o f t h e D i r e c t o r s ; w h o w e r e e l e c t e d b y t h e p r o p r i e t o r s o f I n d i a n s t o c k. I t w o u l d b e s i n g u l a r d i s i n t e r e s t e d n e s s i f D i r e c t o r s s o e l e c t e d d i d n o t d u l y r e ­ g a r d t h e c l a i m s o f t h e i r c o n s t i t u e n t s. T h e c o n s e q u e n c e w a s t h a t t h e I n d i a n C i v i l S o r v i c e w a s l o o k e d u p o n c lo s e p r e s e r v e , a n d t h e c h i e f r e c o m m e n d a t i o n o b t a i n a d m i s s i o n t o i t w a s c o n n e x i o n w i t h , o r r e l a t i o n ­ s h i p t o , a n E a s t I n d i a n d i r e c t o r o r p r o p r i e t o r. A b i l i t y w a s a s e c o n d a r y c o n s i d e r a t i o n ; a n d o n c e i n, w h a t e v e r m i g h t b o a m a n ’s q u a l i f i c a t i o n s , h e s t o o d a f a i r c h a n c e o f r i s i n g t o t h e h i g h e s t p o s t , i f h e o n l y l i v e d l o n g e n o u g h. P r o m o t i o n w e n t n o t w h o l l y b y s e n i o r i t y i n d e e d , b u t t h e c l a i m s o f s e n i o r i t y w e r e h e l d s o s a c r e d t h a t t h e f o r c e o f p a t r o n a g e s e l d o m v e n t u r e d t o s e t t h e m a s i d e. U n d e r s u c h a s t a t e o f t h i n g s , i t i s s u r p r i s i n g t h a t t h e I n d i a n C i v i l S e r v i c e s u c c e e d e d i n p r o d u c i n g s o m a n y v e r y e m i n e n t m e n ; b u t i n g e n e r a l , t o q u o t e t h e w o r d s o f a l e a r n e d a u t h o r , t h e m a s s w a s “ o n e d e a d l e v e l o f i n c o m p e t e n c e . ” N e v e r t h e l e s s , w o s h a l l b e g l a d t o f i n d t h a t t h e n o w s y s t e m p r o d u c e s a s i m i l a r n u m b e r o f e m i n e n t m e n a s c o m p a r e d w i t h t h e i n c o m p e t e n t s. U n d e r i n f e r i o r t o t h a t f r o m w h i c h t h o c i v i l i a n o f t h e o l d s c h o o l h a d b e e n s e l e c t e d ., W [Skt.] b e l i e v e n o f o u n d a t i o n f o r t h i s p r e j u d i c e i n r e a l i t y e x i s t s , a n d t h a t a m i n u t e a n d e x a c t i n v e s t i g a t i o n w o u l d l e a d t o t h e c o n c l u s i o n t h a t t h e r a n k s o f s o c i e t y f o r m e r l y r e p r e s e n t e d i n t h e s e r v i c e a r e e q u a l l y r e p r e s e n t e d i n t h e p r e ­ s e n t d a y. I f n e w W o o d h a s b e e n i n t r o d u c e d , i t h a s b e e n i n t r o d u c e d f r o m t h e h e a l t h y s o u r c e o f i n t e l l e c t u a l s u p e r i o r i t y w h i c h i n I n d i a , a s i n E n g l a n d , , m u s t , e q u a l l y m a k e , i t s w a y. I t i s t o b e h o p e d t h a t t h i s c h a n g e w i l l b r e a k t h r o u g h t h a t s y s t e m b a s e d o n f a m i l y c o n n e x i o n w h i c h i n d u c e d i n t o o m a n y i n s t a n c e s c i v i l i a n s o f t h e o l d s c h o o l t o s u p p o r t e a c h o t h e r i r r e ­ s p e c t i v e o f m e r i t , a n d t o m a k e c o m m o n c a u s e w h e n t h e i r o r d e r o r p e r s o n a l f e e l i n g s w e r e a s s a i l e d.&#160;<a class="footnote-backref" href="#fnref:p40-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-1">
+<p>S 5 8 , i n c o n s e q u e n c e o f t h e m u t i n y o f t h e p r e v i o u s y e a r , t h e G o v e r n m e n t o f t h e c o u n t r y w a s a s s u m e d b y t h e C r o w n.&#160;<a class="footnote-backref" href="#fnref:p42-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-2">
+<p>8 6 2</p>
+<p>t h e s u p e r i o r t r i b u n a l s — v i z . , t h e S u d d e r C o u r t s , w h i c h e x e r c i s e d a c o n t r o l o v e r t h e p r o c e e d i n g s o f t h e M o f u s s i l C o u r t s , a n d t h e S u p r e m e C o u r t s - o f t h e P r e s i ­ d e n c y t o w n s — w e r e a m a l g a m a t e d u n d e r t h e d e s i g n a t i o n o f&#160;<a class="footnote-backref" href="#fnref:p42-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-3">
+<p>H i g h</p>
+<p>C o u r t , ” t h e</p>
+<p>J u d g e s o f</p>
+<p>b o t h C o u r t s c o n t i n u i n g t o h o l d</p>
+<p>o f f i c e , a n d</p>
+<p>f u t u r e v a c a n c i e s</p>
+<p>b e i n g</p>
+<p>p r o v i d e d f o r b y t h e</p>
+<p>a p p o i n t m e n t</p>
+<p>o f a p r o p o r t i o n a t e</p>
+<p>n u m b e r o f b a r r i s t e r s, I n d i a n c i v i l i a n s , u n c o v e n a n t e d j u d g e s , o r v a k e e l s.</p>
+<p>I t w a s p r o v i d e d b y t h e C h a r t e r t h a t t h e l a w a n d p r a c t i c e , a s m o d i ­ f i e d b y s u b s e q u e n t e n a c t m e n t s , w h i c h p r e v a i l e d i n t h e l a t e S u d d e r C o u r t s , s h o u l d a p p l y t o c a s e s c i v i l a n d c r i m i n a l c o m ­ i n g f r o m t h e M o f u a s i l ; a n d t h e l a w a n d p r a c t i c e o f t h e l a t e S u p r e m e C o u r t s , s i m i l a r l y m o d i f i e d , s h o u l d a p p l y t o c a s e s o r i g i n a t i n g i n t h e P r e s i d e n c y t o w n s.</p>
+<p>O f l a t e y e a r s l e g i s l a t i o n h a s m a d e g r e a t p r o g r e s s i n I n d i a,</p>
+<p>U n f e t t e r e d b y p r e c o n ­ c e i v e d p r e d i l e c t i o n s , t h e l e g i s l a t o r s o f t h e c o u n t r y h a v e c o n ­ s i d e r e d t h e m s e l v e s a t l i b e r t y , i n f r a m i n g t h e i r l a w s , t o r e f e r t o f i r s t</p>
+<p>p r i n c i p l e s , a n d t o s e l e c t w h a t e v e r i s v a l u a b l e f r o m t h e&#160;<a class="footnote-backref" href="#fnref:p42-3" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-1">
+<p>C o u n c i l o f I n d i a,&#160;<a class="footnote-backref" href="#fnref:p44-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-2">
+<p>. T h e c o m m o n l a w o f t h e l a n d.&#160;<a class="footnote-backref" href="#fnref:p44-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-3">
+<p>. T h e C o d e s o f C i v i l a n d C r i m i n a l P r o c e d u r e.&#160;<a class="footnote-backref" href="#fnref:p44-3" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-4">
+<p>. T h e R e v e n u e l a w,&#160;<a class="footnote-backref" href="#fnref:p44-4" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-5">
+<p>. T h e C i v i l l a w a s i t o b t a i n s i n t h e E c c l e s i a s t i c a l a n d</p>
+<p>A d m i r a l t y C o u r t s o f E n g l a n d.</p>
+<p>T h e R e g u l a t i o n s m a d e b y t h e G o v e r n o r - G e n e r a l i n</p>
+<p>C o u n c i l , a n d t h e G o v e r n o r s i n C o u n c i l p r e v i o u s l y t o</p>
+<p>t h e 3 d a n d 4 t h W . I V . c . 8 5 , a n d r e g i s t e r e d i n t h e</p>
+<p>S u p r e m e C o u r t s a n d</p>
+<p>t h e a c t s o f t h e L e g i s l a t i v e</p>
+<p>C o u n c i l o f I n d i a , m a d e u n d e r t h e 3 d a n d 4 t h W.</p>
+<p>I V . c , 8 5.</p>
+<p>T h e c h a r t e r o f G e o r g e I I . g r a n t e d i n 1 7 5 3 i s t h e f i r s t I n s t a n c e w e f i n d o f t h e r e s e r v a t i o n o f t h e i r o w n l a w s t o t h e n a t i v e s o f I n d i a.</p>
+<p>T h i s w a s e f f e c t e d b y a n e x p r e s s e x c e p t i o n f r o m t h e j u r i s d i c t i o n o f t h e m a y o r ’s c o u r t o f a l l s u i t s a n d a c t i o n s b e t w e e n t h e I n d i a n n a t i v e s o n ly.</p>
+<p>I n 1 7 7 2 , w h e n W a r r e n H a s t i n g s ’ c e l e b r a t e d p l a n f o r t h e a d m i n i s t r a t i o n o f j u s t i c e w a s a d o p t e d , t h e 2 3 d R u l e e s p e c i a l l y r e s e r v e d t h e i r o w n l a w s t o t h e n a t i v e s , a n d p r o v i d e d t h a t M o u l a v i e s o r B r a h m i n s s h o u l d r e s p e c t i v e l y a t t e n d t h e c o u r t s t o e x p o u n d t h e l a w a n d a s s i s t i n p a s s i n g t h e d e c r e e.&#160;<a class="footnote-backref" href="#fnref:p44-5" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-6">
+<p>7 8 0 , t h e f i r s t</p>
+<p>R e g u l a t i o n</p>
+<p>e n a c t e d,</p>
+<p>b y t h e B e n g a l G o v e r n m e n t a f t e r t h e G o v e r n o r - G e n e r a l a n d C o u n c i l w e r e i n v e s t e d b y P a r l i a m e n t w i t h t h e p o w e r o f m a k i n g r e g u l a t i o n s e m b o d i e d t h e 2 3 d R u l e ; a n d t h e 2 7 t h s e c t i o n e n a c t e d “ t h a t i n a l l s u i t s r e g a r d i n g i n h e r i t a n c e , m a r r i a g e , a n d c a s t e , a n d o t h e r r e l i g i o u s u s a g e s a n d i n s t i t u t i o n s , t h e l a w s o f t h e K o r a n w i t h r e s p e c t t o</p>
+<p>M a h o m m e d a n s , a n d t h o s e</p>
+<p>o f t h e S h a s t e r w i t h r e s p e c t t o G e n t o o s , s h a l l b e i n v a r i a b l y a d h e r e d t o .” I n t h e r e v i s e d c o d e w h i c h p a s s e d t h e f o l l o w i n g y e a r , t h i s s e c t i o n w a s r e - e n a c t e d w i t h t h e a d d i t i o n o f t h e w o r d “ s u c ­ c e s s i o n . ” I n 1 7 8 1 , t h e d e c l a r a t o r y A c t o f 2 1 G e o , I I I . c . 7 0 , e x p l a i n - m a t t e r s o f c o n t r a c t a n d d e a l i n g b e t w e e n p a r t y a n d p a r t y s h a l l b e d e t e r m i n e d i n t h e c a s e o f M a h o m m e d a n s b y t h e l a w s a n d u s a g e s o f M a h o m m c d a n s , a n d i n t h e c a s e o f G e n t o o f c b y t h e l a w s a n d u s a g e s o f G e n t o o s ; a n d w h e r e o n l y o n e o f t h e . p a r t i e s s h a l l b e a M a h o m m o d a n o r G e f t t o o , b y t h e l a w s a n d u s a g e s o f t h e d e f e n d a n t ; a n d t h e i r l a w s a n d c u s t o m s w e r e e x p r e s s l y p r e s e r v e d t o t h e m b y s e c t i o n 1 8 , w h i c h e n a c t e d t h a t , “ I n o r d e r t h a t r e g a r d s h o u l d b e h a d t o t h e c i v i l a n d r e l i g i o u s u s a g e s o f t h e s a i d n a t i v e s , t h e r i g h t s a n d a u t h o r i t i e s o f f a t h e r s o f f a m i l i e s a n d m a s t e r s o f f a m i l i e s , a s t h e s a m e m i g h t h a v e b e e n e x e r c i s e d b y t h e G e n t o o o r M s d i o m m e d a n l a w , s h a l l b e p r e s e r v e d t o t h e m r e s p e c t i v e l y w i t h i n t h e i r s a i d f a m i l i e s ' ; n o r s h a l l a n y a c t s d o n e a c c o r d i n g t o t h e r u l e a n d l a w o f c a s t e r e ­ s p e c t i n g t h e m e m b e r s o f t h e f a m i l i e s o n l y b e h e l d a n d a d j u d g e d a c r i m e , a l t h o u g h t h e s a m e m a y n o t b e h e ld j u s t i f i a b l e b y t h e l a w s o f E n g l a n d a n d b y s e c t i o n 1 9 t h e c o u r t w a s e m p o w e r e d t o f r a m e p r o c e s s , a n d m a k e s u c h r u l e s a n d o r d e r s f o r t h e e x ­ e c u t i o n t h e r e o f i n s u i t s , c i v i l a n d c r i m i n a l , a g a i n s t t h e n a t i v e s a s m i g h t a c c o m m o d a t e t h e s a m e t o t h e r e l i g i o n a n d m a n n e r s o f t h e n a t i v e s , a s f a r a s t h e s a m e m i g h t c o n s i s t w i t h t h e d u e e x e c u t i o n o f t h e l a w s a n d t h e a t t a i n m e n t o f j u s t i c e. T h e s e p r o v i s i o n s w e r e e x t e n d e d b y t h e 3 7 G e o . III. e . 1 4 2, t o t h e n a t i v e s o f t h e P r e s i d e n c i e s o f M a d r a s a n d B o m b a y. T h e 1 3 t h s e c t i o n a d d e d t o t h e w o r d s o f t h e 1 7 t h s e c t i o n o f&#160;<a class="footnote-backref" href="#fnref:p44-6" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-1">
+<p>1 G e o . I'll. c . 7 0 , supra, t h e f o l l o w i n g w o r d s : “ O r b y s u c h l a w s a n d u s a g e s a s t h e s a m e w o u l d h a v e b e e n d e t e r m i n e d b y, i f t h e s u i t h a d b e e n b r o u g h t a n d t h e a c t i o n c o m m e n c e d i n a n a t i v e c o u r t , a n d w h e r e o n e o f t l i e p a r t i e s s h a l l h e a M a h o m - i n e d a n o r G e n t o o b y t h e l a w s a n d u s a g e s o f t h e d e f e n d a n t ; * a n d i n a l l s u i t s s o t o b e d e t e r m i n e d b y t h e l a w s a n d u s a g e s o f t h e n a t i v e s , t h e s a i d c o u r t s s h a l l m a k e s u c h r u l e s a n d o r d e r s f o r t h e c o n d u c t o f t h e s a m e , a n d f r a m e s u c h p r o c e s s&#160;<a class="footnote-backref" href="#fnref:p45-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-2">
+<p>These Regulations apply to Hindoos and Mahommedans not by birth, only but by religion, Abraham v. A'rakam, 0 Maoris In. Ap. 818. a n d t a k i n g t h e i r e x a m i n a t i o n a s s h a l l b e c o n s i s t e n t w i t h t h e s a i d l a w s a n d u s a g e s , s o t h a t t h e s u i t s s h a l l b e c o n d u c t e d w i t h a s m u c h e a s e a n d a t a s l i t t l e e x p e n s e a s i s c o n s i s t e n t w i t h t h e a t t a i n m e n t o f s u b s t a n t i a l j u s t i c e ” T h e c h a r t e r s o f j u s t i c e f o r t h e S u p r e m e C o u r t s a t M a d r a s a n d B o m b a y c o n t a i n t h e s a m e p r o v i s i o n s. T h e c h a r t e r s o f j u s t i c e e s t a b l i s h i n g t h e H i g h C o u r t s a t t h e d i f f e r e n t P r e s i d e n c i e s c o n t a i n s i m i l a r p r o v i s i o n s. I t i s t h e r e f o r e a p p a r e n t t h a t a y o u n g b a r r i s t e r w h o h a s c o m p l e t e d h i s e d u c a t i o n i n t h e I n n s - o f C o u r t , a n d w h o m a y s e l e c t I n d i a a s t h e - s p h e r e o f h i s p r o f e s s i o n a l o p e r a t i o n s , w i l l f i n d n o t o n l y r a n c h t h a t h e h a s l e a r n e d i n E n g l a n d u s e l e s s t o h i m i n I n d i a , b u t t h a t i t w i l l b e n e c e s s a r y t h a t h e s h o u l d c o m m e n c e a f r e s h c o u r s e o f s t u d y b e f o r e h e c a n f e e l a n y c o n ­ f i d e n c e i n h i m s e l f w h e n c o n d u c t i n g a c a s e c o n n e c t e d p u r e l y w i t h l o c a l l a w. I f a b a r r i s t e r w h o d e v o t e s h i s t i m e , e n t i r e l y t o t h e s t u d y o f l a w w i l l h a v e t o e n c o u n t e r s u c h , d i f f i c u l t y h o w m u c h , g r e a t e r m u s t b e t h e d i f f i c u l t y o f o n e , w h o ( w i t h o u t a k n o w l e d g e o f t h e p r i n c i p l e s w h i c h a b a r r i s t e r m u s t a c q u i r e t o a g r e a t e r - o r l e s s e x t e n t ) w i l l h a v e t o s t u d y t h e n u m b e r o f b o o k s r e q u i s i t e t o g i v e h i m a n i n s i g h t i n t o t h e p r i n c i p l e s o f t h o s e l a w s. A n I n d i a n e i v i l s e r v a n t s h o r t l y a f t e r h i s a r r i v a l w i l l o c c u p y a p o s t w h i c h w i l l r e q u i r e a c o m p e t e n t k n o w l e d g e o f t h e s e v a r i o u s b r a n c h e s o f l a w t o e n a b l e h i m t o f u l f i l h i s d u t i e s w i t h c r e d i t t o h i m s e l f , b e n e f i t t o t h e p u b l i c , a n d s a t i s ­ f a c t i o n t o t h e g o v e r n m e n t. H e o u g h t t o a c q u i r e t h a t k n o w ­ l e d g e h e r e , f o r a m i d s t t h e g r e a t v a r i e t y o f o f f i c i a l f u n c t i o n s w h i c h h e w i l l b e c a l l e d u p o n t o d i s c h a r g e b i s t i m e w i l l b e c o m p l e t e l y o c c u p i e d i n I n d i a. I f l i e f u l f i l t h o s e d u t i e s w i t h f i d e l i t y , h e w i l l h a v e l i t t l e o p p o r t u n i t y f o r t h e s t u d y, w i t h t h a t a s s i d u i t y w h i c h i s n e c e s s a r y t o s e c u r e s u c c e s s , o f s u b j e c t s n o t p a r t i c u l a r l y i n t e r e s t i n g o r i n v i t i n g i n t h e m s e l v e s d u t i e s o f i m p o r t a n c e ; b u t a s t h e s e e x a m i n a t i o n s a r e - o f t h e m o s t e l e m e n t a r y c h a r a c t e r , t h e d e g r e e o f s t u d y n e c e s s a r y t o e n a b le h i m t o p a s s t h e m i s i n s u f f i c i e n t t o l a y t h a t f o u n d a t i o n u p o n w h i c h a s o li d s u p e r s t r u c t u r e c a n h e b u i l t. P r o b a b l y t h e c i r c u m s t a n c e o f h a v i n g p a s s e d a n e x a m i n a t i o n m a y l e a d t h e s t u d e n t t o i m a g i n e t h a t t h e k n o w l e d g e h e h a s a c q u i r e d is p e r f e c t i o n ; i f s u c h s h o u l d b e t h e r e s u l t o f h i s s u c c e s s , f a r t h e r p r o g r e s s c a n s c a r c e l y b e h o p e d f o r. T h e t w o g r e a t b r a n c h e s o f la w w h i c h t h e I n d i a n c i v i l i a n a n d t h e I n d i a n b a r r i s t e r w i ll f i n d m o s t d i f f i c u l t , a r e t h e H in d o o a n d M a h o i n i n e d a n. W i t h t h e M a h o m m e d a n , o r a n y o t h e r b r a n c h o f I n d i a n la w , w e h a v e a t p r e s e n t n o c o n c e r n. T h e w o r k n o w o f f e r e d t o t h e p u b l i c i s i n t e n d e d t o s o t f o r t h t h e d o c t r i n e s o f t h e H i n d o o l a w ; a n d before a d v e r t i n g t o o u r o b j e c t i n u n d e r t a k i n g t h e t a s k , w e s h a l l e n d e a v o u r t o r e n d e r a s c l e a r a n a c c o u n t a s p o s s i b le o f t h e v a r i o u s s c h o o ls o f la w , a n d t h e s o u r c e s f r o m w h i c h a k n o w l e d g e o f t h e s e d o c ­ t r i n e s c a n b e s t h e o b t a i n e d. T h e H i n d o o la w is , a s w e h a v e b e f o r e r e m a r k e d , d i v i d e d i n t o f i v e s c h o o ls , d i f f e r i n g i n s o m e r e s p e c t s f r o m e a c h o t h e r, b u t n o t t o t h e e x t e n t t h a t i s g e n e r a l l y i m a g i n e d. T h e B e n ­ g a l s c h o o l is c a l l e d t h e G r a u r iy a. I t s l e a d i n g a u t h o r i t y i s t h e&#160;<a class="footnote-backref" href="#fnref:p45-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-1">
+<p>D a y a B h a g a ” o f J i m n t a V a h a n a , a t r e a t i s e o f g r e a t r e p u t e a m o n g t h e l a w y e r s o f B e n g a l,</p>
+<p>l a d o c t r i n e , w h e r e a d i f f e r e n c e e x i s t s , i t i s o p p o s e d t o t h o s e o f t h e “ M i t a e s h a r a , ” t h e g r e a t t r e a t i s e o f t h e B e n a r e s s c h o o l.</p>
+<p>B o t h w o r k s h a v e t e e n t r a n s ­ la t e d b y C o le b r o o k e , a B e n g a l c i v i l i a n , a n d f a m o u s S a n s c r i t s c h o la r.</p>
+<p>H e c a r e f u l l y a n n o t a t e d t h e m f r o m t h e w r i t i n g s o f v a r i o u s c o m m e n t a t o r s.</p>
+<p>T h e “ H a v a K r a t n a S a n g r a h a , ” a c o m p e n d i u m o f t h e</p>
+<p>l a w o f</p>
+<p>i n h e r i t a n c e b y</p>
+<p>S r i k r i s h n a T e r k a l a n b a r a , is a n o t h e r w o r k h e l d</p>
+<p>i n h i g h</p>
+<p>e s t i m a t i o n i n t h e B e n g a l s c h o o l.</p>
+<p>I t w a s</p>
+<p>t r a n s l a t e d b y M r W i n c h, a n d i s o n e o f t h e p r i n c i p a l c o m m e n t a r i e s t o w h i c h O o le - b r o o k e w a s</p>
+<p>i n d e b t e d</p>
+<p>f o r</p>
+<p>h i s a n n o t a t i o n s o n t h e&#160;<a class="footnote-backref" href="#fnref:p47-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-2">
+<p>D a y a o f t e x t s n o t e a s i l y o b t a i n e d i n a n y o t h e r w o r k ; b n t t h e b o o k i t s e l f , a n d t h e p e c u l i a r v i e w s e n t e r t a i n e d b y t h e c o m m e n t a t o r, a r e c o n s i d e r e d o f g r e a t e r w e i g h t i n B e n g a l t h a n e ls e w h e r e, T h e “ M i t a c s h a r a ” is t h e l e a d i n g a u t h o r i t y i n t i r e s c h o o l o f B e n a r e s. T h e r a n g e “ o f i t s a u t h o r i t y a n d in f lu e n c e ,? - s a y s C o l e b r o o k o i n h i s p r e f a c e , “ i s f a r m o r e e x t e n s i v e t h a n t h a t o f J i m u t a Y a h a n a ’s t r e a t i s e ; f o r i t i s r e c e i v e d i n a l l t h e s c h o o ls o f H i n d o o l a w , f r o m B e n a r e s t o t h e s o u t h e r n e x t r e m i t y o f t h e p e n i n s u l a o f I n d i a , a s t h e c h i e f g r o u n d w o r k o f t h e d o c t r i n e s w h i c h t h e y f o l l o w , a n d a s a n . a u t h o r i t y f r o m w h i c h t h e y r a r e l y d i s s e n t . ” I t i s a g l o s s o n t h e I n s t i t u t e s o f Y a j n a y a l - e h i y a , a w o r k o f c o n s i d e r a b l e a n t i q u i t y , s u p p o s e d t o h a v e b e e n w r i t t e n e a r l i e r t h a n t i r e s e c o n d c e n t u r y o f o u r e r a. T h e&#160;<a class="footnote-backref" href="#fnref:p47-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-1">
+<p>M i t a c s h a r a , ” a l s o c a l l e d t h e Vignyanemareum,, f r o m</p>
+<p>i t s a u t h o r , Y i g n y a n e s w a r a , w o u l d a p p e a r t o b e s o i n t i m a t e ly * a s s o ­ c i a t e d w i t h t h e I n s t i t u t e s o f M e n u , t h a t b o t h w o r k s a r e f r e ­ q u e n t l y c i t e d t o g e t h e r a s Menu Vignyanmvareum, C o l e b r o o k o i n f e r s t h a t i t s a g e e x c e e d s l i v e h u n d r e d , a n d f a l l s s h o r t o f a t h o u s a n d y e a r s.&#160;<a class="footnote-backref" href="#fnref:p48-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-2">
+<p>T h e w o r k s o f o t h e r e m i n e n t w r i t e r s * h a v e , ” o b s e r v e s M o r l c y , “ . c o n c u r r e n t l y w i t h t h e ‘ M i t a c s h a r a ; c o n ­ s i d e r a b l e w e i g h t i n t h e s c h o o ls o f l a w w h i c h h a v e r e s p e c t i v e l y a d o p t e d t h e m ; b u t a l l a g r e e i n r e f e r r i n g t o t h e a u t h o r i t y o f t h e ‘ M i t a c s h a r a , ’ i n f r e q u e n t l y a p p e a l i n g t o h i s t e x t , a n d i n r a r e l y , a n d a t t h e s a m e t i m e m o d e s t l y , d i s s e n t i n g f r o m h i s d o c t r i n e s o n p a r t i c u l a r q u e s t i o n s.</p>
+<p>T h e ‘ M i t a c s h a r a ’ m u s t t h u s b e c o n s i d e r e d a s t h e m a i n a u t h o r i t y f o r a l l t h e s c h o o ls o f l a w , w i t h t h e e x c e p t i o n o f t h a t o f B e n g a l . ” T h e</p>
+<p>d o c t r i n e s o f t h e M a h r a t t a s c h o o l a r e c o n t a i n e d i n t h e “ V y a v a h a r a</p>
+<p>M a y u k h a , ” b y N i l a k a u t h a , s u p p o s e d h a v e b e e n w r i t t e n a b o u t t w o h u n d r e d y e a r s a g o.</p>
+<p>T h i s w o r k</p>
+<p>c o n s i d e r e d</p>
+<p>a m o n g</p>
+<p>t h e</p>
+<p>M a h m t t a s</p>
+<p>c o n c u r r e n t l y a s a u t h o r i t y w i t h t h e “ M i t a c s h a r a , ” t h o u g h i t w o u l d a p p e a r s o m e t i m e s t o b e o p p o s e d t o i t.</p>
+<p>I t h a s b e e n t r a n s l a t e d a n d a n n o t a t e d b y M r B o r r o d a i l e o f t h e B o m b a y c i v i l s e r v i c e.&#160;<a class="footnote-backref" href="#fnref:p48-2" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-3">
+<p>Referred to under title, 4i Sources of the Law.” o f t h e B e n g a l l e g i s l a t i v e c o u n c i l. I t f o l l o w s t h e d o c t r i n e s o f t h e “ V i v a d a R a t n a k a r a , ” a g e n e r a l d i g e s t c o m p i l e d a t a m u c h e a r l i e r d a t e. i n s e v e r a l p o i n t s t h e “ C h i n t a m a n i ’’ c o i n c i d e s w i t h t h e&#160;<a class="footnote-backref" href="#fnref:p48-3" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-1">
+<p>M i t a c s h a r a , ” w h i c h , b e i n g a c o m m e n t a r y o n t h e I n s t i t u t e s o f lit a j n a v a l c h i y a , w a s h e l d i n h i g h e s t i m a t i o n b y t h e j u r i s t s o f M i t h i l a , a n d e x e r c i s e s a n i n f l u e n c e a m o n g t h e f o l l o w e r s o f t h a t s c h o o l.</p>
+<p>T h e D r a v a d a s c h o o l i s r e p r e s e n t e d b y t h e “ S m r i t i C h a n d ­ r i k a ” w h i c h i s t h e p r o d u c t i o n o f D a v a r m a B h u t , t h e a u t h o r o f t h e “ D a t t a k a O lm n d r i k a ."</p>
+<p>T h e “ S m r i t i C h a n d r i k a , ” w a s</p>
+<p>t r a n s l a t e d</p>
+<p>I v r i s t n a</p>
+<p>B a w m y I y e r , a p r i n c i p a l S u d r - A m e e n i n t h e M a d r a s p r e s i d e n c y.</p>
+<p>I t i s c e r t a i n l y a n a u t h o r i t y i n t h e D r a v a d a s c h o o l , a n d d e r i v e s i t s d o c t r i n e s f r o m t h e “ M i t a c s h a r a , ” f r o m w h i c h , a s m a y b e e x p e c t e d , i t d i f f e r s i n a f e w p o i n t s , Y a j n a v a l c h i y a b e i n g t h e a u t h o r i t y o n w h i c h t h e d o c t r i n e s o f t h e B e n a r e s s c h o o l a r e f o u n d e d. W h e r e c o m m e n t a t o r s d i f f e r , t h e o r i g i n a l s o u r c e f r o m w h i c h t h e y t h e m s e l v e s h a v e d e r i v e d t h e i r i n s p i r a t i o n o u g h t t o b e t h e r e f e r e e t o d e c i d e b e t w e e n t h e m.</p>
+<p>I n t h e c o u r s e o f t h e p r e s e n t w o r k t h e r e a d e r w i l l r e m a r k t h a t w e h a v e h a d o c c a s i o n t o n o t i c e t h e c o n f l i c t o f o p i n i o n b e t w e e n t h e “ S m r i t i C h a n d r i k a a n d t h e&#160;<a class="footnote-backref" href="#fnref:p49-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-2">
+<p>M i t a c s h a r a . ”</p>
+<p>I n t h o s e</p>
+<p>i n s t a n c e s w h e r e w e</p>
+<p>h a v e e x a m i n e d t h e i r d i f f e r e n c e w i t h a t t e n t i o n, w e h a v e o b s e r v e d t h a t t h e s a g e s , o r o r i g i n a l a u t h o r i t i e s, s u p p o r t e d t h e v i e w s o f t h e “ M i t a c s h a r a , ” a n d t h a t D a v a n n a B h u t i n o n e i n s t a n c e i n p a r t i c u l a r f a i l e d t o n o t i c e t h e s u b j e c t w h i c h , u p o n h i s a u t h o r i t y , w a s d e c i d e d b y t h e j u d g e s o f t h e H i g h C o u r t o f M a d r a s i n a m a n n e r n o t i n a c c o r d a n c e w i t h t h e h i t h e r t o u n i v e r s a l l y r e c e i v e d c o n s t r u c t i o n o f t h e B e n a r e s s c h o o l , ( s e e p a g e 1 8 1 . )</p>
+<p>W e a r e n o t a w a r e w h a t k n o w l e d g e o f t h e S a n s c r i t M r K r i s t n a S a w r n y I y e r m a y p o s s e s s. M a d r a s , h o w e v e r , a c c o r d i n g t o o u r i n f o r m a t i o n , S a n s c r i t i s a l a n g u a g e w h i c h i s n o t s t u d i e d t o t h a t d e g r e e o f p e r f e c t i o n b a b l y h i s k n o w l e d g e o f t h e l a n g u a g e m a y h e e x c e p t i o n a l; b u t w h e n w e f i n d f o r t h e f i r s t t i m e a w o r k h i t h e r t o i n a c c e s ­ s i b l e t o t h e E n g l i s h r e a d e r u s h e r e d i n t o t h e p r e s e n c e o f t h e l e g a l p u b l i c f r o m o n e f o r e i g n l a n g u a g e i n t o a n o t h e r b y a g e n t l e m a n t o w h o m b o t h l a n g u a g e s a r e e q u a l l y f o r e i g n , w e a r e n a t u r a l l y l e d t o a s k , H a v e w o a g u a r a n t e e f o r t h e c o r ­ r e c t n e s s o f t h e t r a n s l a t i o n ? T h e t r a n s l a t o r s a y s , “ N o t w i t h s t a n d i n g m y u t m o s t e n ­ d e a v o u r s , I w a s u n a b l e t o g e t a p r i n t e d c o p y o f t h e “ S m r i t i O h a n d r i k a ” i n S a n s c r i t, I w a s h e n c e o b l i g e d t o f u r n i s h m y s e l f w i t h s e v e r a l m a n u s c r i p t c o p i e s i n S a n s c r i t f r o m d i f f e r e n t q u a r t e r s , s u c h a s T a n g o r e , M a d r a s , a n d M y s o r e. T h e y w e r e , o f c o u r s e , f o u n d t o c o n t a i n s e v e r a l c l e r i c a l e r r o r s, a n d e x h i b i t e d i n s o m e i n s t a n c e s e v e n i n c o n s i s t e n t r e a d i n g s, 1. c o m p a r e d a l l t h e c o p i e s t o g e t h e r w i t h t h e a s s i s t a n c e o f l e a r n e d s l m s t r a s , a n d p r e p a r e d a t f i r s t a c o r r e c t m a n u s c r i p t c o p y , t r y i n g a t t h e s a m e t i m e t o r e c t i f y a l l t h a t a p p e a r e d t o m e t o b e . a p p a r e n t c l e r i c a l e r r o r s , a n d a d o p t i n g s u c h o f t h e r e a d i n g s a s w e r e f o u n d m o r e a g r e e a b l e t o t h e c o n t e x t . ” e d o n o t s e e t h a t t h i s s t a t e m e n t o f t h e t r a n s l a t o r i s o f a v e r y s a t i s f a c t o r y n a t u r e. W e k n o w n o t w h e t h e r t h e “ c l e r i c a l e r r o r s ” a n d “ i n c o n s i s t e n t r e a d i n g s ” h a v e r e l a t i o n t o s u b j e c t s i m p o r t a n t o r i m m a t e r i a l , a g r e e i n g o r c o n f l i c t i n g w i t h t h e a u t h o r i t i e s o f t h e s c h o o l o f w h i c h D a v a n n a B h u t w a s a f o l l o w e r. W o k n o w n o t w h o . t h e s e l e a r n e d S k a e t r a s a r e o f w h o s e a s s i s t a n c e t h e t r a n s l a t o r a v a i l e d h i m s e l f — w h e t h e r t h e y w e r e a c q u a i n t e d w i t h l a w , o r w h e t h e r t h e y r e a l l y u n d e r ­ s t o o d S a n s c r i t , a n d w e r e c o m p e t e n t t o o c c u p y a p l a c e i n a c o m m i t t e e c o n v e n e d f o r t h e p u r p o s e o f p r e p a r i n g a n e w c o p y o f t h e “ S m r i t i O h a n d r i k a . ” T h e t r a n s l a t i o n h a s n o t b e e n p r e p a r e d f r o m a n a u t h e n t i c , g e n u i n e , u n d o u b t e d c o p y , b u t f r o m a c o p y c o m p i l e d f r o m “ s e v e r a l , ” “ c o n t a i n i n g s e v e r a l c l e r i c a l e r r o r s , ”, a n d “ i n c o n s i s t e n t r e a d i n g s . ” W e i m a g i n e t h a t t h e t r a n s l a t o r m i g h t h a v e e a s i l y s a v e d h i m s e l f f r o m t h e s e o b s e r v a ­ t i o n s , h a d h e s o u g h t i n t h e G o v e r n m e n t c o l l e c t i o n s o f M a d r a s t r a n s l a t o r t o i n s e r t i n h i s t r a n s l a t i o n n o t o n l y t h o s e “ c l e r i c a l e r r o r s ” a n d “ i n c o n s i s t e n t r e a d i n g s / ’ i n o r d e r t h a t t h e p r a c t i ­ t i o n e r o r t h e j u d g e m i g h t h a v e a n o p p o r t u n i t y o f d e c i d i n g f o r h i m s e l f i n w h a t m a n n e r t h e s e “ c l e r i c a l e r r o r s ’ a n d ‘ " i n ­ c o n s i s t e n t r e a d i n g s ” o u g h t t o b e r e n d e r e d. T h e l e a r n e d t r a n s l a t o r h a s u n d e r t a k e n t h i s t a s k , a n d h a s n o d o u b t e x e c u t e d i t s a t i s f a c t o r i l y t o h i m s e l f. W e s h o u l d h a v e b e e n m o r e o b l i g e d t o h i m h a d l i e n o t s a v e d u s t h i s t r o u b l e ; a s i t i s , w e k n o w n o t w h a t i s t h e a u t h e n t i c t e x t o f “ D a v a r m a B l u r t , ” n o r h o w f a r t h e t e x t h a s b e e n a l t e r e d b y t h e i n d u s t r y o f t h e t r a n s l a t o r. W e h a v e c o n s i d e r e d i t o u r d u t y t o c a l l a t t e n t i o n t o t h i s w o r k a s w e f i n d i t d i f f e r s i n s o m a n y i m ­ p o r t a n t p a r t i c u l a r s f r o m t h e “ M i t a c s h a r a , ” a n d w e a r e a f r a i d i t w i l l l e a d t o v a r i o u s i n n o v a t i o n s i f t h e d o c t r i n e s w h i c h a c c o r d i n g t o t h e p r e s e n t t r a n s l a t i o n o f t h e “ S m r i t i C h a n d ­ r i k a ” a r e g e n u i n e , a r e n o t m i n u t e l y s c r u t i n i s e d. W e m u s t n o t i c e t w o o t h e r w o r k s , t h e “ D a t t a k a M i m a n s a , ” a n d “ D a t t a k a C h a n d r i k a , ” w h i c h a r e d e v o t e d t o t h e s u b j e c t o f a d o p t i o n. T h e f o r m e r i s t h e p r o d u c t i o n o f N a n d a P a n - d i t a , t h e a u t h o r o f a c o m m e n t a r y o n t h e “ M i t a c s h a r a . ” T h e l a t t e r w a s c o m p o s e d b y D e v a n n a B h u t , t h e a u t h o r o f t h e&#160;<a class="footnote-backref" href="#fnref:p49-2" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p51-1">
+<p>S m r i t i C h a n d r i k a . ”</p>
+<p>B o t h w e r e t r a n s l a t e d b y M r S u t h e r ­ l a n d.</p>
+<p>T h e d o c t r i n e s o f t h e s e b o o k s v a r y i n s o m e p o i n t s , b u t i t i s a s s e r t e d i n t h e j u d g m e n t o f t h e H i g h C o u r t o f M a d r a s, i n t h e g r e a t R a m n a d c a s e , t h a t “ w h e r e t h e y d i f f e r , a l m o s t a l l t h e s c h o o l s f o l l o w t h e ‘ D a t t a k a C h a n d r i k a ’ i n p r e f e r e n c e</p>
+<p>B u t s e e W. II. Maori. P r e f. t o t h e ‘ D a t t a k a M i m a n s a . ’ ” x y i i i . ; Ghintemani, P r e f . x x v i i,</p>
+<p>W e m a y c o n c l u d e t h a t t h o s e a r e</p>
+<p>r e c e i v e d</p>
+<p>a u t h o r i t i e s o n</p>
+<p>t h e</p>
+<p>s u b j e c t o f</p>
+<p>a d o p t i o n b y a l l t h e s c h o o ls.</p>
+<p>I t w o u l d , h o w e v e r , a p p e a r f r o m M r B o r r o d a i l e ’ s p r e f a c e t o t h e “ V y a v n h a r a M a y u k h a , ” t h a t i n&#160;<a class="footnote-backref" href="#fnref:p51-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p51-2">
+<p>8 2 7 , t h e p e r i o d o f t h e p u b l i c a t i o n o f h i s t r a n s l a t i o n , n e i t h e r o f t h e s e w o r k s e x i s t e d i n t h e o r i g i n a l i n t h e B o m b a y P r e s i ­ d e n c y ; t h a t i n c o n s e q u e n c e o f t h e p u n d i t s b e i n g u n a c q u a i n t e d w i t h t h e m t h e y f o l l o w e d t h e d o c t r i n e s o f t h e “ M a y u k h a ” o n b y M r , a f t e r w a r d s S i r G r a v e s H a u g h t o n, i t i s t h e o r i g i n a l s o u r c e o f l a w , u n f i t t e d , h o w e v e r , i u i t s e n t i r e t y t o b e f o llo w e d a t t h e p r e s e n t d a y. M a k i n g d u e a l l o w a n c e f o r t h e t i n c t u r e i m ­ p a r t e d t o i t s l e g a l d o c t r i n e s b y t h e r e l i g i o u s e l e m e n t w h i c h h a s i n f l u e n c e d o t h e r c o d e s a s w e l l a s t h e H i n d o o , w e c o n s i d e r t h a t i t s s t r i c t l e g a l p r i n c i p l e s w i l l , i n r e s p e c t o f j u s t i c e a n d e q u i t y, b o a r a f a v o u r a b l e c o m p a r i s o n w i t h a n y o t h e r c o d e o f l a w s o f s i m i l a r a n t i q u i t y. W e h a v e a b s t a i n e d f r o m r e f e r r i n g h e r e t o o t h e r a u t h o r i t i e s Those t o w h i c h w e h a v e w h i c h h a v e n o t b e e n t r a n s l a t e d . * a l l u d e d a r e o r i g i n a l w o r k s o f H i n d o o a u t h o r i t y , a c c e s s i b l e t o t h e E n g l i s h r e a d e r , r e f e r r e d t o d a i l y i n o u r c o u r t s , a n d w i t h t h e e x c e p t i o n o f t h e “ S m r i t i O h a n d r i k a , ” w h i c h i s b u t a r e c e n t p r o d u c t i o n , r e c e i v e d a s s a f e g u i d e s. S e v e r a l E u r o p e a n s h a v e w r i t t e n w o r k s o f a u t h o r i t y o n t h e s u b j e c t o f H i n d o o l a w. I n B e n g a l , S i r F r a n c i s M a c n a g h t e n, o n e o f t h e J u s t i c e s o f t h e S u p r e m e C o u r t o f C a l c u t t a , i n t h e y e a r&#160;<a class="footnote-backref" href="#fnref:p51-2" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p52-1">
+<p>8 2 4 , p u b l i s h e d a t r e a t i s e e n t i t l e d “ C o n s i d e r a t i o n s o n H i n d o o L a w , ” w h i c h e x h i b i t e d g r e a t r e s e a r c h , a n d a s i n c e r e d e s i r e t o a r r i v e a t a k n o w l e d g e o f i t s t r u e p r i n c i p l e s.</p>
+<p>I t m a y , h o w e v e r, h e r e g a r d e d m o r e</p>
+<p>a s e s s a y s a n d n o t e s t h a n a s a</p>
+<p>c o m ­ p l e t e t r e a t i s e o n t h e s u b j e c t o f</p>
+<p>H i n d o o l a w.</p>
+<p>M r W . A. M a c n a g h t e n , o f t h e B e n g a l c i v i l s e r v i c e , p u b l i s h e d a t r e a t i s e i n 1 8 2 8 , e n t i t l e d t h e “ P r i n c i p l e s a n d P r e c e d e n t s o f H in d o o L a w , ” i n t w o v o ls.</p>
+<p>T h i s i s a p r o d u c t i o n o f d e s e r v e d c e l e b r i t y; i t p o i n t s o u t t h e d i s t i n c t i o n b e t w e e n t h e B e n g a l , B e n a r e s , a n d M i t h i l a s c h o o ls , a n d h a s b e e n a l w a y s h e l d i n g r e a t e s t i m a t i o n.</p>
+<p>M r S u t h e r l a n d , t h e t r a n s l a t o r o f t h e “ D a t t a k a M i r n a n s a, a n d t h e “ D a t t a k a O h a n d r i k a , ” p u b l i s h e d a s y n o p s i s o n t h e s u b j e c t o f a d o p t i o n , b u t i t i s g r e a t l y t o h e l a m e n t e d t h a t t h a t g e n t l e m a n d i d n o t e m p l o y h i s k n o w l e d g e i n c o m p o s i n g a n o r i g i n a l t r e a t i s e o n t h e s u b j e c t . *</p>
+<p>♦ Sec nn enumeration of them, post, p, lix., “ Sources of the Law." t w e e n t h e B e n a r e s a n d B e n g a l s c h o o l s , a n d , i f f o r n o o t h e r r e a s o n , f o r t h a t a l o n e , w o u l d m e r i t t h e a t t e n t i o n o f t h e s t u d e n t. S i r T h o m a s S t r a n g e , C h i e f - J u s t i c e o f t h e S u p r e m o C o u r t o f M a d r a s , w a s t h e f i r s t E n g l i s h w r i t e r w h o p u b l i s h e d a n o r i g i n a l t r e a t i s e o n t h e s u b j e c t o f H i n d o o l a w. I f w e c o n s i d e r t h e f e w s o u r c e s t o w h i c h h o h a d a c c e s s , t h e c h a o s o f c o n f u ­ s i o n i n w h i c h t h e p e c u l i a r s t y l e o f H i n d o o l e g a l w r i t e r s e n ­ v e l o p t h e i r m e a n i n g , t h e f e w o r i g i n a l a u t h o r i t i e s a t t h a t t i m e t r a n s l a t e d , h i s o w n i g n o r a n c e o f t h e c o u n t r y l a n g u a g e s , w e c a n n o t b u t b e s t r u c k w i t h a d m i r a t i o n a t t h e c l e a r n e s s a n d p e r s p i c u i t y w h i c h h e h a s s u c c e e d e d i n i m p a r t i n g t o h i s w o r k. I n t h e w o r d s o f a w e l l - k n o w n w r i t e r , h e f o u n d h e r a c o l d s t a t u e , a n d b r e a t h e d i n t o h e r l i f e a n d v i g o u r. G - la d a s w e a r o t o p a y t h i s t r i b u t e t o t h e i n d u s t r y o f t h i s g r e a t w r i t e r , w e h a v e b e e n c o m p e l l e d i n t h e c o u r s e o f t h e f o l l o w i n g w o r k d i f f e r c e r t a i n p a r t i c u l a r s f r o m h i s v i e w s , b u t i t i e x p r e s s i n g o u r o w n , w e d o s o w i t h d i f f i d e n c e. M r J u s t i c e S t r a n g e , l a t e o f t h e H i g h C o u r t o f M a d r a s , h a s w o r t h i l y f o l l o w e d i n h i s f a t h e r ’ s f o o t s t e p s. H e i s t h e a u t h o r o f a m a n u a l o n H i n d o o l a w , w h i c h w a s h e l d i n t h e h i g h e s t r e v e r e n c e i n t h e M a d r a s P r e s i d e n c y u n t i l t h e a m a l g a m a t i o n o f t h e C o u r t s. B u t s i n c e t h e n i t h a s d e c l i n e d i n a u t h o r i t y . W c d o n o t a g r e e w i t h t h o s e w h o c o n s i d e r t h i s w o r k t o b o o f n o m e r i t. O n t h e c o n t r a r y , w e a r e o f o p i n i o n t h a t i t p o s s e s s e s m u c h. i s t r u e i t c o n t a i n s a f e w e r r o r s , h u t t h e s e m i g h t e a s i l y b e r e m o v e d i n a s u b s e q u e n t e d i t i o n. B u t t h o s e , t o w h i c h a n y j u d g e , w h a t e v e r b e h i s l e a r n i n g a n d a b i l i t y i s l i a b l e , f o r m n o g r o u n d s f o r t h e v i o l a t i o n o f t h e r u l e s o f p r o p r i e t y o r f o r t h a t w a n t o f g o o d t a s t e w h i c h h a s b e e n e x h i b i t e d i n t h e w h o l e s a l e c o n d e m n a t i o n o f t h i s w o r k. F r o m M r J u s t i c e S t r a n g e ’s w r i t ­ i n g s w e a r c l e d t o i n f e r t h a t h e w a s d e e p l y i m b u e d w i t h t h e p r i n c i p l e s o f H i n d o o l a w , d e r i v e d f r o m t h e i r o r i g i n a l s o u r c e , a s t h e y w o u l d b e a d m i n i s t e r e d i n a p r i m e v a l s t a t e o f g r e s s i o n. I t i s i n t h i s s p i r i t , w e t h i n k , t h a t t h e l e g i s l a t u r e i n t e n d e d , w h e n s e c u r i n g t P t h e H i n d o o s t h e e n j o y m e n t o f t h e i r l o w s , t h a t t h e l a w s h o u l d b e a d m i n i s t e r e d. D o u b t l e s s , i n m a n y r e s p e c t s t h e H i n d o o l a w , l i k e o t h e r s y s t e m s , i s c h i l d i s h, s e n s e l e s s , o r p u r p o s e l e s s ; h u t w h e r e t h e s e d e f e c t s e x i s t , r e f o r ­ m a t i o n s h o u l d c o m e f r o m t h e L e g i s l a t u r e , n o t f r o m t h e B e n c h. W h e n t h e B e n c h a r r o g a t e s t o i t s e l f t h e p o w e r o f s e t t i n g a s i d e t h e l a w , w o c o n s i d e r i t t h e n a s s u m e s a j u r i s d i c t i o n w h i c h w a s n o t c o n f e r r e d u p o n i t. I t m a y b e v e r y w e l l , i n o b j e c t i o n t o M r S t r a n g e ’s v i e w s , t o o b s e r v e , t h e y a r e o p p o s e d t o t h e e x i s t i n g s t a t e o f t h i n g s . S u c h a n o b s e r v a t i o n m a y b e j u s t , b u t i f t h e l a w s a y s o t h e r w i s e , s u r e l y t h e w r i t e r w h o e n u n c i a t e s t h e l a w i s n o t i n e r r o r. T h e L e g i s l a t u r e m a y h e c a l l e d u p o n t o i n t e r f e r e , a n d p e r h a p s i f t h e w h o l e H i n d o o l a w w o r e p l a c e d i n t h e l e g i s l a t i v e c r u c i b l e a n d r e c a s t , a m o r e s a t i s f a c t o r y r e s u l t m i g h t e n s u e t h a n t h e u n c e r t a i n t y w h i c h e x i s t s a t p r e s e n t. W h a t e v e r m a y h a v e b e e n t h e d e m e r i t s o f M r J . S t r a n g e a n d h i s s y s t e m, t h e p u b l i c h a v e t h e s a t i s f a c t i o n o f k n o w i n g t h a t t h e p r i n c i p l e s o f t h e H i n d o o l a w , w h e t h e r r i g h t l y o r w r o n g l y e n u n c i a t e d , h a d a c h a n c e o f b e i n g u n i f o r m l y a d m i n i s t e r e d. B u t a t p r e s e n t t h e p u b l i c k n o w n o t u p o n w h a t p r i n c i p l e s t o p r o c e e d — c h a n g e o f a d m i n i s t r a t i o n h a s p r o d u c e d s u c h a d e s i r e t o d e m o l i s h o l d t h i n g s a n d t o b u i l d u p n e w , t h a t t h e y k n o w n o t w h a t i m a g e t h e y a r e t o w o r s h i p. A f t e r t h i s T r e a t i s e h a d b e e n p r i n t e d w e r e c e i v e d t w o b o o k s p u b l i s h e d l a s t y e a r , o n e b y M r R e g i n a l d T h o m s o n , P l e a d e r o f t h e Z i l l a h C o u r t o f T i n n e v e l l y , w h i c h i s b a s e d o n t h e p l a n o f M r J u s t i c e S t r a n g e ’s M a n u a l , a u d p r o f e s s i n g t o a v o i d t h e e r r o r s i n t o w h i c h h e h a d f a l l e n. T h e o t h e r i s e n t i t l e d “ A D i g e s t o f H i n d o o L a w / ’ f r o m t h e r e p l i e s o f t h e S h a s t r a a o f t h e B o m b a y P r e s i d e n c y , b y M r W e n t o f t h e B o m b a y C i v i l S e r v i c e , a n d P r o f e s s o r B i d d e r : t h e l a t t e r a w o r k u n d e r t a k e n b y a u t h o r i t y , a n d o n e w h i c h w e - h a v e n o d o u b t w i l l b e f o u n d e x t r e m e l y u s e f u l. I t h a s b e e n t h e c u s t o m , w e m a y s a y a t i m e - h o n o u r e d T h e P u n d i t s h a v e b o r n e m o s t p a t i e n t l y t h e a b u s e s o o f t e n h e a p e d u p o n t h e m ; t h e i r p a t i e n c e , a n d t h e c i r c u m s t a n c e o f no d e f e n c e h a v i n g b e e n p u t f o r w a r d , m i g h t l e a d t o t h e c o n c l u s i o n t h a t t h e y a d m i t t h e j u s t i c e o f t i r e i m p e a c h ­ m e n t. t h e y u n d e r s t o o d t h e l a n g u a g e o f t h e i r t r a - d u e e r s s o m e g r o u n d m i g h t e x i s t t o j u s t i f y t h i s o p i n i o n; b u t a s t h e P u n d i t s u n d e r s t o o d n o l a n g u a g e e x c e p t t h e i r o w n a n d S a n s c r i t , t h e y a r o i n a b l i s s f u l s t a t e o f i g n o r a n c e o f w h a t h a s b e e n s a i d b e h i n d t h e i r b a c k s. L a w y e r s s o m e t i m e s d i f f e r w i t h r e s p e c t t o ; n o a p p l i c a t i o n o f t h e l a w t o t h e s a m e s t a t e o f f a c t s. E v e n j u d g e s d i s a g r e e a s w e l l a s p r a c t i t i o n e r s. R e a s o n s a r e s o m e t i m e s g i v e n w h i c h a r e u n s o u n d ; c o n f l i c t i n g o p i n i o n s a r e f r e q u e n t l y o f f e r e d u p o n s i m i l a r s u b j e c t s. W o u l d a n y E n g l i s h ­ m a n b e j u s t i f i e d i n s a y i n g , t h a t u n d e r a l l t h e s e c i r c u m s t a n c e s h e c o u l d o n l y c o n c l u d e t h a t E n g l i s h b a r r i s t e r s a n d E n g l i s h j u d g e s w e r e c o r r u p t , i g n o r a n t , a n d i m b e c i l e. T h e P u n d i t h a s a s h o r t q u e s t i o n p u t t o h i m , e i t h e r w r i t t e n o r v e r b a l , r e ­ q u i r i n g h i m t o s t a t e t h e l a w o n t h e f a c t s s e t f o r t h. I l i s r e p l y i s e q u a l l y c o n c i s e , a n d c o n t a i n s m a n y c a s e s r e f e r e n c e t o h i s a u t h o r i t y : p e r h a p s t h e a n s w e r m a y b o e r r o n e o u s. D o e s a n E n g l i s h b a r r i s t e r a l w a y s g i v e a c o r r e c t o p i n i o n ? a n d b e c a u s e t i r e a n s w e r m a y h a p p e n t o b e e r r o n e o u s , i f b e be n e i t h e r i g n o r a n t n o r i m b e c i l e , i s t h e r e s u f f i c i e n t m o u n d L e t ns test o u r s e l v e s t o c o n c l u d e t h a t h e m u s t b e c o r r u p t ? b y t h i s s t a n d a r d , a n d w e s h o u l d not s t a n d s o h i g h i n o u r o w n e s t i m a t i o n a s w e d o a t p r e s e n t. A m o n g s t t h e t h o u s a n d s o f P u n d i t s w h o h a v e h e l d o f f i c e i n I n d i a , n o d o u b t t h o u s a n d s o f e r r o n e o u s o p i n i o n s h a v e b e e n g i v e n. I f t h e o p i n i o n s o f a s i m i l a r n u m b e r o f E n g l i s h l a w y e r s w e r e e x a m i n e d , w o u l d t h e r a t i o o f e r r o r b e l e s s ? We d o u b t it. I t w a s t o o m u c h t o e x p e c t p e r f e c t i o n f r o m t h e P u n d i t s , a l t h o u g h w e m a y c o m p l a c e n t l y c o n c lu d e t h a t w e p o s s e s s t h a t q u a l i t y o u r s e l v e s ; a n d m u c h a s t h e P u n d i t s h a v e b e e n a b u s e d , w e o b s e r v e f r o m t h e B o m ­ b a y D i g e s t , t h a t t h e J u d g e s o f t h e H i g h C o u r t a n d t h e Govt o o r i g i n a l s o u r c e s o f l a w , t h e g r e a t e r p o r t i o n s o f w h i c h , f o r t h e w a n t o f t r a n s l a t i o n , a r e i n a c c e s s i b l e t o o n e w h o i s m e r e l y a n E n g l i s h s c h o l a r. I n t e r w o v e n a s t h e i r l a w i s w i t h t h e i r r e l i g i o n, t h e P u n d i t s w o u l d u n d e r s t a n d i t s a p p l i c a t i o n m o r e c l e a r l y a n d m o r e r e a d i l y t h a n a n y o n e w h o h a d b u t a s l i g h t k n o w l e d g e, i f a n y a t a l l , o f H i n d o o r e l i g i o u s t e n e t s o r c e r e m o n i e s. T h e y w e r e , t h e r e f o r e , b e t t e r q u a l i f i e d t o g i v e a n o p i n i o n t h a n m e n i g n o r a n t o f t h e i r l a n g u a g e , a n d u n a c q u a i n t e d w i t h t h e i r r e ­ l i g i o u s t e n e t s a n d c e r e m o n i e s , w h o s e k n o w l e d g e w a s c o n f i n e d t o h a l f a d o z e n b o o k s n o t c o n t a i n i n g a n y t h i n g t h a t h a d b e e n w r i t t e n u p o n t h e s u b j e c t , s u b m i t t e d f o r t h e i r c o n s i d e r a t i o n , o r p r o f e s s i n g t o c l e a r u p a n y d i f f i c u l t y t h a t m i g h t a r i s e, A m o n g t h e P u n d i t s , a s a m o n g e v e r y o t h e r c l a s s o f m e n , t h e r e h a v e b e e n s o m e c o r r u p t , s o m e i g n o r a n t , a n d s o m e i m b e c i l e ; b u t h o w i n d i g n a n t w o u l d a n E n g l i s h m a n i n I n d i a f e e l i f h e w e r e i n f o r m e d t h a t b e c a u s e t h e r e w e r e s o m e o f h i s c o u n t r y m e n c o r r u p t , i g n o r a n t , a n d i m b e c i l e , t h e n a t i v e s o f t h e c o u n t r y c o n s i d e r e d a l l E n g l i s h m e n t o h e o f t h a t s t a m p. S o f a r f r o m c o n s i d e r i n g - t h e r e p r o a c h c a s t u p o n t h e P u n d i t s t o b e w e l l d e s e r v e d , w e t h i n k t h a t i t w o u l d b e b e t t e r i f t h e J u d g e s o f t h e H i g h C o u r t s o f M a d r a s a n d C a l c u t t a w e r e t o a d v i s e t h e i r r e s p e c t i v e g o v e r n m e n t s t o f o l l o w t h e e x a m p l e o f t h e B o m b a y P r e s i d e n c y. S i n c e t h e p e r i o d w h e n S i r F r a n c i s M a c n a g h t c n , M r W . H. M a c n a g h t e u , a n d S i r T h o m a s S t r a n g e w r o t e , t h e l a w h a s u n d e r ­ g o n e s u c h g r e a t c h a n g e s i n t h e c o n s t r u c t i o n p l a c e d u p o n i t s s u b s t a n t i v e p a r t s , t h a t t h e n e c e s s i t y f o r a w o r k t r e a t i n g o f t h e l a w a s u n d e r s t o o d a t t h e p r e s e n t d a y h a s a r i s e n. M r J u s t i c e S t r a n g e ’s M a n u a l , s m a l l a s i t w a s , s e e m e d , i n t h e p l e n i t u d e o f i t s f a m e , t o s u p p l y t h e r e q u i r e m e n t s t o a l i m i t e d e x t e n t. B u t s i n c e t h e s u p e r s t r u c t u r e e r e c t e d b y M r S t r a n g e h a s b e e n s h a k e n t d i t s f o u n d a t i o n , n o w o r k c a l c u l a t e d t o m e e t t h e r e q u i r e m e n t s o f t h e p u b l i c o n a c o m p l e t e s c a l e , b r i n g i n g - d o w n t h e l a w t o t h e p r e s e n t t i m e , h a s b e e n p u b l i s h e d. T h e o f I n d i a , a n d t h e i r L o r d s h i p s o f t h e J u d i c i a l C o m m i t t e e o f t h e P r i v y C o u n c i l. I n m a k i n g a s e l e c t i o n t h e t a s k w a s o f c o u r s e v e r y l a b o r i o u s , o c c u p y i n g s o m e y e a r s , a n d o n s o m e f e w p o i n t s h e s a w o c c a s i o n t o d i f f e r f r o m o p i n i o n s r e c o r d e d m e l a b o r a t e a n d w e l l - c o n s i d e r e d j u d g m e n t s o f j u d g e s o f a c k n o w l e d g e d l e a r n i n g. W h e r e h e h a s d o n e s o , h e h a s g i v e n h i s r e a s o n s w i t h d e f e r e n c e a n d r e s p e c t , a n d i t w i l l b e f o r t h e r e a d e r t o d e t e r m i n e w h e t h e r h o h a s b e e n j u s t i f i e d i n t h e v i e w h e h a s t a k e n o r n o t. T h e a u t h o r h a s d e e m e d i t a d v i s a b l e t o q u o t e t h e j u d g m e n t s o f t h e H i g h C o u r t s a n d P r i v y C o u n ­ c i l a t g r e a t e r l e n g t h t h a n h e w o u l d h a v e d o n e h a d h e n o t r e a s o n t o b e l i e v e t h a t t h e r e p o r t s o f o n e p r e s i d e n c y a r e n o t u s u a l l y i n c i r c u l a t i o n i n a n o t h e r. S t u d e n t s , m o r e o v e r , c a n ­ n o t b e e x p e c t e d t o b e s u p p l i e d w i t h t h e r e p o r t s , a n d m a n y o f t h e p o o r e r c l a s s e s o f p r a c t i t i o n e r s i n t h e M o f u s s i l a r e u n a b l e t o p r o c u r e t h e m. T h e a u t h o r h a s h a d g r e a t d i f f i c u l t y t o e n ­ c o u n t e r , i n o b t a i n i n g t h e r e p o r t s o f t h e v a r i o u s P r e s i d e n c i e s. H e w a s u n d e r t h e i m p r e s s i o n t h a t h e c o u l d h a v e h a d a c c e s s t o t h e r e p o r t s o f a l l t h e P r e s i d e n c i e s d o w n t o t h e p r e s e n t d a y i n o n e o r o t h e r o f t h e p u b l i c l i b r a r i e s i n L o n d o n , b u t h e h a s b e e n d i s a p p o i n t e d, l l a d h e b e e n a b l e t o c o n s u l t t h e j u d g m e n t s o f t h e v a r i o u s C o u r t s f r o m t h e e a r l i e s t p e r i o d , t h i s w o r k w o u l d h a v e l e f t b i s h a n d s w i t h g r e a t e r s a t i s f a c t i o n t o h i m s e l f. h a s c o n f i n e d h i m s e l f i n t h e p r e s e n t c o m p i l a t i o n t o t h e L a w o f I n h e r i t a n c e , a n d t h e v a r i o u s s u b j e c t s a r i s i n g out o f a n d c o n n e c t e d w i t h i t ; r e s e r v i n g f o r s e p a r a t e p u b l i c a t i o n , a t a f u t u r e p e r i o d , t h e H i n d o o L a w o f C o n t r a c t. T h e a u t h o r h a s f o u n d m u c h d i f f i c u l t y i n a d o p t i n g a n y c l e a r a n d i n t e l l i g i b l e o r s y s t e m a t i c p r i n c i p l e i n s p e l l i n g H i n d o o p r o p e r n a m e s. I n n o w o r k o n H i n d o o l a w w h i c h h e l i a s p e r ­ u s e d h a s h o f o u n d a n y u n i f o r m i t y a d o p t e d , a n d a l m o s t a l l w r i t e r s s p e l l t h e s a m e n a m e s d i f f e r e n t l y. I n s o m e i n s t a n c e s t h e a u t h o r h a s f o l l o w e d p r e v i o u s w r i t e r s , w h i l s t i n o t h e r s , i n o r d e r t o c o n v e y t h e c o r r e c t p r o n u n c i a t i o n t o t h e s t u d e n t , l i e d e p a r t m e n t o f t h e I n d i a o f f i c e ; a n d t o D r H a l l , t h e l e a r n e d l i b r a r i a n , a n d M r G e o r g e M i l l e r , - s u b - l i b r a r i a n a t t h e E a s t I n d i a l i b r a r y , f o r t h e c o u r t e s y w i t h w h i c h t h e y a f f o r d e d h i m a c c e s s t o w o r k s w h i c h w e r e n o t o t h e r w i s e p r o c u r a b l e.&#160;<a class="footnote-backref" href="#fnref:p52-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p58-1">
+<p>E ssex Court, Tsam.K,</p>
+<p>Januar,/ 1, 1868.&#160;<a class="footnote-backref" href="#fnref:p58-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p61-1">
+<p>M i t h i l a — i n h e r i t a n c e , h o w e v e r , b e i n g s t i l l e x c e p t e d.</p>
+<p>L o o k i n g t o w e s t a n d s o u t h o f I n d i a , t h e m a i n d i s t i n c t i o n b e t w e e n t h e B e n a r e s , M a h r a t t a , a n d D r a v a d a s c h o o l s i s i n f a c t r a t h e r a p r e f e r e n c e s h o w n b y e a c h r e s p e c t i v e l y f o r s o m e p a r t i c u l a r w o r k a s t h e i r a u t h o r i t y o f l a w , t h a n a n y r e a l o r i m ­ p o r t a n t d i f f e r e n c e o f d o c t r i n e.</p>
+<p>I n a l l w e s t e r n a n d s o u t h e r n s c h o o l s t h e p r e v a i l i n g a u t h o r i t y i s t h e a l m o s t u n i v e r s a l MitaJcsham; a n d a l t h o u g h t h e M a h - r a t t a s m a y p r e f e r t h e Mayukha t o t h e Madhaviya, a n d t h e c o n t r a r y m a y b e t h e c a s e i n t h e K a r n a t a c o u n t r y , w h i l s t i n o t h e r d i s t r i c t s o t h e r t r e a t i s e s . a r [Skt.] r e f e r r e d t o ; s t i l l t h e l a w i t s e l f , e v e n i n r e g a r d t o i n h e r i t a n c e , i s e s s e n t i a l l y t h e s a m e t h r o u g h o u t s o u t h e r n I n d i a,</p>
+<p>W e h a v e r e f e r r e d i r r t h e i n t r o ­ d u c t i o n t o t h e e x t e n t a n d s i t u a t i o n o f t h e d i s t r i c t s w h e r e t h e d o c t r i n e s o f t h e s e v e r a l s c h o o l s a r e c u r r e n t.</p>
+<p>e s h a l l h e r o m o r e p a r t i c u l a r l y d e f i n e t h e l i m i t s o f t h o s e s c h o o l s ; h a v i n g e n d e a v o u r e d t o d e l i n e a t e</p>
+<p>t h e m w i t h a s m u c h a c c u r a c y a s p r a c t i c a b l e i n t h e m a p p r e f i x e d t o t h i s w o r k,</p>
+<p>w h i c h m a y b e f o u n d u s e f u l , a n d w i l l n o d o u b t s e r v e a l l o r d i n a r y p u r ­ p o s e s. T h e G a u m a o r B e n g a l s c h o o l o f l a w p r e v a i l s o v e r t h e p r o ­ v i n c e o f B e n g a l p r o p e r , a n d i s c o - e x t e n s i v e w i t h t h e B e n g a l i l a n g u a g e. T h e M i t h i l a s c h o o l i n c l u d e s N o r t h B e h a r o r T i r h o o t. T h e B e n a r e s s c h o o l p r e v a i l s i n t h e c i t y a n d p r o v i n c e o f t h a t n a m e , a n d i s t h e s c h o o l o f M i d d l e I n d i a.</p>
+<p>T h e d o c t r i n e o f t h i s s c h o o l i s c u r r e n t i n O r i s s a , a n d e x t e n d s f r o m M i d n a - p o r e t o t h e m o u t h o f t h e H o o g h l y , a n d t h e n c e t o C i c a c o l e. T h e M a h a r a s h t r a s c h o o l g o v e r n s t h e l a w i n t h e M a h r a t t a c o u n t r y.</p>
+<p>T h e s o u t h l i m i t o f t h a t c o u n t r y p a s s e s f r o m G o a t h r o u g h</p>
+<p>f x o l a p o o r e , a n d I J i d r t o C h a n d r a ; t h e e a s t e r n l i n e f o l l o w s t h e W a r d a r i v e r t o t h e I n j a d r i o r S a t p o o r a H i l l s s o u t h o f t h e N e r b u d d a , a n d w h i c h f o r m i t s n o r t h e r n l i m i t a s f a r w e s t a s N a n d o d.</p>
+<p>T h e w e s t e r n b o u n d a r y m a y b e m a r k e d&#160;<a class="footnote-backref" href="#fnref:p61-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p63-1">
+<p>It, muefc be observed that many Smritis are quoted by legal writers, which are no longer extant.</p>
+<p>It is said to be the opinion of the Brahmins that, with the exception of Menu, the entire work of no one of those sages has come down to the present time, Col. Dig. vol. i. p. 454, Mori. Dig. cxciv. S o m e w o r k s c o n n e c t e d w i t h l a w b y Vyasa, t h e r e p u t e d a u t h o r o f t h e Furanas. T h e j o i n t w o r k o f Sankha a n d Likhita. A T r e a t i s e i n v e r s e b y Daksha. A T r e a t i s e i n p r o s e b y Gautama. A n a b r i d g m e n t i n v e r s e o n p e n a n c e a n d e x p i a t i o n b y Bata­ ta,pa. A w o r k i n p r o s e m i x e d w i t h v e r s e b y Vasishta. Mr Morley s a y s , t h a t t h e Smritis a r e m o s t l y o f s m a l l e x ­ t e n t , r e l a t i n g t o o b s e r v a n c e s a n d c e r e m o n i e s , a n d o n l y i n c i ­ T h e Smritis w h i c h a r e r e c e i v e d d e n t a l l y t o u c h i n g u p o n l a w. i n c o m m o n b y a l l t h e s c h o o l s , a r e n o l o n g e r final a u t h o r i t i e s. Vrihaspati s a y s , “ A d e c i s i o n m u s t n o t h e m a d e b y h a v i n g r e c o u r s e t o t h e l e t t e r o f w r i t t e n c o d e s , s i n c e , i f n o d e c i s i o n w e r e m a d e a c c o r d i n g t o t h e r e a s o n o f t h e l a w , ( o r i m m e m o r i a l u s a g e , ) t h e r e m i g h t b e a f a i l u r e o f j u s t i c e , ” 2 Coleh. Dig. 1 2 8, T h e Mamma Dharma Shastra i t s e l f i s i n d e e d n o w&#160;<a class="footnote-backref" href="#fnref:p63-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p64-1">
+<p>d E d. r e g a r d e d a s a w o r k t o b e r e s p e c t e d r a t h e r t h a n i n m o d e r n t i m e s t o b e i m p l i e i t y f o l l o w e d , X Stra. II. L. Pref. x i i i.</p>
+<p>F o r final a u t h o r i t y , t h e n , i n d e c i d i n g q u e s t i o n s o f l a w , r e c o u r s e m u s t b e h a d t o t h e c o m m e n t a r i e s a n d d i g e s t s , Mori. Dig. c c i.</p>
+<p>Commentaries.— T h e c o m m e n t a r i e s w h i c h f o r m t h e s e c o n d g r e a t a u t h o r i t y o f H i n d o o l a w , s o m e a r c m e r e l y e x p l a n a t o r y o f t h e t e x t , w h i l e o t h e r s a r e r e g a r d e d a s f i n a l a u t h o r i t i e s ; a n d t h e s e l a t t e r , t o g e t h e r w i t h t h e D i g e s t s , t h e t h i r d c l a s s o f l a w b o o k s , a r e t h e i m m e d i a t e a u t h o r i t i e s f o r t h e o p i n i o n s o f l a w y e r s i n t h e r e s p e c t i v e s c h o o l s w h e r e t h e d o c t r i n e s t h e y u p h o l d m a y p r e v a i l , Mori. Dig. c c i.</p>
+<p>M a n y o f t h e c o m m e n t a r i e s o n t h e Smritis, t h o s e f o r i n s t a n c e o n Menu’s Institutes, w h i c h a r e m e r e l y e x p l a n a t o r y o f t h e t e x t — a r e n o t c o n s i d e r e d t o b e f i n a l a u t h o r i t i e s a n y m o r e t h a n t h e Smritis t h e m s e l v e s ; b u t o t h e r s a g a i n , w h i c h b y t h e i n t r o d u c t i o n o f q u o t a t i o n s f r o m o t h e r w r i t e r s , a n d b y i n t e r p r e t i n g a n d e n l a r g i n g o n t h e m e a n i n g o f&#160;<a class="footnote-backref" href="#fnref:p64-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p72-1">
+<p>a d h e r o d t 0 i n B e n g a l a n d i n S o u t h e r n I n d i a , w h i l e t h e f o r m e r i s r e l i e d o n i n t h e M i t h i l a a n d B e n a r e s s c h o o ls Mori. Big. c e x x i . ; 2 Mad. II. C. It. 2 1 4 ; ) Sir C. Scotland, C. J. s a y s , n e a r l y a l l t h e s c h o o ls f o l l o w t h e l a t t e r i n p r e f e r e n c e t o t h e f o r m e r , w h e r e t h e y d i f f e r , boo post, p. 19.</p>
+<p>li dayudha c o m p o s e d t h e Nyaya Sarvemn, t h e Brahmana Sarvaswa a n d Pandiia Sarvaswa, a n d o t h e r t r a c t s o n t h e a d m i n i s t r a t i o n o f j u s t i c e a n d d u t i e s o f c a s t e.</p>
+<p>Lakshmidhara w r o t e a t r e a t i s e o n t h e a d m i n i s t r a t i o n o f j u s t i c e , a n d a l s o a d i g e s t c a l l e d Kalpatarn. Narasinhn, s o n o f Bamackandm w r o t e t h e Govindamava a n d o t h e r l a w t r a c t s.</p>
+<p>Jitendriya i s c i t e d i n Mitaeshara a n d b y Jaganmtlia Tarkapanchanana. T h e Vivadamam Setu,</p>
+<p>Vivada Sararnava,</p>
+<p>t h e</p>
+<p>a n d t h e l ivada Bkanyarnava o f Jagannatha Tarkapanchanana t r a n s l a t e d b y Golcbwoh:, a n d c o m m o n l y c i t e d a s t h e D i g e s t, h a v e b e e n c o m p i l e d s i n c e t h e e s t a b l i s h m e n t o f t h e B r i t i s h i n I n d i a u n d e r t h e a u s p i c e s o f Warren Hastings a n d Sir William Jones. T h o s e t h r e e d i g e s t s a r e c o m m e n t e d u p o n a n d d e s c r i b e d b y Mr Morley, 1 Big. e c x v i i . - c c x x i. W e m a y r e f e r t o t h e Vyatmtbxratrumuda b y Sri Lakshmi I arayana Nyayalankara.</p>
+<p>I t i s a c a t e c h i s m i n t h e v e r n a c u l a r&#160;<a class="footnote-backref" href="#fnref:p72-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="on-marriage.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. ON MARRIAGE">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. ON MARRIAGE
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

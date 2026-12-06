@@ -1,0 +1,835 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-ic-240431-text/wide-and-diffusive.html">
+<link rel="prev" href="buddha.html">
+<link rel="next" href="../lib-ic-240769-text/index.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=0342bceaf1"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>9. WIDE AND DIFFUSIVE - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#91-wide-and-diffusive" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+9. WIDE AND DIFFUSIVE
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Trubner's Oriental Series. II: Texts From the Buddhist Canon, Commonly Known as Dhammapada (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introductory-remarks.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTORY REMARKS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dhammapada.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. DHAMMAPADA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="simple-faith.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. SIMPLE FAITH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. SECTION VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="twin-verses.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. TWIN VERSES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-thousands.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE THOUSANDS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-xviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. SECTION XVIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="old-age.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. OLD AGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="buddha.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. BUDDHA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+9. WIDE AND DIFFUSIVE
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="wide-and-diffusive.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+9. WIDE AND DIFFUSIVE
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#91-wide-and-diffusive" class="md-nav__link">
+<span class="md-ellipsis">
+9.1 WIDE AND DIFFUSIVE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#91-wide-and-diffusive" class="md-nav__link">
+<span class="md-ellipsis">
+9.1 WIDE AND DIFFUSIVE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-9-wide-and-diffusive">Chapter 9: WIDE AND DIFFUSIVE<a class="headerlink" href="#chapter-9-wide-and-diffusive" title="Permanent link">&para;</a></h1>
+<h2 id="91-wide-and-diffusive">9.1 WIDE AND DIFFUSIVE<a class="headerlink" href="#91-wide-and-diffusive" title="Permanent link">&para;</a></h2>
+<p>Lord added these stanzas :~—</p>
+<p>,f A man ought to recollect and consider at every meal to exercise self-control, and thus avoid those a,ches and pains to which wo are constantly liable; b y allowing time for biking food, he causes his life to be prolonged.”</p>
+<p>On hearing these verses, the king was so gratified that he ordered his chief cook to remember them, and to recite them in his presence before and after every meal. doing thus the , king was able to restrain himself, and gradually recovered his lightness of body and animal spirits, at which he was so rejoiced., that one day he went afoot to the place where Buddha, was, and coming into his presence he paid him homage.</p>
+<p>On the Lord requesting him to be seated, he inquired, “ Where, 0 king, are your horses and chariot, how is it that you have come here afoot ? ”</p>
+<p>On which the king answered with joy— “ By attending to what Buddha on a former occasion taught me, I have become light of body again, so that 1 find no difficulty whatever in walking as I have to the place where we are now assembled.</p>
+<p>Then Buddha addressed the king as follows:— “ Mah&amp;rfija! it is because men do not consider the impermanence of things in'the world that matters are as they are.</p>
+<p>They nourish and cherish their bodies and their appetites, not remembering even their own comfort (happiness) in so doing, and thus the man dies and Ids spirit departs, whilst bis body decavs in the tomb.</p>
+<p>The wise man nourishes his soul (spirit), the foolish man nourishes his body.</p>
+<p>If you can understand this, then you may prepare yourself to receive the sacred teaching (of my doctrine),” and then the Lord added these verses:—</p>
+<p>DHAMHAPADA. « H ow impermanent is m an ! lie grows old as the stalled ox, fat, and fleshy, and strong, b ut lie has no saving wisdom ; without thoug h a t:c anc death, and the perpetual troubles involved m them, thinking only of the body and its wants, and thus adding to his sorrows without prospect of escape But the wise m an understanding (the cause ° 7 sorrow, on this account lets his body go ; he destroys all thought (about it), he cuts off desire, and thus m aking "an end of all lustful appetites, he also puts an end to renewed birth. The king having heard these words and understood them, at once received enlightenment, and ^others wbo heard them in great numbers, arrived at the eye., o</p>
+<p>" ttal” acquiring supreme wisdom, men twi. effort they began to reason amongst themselves and st).</p>
+<p>m h M v,isaom is veiy brad: * m g * raw's bo'l, raid cramp raw’s limbs, oadirnoddM d pain without interval, and to beg ones food and ret,. - such scant supplies, all this is hard</p>
+<p>To persevere m the path (of duty) so as to avoid any fault (an) is hard.</p>
+<p>W hj then do we any longer consume away our life m the moun­ tain wilds ?</p>
+<p>Surely this course is not so agreeable as o return homo and establish our families, and marry wives and have children, and enjoy ourselves to the end of om days.”</p>
+<p>On this the seven men agreed to leave the moun tains, and so went on their way homeward.</p>
+<p>Now Buddha, knowing their case, and perceiving there was a possibility of their salvation, out of pity to them, knowing that their impatience in religious exemm^ wou ^ if allowed lo go on, end in their mm, transformed himscU</p>
+<p>WIDE AND DIFFUSIVE,</p>
+<p>137 into the appearance of a Shaman, and transporting him­ self to the midst of a narrow defile, met them as they came along.</p>
+<p>And then, he asked them, “ After so Jong a trial in searching for supreme wisdom, why are ye leaving (the mountains, and giving up the quest)?’’</p>
+<p>To which they replied, “ To gain wisdom (i.e., complete illumination, or Bodhi) is difficult.</p>
+<p>To attend diligently (in extirpating) the .root of sorrow and sin is difficult.</p>
+<p>To gc a-begging through the town, and receive scant charity, is hard. And to live here in the mountains, with no one to nourish us, in constant discomfort to the end of one’s days, this is un­ bearable ; afid we are therefore going home to engage in our worldly occupations and get wealth, and then when we are old we will give ourselves up to seek for supreme wisdom.” The Shaman replied, “ Stand still awhile, and listen to</p>
+<p>Man’s life is inconstant; a morning and an evening, art;.! it may be gone.</p>
+<p>Although the way of religion is hard, yet it is but the sorrow first which leads to the joy which follows. To live in the world1 is also bard ; through endless ages; to have the cares of wife and child, without interval of rest.</p>
+<p>To live in community, and to take the vows of equality in all earthly goods, looking forward to and anticipating future happiness without interval of sorrow, this is difficult.</p>
+<p>The present life is but a scene of constant struggle against disease and hurts; wherever there is bodily existence, there is pain and sorrow. only who has faith, and lives religiously (observing the moral rules), his heart intent on gaining supreme wisdom, with no interval of carelessness or remission of duty, to him alone there is an end, an eternal end, of misery.” On this the Shaman resumed the glorious appearance of Buddha, and spake these stanzas:— “ To aim at supreme wisdom and to give up sin is hard ; but to live in the world as a worldly<sup id="fnref:p155-1"><a class="footnote-ref" href="#fn:p155-1">1</a></sup> man is also hard. 1</p>
+<p>To dwell in a religious com­ munity on terms of perfect equality as to worldly goods is difficult; but difficult beyond comparison is the possession of worldly goods (or, ‘ it is diffi­ cult not to transgress in having such goods’). beg one’s food as a. mendicant is hard, but what can a man do who does not restrain himself ? perseverance the duty becomes natural, and in the end there is no desire to have it otherwise.</p>
+<p>Hav­ ing faith, then'duty is easily accomplished.; from following in the path of duty (i.e., moral duty) a man greatly enriches himself, and from this, more­ over, it results that where ver he is, by whomsoever seen, he is respected (cherished),</p>
+<p>Bitting alone, occupying one place for sleep, ceaselessly pursuing one line of conduct (walk, or action), jealously guarding one upright (or correct) state of mind, there will be of necessity joy to such a man (though) living in the forest.” On hearing these words the seven mendicants, filled with shame on account; of their behaviour, bowed them­ selves, down at the Lord’s feet, and returning to the mountain wilds, and continuing to guard “ one perfect heart,” they attained supreme wisdom, and became Bfthats.<sup id="fnref:p156-1"><a class="footnote-ref" href="#fn:p156-1">2</a></sup></p>
+<p>( 139 )</p>
+<p>SECTION XXX.</p>
+<p>H E L L</p>
+<p>( N I R A Y A V A G G O ). x. In olden time: there was in the country of Sravastla cer* tain Brahman teacher called Purana Kasyapa (Pou-lanka-ye), who had five hundred followers, who went about the country with their master, and wore greatly respected by the King and people.</p>
+<p>Now it came to pass that after Buddha had attained supreme wisdom, and when with liis disciples he had come to Sr&amp;vasti, that, on account of his personal dignity, and the character of his teaching, the King and people paid him. great respect. On this. K.liyapa was full of jealousy, and he determined to destroy (overthrow) the World-honoured in argument, and cause his death.</p>
+<p>Accordingly he went, accompanied by his followers, to meet the King, and having found him, he spake thus: “ In former days, Mabfihlja, you and the people.: used to attend to me as a teacher, and supply nxy wants; but since this Sramana G&amp;iama has arrived here, who falsely says he has become enlightened (Buddha), you have left me, to attend on him.</p>
+<p>I desire, therefore, that you would allow a discussion between ns, and whoever is defeated in argument let him be put to death,”</p>
+<p>The King being pleased with the proposition, submitted it to the World-honoured One, who consented to meet KMyapa, as he wished, at the expiration of seven days.</p>
+<p>Accord­ ingly the King prepared a place standing eastward of the city, smooth and wide, on which he erected two lofty thrones, and adorned them with all sorts of flags and decorations,</p>
+<p>On these the two disputants were to sit, 140</p>
+<p>DHAMMAPADA. with their adherents beneath, and the King and his court between the two.</p>
+<p>The day having come, KSiyapa and his followers arrived first, and having ascended his throne, lo ! an ■ vil spirit, knowing the envy that burned in the heart of the Brahman, caused a sudden storm to ari se, which blew down the seat which he occupied, and filled the whole arena with dust and Hying sand.</p>
+<p>.But now Buddha arrived, and having taken his place, the King came for­ ward and entreated him, by his power to convert the people to his doctrine, and confute the heretical views of his opponent.</p>
+<p>On this the Lord ascended into the air, and exhibited his glory in causing fire and water to. pro­ ceed from ids body • and after various miraculous changes in his appearance, he returned once more to his seat. Then the M gas and spirits of the air caused flowers and plea­ sant perfumes to fall, whilst melodious chants were heard in the sky, and the earth and heavens were shaken. Then iTir.una Ktiiyapa, knowing that he had no real claim to the character of a supreme teacher, hung down bis head in shame, and dared not lift up his eyes.</p>
+<p>On this a diamond- Litchavi (hero of Vtril&amp;U), raising his mace, from the head of which proceeded sparks of fire, over Kiisyapa, asked him why he did not also display such wonderful changes as those just witnessed ?</p>
+<p>Whereupon Kahyapa and his followers fled in every direction, and Buddha and his dis­ ciples returned to the Jetavana Vih&amp;ra, in Snivasti. After this K-iWana, having met an old female disciple, who ridi­ culed him for attempting to dispute with Buddha, lie came to the hanks of the river, and told his disciples that he was now going to ascend to the heaven of Brahma, and if after casting himself into the river he did not return, that they might know he had ascended to that heaven. cordingly he threw himself in, and not returning, his dis­ ciples concluded he had gone to heaven; and they also, desiring to join him there, threw themselves one by one . into the river, and were lost— going to hell.</p>
+<p>Then Buddha explained that the two great crimes of K&amp;syapa which led</p>
+<p>HELL.</p>
+<p>141 to his destruction were these— 1st, pretending falsely to have arrived at supreme wisdom; 2d, having wickedly slandered Buddha.</p>
+<p>And for these two sins he and his followers have gone to perdition; and then he repeated these stanzas:—</p>
+<p>" H e who, by false assumptions, seeks reward; lie who, having done a thing, has not in so doing acted uprightly ; he who has m aliciously slandered an innocent man, and would control the world by (such) false pretences— that man, dragged down by his guilt, must fall into h e ll; as a man confined in a stronghold outside a city, guarded without and within, cannot escape, such is his lot.</p>
+<p>Carefully guarding one’s heart, no unholy thought can arise; but failing in this, m isery accrues, and in the end that man goes to perdition.” On this Buddha relates an anecdote of five hundred monkeys with their king, who had quarrelled'with another king and his followers, and who, being unable to sustain the conflict, ended their lives as KSJyapa and his followers had done (ie,, by jumping into the sea in search of a beau­ tiful mountain, full of delicious fruits, &amp;c., and on the king not returning, his attendants all followed his example, and perished).</p>
+<p>These five hundred monkeys, Buddha ex­ plained, were R&amp;syapa and his followers. The King having heard these words, was filled with joy, and departed.</p>
+<p>SECTION XXXI.</p>
+<p>THE ELEPHANT (N.AGA VACGO), i . In days of old, before Eahuk had attained to supreme wisdom, his natural disposition being somewhat low and disorderly, his words were not always marked by love of truth.</p>
+<p>On one occasion Buddha had ordered him to go to the Iien-tai (Ghanda or Ghanta ?) Vihura, and there re-niain guarding his mouth (tongue), and governing his thoughts, at the same time diligently studying (or ob­ serving) the rules of conduct laid down in the Scriptures. Eahuk, having heard the command, made his obeisance and went.</p>
+<p>Eor ninety days he remained- in deep shame and penitence.</p>
+<p>A t length Buddha repaired to the place, and showed himself; on seeing him, Ealrula was filled with joy, and reverently bowed down and worshipped him. After this, Buddha having taken the seat provided, for 1dm, he desired Eahuk to fill a water-basin with water and bring it to him, and wash his feet.</p>
+<p>Having done so, and the washing being over, Buddha asked Eahula if the water so used was now fit for any purpose of domestic use (drinking, &amp;o.); and on Eahula replying in the negative, because the water was defiled with dust and dirt, Buddha added: “ And such is your case, for although, you are my son, and the grandchild of the King, although you have voluntarily given up everything to become a Shaman, nevertheless you are unable to guard your tongue from untruth and the defilement of loose conversation, and so you are like this defiled water— useful for no further purr//£ ELEPHANT.</p>
+<p>143 pose.”</p>
+<p>Ami again he ashed Mm, after the water had been thrown away, whether the vessel was now fit for holding water for drink; to which Rahula replied, “ ISTo,” for the vessel is still defiled, and is known as an unclean thing, and therefore not used for any purpose such as that indi­ cated ; to which Buddha again replied, “ And such is your case, by not guarding your tongue, &amp;c., you tire known and recognised as unfit for any high purpose, although you profess to be a Shaman.”</p>
+<p>And then once more lift­ ing the empty basin on to his foot, and whirling it round and round, ho asked Rahula if he were not afraid lest it should fall and be broken; to which Rahula replied that he had no such fear, for the vessel was hut a cheap and common one, and therefore its loss would be a matter of small moment.</p>
+<p>“ And such is your case,” again said Buddha, “ for though you are a Shaman, yet being unable to guard your mouth or your tongue, you are. destined, as a small and insignificant thing, to be whirled in the end­ less eddies of transmigration — an object o f' contempt to all the Wise.”</p>
+<p>Rahula being filled with shame, Buddha addressed him. once more: “ Listen, and I will speak to you in a parable.</p>
+<p>There was in old time the king of a certain country who had a large and very power­ ful elephant, able to overpower by its own strength five hundred smaller elephants.</p>
+<p>This king, being about to go to war with some rebellious dependency, brought forth the iron armour belonging to the elephant, and directed tbo master of the animal to put it on him, to wit, two sharppointed sevords on his tusks, two iron hooks (scyth es) on Ids ears, a crooked spear on each foot, an iron club (or ball) attached to his tail; and to accompany him were appointed nine soldiers as escort.</p>
+<p>Then the elephantmaster was rejoiced to see the creature thus equipped, and trained him above all things to keep his trunk well coiled up, knowing that an arrow piercing that in the midst must be fatal.</p>
+<p>But lo! in the middle of the battle the ele­ phant, uncoiling his trunk, sought to seize a sword with it.</p>
+<p>DHAMMAPADA. T44 On which the master was affrighted, and,-in consultation with the king and his ministers, it .was agreed, that lie should no more be brought into the battle-field.”</p>
+<p>In con­ tinuation,. Buddha said: “ Balmla! if men committing the nine faults only guard their tongue as this elephant was trained to guard his trunk, all would be well.</p>
+<p>Let them guard against the arrow that strikes in the middle! let them -keep their mouth, lest they die, and fall into the misery of future births in the three evil paths!”</p>
+<p>.And then he added these stanzas:—</p>
+<p>•! I am like the fighting elephant, without any fear of the middle arrow (the arrow wounding the middle part).</p>
+<p>By sincerity and truth I escape the unprincipled man (lawless man).</p>
+<p>Like the ele­ phant, well subdued and quiet, permits the king to mount on his trunk (offers his trunk for the king to ascend), thus tamed is the reverend man, he also endures truthfully and in faith.” Eahula, hearing these words, was filled with sorrow fox his careless disregard of his words, and gave himself up to renewed exertion, arid so became a Rabat.</p>
+<p>In days of old, when Buddha was residing in the •Jetavana of Srfivasti, preaching his doctrine for the sake of angels and men, at this time there was a certain noble­ man, a householder (grihapati), -named Atidhanna (ho-tiwan), who, having come to the place where Buddha was, after the customary homage, stood on one side and said “ World-honoured! whenever I undertake any religious duty, such as making an offering or other service, I feel harassed and oppressed by some selfish feeling or other, that destroys my peace of mind.</p>
+<p>Would that of your great love you would explain this.”</p>
+<p>Then the Lord bade him sit down, and forthwith asked him his name, and whence he came.</p>
+<p>On this, again prostrating himself, he</p>
+<p>THE ELEPHANT.</p>
+<p>145 told Ms, name, and said that in the time of the former king lie had been an elephant-tamer,</p>
+<p>Buddha then asked him what were the rules for elephant-taming, and what the instruments employed ?</p>
+<p>On this he replied, “ There are three things we use in this work— 1st, an iron-hooked in­ strument, for holding the mouth and subduing i t ; 2d, one for depriving the creature of food, and keeping it low ; 3d, a large staff, for the purpose of beating it.</p>
+<p>By these means we gain the mastery over it, and subdue it.”</p>
+<p>Again Buddha asked, “ And of these three things, which is,the most useful (or important) ? ” to which he replied, “ The hooked-iron that holds the mouth; this is the most effecfive, for by means of this discipline the creature is tamed so as to permit the King to mount on its hack, and is guided and directed without difficulty in battle.”</p>
+<p>Again Buddha asked, “ if this was the generally accepted method of taming elephants, and if there was any other? ” and on the elephant-tamer replying in the negative, Buddha added, “ As you tame the elephant, so you may tame yourself;” and on Ids inquiring further as to the mean­ ing of this, Buddha continued: “ 0 elephant-tamer! I have also throe things by which I subdue all men, and by which each man may subdue himself, and so arrive at the highest condition of unselfishness (wou-wn).</p>
+<p>And what are these throe ?</p>
+<p>1st, by self-control over the tongue, leading one always to observe the truth; 2d, by love, to persuade the hard and obstinate; 3d, by wisdom, to destroy the influence of ignorance and doubt.</p>
+<p>By these three I subdue all men, and enable them to escape the path of ruin, and to arrive at a condition free from sorrow and any entanglement of renewed birth and death— per­ fectly unselfish and indifferent (wou-vrn).”</p>
+<p>And then the World-honoured added these lines:— Like the elephant which is called “ U-ts’a i” (Dhammapalaka I)1 is difficult to hold and to tame,<sup id="fnref:p163-1"><a class="footnote-ref" href="#fn:p163-1">3</a></sup> ^ . v ^ i46 dham m apaija. and when, bound does not eat a morsel, and only longs to be free; so this mind of mine, in its natural state, went wandering at large, and ever seeking a resting-place, but now I have subdued it, and I can hold it, as the master with the hook holds the elephant.</p>
+<p>To be glad in the possession of Reason (Bddhi), and not to let it escape, to he able at any time to hold in and control the mind, this is to be saved from bodily suffering, as the elephant escapes from the ditch into which he has fallen.” The Grihapati, on hearing these words, was led to seri­ ous reflection, and eventually attained to a condition of enlightenment, whilst countless others were converted to the truth.</p>
+<p>147</p>
+<p>S E C T I O N X X X I I.</p>
+<p>LUST (TANHAVAGGO), t. Ill days, of old when Buddha was residing in the Gridhrakftta mountain, near Eajagriha, preaching the inesti­ mable doctrine for the sake of angels and men, there was a certain man who, having made up his mind to leave his family and become a recluse, cams to the place where Buddha was, and desired permission to enter the com­ munity : (church).</p>
+<p>On this Buddha required him (after he had permitted him to become a disciple) to go sit beneath a tree in the solitude, and give himself up to meditation.</p>
+<p>On this the Shaman departed into the moun­ tain wild, more than a hundred In from the Vihara, and there gave himself up to a solitary life.</p>
+<p>After three years of self-denial, his heart being still unsubdued, he desired to give up his profession and to return to his homo again, saying thus to himself, “ This life of asceticism is trouble­ some and painful, and not to be compared with the happi ­ ness derived from domestic society.</p>
+<p>I will, therefore, return to my wife and family and enjoy myself.’’ On this he made as though lie would leave the mountain and return home.</p>
+<p>Then Buddha, by his omniscience, seeing the con­ dition of this disciple, and knowing that he had a capa­ city for salvation, transformed himself into the form of a Shaman, and went to meet him on the way.</p>
+<p>On encoun­ tering one another, the transformed Shaman addressed the fs: other and asked whence he came and whether he was going.</p>
+<p>On this they agreed mutually to rest awhile an- i sit down together on a convenient spot (level ground) Seated thus, the disappointed Shaman, explained to the other his condition, and confessed that he was going hack home from a feeling of failure in his religious exercises. .Now it happened while he was speaking, that an old monkey leaving the tree in which he lived, came down into the open and disported himself; then the assumed Shaman asked the other, why was this; to which the last replied: “ I have often observed this same monkey come down and behave himself thus, and the reasons for his so doing are two,— ist, lie is rejoiced to he free from •'he care of providing for his wife and his belongings; and 2dly, lie is worn and hurt by constantly climbing the tree in which his family live, and so is glad to escape the •labour of so doing: for these two reasons he leaves the tree and enjoys himself in the open ground.</p>
+<p>But mean­ while, as the two were, conversing, the monkey retreated from the open space, and re-climbed the tree, on which the strange Shaman addressed the other, and asked if he perceived this, and how he explained it.</p>
+<p>On which the latter said that it was in consequence of fear and uncer­ tainty that the monkey had gone back to his borne ; on which the other rejoined: “ Such in the case with your­ self ; it was the anxieties caused by your wife and family that first induced you to find release in these mountain Wilds, but now owing to doubt and uncertainty, you are going back to the world, and by so doing you expose yourself to all the evil consequences of renewed birth and consequent death.</p>
+<p>’Whereupon he added these verses: “ As 1 a tree, as long as its root is firm and safe, although cut down, still survives and produces fruit so, unless the remnants of lust are destroyed and uprooted, (a man) must return again and again to receive sorrow.</p>
+<p>The monkey, away from the<sup id="fnref:p166-1"><a class="footnote-ref" href="#fn:p166-1">4</a></sup></p>
+<p>z r o r.</p>
+<p>14.9 tree, first of all enjoys release, and then returns again (to its bondage), such is the case with men, they escape, fi-om hell and then return to it.</p>
+<p>Long­ ing thoughts are like the ever-flowing -waters of a river; giving way to the free enjoyment of indol­ ence and luxury, the mind like a savage dog seeks for continual indulgence, and the man himself becomes clouded and unable to see the truth. Every thought flowing in the same channel, then lusts bind a man as with strong rattan bonds. The wise man alone is able rightly to distinguish the truth, he is able to cut off the very root and source of his (lustful) thoughts.</p>
+<p>A man by self-indulgence becomes sleek and shining, his thoughts increase like the sprouting tendril, the depth of lust cannot be fathomed; from this proceeds the ever-increasing succession of old age and continual death.” The Bhiksliu beholding the glorious appearance of Buddha, and hearing the words of the verses he had uttered, prostrated himself on the earth in lowest rever­ ence before him, and repenting of his sloth, he assiduously practised the rules of Samatha and VipassimV arrived at the condition of a Bahai</p>
+<p>And all the JDevas who had heard the words, with joyful thoughts scattered flowers before the person of Buddha, as a religious offering, and with countless2 “ SMhus ” departed. 2. In day's of old when Buddha was residing at 8ni. va.sti, and there preaching his doctrine for the good of Bevus and men, there was residing in the city a certain rich Brah­ man of a very covetous and niggard disposition, who, from<sup id="fnref:p167-1"><a class="footnote-ref" href="#fn:p167-1">5</a></sup><sup id="fnref:p167-2"><a class="footnote-ref" href="#fn:p167-2">6</a></sup> iSo</p>
+<p>DHAMMAPADA. a desire to save alms, used to order his servant to shut h|| door and fasten his windows whenever he took his meals, bo that no beggar should molest him with his im­ portunities.</p>
+<p>And so no religious person (Shaman) could ever gain admittance, or stand in the presence, of this Brahman.</p>
+<p>One day having desired his wife to kill a fowl and make a highly savoury dish of the same, they both sat down together to eat it, the doors and. the windows having first been closed— and between, them their little child, into whose mouth they both occasionally put scraps of the savoury dish. Now Buddha, knowing that there was a capacity for conversion in this man’s case, transformed himself into the appearance of a Shaman, and waiting till the master of the house had finished his meal ho placed him­ self before his chair, or seat, and recited the usual formula. “ He who gives little or much (or he who gives a little of his abundance) in charity, lays up for lumself a great reward.” The Brahman, raising his head and seeing the Shaman (as it .seemed), began to abuse him and said, “ You call your­ self a religious mendicant, do you? and yet have no better manners than this, to force yourself into my pre­ sence when at my meals with my family ?”</p>
+<p>To which he replied, “ It is you, my lord, who ought to be ashamed— I need not feel shame for begging as a mendicant.”</p>
+<p>The Brahman then replied— " And what; shame should I feel for eating thus with my wife in'comfort?”</p>
+<p>“ You, my lord, who have killed your lather, and married your mother, and thus involved yourself in family disgrace, and feel no shasne, nevertheless upbraid me and would, put me to shame for begging a little food,” and then he recited the following versos: — “ A.s the sprouting creeper which is not cut off (at the root), such is the case of the man who, with covetous desire, partakes of food ; ever cherishing evil thoughts and multiplying family discords (tombs), such is the constant employment of the</p>
+<p>LUST.</p>
+<p>tsi ingorant man.</p>
+<p>Hull, indeed, has its gyves and fetters, but the wise man regards not these as cap­ tivity; the foolish naan who is immersed in cares about wife and child and their personal adornment, he it is who is in real captivity.</p>
+<p>The wise man re­ gards lust as the imprisonment of hell, as the hard bound fetter from, which it is difficult to escape, and therefore he desires to separate this and cut it off for ever, that being free from any such cares (or, desires), he may find rest and peace.” 1 The Brahman on hearing these words inquired as to their meaning, on which the Shaman explained, that in former years the bird (cock) which ho had just eaten was his father, that the little hoy his son had been a Bakiha, and had eaten the father, and that his wife had been in former days his mother— and thus it was lie was involved 'in the utmost disgrace.</p>
+<p>On hearing these words the Brahman, filled with fear, besought Buddha, who had now assumed his glorious appearance, to instruct him in the rules of his society, and finally obtained release and entered the first path.</p>
+<p>In days of old when Buddha was residing at the Je vana Vihara near Srifvasti, there was a young Bhikshu, who, in going through the streets of the city on a hogging excursion, cast eyes on a girl of exceeding beauty, and was filled with passion for her.</p>
+<p>Being unable to conquer his desire, he fell sick, and was unable to eat or sleep, and pined away daily.</p>
+<p>On this a fellow disciple went to him, and asked him how it was he suffered thus, on which the first revealed the whole matter to the other, and in the end they both went to the place where Buddha was, and explained the thing to him.</p>
+<p>On this Buddha promised to find a remedy for the Bhikshu’s malady, and forthwith<sup id="fnref:p169-1"><a class="footnote-ref" href="#fn:p169-1">7</a></sup> desired him to accompany him with his followers to the city.</p>
+<p>On going to the house where the maiden had dwelt, they found she had now been dead three days, and tire house was filled with mourners, who wailed and wept incessantly.</p>
+<p>Then pointing to the offensive corpse, Bud­ dha asked the Bhikshu, if it was that which had inflamed him with passion!</p>
+<p>And he then explained how all things that exist are equally perishable and inconstant, and that only through ignorance of this do men set their hearts upon them, and afterwards he added these verses:—</p>
+<p>“ A t the sight of beauty the heart is at once ensnared, because it considers not the impermauency of all such appearances.</p>
+<p>The fool regarding the outward form as an excellency, how can he know the falseness of the thing, for l-ike a silk­ worm1 enveloped in its own net (cocoon), so is he entangled in his own love of sensual pleasure. But the wise man, able to separate himself and cast off all this, is no longer entangled, but casts away all sorrows.</p>
+<p>The careless and idle man con­ siders that such indulgence of sense is not contrary to purity, and so going on still indulging such thoughts, he is bound as a captive in h e ll; but the wise mau, destroying all thoughts about such things, and ever remembering the impurity of such indulgence, by this means comes out of captivity, and so is able to escape from, the grief of repeated old age and death.” The youthful Bhikshu, seeing the dreadful sight before him, and having heard the verses just recited, turned with<sup id="fnref:p170-1"><a class="footnote-ref" href="#fn:p170-1">8</a></sup></p>
+<p>LUST.</p>
+<p>153 repentance and prostrated himself before Buddlm, after which, persevering in the way of purity, he soon became a Rabat,</p>
+<p>In days of old when Buddha was residing at the Jetavana ViMra, near Sravasfci, preaching his law for the sake of Devas and men (Kitgas and demons), there was at this time a certain rich householder who had but one son, a youth of about twelve or thirteen years of ago.</p>
+<p>This boy’s father and mother having died, and lie not being acquainted with the rules of economising his expenses, began to lavish his money on himself and others, till he soon came to beggary and want.</p>
+<p>Now the lad’s father had a certain relative who also was very rich; this man one day seeing the sad Condition of the youth, had com­ passion on him, and took him to his own house, and finally provided him with an establishment of his own, with a wife, slaves, horses, and chariots.</p>
+<p>But notwith­ standing his former experience, the young man again gave way to extravagance, and was again reduced to poverty, and notwithstanding the repeated help of his kinsman and patron he was ever thus. A t length his relative, tired out, sent for the wife of the man, and told her that she had better seek another home, and find some one who could protect and provide for her in a respectable way. On hearing this she returned to her master and said, ‘ My lord, you seem unable to provide for our wants, let me ask you what you intend to do, for it behoves me to seek another home, if there is no provision here for me.” hearing this the man was filled with shame and disap­ pointment, and thought thus with himself-— “ I am indeed a miserable and unhappy man, not knowing how to manage my affairs; and now 1 am going to lose my wife, and to lie left to beg again.”</p>
+<p>Thinking thus, and excited by recollection of past pleasures and passion, he resolved wickedly to put an end to his wife, and afterwards to kill himself.</p>
+<p>Taking the woman, therefore, into the inner apartments, he at once told her his intention to die with her there, and then he stalled her, and afterwards killed himself. The servants, finding how the case stood, hastily went to the man’s rich relation and to! 1 him all the cir­ cumstances; on this he came with all the people round about,-and seeing the sad sight he was filled with grief, and finally buried them according to the fixed rules of the country.</p>
+<p>Afterwards hearing of Buddha, .and the comfort which he was able to give by the preaching of his word, he came with all his attendants to the place where the Master was, and told him of all the things that had befallen him.</p>
+<p>On this Buddha began the following d i s c o u r s e L u s t and passion (angry passion) are the constant miseries of the world.</p>
+<p>These are the causes of all the v tihappiness which befalls the foolish man.</p>
+<p>These are the means by which the constant repetition of birth in the different conditions of existence (the live ways) is continued throughout the three worlds.</p>
+<p>If the sufferings of ages cannot bring men to repentance and amendment, how much less can we expect the fool now to become wise, and shake off the poison of this lust and covetous longing, which destroys his body and ruins Ids family (clan), nay, which destroys and rains the whole world— ' and if this be so, how can we wonder at what has be­ fallen this man and his wife.</p>
+<p>Then the master added these lines:</p>
+<p>“ The fool self-bound by his covetousness, seeks not to escape to that shore.</p>
+<p>Coveting wealth and lustful indulgence, he destroys others and lie is self-destroyed.</p>
+<p>The lustful mind is the field, uxoriousnrss, anger, delusion, are the fruits.</p>
+<p>There­ fore he who bestows charity on the non-worldly man, obtains by so doing boundless happiness (merit).</p>
+<p>Companions few and goods many,1 the merchant, timorous and anxious, given to covetous<sup id="fnref:p172-1"><a class="footnote-ref" href="#fn:p172-1">9</a></sup></p>
+<p>L US 7'.</p>
+<p>i s s thoughts, the robber takes his life (or, ‘ these, like a robber, take his life’).</p>
+<p>The wise man, therefore, puts away all covetous desire.”</p>
+<p>The householder hearing these words was filled with joy; he forgot his grief, and rising from his seat, he and his associates at once obtained the fruition of the first path..</p>
+<p>In days of old when Buddha was residing in the Jetavaua Viliara, near &#36;r&amp;vasti, preaching his word for the sake of Devas and men, &amp;c„ there happened to be two wandering fellows who were sworn friends, and as it were cue in heart, who being in the neighbourhood thought they would become Shamans.</p>
+<p>They came accordingly to the place where the master was, and after doing homage they explained their wish.</p>
+<p>Having admitted them to his community, lie sent them to one place to give themselves up to meditation.</p>
+<p>Notwithstanding all their ,effort1-, how­ ever, they were unable to forget the pleasures of thenformer life, and w ere enslaved by longing for sensual in­ dulgence.</p>
+<p>Buddha by Ms divine sight understanding their condition, and desiring to save them, caused a Shaman to go to their place of abode, and addressing them said; “"What think you if we three go to the neigh­ bouring harlot-quarter, and without further ado, have a look at the form of one of the beauties about whom you think so much ? ’’</p>
+<p>Accordingly they all went, to the har­ lots’ quarter, and meeting with one (who was indeed only .Buddha himself so transformed,), they asked her to lot them behold her charms, without actually committing any overt-act of transgression.</p>
+<p>Accordingly the woman began to take off her wreaths and her jewels, and gradually stripping off. her clothes, lo ! such a ghastly sight of deformity met their eyes, and such a fetid odour assailed their sense, that they could not come nigh the place where she was.</p>
+<p>Then the Shaman turned and addressed the two “ What the world calls beauty is but the combination of</p>
+<p>T 77,y &lt;</p>
+<p>dham m apada. (lowers and ornaments, unguents and dress; remove these and what is there but unsightliness and disgusting appear­ ance</p>
+<p>Is it with sneh a form as this, the skin Winkled like leather, the body exuding foul smells, tlmf; you are so madly enamoured, and then he added these verses:</p>
+<p>“ O lust 1 1 have discovered thy source and origin.</p>
+<p>Born of the busy recollections that haunt tiK! mind.</p>
+<p>Now will I no more think of thee or t tese ; then thou s.halt not longer exist for me. the mind alone is lustful desire ; from oneself raise (be five longings of sense.</p>
+<p>Haste,' then, to bind tnese five desires, and prove thyself a hero indeed !</p>
+<p>Jere ^torQ dS 110 hist there is no anxious fear; a,f ic.'i,, and quiet, there are no more harrowing cares for such an one— desire expelled, its tram­ mels for ever cast away.</p>
+<p>This is indeed to find true deliverance {lit. “ for long to come out of the gull (of misery))</p>
+<p>[probably the same as “ Oghatbma,” tide M.M. 370].</p>
+<p>3 Ken Buddha, having assumed his glorious appearance the two Shamans were filled with shame, and with deep repentance fell down at his feet and did obeisance</p>
+<p>And after listening further to his instruction they’ became Italiaia.</p>
+<p>Mow as they were returning to their place of abode, the one seeing the happy, contented, face of the other, asked his companion the reason of it, ou which lie repeated over and over the following lines</p>
+<p>Day and night was I a slave of lustful desires, incessantly did my mind dwell on these thoughts; but now I have seen the woman I longed .for so mo condition MI°'VhlS Une8 would only one was able to arrive at</p>
+<p>Zf/.ST'.</p>
+<p>IS7 much in all her naked deformity, my thoughts have perished, I have no more sorrow.” On. hearing these words, Ids companion was able to shake off the trammels of lust, and immediately received Divine illumination (eyes of the Law).</p>
+<p>( 15a )</p>
+<p>SECTION X X X III.</p>
+<p>A D V A N T A G E O U S SE R V IC E . 1 Formerly Buddha with his followers, having gone to the kingdom of Kauslmbi (Ku-tau-mi), he took up his resi­ dence in the Vihara called Mi-yin (lovely sound), and there preached the word for the sake of Devas and men. At this time the king of the country was called Yau-tion (Ud&amp;yana), whose queen was of a remarkably pure^ cha­ racter.</p>
+<p>Having heard that Buddha had come to his King­ dom. the King and the Queen, with her attendants, went forth to visit him, and having paid him the usual saluta­ tions, they sat down.</p>
+<p>Then Buddha, for their sakes, betraa to preach and to show' the impermancney, sorrow, and vanity of things around us, from which all our miseries come.</p>
+<p>And then ho proved that heaven was the reward of religious merit (virtue), and hell the result of sin (crime). In consequence of this sermon both the King and Queen were induced to accept the five rules of a lay-disciple, and so returned to the palace.</p>
+<p>Now at this time there was a certain Brahman called Kih-sing (lucky star), who had a daughter incomparable for loveliness, just sixteen years 0ld.° On her account the Brahman, for ninety days, ex­ posed a heap of a thousand gold masurans, and challenged any one to find a single fault in her, and whoever could do so should have the gold.</p>
+<p>No one being able to do so, and desiring to find some one fit for her to marry, he again challenged any one to bring a man equal to ids daughter in grace, and to him he would give her as a wife.</p>
+<p>Now,<sup id="fnref:p176-1"><a class="footnote-ref" href="#fn:p176-1">10</a></sup> having heard that the family of the Shaman Gdtania, known as the Sslkyas, were remarkable for their beauty, and that therefore he was fit to possess his daughter, he came to the place where Buddha was, and taking his daughter with him, after the usual salutations, he spake thus:— "M y daughter is extremely beautiful. and un­ equalled for womanly grace ; and you also, Gdtama, are remarkable for your beauty.</p>
+<p>You may, therefore, have my daughter, and make her your companion (wife),” whom Buddha replied, “ Your daughter’s beauty, sir, is according to your own estimation; my beauty is accord­ ing to that of the Buddhas; my beauty and a woman’s beauty are wholly different.</p>
+<p>Your daughter’s loveliness, 0 sir, is like that of the picture on the jar (or vessel), in the middle of which there is only filth and excrement. How can that be considered as beauty which belongs only to the eyes, the ears, the nose, the mouth, the body? is this beauty of outside form that causes sorrow, over­ turns .families, destroys kinship, sacrifices relationships, kills children; all these come from this (love of) womanly beauty,</p>
+<p>But T am a Shaman— I stand by myself -and w ould rather endure any calamity, than comply with your request.</p>
+<p>Sir, you may go; I decline your offer.” On this the Brahman departed highly irate; and then, coming into the presence of the King, he dilated on his slaughter’s beauty, and offered her to him.</p>
+<p>The King, 3 lighly pleased at her appearance, accepted her, and made her his second Queen.</p>
+<p>Having laden her with presents and jewelry, she soon began to fill his mind with jealous thoughts and dislike for the first Queen, and at last per­ suaded him to send for her on a certain occasion to in­ dulge her fancy (knowing that she would not come). Con­ sequently the King sent for her, on which the first Queen declined to appear, on the ground that she was engaged in some religions exercise (fast), and so for several occa­ sions.</p>
+<p>The King, enraged thereat, sent a man with a rope to drag her into his presence; and when she was brought 160 d h a m m a p a d a. 113 &gt; b,! to°k his how and purpose! to shoot her through the body.</p>
+<p>But lo! the arrow he discharged returned again towards the King, and did her no harm; and so again and again.</p>
+<p>On this the King, filled with astonish­ merit (fear), said to her, “ By what power of inagie have }oil been able to bring this about? '’</p>
+<p>To which she re­ plied, ‘ I have but taken refuge in the three gems, and. the whole day have been engaged in religions observances (fasts), and on this account the Lord (World-honoured) has protected me.”</p>
+<p>On this the King exclaimed, “ Won­ derful!” and, dismissing the second Queen, he sent her back to her parents, and re-established the first in undis­ puted authority.</p>
+<p>Then, with the Queen’s attendants, he went to the place where Buddha was, and after due salu­ tations, he explained to him what had happened, on which Buddha (after a short discourse) repeated these lines:—</p>
+<p>“ I f Heaven were to rain down the seven, pre­ cious substances, yet would not the covetous man be satisfied; iris pleasure would be little, his sorrow much.</p>
+<p>The wise man, possessed of virtue, although he possessed the pleasures of Heaven, would wisely let them go, and covet them not.</p>
+<p>He who finds his happiness in. removing thoughts of lustful enjoy­ merit, this man is the disciple o f Buddha." Then Buddha further explained to the King the inevi­ table result of a wicked, life, that it would redound ten thousand times more miserably on the guilty man, whilst tin; reward of religion and self-denial would be certainly tin; enjoyment of heaven.</p>
+<p>Having so spoken, the King and ice Queens attendants, and the rest, received perfect release, and became partakers in the Paths.</p>
+<p>( 161 )</p>
+<p>SECTION XXXIV.</p>
+<p>THE SHAMAN (BHIKKHPVAGGO). In days of old, when Buddha was residing in the Jeta* vana Vih&amp;ra, near Sr&amp;vasti, preaching his doctrine for the sake of Devas and men, there was a certain Bhikshu, young in years, who used every morning to assume his robe, and take his mendicant’s staff and beggidg-dish, and go through the streets of the town begging his food. the way there was a certain nobleman’s garden, on the outside part of which were sown certain esculent plants, and the ground guarded by a contrivance for discharging arrows at whatever beast, or thief, came there to trespass or steal.</p>
+<p>Moreover, as guardian of the ground, there was a girl of tender age left, who used to warn travellers away from the place if they had missed their way, or were likely to trespass on the field without knowing the danger, lest they should be shot. Now it came to pass that on one occasion the Bhikshu, having gone his round through the city, was returning homewards, when, on passing the spot, he heard the plain­ five alarm of the girl as she sang out to him to beware; and his passions being roused thereby, he thought to go in and hold some conversation with her, and amuse him­ self.</p>
+<p>While assaying to do this he was filled with sudden fear, he let his staff fall, and his robes were disordered, and his alms-dish disarranged; when Buddha, by his divine sight, seeing how the case stood, and that in a moment or two the Bhikshu would be pierced by the arrows, and so perish in his sin, transformed himself into a white-robed A ^ A l S p 7 162</p>
+<p>D H A M M A P A D A. layman, and standing by the side of the Bhikshu, repeated these cxpostulatory stanzas:— f‘ 0 Shaman ! whither goest thou ? unguarded in the workings of thought.</p>
+<p>Step by step becom­ ing more immersed in the slough, as you follow your evil purpose.</p>
+<p>Disgrace not your robes by such evil conduct as you purpose!</p>
+<p>Death stares you in the face as you go forward!</p>
+<p>Stem the stream (of inclination), pause and reflect, trample down the lustful desire.</p>
+<p>A man who does not destroy desire is led on'by one thought alone (to do this and that, till he destroys and ruins him­ self).</p>
+<p>Be up then, and dare to do !</p>
+<p>Bind thyself fast.</p>
+<p>The man who has left home (to become a Shaman), and yet gives way to idleness and slothwhose mind still hankers, after impure indulgence — is like the rotten tree against which the wind blows, which can hardly resist its force, but is soon blown down.” Then Buddha, having assumed his glorious appearance, the Bhikshu, ashamed of his weakness, fell down at the master’s feet, and, deeply repenting, soon became a Rabat; and countless others who heard the circumstances, belong­ ing to the Vihara, received divine illumination.</p>
+<p>( 163 )</p>
+<p>3t|uftiu ^</p>
+<p>S E C T I O N X X X Y.</p>
+<p>THE BKAHM-ACHARIK. I n days of old, in a certain mountain (called Sse-yauchu-to) in the country of Saketa (Sse-ho-tell), there were resident some 500 Brahmans -who pretended to have arrived at final release (Nirvana), in consideration of their miraculous powers (irrdhi).</p>
+<p>Now at this time Buddha, having just arrived at complete enlightenment, and begin­ ning to sound the drum of the law, and open the doors, of immortality, was induced, on account of these Brahmaeharius, to come into their neighbourhood, and sitting beneath a tree, to reveal the splendour of his person. After some conversation with them, he repeated these verses:</p>
+<p>“ Stem the stream and pass over, without desire as a Brahman !</p>
+<p>Understanding the end of all that is made (or, of all modes of conduct), this is truly named (the life of a) Brahmach&amp;rin.1</p>
+<p>In (or, by means of) the two laws of nothingness,2 pure and spotless passing over the gulf, casting off- all the bonds of desire, this is to be a Brahmachariu (in­ deed).</p>
+<p>It is not by bis clan, or his platted hair, that a man is called a Brahman, but he who walks truthfully and righteously, he is indeed rightly called a good man (Bhadra).</p>
+<p>What avails the<sup id="fnref:p181-1"><a class="footnote-ref" href="#fn:p181-1">11</a></sup><sup id="fnref:p181-2"><a class="footnote-ref" href="#fn:p181-2">12</a></sup></p>
+<p>D HAMM A PA DA, platted hair, 0 fool! the garment of grass, what good %</p>
+<p>Within there is no quittance _ of desire, then what advantage the outward denial o f* self. Put away lust, hatred, delusion, sloth and ml its evil consequences, as the snake puts oil its skin, this is to be a Brahmachhrin indeed.</p>
+<p>.Separate yourself from all worldly associations — let the m outh speak no foul w o rd s-th o ro u g h ly m vestiemte the eight paths (Ashthnga m&amp;rga), this » to</p>
+<p>To have cast oil a be a Brahm achikin indeed. thoughts of fam ily affection, to have given up all desire after home, and all the bonds ot personal ..reference loosed, this is to he a Brahmachnrm in ­ deed.</p>
+<p>He who has given up all thoughts ahe this world or the n ett, and places no reliance on either— this m an is a BrahmacM/rui indeed. who understands his own previous history, and has come to an end o f all future chance of birth or death, him 1 call a Brahmachftrin. _ ilo who is per­ feet in knowledge, is a Brahmackavin.</p>
+<p>Tlavrng thus spoken, Buddha addressed' the Bvahrnacli&amp;rins in these words:</p>
+<p>“ You who profess to have arrived at Ntoftna, are but as fishes in a pool of shallow water. VS hat pleasure or satisfaction can you expect</p>
+<p>The Bvahinach&amp;rins having heard these words and con­ sidered them, bowed down before Buddha, and. havm been admitted into his community, soon became hahats The other hearers, also filled w.di joy, were enabled to enter the Paths. X'Y_iCV/</p>
+<p>( 165 )</p>
+<p>SECTION XXXVI.</p>
+<p>NIRVANA.1 I n days of old when Buddha was residing in the Gridhrakfita Mountain, near' Kajagriha, with the whole as sembly of the Bhikshus, 1250 in number, the King of Magadha, whose name was Aj&amp;taCitru, being then ruler of 100 kin Joins, was in perplexity as to one of them called Yin chi. (Getse ?), which refused to pay him tribute, although the country abounded in wealth, and was highly prosperous- On this the King sent his prime minister called Yu-she, to ask Buddha what he should do, and whether he would be successful in using force against the rebellious kingdom. Having come .into the presence of Buddha and put the question, the World-honoured replied: “ So long as the King of the Yue-ehi observes the seven rules, he will not be easily overcome,” On this the minister inquired as to the character of these seven rules, to which the master answered: (1.) “ So long as the people of the Yue-ehi observe right rules in self-government, in their several villages and communities, so long they will be able to protect themselves.</p>
+<p>(2.) So long as the ministers and rulers hold together, and .agree, and govern justly, so long, &amp;c.</p>
+<p>(3.) So long as they in a national view, obey the laws, and submit to their direction without partiality or favour, so long they will be unconquerable.</p>
+<p>(4.) So long as the Yue-chi observe the rules of decorum between man and woman, and depart not from these rules of pro­ priety, so long, &amp;c.</p>
+<p>(5.) So long as the Yue-chi observe<sup id="fnref:p183-1"><a class="footnote-ref" href="#fn:p183-1">13</a></sup> i66</p>
+<p>DHAMMAPADA.</p>
+<p>I ■ Af ro-llenoe due to father and mother and other thf ™l6S</p>
+<p>S fu tlv provide for their wants, so long,</p>
+<p>M 'Sigionaly » l w &gt; - f t s S t * ™ " X d S S .Sao»,o to A - tmm*f &lt;‘f olfere series, such . food, bedding. These are the seven rules, ii the Y om of then., it would be difficult to ovci^wcr them, hon</p>
+<p>* more if they regard the se«r, and thee the World h. noured added these words:—</p>
+<p>« Itolv not too entirely on the ail vantage of victory (conquest), for though you m ay P ^ d m u.dtle" yet there is still sorrow m store, rather should "a man seek the rules o f « c U - ^ jju o ^ having conquered himself, then thorn w ill he nc further ground for birth- (or, continued Wo).</p>
+<p>The minister having heard these words waB immcdlifcelv convinced (obtained the mdiments of truth those i»</p>
+<p>.j the Paths, •were enabled to ao so.</p>
+<p>on beiu- SO permitted by Buddha, he went h i t to the King and told him what the master had said.</p>
+<p>;he K'ing wave up all his intentions to go to war, returned to then oiredtence and submitted to the King.</p>
+<p>'SECTIO N X X X V II.</p>
+<p>BIIiXH AND DEATH. I n days of old when Buddha was residing in the Jetavana Yiliara, near Sravasti, preaching his law1 for the sake oi Devas and. men, there was a certain rich householder, a Brahman, who had a son just twenty years old, who had recently married a wile.</p>
+<p>And now seven days had passed after the marriage, when the young pair agreed to go together to the after-garden to look at the beautiful trees and flowers.</p>
+<p>It was just the third month of spring-time when they sallied forth.</p>
+<p>Amongst the other trees there was one beautiful plum-tree in blossom, the flowers of which were beyond their reach, but yet the bride longed to have one.</p>
+<p>On this the young man assayed to climb the tree, to get his love a flower.</p>
+<p>Having reached a top­ most branch, lo '. it gave way beneath his weight, and he fell to the ground and was killed.</p>
+<p>Then there was great lamentation among the members of his family.</p>
+<p>I he wails an d cries of his friends resounded on . every side— and after returning from liis funeral obsequies</p>
+<p>-which word conducted according to the rules of religion the house was again filled with the sounds of grief: and lamentation. On this the World-honoured, perceiving the circumstances of the case, came at once to the dwelling.</p>
+<p>On seeing him, the father and mother and all the rest went forth and did Trim reverence; and on explaining the cause of their grief the master addressed the householder and said, “ Cease<sup id="fnref:p185-1"><a class="footnote-ref" href="#fn:p185-1">14</a></sup><sup id="fnref:p185-2"><a class="footnote-ref" href="#fn:p185-2">15</a></sup></p>
+<p>DM A M M A P ADA. your lamentations, and listen to me !</p>
+<p>A ll tilings around you are inconstant and destined to change!</p>
+<p>Once born, then there is death.</p>
+<p>Sin and its consequences are neces­ sarily bound up together.</p>
+<p>And who is this youth, and who his relations for whom ye weep so pitifully and without intermission?”</p>
+<p>And then the Master repeated these verses:—</p>
+<p>“ Wliat is life but the flower or the fruit which falls, when ripe, but yet which ever fears the un­ timely frost ?</p>
+<p>Once born there is nought but sorrow ; for who is there can escape death ?</p>
+<p>From the first moment of conception in the womb, the result of passionate love and desire, there is nought but the bodily form, transitory as the lightning flash.</p>
+<p>It is difficult to dam up the daily flow of: the waters of life.</p>
+<p>The body is but a thing des­ tined to perish.</p>
+<p>There is no certain form given to the spirit conceived with the body.</p>
+<p>Once dead it is again born— the connections of sin and of merit cannot be overreached.</p>
+<p>It is not a matter of one life, or one death, but from the act of renewed conception proceeds all the consequences of former deeds, resulting in joy or misery ; the body dies but the spirit is not entombed! ” After these versos were said, Buddha explained that the cause of the untimely death of the young bridegroom was, that in former days lie had ruthlessly shot a young sparrow through the body, as he wandered through the garden of his house with three companions; and then after explaining the consequences of this proceeding in each case the World-honoured added these verses: “ It is the mind alone (spirit) that determines the character of (life in) the three "worlds.</p>
+<p>Just as the Lie has been virtuous or the contrary, is the subsequent career of the individual.</p>
+<p>L ivin g in the dark, darkness w ill follow ; the consequent birth is as the echo from the cavern, immersed in carnal desires, there cannot be any thing but carnal appe­ tite ' ad things result from previous conduct, as the traces follow the elephant-step, or the shadow the substance/’ After hearing these words, the householder and those who accompanied him were filled with joy, and accepted<sup id="fnref:p187-1"><a class="footnote-ref" href="#fn:p187-1">16</a></sup></p>
+<p>SECTION X X X VIII.</p>
+<p>TH E PROFIT OF RELIGION. I. T h e r e was in former days a certain King who ruled his people justly, and with an earnest desire for their good, but lie had no.son to succeed him.</p>
+<p>Buddha, having come to his kingdom, he went to hear him preach, and being convinced of the truth he became a disciple.</p>
+<p>After this lie ceased hot to pray earnestly for a son.</p>
+<p>Now he had a little servant hoy (keih-ski?) about eleven years old, who also devoted himself to religious exorcises and the repeti­ tion of Scripture.</p>
+<p>This hoy having died, was re-incar­ nated as a child of the King his master, and when he had arrived at the age of fifteen years he was publicly acknow­ ledged as the Prince Koyal (KnraHra).</p>
+<p>After a while, the King having died, the Prince ascended the throne, and he soon gave way to evil habits of self-indulgence, and - the people and the kingdom suffered in consequence. this Bpddha,, knowing all the circumstances of the case, once more visited the kingdom, and the Baja having gone to meet him, paid the usual obeisance,</p>
+<p>Buddha then be­ gan to explain to the King how it was he had come to his .present royal dignity— viz., by his attention in former births to the five religious duties of a Shaman, which are these— ist, charity; 2d, founding religious buildings; 3d, reverence in worship; 4th, patience and self-restraint; 5th, diligent search after truth.</p>
+<p>By observing these he had attained his present rank; and then the World-honoured added these words, and said:— th e PROFIT OF RELIGION.</p>
+<p>i71 “ A man who knows how to reverence the higher powers, his parents, and religious teachers w ho is full of faith, and obedience, and charity, and wis­ dom— shall certainly in the end attain a fortunate condition of birth.</p>
+<p>His destiny being thus a fell­ citous one, if horn in the world he will be a ruler of men1 (“ prince,-’ or “ honourable, among men), and by his wisdom will he able to control, the empire.</p>
+<p>Kevereneing the law, it cannot be but that he will become lord of men.</p>
+<p>And so continu­ ing in the path of virtue, and not receding there­ from. he will ever be so born, and without any intermission enjoy increasing happiness.” Buddha having thus spoken, explained how the King Mad come to his present dignity, and urged him not to give way, now he had attained such, a position, to the tempta­ tions of sense, and then added these lines</p>
+<p>“ The man who possesses authority in the world, practising himself in right dealing, and not using violence, regulating his thoughts, and overcoming all wicked desires, thus becomes a king of the la w (or a righteous king).</p>
+<p>Seeing that which is ligut, he is able to do good ; loving virtue, he is able to profit men; and thus, by an impartiality of con­ duct, he treats all and makes all, as it were, lus own equals and fellows. ’</p>
+<p>The King having heard these words, was filled, with penitence, and bowing down at Buddha s feet, he received<sup id="fnref:p189-1"><a class="footnote-ref" href="#fn:p189-1">17</a></sup> of Devas and men, at this tune there was in a country some way to the south a very large elephant of a three­ fold colour, white, blue, and black, which the bong very much desired to capture and to tame, so as to make it one of Itis fighting elephants.</p>
+<p>Accordingly having despatched his chief hunter -for the purpose, he waited in expectation of his command being obeyed.</p>
+<p>Now there was at this time in the mountains a certain divine elephant, his body white as snow, his tail red. as vermilion, and his tusks yellow as gold.</p>
+<p>Having seen this creature, the hunter re­ turned to the King, and asked him whether the elephant he had been sent to, capture was of this kind.</p>
+<p>The King immediately ordered the beast to be taken and brought to Min.</p>
+<p>On this the hunter, with thirty men, went in pur­ suit of him.</p>
+<p>Having come to the spot, and surrounded the place, the elephant, knowing their purpose, allowed the men to approach him, and then, filled with fury, he rushed at them and trampled the nearest to death, and pat the others to flight.</p>
+<p>Now at this time in the side of the mountain there was a young and lusty hermit, who hud long practised his religious austerities without arriving at any degree of fixedness.</p>
+<p>Seeing from a distance the sad case of these hunters, and pitying their condition, relying on his strength, he hurried to the spot, hoping to save them.</p>
+<p>Meantime Buddha, seeing the danger of this Bfiikshu, and fearing lest the divine elephant should kill him, quickly-transported himself to the place, and stand­ ing beside the elephant, caused the glory of his person to exhibit itself.</p>
+<p>The elephant, seeing the brilliancy of the body of Buddha, appeased his rage, and gave up the pursuit of the men.</p>
+<p>The Bhikshu also seeing the wonderful light that shone forth, bowed down at- Buddha’s feet, who forthwith repeated these verses:—</p>
+<p>“ Be not so foolishly angry with the divine elephant as thus to entangle yourself in the certain calamity that will follow your conduct; the evil</p>
+<p>THE PROFIT OF RELIGION.</p>
+<p>173 thought produces self-destruction, and in the end accomplishes no good.” The Bhikshu, having heard these words, was convinced that lie was wrong in giving loose to the thoughts he had, and in deep penitence bowing at Buddha’s feet, obtained wisdom. [The ne*t story is that of Buddha, in a similar way to the last, converting a Rakslia, who bad attacked a oif.y to the south of RAjagriha and devoured many of its inhabi­ tants'; on which occasion the Master recited these hues — “ One who is able to rely upon the saving power of virtue (virtuous, or moral conduct), a happy destiny ever follows that man, and by perception of religious truth (the law) he. becomes conspicuous among his fellow-men.</p>
+<p>And thus lie finally escapes the three evil modes of birth ; getting rid of anger by strict moral governm ent, he also drives aw ay sorrow, and'fear; he rises to be chief of the three worlds (Buddha); then neither N agas or demons, or noxious, poisonous snakes, can hurt him, the man who disobeys not the laws of virtuous conduct.”] [The next story relates to Buddha when lie was in a former birth a cliakravarttin (universal monarch), and made a rule that he and his descendants should give up their empire and become Shamans on the appearance of. the first white hair on their heads (a similar story is found ia the “ previous history” of Buddha, in the “ Romantic Legend," pp. iS, 19) |.</p>
+<p>SECTION XXXIX,</p>
+<p>GOOD FOBTUNE (MAHIm ANGALA).1 W hen Buddha was residing in the Cfridhrakuta Mountain, near lOjagriba, preaching for the benefit of .Dev,is and men, there was residing on the banks of the Ganges a certain BrahmacMrin, belonging to the Nirgrantha sect, of considerable age and vast wisdom.</p>
+<p>This man, with his 500 followers, devoted himself to the study of the stars and heavenly bodies, with a view to predict' lucky and unlucky events.</p>
+<p>On one occasion, just before Buddha had Commenced 'his public ministry, this man, with his dis­ ciples, were discussing the question of “ good fortune,” as they sat by the river’s side; and after explaining in what good fortune consisted, so far as it concerned the happi­ ness of a prince in his worldly empire, the question arose as to what “ good fortune” was when considered in refer­ ence to the future.:. After much discussion, they resolved to go to the .Rcklhi Tree, where the World-honoured had just overcome Mdra, and put this question to him, What is the secret of real “ good fortune” ?</p>
+<p>On which the Master opened his mouth and repeated these lines:—</p>
+<p>“ Bucldha, the Honoured above all gods, Tnthigata, the ever-wise and intelligent, .is asked by the learned sages of the Brahmachariu sect in whau consists the enjoyment of good fortune.</p>
+<p>On this Buddha, the compassionate, for their sake enun­ ciates true wisdom.</p>
+<p>He who has faith, and de-<sup id="fnref:p192-1"><a class="footnote-ref" href="#fn:p192-1">18</a></sup></p>
+<p>GOOD FORTUNE.</p>
+<p>175 lights in the true Law, this man is fortunate above all others.</p>
+<p>He who looks for good luck neither from gods or sacrifices to spirits (but from himself) is truly fortunate.</p>
+<p>A friend of the virtuous, and holding with, the righteous, always making the consideration of virtue his first aim, keeping his body in strict obedience to the rules of propriety, this man is fortunate indeed:</p>
+<p>Avoiding bad people and following the good, giving up wine, and using strict moderation in all personal gratifi­ cation, not lusting after female beauty, this man is indeed 0 fortunate one.</p>
+<p>Ever anxious to listen to the rules of right conduct, persevering in the study of the Law and Rules of Discipline (Dharma and Yinaya), self-restrained and without offence, this man is fortunate above all.</p>
+<p>If a householder, then caring for his father and mother, and looking after the welfare of his house, and properly fostering his ■wife and child, not occupying himself in vain and useless avocations, this man is indeed fortunate. Not giving way to idleness or self-honour, knowing the character of moderation (as to himself), and thoughtful of his friends, at proper times reading the Scriptures and practising (himself in them), this man is truly fortunate.</p>
+<p>Patiently continuing in the way of duty (of what he hear- he ought to do), rejoicing to see a religious person (Shaman), and ever inviting such an one to instruct him in religion, this man is happy.</p>
+<p>Observing the reli­ gious seasons (fasts), and during such seasons using strict self-abstinence, always desiring to see the virtuous and holy man, placing his confidence in</p>
+<p>DHAMMAPADA. the instruction of the enlightened, this man is for­ tunate.</p>
+<p>Onco convin'ced .'of the happiness of reli­ gion (B6dhi), then with upright heart never swerv­ ing from his faith, desiring above all things to ! escape the three evil ways (of birth), this man is truly happy.</p>
+<p>With equal mind, devoting himself '•to charity, honouring all the wise alike, and pay­ ing respect to the Divine Spirits, this man is in­ deed happy.</p>
+<p>Always anxious to get rid of sensual desires and covetousness, to escape from delusive thoughts, ignorance, and anger, ever constant in the pursuit of true wisdom, this man is indeed for­ tunate.</p>
+<p>Even in discarding the evil using no ex­ traordinary appearance of effort, but steadily per­ severing. in the practice of what is right, always acting as he ought to act, this man is fortunate indeed.</p>
+<p>Full of love for all things in the world, practising virtue in order to benefit others, this man alone is happy.</p>
+<p>The wise man dwelling in tire world, pursuing this line of fortunate behaviour with constancy, ever pressing onwards to complete what knowledge he has gained, this is a happy man indeed.” The BrahmachMn, having heard the instruction of Buddha, felt his heart full of joy; immediately he arose and worshipped, and took refuge, in Buddha, the Law, and the Church. The Nirgrantha and his followers, having heard these words, were very glad, and after due worship they ob­ tained permission to become Shamans, and soon obtained inward illumination (the eyes of the Law).<sup id="fnref:p194-1"><a class="footnote-ref" href="#fn:p194-1">19</a></sup></p>
+<p><em>Scan pages 153–194 of the <a href="https://www.indianculture.gov.in/rare-books/title=Trubner's_Oriental_Series._II:_Texts_From_the_B.../nid=240431">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p155-1">
+<p>That is, a secular life.&#160;<a class="footnote-backref" href="#fnref:p155-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p156-1">
+<p>There is ft general agreement here with vor, 30K;of the Pali.&#160;<a class="footnote-backref" href="#fnref:p156-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p163-1">
+<p>Compare ver. 324 of the Pill.&#160;<a class="footnote-backref" href="#fnref:p163-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p166-1">
+<p>Compare ver. 33S of the Pali.&#160;<a class="footnote-backref" href="#fnref:p166-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p167-1">
+<p>For the moaning, of these terms</p>
+<p>Buddhists in China), vide Ohilder’s (tranquillity and contemplation, the</p>
+<p>Diet., sub. voc. chi k m n of the Tieh-tai school of&#160;<a class="footnote-backref" href="#fnref:p167-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p167-2">
+<p>“ Sftdhu”—an expression of ap­</p>
+<p>proval, as our “ Amen.”&#160;<a class="footnote-backref" href="#fnref:p167-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p169-1">
+<p>Compare vere. 345, 346 of the TAli. ‘u«f’ 1&#160;<a class="footnote-backref" href="#fnref:p169-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p170-1">
+<p>This seems to correspond to the “ spider ” simile in ver. 347 of the P4U.&#160;<a class="footnote-backref" href="#fnref:p170-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p172-1">
+<p>This is a literal translation-! cannot render it otherwise.&#160;<a class="footnote-backref" href="#fnref:p172-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p176-1">
+<p>This section, as I Lave already observed, does not occur in the M i.&#160;<a class="footnote-backref" href="#fnref:p176-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p181-1">
+<p>The reader will observe the similarity of theFAli version, vers. 383, kc,&#160;<a class="footnote-backref" href="#fnref:p181-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p181-2">
+<p>The sense appears to be “ regarding both this world and' the other lift nothing. ” Compare the Pali orapdra.&#160;<a class="footnote-backref" href="#fnref:p181-2" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p183-1">
+<p>The chapters whioh follow are not found in the P&amp;li.&#160;<a class="footnote-backref" href="#fnref:p183-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p185-1">
+<p>The expression used hero for “ law,” implies “ the expanded lavr,&#160;<a class="footnote-backref" href="#fnref:p185-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p185-2">
+<p>aaddharina.”&#160;<a class="footnote-backref" href="#fnref:p185-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p187-1">
+<p>the terms of diseipleship, and finally entered the Paths.&#160;<a class="footnote-backref" href="#fnref:p187-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p189-1">
+<p>the five rules of a lay disciple, and entered the first Bath.</p>
+<p>2. In days of old, when Buddha was residing at the Jeiavana Vihara, near SiAvastf, preaching his law for the good</p>
+<p>i Compare the Greek &amp;-of irfpm [Jnventw Mmtdi, cap. yi.).&#160;<a class="footnote-backref" href="#fnref:p189-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p192-1">
+<p>This section agree* with the “ MaliAmangala Suite'’ of the SuiteNipita.&#160;<a class="footnote-backref" href="#fnref:p192-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p194-1">
+<p>[Skt.] BY [Skt.] L LAN TY NE, HANSON A ND CO.</p>
+<p>EDINBURGH AND LONDON&#160;<a class="footnote-backref" href="#fnref:p194-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="buddha.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 8. BUDDHA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+8. BUDDHA
+</div>
+</div>
+</a>
+<a href="../lib-ic-240769-text/index.html" class="md-footer__link md-footer__link--next" aria-label="Next: Overview and preface">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Overview and preface
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,819 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-ic-241633-text/lecture-i.html">
+<link rel="prev" href="table-of-contents.html">
+<link rel="next" href="lecture-ii.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=0342bceaf1"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. LECTURE I - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-lecture-i" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. LECTURE I
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Outlines of an History of the Hindu Law of Partition, Inheritance, and Adoption (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+TABLE OF CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. LECTURE I
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="lecture-i.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. LECTURE I
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-lecture-i" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 LECTURE I
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="lecture-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. LECTURE II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. LECTURE III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. LECTURE IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. LECTURE V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. LECTURE VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. LECTURE VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. LECTURE VIII
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-lecture-i" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 LECTURE I
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-lecture-i">Chapter 1: LECTURE I<a class="headerlink" href="#chapter-1-lecture-i" title="Permanent link">&para;</a></h1>
+<h2 id="11-lecture-i">1.1 LECTURE I<a class="headerlink" href="#11-lecture-i" title="Permanent link">&para;</a></h2>
+<p>( H O M E D E ^ T T )</p>
+<p>' ^ ^ - £ _ R j L s y</p>
+<p>LECTURE I. NEW MATERIALS FOR A HISTORICAL STUDY OF HINDU LAW.</p>
+<p>THE COMMENTARIES AND DIGESTS. Importance of Indian Law — Advantages of the historical method — T"!VT'‘'.'i,',C Jurisprudence— Recent progress in the study of Indian Law tarics — Asaluiva— His lost Commentary on the Code of 5Linu — Med ic. t 1 Matuiblrasbya— Restored by Madanapiila — Medhatitbi’s Smrinviveka merit as a commentator — Other commentaries — Govindaraja barvajna</p>
+<p>Xaravana — Kulluka — I’agbavananda — A Kashmirian Cororiient.it) _</p>
+<p>Namiamicharvii — Importance of these works — Mitakshara — Apararka</p>
+<p>Culapani — Vicvecvara — .Nandapandita — Biilambhatta — Commentaries on the Vishnu, Pmaearn, Apastamba’ Gautama Smyitis — Importance the Commentaries — Schools of law — Hetmidri and Ibilapati malla — The live schools of law — Madras digests — Dayahhaga navabhaniatia — Treatises on adoption — Two general questions school and the other schools — Rise of the Bengal school</p>
+<p>Ben* . •</p>
+<p>Question as to the practical character of the digests</p>
+<p>Ran o of their authors — They are scientific treatises. I n d i a n Law has been, and is being, studied by thousands Importance in India, on account of its practical importance which ^ h u n cannot be rated too highly.</p>
+<p>But this time- tonouied system of Law and Jurisprudence has another claim tor consideration still, which rests on its intrinsic va ue ami interest for every student of the history and i mature ot the East. It is a mere truism to say that not. ung is better capable of illustrating the degree and Kind ot culture attained by a nation than its laws and usages, lho Indian, soil lias not only been productive in deep thin vers, eminent founders of world-religions, and gifted poets, out it has brought forth a system of law which, after having spread over the whole vast Continent ot India, has penetrated at an early period into Burma and Siam, and has become the foundation of written law in these two countries. modern times, after the establishment of British rule m India, the hold of the early native institutions over the Indian mind was found to have remained so hrm, that it NEW MATERIALS FOR HISTORICAL STUDY OF HINDU LAW. Lecture was considered expedient to retain the old national system °1 inheritance and adoption amidst the most sweeping changes which had been introduced in the administration of the country and in judicial procedure.</p>
+<p>It was the desire to ascertain the authentic opinions of the early native legislators in regard to these subjects which led to the discovery of Sanskrit Literature.</p>
+<p>European Sanskrit Philology may be said then to owe a debt of gratitude to the memory of the ancient Sanskrit Lawyers of India, and there is no better way of repaying this debt than by care­ fully studying their compositions. Nothing can be more satisfactory to the Sanskritist besides than to follow in the wake of scholars like Sir W. Jones and Colebrooke, who in this city nearly a century ago have laid the foundation both of Sanskrit Philology and of the study of Indian Law. A.ivan- ^</p>
+<p>It is with the antiquarian, and not with the practical, hU«rlcaihe asPeet 5&gt;f this system of legislation that I shall have to deal with.</p>
+<p>The University of Calcutta, by fixing the method. subject for this course of Lectures in the way in which they did, have shown their genuine appreciation of purely scien­ tific research in the department of Indian Law. discussion of modern case-law and, in particular, of those changes which have been wrought on the law of the Sanskrit treatises by the decisions of the Courts, does not enter into the scope of these Lectures at all.</p>
+<p>It is certainly not saying too much, however, that a scientifici.e. a historical—study of Indian Law is capable of producing immediate and tangible results even for the practical ends of the professional lawyer.</p>
+<p>Generally speaking, the his­ torical method has been successively applied to all the more important legal systems of Europe, with such complete success, that its thorough application to the study of Indian Law has become a necessity.</p>
+<p>It is impossible to obtain a real insight into the principles of any legal system without knowing its history.</p>
+<p>But many questions of detail even that have arisen for decision in the Courts, naturally fall within the province of the Sanskritist and antiquarian rather than of the lawyer.</p>
+<p>Supposing a Judge or Pleader in one of those European countries where Roman Law is still in force were to appeal to a passage of doubtful import in the Digest of Justinian, and would try to put a new construction of his own upon it, without being acquainted with Latin, bis opinion even if correct would not carry the least weight with it. The same</p>
+<p>COMMENTARIES AND DIGESTS. principle does not seem to have been maintained in the Leotubk analogous case of the interpretation of Sanskrit Law-texts in India. It should also be borne in mind that there is no better Comparaway for getting over that supposed dryness, which has five,,uris~ been a standing reproach to the study of Hindu Law, pm t,!Ce’ than by glancing at it from a historical point of view. I never could help wondering, when I was told by professional lawyers or by brother Sanskritists, that they consider Hindu Law as an uninteresting and even repul­ sive subject, and I feel persuaded that it cannot fail to interest any one who studies it Jiistorically. Among students of Comparative Jurisprudence in Europe, the legal history of India is becoming quite a favourite subject. For all researches into the early history of institutions, India is the very country.</p>
+<p>Moreover, in spite of its generally archaic character Indian legislation in some respects has early reached a degree of perfection equal or superior to anything to be met with in the contemporaneous law-codes of Europe. Let me give you one example from that part ot the old Indian Law which is still enforced in the Courts. One of the fundamental principles of the Law of Inheritance in Roman Law and in the modern legislations of Europe is what is called the right of representation.</p>
+<p>Where, e. g., the estate of a man descends on his death to his grandsons, they do not take it in their own right, but as representatives of their predeceased father or fathers, and the amount of each share is regulated according to the number of the deceased owner’s sons, and not according to the number of his grandsons.</p>
+<p>This rule, simplo and obvious as it appears to us, has been vainly sought for in the old Teutonic Laws, but it is enounced as distinctly as possible in the old metrical law-hooks of India, and worked out in detail in the Sanskrit Commentaries and Digests. ft is indeed quite recently only that a comprehensive Recent study of the legal history of India has become possible, Pr°Rrcss &gt;'» owing to the rapidly progressing recovery and publication oMmium of the principal sources of Indian Law. The CommentariesIawand Digests, which will form the subject ot the present Lecture, are of 'paramount importance in settling the modern Law of Inheritance, Partition, and Adoption. Nevertheless, the accretions to our knowledge of these works have been comparatively trifling during more than halt a century after the epoch of Colebrooke.</p>
+<p>It is only within the last NEW MATERIALS FOR HISTORICAL STUDY OF HINDU LAW. Lecture twenty years that such important works as the Vivadachintamani, YTramitrodaya, Smritichandrika, Madhavlya, and ' Sarasvativilasa have become accessible to the general reader through the medium of English translations.</p>
+<p>What is even more important for the progress of Indian Law studies, the systematic search for MSS. recently instituted both by Government and by private persons in every part of India has succeeded in dragging into light a number of important law-books which had escaped even the notice of Colebrooke, extensive as his collection of legal Sanskrit MSS. certainly was.</p>
+<p>It is chiefly of these recently dis­ covered works that I intend to speak in this Lecture, but I will also advert to some points of interest that have come to light in regard to the history of works long since known. Some cpxestions of a more general nature may be advan­ tageously reserved for discussion at the close of this Lecture, when it will be seen in what manner the solution of these questions has been facilitated by the new dis­ coveries referred to. The Com- The Commentaries, as a class, are older than the Digests memories. (Dharmanibandhas), and it is natural that they should be so. When the early law-books of the Smriti period had ceased to be readily intelligible, the next thing to do would be to compile good Commentaries on them, and systematic expositions of the law, based on these Commentaries, would follow in due course.</p>
+<p>Here it should be noted, however, that the earliest Commentaries which in this as in other branches of Sanskrit literature pass under the name of Bhashyas are extremely copious works.</p>
+<p>The writer of a Bbashya, far from confining himself to the elucidation of difficult passages in the work he is commenting upon, will introduce a good many disquisitions on kindred subjects, and the connection of these subjects with the scope of the original work is a very remote one indeed in many instances.</p>
+<p>The more recent Commentaiies which are vari­ ously designed as Vrittis, Vivritis, Vivaranas, Tikas, etc., are as a rule less prolix than the Bhashyas.</p>
+<p>Nevertheless, the size of some of those Tikas, which are commentaries of commentaries, is very considerable. Asuliaya. Asahaya’s Bbashya of the Narada-smriti1 is probably the oldest Law Bhashya in existence.</p>
+<p>The name of Asaliaya<sup id="fnref:p16-1"><a class="footnote-ref" href="#fn:p16-1">1</a></sup></p>
+<p>COMMENTARIES AND DIGESTS. lias been sometimes taken for a mere epithet denoting ‘ peer- Lectuue less/ and used to qualify the naineof the renownedcommentator Medhatithi, with whom Asahaya is frequently associated iu the law-books.1 Colebrooke, however, while giving this interpretation on the authority of JBalambhatta, has pointed out himself that the word £ Asahaya ’ is used as a proper name hi an old Digest, the YivadaratUakara.</p>
+<p>In other works- also Asahaya is frequently quoted or referred to as distinct from Medhatithi, and the existence of this author has now been placed beyond doubt by the recovery due to Professor Biihler of a large fragment of his Commentary of the Narada-smriti.</p>
+<p>It is true that this work of Asahaya lias not been preserved in its original form, but in a revised edition prepared by Kalyanabhatta, who, according to his own statement, recast the composition of Asahaya which hail been defaced by the carelessness of negligent scribes.3 it is quite possible that this remodelling may have wrought change on Asahaya’s work; at the same time it ul-iushes valuable evidence in favour of its antiquity, as a ong interval of time must have elapsed before it could have become necessary.</p>
+<p>Direct proof of the early date of ,sa u3 a s Commentary is to be found in the way in which the name of Asahaya is referred to by the later Jurists, ijuanecvara (11th century), in the Mitakshara, is not the on y author who quotes him at the head of law-writers and p aces lum before such an old writer as Medhatithi even, n other works too, especially in the Sarasvatlvilasa, sahaya is placed first} almost whenever his name is assocu ed with the names of other authorities.</p>
+<p>This is sufficun to show to any one acquainted with Indian habits of expiession that Asahaya was looked upon as the earliest commentator of law-works.</p>
+<p>On the other hand, it is neces- Vi'i a later date to him than the 5th century composerl</p>
+<p>^ a^ou^ th© time when the Narada-smriti was As in several cases the remarks quoted from Asahaya in iiisiost<sup id="fnref:p17-1"><a class="footnote-ref" href="#fn:p17-1">2</a></sup> NEW MATERIALS FOR HISTORICAL STUDY OF HINDU LAW. Lectubb the Digests relate to texts of Manu, lie may be supposed to have written a Commentary on the Code of Manu, besides tarv on the his Commentary on the Narad a-smriti, and this supposition Mami°f *'s ren^ered nearly certain by a passage of the Sarasvativilasa.1 The next oldest work that has been preserved, the famous Manubhashya of Medhatithi, is also a Commentary Manuon the Manu-smriti.</p>
+<p>It must have been composed in the bhashya. 8th or 9th century A.D.2 In spite of Medhatithi’s early date, Asahaya was not the only author who preceded Medhatithi in commenting on the Code of Manu.</p>
+<p>On the contrary he often refers to three or four different interpre­ tations proposed by other commentators of difficult terms or sentences in the Code of Manu. Unfortunately, he does not mention any one of his predecessors by name.</p>
+<p>Those works which he does quote by name, such as the Gautama, Apastamba, Vishnu, Yarna, Narada and other Smyitis, Rumania, Jaimini’s Philosophical Aphorisms and Patanjali’s Mahabhaahya are nearly all of considerable antiquity. In one place he denotes the Srariti writers by the appella­ tion of Dharmasutrakaras, “authors of Dharmasutras,” which ancient designation of the Sutra works on law is very seldom found in the other Commentaries.</p>
+<p>As for the native country ot Medhatithi, it has to be looked for in the South, rather than in the North, as the name of his father V Iras vain in terminates in ‘ Svamin,’ which is a very common ending in South Indian names, and as he is quoted by such early South Indian authors as Vijnaneyvara (12th century),3 Devannabhatta (18th century),4 and Hemadri (12th or 13th century), whereas the earliest authors of the Bengal School, such as Jlmutavahana and Raghunandana, do not allude to the writings of Medhatithi, though they quote other com­ mentators of Manu. ^ Nevertheless, it is to the ruler of a North Indian State, Restored IwpMa!ia" K'no Madanapala of Kashtha, that the preservation of Medhatithi’s Commentary appears to be chiefly due.</p>
+<p>The<sup id="fnref:p18-1"><a class="footnote-ref" href="#fn:p18-1">3</a></sup><sup id="fnref:p18-2"><a class="footnote-ref" href="#fn:p18-2">4</a></sup><sup id="fnref:p18-3"><a class="footnote-ref" href="#fn:p18-3">5</a></sup><sup id="fnref:p18-4"><a class="footnote-ref" href="#fn:p18-4">6</a></sup></p>
+<p>COMMENTARIES AND DIGESTS. old tradition to that effect was already known toColebrooke, Lectuuu stating as lie does that .the Commentary of Medhatithi having been partly lost has been completed by other hands</p>
+<p>This at the Court of Madanapala, a Prince of Digli. meritorious deed of Madanapala, who appears to have reigned m the 14th century,1 is extolled in a Sanskrit verse, which 1 have met with in seven old MSS. of Medhatithi’s Commentary, from divers parts of India.2 That the original work of Medhatithi should have undergone any consider­ able change at the hands of King Madanapala or his advisers is far from probable.</p>
+<p>It is true that the now existing MSS. of Medhatithi’s Commentary differ occasionaij,j b ™ one another and from the text us receptus.</p>
+<p>Thus the 8th chalky; has only 348 Clokas in one India Office Mb. to the 420 Clo’iVk^of the *textus receptus, and the 9th chapter is wanting^ altogether in most of the MSS. But the fact of the Sanskrit verse referred to occurring in so many MSS. renders it very likely that nil the now existing copies of Medhatithi’s Commentary are derived from the copy prepared by King Madanapala or by lift udlatus, the well-known Jurist Vigvegvara.</p>
+<p>The discrepancies referred v&gt; must, therefore, be of modern growth.</p>
+<p>Nor deft8 that i-an.^viit verse imply that the original composition of Me-</p>
+<p>11 xvas altered or added to by Madanapala, though om. might be led to think so from the terms used b}7' Colei°oke. Jffie whole traditional statement about King at nnapala really comes to this that he procured MSS. of<sup id="fnref:p19-1"><a class="footnote-ref" href="#fn:p19-1">7</a></sup> NEW MATERIALS FOR HISTORICAL STUDY OF HINDU LAW. Lkctube Medhatithi’s Commentary from abroad and got them copied, because in his own country no copy was to be bad.</p>
+<p>Before compiling bis Commentary on the Code of Manu, Medha- Smi'iti Medhatithi appears to have written a law-digest, called the viveka" Smritiviveka.</p>
+<p>This work is repeatedly quoted by him in his Commentary as containing a full exposition of doc­ trines touched on incidentally in the latter work.</p>
+<p>Judging from the numerous references to the opinions of His merit as a com- Asahayaand Medhatithi in the more recent law-books from menu tor. f |ie Mitakshara downwards, the influence exercised by these two authors, especially the latter, on the development of Jurisprudence in India, must have been very considerable. Nor is this wonderful, considering the vast amount q{</p>
+<p>Jones matter contained in Medhatithi’s immense y^ljme. and Haughton have charged it XYth prolixity and obscu­ rity; nor is this charge wh^fy unfounded, looking at this work in the light of £ mere Commentary.</p>
+<p>It abounds more than any p^ner law-book in Mimamsa terms and dissertation.</p>
+<p>But it also contains a host of inter­ esting obsei7atjons on the every-day life of the period, and it is simply invaluable as being the earliest extant Commentary of the Code of Manu, and as recording the options of a number of earlier writers on every difficult Passage in that work. memories1"</p>
+<p>influence of Medhatithi on the development of Indian Law is exhibited with particular clearness in the numerous subsequent Commentaries by which bis own Bhashya was followed and gradually superseded in author­ ity.</p>
+<p>Sir W. Jones in the preface to his translation of Manu, and Colebrooke after him, quotes four commentators of that author:—</p>
+<p>1. Medhiitithi.</p>
+<p>Dliaranidhara.</p>
+<p>2. Govindaraja.</p>
+<p>Kullukabhatta. However, recent research in this field has brought to light seven old Commentaries of the Code of Manu, besides disclosing the former existence of a number of other works of this class that have now been lost. Govinda- From the way in Which Kulluka refers to Medhatithi and Bhojaraja, it is clear that he looked on the former as being the oldest, and on the latter as being the next oldest, commentator of Manu.1</p>
+<p>Govindaraja, in his opinion, was<sup id="fnref:p20-1"><a class="footnote-ref" href="#fn:p20-1">8</a></sup></p>
+<p>COMMENTARIES AND DIGESTS. decidedly posterior and inferior in authority to those Lbotukb two ancient, authors, and in many passages of his Commenttary Kulluka may he seen engaged in refuting the opinions of Govindaraja, which, as I have found, has not prevented him from transcribing verbatim large portions of his work without acknowledgment.</p>
+<p>To Govindaraja, and not to his follower Kulluka, belongs by right the rather exaggerated emogium bestowed on the latter work by Sir W. .Jones, who ways of Kulliika’s Commentary that it is the shortest, yet the most luminous; the deepest, yet the most agreeable Commentary ever composed on any author, ancient or</p>
+<p>Again, it is not Kulluka as modern, European or Asiatic. .aughton has asserted, but Govindaraja, by whom “ the gist of Medhatitlii’s remarks has been condensed in an a&lt; mirably clear and masterly style.”</p>
+<p>Where Govindaraja ias departed from the opinions of his predecessor, he has</p>
+<p>-d ways done so with success.1</p>
+<p>As regards the date o Govindaraja s work, it must be decidedly more recent lan the lost Commentary of Bhojaraja, which belongs to the n ' 1 century.</p>
+<p>The lower limit is furnished by the fact ia Govpidaraja’s ManuTTka is quoted in the Dayabhaga and m ISarayana’s Commentary, both of which works cannot be placed later than the 15th century.</p>
+<p>The fact</p>
+<p>Govindaraja being quoted in the Dayabhaga stands 'ii the way ^ of his supposed identity2 with Govindac landra, a king of Benares, who was contemporaneous with Nrisinha, a law-writer of the 15th century. He might lather be identified with another Govindaciiandra, who ic'gued in Canouj in the 12th century.3 The MS. of his }yoih gives no clue to his date and parentage except that<sup id="fnref:p21-1"><a class="footnote-ref" href="#fn:p21-1">9</a></sup><sup id="fnref:p21-2"><a class="footnote-ref" href="#fn:p21-2">10</a></sup></p>
+<p>NEW MATERIALS FOR HISTORICAL STUDY OF HINDU LAW. Lecture Sarvajna or Sarvajna Narayana- comes next.</p>
+<p>This is a , brief but ambitious Commentary.</p>
+<p>It explains selected pas­ sages only, and does not repeat the whole text of the Code of Manu.</p>
+<p>Narayana differs from his predecessors wherever it is possible to do so, and a Cloka recurring at the end of several sections of his work claims for him the merit of having entirely superseded through his gloss the bad Com­ mentaries composed by other authors.1</p>
+<p>Though Narayana’s explanations deserve careful consideration in every case, as we shall have occasion to observe in the course of these Lectures, the desire to be original has sometimes tempted him into interpreting his text in a highly artificial manner. The native country of Narayana may perhaps be inferred from the circumstance that all the MSS. hitherto discovered of his work have turned up in Western India.2</p>
+<p>The earlier limit of the composition of his work is furnished by the fact that he quotes Govindaraja (in the gloss on VIII. 123) and the lower limit by the time in which the MS. dis­ covered by Professor Buhler has been written, viz., A.D. 1497. All the Commentaries hitherto mentioned have been unde­ Kuiluka. servedly put in the shade by the renowned gloss of Kullukabhatta, called Manvarthamuktavall.</p>
+<p>This work has been used as the sole basis of all hitherto published editions and translations of the Code of Manu, excepting perhaps M. Loiseleur Deslongscharnps’s French translation, for which the Commentary of Raghavananda has now and then been used aloug with Kulluka’s gloss. Kuiluka states in the' pre­ face to his work, that he compiled it in Benares, whilst Bengal was his native country.</p>
+<p>His countryman Raghunandana is the earliest author with a known date who quotes * Kuiluka, whereas Jimutavahana, who lived before Raghu­ nandana, does not quote Kuiluka, but his predecessor Govindaraja.</p>
+<p>Kulluka’s epoch thei'efore would fall between the early part of the 16th century, when Raghunandana J Thus iu III. lfi, he interprets the genitive forms occurring in this &lt;;loka as gcnit 'nri originix, denoting descendants of Gautama, Caunaka, and Bhrigu, instead of recognizing the correctness of the interpretation adopted by all the other commentators, that they contain tne names of law authors, who are referred to as authorities by Maun. See P. von Bradke on the Mlinava Grihya3utra. Journ. Germ. 0. S., vol. xxxvi.</p>
+<p>COMMENTARIES AND DIGESTS. flourished, and whatever date may be assigned to Jimuta- Lecture valiana. He cotdd hardly have liyfed before the 15th century. Raghunandana has been sometimes identified with Raghavauanda or Ramananda, the author of a valuable Commen- nanda. tary on the Manu-smriti, called Manvarthachandrika. The x’emote likeness of thenames is however the only founda­ tion for this hypothesis.</p>
+<p>This commentator has generally followed Kulluka,but withoutcopying his remarks slavishly, lnsown observations being sometimes very useful. In several places he refers to Govindaraja and Medhatithi as well, and in the beginning of his Commentary1 he states that it is based on the works of Kulluka, Narayana, Govindaraja, and Medhatithi.</p>
+<p>By reversing this arrangement the order is leceived in which these men seem to have succeeded one another in point of time, and Raghav&amp;nanda’s statement may be taken to corroborate the correctness of the chrono­ logical arrangement proposed above.</p>
+<p>If Kulluka cannot be referred to an earlier period than the 15th century, his successor Raghavananda may be supposed to belong to the 16th century.</p>
+<p>The fact that Raghavananda quotes Culapani points likewise to the 16th century as the terminus a quo lor the composition of his Commentary.</p>
+<p>The lower limit of the composition of Raghavananda’s work tails within the year 1G50, which is about the a^e of the oldest existing MS. of it.2 An anojiymous Kashmirian Commentary is found in a a Kashbirch-bark MS. written in the Carada character of the Code Commenof Manu, and may therefore be conjectured to be at least tary. two hundred years old.3 It is very brief, and seems to f°llow Kulluka in many places, but it is equally possible that the glosses in question may have been derived in each work from a common source, exj. from Govindaraja’s Commentary, with which the Kashmirian Commentary agi'ees characteristically in the arrangement of Manu, VIII. 182—184. Nandanacliarya’s Commentary called Nandini, which ex- Nandana-<sup id="fnref:p23-1"><a class="footnote-ref" href="#fn:p23-1">11</a></sup><sup id="fnref:p23-2"><a class="footnote-ref" href="#fn:p23-2">12</a></sup> NEW MATHRIAL8 FOlt HISTORICAL STUDY OF HINDU LAW. Lectuue India, as all the hitherto known MSS. of it have been written in South India and agree characteristically in the ’ ' choice of readings with other South Indian MSS.1 Importance There is thus a continuous series of Commentaries of the vorkaSe Code of Manu from Medhatithi in the 8th or 9th century down to modern times. The importance of these works for the history of Hindu Law and for a proper interpretation of the Code of Manu is obvious.</p>
+<p>Manu was looked upon as the first of legislators. The authors of compilations on law are constantly appealing to his enunciations, and in the con­ structions which they put on them they were naturally guided by the opinion of the authoritative Commenta­ tors.</p>
+<p>These learned men no doubt have twisted the sayings of Manu very much in a great many cases in order to make his ordinances agree with the usages of their own time and with the statements of other legislators. European Sanskrit Scholars will therefore not accept their interpretations without testing them.</p>
+<p>But the opinions of each one Commentator maybe checked by consulting the works of his brethren, and the recovery of the sources of Kulluka and of so many old Commentaries generally, has placed the interpretation of the Code of Manu on an entirely new basis. Next to the Code of Manu, the Yajnavalkya-smriti Mitakshara appears to have received the largest share of attention on the part of the medheval law-writers.</p>
+<p>Three of the Com­ mentaries they wrote on it are now in existence, and a fourth, composed by Vitjvarupa, must have furnished in a great measure the basis of the best known and most important work in the whole department of Hindu Law.2 I am referring, of course, to the celebrated Riju Mitakshara Tika or Riju Sam mitakshara or Pramitakshara or Mita­ kshara simply,3 a Commentary on the Yajnavalkya-smriti, composed by the ascetic Vijnanetjvara of Kalyanapura in the Nizam’s dominions towards the end of the 11th or beginning of the 12th century.</p>
+<p>He was a contem­ porary of King Vikramanka, whose reign falls between<sup id="fnref:p24-1"><a class="footnote-ref" href="#fn:p24-1">13</a></sup><sup id="fnref:p24-2"><a class="footnote-ref" href="#fn:p24-2">14</a></sup></p>
+<p>Cum ENT ARIES AND DIGESTS. the years 1070—1127 A. D.1</p>
+<p>The Mitakshara has early Lectuise become the standard work on law in the greater part of India, and its influence on the administration of justice has been increased under British rule through the medium of Colebrooke’s translation of the section on Inheritance. This section comprises only a 14th or 15th part of the whole of the Mitakshara, which is a very ample composi­ tion standing ou a par with the old Bhashyas, though it is designed as a Vivriti or Tlka in the Colophons. Colebrooke’s translation, a masterpiece in its own time, shares to a certain extent the fate of Sir William Jones’s translation of Manu and of other productions of the same age, which have become antiquated by the progress of Sanskrit studies.</p>
+<p>It contains a number of inaccuracies and mistakes, which, however slight in themselves, must not be left unnoticed in the course of these Lectures, on account of their important bearing on divers controverted points in</p>
+<p>The Sanskrit text of the Mitakshara has Hindu Law. been frequently printed in India, the new Bombay edition of. 1882 being the best, though it is by no means free from mistakes.</p>
+<p>The Cilahara King Apararka or Aparaditya, who reigned Apuiarka. over the Konkan in the 12th century,2 wrote a Bhashya °u the Yajnavalkya-smriti, which, though less renowned than the Mitakshara, is frequently quoted in subsequent Higests, such as the Smritichandrika, Chaturvargachintamani, Madanaparijata, Dattakamimainsa, Vivadatandava, Sarasvativilasa and other standard works composed in divers parts of India.</p>
+<p>This Commentary is equal or superior in bulk to the Mitakshara, and far richer than the latter Work in quotations from lost Smritis.</p>
+<p>Apararka’s views oiten agree closely with those held by Vijnane§vara, and the fact that he never mentions the Mitakshara by name, has been explained as a result of Indian etiquette, which does not allow a royal author to notice expressly the opinions of another sovereign’s servant by name.</p>
+<p>It seems more probable, however, that both writers drew from a common source.</p>
+<p>For it is quite doubtful whether Apa- Tarka knew the Mitakshara as he may have been for some tune contemporaneous with rijnane§vara,3 and as he<sup id="fnref:p25-1"><a class="footnote-ref" href="#fn:p25-1">15</a></sup><sup id="fnref:p25-2"><a class="footnote-ref" href="#fn:p25-2">16</a></sup></p>
+<p>n ew MATERIALS FOR HISTORICAL STUDY OF HINDU LAW. LKCTunE frequently differs from the latter work about the choice readings in the texts of Yajnavalkya, and occasionally</p>
+<p>Certain opinions, which on questions of principle too. have been viewed as peculiar to the Bengal School, may be traced to Apararka’s Commentary, or to the lost writings of his predecessors.</p>
+<p>Several instances of this special agreement of the Bengal Cm in pan i. writers with Apararka may be found in Culapani’s Commen­ tary _ of the Yaj11avalkya-srariti called*Dlpak’alika.</p>
+<p>This brief work of a Bengal writer, which is similar in kind to Narayana s gloss ot the Manu-smriti, is decidedly more recent than the other Commentaries, but it can" hardly be termed a modern work, as has been done by Colebrooke. It is quoted by Raghunatulana, who flourished about the commencement of the 16th century.</p>
+<p>Nothing tends better to illustrate the high esteem in Vi?ve?vnra. which the Mitakshara was held than the fact, that although a Commentary itself, it was repeatedly commented on by eminent Pandits. Viijveijvara-bhatta wrote by order of King Madanapala, son of Sadharana, his valuable Commen­ tary called Subodhini or Mitakshara-tlka Subodhini or Vi^veqvarl which is an independent work rather than a Commentary, as it dwells at much length on some difficult passages in the^Mitakshara, leaving totally out of sight most others. Alter having written the Subodhini, Vi&lt;jve(;vara compiled another work on law called Madanaparijata,1 which may be advantageously used to supplement the Subodhini.</p>
+<p>King Madanapala, the patron of Viyvegvara, reigned in Kashtha, which was situated to the north of Delhi, on the banks of the Jumna.2</p>
+<p>He is the reputed author himself of a law Digest, called SmritikaumudI, which treats of Achara (religious law) only, and of the Mali area va, which is quoted in the SmritikaumudI. however the author of the latter work refers to the Madanaparijata as to a production of his own, it has been argued with justice that the SmritikaumudI too must have been composed by Vi^vegvara and not by Madana­ pala himself.The same remark applies to Madanapala’s<sup id="fnref:p26-1"><a class="footnote-ref" href="#fn:p26-1">17</a></sup><sup id="fnref:p26-2"><a class="footnote-ref" href="#fn:p26-2">18</a></sup><sup id="fnref:p26-3"><a class="footnote-ref" href="#fn:p26-3">19</a></sup></p>
+<p>COMMENTARIES AND DIGESTS. alleged restoration of Medh&amp;fcithi’s Commentary.</p>
+<p>Madana- Lectcjke pala’s date is referred to the 14th century by Colebrooke, to the 15th century by Dr. Burnell, and to the 12th century by Rajkumar Sarvadlukari.</p>
+<p>The last of these three dates cannot be correct, as Vi^v^vara mentions among liis sources the Smritichandrika and Hemadri’s Digest, both of which works were composed in the 13th century in South India, far away from the native country of iyveqvara. Besides, the writings of Vigveyvara, as far as my present researches go, are not distinctly alluded to by any earlier writer than by Raghunandana, who, as mentioned before, lived in the early part of the lGth century.1 2 One out of the many modem writers who have made Nnndause of the writings of Vi(ye£ vara is Nandapandita, the son of pa,uhta- Ramapandita, a Dharmadhikari of Benares.</p>
+<p>His numerous productions include a Commentary on the Mitakshara called Pramit&amp;kshara or Pratitakshara.</p>
+<p>fragment of this work, consisting of about two-thirds of the first Adhyaya, -I have seen in the private library of the learned and able Librarian of the Sanskrit College in Benares, Pandit Dundiraj Dharmadhikari, who is ninth in descent from Nanda­ pandita. Veiy likely this work was never finished. The Balambhatta-tika or Lakshnn-vyfddiyana or Mita- p.alamkshara-tika BfdambhattI was either actually composed by a bhahulady, called Lakshmidevi, whose family name was Payagunde, or was attributed to her by courtesy.</p>
+<p>In the former nase, the name of Balambhatta would have to be taken tor her nom de 'plume? In the latter case it might be identified with the name of her son Balakristma.3 Professor Aufrecht thinks this work to have been composed in the latter half °f the 18th century.4</p>
+<p>It cannot certainly he much older than this, as it contains references to the "Viramitrodava, Niruayasindhu, YaijayantI and other wnrks composed in the first half of the 17th century.</p>
+<p>The terminus ad quern is burnished by a good Benares MS. written in A.D. 1782.<sup id="fnref:p27-1"><a class="footnote-ref" href="#fn:p27-1">20</a></sup><sup id="fnref:p27-2"><a class="footnote-ref" href="#fn:p27-2">21</a></sup><sup id="fnref:p27-3"><a class="footnote-ref" href="#fn:p27-3">22</a></sup><sup id="fnref:p27-4"><a class="footnote-ref" href="#fn:p27-4">23</a></sup> NEW MATERIALS FOR HISTORICAL STUDY OF HINDU LAW, The Vishnu-smriti appears to have been the subject of L ecture much comment among those learned in Sanskrit Law, but we have no means of knowing the contents of early Com- ."ja}.mti. men^arjes on it except through the medium of the quotations from them in Nandapandita’s well-known Commentary, the VaijayantL</p>
+<p>It was composed in 1022, and must have been one of tire last productions of its fertile author, as it con­ tains references to three of his previous works, theDattakamimamsaand the two Commentaries on the Mitakshara and Paraxjara-smriti.1</p>
+<p>Extracts from the VaijayantI, together with the text of the Vishnu-smriti, have been published by myself in the Bibliotheca lnclica (1881).</p>
+<p>The VaijayantI has been deservedly designed by Colebrooke as a very excellent and copious work, which might serve like the Mitakshara as a body or Digest of law. Com men- The Para^ara-smriti has been early commented upon by Paii?ara. no less a person than the celebrated Madhava, surnamed Vidyaranya, the Prime Minister of King Bukka, of Vijayanagara in the Dekhan, in the latter half of the 14th century.2 His work, however, can hardly be called a mere Commentary, as far as Civil Law is concerned, as the whole extensive section on the administration of justice has been introduced in the gloss on one verse of Para^ara treating incidentally of the duties of the kingly caste. the section on Inheritance, which has been translated into English by Dr. Burnell,3 Madhava has closely followed the Mitakshara.</p>
+<p>Another Commentary on the Paracarasmriti was composed by Nandapandita. But copious as this work is, the section on Civil Law is extremely brief and insignificant. Common- Among the few remaining old Commentaries of Smriti Arwtmnha wor^s&gt; Haradatta’s gloss on the Apastambya Dharmasutra, and Gauta-called Ujjvala, and his gloss on the Gautama-smriti, called Gautamiya Mitakshara, are perhaps the most impovtant. These two works come up to the true notion of a Com­ mentary in a higher degree perhaps than any of the works hitherto noticed, a philologically exact interpretation of his texts being all that Haradatta had in view.</p>
+<p>This author was a native of Southern India.</p>
+<p>His date is<sup id="fnref:p28-1"><a class="footnote-ref" href="#fn:p28-1">24</a></sup></p>
+<p>COMMENTARIES AND DIGESTS. uncertain, except so far that he cannot have flourished later L ecture t'uin the end of the 16th century.1</p>
+<p>J have dwelt thus long on the Commentaries, because they possess quite a special value and interest to the ofChCfcxCtnh is tori cal student of Hindu Law, as being indispen- “lentaries! sable guides to a real understanding of the contents of the Sinritis, and as being the sources of most of the doctrines contained in the systematic works on law.</p>
+<p>1 he Digests and some of the leading Commentaries are Schools of generally considered to belong to five distinct Schools of Law, Law* t iree in^ the north and two in the south of India.</p>
+<p>The notion ot Indian Schools of Law has been objected to on general grounds, but these objections have been so well 1 eluted by former Tagore Law Professors" that I have nothing to add to their arguments.</p>
+<p>The only question in opinion is, whether there are not far more than five * ctools of Law.</p>
+<p>I think there are, and as an instance of a, further local centre of Hindu Jurisprudence besides fnose five, I may mention the town and district of Dowlatabad in the Nizam’s dominions. One of the oldest and amplest South Indian Digests, HemaJrL unadris Chaturvargachintamani, which is now in course 0 publication in Calcutta in the Bibliotheca Indica, was composed by the Prime Minister of Mahadeva, a native y}ng of Dowlatabad.</p>
+<p>Bhao Daji, in his valuable paper on ^emadri's writings,8 refers his date to the end of the 12th and beginning of the 13th century, and he certainly cannot have lived before that time, as he quotes Apararka, a Wl'iter of the 12th century.4</p>
+<p>Hemadri is frequently hooted in his turn on questions both of religious and</p>
+<p>^aw in fhc Madanaparijata, Dvaityanirnaya, Yaijaymiti, Nirnayasindhu, Samskarakaustubha and other works, appears, however, that the section on Civil Law, which NEW MATERIALS FOR HISTORICAL STUDY OF HINDU LAW. Lectup.e lias not yet been published, is far less copious than the 1 - other portions of his work. After Mohammedan rule had been established in the Daiapati. country, the study of Hindu Law did not therefore become extinct, and in the 16th century we find Daiapati, one of the ministers of the well-known Nizavn Shah dynasty of Ahmcdnao-ar, writing an enormous Digest of Law called</p>
+<p>This title appears to have been derived Nrisinhaprasada. from the name of Nrisinha, who composed the Prayogaparijata.</p>
+<p>The Nrisinhaprasada consists of twelve sections called Saras, which may be fitly compared to the twelve Uddyotas of Madanasinhadeva and to the more famous twelve Mayukhas composed by Nilakantha in the 17th century. Civil Law (Vyavahara) is treated in the fifth Sara. A complete old MS. of the Nrisinhaprasada1 is preserved in the Sanskrit College Library, Benares.</p>
+<p>The last part of the introduction2 runs as follows :— hft</p>
+<p>^T^rDrTnq: II<sup id="fnref:p30-1"><a class="footnote-ref" href="#fn:p30-1">25</a></sup><sup id="fnref:p30-2"><a class="footnote-ref" href="#fn:p30-2">26</a></sup></p>
+<p>COMMENTARIES AND DIGESTS. “ The (Dalapati) who governs the empire of Nizam Shah L ecture writes the Nrismhaprasada in order to show forth the law. Though the Prayogaparijata and other books are in existe nee, let a man versed in science look in this book too for further information.</p>
+<p>In this work, the Nrismhaprasada, twelve Saras are proclaimed, equal to the twelve (rays of the) sun.</p>
+<p>The Sara on sacraments is the first, the Sara treating of daily ceremonies is the second, the Sara on Craddhas is the third, the one recording the proper times for ceremonies is the fourth, the fifth relates to Civil •Law,” etc.</p>
+<p>The following Saras treat of, sixth, Prayagchitta, Penances ; seventh, Kavraavipdha, Transmigration; eighth, Vrata, Religious Vows; ninth, Dana, Religious Gifts ; tenth, Cdnti, Propitiatory Rites; eleventh, Twtha, Places of Pilgrimage; twelfth, Devapvatishtha, Consecra­ tion of Idols. Todarananda’s Saukshyas furnish another instance of a Digest which does not find a suitable place in any of the traditional five Schools of Indian Law.</p>
+<p>An old MS., written in A. D. 1581, of the first section of the VyavaharaSaukshya, containing the chapter on Civil Procedure and the Law of Evidence, has recently turned up in Delhi, and 18 now preserved in the Deccan College, Puna.1</p>
+<p>The intro­ ductory remarks show that Todarananda is the same man ns Todaramalla, the able and powerful Hindu Minister ot<sup id="fnref:p31-1"><a class="footnote-ref" href="#fn:p31-1">27</a></sup> NEW MATERIALS FOR HISTORICAL STUDY OF HINDU LAW. Lecture the Mogul Emperor Akbar (1556-1605).</p>
+<p>It fits in with the conciliating spirit of Akbar’s general policy that one of the most influential men of his court compiled a bulky Sanskrit work on Hindu Law.</p>
+<p>Turning to those Five Schools of Indian Law which were The Five Schools of already known to Colebrooke, I may observe generally that all the principal works but few of the minor ones have now been translated into English.</p>
+<p>It is highly desirable that the materials on which Judges are expected to form their opinion about different points in Sanskrit Law should be speedily completed by placing in their hands translations of all Sanskrit treatises of any importance. RenareJ'</p>
+<p>dates of most of these works are sufficiently ascer- Mithiia.’ tained by this time.</p>
+<p>As regards the law - books pre­ valent in the Bombay Presidency, I may refer you to the exhaustive treatment of the subject in the intro­ duction to the forthcoming third edition of Messrs. West and Buhler’s Digest.</p>
+<p>The two principal authorities ot the Benares School, the Mitakshara and Viramitrodaya, are included among the law-books current in Western India. The Mithila authorities have received an ample discussion in the Preface to P. C. Tagore’s Vivadachintamard and in Bajkumar Sarvadhikari’s Tagore Law Lectures. Madras A signal advance has been recently made in the study of Digest, the Madras authorities, all the five standard works current in that Presidency having now become accessible through the medium of English translations.</p>
+<p>The Mitakshara and Madhavlya Commentaries have been referred to before. Devamiabhatta’s Smritichandrika has been translated in 1867 b}' Krishnaswamy Iyer, Varadaraja’s Vyavaharanirnaya in 1872 by Dr. Burnell, and Rudradeva’s Sarasvativilasa in 1881 by Mr. Foulkes, who has published the Sanskrit text of that work at the same time. The Dayabhaga from the Smritichandrika has been published in the original Sanskrit by Bharat Chandra Ciromani in Calcutta (1870), but a comparison of this chuiidUka. et^ti°n with three good MSS. has shown that it cannot be relied upon everywhere. Devarmabhatta’s Smritichan­ drika is remarkable alike for its originality and for its early date.</p>
+<p>Though following the Mitakshara on most points of importance, it introduces a great deal of new matter as well, as an instance of which I may mention the interesting chapter on dominion over Strxdhaua, and quotes many Smriti texts not found in the earlier work.</p>
+<p>COMMENTARIES AND DIGESTS. Devannabhatta is a Telugu name.1</p>
+<p>The date of the author Lecture of the Smritichandrika may he inferred from the fact that he quotes Apararka (12t'h century) and is in his turn quoted by Madhava (14th century). He must have lived therefore in the loth century.</p>
+<p>King Pratapa Rudradeva in compiling the Sarasvativilasa has mostly followed the Mitakshara and Smritichandrika.</p>
+<p>However, he does not refrain from occasionally taxing the author of the former work with inflatedness or stupidity (§ 404). The date of this work has been fixed by Mr. Foulkes at about 1515. Varadaraja’s treatise, which appears to have been com­ posed in the Tamil country about the end of the 16th or beginning of the 17th century, follows the older works nearly everywhere, and is more rich in quotations of Smriti texts than in independent disquisitions.</p>
+<p>Both the work of Yaradaraja and the Dayadaca^lokl, a very OtherMadhrief and modern treatise, have been translated by Dr. Burnell.</p>
+<p>A number of other Digests preserved in South Indian Libraries, such as Nrisinha’s Prayogaparijata,2 Vaidyanathadikshita’s Smritimuktaphala (written c. 1600), King Bhulokamalla Somecvara’s Abhilashitarthachinta- Riani (c. 1130), King Carabhoji’s Vyavaharapraka^a (begin­ ning of 19th century )J and others have been noticed and briefly described by the same scholar in his valuable cata­ logue of the rJ ’an] ore Palace Library. The celebrated Dayabhaga of Jimutavahana, which will always occupy one of the foremost ranks in Hindu Law i&gt;ayubterature, as being not only the leading authority oi the bljaSa. Bengal School, but one of the most striking compositions in the whole department of Indian Jurisprudence, can now be shown to be an undoubted production of Bengal.</p>
+<p>1 his appears clearly from the fact that Kamalakara in the A ivadataudava speaks of “ Jimutavahana, Culapani, Smarta- Sauda and other eastern (i.e., Bengal) authors. J Colebrooke’s . 1 Burnell, ibid, p. 133.</p>
+<p>The spelling Devandabhattft is pointed out as incorrect by Dr. Burnell.<sup id="fnref:p33-1"><a class="footnote-ref" href="#fn:p33-1">28</a></sup><sup id="fnref:p33-2"><a class="footnote-ref" href="#fn:p33-2">29</a></sup> NEW MATERIALS FOR HISTORICAL STUDY OF HINDU LAW. Lectube conjecture, that the author of the Dayabhaga might be identical with the founder of the d3*nasty of Cilahara in Western India is no longer tenable since the fabulous cha­ racter of that sovereign, well known as the hero of the Buddhist mythical play Nagauanda, has been proved.1 * in the passage quoted before from the Vivadatandava, Jimutavaliana is mentioned at the head of the Bengal authois, he must be the oldest writer of that School, and not only older than his follower Raghunandana, who lived about the commencement of the 16th century, but older than Culapaui as well, who is quoted by Raghunandana. An old MS. of another work composed by Jimutavahana, the Dhannaratna, is dated A. D. 1495.“</p>
+<p>On the other hand, Jimutavahana cannot be referred to an earlier period than the 13th century, because he quotes Govindaraja’s Commen­ tary of the Code of Manu, which, as shown before, appears to have been written in the 12th century.</p>
+<p>Nearly all the more recent productions of the Bengal School have been noticed very fully by Colebrooke and others.3</p>
+<p>I have not met anywhere however with a reference to a work entitled Vivadarnavabhanjana, which apparently belongs to, or has Viviidarthanjaua. been Wrongly influenced by, the Bengal School. °It must not be confounded with the Vivadabhangarnava of Jagannatha, though it is a modern work like the latter, and contains references to the writings of Raghunandana, Crikrisbna 1 arkalankara and other modern authors.</p>
+<p>It seems to be the joint production of several writers. The two best-known treatises on Adoption, viz., the Works on Adoption. Dattakamimamsa and the Dattakachandrika, have been stated by their translator, Mr. Sutherland, to be the works of South Indian writers, and this statement lias been repeated in all the English manuals.</p>
+<p>It has, however, been pointed out before, that Nandapandita, the author of the Mimamsa, lived in Benares in the earl}7- part of the 17th centmy; and the Chandrika, which seems to be the earlier work, is most probably the production of a Bengal author, calling himself Kubera.4 * *</p>
+<p>This is the author’s name<sup id="fnref:p34-1"><a class="footnote-ref" href="#fn:p34-1">30</a></sup><sup id="fnref:p34-2"><a class="footnote-ref" href="#fn:p34-2">31</a></sup><sup id="fnref:p34-3"><a class="footnote-ref" href="#fn:p34-3">32</a></sup></p>
+<p>COMMENTARIES AND DIGESTS. Rs given in the MSS.</p>
+<p>I have seen in the printed edition, Lecture and though Kubera refers to the Sinritichandrika, as to a* former work of his, there is no authority for identifying this work with the well-known South Indian Compi­ lation ot that name.</p>
+<p>This mistake regarding the native country ot these writers has proved to be of a rather serious nature, as it has caused their compositions to be viewed as possessing authority in the Dekhan, though such notoriety as now belongs to them in the provinces south of the Narmada river has only come to them in consequence of their having been translated into English. Among those writers on Adoption, whose authority in the South is of long standing, Cankarabhatta of Benares is particularly conspicuous.</p>
+<p>He lived in the second half of the lGth century, and was the father of the famous Nilakantha, the author of the Mayukhas.</p>
+<p>The Law of Adop­ tion has been treated by him in a brief but interesting chapter ot his extensive work on law, called Dvaityanir- Ttya.</p>
+<p>In the introduction to this work he says expressly that he has followed the established usages of the South. Iho text and an English translation of the chapter on Adoption have been given by V. N. Mandlik in his Hindu Law.1^ The highly important passage on the legality of adopting a sisters son had already been pointed out by Dr. Burnell in his Tanjore Catalogue (p. 134).</p>
+<p>It will be ■seen in a subsequent Lecture, how much variety of opinion exists among the writers on Adoption generally, apd much esc will be made of that valuable collection of texts on Adoption, from seven important works, which has been published by P. C. Tagore, the founder of the Tagore Lectures.2 this work hitherto has not been translated 111 to English, and the Dattakamlmamsa and Dattakajmandrika have furnished almost exclusively the scanty basis on which the modern Law of Adoption lias been raised. Even in the present imperfect state of our knowledge Two genethe external history of the modern law-books, it will not r.nl c!lie3' be out of place to discuss two vexed questions connected with tK&gt;"&amp;' the internal history of these works, which are fraught with peculiar interest to the practical student of Hindu Law. The first question concerns the origin of that wide gulf, [JrEr'!|<sup id="fnref:p35-1"><a class="footnote-ref" href="#fn:p35-1">33</a></sup> NEW MATERIALS FOR HISTORICAL STUDY OF HINDU LAW, L ecture long ago by Colebrooke, but he was not in a position to explain it, as he was not acquainted with the date and Bengal ' native country of either Vijnanegvara or Jlmutavahana. School and This is different now, and it has become possible to show Schools! 17 that not only the Mitakshara, but nearly all the really ancient Commentaries and Digests of note, were composed in the Dekhan.</p>
+<p>Nor is it difficult to account for this fact.</p>
+<p>It will be seen in the next Lecture, that several of the earliest Smritis have originated in the south of India. When the era of Commentators arrived, the Dekhan con­ tinued to be a seat of legal learning, and the spread of South Indian law-books into Hindustan was favoured by the wide sway of powerful South Indian dynasties.</p>
+<p>Nor was there ever a break of tradition in Southern India, whereas in most parts of Hindustan Proper the composition of law-books seems to have come to a dead stand-still for a considerable time after the permanent establishment of Mohammedan rule towards the end of the 1 2 th century. When at a subsequent period, a revival of Hindu Law studies took place in those parts, the works coming from the Dekhan maintained their repute, and were used as text-books.</p>
+<p>Thus it has come to pass that King Apararka’s Commentary, which may have been brought into Kashmir by one of the ambassadors of Apararka, has remained there down to this day, almost the only law-book used by the Pandits of that country.1</p>
+<p>When in the 14th or 15th cen­ tury, Yigvegvara of Kashtha near Delhi undertook by order of his King, Madanapala, to set forth the doctrines of the Hindu Law in two learned works, he began by writing a Commentary on the Mitakshara.</p>
+<p>It is to the same King Madanapala that a traditional account, which has been quoted before, attributes the merit of having recovered the lost Commentary of Medhatithi.</p>
+<p>Its loss may have been due to the raids of the Mohammedans, and the foreign country from which he recovered it may have been the Dekhan.</p>
+<p>In the second half of the lGth century, when Cankarabhatta, a member of the influential family of the Bhattas in Benares,2 wrote his solution of doubtful points (Dvaityanirnaya), he thought fit to declare expressly in the introduction to his work that he would take the opinions of the southern writers for his guide.3</p>
+<p>The Mita-<sup id="fnref:p36-1"><a class="footnote-ref" href="#fn:p36-1">34</a></sup><sup id="fnref:p36-2"><a class="footnote-ref" href="#fn:p36-2">35</a></sup></p>
+<p>COMMENTARIES AND DIGESTS. kshara was held in such high esteem in Benares that the Lecture Native Judges, previous to the establishment of English tribunals in that place, asked the Pandits in each arising case to consult the Mitakshara.</p>
+<p>Much the same custom appears to prevail in the present day, in Adoption cases at least, in the Native States of Rajputana.1 The authority attributed to the teaching of the southern Rise of the writers accounts for the thorough agreement of the majority School1, of the northern Digests with the Mitakshara.</p>
+<p>But why do the Bengal writers differ from the rest Most probably, the isolationof the Bengal School is more apparent than real. The lass of so many old law-books and of many works quoted in the Dayabhaga in particular, renders it impossible to estab­ lish all the intermediate links which must have existed between the Bengal doctrines and the teaching of the other Schools.</p>
+<p>Even as it is, some of Jimutavahana’s doctrines aiay be traced to their source in those texts which are so strenuously controverted in the Mitakshara, and it is a significant fact that he quotes Vijnaneyvara’s predecessor Viqvarupa, though he never quotes Vijna.ne9.vara himself. In the constructions which they put on the texts of Yfijnavalkya, the Bengal writers do not seldom concur with Apararka.</p>
+<p>They might have borrowed from him, but it seems more likely that both Apararka and the Bengal Writers drew from a common source, viz., from the earliest Commentaries of the Yajnavalkya-smriti.</p>
+<p>The Bengal doctrines are also in a number of cases identical with those held by the Mithila writers, and as Mithila has evidently been one of the oldest seats of legal learning in Northern India, the Bengal writers may be supposed to have borrowed those doctrines from their Mithila neighbours.</p>
+<p>Whether these various doctrines were shaped into a system by Jimutavahana himself, or by earlier writers, whom he may have followed, it is impossible to decide.</p>
+<p>His system, as^ a whole, was certainly very much opposed to the Mithila system, and even more different from the Mitakshara system. Jimutavahana’s Commentators suppose him to be engaged in many places in refuting the Mitakshara and the Mithila doctrines, though he does not say so expressly.</p>
+<p>Supposing<sup id="fnref:p37-1"><a class="footnote-ref" href="#fn:p37-1">36</a></sup> NEW MATERIALS FOR HISTORICAL STUDY OF HINDU LAW. L ecture this assertion to be correct, it is still highly improbable that the whole Dayabhaga system should have been started in opposition to the Mitakshara.</p>
+<p>It is far more likely, considering its generally conservative character, which will be pointed out in the course of these Lectures, that its roots reach back into the times before the Mitakshara was written.</p>
+<p>In connection with this subject, I may remind you of the old tradition, which dates the growth of Sans­ krit learning in Bengal from the immigration of the five Brahmans from Canouj, in the eleventh"centuiy or earlier. At that time the Mitakshara could hardly have been written or obtained ascendency in India, but the opposite systems of earlier writers could. Ichoof3</p>
+<p>The ability and skill displayed by the Bengal writers in maintaining and developing their own system must soon have rendered them formidable opponents to the adherents of the Mitakshara in Benares, between which city and the province of Bengal a lively intercourse may be supposed to have existed.</p>
+<p>Accordingly, the standard writers of. Benares in the 17th century, such as Mitramigra, Kamalakara, Nandapandita and others may be seen constantly engaged in refuting the opinions of Jimutavahana, Culapani, Raghunarulana and of the eastern or Bengal writers (prachydh, gauddh) generally, not only on questions of Inherit­ ance, but on other topics as well.1</p>
+<p>It is true that their general hostility to the Bengal School has not prevented these Benares writers from tacitly adopting their views in some instances, and they occasionally express their dis­ tinct disavowal of this or that Mitakshara" doctrine.</p>
+<p>But such cases are comparatively rare, and it is a significant fact that the works of Nandapandita, who differs more strongly from the Mitakshara than any of his brethren, do not seem to have acquired any authority outside of Benares, ■whilst Kamalakara and Mitramigra, though writing in the North, became authorities in the country of the Mahrattas<sup id="fnref:p38-1"><a class="footnote-ref" href="#fn:p38-1">37</a></sup> HISTORICAL STUDY OF HINDU LAW. regards those treatises which pro­ posed by ministers of kings and is, there exists no a 'priori reason ctness of this tradition.</p>
+<p>Many nen of letters.</p>
+<p>They were no n the constant advice and assist- Pandits of the time.</p>
+<p>But this ng, perhaps, from their indivito enhance the value of their lu Ministers, whose learned rved, it will be sufficient to</p>
+<p>-udha, the author of a copiof a Brahman (Brahmana-</p>
+<p>Lakslimanasena of Bengal eld the same office under i the 13th century, and nhaprasada, occupied an ammedan rulers of the</p>
+<p>Madhava was Prime o agar a in the Dekhan</p>
+<p>, the author of the of King Harasinha</p>
+<p>Todarananda or linister of Ak*</p>
+<p>'J ' rAaras*^8311^</p>
+<p>&gt;gul Lu.peror.</p>
+<p>Pandits, we know niage of Rajahs.</p>
+<p>composition ±he nha (Bir Smgh rderer of Abul i&gt;y command</p>
+<p>It would be n,^d that the e composed</p>
+<p>He extols md of his</p>
+<p>&gt;r Buhler<sup id="fnref:p39-1"><a class="footnote-ref" href="#fn:p39-1">38</a></sup><sup id="fnref:p39-2"><a class="footnote-ref" href="#fn:p39-2">39</a></sup><sup id="fnref:p39-3"><a class="footnote-ref" href="#fn:p39-3">40</a></sup><sup id="fnref:p39-4"><a class="footnote-ref" href="#fn:p39-4">41</a></sup></p>
+<p>COMMENTAEIES AND DI as well.</p>
+<p>The Mitakshara had alwa}- ancy in Western India, and the VTi like a Commentary of the Mitaksh; I may now pass to the second q the practical value and applica1 embodied in the Commentaries an it lias been asked, correspond i to the actual usages of the con they not rather mere speculatio man writers, by whom the co been monopolized ?</p>
+<p>This is some writers of note, and if the public at large, the last for the administration of cpiite necessary, therefore, 1 but as it is impossible to c fully at the close of a leci hiim present to pointing on historical facts noticed 1 portant question in liar It will be readily co of authority attaehir work on Law and Ju y p - ’d in a great the autnv,.</p>
+<p>. i • t.-ir Commentaries and Indian Kings and under their auspi century King B Commentary on King Apararkr of the Yajnav LakshmidevI chandra. In * Orissa wrot' ning of thr wrote the to say ho the royf them. written attribut them J invest</p>
+<p>COMMENTARIES A&amp;D’ DIGESTS. strong presumption in favour of tliQ practical nature o f these L ecture works.</p>
+<p>On the other hand, it is'out of the question .to. compare them in any way to the law-codes, of modern Europe.</p>
+<p>They may be .said i'o find their counterpart, to a certain extent, in the .scientific treatises1' oh Jurispruteuce, which in some European countries are constantly quoted in judicial decisions, and ha;e influenced the deci­ sions of the Courts and Legislation very considerably.' In the same way, whenever a "knotty point of law presented itself 0 1 solution in an Indian CoqVt, the Judges would consult the anskrit treatises either themselves or through the medium 0 the Pandits.</p>
+<p>The technical language of these works, and the many subtle add sophistic disquisitions and P u'°sophical, grammatical or .other theoretical speculations embodied in them, have been pointed out as proving the essentially speculative and unpractical nature of the</p>
+<p>4 ^lea^ses-</p>
+<p>^ should be borne in mind that 10 Eharma^astris or persons versed in Sanskrit Law who composed these works did not write them for Europeans, other Dharmagastris.</p>
+<p>Their readers were learned enough to understand and appreciate their ingenious dis­ quisitions, and sufficiently experienced to distinguish the genuine legal rules contained in these works from what was incapable of being enforced as law. This became different, when the administration of the old Indian Law was placed with European Judges, whose knowledge of the subject Yas.’ as a 1‘nle, confined to the scanty information to be. derived from a few translations.</p>
+<p>Besides, Europeans were naturally prone at first to take the-Sanskrit treatises for law-codes in the European sense of the term, instead of using them with caution and checking them by' constant inference to customary law.</p>
+<p>Many of the errors and misapprehensions which had thus arisen in the' early times of British rule, have since been removed. The customary law of the country has been given its due weight, and admirable collectiqns of customs have- been brought toge­ ther in different parts of the Peninsula.</p>
+<p>But the task°of ” understanding a whole fabric of ancient law, such as the Sanskrit Law of India, cannot be accomplished in a day, and much more patient absorption in the habits of mind and expression of the Sanskrit lawyers, and a careful" investigation of all their compositions will be required before a full insight into the nature and history of Sanskrit Law can be obtained.</p>
+<p><em>Scan pages 13–41 of the <a href="https://www.indianculture.gov.in/rare-books/title=Outlines_of_an_History_of_the_Hindu_Law_of_Part.../nid=241633">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p16-1">
+<p>As to the Libraries from which the [Skt.] referred to were obtained, see the List of [Skt.] eousulted, in the Appendix to this work. Taaorc^Vv'Vn ^ ‘^ s h . 1- 7. is. ami note; Raj ku mat Sarvadhikari's Lectures, p. 325 (1882). T g lu and TiiihleV « 1/ , t,hc,P1,lev- Poutkes’s Edition of the Sarasvativilfisa ; West are to the eh:.ii '&#160;<a class="footnote-backref" href="#fnref:p16-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p17-1">
+<p>10 reforenc&lt;-ss to West and Biihler’s Digest generally edin^to nst H lT ,inV l d !</p>
+<p>'■ the joint editors having kindh a llo X</p>
+<p>to use the proof-sheets hitherto printed.&#160;<a class="footnote-backref" href="#fnref:p17-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-1">
+<p>[Skt.] it:!, where Hie authors of the Mauu, Yajnavalkya And other Smn'tis are referred to by the side of Asahaya, Medhatithi,</p>
+<p>Vijnanegvara A pariirka and other commentators of these Smritia, The two last writers being Commentators of Yajnavalkya, it follows that Asahaya is here referred to, together with Medhatithi, as a Commentator of Manu.&#160;<a class="footnote-backref" href="#fnref:p18-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-2">
+<p>West &amp; Biihler, p. 49.&#160;<a class="footnote-backref" href="#fnref:p18-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-3">
+<p>Mitaksh. I. 7. 13.&#160;<a class="footnote-backref" href="#fnref:p18-3" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-4">
+<p>Medhatithi is quoted three times iD the Sahasa section of the Yyavaharaknnda of the Smritiehandriku (.untranslated).&#160;<a class="footnote-backref" href="#fnref:p18-4" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-1">
+<p>See post, 11. 15. o11t 'tii''11'? 1^°'^</p>
+<p>Pr°fess?r Biihler for communicating' to me his opinion The hp-f1H 8 ,.nza» wp‘"h is more or less incorrectly given in all [Skt.] Benares M</p>
+<p>U the whole&gt; 1 tkiuk&gt; are those found in an old</p>
+<p>UT^Mrrfq-</p>
+<p>rjita ^</p>
+<p>Benares MS.) on i t t l</p>
+<p>, ^lanu should be respected, os well as the current gloss.. Kintr Ar.f.i.ii' **., V, 1’be latter had been destroyed by the decree of fate. (restorin'--- wt- s T.</p>
+<p>Sadhfirana, acquired the merit of jimoddhara, Hot to bo</p>
+<p>„a&lt;t L 0,1 ‘ksfcroyed) in regard to thi- book, which was had procuivil i t ..y'vhero- by causing a copy to be taken of it after ho</p>
+<p>l 00urea it from u different country.”&#160;<a class="footnote-backref" href="#fnref:p19-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-1">
+<p>Knll iika b gloss on III. 127............ “ Medhatithi, Bhojaraja and others who belong to an earlier time oven than Govindaraja.”</p>
+<p>See, too, his gloss On VIII. 184, as quoted in the next note.&#160;<a class="footnote-backref" href="#fnref:p20-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-1">
+<p>Ktylcs him the son of Madhava, and it is not certain that ini was a royal author.</p>
+<p>1)0 Manvarthavivriti, or Manvarthanibandha,of Narayaua Narayana</p>
+<p>order of the three &lt;?lokas, VIII. 182-84. ia strangely inverted distnrhnsm^ enfcary ° f G°viiHlar:ja.</p>
+<p>By doing so, says Kulluka. he has atP</p>
+<p>tJie natural order of ideas in that passage, and has offonded</p>
+<p>.r- G ailcl°nt tradition, as represented by the works of Mcditaiitithi,</p>
+<p>others.</p>
+<p>The correctness of the latter observation is con-</p>
+<p>W the [Skt.] of Medhatithi’s Commentary.</p>
+<p>In commenting sh a ll!11-’ 123’ Govindanija interprets iinr ...</p>
+<p>airman who is a false witness) of his clothes."</p>
+<p>Accord-,.&#160;<a class="footnote-backref" href="#fnref:p21-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-2">
+<p>» ta w 2 1 tS Z S iS S S ?&#160;<a class="footnote-backref" href="#fnref:p21-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-1">
+<p>Gains selected Clokasonly, seems a valuable though modern char-';1work. It was composed no doubt by a native of South&#160;<a class="footnote-backref" href="#fnref:p23-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-2">
+<p>This passage has been printed in Dr. Burnell's Tanjorc Catalogue, p.120. , ? ^oe Hid.</p>
+<p>In the Deccan College, Puna, I have seen another MS. of this work, recently purchased for Government by Mr. Bhaudarkar, which</p>
+<p>ls *AV0 1'nn.lred years old at least.</p>
+<p>Bidder, Kashmir Report, pp. 30, xxiii.&#160;<a class="footnote-backref" href="#fnref:p23-2" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-1">
+<p>I am referring to certain Grantha and Telugu [Skt.] collated by the late Dr. Burnell, who was so kind as to allow me the use of his col­ lations. - See Mitaksh.</p>
+<p>(Sanskrit text) Introd. ; Rajkumar Sarvadhikari’s Tagore Lectures, pp. U(&gt;7, ii84.&#160;<a class="footnote-backref" href="#fnref:p24-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-2">
+<p>These various designations have been collected from several old [Skt.] of the Mitakshara in Bombay, Puna and Benares.&#160;<a class="footnote-backref" href="#fnref:p24-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-1">
+<p>West &amp; Riihler. 15-17.&#160;<a class="footnote-backref" href="#fnref:p25-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-2">
+<p>Biihler, Kashmir Report, 52; West &amp; Bidder. IS.</p>
+<p>Recent researches have shown that two Aparadityas must have reigned in the 12th century, and that the commentary of the Yajna* valkya-smriti was probably composed by the earlier one of the two. one of whose, grants is dated A. D. 1138. See Sivaji, Journ. Bomb. Br. II As Soc.. 1882.&#160;<a class="footnote-backref" href="#fnref:p25-2" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-1">
+<p>This work contains a reference to the Subodhini.&#160;<a class="footnote-backref" href="#fnref:p26-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-2">
+<p>See the introductory stanzas to the Madanapariiata. nr in ted in Pm fes.-or A ufrecht’s Catalogue of the Bodleian Library, p.&#160;<a class="footnote-backref" href="#fnref:p26-2" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-3">
+<p>See ibid.&#160;<a class="footnote-backref" href="#fnref:p26-3" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-1">
+<p>Several writers, in discussing the question of Madanapala s date, have Wade indiscriminate use of all references anywhere found to a work called Purijata.</p>
+<p>This title is, however, common to several works, and it will be shown in its place that, c.g.. a quotation from the Piirijata in the v iramitrodaya cannot be traced to the M udaua-p;it ij;ita.&#160;<a class="footnote-backref" href="#fnref:p27-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-2">
+<p>West &amp; liuhler, p. 17.&#160;<a class="footnote-backref" href="#fnref:p27-2" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-3">
+<p>This, and not Nalakyishnn as in the [Skt.] consulted by Professor Aufrecht and Rajkumar Sarvadlukari (Lectures 40(i), is the proper spell* mg of this name. See too F. E. Hall's Index, p. 17o.&#160;<a class="footnote-backref" href="#fnref:p27-3" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-4">
+<p>Catalogue of the Bodleian Library, p. 2B2.&#160;<a class="footnote-backref" href="#fnref:p27-4" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-1">
+<p>lb is curious to note, however, that the Dattakaiiiimiiinsa in its turn contains a reference to the VaijayantL Could both works have been composed at the same time ? - See Dr. Burnell’s Duyavibhiiga, and Rajkunmr Sarvadhikari, 3G2—3GG. J Duyavibhiiga, 1808, Sop iV.1 ° ,d Gkutamiya Mitakshara is ■written A.D. 1597. gtaj. L&gt;r" p aiendnilala Mitra’s Bikaner Catalogue, 300. Professor IMihler -"itramigra (beginning of 17tli century) to lie the earliest author t h i n t u Haradatta is quoted. V. N. Manalik (Hindu Law, 386 note) Mork Oaradatta is quoted by far earlier writers. However, Haradatta’s [Skt.] 8ay the least, had not attained notoriety in the times of the ATa-'tC Jandrika C3th century), a passage from a Bhashya on the [Skt.] being quoted in that work, which cannot bo found in mnadatta’s Ujjvala. Baneriee’s Stridhan, pp. 6, 7 ; Rajkumar Sarvadhikari's hectuD " ^ 'Journal Bomb. Dr. R. A. S. IX, 158-161. fogue1 128Tne^ ^ acea about 1250 A. D. See Tanjore Cata-&#160;<a class="footnote-backref" href="#fnref:p28-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-1">
+<p>Two [Skt.] containing- the (6th or) Dana and (the 10th or) Canti Saras are preserved in the Maharaja of Bikaner's Library.</p>
+<p>See Dr. Rajendralala Mitra’s Catalogue, pp. 429-430.&#160;<a class="footnote-backref" href="#fnref:p30-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-2">
+<p>The preceding part of the introduction, which is composed in the Cardulavikridita metre, unfortunately is not correctly given in the Benares MS. The general contents of the historical portion appear to be as follows:—The reduction of Devagiri (Deogiri, afterwards called Dowlatubad. see Hamilton's Hindustan II. 148 ; Hunter’s Gazetteer, s. v. Dowlatabad) under the rule of the Emperor (Ala-ud-diu l) of Delhi in the times of King Rama (Ramadcva. 1306 A. I). ?) and the subsequent rise of the Nizam Shah dynasty is briefly recorded in one stanza.</p>
+<p>It is followed by several stanzas extolling " Nizam Shah, the son of the ruler Neba”</p>
+<p>in a rather extrava­ gant style.</p>
+<p>Then the author and his work are introduced. The former is designed as a scion of the Bharadviija Gotra of Brahmans, as&#160;<a class="footnote-backref" href="#fnref:p30-2" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-1">
+<p>the manager of the whole affairs of Neba (or of the Neba family) ” and as</p>
+<p>the noble Daludliiqvara. ^Rib is a Mohammedan title, but the Neba or Naib here referred to seems •o be Mullik Naib Nizam-ool-moolk Bheiry, as Ferishta calls him. the ather of Nizam Shah, the founder of the Nizam Shall dynasty (see 11offs,s Ferishta III. 189).</p>
+<p>If one of the subsequent Nizam Shahs was yicant, one might think e.g. of Boovhan Nizam Shah II., Bahadur Nizam Rah, or another of the Nizam Shahs reigning towards the^ end of the . tlt‘1 century, and might identify the Emperor of Delhi mentioned in this introduction with Akbar.</p>
+<p>See Ferishta III, pp. 2S2-320.</p>
+<p>But the</p>
+<p>jg over 3(Jo years old. the Nrismhaprasada is quoted as an cnares authority iu the CJudra Kamalfikara about the comim ncemeut of the 17th ny^ury, and all circumstantial evidence points to the first Nizam Shah aH being the person here meant.</p>
+<p>His father was by descent a Brahman, ■md it jg no matter of surprise, therefore, to find a learned Brahman Minister in his service. As regards the word Daladhiqvara.ifc is synonymous</p>
+<p>Dalapati, which is the author’s name as given in the colophons, ulapati (Dalavfiy in South Indian inscriptions) usually is a title. ^'Pecially in Bengal, hnb it occurs as the proper name of a king of -»adha in Juhbulpore in an old Sanskrit inscription. See F. E. Hall in the Journal of the A. O. S. VII. pp. 1-23. , . [Skt.] of the A’chara. Pruyagehittu, Cuddhi and several other Sau- '■hyas of Todarananda exist in the Maharaja of Bikaner’s Library.&#160;<a class="footnote-backref" href="#fnref:p31-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-1">
+<p>Dr. Burnell observes that this work cannot be earlier or later than . 6 12th century ; and as the Smritichandrika is quoted m it,.he cou­ plers the 12th century as the lower limit of the composition of the latter Work.</p>
+<p>It has however been pointed out by It. Sarvadhikan (p. I'M ) that pl’isimha quotes Madhava (Mth century).</p>
+<p>He, therefore, could hardly have flourished before the beginning of the 15th century; nor alter that time, as an old MS. of the Prayogaparijata is dated Sarnvat 149o&#160;<a class="footnote-backref" href="#fnref:p33-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-2">
+<p>D. 1438). See Dr. It. Mitra’s Bikaner Catalogue, p. 439.&#160;<a class="footnote-backref" href="#fnref:p33-2" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-1">
+<p>See Indraji’s and Telang’s papers on inscriptions of Ofluhara knurs Jonrnal Bomb. Branch It. A. S. 1877, p. 5 ; lud. Ant., 1877, p. :r.». - Dr. Rajendralala Mitra. Notices of Sanskr. [Skt.]</p>
+<p>III n’ 297&#160;<a class="footnote-backref" href="#fnref:p34-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-2">
+<p>See Dr. R. Mitra ibid, passim.&#160;<a class="footnote-backref" href="#fnref:p34-2" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-3">
+<p>In the opinion of eminent Bengal Pandits, Kubera is merely a nnm^ic plums, the authors real name being contained in a verse at the end of the hook and identical with the name of a Bengal writer of the last century. See, too, Mnndlik, pp. Lxxii— Jxxiv.&#160;<a class="footnote-backref" href="#fnref:p34-3" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-1">
+<p>hit li separates the Bengal writers from their brethren in ^'bc-'* ab other parts of India. This fact lias been pointed out twcci&gt; the</p>
+<p>h P* D, seq. ; II, p. ,'&gt;! nrq.</p>
+<p>- Dattakafiroinani, Calc., lSlST.&#160;<a class="footnote-backref" href="#fnref:p35-1" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-1">
+<p>Blililer, Kashmir Report, pp. 50-52&#160;<a class="footnote-backref" href="#fnref:p36-1" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-2">
+<p>Mandlik, p. lxxi.</p>
+<p>ftSfciH&#160;<a class="footnote-backref" href="#fnref:p36-2" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-1">
+<p>My information in regard to this subject is mainly derived from communications made to me by a Jeypore Thakur.</p>
+<p>Kaunar ln tfu ynighji of Bayroo. who also gave me an opportunity of assisting at the 'Tial of an interesting Adoption case according to Hindu Law, m the supreme Court of Jeypore,&#160;<a class="footnote-backref" href="#fnref:p37-1" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-1">
+<p>As an instance of the strong- language used by these writers in controverting the opinions of the Bengal authorities, it may be mentioned that Kamalakara in the Yivfidatandava speaks of a certain doctrine held in the Bengal School as being “ an absurd opinion originating in aversion to the M</p>
+<p>) Nevertheless, the Benares works exhibit in some of their doctrines the influence of the Bengal School, as will be noticed in the course of these lectures - and* where they differ from the Mitakshara, their authors arc perfectly frank in avowing their dissent.&#160;<a class="footnote-backref" href="#fnref:p38-1" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p39-1">
+<p>’ 1 1 , i V&#160;<a class="footnote-backref" href="#fnref:p39-1" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p39-2">
+<p>K iti I )I 11. &lt; M •</p>
+<p>”a seems</p>
+<p>I ill W&#160;<a class="footnote-backref" href="#fnref:p39-2" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p39-3">
+<p>1 . «l,L ( 111 I I n &gt;L</p>
+<p>- iprome</p>
+<p>a have&#160;<a class="footnote-backref" href="#fnref:p39-3" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p39-4">
+<p>Law</p>
+<p>lisc a</p>
+<p>lW c,.&#160;<a class="footnote-backref" href="#fnref:p39-4" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="table-of-contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: TABLE OF CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+TABLE OF CONTENTS
+</div>
+</div>
+</a>
+<a href="lecture-ii.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. LECTURE II">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. LECTURE II
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

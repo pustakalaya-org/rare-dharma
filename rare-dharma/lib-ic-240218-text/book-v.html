@@ -1,0 +1,694 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-ic-240218-text/book-v.html">
+<link rel="prev" href="book-iv.html">
+<link rel="next" href="book-v-appendix.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=0342bceaf1"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>4. BOOK V - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#41-book-v" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+4. BOOK V
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Kautilya or an Exposition of his Social Ideal and Political Theory (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-ii-ideas-about-society-state.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. BOOK II / IDEAS ABOUT SOCIETY, STATE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Book III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Book IV
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+4. BOOK V
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="book-v.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+4. BOOK V
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-book-v" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 BOOK V
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="book-v-appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+BOOK V · APPENDIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-v-appendix-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+BOOK V · APPENDIX (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="book-v-appendix-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+BOOK V · APPENDIX (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-book-v" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 BOOK V
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-4-book-v">Chapter 4: BOOK V<a class="headerlink" href="#chapter-4-book-v" title="Permanent link">&para;</a></h1>
+<h2 id="41-book-v">4.1 BOOK V<a class="headerlink" href="#41-book-v" title="Permanent link">&para;</a></h2>
+<p>RETROSPECT AND CRITICISM CHARACTER OF THE ADMINISTRATION</p>
+<p>Any one who has studied in detail the administrative system of the Arthasastra, can not but fail to mark the wide scope of governmental authority, the extreme policy of interference in the various aspects of life and the almost paternal care which, the government bestowed on its subjects.</p>
+<p>Unlike most of the states of Europe in the eighteenth or the early nineteenth century, the functions of the governing authority were not merely reduced to those of police and protec­ tion from high- handedness.</p>
+<p>The comprehensive code of laws with stringent sanction, the vast array of officials and the almost unlimited re­ sources of the crown, were all employed in the furtherance of a great goal in view, namely, the realisation of the prosperity of the diverse classes and sections of people and conse­ quently of the country as a whole.</p>
+<p>The co­ operation of all sections was a primary desidera­ tum and them energies were directed by the central adminstrative body which adjusted their shares of profits and thereby made their efforts directed towards the fruition of the great ideal.</p>
+<p>I he government was not satisfied with the exercise of a mere political authority, but openy participated in the national activity to further material progress.</p>
+<p>To ensure the common good, which was based on identification of the interests of the ruler and the ruled, the Central Authority appropriated many of the natural sources of wealth and added to its margin of resources by exploiting such source^? of income, whether natural or derivable from nature through the agency of human labour.</p>
+<p>These gave rise to monopolies in certain resources, which in addition to the produce of crown lands or royal manufactories, swelled the revenue derivable from land-tax and the customary dues of the crown.</p>
+<p>This vast income was spent not for the luxury of the king but mainly to the benefit of the people, and we find all sections of the people, all industries and all occupations cared for.</p>
+<p>The chief duties of the Government fall into the two following heads eg. :—</p>
+<p>(1) Maintenance of the social order and the protection of life and property.</p>
+<p>(2) Active help to all classes and sections for the realisation of their material aims of life.</p>
+<p>The measures for the preservation of peace or the defence of the country hardly require any detailed discussion and pass on to the active duties of the king.</p>
+<p>In some pre­ vious section (see pp</p>
+<p>107-8), we have already summed up the duties of the king as conceived</p>
+<p>OC1 by the author of the</p>
+<p>Arthasastra.</p>
+<p>Of these however some items require amplification with a view to prove the extent of active help which the community expected and received from the head of the body-politic.</p>
+<p>As we have said, the king was bound to pro­ tect his subjects. Palana was his highest duty and as such, he stood to his subjects in the relation of a natural guardian and saviour irrespective of caste and creed.</p>
+<p>As the parens patriae of his subjects, naturally the maintenance the sick, aged, indigent, and the orphan, came under his actives protection ( crag's TT5JT feVTCITcI Bk.</p>
+<p>II. ch. 1).</p>
+<p>Women without children and those with infants were maintained by him pTFT Bk. II. ch. I). Similarly, the property of orphans came under the jurisdiction of the king, (though its active management was often left in the hands of the village-elders,</p>
+<p>P. 48.)</p>
+<p>Pensions to the servants of the state and the maintenance of their widows and orphans, have already been mentioned.</p>
+<p>1 he extraordinary measures in times of emergencies like famine and floods have already been detailed and these show the fatherly care bestowed by the king.</p>
+<p>This was not all.</p>
+<p>The king was not only to save the life of his people in distress, bin l&lt;&gt; v S .« ^ y 2 8 2 k a u t il y a contribute actively to the promotion of the in­ dustries and arts, which were the foundations of life. His activities led to the furtherance of social solidarity. We have dealt with these in their pro­ per places, yet we give a summary of all such measures for the convenience of the readers, though this involves a repetition distasteful to many.</p>
+<p>First of all, agriculture and the section of population engaged in it attracted the attention of the king.</p>
+<p>Royal bounty was lavishod on agri­ culture and the agriculturist class.</p>
+<p>As laid down in the chapter on janapada-nivesa, poor agricul­ turists were given land from the crown domains, seed corn was advanced to them, they were exempted from taxation for certain periods and in times of distress, they were maintained with paternal care 5^TTcl I</p>
+<p>34 trfr^TT</p>
+<p>Kau,</p>
+<p>47. ) Furthermore, the king did much to help agricul­ turists by giving irrigational facilities.</p>
+<p>34 for</p>
+<p>In some cases, the state subsidised the erection of dams or reservoirs by the co-operation of villagers, and in such cases, the people got help from the king and were exempted from taxation for a term of years, (13k. Ill ch</p>
+<p>9. p. 170.—cra43ffojg*jRr etc. )</p>
+<p>k a u t il v a</p>
+<p>2 8 3 1 he highly developed irrigational works, and their preservation and superintendence is testified to by the Greek writers.</p>
+<p>In addition to these, they enjoyed other facilities which saved them from other troubles. Laws protected husbandmen from being arrested for debt during harvest. ( 'W W tfiqqiT: III. 4. p 175).</p>
+<p>Moreover, if evicted by owners of their land after five years’ enjoyment, they received compensation for the improvements done by them.</p>
+<p>q^w qgqgsq H31TOfsrarcta p. 171.)</p>
+<p>In the interest of cattle-rearing, which was then an important occupation of the poorer classes, the pastures were maintained intact by the pro­ mulgation of royal laws.</p>
+<p>The government farms supplied models, and bulls and horses belonging to the king were lent to the people for crossing purposes.</p>
+<p>f tp II. 30).</p>
+<p>At the same time, a series of laws pre­ vented cruel sports like bull-fighting or the slaughter of the kine ( jjsrqq" =ttNratn?raci:</p>
+<p>tjaj;</p>
+<p>; also ch. on Svinadhyaksa). Castration was discouraged and the killing of the female or the calf of all cattle forbidden. The slaughter of all animals for flesh was prohibited for 15 days during Caturm5sya, and for four days on the occasion of the full-moon.</p>
+<p>^H RT% Bk. XIV, I.)</p>
+<p>These laws were clearly the fore­ runners those which Asoka promulgated in the interests of the brute creation after his conversion to the pacific teachings of Buddhism.</p>
+<p>To further the interest of traders, encourage­ ment and bounties were made to them.</p>
+<p>Foreign merchants were invited and privileges were, granted them.</p>
+<p>Markets for the sale of indigenous products were found out.</p>
+<p>But, at the same time, the trading community was prevented from exploiting the consumers by the undue raising of prices.</p>
+<p>Crafts-men and artisans had their work and wages regulated and their interests safe­ guarded.</p>
+<p>These have been described already. The interests of the labouring classes both free and unfree were safe-guarded.</p>
+<p>There were laws, as pointed out already, preventing rich people to lower wages.</p>
+<p>Artisans were thus free to enter into contracts as regards wages and work and in cases of dispute, commissioners and experts settled them.</p>
+<p>Lastly! the cause of education was encouraged. Grants and pensions were made to those learned in the sacred lore, (</p>
+<p>). a ; well as to the expounders of useful sciences and skilled craftsmen.</p>
+<p>( fs^q^ss: etc. Bk. II. ch. in.)</p>
+<p>In addition to active help, the</p>
+<p>Srotriyas enjoyed their time-honoured privileges, both legal and fiscal.</p>
+<p>They enjoyed freedom from punish­ ments like death or other corporeal sufferings. They could not be made witnesses and their property had no prescription.</p>
+<p>Properties of Srotriyas dying without heirs passed to their relations and not to the king.</p>
+<p>Moreover, poorer yet useful sections like them had freedom from taxation.</p>
+<p>I oil or duty was not leved on goods brought for sacrifices ot sacrarhents.</p>
+<p>Ferry-dues were not exacted from them, while they enjoyed the free use of salt from the royal stock.</p>
+<p>It would appear from the above, that, more attentian was paid to the advancement of the material basis of existence than to mere pre­ servation of social order.</p>
+<p>No important art or industry was excepted from the paternal care of the government and none of the diverse social sections could complain of want of protection or encouragement.</p>
+<p>The laws maintained the respective privileges of all and saved them from the tyranny of more powerful sections.</p>
+<p>C learly, the business of the Government was to look to the welfare of the whole social group, rather than to that of favoured sections.</p>
+<p>As such, the govern­ ment favoured neither the priest-hood nor the capitalist nor was overawed by the pretensions of the labouring sections but, did its best for all.</p>
+<p>Of course, equality of opportunity was not an accepted principle in those days, but, the government did not hesitate to offer rational or equitable opportunities to the diverse sections on whose co-operation, public welfare depended. Iffere was, indeed, much that is liable to criticism by a modern advocate of equality, but we must bear in mind, that, with the peculiar ideas and beliefs dominating the minds, of men in those days, “equality never became a political necessity” with Indian thinkers.</p>
+<p>Social happiness was the supreme ideal. With that end in view, the governmental measures were applied to eliminate sectional tyranny or the loss of economic opportunity.</p>
+<p>Diversities and inequalities were allowed to subsist and attempt was never made to level distinctions or differences.</p>
+<p>In the midst of these, ample room was found for cooperation and progress.</p>
+<p>With a composite social structure, with all its cultural or occupational differences not easily to be obli­ terated, this was all they could look to and strove for.</p>
+<p>The concentration of power was remarkable and it appears the greater when we look to the emergency authority claimed by the government. Tet, it was amply compensated by the intensive social service and the enormous benefits conferred</p>
+<p>2 8 7 by the state on the community enjoying its protection.</p>
+<p>Recently, some Indian writers have attempt­ ed to describe this system as State Socialism, which is supposed to be an ideal existence in which the state is to control the instruments of produc­ tion and is to be vested with the task of equal distribution.</p>
+<p>Whether such a system will ever be practicable, still remains an open question and our modern thinkers with the exception of the extreme champions of socialism, are not as yet unanimous as to whether it would be feasible to eliminate individual effort and supplant it by the activity of the state.</p>
+<p>In spite of this, however there have been experiments in the nationalisation of certain industries, and the claims of all to equal opportunities have been recognized.</p>
+<p>In the system described in the Arthasastra, we find the operation of some principles advocated by modern socialists, namely, the recognition of sanctity of the lives of subjects and the claim to rational opportunity on the part of all. Moreover, some of the greater sources of natural wealth were undoubtedly controlled by the king.</p>
+<p>But, with all this, there was hardly any recognition of equality or any deliberate attempt to kill private enterprise.</p>
+<p>The existence monopolies, moreover, hardly prove, a socialistic structure organisation, or purpose, since, such things exist even in many primitive or despotic systems. 2 8 8 k a u t i l y a Moreover, in the Arthasastra, the state is not a res publica but, is masked by the omnipotence of the king.</p>
+<p>In our opinion, it would be in judicious to apply any such name borrowed from modern western terminology.</p>
+<p>All that we can do is to describe the Arthasastra government as a peculiar lype of administrative paternallism which regulated the relation of classes and spent its resources for the welfare of the community.</p>
+<p>Western analogies hardly hold good and fail to designate the system, in which peculiar</p>
+<p>Indian ideas predominated.</p>
+<p>Note.</p>
+<p>Before we pass on to other topics, we ought to discuss a point about which doubts have been raised by many scholars, namely, whether the system described in the Arthasastra was merely a philosopher’s ideal or was some­ thing which existed in reality.</p>
+<p>In answering this, we must rather cautions and well-guarded, since, we have no realistic account of the Maurya administration except that which we find from the Greeks,</p>
+<p>Yet, from the meagre evi­ dences furnished the latter and by our literature, we may hold the conclusion that the system the Arthasastra was subastantially existence.</p>
+<p>From the Greeks, we know that the Boards of Pataliputra regulated the work and wages of- artisans, issued weights and measures, took charge of foreigners and looked</p>
+<p>289 sanitation of the city.</p>
+<p>The system of roads and canals is confirmed by the same foreigners.</p>
+<p>The control of the market is also proved by their testimony.</p>
+<p>The existence of ••he Adhyaksas of factories, is proved by the evidence of the Vatsyayana Kamasutra (ch. on Paradarika).</p>
+<p>The activity of the Devatadhyaksa may be presumed from Patanjali who speaks of the earning of money by the Mauryas by selling ■ mages.</p>
+<p>Fire-regulations compelling citizens to ■s.eep waterpots, ladders and other implements for extinguishing fire, are confirmed by the evidence of the Milinda Panha, while the activity of spies is detailed by innumerable</p>
+<p>Indian writers. fact, one the commentators, quotes large passage from the present Kautiliya. (see com.</p>
+<p>slokas espionage.</p>
+<p>VII. Manu).</p>
+<p>Other confirmations come from the evidence of Dandi or that of the later Smrti works. This point will be discussed in detail in an appen­ dix to the next volume.</p>
+<p>GRADUAL EVOLUTION OF THE</p>
+<p>SYSTEM</p>
+<p>The administrative system thus described in the Arthasastra, with its policy of extreme interference and protection of classes and in­ dustries, was not the work of a single day or of a single genius-</p>
+<p>As I have attempted to show else-where,* it owed its development to a long course of gradual social and political evolu­ tion.</p>
+<p>Its germs lay in the social and political concepts of the Vedic period.</p>
+<p>In that early period, the state was conceived as being more social than political, and the duties which the community expected from the head of the state comprised not only those of protection and police, but also of active furtherance of the material foundations of human existence.t</p>
+<p>As stated already (p. 53), this is apparent from the Coronation Hymn in the Vajasaneyi</p>
+<p>Samhita, which reminded the king of his duty to maintain social order and of preserving life by encouraging agriculture and by<sup id="fnref:p300-1"><a class="footnote-ref" href="#fn:p300-1">1</a></sup><sup id="fnref:p300-2"><a class="footnote-ref" href="#fn:p300-2">2</a></sup></p>
+<p>2 0 p ^ j</p>
+<p>I here the king is addressed as follows :— i gjfTTf^ vHitsfa w r . i</p>
+<p>1TO51T I</p>
+<p>RTT I</p>
+<p>T § t c5fT q)tn?T (3T I</p>
+<p>Vaj. Sam. IX 22.</p>
+<p>I hese remained no mere ideals, but seem to have been actually translated into practice, as would appear from the praise of a Kauravya, uttered in honour of king</p>
+<p>Parlksit (A. V. X X. 127).</p>
+<p>Similar stories are common the Brahraanas and the</p>
+<p>Upanisads.</p>
+<p>the Chandogya</p>
+<p>Upanisad, (IVth prapalhaka, part I. 1). a king, Janasruti</p>
+<p>Pautrayana, is described as a giver and a feeder of his people, in as much as, he had established poor-houses throughout the realm.</p>
+<p>One of the</p>
+<p>Dharmasutra-writers, Apastamba, reminds kings of the duty of estab­ lishing poor-houses and resting-houses, with directions their construction,</p>
+<p>Other Oharmasutra writers are unanimous in enjoining upon kings the duty of maintaining the poor, the aged, the infirm, the widow and the orphan and exempting Srotriyas, minors and females from taxation (see Vasistha X IX.</p>
+<p>35 ; Gau.</p>
+<p>9-12).</p>
+<p>That these were translated into practice, appears from the evidence of the Jatakas, where we find kings taking the keenest possible interest the material progress their subjects, and doing their best to save them in times of distress.</p>
+<p>While these were the active duties of kings. -5 ” . ^ society called upon them to step in and take proper measures in order to prevent the exploita­ tion of one section of the people by another. The laws against excessive usury or raising of prices in the Dharmasutras show clearly that society expected such regulations on the part of the king.</p>
+<p>On similar grounds// royal intervention was expected by the people in various other matters. 1 he dishonest tradesman’s cornering or undue raising of prices led to royal intervention.</p>
+<p>The Agghakaraka of the Jatakas, is clearly the first step in that direction and clearly he is the fore­ runner of the Panyadhyaksa, the Samsthadhyaksa or other officials of the Arthasastra who regulated the supplies of markets, prices and profits.</p>
+<p>The necessity for labour regulations came from the conflict of capitalists and labourers. While the former tried to reduce the profits of the latter, the latter seem to have raised their demands higher, and this clearly contributed to the interference of the state with a view to the convenience of the community.</p>
+<p>Society seems to have devoted its attention to the adjustment of the relative shares of the employer and the labourer, and this is proved by the passage of the Mahahharata which has already been cited in this book,</p>
+<p>(see p. 208.)</p>
+<p>While interference was growing every day, the resources a t-the king's disposal were augk a u t i l y a</p>
+<p>2 9 - 1 ^ ^ merited by various causes and circumstances. Already, towards the close of the period, the picture of which we have in the Jatakas and the Dharmasutras, the king’s revenue came to com­ prise incomes from various sources.</p>
+<p>Primarily, a share of the produce of fields went to him, in lieu of his protection.</p>
+<p>In the Jatakas, we find the Dronamapaka exacting this in the name of the king.</p>
+<p>According to Vasistha, it was 1/6, but according to Gautama it varied from 1/10 to 1/6 (see Va. I, Apas. II. 10. Gau.— X. 24).</p>
+<p>The king came to enjoy also a tax on cattle and gold amounting to 1/50 of the value of the stock. (Ch. 67 of the Sati-parva mentions this.</p>
+<p>See also Gau. X. 25.)</p>
+<p>Gradually, a toll on merchandise was paid to him while owners of ships and carts made him some gifts.</p>
+<p>Gifts of merchandise by merchants or presents at a lower price than iti the market, swelled his coffers.</p>
+<p>In addition to these, we know from the Jatakas, that tolls came to be exacted at the gates of the city (Mahaunmaega Jataka), and an excise-duty was levied on wines and liquors (cbatikahapana).</p>
+<p>As the lord of his subjects and their protector, the king became en titled to treasure-troves, lost articles, shares of booty gained in war, the escheat of property with­ out heir, and also to the free services of artisans once a month.</p>
+<p>Even in the J&amp;takas which do not mention forced labour, the people are depicted as helping in a king’s hunting expedition.</p>
+<p>Occasional taxes also came to be levid.</p>
+<p>The Jatakas give us instances of such.</p>
+<p>Thus, in some of them, we hear of the payment of “ Khirapana” by the people to the king, on the birth of a royal prince..</p>
+<p>It is not difficult to see how this once voluntary gift hardened into a tax like the Utsanga which is mentioned in the Arthasastra.</p>
+<p>Constant warfare, too, enabled the king to demand contri­ butions for maintenance and this was transformed into a tax like the Senabhakta.</p>
+<p>Perhaps the most important cause and cir­ cumstance which added considerably to the royal prerogatives and resources, as we have said already, was the imperialistic movement and the series conquests which followed Great sources income, and vast natural resources were placed at the disposal of the Magadhan ruler.</p>
+<p>Thus, with the conquest of the smaller states, the intervening forest-areas became the king’s property. The mighty conqueror came to exercise jurisdiction over rivers and waters, and these became sources of income. Mines, which came to be regarded as treasure-troves passed to the king.</p>
+<p>Once vested with supreme authority, kings were enabled to claim extra­ ordinary revenues in times of emergencies, as detailed in the section on the “ Collection of Addi­ tional Revenue.”</p>
+<p>They claimed also summary fiscal powers in times of need and even had the land of subjects tilled by royal officials, on the X ^ 7 ^ * X</p>
+<p>295 failure of tenants to pay their dues in proper time. (see ch. on Kosabhlsamharanam.)</p>
+<p>The advance of royal power and prerogatives was further fostered by other circumstances</p>
+<p>The lax social discipline consequent upon the pessi­ mistic teachings of some of the</p>
+<p>Parivrajaka teachers had a disastrous consequence.</p>
+<p>Men left their wives and children.</p>
+<p>Wives left the protec­ tion of husbands.</p>
+<p>Marriage was looked upon as a burden by women.</p>
+<p>The consequences were serious.</p>
+<p>Poverty and indigence became greater. The state was faced with the problem of main­ taining the destitute and as a result of this, the Mauryan rulers interfered with the activity of the monkish orders.</p>
+<p>Indiscriminate mendicancy was forbidden and men were punished for leaving wives and children destitute and joining the order</p>
+<p>To put an end to these the government promulgated stringent laws which forbade men not to join orders without providing for wife and children.</p>
+<p>The monastic propaganda was excluded from villages.</p>
+<p>The government, seemingly, was empowered by circumstances to interfere even in religious matters.</p>
+<p>KAUTILYIAN IDEAL.</p>
+<p>The system thus described should thus be regarded as being something of natural evolu­ tion.</p>
+<p>Its intimate connection with Kautilya was due not to his creation of the whole system but to the fact that he believed in it and proved to be its sincerest and ablest advocate.</p>
+<p>Power had accumlated royal hands and the king’s functions had become more and more elaborate with the lapse of centuries.</p>
+<p>The process of conquest had strenthened the king’s authority and the growth of mighty empires proved the deathknell to democratic life and republican activity. The policy of ‘Blood and Iron” had already been inaugurated, the spy system had been elaborated even in the sixth century B. C. and a century later the empire was an acomplished fact.</p>
+<p>On the fall of the Nandas—if we are to believe in tradition— it devolved upon Kautilya to look to the organisation of their vast empire, to infuse life into it, and to give it a higher meaning and pur­ pose.</p>
+<p>This he did with all his genius and his fine understanding of men and matters. believer in the political and economic principles of the Arthasastra teachers, he proceeded to X ^ .w g X</p>
+<p>KAUTlLYA</p>
+<p>29 7 define the relation of the ruler and the ruled and to allocate to them their respective duties and obligations.</p>
+<p>I n doing this, again, he was actuated by the best of motives and guided himself with the noblest teachings of Indian social dicipline. He believed in monarchy, since, it appeared to him as the best and the most stable form of goverment and. since, in it there was no element of turbulence or eternal war which characterised the clan-oligarchies which even then subsisted in many localities.</p>
+<p>Goverment by the will of the majority to the extinction of the just claims of minorities, or the eternal strife of sections did not appeal to him.</p>
+<p>Hereditary monarchy was his ideal and he regarded it as the most beneficent human institu­ tion that could come into.existence.</p>
+<p>In his eyes it was neither divine nor irresponsible.</p>
+<p>A chant Pion of monarchy, he never approved the exercise of powers except for the common good.</p>
+<p>The biog, according to him, was to be the custodian of national resources and of public rights and was to live only for the prosperity and happiness of his subjects.</p>
+<p>Nowhere in his work, does Kautilya soar so high in his idealism as when he identifies<sup id="fnref:p307-1"><a class="footnote-ref" href="#fn:p307-1">3</a></sup> 2 9 8 k a u t i l Va the monarch with his people or dreams the prospect of a truly ‘ national king” who was to merge even his identity with the people he was to rule, by adopting their manners, customs and language. ( see p. 407.)</p>
+<p>With all his belief in monarchy, Kautilya advocatd the fatherly protection of his subjects on the part of the king, as has been detailed already.</p>
+<p>His social out-look, too, was wide. A Brahmana and a conservative by training and tradition, was reserved for him to advocate the emancipation of the slave, the mitigation of judicial torture, the remission of heavy taxation and similar other measures of liberalism and humanity.</p>
+<p>His sympathy for the masses, his reasonable championship of the -laims of woman whose rights he recognized and whom he tried to save from the tyranny of socity, his admission of the aborigines to royal protection —all hold him up as a humane and far-sighted advocate of benevolent govern­ ment.</p>
+<p>was averse to oligarchy and republicanism, yet, he never strove to trample under foot the autonomous government of the rural centres of life.</p>
+<p>Harmony between king and people was his highest aim and far from believing in autocracy, he reckoned the loyalty of subjects as the highest asset of a ruler. His state or»r</p>
+<p>299 craft became unpopular in a later age, his impe­ rialism became the subject of scoff and ridicule, and men denounced him for his advocacy of fraud and deception in outwitting an enemy.</p>
+<p>Yet, a careful enquiry convinces us that these were due to the unscruplous age in which he lived and not the outcome of his own innate crookedness.*<sup id="fnref:p309-1"><a class="footnote-ref" href="#fn:p309-1">4</a></sup></p>
+<p>CONSOLIDATION OF GOVERNMENTAL</p>
+<p>AUTHORITY</p>
+<p>We have discussed in detail the administra­ five system and the principles of good govern­ ment as conceived and laid down by the great author of the Arthas&amp;stra.</p>
+<p>W e now proceed to a discussion of the further measures, which accord­ ing Kautilya, are to be undertaken by a prince to consolidate his sovereign authority and the pros­ perity of his kingdom.</p>
+<p>. The first duty on the part of a king is to dis­ cipline himself, so that he would be able to see his objective clearly, and devote his energies properly. His control of the senses was a primary necessity, since, it would help him in protecting his self from greed, lust or intemperence,</p>
+<p>(Ch. on Indriya-jaya pp. 7— 9).</p>
+<p>His next duty is to ensure proper deliberation, and the understanding of the situation.</p>
+<p>Conse­ quently, he should try to deliberate cool-headedly and accept the opinion of the largest possible number of advisers.</p>
+<p>As Kautilya himself says, if wanting in the power of deliberation, he should collect wise men around him ( trrenj^- VII. 14. p. 304) and take their opinion.</p>
+<p>After this, he should proceed to ensure the loyalty of his subjects, and eradicate internal dis content.</p>
+<p>Kautilya more than once emphasises, that, loyalty of the subjects is the greatest of all assets a king could possess. p. 273. VII. 5).</p>
+<p>He should, therefore, take the best precautions against ' popular discontent, anc^ ^ there were signs of such, he should immediately remedy it.</p>
+<p>Pk. VII ch. V).</p>
+<p>The causes of popular discontent are detailed in the fifth chapter of the seventh book. They may be summarised as comprising tyranny over the good, leniency to the wicked, injustice, indulging in unpopular measures, withholding of justice to the aggrieved, over-greediness, insults to the eminent, erroneous or impolitic actions and indolence.</p>
+<p>All these are to be avoided and no time is to be wasted in applying the remedies demanded by the situation.</p>
+<p>Indolence, according to Kautilya, and waste of energy are the worst vices and are sure to lead to destruction. Next, irresolution, inactivity and trusting to fate are to be given up.</p>
+<p>qTsqtr^fb i</p>
+<p>^ fafftrerarqTfostPRt w q fa I</p>
+<p>V It ch‘ 1 1 P *2 9 5 )</p>
+<p>The king should therefore free himself from the influence of wine, women, or addicion to</p>
+<p>KAUTTLVA diceplay or other vices, since, these dissipate energy and bring in irresolution.</p>
+<p>The eradication of internal enemies is of highest importance to a prince.</p>
+<p>Of two kinds of enemies, i.e. foreign</p>
+<p>( WTU )</p>
+<p>and internal</p>
+<p>), Kautilya fears the former most. compares it to a lurking snake.</p>
+<p>^m^rnrqnr§l?irJT )</p>
+<p>See VIII. 2 ; 1 X 3; IX 5.) Of such interna! troubles, he recognizes the following four important varieties, e.g.</p>
+<p>(a) of external origin and internal abet­ ment</p>
+<p>(6) of internal origin and external abet ment</p>
+<p>(c) of external origin and external abet­ ment</p>
+<p>(d) of internal origin and internal abet­ ment.</p>
+<p>(Bk. IX. ch. 5.)</p>
+<p>Kautilya always harps on the seriousness of discontent, intrigues and propaganda and explains the remedies to be applied.</p>
+<p>Ihese are described in detail in three chapters (eg-, 3, 4, 5,) of the lXth. Book.</p>
+<p>According to him, the four recognized means of averting evil e.g S&amp;ma, Dana, Bheda and Danda are applicable according to circumstances</p>
+<p>With the details wc are not at present concerned, but, this may be said that the consideration of the nature of these together with the remedies suggested show him W &gt; ---- Art A</p>
+<p>'i(JJ</p>
+<p>KAUT5LYA maxim laid down by him is that in purely internal intrigue, a king'should not apply punish­ ment to the masses, since, that will not only not produce the desired result, but produce something otherwise more serious.</p>
+<p>%R wrpsr. p. 352.)</p>
+<p>After all this, the king should devote his energies to the acquisition of real strength based on the development of the economic resources of his kingdom.</p>
+<p>He should devote its efforts to the development of his territory, its defensive fortifications, its irrigational works supporting agriculture, roads of traffic facilitating trade, mines bringing in gold, silver and precious metals, timber-forests, elephant-forests, and pasture lands. (Bk. VII ch 14 on HlnasaktrpOranam p. 305).* In the absence of such resources, he should strive to acquire such necessaries from his friends, allies or relatives. These will surely put him in a secure footing and lead to his success in life and bring in the prosperity of his subjects.</p>
+<p>Then, if he happens to be destitute of an army, he should try to recruit one by enlisting brave men, members of (fighting) corporations,<sup id="fnref:p313-1"><a class="footnote-ref" href="#fn:p313-1">5</a></sup> 3 0 4</p>
+<p>In regard to foreign policy, he should as a rule strive to be at peace with neighbouring kings and secure powerful allies.</p>
+<p>He should not ruin himself by coming into conflict with powerful enemies. But, if attacked, he should strive to strengthen himself by the forces of his allies or adopt the policy of the weak towards the strong, and thus avert all dangers.</p>
+<p>These methods will not only ensure his safety, but at the same time enable his elements to prosper,* and will thereby raise him to the highest place among kings.</p>
+<p>Thus strengthened, a king must follow the principles of diplomacy. Thereby safeguarded and if his energies are well directed, proper methods are sure to make him a conqueror of the world, though his territory or resources be initially very small.</p>
+<p>The principles of a wise foreign policy and of a successful diplomacy, leading to the consolida­ tion of an empire, we shall discuss in the next</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0288.jpg" alt="Page 288 of the scan: a picture, a plate or a page with little text." loading="lazy" width="488" height="820">
+<figcaption><strong>Scan page 288.</strong> Page 288 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 288–314 of the <a href="https://www.indianculture.gov.in/rare-books/title=Kautilya_or_an_Exposition_of_his_Social_Ideal_a.../nid=240218">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p300-1">
+<p>finding sustenance for the people.&#160;<a class="footnote-backref" href="#fnref:p300-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p300-2">
+<p>See my Economic Life and Progress in Ancient India, Vol. I. 278—284.</p>
+<p>I It was pointed out earlier, by Mr K, P. layaswal M. A. Bar.-at-I.aw, in the Modern Review (1913),&#160;<a class="footnote-backref" href="#fnref:p300-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p307-1">
+<p>in the chapter on Saiigha-vrtta, he describes the evils of envy and of perpetual intrigue which subsist in republics. Again, in the chapter on the “calamities befalling a kingdum</p>
+<p>(Bk. V III ch 2), he discusses the evils</p>
+<p>and</p>
+<p>the disastrous consequences of Vai.ajyas or DvairSjyas.&#160;<a class="footnote-backref" href="#fnref:p307-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p309-1">
+<p>We reserve a fuller discussion about Kautilya’s services or his guiding principles in politics for the next volume</p>
+<p>But,</p>
+<p>the</p>
+<p>present,</p>
+<p>it may be stated, that, he occupies a unique place among the Arthasastra thinkers.</p>
+<p>With his pre­ decessors, politics had degenerated into the art of kingcraft, the main objective of which was to strengthen the regal power, at the cost of rivals or by deceiving the people.</p>
+<p>The welfare of the people or the good government of the country was no consideration of theirs.</p>
+<p>With Kautilya, however, these un­ moral principles were</p>
+<p>exchanged</p>
+<p>for</p>
+<p>other ones</p>
+<p>which identified royalty with the people.</p>
+<p>Any one who studies the Kautilxya cannot fail to mark this,</p>
+<p>Kautilya’s liberalism is cleany apparent from his dissertations on royalty, his accept­ ance ot the injunctions of religion and reason, his belief in the sound education of princes, his sympathy for the masses and his identification of the interests of the ruler with those o the</p>
+<p>His teachings thus mark a new era in politics and political thought.&#160;<a class="footnote-backref" href="#fnref:p309-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p313-1">
+<p>[desperados] wild tribes, mlecchas, and also enlist intelligent spies in his service.</p>
+<p>?i«wqei:</p>
+<p>«f*r. qwoiratawiiat</p>
+<p>gj'qrw s u w f a i</p>
+<p>vteafl</p>
+<p>W.,i&lt;iv.*«i ’i ‘Ot: volume. H&amp;rra: wfar. nswi '•nwrttsiTitiDsfa y*'. sskraparesr i •ms: sfe-Jt spfBi Kau. Bk. VI. p. *57.&#160;<a class="footnote-backref" href="#fnref:p313-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="book-iv.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. Book IV">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. Book IV
+</div>
+</div>
+</a>
+<a href="book-v-appendix.html" class="md-footer__link md-footer__link--next" aria-label="Next: BOOK V · APPENDIX">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+BOOK V · APPENDIX
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
