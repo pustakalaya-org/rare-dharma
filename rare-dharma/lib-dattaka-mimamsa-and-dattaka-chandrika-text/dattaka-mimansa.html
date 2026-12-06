@@ -1,0 +1,735 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-dattaka-mimamsa-and-dattaka-chandrika-text/dattaka-mimansa.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="section-ii-who-is-to-be-adopted.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=0342bceaf1"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. DATTAKA-MIMANSA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-dattaka-mimansa" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. DATTAKA-MIMANSA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Dattaka Mimamsa and Dattaka Chandrika (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dattaka-mimansa-and-dattaka-chandrika-on-the-hindu-law-of.html" class="md-nav__link">
+<span class="md-ellipsis">
+DATTAKA-MIMANSA AND DATTAKA-CHANDRIKA, ON THE HINDU LAW OF ADOPTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. DATTAKA-MIMANSA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="dattaka-mimansa.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. DATTAKA-MIMANSA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-dattaka-mimansa" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 DATTAKA-MIMANSA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="section-ii-who-is-to-be-adopted.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. SECTION II. Who is to be adopted ?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-iii-rule-should-one-different-by-class-be-illegally.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. SECTION III. Rule, should one different by class be illegally adopted.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-iv-the-qualification-of-the-person-to-he-adopted.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. SECTION IV. The qualification of the person to he adopted.—The son of a twice-married woman, whom proper.—The son, to be adopt-
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-v-the-mode-of-adoptionform-hy-whom-propounded.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. SECTION V. The mode of adoption—Form hy whom propounded—
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-vi-rule-for-succession-where-the-real-son-and-one.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. SECTION VI. Rule for succession, where the real son and one for- described.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-vii-for-the-legitimate-daughter-there-may-he-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. SECTION VII. For the legitimate daughter, there may he the different
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-viii-on-the-mourning-and-so-forth-of-or-for.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. SECTION VIII. On the mourning, and so forth, of, or for,
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-ix-on-the-funeral-obsequies-to-be-performed-by-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. SECTION IX. $ / On the funeral obsequies to be performed by the
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-x-on-the-succession-of-the-adopted-son.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. SECTION X. / On the succession of the adopted son#
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dattaka-ceandrika.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. DATTAKA-CEANDRIKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-ii-the-form-for-adoptionthe-most-eligible-period.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. SECTION II. / The form for adoption—The most eligible period
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-iii-funeral-rites-performed-by-the-absolutely.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. SECTION III. / Funeral rites performed, by the absolutely adopted son, —by the Dwy&mushy&yana–Relation of
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-iv-the-impurity-of-the-adopted-son-on-occasions-of.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. SECTION IV. / The impurity of the adopted son, on occasions of birth
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-v-the-succession-by-inheritance-of-adopted-sons-line.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. SECTION V. / The succession by inheritance, of adopted sons, line-
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-vi-exclusion-from-inheritance-in-what-cases.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. SECTION VI. / Exclusion from inheritance, in what cases.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-synopsis-or-general-summary.html" class="md-nav__link">
+<span class="md-ellipsis">
+A SYNOPSIS, / OR GENERAL SUMMARY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="abbreviation-used-ii-the-appeidix.html" class="md-nav__link">
+<span class="md-ellipsis">
+ABBREVIATION USED II THE APPEIDIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-containing-a-digest-of-bbobted-cases-on-points.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX. / Containing a digest of bbobted Cases on points
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-dattaka-mimansa" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 DATTAKA-MIMANSA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-dattaka-mimansa">Chapter 1: DATTAKA-MIMANSA<a class="headerlink" href="#chapter-1-dattaka-mimansa" title="Permanent link">&para;</a></h1>
+<h2 id="11-dattaka-mimansa">1.1 DATTAKA-MIMANSA<a class="headerlink" href="#11-dattaka-mimansa" title="Permanent link">&para;</a></h2>
+<p>.A. TREATISE OUST ADOPTIOIT,</p>
+<p>NANDA PANDITA.</p>
+<p>SECTION I. Adoption why, and by whom to be observed—By a Woman when valid—By what precept ordained—What Descrip¬ tions of Sons to be adopted in the present Age. 1. Having prostrated himself before Vina yaka*, whose</p>
+<p>Subject pro¬ posed. two feet are to be adored by the world, Nan da Pan'di'ta argumentatively discusses the subject of affiliation. 2- By whom; how qualified; at what time; for what</p>
+<p>Topics men¬ purpose; from whom; and who may be adopted as a son?</p>
+<p>tioned. That, on which former writers have not deliberatively treat¬ ed, is fully propounded here.</p>
+<p>3. On this subject Atri says, “ By a man destitute of</p>
+<p>Atri quoted to a son only, must a substitute for the same, always be adopt¬ show that the sonless man only is ed : with some one resource, (yasmat tasmdt prayatnatas)</p>
+<p>enjoined to adopt</p>
+<p>—and why ? for the sake of the funeral cake, water, and solemn rites.”</p>
+<p>4. A man destitute of a son (aputra,) is one to whom</p>
+<p>Terra “Aputra” no son has been born, or whose son has died : for a text of of Atri explained.</p>
+<p>Saunaka. S'aunaka expresses, “ One to whom no son has been born, or whose son has died, having fasted for a son, &amp;c.Another reading recites, “ The impotent man, ] or also one whose offspring has died.”<sup id="fnref:p9-1"><a class="footnote-ref" href="#fn:p9-1">1</a></sup><sup id="fnref:p9-2"><a class="footnote-ref" href="#fn:p9-2">2</a></sup> sonless man to by this, that the being so destitute, is a cause; in omitting be°anfcoffence,dand to a(^opt a son&gt; an offence even is incurred; for the precept port cited8 ^8U? enj°ining the production of a son being positive, it results that the contravention of it, is the cause of an offence; and on defect of any son in general, exclusion from heaven is declared in this text; “ Heaven awaits not one destitute of a son, &amp;c.* * * §” And further, in the following passage, also a son, in general, is shewn to be the cause of redemption from debt. “A Brahmana, immediately on being born, is produced a debtor in three obligations: to the holy saints, for the practice of religious duties: to the gods, for the performance of sacrifice: to his fore-fathers, for off¬ spring. Or he is absolved from debt who has a son, has performed sacrifices, and practises religious duties.”</p>
+<p>6. “ By a man destitute of a son only.”] The incom¬ The expression petency of one having male issue is signified by the term •only* in the text of Atri meant to exclude adoption</p>
+<p>“ only” in this passage. by one having a</p>
+<p>7, By this the word ‘ distress’ (dpat) used by Menu in son.</p>
+<p>is explained:—“Whom the father or So explained by 8^ with water&gt; And it is explained in the same mantress’* in a text of mother during distress, may give as a son, confirming the Apararka. ner by Apara'rra, “ During distress, that is, the adopter having no sonj.”</p>
+<p>8. Or it may be interpreted ‘ during distress,’ during a pretation, as in the famine, and so forth: as in the Mitakshara§. “ By specifymtak*hara% no- ^ ^jstre88 it is intimated that the son should not be given, unless there be distress: this prohibition regards the giver.”</p>
+<p>Accordingly Ka'tya'yana, “During a season of distress the gift or even sale [of a son] may be made : otherwise<sup id="fnref:p10-1"><a class="footnote-ref" href="#fn:p10-1">3</a></sup> the same must not be done: this is the injunction of the holy institutes.”</p>
+<p>9. Menu also, “ A son of any description, must be an¬</p>
+<p>Text of Menu on the subject of xiously adopted by one who has none: for the sake of the adoption cited. funeral cake, water, and solemn rites; and for the celebrity of his name.” “ He who has no son may appoint his daughter in this manner to raise up a son for him, &amp;c. &amp;c.”</p>
+<p>10. (a.) As for the instance, appearing, of the adoption as</p>
+<p>The indication sons of De'vara'ta and the rest by Viswa'mitra, and in scripture, of sons being adopt¬ others, although possessing male issue: that from its ed by persons possessed of male repugnancy to the revealed law, as contained in passages issue, is not con¬ before quoted, (v. § 5,) must be understood, (in the same clusive of a revela¬ tion to that effect. manner as the eating the haunch of a dog, and so forth,) not to imply the existence of a revelation [authorizing the act.*] 9. Menu also.'] Two texts are here quoted. The first, though also cited in the Dattaka Chundrika and other works, as from Menu, is not found in the Institutes of that Author. It may, however, be from Vrihat-Menu, a work frequently quoted in law treatises, but which if extant is very rare. The latter text is from the Institutes : its sequel is thus :—“ [Saying,] The male child who shall be “ born from her in wedlock shall be mine, for the purpose of performing my obsequies.” 10. The adoption as sons of De'vara'ta and the rest, fyc. Sfc.] On this subject the following passage from the Vish'nu-pwrana occurs. “ The son of Viswa'mitra was Suna-bep’ha, a descendant of Brigu, given by the gods : subsequently he was called De'vara' ta. And afterwards persons called Mad'hu-oh,oh,handa, Jaya-krist, De'va’sht'axa, Kach,ch,hapa and Haritaka were the [adopted] sons of Viswa'mitra.” Viswa'mitra was bom in Ihe Kshatriya or military class, and by excessive devotion raised himself to sacerdotal rank. The passage quoted has reference to that period of bis life when he had become a JBrahmana. The eating the haunch of a dog.] It is recorded of Viswa'mitra that when perishing with hunger he ate the haunch of a dog. [v. Menu 10. 108.] It is not however to be inferred from this, that there exists a revelation authorizing the act.<sup id="fnref:p11-1"><a class="footnote-ref" href="#fn:p11-1">4</a></sup></p>
+<p>11. It is not to be argued, that a revelation recorded from Objection, that the indication of a recollection, does not supersede the indication of a [differ¬ revelation super¬ sedes that record¬ ent] revelation: for it is of great authority, being supported ed from memory, by direct passages of revealed law, such as, “ Heaven anticipated and re¬ futed.</p>
+<p>awaits not one destitute of male issue •” and so forth.</p>
+<p>12. Bat, however, if you pertinaciously insist on the But even if ad¬ mitted, the father superior cogency even of the indication of a revelation to a having issue, must revelation recorded from memory, then we accede that a have the assent of the same to adopt man, though possessed of male issue, may adopt another another son. A revelation to son with the sanction of such issue, on account of the this effect indica¬ revelation indicated in the following passage: “ By that ted, and objection refuted.</p>
+<p>which our father recognized we abide. We place you before us, you, we follow, &amp;c." Neither should it be urged, that this regards the making an elder son, not the adoption of a son; for the one would be invalid ; if the other may not be done. It is useless to enlarge.</p>
+<p>13. “ By a man destitute of a son.]” The word son here The word “son*’ includes the son used is inclusive also of the son's son and grandson, for and grandson of a</p>
+<p>[through these] the execlusion from heaven, denounced in son, as appears from such passages as “ Heaven awaits not one destitute of a son," is removed : since it is declared in the text subjoined, that the mansions of the happy are attained through the A text of Menu.</p>
+<p>grandson and the other. “By a son, a man conquers worlds: by a son's son, he enjoys immortality : and after¬ wards by the son of a grandson, he reaches the sol^r abode.*"</p>
+<p>11. It is not to be argued ] The author anticipates that an adversary may allege, that the instance recorded in scripture of Viswa'mitra and others adopting another son, though possessed of male issue, indicates the prior existence of a revelation authorizing the act : and that a revelation so indicated is more cogent than the rules of revealed law recorded from memory by Atbi and Menu, in § 3 and 9. This objection he refutes.</p>
+<p>12. Neither should it be urged that this regards.~ The passage quoted is apparently from the Vedas: but the translator not having succeeded in discovering it, is unable to estimate exactly the scope or merit of the arguments used. It is difficult to suppose that the Author means to assert the analogy between investing a younger son with seniority and the affiliation of a stranger. To reconcile this part satisfactorily it appears necessary to assume, that the passage cited regards the case where a father creates as an elder son, in preference to his other real sons, one previously adopted.<sup id="fnref:p12-1"><a class="footnote-ref" href="#fn:p12-1">5</a></sup> 14. Nor can it be alleged that the adoption of a son,</p>
+<p>They as well as the son may per¬ [though a grandson and his son exist,] is for the sake of the form obsequies. funeral obsequies; for, from this text it appears the other two also are competent to perform such rites. “ The son of a son, and the son of a grandson, like these the 6ffspring of a brother, &amp;c. &amp;c.*” 15. 'By a man destitute of a son/] From the mascu¬</p>
+<p>A woman has no authority of line gender being here used, it follows that a woman is herself to adopt, incompetent [to adopt.] Accordingly Vas'ishVha ordains, as appears from a text of “ Let not a woman either give, or receive a son in adoption</p>
+<p>Vas/isht,’ha. unless with the assent of her husband, f” 16. From this, the incompetency of the widow is deduced,</p>
+<p>It follows a widow cannot since the assent of her husband is impossible.</p>
+<p>adopt. 17. Nor should it be argued, that the assent of the hus¬</p>
+<p>Nor can it be said her indepen¬ band is requisite for a woman whose husband is living : be¬ dency confers such cause she is subject to control: but not so the widow, for right. mention being made of woman in general, dependency on</p>
+<p>She is even de¬ pendent on kins¬ control is not the cause, and [were it,] her subjection to the men. control of kinsmen exists, as shewn in the following text: “ On default of these the kinsmen, &amp;c.” 18. If it is contended, then, that she may adopt a son</p>
+<p>But may not adopt with their with the assent of the kinsmen even, it is wrong : for the assent. term “ husband” would become indefinite, and the pur¬ pose would not be attained. Tjjow the purpose of the hus¬ band’s sanction, is that the filiation, as son of the husband, may be complete even by means of an adoption made by the wife. 19. Accordingly, [as appears,] from this aphorism, ("lastly</p>
+<p>Satya'sha'- of the mother, first of the father, &amp;c.”) the connection of the d’ha confirms. 17. As shown in the following text ] The text alluded to, is the following of Ya'jnya-walxya : “ The father protects her when a damsel. The husband when married : sons in old age: on default of these, kinsmen a female attains not independence.” 19. Accordingly, as appears from this aphorism.'] In the passage from Satya'sha'd'’ha the term ‘pitroK occurs. This may either signify ‘ to both fathers’, viz. the adoptive and natural fathers, or as translated “ to both<sup id="fnref:p13-1"><a class="footnote-ref" href="#fn:p13-1">6</a></sup></p>
+<p>son affiliated, through the wife to both, is declared in the following compendious rule of Sa'tya'shad^ha: “Of the son by marriage: the Kshetraja or wife’s son: the son made: the son of an appointed daughter: the son affiliated through the wife: the son of a marriage, according to the</p>
+<p>A'sura form : the son of a female given as a gratuity, [the relation of lineage] to both parents [obtains.]” Now the connection of lineage to the father, is the filiation as his son;</p>
+<p>and such filiation proceeds from the sanction only of the fa¬ ther ; not from the act of adoption: for the agent of that, in this instance, is the wife.</p>
+<p>20. “ ‘ The son by marriage/ is the son received with Explanation of a pregnant bride (Sahod'ha./ ‘ The son affiliated through his technical terms by S avabaswa'mi'</p>
+<p>the wife/ is the son demanded by the wife (Stri-ydchitaJ cited.</p>
+<p>or the son obtained through the wife (Strisattaka.) ‘ The son by a female given as a gratuity/ is one born on a damsel obtained, as a fee at a sacrifice. The rest are ob¬ vious. Thus expounds Savaraswa'mi'.”</p>
+<p>21. And in the case in question, the wife being men¬ From one of which the necessi¬ tioned as the instrumental means, a primary author of the ty of the prior act, is obtained; for otherwise, one accepted in adoption* sanction of the husband is inferri¬ by the wife, being son to such his mother [only], since his ble.</p>
+<p>connection, as lineage to her husband, would be wanting, his incompetency to perform the funeral rites of the husband would result; and no father existing, at his marriage, and so forth, the paternal family and other particulars must, of consequence, remain unspecified. The filiation 22. If the case is thus, then the assent of the wife is the wife, is com- . _ .... adopted,by the re(lu^e f°r the husband also; for the purpose [of such husband as son of sanction], would be the same; [as that of the husband to plete without the the adoption by the wife].—This (if alleged) is wrong; s^an ction of the for consequence of the superiority of the husband.<sup id="fnref:p14-1"><a class="footnote-ref" href="#fn:p14-1">7</a></sup> by his mere act of adoption, the filiation of the adopt, ed, as son of the wife, is complete, in the same manner as her property, in any other thing accepted by the husband. 23. Moreover Va'chaspati. " “ Having offered a burnt Va'chaspati</p>
+<p>9 pacity to perform offering^ (Hutted), with recitation of the holy words, he u^^Twomen'to should take an unremote kinsman, &amp;c.” In this text, the adoP^ fr°m »pcaindeclinable past participle i Hutwa,’ (having offered, &amp;c.) the requisite saindicating the government of both verbs, by the same agent, being used: the adoption by one only, who may offer a burnt offering, (Homa) is valid: therefore women, from their disqualification to perform such sacrament, are incapable to adopt.” 24. It must not be argued, that, since under a text of</p>
+<p>Op, if for this S'aunaka, the employment of a priest is according to the a substitute be ad* missible, they can¬ not perform the approved doctrine, the " Homa” may be completed by his prayers. intervention: for although that were completed, still would the adoption [by the woman] be imperfect, since she is not competent to perform the prayers requisite for the same. 25. These S'aunaka has specified: "And taking him</p>
+<p>Which S'aunaby both hands, with recitation of the prayer commencing ka has specified. (u Devasyatwa, fyc.:”) having inaudibly repeated the mys¬ tical invocation, " Angdd-angat, §*c.” having kissed the fore¬ head of the child*, &amp;c.” 26. Nor does thus the want of power of Sudras follow: sudrtu however for, their ability [to adopt], is obtained from an indication ma7 a&lt;loI,t under an express passage [of Law], conclusive to that effect, in this passage: "Of which refutes Va'- Sudras from amongst those of the Sudra class.+” By denioa^the'ir this Va'chaspati is refuted, who says: “ Sudras are in- P?wer, mCttPa" competent to affiliate a son, from their incapacity to per- ment and prayers, form the sacrament of the Homa, and prayers prescribed for adoption.”<sup id="fnref:p15-1"><a class="footnote-ref" href="#fn:p15-1">8</a></sup></p>
+<p>27. Since the [only] power of widows is fixed, to be But the inabili¬ applies to that of using property during their lives, it is established widows only, and not to women that they have not power to adopt a son. But it must whose husbands not be affirmed, that it follows, that in the same manner live; in whose case the observance of women also whose husbands are living, are inconqpetent: particular solem¬ nities may be dis¬ on account of their incapacity to perform the burnt sacri¬ pensed with.</p>
+<p>fice, prayers, and so forth. For, by the reservation “ unless with the assent of her husband,” ability to perform what is principal [viz. adoption], being established, from their con¬ sequent power to perform what is subordinate [viz. those solemnities], the burnt sacrament, prayers, and so forth, might be inferred. Therefore, since by this .passage (“of A text cited.</p>
+<p>women and Sudras without prayers”), a dispensation with respect to prayers, is established, the adoption [of the women in question,] would be valid without prayers; like their acceptance of any chattel.</p>
+<p>28. Besides, this part of the text, “unless with the The doctrine of assent of her husband,” is an exceptive exemption from the author further supported.</p>
+<p>the general prohibition, contained in the part preceding;</p>
+<p>“Let not a woman either give, or accept a son;” and in it, the assent of the husband is the cause. Therefore, the widow is incompetent [to adopt] ; for, her husband being dead, since his assent is impossible, the exemption desti¬ tute of the cause [to give it effect], is without validity;</p>
+<p>and other means of deducing [her authority,] are wanting.</p>
+<p>Thus the doctrine of every writer, is rendered even con¬ sistent.</p>
+<p>29. Nor must it be argued, that this being the case Adversary’s ar¬ gument refuted.</p>
+<p>[that is, if the widow may not adopt], her exclusion from heaven would not be obviated. For, that in the following text, is declared by Menu, to be removed by devotion to pious austerity. “ Like those abstemious men, a virtuous</p>
+<p>“ wife ascends to heaven, though she have no child; if after the decease of her lord, she devote herself to pious austerity.*” Thus the whole is unexceptionable.</p>
+<p>One son may not be adopted by lar number being here used, it follows; that the same more than one father. son must not be adopted, by two or three persons. 31. But would not thus, the law as to the son given, and</p>
+<p>Opponent’s ob¬ the rest being &lt; Dicyamushydyanas/ (or sons of two jection mention¬ fathers) be contradicted? Accordingly, there]is this pas¬ sage of law, in the Prayogaparijdta. “ Sons given, pur¬ chased, and the rest, are sons of two fathers, g Their marriage may not take place in either family; as was the case of Sringa and S'aisira 32. It is not so; for, the state as* son of two fathers,</p>
+<p>And refuted. imports both a natural and an adoptive father; and the prohibition regards two adoptive fathers. Thus there is no contradiction. 33. The substitute is of eleven descriptions: the son of</p>
+<p>The substitute the wife, and the rest, according to a text of Menu which for a son is eleven¬ fold, as shown by recites, " Sages declare these eleven sons, (the son of the wife and the rest,) as specified, to be substitutes for the real legitimate son; for the obsequies would fail (Kriydlopdt).*” 34. Of these, those are substitutes by right even, who</p>
+<p>Of these, some are substitutes by are related, by containing portions of either, of the inherent right, others from the husband and wife; and the text, [of Menu] intends a authority of a text restriction [as to the substitutes not so circumstanced.]</p>
+<p>of Law. Again, those who bear not such connection, are substitutes in virtue of passages of Law. 81. As was the case of Sringa and S'aisira.] The translator has failed in discovering particulars of the case here referred to. 33. The substitute is of eleven descriptions.] The following is the specification of these succedaneous sons in their order enumerated by Menu—The ‘ Kshetraja,' or son of the wife by a kinsman —The 4 DattHmd* or son given—The 4 Kritrima,' or son made—The « Oudf hotpanna; or son of hidden ongm—The 4 Apavidd'ha? or son deserted—The ‘ Kanina; or damsel’s son—The 4 Sahdd'ha,* or son received with a pregnant bride—The<sup id="fnref:p17-1"><a class="footnote-ref" href="#fn:p17-1">9</a></sup><sup id="fnref:p17-2"><a class="footnote-ref" href="#fn:p17-2">10</a></sup><sup id="fnref:p17-3"><a class="footnote-ref" href="#fn:p17-3">11</a></sup> enumerated.</p>
+<p>appointed daughter, the daughter appointed to be a son, the son of an unmarried daughter (Kanina,) the son of a twice-married woman, the son received with a pregnant bride, the son of hidden origin, are principal substitutes, as partaking partially of portions [of the pair,] from their kindred, in some instances, to their mother only, and in others in a small degree, to both parents. The son given, The second also.</p>
+<p>the son bought, the son made, the son self-given (.Datidtma,)</p>
+<p>and the son rejected, are substitutes in virtue of express texts of Law. Now, the term 'substitute* is applicable to both classes even by reason of its frequent use [in such general sense;] in the same manner as in the passage</p>
+<p>"He places bricks (Srisht'i)** the term ‘Srisht'i’ [in¬ tends bricks generally.] Med’hVti- 36. It has been said by Med*ha'tit*hi.—“ These denies tlmf adopt* cannot be substitutes: a substitute is supplied on defect substitutes^11 be ofttemeans of completion of an act commenced.—Now a son is no such means, for, he is the primary object of called 0 being the act&gt; tIie Production of offspring : Hence the term Putra succedaneous sons, (son,) applying even to the son of the wife, and other adoptive sons, the designating these substitutes, is for the sake of shewing respect to the son of the body (Aurisa;)</p>
+<p>for, the expression ‘ substitute* as current, denotes a lesser degree benefit. To the same extent, as the real son can confer much benefit, the others are unable.** 37. This must be canvassed; for, the position to be prov¬</p>
+<p>Doctrine o</p>
+<p>Med’ ha'tit’hi ed, being this, that the sons given and the rest are not sub¬ canvassed. stitutes ; the cause assigned, viz. the not being the means of completing the act of the production of a son, does not apply to the persons affected by the point to be proved : since these, as they already exist, are not liable to be produced. 38. Again, in the precept enjoining the production of a</p>
+<p>And further controverted. son, the son being the object to be produced, is no means of completion. But this is the case in respect to that precept only, not any other precept.—For, from passages of Scrip¬ ture, such as, (“ or he is absolved from debt who has issue &amp;c.” v. § 5.) this precept resulting, * Let him procure ab¬ solution from debt through a son/ it is established, that the son, as being the instrumental cause of such absolution, is a means of completion: and the instrumentality of the son, is even expressly declared by Menu, in this and other pas¬ sages, “ By a son, a man conquers worlds, &amp;c.” (v. § 13.) 39. If this be the case : then there may be for the sake of</p>
+<p>An objection attaining immortality, and the solar abode, a substitute for matend^ ** ^ a grand-son, and great-grand-son—Be it so we are m nowise affected. 37. This must he canvassed.] Nanda Pan'd'ita assumes the argument of Med*ha'tit’hi to be this—A substitute is supplied on defect of the means of completing an act commenced:—adopted sons are not substitutes, because a son (real or adopted ) being the object of the act proposed, (viz, the pro¬ duction of a son,) is no completive means, (either primary or as a substitute). —Accordingly, (if this be the meaning of Med’ha'tit’hi,) he correctly states, that the reason assigned does not apply to the adopted sons, or persons affected by the point to be proved : as these already existing are not liable to be produced.—Med’ha'tit’hi subjoins, Hence the term Putra, (son,) applying even to the son of the wife and othr adoptive sons, &amp;c.”—This passage gives colour to the construction, assumed by Nanda, of the argument of the author mentioned : yet, the following syllogism exhibits a preferable, if not the more obvious sense of the argument in question.—A substitute is sup¬ plied for the deficient means of an act commenced,—the son (legitimate), being the object of the act proposed (viz the producing a son), is no such means —therefore, sons given and the rest can not be substitutes for the real legiti¬ mate son. Nanda, however, rests his refutation of the doctrine of Med’ha' tit’hi, by showing in the following section, that a son, though not the means of completing the production of a son, is however, the means of accomplish¬ ing another act, and consequently there may be logically a substitute for a son, as such means. The persons affected by the point to he proved.] The single Sanscrit term<sup id="fnref:p19-1"><a class="footnote-ref" href="#fn:p19-1">12</a></sup></p>
+<p>40. Nor does an identity of precept follow from both, [viz. opponent antici¬ the precept enjoining the production of a son, and that pated and refuted.</p>
+<p>directing the attainment of redemption from debt, through a son,] having a common result: for, in the same precept’</p>
+<p>the two instrumental causes, (connubial intercourse at due season, and a son, and their several effects, (a son and re¬ demption from debt,) cannot be included: and were they, three contradictory things would become two.</p>
+<p>41. Consequently, the son being the instrumental cause Correct conclu¬ sion deduced.</p>
+<p>in an act, the object to result from which, is absolution from debt: on his failure, the son given and the rest may, with¬ out repugnancy, be substitutes: in the same manner, as [at a sacrifice,] where the * Somd9 plant is wanting, the ‘Putika3 is a substitute.</p>
+<p>42. This even is made obvious, by Menu, [who says,] Supported by a</p>
+<p>“For, the obsequies would fail,” (v. §. 33.) Because the passage from Me¬ failure of these would ensue; if on default of a legitimate son, the affiliation of a substitute might not take place.</p>
+<p>Obsequies are funeral rites, consisting in presenting obla¬ tions of food and water, and so forth. In the same manner by Atri also [it is said] ; “ For the sake of the funeral cake, water and solemn rites,” (v. § 3.) Thus the whole is And Atbi.</p>
+<p>unimpeachable.</p>
+<p>43 “ There is no substitute for mastership, a wife, a son, a country, time, fire, the divinity, an act and word, fee.** Prohibition by</p>
+<p>40. Nor does an identity of precept follow.'] The author here antici¬ Satya'bh a'd'- pates an argument of an opponent. If the two precepts, from implying a of the substithe same result, (viz. the acquisition of a son,) are identical j the argu¬ ment of our author in § 38, would not hold.</p>
+<p>lhree contradicting things would become two.] that is, if the two causes, and their two effects, specified in the text, be included in the same precept, they would be blended into one cause, and one effect: and in this manner, three contradictory things, (viz. connubial intercourse at due season, a son, and redemption from debt,) would become two—The two causes and their two effects are enumerated only as three; because the son is mentioned, as the effect of one cause, and the cause of the other effect.</p>
+<p>41. Where the Soma plant is wanting, S[c.~] This is in allusion to the following rule in the Vedas, “ Should he be unable to procure the Soma, let him cut the Putikao” This rule forms the subject of an elaborate dis¬ quisition in the 13th topic, 3rd section of the 6th Book of the Mimdnsd of Jaimini.</p>
+<p>43. That [is propounded by the author], after having authorized, fyc.]</p>
+<p>Nanda Pan'd'ita assumes that the prohibition, of a substitute for a son as for also the exclusion of the substitute for a son, by this noticed, and re¬ text of Satya'shaV’ha ; that [is propounded by the au¬ conciled, as being particular: not thor], after having authorized to one, having no son, a sub¬ general. stitute for the same, (in such passages as that subjoined,) for the sake of obviating the recital of the benediction [there¬ in alluded to]. “He recited, for offspring, that benedic¬ tory prayer called “ Jyotishmati” Accordingly, there is this passage of revealed Law. “ He, to whom no son may have been born, should recite for offspring, the prayer com¬ mencing ‘ Jyotishmati/ ” 44. So in the Sdman Veda, in the part treating on</p>
+<p>This opinion of the author con¬ father and son, after having by such passages, as “The firmed by a paral¬ father of such a one sacrifices, &amp;c.” authorized, to one desti¬ lel instance in the</p>
+<p>Sdman Veda. tute of a son, the substitute for the same: [the subsequent prohibition,] is meant to avoid such particular passages; but not intended to exclude in every case even, a substitute for a son; for that would coptradict the following and other pas¬ sages of recorded Law: “ A substitute for a son must be adopted.” (§ 3.) “To be substitutes for the real legitimate son.” (§ 33.) 45. It is next deliberated, whether this substitute for a</p>
+<p>Discussion pro¬ posed, as to the son, who is ordained, is so, in virtue of the precept enjoin¬ precept in virtue ing the production of a son, or that regarding the funeral of which the sub¬ stitute for a son obsequies. For allusion has been made, as to both; for is ordained. instance, with respect to the precept to produce a son, by the first part of Atri’s text: “ By a man destitute of a son only, a substitute for the same must always be adopted,”— and with respect to the precept regarding funeral obsequies by the concluding part of the same text: “ For the sake of the funeral cake, water, and solemn rites. 46. Of these positions, the first is not correct: for there</p>
+<p>Not by that di¬ recting the pro¬ can be no substitute in virtue of the precept to produce a duction of a son. by Satta'sha'd^ha, here noticed, is only with reference to the particular passage recited, by which that author had previously authorized such sub¬ stitute, for the particular purpose therein contemplated. For the sake of obviating, Sfc.~| A different reading of this passage in the original is found ‘ aviras' ansand instead of * ds'irds'ansana’—If the latter be correct, (which it does not appear to be,) the translation should be,<sup id="fnref:p21-1"><a class="footnote-ref" href="#fn:p21-1">13</a></sup></p>
+<p>son; as the son, by reason of being the object to be produc¬ ed, is no means of completion.</p>
+<p>47. Neither is the second accurate; for, a contradiction Nor that re¬ garding the fune¬ would be involved. The substitute for a son is ordained ral obsequies.</p>
+<p>for one having no male issue: but not funeral obsequies performed by such person : and exequial rites, the agent of which is a son, [are ordained] ; but there is no precept exe¬ cuted by a son, directing a substitute oh his (the son's account. Nor is there a substitute for an agent.</p>
+<p>48. Or it also may be affirmed, that, the substitute is An adversary’s mode of reconcil¬ supplied, with respect to being an agent, in the perfor¬ ing the difficulty mance of the act, but not in respect to enjoying the fruit; anticipated.</p>
+<p>in the same manner, as in the case of the death of either of the seventeen priests engaged in a sacrifice, fSatraJ a substitute is supplied, with respect to being an agent in the act: so also in the case in question.</p>
+<p>49. This also is wrong; for the cases are not parallel. And controver¬</p>
+<p>In the instance of the sacrifice, the substitute is for one by ted.</p>
+<p>whom an act was commenced: But in the case proposed* since the act's commencement even, (being completely non¬ existent,) is impossible, how can there be a substitute? Nor is the commencement of an act by a substitute, admitted by one versed in logic. 50. Or it may be next alleged, that there is a precept</p>
+<p>Another mode anticipated and regarding oblations of food, and so forth, performed only rejected. by one having no son, at his own funeral repast, (Srad’ha), taking place during his life. In virtue of this only, is a substitute [ordained]. This is likewise incorrect: for, if [in this case] there might be the substitute for a son, the precept itself regarding the funeral repast, to take place dur¬ ing the life of the individual, would be of no effect.—Be¬ sides, himself being the agent in the performance of the funeral repast, taking place during his life; the substitute would be even for himself, not for the son: since the son [in this case] is not the agent. 51. Therefore, in virtue of the two precepts first men¬</p>
+<p>Conclusion, that tioned, there can be no substitute for a son. Moreover, the in virtue of neither of the precepts assigning also as a reason, “ For the sake of the funeral proposed, is a cake, water and solemn rite,” (§ 3.) would be inapposite;</p>
+<p>substitute ordain¬ ed, supported by for it would not apply to the person to be affected by the an argument ap¬ plicable to both. point to be proved. It has already been said, that exequialrites, performed by the man having no son, are not sug gested.* 51. Moreover, the assigning also as a reason, The following is hazarded as an illustration to this obscure part.—The author, adverting to the text of Atbi, (§ 3,) by which the constituting a substitute for a son, by one having no male issue, is enjoined, proposed a discussion, in respect to the particular precept, in virtue of which such substitute is or¬ dained ; accordingly, he suggests and rejects two, viz. that which enjoins the production of a son, and that which directs the performance of exequial rites; and he here uses an additional argument, to support the rejection. If it be held that the first of these precepts be that required, then the ‘ Paksha,* or individual to be affected by the point to be proved, is the man wanting a son; the point to be proved, his obligatory production of the same; and the reason (that used by Atbi), * on account of exequial rites.* If the second be regarded as the prepept; the * Paksha’ and reason would be the same, as in the first supposition; and the point to be proved, his obligatory adop¬ tion of a substitute. Now it is a rule of logic, that the reason assigned, should bear on the person affected by the point to be proved; and this is not the case in either of these suppositions. To be so, such person (here the man wanting male issue), should be the performer of the exequial rites but it has been shown that he is not.—It is to be feared, that the author’s extravagant affectation of logic, has here illuded him into an error.—His argument is good, on a supposition, that the reason in question is logical, or one of the premises of a syllogism—It is obvious, however, that it is not so, but is rather used as a cause or motive.<sup id="fnref:p23-1"><a class="footnote-ref" href="#fn:p23-1">14</a></sup> Difficulty sol¬ quers worlds, In virtue of the precept, implied in this ved, and a precept shown, in virtue and ether texts, and supported by confirmatory passages, of which a son is ordained.</p>
+<p>(such as “ Heaven awaits not one destitute of a son) on failure of the legitimate son, the son of the wife, and the rest, are ordained to be, the eleven-fold substitute ; and in the precept alluded to, an act being required to operate in¬ termediately, in completing the state of heaven, and the son, severally, as the effect to be produced, and the efficient means : it is added, “ For the sake of the funeral cake, water and solemn rites.”</p>
+<p>53. The term ‘ always’ (§ 3) signifies, that in the pre¬ Import of the term ‘always* in sent case, no definite period is required, as in such cases, Atbi’s text as [that contemplated in this passage,] “ The barren wo¬ shown.</p>
+<p>man, in the eighth year, is to be superseded.”</p>
+<p>54. The funeral cake [the ‘ Srad’ha,’ or funeral repast. Other terms ex¬</p>
+<p>—Water] that is, the presenting water in the two united plained.</p>
+<p>palms, and so forth, solemn rites] meaning rites in honor of the deceased, cremation and the like. These are the cause (hetu)</p>
+<p>55. The reason occasioning the adoption is the cause. A distinct affi¬ liation not neces¬</p>
+<p>This, from being used in the singular number, shows that sary for each exthese ceremonies, collectively, are the cause, and not indi¬ equial ceremony.</p>
+<p>vidually ; and consequently, the meaning is, that there is not a distinct affiliation, severally for each ; but one adoption</p>
+<p>62. In virtue of the precept, implied in this and other texts, Sfc.] The author here shows a precept, in virtue of which, the substitute for a son is ordained j to which none of the objections made to the two first suggested apply.—In the first place, in the precept enjoining the conquest of worlds by a son, the son is neither the object or the agent, but the means of the act • therefore, there may be a substitute for a son, in virtue of this precept:</p>
+<p>again, the objection just made to the two precepts, first suggested, does not apply to this precept. Here the ‘ Paksha,* or person affected by the point to be proved, is the son : that point, that he is an efficient means for the conquest or attainment of heavens; the reason, of course, as before; and it here accurately applies to the ‘ Paksha!: that person, and the performer of of the exequial rites, being identical.</p>
+<p>from being used in the singular number.'] Atbi has in his" text jpw d odaka kriyahetoh' translated, ‘ for the sake of the funeral cake, water only, on account of the whole : for, on default of a son, the failure of the oblation of food, and other rites, is the consequence. 56. Accordingly, Menu says, “ Sages declare these to</p>
+<p>As confirmed by a phrase from a be substitutes ; for, the obsequies would fail (kriydlopdt*)”</p>
+<p>text of Menu. Here, this part, “ for the obsequies would fail,” is a reason</p>
+<p>Which is ex¬ subjoined on a negative hypothesis ; “ The meaning is,— plained. because, if there were no substitute for a son, the obsequies would fail.” 57. Or, there may be this disjunction, [of the compound</p>
+<p>Another expo¬ sition of it sug¬ term € kriydlopdt, kriyax] alopdt—alopdt, would then gested. be, the fifth or ablative case, used after the rejection of the indeclinable past participle, formed by the affix * lydp •/ The meaning is,—for the sake of preventing a failure. 58. “ On failure of the son, let the wife be, &amp;c.”+ al¬</p>
+<p>Though the wife and the rest, though by this and other passages, the capacity of the wife, may perform obse¬ quies, yet, these and other [heirs] also, to perform the obsequies, is declared:</p>
+<p>rites performed by and solemn rites.*—Here,1 hetoh' («for the sake’) is the fifth or ablative case singular, of * hetu? a cause. 57. Or there may he thit disjunction, Sfc ] In disjoining the compound term * kriydlopdt,* occurring in the text of Menu (§ 33), kriyd + lopdt, or lcriyd + alopdt, may be obtained.—For, by the rules of orthography : kriyd¬ lopdt, would be equally produced, whether lopdt, or alopdt, were subjoined to kriya :—that is, in the first awe, no permutation of letters would take place: and in the second, a single long d would be substituted for the final long d of kriya, and initial short a of alopdt. Accordingly, the author, after preferring that mode of construction, by which * lopaV would be read, here indicates the other, which would give * alopa't.—This latter is, in fact, that adopted by the scholiasts of Menu. TJsed after the rejection of the indeclinable past participle, formed by the affix ‘ lyap.*] The term ‘ lyapy in the text, is used to denote the participle, of which it is the grammatical affix: its first and last letters are servile. The author alludes to an emendatory rule of Ka'tya'yana, on Pani'ni, 2-3-28, the result of which is this,—If a mode of expression, composed of an objective or accusative case, and the indeclinable participle ending in 1 lyap? might have been used, but is rejected: and the ablative, or fifth case, be adopted; it denotes the object to such participle ; thus, “ he sees from the top of the house (prasadaty’ that is : “ having mounted (aruhya), the top of the house, he sees.” In the same manner, the author regards the ablative case ‘ alopdt,* where, the second mode of construing the term kriydlopdt, occurring in Menu’s text (§ 33), may be preferred; thus, “ sages declare, .-on account of preventing a failure of obsequies (kriyaf lopat) that is,<sup id="fnref:p25-1"><a class="footnote-ref" href="#fn:p25-1">15</a></sup><sup id="fnref:p25-2"><a class="footnote-ref" href="#fn:p25-2">16</a></sup></p>
+<p>still it must be unquestionably affirmed, that from the beneficial as those authority of such passages as this (“ Heaven awaits not one executed by a son.</p>
+<p>destitute of a son),” the mansions of the happy, attainable by obsequies performed by a son, are not acquired by such rites executed by the wife, and the rest. For, otherwise, the wife and other heirs, of one destitute of male issue, being competent to perform rites, which would be equally effective; the specification, of failure [of the son], would be unmeaning; as an alternative results, from such equality.</p>
+<p>59. Hence, for the acquisition of some particular hea¬ Conclusion, ven, to be attained by obsequies performed by a son, the that a substitute for a son is neces¬ substitute for a son is indispensable. And, it is said by sary for a spiritual</p>
+<p>Med’ha'tit’hi, “ Now, as for the assigning there, the first effect.</p>
+<p>‘‘ gradation to the legitimate son, that is not productive of Med’ha'ti-</p>
+<p>“ any temporal effect, [but, on account of] excessive spirit’ h i on this sub¬ ject noticed.</p>
+<p>“ tual benefit: to the same extent, as the legitimate son,</p>
+<p>“ can confer much benefit, the others are unable—and * sub-</p>
+<p>“ stitute,’ as generally accepted, implies a diminution of</p>
+<p>“ benefit.”</p>
+<p>60. Kriyilopit.] The ‘ kriyd’ or act, here alluded to, is Interpreta¬ from “ ‘ kriyate/ what is done:—the precept [by which it tion by that au¬<sup id="fnref:p26-1"><a class="footnote-ref" href="#fn:p26-1">17</a></sup><sup id="fnref:p26-2"><a class="footnote-ref" href="#fn:p26-2">18</a></sup><sup id="fnref:p26-3"><a class="footnote-ref" href="#fn:p26-3">19</a></sup><sup id="fnref:p26-4"><a class="footnote-ref" href="#fn:p26-4">20</a></sup><sup id="fnref:p26-5"><a class="footnote-ref" href="#fn:p26-5">21</a></sup><sup id="fnref:p26-6"><a class="footnote-ref" href="#fn:p26-6">22</a></sup><sup id="fnref:p26-7"><a class="footnote-ref" href="#fn:p26-7">23</a></sup><sup id="fnref:p26-8"><a class="footnote-ref" href="#fn:p26-8">24</a></sup> that the precept directing the adoption of the son given, and the rest, is a substitute for that directing the procrea¬ tion of a son; or perhaps that the son given, and the rest, are the substitutes for a legitimate son ? 61. Of these [supposed meanings], the first is not cor¬</p>
+<p>The first shown rect : for the substitute of an act, is forbidden in the pas¬ to be inaccurate. sage “of the divinity, fire, a word, an act, &amp;c.” Neither is</p>
+<p>The second also. the second accurate; since it would be at variance with preceding passages [of the same author]; such as, “ These [the wife's son, and the rest,] cannot be substitutes, &amp;c.” (§ 36). For in this passage it is declared, there can be no substitute for a son; as a son, by reason of being the ob¬ ject to be produced, is no means of completion. 62. Therefore, from the term ‘ kriya9 [in the expression</p>
+<p>Correct inter¬ pretation of the ‘ kriy&amp;lopit,]’ the precept to produce a son, cannot be term *kriy a' inferred: but on the contrary, funeral rites alone must be shown. understood; on account of unity of import, with the text of Atri, which expresses: “ For the sake of the funeral cake, water and solemn rites.” It would be useless, [to enlarge.] 63. ‘ Prayatnatas* (resource)]. The affix * tas'iV of</p>
+<p>Explanation of</p>
+<p>Atri’s text re¬ the fifth case, is used to form this word, for the sake of sumed. agreeing in construction, with the preceding terms “ yasmit tasmat” (with some one): and consequently the meaning is, that by some one resource (or mode) whatsoever, a sub¬ stitute for a son is to be affiliated.—And, although in that text, any resource in general, is mentioned, still, since eleven descriptions of sons have been ordained, eleven resources only, are recognized.. 64. “ Sons of many descriptions, who are made by an-</p>
+<p>The son given, and the real legi¬ u cient saints, cannot now be adopted by men : by reason timate son, how¬<sup id="fnref:p27-1"><a class="footnote-ref" href="#fn:p27-1">25</a></sup></p>
+<p>text of Vrihaspati, and because, in this'passage, ("There is no adoption, as sons of those, other than the son given, and legitimate son, &amp;c”) other sons are forbidden by S'aunaka, in the kali or present age; amongst the sons, however,</p>
+<p>[who have been mentioned,] the son given, and the legiti¬ mate son only, are admitted.</p>
+<p>65. The term "given” is inclusive also, of the sons Term ‘given’ illustrative of made (kritrima), on account of a text of Para Vara, on others on account the occasion of treating on the law of the kali age, which of a text of Paba'- b'aba.</p>
+<p>expresses, "The son of the body, (aurasa), the son of the wife, also the son given, the son made, &amp;c.”</p>
+<p>66. Nor is it to be argued from this, that, in the Kali The mention there of the wife’s age, there may be the son of the wife [technically so called:] son, does not prove that such for such is forbidden by the mere prohibition against the son, in its techni¬ appointment in that age, [of a wife to raise issue to her hus¬ cal sense, may now exist.</p>
+<p>band by another.]</p>
+<p>67. Should it be contented, that, then an option would Contrary argu¬ ment of an adver¬ proceed, from the wife's son, being ordained, and forbidden sary anticipated.</p>
+<p>[by dfferent authorities.] It is wrong, for many objections would be the consequence.</p>
+<p>68. Again, if it be asked, in what light then, the mention And the men¬ tion of the expres¬ of the son, of the wife, in this passage, [must be regarded] ? sion reconciled.</p>
+<p>We reply, as an epithet of Auras a, (the son of the body.)</p>
+<p>Accordingly Menu says : " Him whom a man has begot¬ ten on his own wedded wife, let him know to be the first in rank, as the son of his body, (Auras'a )”</p>
+<p>SECTION II.</p>
+<p>Who is to be adopted ? 1. OF these two : the rules regarding the e Dattaka* or Rules regarding adopted son, are now propounded. The three points, on the adoPted 80nthis subject, to be considered, are,—who is to be adopted ? gested.P 1 ° 8 #Ug</p>
+<p><em>Scan pages 9–28 of the <a href="https://archive.org/details/dattaka-mimamsa-and-dattaka-chandrika">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p9-1">
+<p>3. By a man, [Skt.] This text is here translated so as to conform with the interpretations subsequently given by the Author; this will account for the deviation in some parts from the more obvious sense of the passage.&#160;<a class="footnote-backref" href="#fnref:p9-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p9-2">
+<p>Ganesa*&#160;<a class="footnote-backref" href="#fnref:p9-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p10-1">
+<p>Both passages here cited are from the Vedas. t Menu 9. 168. Cited also at length in the Mitakshara on inheritance, v. Colebrooke’s translation, Ch. I. Sect. 11. [Skt.] 9. and notes, where this and other explanations are noticed. J Apararka, the author of a commentary on Menu. [Skt.] On inheritance, vide trans. Ch. I. Sec. 11. [Skt.] 10. and notes.&#160;<a class="footnote-backref" href="#fnref:p10-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p11-1">
+<p>It may be here observed, once for all, that words or sentences included within these marks or brackets [ ] are not expressed in the original, but insert¬ ed by the translator to complete the sense of the text, or render it more clear. (a .)The translation of this passage is not sufficiently accurate and intelligible* The following may be regarded as the correct version of the original in the text. The instance of the adoption of De'vara'ta and the rest as sons by Vis¬ wa'mitra and others although possessing male issue (notwithstanding that it is repugnant to the revealed law as contained in passages before quoted) must be understood (in the same manner as the eating the haunch of a dog and so forth) not to imply the existence of a revelation (authorizing the act.)&#160;<a class="footnote-backref" href="#fnref:p11-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p12-1">
+<p>Menu, 9.137.&#160;<a class="footnote-backref" href="#fnref:p12-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p13-1">
+<p>From tjhe Vishnu Purana v. infra Sect. II, [Skt.] 60. where the text is com¬ pleted. t Yas'ish't’ha, 15. 4. Earents” the father and mother. To clear the ambiguity, and confirm the itter construction, which the author adopts, he adduces the other aphorism;&#160;<a class="footnote-backref" href="#fnref:p13-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p14-1">
+<p>Lastly of the mother, &amp;c.” 21. And in the case in question.'] That of the son adopted through the wife. 24. Under a text of S'aunaka.] The part of S'aunaka here alluded to, is subsequently cited, v. [Skt.] 25. “ Angdd-angat, &lt;J*c.”] These are the initial words of a passage from the VSdas subsequently cited at length. “ From my several limbs, &amp;c.” (v. Sect. 7. [Skt.] 7.) A dispensation with respect to prayers.'] Prayers here must be considered, as used for the whole of the solemnities.&#160;<a class="footnote-backref" href="#fnref:p14-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p15-1">
+<p>Y. infra, Sect. 5. [Skt.] 15.</p>
+<p>t S'aunaka subsequently cited at large, y. Sect. 2. [Skt.] 74.&#160;<a class="footnote-backref" href="#fnref:p15-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p17-1">
+<p>KrCta? or son bought—The4 PaunarVhava', or son of a woman twice married —The 4 Swayandatta; or son self-given,—and the 4 Saudra; or son by a&#160;<a class="footnote-backref" href="#fnref:p17-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p17-2">
+<p>Saudra' woman.—These technical terms are explained fully in Sir Wm Jones’ translation of Menu, f!hap. 9. verses 158 to 179—But more extensive information will be found in Chap. I. Sect. 19. of Mr Colebrooke’b translation of the Mitacshara, and the copious and very valuable notes subjoined.&#160;<a class="footnote-backref" href="#fnref:p17-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p17-3">
+<p>Menu 9.180. 35. In the same manner as, Sfc.] Allusion is here made, to an ela¬ borate, and obscure disquisition on the passage from the Vedas quoted which forms the 17th topic, 4th chapter, 1st Book of the Minansa. It is there proposed, as the subject for discussion, whether the passage in question, contains a precept in itself; or is merely confirmatory of a precept conveyed, in some other passage. The latter position is demonstrated to be the correct one: and it is shewn, in the course of the argument that * Srishi/f occurring in the passage, does not mean particular bricks, at the laying of which, for an altar, and so forth, «Mantras' in which that term occurs, are read ; but bricks in the general, since the term is frequently used in such general sense. 36. A substitute is supplied.] The reader is referred to a subsequent note to [Skt.] 47. Means of Completion.'] The Sanscrit term so rendered is Anga. In the language of Logic, it signifies the materials, or means of completing any work,&#160;<a class="footnote-backref" href="#fnref:p17-3" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-1">
+<p>PaTcshei is rendered by this circumlocution. In the language of logic- it signifies, the party or object whose quality, and so forth, would be affected, by the position to be proved.&#160;<a class="footnote-backref" href="#fnref:p19-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-1">
+<p>for the Bake of obviating the appellation of childless.1 47. A contradiction would be involved, &lt;Sfc.] The translator is far from confident, that he can satisfactorily illustrate tins very obscure part, of which different readings occur. To render it, however, at all intelligible, the follow¬ ing maxims of Hindoo logic, must be premised.—‘ There can be no substitute for the agent, or object of an act: but only for its materials or means of completion: should these, or any of them, be wanting, a substitute for the same, can be constituted by the agent only.’—Now, if it is asserted, that, the substitute for a son, is ordained in virtue of a precept directing the perform¬ ance of obsequies, it must be affirmed, that, the person for whose sake the substitute is supplied, and the performer of the obsequies are the same.—For the person for whose sake the substitute is supplied, is the individual who constitutes the substitute. Now, as an agent only, can constitute a substitute for the means of completing his own act; it follows that the individual in question would be the agent of the obsequies. But these are admitted to be distinct person : and thus a contradiction would be involved. Accordingly, the author, with reason, says,—“ The substitute for a son, &#36;c. Moreover, a son being the agent of the act enjoined in a precept, directing the performance of obsequies, the author further refutes the doctrine, that a son is ordained, in virtue of that precept, by adding in allusion to the maxim above specified, “Nor is there a substitute for an agent.” 48. Or it also may be affirmed that.'] The author anticipates, that it might be alleged in support of the position which he controverts, that a substi¬ tute might be supplied, in virtue of the precept proposed, merely as the per¬ former of the act required: as in the case alluded to in the text.&#160;<a class="footnote-backref" href="#fnref:p21-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-1">
+<p>Tide Supra, [Skt.] 47.&#160;<a class="footnote-backref" href="#fnref:p23-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-1">
+<p>having intended a prevention of a failure of obsequies,’ (kriyalopam-udes'ya.) 58. As an alternative results.] The rites might be indifferently performed by the son, or wife and other heirs.&#160;<a class="footnote-backref" href="#fnref:p25-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-2">
+<p>Vide supra, [Skt.] 33. t Sank’ha. The sequel is thus, “ [The performer of the funeral rites :1 on her default the whole brother.”&#160;<a class="footnote-backref" href="#fnref:p25-2" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-1">
+<p>is enjoined], ‘offspring must be produced/ Let there be thor of the phrase&#160;<a class="footnote-backref" href="#fnref:p26-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-2">
+<p>kriydlopat* cited.&#160;<a class="footnote-backref" href="#fnref:p26-2" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-3">
+<p>no omission (lopa), of this.—This precept is peremptory;&#160;<a class="footnote-backref" href="#fnref:p26-3" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-4">
+<p>in some manner, or another, it must be accomplished by the&#160;<a class="footnote-backref" href="#fnref:p26-4" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-5">
+<p>householder. Of the offspring alluded to, the real legitimate&#160;<a class="footnote-backref" href="#fnref:p26-5" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-6">
+<p>son, is the first in rank; should such not be acquired, these&#160;<a class="footnote-backref" href="#fnref:p26-6" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-7">
+<p>descriptions of sons [that of the wife and the rest], must And canvassed: either of two&#160;<a class="footnote-backref" href="#fnref:p26-7" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-8">
+<p>be resorted to.”—This interpretation by that author [Memeanings attri¬ d’ha'tit’hi] alone, must be canvassed. Is it said [by him], buted to the au¬ 60. Kriya or act, Med’ha'tit’hi, the author of a commentary on thor. Mentj, explains the terra kriya, occurring in this phrase, as signifying the act of acquiring a son. This is contrary to the interpretation of other scholiasts, and general acceptation: according to which, in this and similar passages, it bears its secondary sense of * obsequies* or ' solemn rites,* Ac. By the householder.] The Grihi or householder, is the second of the orders or stages (as'rama), prescribed for the devout. These are thus enumerated, in Mr. Colebbooke’s translation of the Kosha of Ameba Sinha.—1st. The religious student fBrahmachdri), who hap received investiture, and is unmarried.—2d. The householder (Grihi'J, or married man.—3d. The hermit or anchoret ( VanaprasfhaJ.---4th. The mendicant or ascetic (B'hi* kshu.J&#160;<a class="footnote-backref" href="#fnref:p26-8" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-1">
+<p>of their deficiency of power, &amp;c.” On account of this</p>
+<p>ever, are now only</p>
+<p>admitted. 63. The meaning is, that by some one resource, &lt;}•&lt;?.] The author presently, will apparently forget this, his interpretation, of the term prayatnatas, occur¬ ring in Atri’s text. In Sect. 4. [Skt.] 21. he suggests, that the same word, in a text of S'aitnaka, may signify * on account of the distress of the adopter viz. the want of male'issue. This he confirms by referring to the text of Atbi • thereby indicating, that the word in question, has there a similar import. * 67. Many objections.'] In the original ‘ eight’ occurs ; a definite for an indefinite number.&#160;<a class="footnote-backref" href="#fnref:p27-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="section-ii-who-is-to-be-adopted.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. SECTION II. Who is to be adopted ?">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. SECTION II. Who is to be adopted ?
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
