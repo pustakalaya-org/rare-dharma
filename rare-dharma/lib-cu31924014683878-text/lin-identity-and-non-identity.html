@@ -1,0 +1,643 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-cu31924014683878-text/lin-identity-and-non-identity.html">
+<link rel="prev" href="guard-the-six-quarters.html">
+<link rel="next" href="lix-words-of-instruction.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=0342bceaf1"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>20. LIN. IDENTITY AND NON-IDENTITY - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#201-lin-identity-and-non-identity" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+20. LIN. IDENTITY AND NON-IDENTITY
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The gospel of Buddha (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-gospel-of-buddha.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE GOSPEL OF BUDDHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pronunciation.html" class="md-nav__link">
+<span class="md-ellipsis">
+PRONUNCIATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="iii-truth-the-saviour.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. III. TRUTH THE SAVIOUR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="prince-siddhattha.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. PRINCE SIDDHATTHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ix-the-bodhisatta-s-search.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. IX. THE BODHISATTA'S SEARCH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="x-uruvela-the-place-of-mortification.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. X. URUVELA, THE PLACE OF MORTIFICATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xiv-brahmas-request.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. XIV. BRAHMAS REQUEST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xvi-the-sermon-at-benares.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. XVI. THE SERMON AT BENARES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xvii-the-sangha.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. XVII. THE SANGHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xix-kassapa.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. XIX. KASSAPA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xx-the-sermon-at-rajagaha.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. XX. THE SERMON AT RAJAGAHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xxi-the-king-s-gift.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. XXI. THE KING'S GIFT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="consolidation-of-the-buddha-s-religion.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CONSOLIDATION OF THE BUDDHA'S RELIGION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xxxvii-the-re-establishment-of-concord.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. XXXVII. THE RE-ESTABLISHMENT OF CONCORD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xxxviii-the-bhikkhus-rebuked.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. XXXVIII. THE BHIKKHUS REBUKED
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xxxix-devadatta.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. XXXIX. DEVADATTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xli-the-goal.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. XLI. THE GOAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xlvi-avoiding-the-ten-evils.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. XLVI. AVOIDING THE TEN EVILS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xlvii-the-preacher-s-mission.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. XLVII. THE PREACHER'S MISSION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-teacher-xlviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. THE TEACHER. XLVIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="guard-the-six-quarters.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. GUARD THE SIX QUARTERS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+20. LIN. IDENTITY AND NON-IDENTITY
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="lin-identity-and-non-identity.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+20. LIN. IDENTITY AND NON-IDENTITY
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#201-lin-identity-and-non-identity" class="md-nav__link">
+<span class="md-ellipsis">
+20.1 LIN. IDENTITY AND NON-IDENTITY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="lix-words-of-instruction.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. LIX. WORDS OF INSTRUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="parables-and-stories-lxii.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. PARABLES AND STORIES. LXII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lxv-the-lost-son.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. LXV. THE LOST SON
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lxvi-the-giddy-fish.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. LXVI. THE GIDDY FISH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lxvii-the-cruel-crane-outwitted.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. LXVII. THE CRUEL CRANE OUTWITTED
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-last-days-lxxxviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. THE LAST DAYS. LXXXVIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xc-pataliputta.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. XC. PATALIPUTTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xciv-the-buddha-announces-his-death.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. XCIV. THE BUDDHA ANNOUNCES HIS DEATH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="conclusion-xcviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. CONCLUSION. XCVIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-reference.html" class="md-nav__link">
+<span class="md-ellipsis">
+TABLE OF REFERENCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="glossary-of-names-and-terms.html" class="md-nav__link">
+<span class="md-ellipsis">
+GLOSSARY OF NAMES AND TERMS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#201-lin-identity-and-non-identity" class="md-nav__link">
+<span class="md-ellipsis">
+20.1 LIN. IDENTITY AND NON-IDENTITY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-20-lin-identity-and-non-identity">Chapter 20: LIN. IDENTITY AND NON-IDENTITY<a class="headerlink" href="#chapter-20-lin-identity-and-non-identity" title="Permanent link">&para;</a></h1>
+<h2 id="201-lin-identity-and-non-identity">20.1 LIN. IDENTITY AND NON-IDENTITY<a class="headerlink" href="#201-lin-identity-and-non-identity" title="Permanent link">&para;</a></h2>
+<p>IDENTITY AND NON-IDENTITY. Kutadanta, the head of the Brahmans in the village of Danamati having approached the Blessed One respectfiilly, greeted him and said: "I am told, O samana, that thou art the Buddha, the Holy One, the Allknowing, the Lord of the world. But if thou wert the Buddha, wouldst thou not come like a Icing in all thy glory and power?" i Said the Blessed One: "Thine eyes are holden. If the eye of thy mind were undimmed thou couldst see the glory and the power of truth." i Said Kutadanta: "Show me the truth and I shall see it. But thy doctrine is without consistency. If it were consistent, it would stand 5 but as it is not, it will pass away." 3 The Blessed One replied: "The truth will never pass away." 4 Kutadanta said: "I am told that thou teachest the law, yet thou tearest down religion. Thy disciples despise rites and abandon immolation, but reverence for the gods can be shown only by sacrifices. The very nature of religion consists in worship and sacrifice." 5 Said the Buddha: "Greater than the immolation of bullocks is the sacrifice of self. He who offers to the gods his evil desires will see the uselessness of slaughtering animals at the altar. Blood has no cleansing power, but the eradication of lust will make the heart pure. Better than worshiping gods is obedience to the laws of righteousness." 6 Kutadanta, being of a religious disposition and anxious about his fate after death, had sacrificed coundess victims. Now he saw the folly of atonement by blood. Not yet satisfied, however, with the teachings of the Tathagata, Kutadanta continued : "Thou believest, O Master, that beings 152 are reborn j that they migrate in the evolution of life; and that subject to the law of karma we must reap what we sow. Yet thou teachest the non-existence of the soul! Thy disciples praise utter self-extinction as the highest bliss of Nirvana. If I am merely a combination of the sankharas, my existence will cease when I die. If I am merely a compound of sensations and ideas and desires, wither can I go at the dissolution of the body?" 7 Said the Blessed One: "O Brahman, thou art religious and earnest. Thou art seriously concerned about thy soul. Yet is thy work in vain because thou art lacking in the one thing that is needful. 8</p>
+<p>"There is rebirth of character, but no transmigration of a self. Thy thought-forms reappear, but there is no ego-entity transferred. The stanza uttered by a teacher is reborn in the scholar who repeats the words. 9</p>
+<p>"Only through ignorance and delusion do men indulge in the dream that their souls are separate and self-existent entities. 10</p>
+<p>"Thy heart, O Brahman, is cleaving still to self; thou art anxious about heaven but thou seekest the pleasures of self in heaven, and thus thou canst not see the bliss of truth and the immortality of truth. 1 1</p>
+<p>"Verily I say unto thee: The Blessed One has not come to teach death, but to teach life, and thou discernest not the nature of living and dying. 1 1</p>
+<p>"This body will be dissolved and no amount of sacrifice will save it. Therefore, seek thou the life that is of the mind. Where self is, truth cannot be; yet when truth comes, self will disappear. Therefore, let thy mind rest in the truth; propagate the truth, put thy whole will in</p>
+<p>153 it, and let it spread. In the truth thou shalt live forever, i j</p>
+<p>"Self is death and truth is life. The cleaving to self is a perpetual dying, while moving in the truth is partaldng of Nirvana which is life everlasting." 14 vana?" 15 "Nirvana is wherever the precepts are obeyed," replied the Blessed One. 16 "Do I understand thee aright," rejoined the Brahman, "that Nirvana is not a place, and being nowhere it is without reality?" 17 "Thou dost not understand me aright," said the Blessed One, "Now listen and answer these questions: Where does the wind dwell?" i8 "Nowhere," was the reply. 19 Buddha retorted: "Then, sir, there is no such thing as wind." 20 Kutadanta made no replyj and the Blessed One asked again: "Answer me, O Brahman, where does wisdom dwell? Is wisdom a locality?" 21 "Wisdom has no allotted dwelling-place," replied Kutadanta. 22 Said the Blessed One: "Meanest thou that there is no wisdom, no enlightenment, no righteousness, and no salvation, because Nirvana is not a locality? As a great and mighty wind which passeth over the world in the heat of the day, so the Tathagata comes to blow over the minds of mankind with the breath of his love, so cool, so sweet, so calm, so delicate 5 and those tormented by fever assuage their suffering and rejoice at the refreshing breeze." 23 Said Kutadanta: "I feel, O Lord, that thou proclaimest a great doctrine, but I cannot grasp it. Forbear with me that I ask again: Tell me, O Lord, if there be no atman, how can there be immortality? The activity of the mind passeth, and our thoughts are gone when we have done thinking." 24</p>
+<p>Buddha replied: "Our thinking is gone, but our thoughts continue. Reasoning ceases, but knowledge remains." 2 5 154 knowledge the same?" 26 The Blessed One explained the distinction by an illustration: "It is as when a man wants, during the night, to send a letter, and, after having his clerk called, has a lamp lit, and gets the letter written. Then, when that has been done, he extinguishes the lamp. But though the writing has been finished and the light has been put out the letter is still there. Thus does reasoning cease and knowledge remain; and in the same way mental activity ceases, but experience, wisdom, and all the fruits of our acts endure." 27 Kutadanta continued: "Tell me, O Lord, pray tell me, where, if the sankharas are dissolved, is the identity of my self. If my thoughts are propagated, and if my soul migrates, my thoughts cease to be my thoughts and my soul ceases to be my soul. Give me an illustration, but pray, O Lord, tell me, where is the identity of my self?" 28 Said the Blessed One: "Suppose a man were to light a lamp; would it burn the night through?" 25*</p>
+<p>"Yes, it might do so," was the reply. 30</p>
+<p>"Now, is it the same jflame that burns in the first watch of the night as in the second?" 3 1</p>
+<p>Kutadanta hesitated. He thought "Yes, it is the same flame," but fearing the complications of a hidden meaning, and trying to be exact, he said: "No, it is not." 32 "Then," continued the Blessed One, "there are flames, one in the first watch and the other in the second watch." 3 J</p>
+<p>"No, sir," said Kutadanta. "In one sense it is not the same flame, but in another sense it is the same flame. It burns the same kind of oil, it emits the same land of light, and it serves the same purpose." 34 „Very well," said the Buddha, "and would you call those flames the same that have burned yesterday and are burning now in the same lamp, filled with the same land of oil, illuminating the same room?" jj "They may have been extinguished during the day," suggested Kutadanta. 36 Said the Blessed One: "Suppose the flame of the first watch had been extinguished during the second watch, would you call it the same if it burns again in the third watch?" n Replied Kutadanta: "In one sense it is a different flame, in another it is not." j8 The Tathagata asked again: "Has the time that elapsed during the extinction of the flame anything to do with its identity or non-identity?" 39 "No, sir," said the Brahman, "it has not. There is a difference and an identity, whether many years elapsed or only one second, and also whether the lamp has been extinguished in the meantime or not." 40 "Well, then, we agree that the flame of to-day is in a certain sense the same as the flame of yesterday, and in another sense it is different at every moment. Moreover, the flames of the same land, illuminating with equal power the same land of rooms, are in a certain sense the same." 41 "Yes, sir," replied Kutadanta. 41 The Blessed One continued: "Now, suppose there is a man who feels like thyself, thinks hke thyself, and acts Uke thyself, is he not the same man as thou?" 43 "No, sir," interrupted Kutadanta. 44 Said the Buddha: "Dost thou deny that the same logic holds good for thyself that holds good for the things of the world?" 45 Kutadanta bethought himself and rejoined slowly: "No, I do not. The same logic holds good universally} but there is a peculiarity about my self which renders it altogether different from everything else and also jfrom other 155 selves. There may be another man who feels exactly like me, thinks like me, and acts like me; suppose even he had the same name and the same kind of possessions, he would not be myself." ^(j "True, Kutadanta," answered Buddha, "he would not be thyself. Now, tell me, is the person who goes to school one, and that same person when he has finished his schooling another? Is it one who commits a crime, another who is punished by having his hands and feet cut offr"' 47 "They are the same," was the reply. 48 "Then sameness is constituted by continuity only?" asked the Tathagata. 49 "Not only by continuity," said Kutadanta, "but also and mainly by identity of character." 50 "Very well," concluded the Buddha, "then thou agreest that persons can be the same, in the same sense as two flames of the same kind are called the same; and thou must recognize that in this sense another man of the same character and product of the same karma is the same as thou." 5 1 "Well, I do," said the Brahman. 52 The Buddha continued: "And in this same sense alone art thou the same to-day as yesterday. Thy nature is not constituted by the matter of which thy body consists, but by thy sanldiaras, the forms of the body, of sensations, of thoughts. Thy person is the combination of the sanldiaras. Wherever they are, thou art. Whithersoever they go, thou goest. Thus thou wilt recognize in a certain sense an identity of thy self, and in another sense a difference. But he who does not recognize the identity should deny all identity, and should say that the questioner is no longer</p>
+<p>IJ7 the same person as he who a minute after receives the answer. Now consider the continuation of thy personality, which is preserved in thy karma. Dost thou call it death and annihilation, or life and continued life?" 53 "I call it life and continued life," rejoined Kutadanta, "for it is the continuation of my existence, but I do not care for that kind of continuation. All I care for is the continuation of self in the other sense, which makes of every man, whether identical with me or not, an altogether different person." 54 "Very well," said Buddha. "This is what thou desirest and this is the cleaving to self. This is thy error. All compound things are transitory: they grow and they decay. All compound things are subject to pain: they will be separated from what they love and be joined to what they abhor. All compound things lack a self, an atman, an ego." 55 "How is that?" asked Kutadanta. ^6 "Where is thy self?" asked the Buddha. And when Kutadanta made no reply, he continued: "Thy self to which thou cleavest is a constant change. Years ago thou wast a small babe 5 then, thou wast a boy; then a youth, and now, thou art a man. Is there any identity of the babe and the man? There is an identity in a certain sense only. Indeed there is more identity between the flames of the first and the third watch, even though the lamp might have been extinguished during the second watch. Now which is thy true self, that of yesterday, that of to-day, or that of to-morrow, for the preservation of which thou clamorest?" 57 Kutadanta was bewildered. "Lord of the world," he said, "I see my error, but I am stiU confused." 58 The Tathagata continued: "It is by a process of evolution that sanldiaras come to be. There is no sanldiara which has sprung into being without a gradual becoming. Thy sanldiaras are the product of thy deeds in former existences. The combination of thy sankharas is thy self. Wheresoever they are impressed thither thy self migrates. In thy sankharas thou wilt continue to live and thou wilt 158 reap in future existences the harvest sown now and in the past." 5P "Verily, O Lord," rejoined Kutadanta, "this is not a fair retribution. I cannot recognize the justice that others after me will reap what I am sowing now." 60 The Blessed One waited a moment and then replied: "Is all teaching in vain? Dost thou not understand that those others are thou thyself? Thou thyself wilt reap what thou sowest, not others. 61 "Think of a man who is ill-bred and destitute, suffering from the wretchedness of his condition. As a boy he was slothful and indolent, and when he grew up he had not learned a craft to earn a living. Wouldst thou say his misery is not the product of his own action, because the adult is no longer the same person as was the boy? 62 "Verily, I say unto thee: Not in the heavens, not in the midst of the sea, not if thou hidest thyself away in the clefts of the mountains, wilt thou find a place where thou canst escape the fruit of thine evil actions. 6^</p>
+<p>"At the same time thou art sure to receive the blessings of thy good actions, 6^</p>
+<p>"The man who has long been traveling and who returns home in safety, the welcome of Idnsfolk, friends, and acquaintances awaits. So, the fruits of his good works bid him welcome who has walked in the path of righteousness, when he passes over from the present life into the hereafter." ^5</p>
+<p>Kutadanta said : "I have faith in the glory and excellency of thy doctrines. My eye cannot as yet endure the light; but I now understand that there is no self, and the truth dawns upon me. Sacrifices cannot save, and invocations are idle talk. But how shall I find the path to life everlasting? I know all the Vedas by heart and have not found the truth." &lt;^&lt;^</p>
+<p>Said the Buddha: "Learning is a good thing; but it availeth not. True wisdom can be acquired by practice only. Practise the truth that thy brother is the same as thou. Walk in the noble path of righteousness and thou wilt understand that while there is death in self, there is immortality in truth." (&gt;7 Said Kutadanta: "Let me take my refuge in the Blessed One, in the Dharma, and in the brotherhood. Accept me as thy disciple and let me partake of the bliss of immortaUty." 68</p>
+<p>LIV.</p>
+<p>THE BUDDHA OMNIPRESENT. And the Blessed One thus addressed the brethren: i "Those only who do not believe, call me Gotama, but you call me the Buddha, the Blessed One, the Teacher. And this is right, for I have in this life entered Nirvana, while the life of Gotama has been extinguished. % "Self has disappeared and the truth has taken its abode in me. This body of mine is Gotama's body and it will be dissolved in due time, and after its dissolution no one, neither God nor man, will see Gotama again. But the truth remains. The Buddha will not die; the Buddha will continue to live in the holy body of the law. 3</p>
+<p>"The extinction of the Blessed One will be by that passing away in which nothing remains that could tend to the formation of another self. Nor will it be possible to point out the Blessed One as being here or there. But it will be like a flame in a great body of blazing fire. That flame has ceased; it has vanished and it cannot be said that it is here or there. In the body of the Dharma, however, the Blessed One can be pointed out; for the Dharma has been preached by the Blessed One. 4 160 mmimmimmmmmm "Ye are my children, I am your fatherj through me have ye been released from your sufferings. 5 "I myself having reached the other shore, help others to cross the stream; I myself having attained salvation, am a saviour of others; being comforted, I comfort others and lead them to the place of refuge. 6 "I shall fill with joy all the beings whose limbs languish; I shall give happiness to those who are dying from distress; I shall extend to them succor and deliverance. 7 "I was born into the world as the king of truth for the salvation of the world. 8 "The subject on which I meditate is truth. The practice to which I devote myself is truth. The topic of my conversation is truth. My thoughts are always in the truth. For lo! my self has become the truth. 9 "Whosoever comprehendeth the truth will see the Blessed One, for the truth has been preached by the Blessed One." 10</p>
+<p>ONE ESSENCE, ONE LAW, ONE AIM. And the Tathagata addressed the venerable Kassapa, to dispel the uncertainty and doubt of his mind, and he said : I "All things are made of one essence, yet things are different according to the forms which they assume under different impressions. As they form themselves so they act, and as they act so they are. 2 "It is, Kassapa, as if a potter made different vessels out of the same clay. Some of these pots are to contain idj sugar, others rice, others curds and milk; others still are vessels of impurity. There is no diversity in the clay used; the diversity of the pots is only due to the moulding hands of the potter who shapes them for the various uses that circumstances may require. 3 "And as all things originate from one essence, so they are developing according to one law and they are destined to one aim which is Nirvana. 4 "Njry^aaa comes to thee, Kassapa, when thou under- ,'standest thoroughly, and when thou livest according to thy I understandUiig, that all things^ are^ of _one essence and that *v^there is but one law. Hence, there is but one~T&gt;irrvana as there is but one truth, not two or three. 5 "And the Tathagata is the same unto all beings, differing in his attitude only in so far as all beings are different. 6 "The Tathagata recreates the whole world like a cloud shedding its waters without distinction. He has the same sentiments for the high as for the low, for the wise as for the ignorant, for the noble-minded as for the immoral. 7 "The great cloud full of rain comes up in this wide universe covering all countries and oceans to pour down its rain everywhere, over all grasses, shrubs, herbs, trees of various species, families of plants of different names growing on the earth, on the hills, on the mountains, or in the valleys. 8 "Then, Kassapa, the grasses, shrubs, herbs, and wild trees suck the water emitted firom that great cloud which is all of one essence and has been abundantly poured down; and they will, according to their nature, acquire a propertionate development, shooting up and producing blossoms and their fruits in season. 9 „Rooted in one and the same soil, all those families of plants and germs are quickened by water of the same essence. 10 "The Tathagata, however, O Kassapa, knows the law whose essence is salvation, and whose end is the peace of Nirvana. He is the same to all, and yet knowing the re-id4 quirements of every single being, he does not reveal himself to all alike. He does not impart to them at once the fulness of omniscience, but pays attention to the disposition of various beings." 1 1</p>
+<p>LVI.</p>
+<p>THE LESSON GIVEN TO RAHULA. Before Rahula, the son of Gotama Siddhattha and Yasodhara, attained to the enlightenment of true wisdom, his conduct was not always marked by a love of truth, and the Blessed One sent him to a distant vihara to govern his mind and to guard his tongue. i After some time the Blessed One repaired to the place, and Rahula was filled with joy. z And the Blessed One ordered the boy to bring him a basin of water and to wash his feet, and Rahula obeyed. 3</p>
+<p>When Rahula had washed the Tathagata's feet, the Blessed One asked: "Is the water now fit for drinking?" 4 "No, my Lord," replied the boy, "the water is defiled." 5 Then the Blessed One said: "Now consider thine own case. Although thou art my son, and the grandchild of a king, although thou art a samana who has voluntarily given up everything, thou art unable to guard thy tongue from untruth, and thus defilest thou thy mind." 6 And when the water had been poured away, the Blessed One asked again: "Is this vessel now fit for holding water to drink?" 7</p>
+<p>165 "No, my Lord," replied Rahula, "the vessel, too, has become unclean." 8 And the Blessed One said: "Now consider thine own case. Although thou wearest the yellow robe, art thou fit for any high purpose when thou hast become unclean like this vessel?" 9 Then the Blessed One, lifting up the empty basin and whirling it round, asked : "Art thou not afraid lest it should fall and break?" lo "No, my Lord," replied Rahula, "the vessel is but cheap, and its loss will not amount to much." ii "Now consider thine own case," said the Blessed One. "Thou art whirled about in endless eddies of transmigration, and as thy body is made of the same substance as other material things that will crumble to dust, there is no loss if it be broken. He who is given to speaking untruths is an object of contempt to the wise." 12 Rahula was filled with shame, and the Blessed One addressed him once more: "Listen, and I will tell thee a parable: 13 "There was a king who had a very powerful elephant, able to cope with five hundred ordinary elephants. When going to war, the elephant was armed with sharp swords on his tusks, with scythes on his shoulders, spears on his feet, and an iron ball at his tail. The elephant-master rejoiced to see the noble creature so well equipped, and, knowing that a slight wound by an arrow in the trunk would be fatal, he had taught the elephant to keep his trunk well coiled up. But during the battle the elephant stretched forth his trunk to seize a sword. His master was frightened and consulted with the king, and they decided that the elephant was no longer fit to be used in battle. 14 "O Rahula! if men would only guard their tongues all would be well! Be like the fighting elephant who guards his trunk against the arrow that strikes in the center. 15 "By love of truth the sincere escape iniquity. Like the elephant well subdued and quiet, who permits the king to mount on his trunk, thus the man that reveres righteousness will endure faithfully throughout his life." 16 166 Rahula hearing these words was filled with deep sorrow; he never again gave any occasion for complaint, and forthwith he sanctified his life by earnest exertions. 17</p>
+<p>LVII.</p>
+<p>THE SERMON ON ABUSE. And the Blessed One observed the ways of society and noticed how much misery came from malignity and foolish offences done only to gratify vanity and self-seeking pride. i And the Buddha said : "If a man foolishly does me wrong, I will return to him the protection of my ungrudging lovej the more evil comes from him, the more good shall go from me; the fragrance of goodness always comes to me, and the harmful air of evil goes to him." 2 A foolish man learning that the Buddha observed the principle of great love which commends the return of good for evil, came and abused him. The Buddha was silent, pitying his folly. 3 When the man had finished his abuse, the Buddha asked him, saying: "Son, if a man declined to accept a present made to him, to whom would it belong?" And he answered: "In that case it would belong to the man who offered it." 4 "My son," said the Buddha, "thou hast railed at me, but I decUne to accept thy abuse, and request thee to keep it thyself. Will it not be a source of misery to thee? As the echo belongs to the sound, and the shadow to the sub-i&lt;57 stance, so misery will overtake the evil-doer without fail." 5 The abuser made no reply, and Buddha continued: 6 "A wicked man who reproaches a virtuous one is like one who looks up and spits at heaven j the spittle soils not the heaven, but comes back and defiles his own person. 7 "The slanderer is like one who flings dust at another when the wind is contrary; the dust does but return on him who threw it. The virtuous man cannot be hurt and the misery that the other would inflict comes back on himself." 8 The abuser went away ashamed, but he came again and took refuge in the Buddha, the Dharma, and the Sangha. p</p>
+<p>LVIII.</p>
+<p>THE BUDDHA REPLIES TO THE DEVA. On a certain day when the Blessed One dwelt at Jetavana, the garden of Anathapindika, a celestial deva came to him in the shape of a Brahman whose countenance was bright and whose garments were white like snow. The deva asked questions which the Blessed One answered, i The deva said: "What is the sharpest sword? What is is the deadliest poison? What is the fiercest fire? What is the darkest night?" z The Blessed One replied: "A word spoken in wrath is the sharpest sword; covetousness is the deadliest poison; passion is the fiercest fire; ignorance is the darkest night." } The deva said: "Who gains the greatest benefit? Who loses most? Which armor is invulnerable? What is the best weapon?" 4 The Blessed One replied : "He is the greatest gainer who gives to others, and he loses most who greedily receives without gratitude. Patience is an invulnerable armor; wisdom is the best weapon." 5 i68 The deva said: "Who is the most dangerous thief? What is the most precious treasure? Who is most successful in taking away by violence not only on earth, but also in heaven? What is the securest treasure-trove?" 6 The Blessed One repUed: "Evil thought is the most dangerous thief; virtue is the most precious treasure. The mind takes possession of everything not only on earth, but also in heaven, and immortaUty is its securest treasure-trove." 7 The deva said: "What is attractive? What is disgusting? What is the most horrible pain? What is the greatest enjoyment?" 8 The Blessed One replied: "Good is attractive; evil is disgusting. A bad conscience is the most tormenting pain; deliverance is the height of bliss." 9 The deva asked: "What causes ruin in the world? What breaks off friendships? What is the most violent fever? Who is the best physician?" lo</p>
+<p>The Blessed One replied: "Ignorance causes the ruin of the world. Envy and selfishness break off" friendships. Hatred is the most violent fever, and the Buddha is the best physician." n</p>
+<p>The deva then asked and said: "Now I have only one doubt to be solved; pray, clear it away: What is it fire can neither burn, nor moisture corrode, nor wind crush down, but is able to reform the whole world?" n</p>
+<p>The Blessed Once replied: "Blessing! Neither fire, nor moisture, nor wind can destroy the blessing of a good deed, and blessings reform the whole world." 13</p>
+<p>The deva, having heard the words of the Blessed One, was full of exceeding joy. Clasping his hands, he bowed i6p down before him in reverence, and disappeared suddenly from the presence of the Buddha. 14</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0191.jpg" alt="Page 191 of the scan: a picture, a plate or a page with little text." loading="lazy" width="621" height="934">
+<figcaption><strong>Scan page 191.</strong> Page 191 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0192.jpg" alt="Page 192 of the scan: a picture, a plate or a page with little text." loading="lazy" width="621" height="934">
+<figcaption><strong>Scan page 192.</strong> Page 192 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 182–199 of the <a href="https://archive.org/details/cu31924014683878">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="guard-the-six-quarters.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 19. GUARD THE SIX QUARTERS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+19. GUARD THE SIX QUARTERS
+</div>
+</div>
+</a>
+<a href="lix-words-of-instruction.html" class="md-footer__link md-footer__link--next" aria-label="Next: 21. LIX. WORDS OF INSTRUCTION">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+21. LIX. WORDS OF INSTRUCTION
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
