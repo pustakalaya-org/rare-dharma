@@ -1,0 +1,801 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-hindulaw014853mbp-text/on-partition.html">
+<link rel="prev" href="chapter-ix.html">
+<link rel="next" href="chapter-x.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=0342bceaf1"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>17. ON PARTITION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#171-on-partition" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+17. ON PARTITION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">HINDU LAW (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hindu-law.html" class="md-nav__link">
+<span class="md-ellipsis">
+HINDU LAW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-the-fourth-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO THE FOURTH EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-the-second-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO THE SECOND EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-the-first-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO THE FIRST EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction-to-the-third-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION (TO THE THIRD EDITION)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hindu-law-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. HINDU LAW (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-property.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. ON PROPERTY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-marriage.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. ON MARRIAGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-the-paternal-relation.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. ON THE PATERNAL RELATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-adoption.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. ON ADOPTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-slavery.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. ON SLAVERY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-inheritance.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. ON INHERITANCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-disabilities-to-inherit.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. ON DISABILITIES TO INHERIT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. CHAPTER VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="charges-on-the-inheritance.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. CHARGES ON THE INHERITANCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. CHAPTER IX
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+17. ON PARTITION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="on-partition.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+17. ON PARTITION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#171-on-partition" class="md-nav__link">
+<span class="md-ellipsis">
+17.1 ON PARTITION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. CHAPTER X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-widowhood.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. ON WIDOWHOOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. CHAPTER XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="testamentary-power.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. TESTAMENTARY POWER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. CHAPTER XII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-contracts.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. ON CONTRACTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="addendum-to-the-fourth-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+ADDENDUM TO THE FOURTH EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#171-on-partition" class="md-nav__link">
+<span class="md-ellipsis">
+17.1 ON PARTITION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-17-on-partition">Chapter 17: ON PARTITION<a class="headerlink" href="#chapter-17-on-partition" title="Permanent link">&para;</a></h1>
+<h2 id="171-on-partition">17.1 ON PARTITION<a class="headerlink" href="#171-on-partition" title="Permanent link">&para;</a></h2>
+<p>parties to a pre-existing light :(1) as the divesting of exclusive rights in specific portions of property, and re-vesting a common one over the whole, is implied in re-iinion,(2) Whether it occur during the life, or not till after the death of the owner, — In either case, it is founded on a claim of succession,, originating in birth incohate, and contingent during the life of the father; and 5 generally speaking, certain and indefeasible5 upon his death. (3) The contingency upon which it depends during his life* is of two kinds ; either his will, that it should so take place ; or the extinction of his own right in it, in point of law, by means remaining" to be stated ; in which latter case, the right of the sons becomes absolute, the same as if he were deacL(4) Upon these considerations, the writers on Hindu law discuss it under the head of inheritance ; with which it is so far connected, that it follows^ of course, at the option of parties, after the succession has once vested by the death of the prior owner, and of which it is a sort of anticipation, when it takes place in his life-time.</p>
+<p>The incohate right, that has been alluded to, renders the sons, as has been seen, in some sort, co-proprietors with the father of the family property ;(5) to the extent<sup id="fnref:p235-1"><a class="footnote-ref" href="#fn:p235-1">1</a></sup> of giving them, under particular circumstances, claims upon it iu Ills life, which, consistently with the spirit and intention of the law, it is not in his power altogether to bar. Vesting in them, however, by birth/'1-1 they attach more upon that part of it that has been inherited by him, than upon what he may have himself acquired; the title to property descended from ancestors being considered to be in him and them, so far the same,(2) that, upon partition by him taking place, the law re-gulates the distribution ; whereas, with regard to the rest of what he possesses, it leaves it more at his discretion. This distinction, with whatever other peculiarity belongs to this part of the subject, will appear on investigating it under the following heads, viz. — 13 When partition takes place in the life of the father; 2? Among whom ; 39 How.</p>
+<p>1. Upon the first point, various opinions exist, according to which the number of periods is differently assigned, by different writers, for the attaching of the claim, in. question in sons. Most of them include, and all imply, the natural demise of the father, as one ; but this is an occasion of inheritance, not necessarily of partition, as has been properly remarked.^ Omitting this, therefore, as one, the simplest, and perhaps the most tenable position on the subject is, that independently of the case of his natural death, it attaches tvith his consent; or without it, under some one or other of the circumstances hereafter mentioned, subject to the remarks accompanying their enumeration. Whatever might be the case among the Hebrews, no Hindu can,, according- to the law,, as it prevails in the Bengal Provinces, under any circumstances, say to his father, in the peremptory language of the prodigal, "Father, give me the portion of goods that falleth to me. " The father may abdicate in favor of one, or of all, according to the limits imposed upon him by the law, if he thinks proper ; but, with the exception of two cases, partition among the Hindus, in the life-time of the father, whether of ancestral, or acquired property, would seem to Tbe at his will, not at the option of his soiis;(1)Ca) theexcepted cases being-, that of his civil death, ~by entering into a religions order, and that of degradation, working a forfeiture of civil rights. (2) And, even with regard to these, it is not the will of the sons that operates, but the laws ; which, in favor of the title by birth, casts upon them the succession, before the arrival of the time for its regular devolution, by the natural death of the parent. A text indeed of Menu(3) (already cited) is referred to, as showing, that, of ancestral property, belonging to the father, the sons may at their pleasure exact a division of him, however reluctant ; and it is true, (as has been already intimated,) that their claim upon property descended is stronger than upon what has been otherwise acquired ; but the inference., drawn in the Mitacshara, is at variance with the current of authorities, including Menu himself ;(I) whose obvious meaning, in the text referred to, is simply, that ancestral property recovered., without the use of the patrimony, classes, upon partition, with property acquired. Not to mention, that the text in question is differently rendered in the translation we have of the " Institutes," by Sir William Jones ;(2) in which it has nothing to do with partition by the father, but regards partition among brothers after his death. Moreover, Jagannatha, in his Digest, virtually negatives the inference deduced from it, and other correspondent texts, which he examines; concluding that, if it be against the father's inclination, partition, even of wealth inherited from the grandfather, shall not be made.(3) It is said farther in the Digest, C4) that, of patrimony inherited, a partition may be obtained from the father by application to the king, in case of oppression by a step-mother ; but, as to the kind and degree that may suffice to warrant such an interference, the author is silent. The position is not supported by anything to be found in the Daya jBhac/a of Jimuta "Vahana, or in the M^itacsJiara ; and the compiler's authority is not, of itself, sufficient to establish one of so questionable a nature. Other periods indicated, are the extinction of the father's passions,, or the arrival of the time for the mother to be past child-bearing, the sisters also being married; when, according1 to Nareda and others, partition of ancestral property may be exacted by the sons,, in opposition to the father/0 The marriage of sisters is confessedly mentioned as a circumstance only that should precede, but not as conducing in any degree to accelerate, partition. C2&gt; With respect to the doctrine^ as regarding the period when an increase of family is no longer to be expected, it does not appear to be generally adopted, except, where this state of things may have determined the father to retire from the world and its concerns altogether ; a measure that is admitted, on all hands, to constitute a ground for their claims being realized. C3) But, though the expiration of the time for child-bearing may not enable them to enforce a partition, which the father is not prepared to concede,&lt;4) it is, in regard to ancestral property, held by the founder of the Eastern school of law, supported by his commentator Sricrishna, as well as by Haghunandana, that it cannot take place even with the father's consent, while the wife continues capable of being a mother ; it being required that, to the will of the father to make it, there be joined the mother's incapacity to bear more children, — on the ground,, that future issue, have, by birth, a special interest in property of the father, that has descended/0 The possibility, however, of its so happening, has led to a provision in that event, for after-born sons ;C2) different opinions existing, whether it be to be supplied by the father j or by the brothers who have received their shares. Upon which it is said, that, where pregnancy is apparent at the time, either the partition should wait, or a share be set apart, to abide the event : but that, if it were then neither manifest, nor apprehended, in such case, should a son who was at the time in the womb, be born after, he should obtain his share from his brothers, by contribution ; while a subsequently begotten one shall have recourse only to the remaining property of the father ; succeeding to the whole exclusively, or dividing it with such of the brothers as may have become re-united to the common parent ; any acquisition by a re-united father, through means of his individual wealth, or personal exertions, belonging exclusively to the son, bom after partition, and not to him In common with another re-united, .And, where there is no after-born issue, the sons., who had received their shares, take by inheritance what their parents leave. (1) The objection arising from the competency of the -wife to continue bearing children, applies equally to a second, whom the father may have, at one and the same time ; the providence of the law having regard to the interests of sons generally, so they be sons of the same father. (2) Upon this principle it is said, that where sons apply to the king for partition, he must first enquire whether the mother be past child-bearing ;C3) and the same reservation is inculcated, where it attaches upon the father retiring with his wife, as a devotee, to the wilderness/45 .Adverting to the various opinions that have been entertained on the question, the practical difference among them (says an eminent commentator) regards chiefly the cases of vice and profligacy, with lasting disease, and consequent disqualification, and incapacity ; subjoining, however, that, without consent of the head of the family, it is not in such. cases allowed by the prevalent authorities of Bengal, unless the vice or disease be such., as to induce degradation from caste. C5) If, in any case, as in that of the protracted absence of the father from home,(0) there should arise a question of management 9 defeasible on</p>
+<p>(1) Mit. on Iuh., ch. I, sect, vl, 16.</p>
+<p>(2) Kotes to Jim. Yah., ch. I, 45.— Oh. II, 1.</p>
+<p>(3) 3, Dig. 51. — Ante, p. 170</p>
+<p>(4) IsTote to Jim. Yah., ch. I, 39.</p>
+<p>(5) Mr. Colebrooke, MS. penes me.</p>
+<p>(6) Harlta, 2, Dig,, 527*</p>
+<p>Bengal Rep., ante, 1805, p. 96.</p>
+<p>Post, Append, to ch, IX, p. 316. — C. 317. — T. Ms return, or recovery, whichever of the sons is the most conversant with business., Is the proper one to interfere on the occasion ; not primogeniture/^ but capacity" being1, for this purpose, considered as affording the best rule in a family ; though, other things being* equal, the elder has undoubtedly the preferable title, (2j — the same as, where the management of the property is to be provided for, among co-heirs. (3}</p>
+<p>In the provinces dependent on the Government of Madras, and elsewhere in the peninsula, the right of the son to exact partition of ancestral property, independent of the will of the father, appears authorized, but not without the existence of circumstances to warrant the measure ;(a) such as the father having become superannuated, and the mother past child-bearing ; the sisters also married. (4) And there are two occasions, upon either of which, whether the Hindu law prevails, dominion may be transferred from the father in his life, without his consent, whether the property claimed by the sons to be divided be ancestral,, or acquired. These are, voluntary devotion, by which the father is considered as having renounced It, and degradation from caste, by which it is forfeited. Upon these it will be proper for a moment to dwell ; taking degradation first.</p>
+<p>It is to be remembered that, by our own law, as old</p>
+<p>(1) Post, Append. ch.IX, p. 321— B. 326, 331, 330,335 — C. 342— E.</p>
+<p>(2) Post, p. 183, — Menu, ch. IX, 105, et seq.</p>
+<p>2, Dig., 528. — Saneha and Lichita, cited in Jim. Van., chu I, 42,</p>
+<p>2S Big., 533. -Jim. Yah., ch. I, 37, 43.</p>
+<p>I^areda, 2, Dig., 532. — Post, Append, to eh. IX, p. 326. — C.</p>
+<p>(3; Post, p. 1S9.</p>
+<p>(4) Mit. on Ink., ch. I, sect, ii, 7. — Id., v, 5. [(«) The authorities quoted in support of this position do not fully bear out the t©xt in regard to ancestral property. In Nagalinga Mudali v. Sub&amp;irmanit/a Mudaliiw'b.QZQ the matter is fully discussed, it was decided that a son, and therefore a grandson, irrespective of alt circumstances, may compel a division of ancestral family property against the will of his father or grandfather, — I, Madras High Court Reports, p. 77. — See also Ia Mad, S. U. Dec,, p. 210.] as the time of the Saxons, property is, with us, forfeited by crime ; as, by the feudal law also, as introduced among us at the Conquest, it escheats for the same cause, on attainder. Degradation from caste, by the Hindu law, answers to attainder by ours;(1) except that, under the former, instead of either the king, or the lord taking, the succession, upon the delinquency of the owner being ascertained by sentence, vests in his heirs ; as it does indeed with us after a time, under the law of escheats, where the superior efficacy of that of forfeiture to the Crown does not intervene. Expiation obviates its effects, if made in time : but it comes too late to revest the property, afterpartitionhas taken place. (2) It is unnecessary to pursue this subject further here, having been already treated of, in a former chapter/35</p>
+<p>2. Another undoubted one, so far as it still subsists, is, what we should call his entry into religion ; that is, his assumption of the one, or other, of two religious orders, by which a Hindu is accounted (as were monks, with us, before the Reformation) dead in law; the consequence also being the same, that his heirs take his estate. (4) They constitute the third and fourth stages, in the progressive advancement of the Hindu, from birth to death ; the first being that of a student;<sup id="fnref:p243-1"><a class="footnote-ref" href="#fn:p243-1">2</a></sup> the second, that of the married man,, or householder.^ In entering upon the first of the two in question, -viz., that of hermit (Vanaprasta,) for which the appointed age is fifty, (2) he may repair to the lonely wood, accompanied by his wife, " if (says Menu) she choose to " attend him."(s&gt; And as, therefore, in such event, a prospect of future issue may still exist, while it continues to do so, partition will be premature, so far at least as regards property inherited, according to the authorities that have been already referred to.(4) The next is that of Anchoret (Sanyasi, or Yati,) when there remains nothing to prevent it from immediately taking place. The nature and condition of these orders is fully explained by Menu, who has devoted a chapter to the subject ;(5) and if, as would appear, the order of Anchoret was left at the beginning of the present (Cali) age subsisting, when that of the Hermit is said to have been abrogated/61 it must have been upon the ground that retirement to the ^vildeTness might, without material prejudice to the interests of life, be left open, adverting to Menu's description of the frame of the Anchoret, as, by thistime, "infested byage andsorrow, " the seat of malady, harassed with pains ; such a " mansion, in short, of the vital soul, as the occupier " may (be expected to) be ready always cheerfully to " quit.'H1} In either case, whether of the outcaste, or the devotee, partition attaches only upon property possessed by him at the time, not upon what may subsequently devolve,, or be acquired/5*</p>
+<p>2. Among whom it takes place. — The immediate obj ects of partition by the father are, his sons. They alone can enforce it, in cases in which it is exigible by law. r*} It is at their instance, and on their account only, .that it is ever conceded by him. Under the ancient law, subsidiary ones participated, but not equally, with the legally begotten ; as does still the son given in adoption^ as well as any other competent in the present age to be adopted. C3) Where illegitimate issue would inherit, in case of the death of their putative father, they will have a claim to share on partition in his life ; and they are, under other circumstances, entitled to be provided for, to the extent of maintenance. &lt;4) On partition also, as well as ininheritance,,sons,as far as great-grandsons, share, /we representationis.(l} And, If one of the sons, absent at the time of partition In a foreign country, die leaving- issue, their right survives to them so far as the seventh generation ; and, on their appearing, the brothers, who remained at home, and divided, (or their representatives,) must, to that extent, answer a claim out of their several shares. (2) The term generally mentioned, as constituting for this purpose length of absence, Is twenty years ;(3) though it is said in one place that, if no intelligence be received during twelve years, concerning a man who has travelled to a foreign country, the law requires his son to perform obsequies for Mm, presuming his death. f4) In determining what is, for this purpose, to be considered as a foreign country, various circumstances are to be attended to ; such as difference of language, the intervention of a mountain or great river, and distance, as combined with one or more of the leading points ; countries being accounted distant, whence intelligence is not received in ten nights. (5) The right of after-born sons has been already mentioned. (6) A minor's share should be secured for him.(7) The result of much discussion as to the interest that the wife has in partition by, or In being competent to her to claim it In her own right.(1) Being admitted to participate^ she shares equally with the sons, account being taken of such separate property as she may possess, derived from, or through her husband ;(2) and allowing her, according to some authorities, certain appropriate deductions of furniture, ornaments, and the like.(3) Where she does not participate, she is to depend upon the reservation to be made by her husband, for himself, and the remaining members of his family ; which, with reference to property acquired by him, maybe to any extent that he may deem expedient.(4) The allotment of a share to her^ where it takes place, does not imply separation: so far from it, that the text, declaring partition not to obtain between a wife and her lord/6) has been in modern times construed as importing a denial of their disunion,, as a thing altogether incorapetent.(6) And accordingly , whether she takes her several share on the occasion, or a reserved portion out of the property retained, for that and other purposes, by her husband, the law supposes the conjugal intercourse to remain, after partition among sons. Her share, if assigned to her? being in the nature of alimony, and differing in point of title from her Stridhana, or what is emphatically called the peculiar property of a woman, is resumable, if necessary, by her husband. (1&gt; "Where there are several wives, they share equally. (2) Wives of the paternal grandfather have the same claim with the fathers. (S) Daughters take nothing, as of right., during their father's life.(4)</p>
+<p>8. As to the mode of partition^ and the assignment of shares. It maybe made openly in the presence of arbitrators j privately, by adjustment ;(5) and a third method of ascertaining a separate title is, by casting of lots ;(6) upon which it may be remarked, that the above are precisely three, out of the four, enumerated by our Littleton., as the modes of partition among sisters, (co-parceners,) at the English common law; the fourth - being only a modification of the one by private agreement,— when, it having been settled that the eldest shall make it, she chooses last, according to an established Ynle,Cujus est divisio, alterius est electio.Ofwhat antiquity in the East is partition by lot, appears from its having been the way, by which the land of Canaan</p>
+<p>(1) 3, Dig., 22— 27.— Id., 72, 427.</p>
+<p>Jim. Vah., oh. II, § 57.</p>
+<p>(2) Yajnyawaleya, 3, Dig., 11, IS, et seq.</p>
+<p>Mit. on Inh,, ch. I, sect, ii, 8, 9.</p>
+<p>(3) Vyasa, 3, Dig., 12.— Id., 24.</p>
+<p>(4) Mit. on Inh., ch. I, sect, vii, § 14.</p>
+<p>]STareda, 3, Dig., 48.— Id., 52.</p>
+<p>(5) Sanclia and LicMta, 2, Dig., 536. (6) 2, Dig., 505, 518,—Jim, Yah,, ch. I, § 8, note. was to be divided among the tribes, and people of Israel/15 Previous however to partition, debts must be provided for, by such means as may be agreed at the time; since^ taking place in the life of the father, it must be looked upon as an anticipated descent of his property; and, as the property of one deceased may be pursued by his creditors, into whatsoever hands it comes/2} it follows that the sons, among whom it is divided, must, at all events, be liable,, to the extent of the shares assigned them ; under the general responsibility of the descendant for the debt of his ancestor, subject to any arrangement for payment, to which the creditors have been parties. (s) But, for a debt incurred by a disunited father, an after-born son is exclusively liable, unless it was contracted, not on his own account alone, but for the benefit of the family, subsequently to re-union ; in which case it is eventually a charge, as well upon the re-unitedparceners, as upon sons born after partition/4* "Where there are outstanding debts, both of father and grandfather, with assets of each, they may be distributed; analogous to the practice in our Court of Chancery, of marshalling the assets.(5) A.nd here it may be</p>
+<p>(1) STumb., du XXVI, v. 54, 55 ; XXXIII, 54; and Josh., cli.</p>
+<p>XVIII, 10. As a matter of curiosity, the following is, according to Littleton, the method in .England of partition by lot. Partition being made, each separate part of the land is written on a little scroll, which is covered with was in f orm of a ball, so that the scroll cannot be seen ; when all the balls are put into a hat, to be kept in the hands of an indifferent person ; after which, the eldest daughter draws first, and the rest according1 to their seniority. — Allnatt^ p. 15.</p>
+<p>(2) Note to 1, Dig., 266.</p>
+<p>(3) Jim. Vah., ch. I, § 48. — Daya Oroma Sangraha, ch. Till, 26,</p>
+<p>(4) Id., ch. V, 18, 19. observed, that the son, living1 with the father, is liable for a debt contracted by him for the common concern, tipon the latter becoming afflicted with an incurable disease^ the same as though he were dead ; making it, by consequence, reasonable that, in such case, there should be in the son a right of interference with the family property.(1) With respect to other charges upon the property, forming, with that of debt, the subject of a distinct chapter/2* it need only be remarked here, that the father can retain for them ; and that if, through degradation from casfce, or otherwise, this should not be competent, they will remain to be provided for by the sons, as among brothers after the death of their father, out of the common stock.(3)</p>
+<p>Partition being to be made, by the ancient law, whether it were by the father among his sons, or subsequently among brothers, the practice was, to begin with deductions of a twentieth to the eldest, a fortieth to the middlemost, and an eightieth to the jroungest. (4) Different constructions occur, as to which was to be considered as the middlemost ; one being, that it included all the intermediate ones, between the eldest and youngest ;(5) another, that it meant the next after the eldest, those born subsequently being, according to this strange idea, all comprehended under the term? young-<sup id="fnref:p250-1"><a class="footnote-ref" href="#fn:p250-1">3</a></sup> to each; unless they happened to be deficient In virtue, In which case, they had only a fortieth among them.(1) The eldest had moreover a claim, not only to the best chattel, but, upon partition among brothers, to the best apartment of the house, the rest being distributable according to the pretentlons of each.(2&gt; But, to entitle him to these privileges, extraordinary merit was required to be combined with primogeniture, otherwise some trifle only was to be given him, to distinguish him as eldest. (s} The rules concerning these deductions varying, their diversity is endeavoured to be reconciled by the supposition of relative, and superior good qualities— a criterion of title admitted to depend upon reasoning, too subtle to be allowed much influence In the determination of civil rights. (4) Altogether obsolete as the pretension is, upon partition among brothers, and optional in any case on the part of the father in his life-time, while he Is restricted from acceding to it, where the property is hereditary/55 the law upon It has become a matter of mere curiosity. (6) Disregarding-, therefore, all distinctions of the above kind, the general rule is, that, as among the sons, it must be equal. (T&gt; It may, indeed, be so far partial, that (as In the instance of the prodigal son In the celebrated parable) any one</p>
+<p>(3) Menu, ch. IX, 214, 215.— 2, Dig., 551.</p>
+<p>(4) 2, Dig., 548—587—3, Id., 182— Ante, pp. S8» 130.</p>
+<p>(5) Byroochund Kai v. Kussoonmnee ; Beng. Hep., ante, 1S05, p. 29.</p>
+<p>Id., p. 6^.— Post, Append, to ch. IX, p. 382.</p>
+<p>Mit, on Inh., clu I, sect, ii, § 1, (!. — Id., sect, iii, 4.</p>
+<p>2, Dig,, 565, 574, 5S7.—Aditya Purana, 3.</p>
+<p>See general note, at the end of the translation of Menu, p. 304.</p>
+<p>(6) Beng. Hep., Case 6, for 1818, p, 630.</p>
+<p>(7) Post, Append, to ch, IX, pp. 316 and 320.— C. son may, in exclusion of the rest, be its sole object, the property of the father with regard to the rest, and they also, remaining as before ;(1)it being1 certain that such one., upon whatever ground he separates,, can only receive his due share ; the rule alluded to (which is alike binding according to the doctrine of every school) being, that, as to such parts of it as have been inherited by the father, whether real or personal, land or movables, the division must be strictly equal ; while, with respect to that which is of his own acquisitions his sons co-operating, or not, it must be virtually so.(2) For, with regard to the latter, of which the shares are more in the discretion of the father, he is not at liberty to make distinctions upon improper grounds ; as for instance, on behalf of the issue of a favourite wife, which was prohibited by the Jewish, as it is by the Hindu law ;(s) preferences, as well as exclusions, requiring to be justified by circumstances, not being permitted to be indulged through caprice ;(4) — -just as, among the Romans, it was not competent to theparentto disinherit his child totally, without assigning sufficient reason for an act so contrary to nature : whereas, on the distribution of that which is ancestral, the Hindu father has no discretion at all.C5) And here it may be rem.em-</p>
+<p>(1) Daya Crama Sangraba, ch. Til, 10.</p>
+<p>(2) Menu, ch. IX, 215.</p>
+<p>Jim. "Yah., ch. II, 20, 50, 76. — 80, note.</p>
+<p>Daya Crama Sangraha, ch. VI, 19, 20.</p>
+<p>Bhowannyclru.ru B. v. Heirs of Ramkaunt B. ; Beng. Hep,, 1816, p. 562.</p>
+<p>2, Dig., 544.— Post, Append- to ch. IX, p. 317,— B.</p>
+<p>(3) Dent., ch. XXI, v. 16, 17 — Nareda, 2, Dig., 541. — 3, Id., 2.</p>
+<p>Daya Crama Sangraha, ch. VI, 11 — 15,</p>
+<p>(4) Jim, Vah,9 eh. II, 74, 83, et seq.— Mit, on Inh.., ch. I, sect, 14.</p>
+<p>Gatyayana, 2, Dig., 540.— 3, Id., 2.</p>
+<p>(5) Jim, Yah., ch. II, 50. bered, that^ whatever may have been acquired by Mm, using the patrimony for the purpose, Is construed as forming a part of what has descended ; while, of that which is properly ancestral, any portions that, having been lost during- the time of the ancestor, have been since recovered by his successor, without the use of the patrimony, are looked upon as acquired ;(a) and such augmentations are liable to be classed and treated accordingly on a partition. (1) So fixed are these principles, as applicable to the different sorts of property, that, if violated, and the departure from them not acquiesced in at the time, the proceeding may be disputed; the sons' joint ownership with the father being said to consist in the power of claiming partition, (L e*? as It must be understood, where It is by law claimable,) and In that of resisting an unequal one.(2) Where a share is not desired by a son, it may be effectually waivedby his acceptanceof a trifle in satisfaction, up on the principle of quisque potest remmemre juri prose infroducio ; his heirs being bound by his consent/3 ^ But,^ without renunciation, It may be still claimed/4* Nor is It necessary , where thepartition Is general, that It should attach upon the whole of the property ; a part only may be distributed, keeping what remains for future division, or to descend in a course of in-<sup id="fnref:p253-1"><a class="footnote-ref" href="#fn:p253-1">4</a></sup> ticiilar tHngs, and the divisibility of others, but in a special way, the distinctions and differences involve a detail, which, as it would be tedious to repeat,, so will it be best reserved for what follows upon partition among co-heirs^ where questions of the kind are more likely to arise, than, upon partition by the father, •which, in the nature of the thing, can&gt; comparatively speaking,so rarely occur; it being moreover declared, that theprecepts concerning partition among brothers are to be observed as between a father and his sons, due attention being paid to circumstances, and in the absence of express texts of law.(2)</p>
+<p>The shares of the sons being thus ordained to be, in general, equal? the father has a right to two for himself out of the ancestral property ,(a) the law, as to what he may otherwise have acquired, having left him free to part with as much, or as little of it in his life, as he pleases; retaining for himself, and the rest of his family, not receiving shares, whatever he may think proper ;(3} with liberty, in case of indigence, to resume, what he may have so dividted ;(4) as the Roman law (observes a learned writer)(5) indulged to every one who laidhimself under a gratuitous obligation, the benefit of a competence, (beneficium competenticv, ) by which he might retain for himself</p>
+<p>(1) Post, p. 201.</p>
+<p>(3) Jim. Vali., ch. II, § 35, and note.— Id., 47, 55, 75, et seq.</p>
+<p>Post, Append, to ch. IX, p. 324 — S.</p>
+<p>iTareda, S, Dig., p. 43.</p>
+<p>Vrihasp., Id., p. 44,</p>
+<p>Sancha and LicMta, 2,JDig., 555.</p>
+<p>(4) Nareda, 2, Big., 536.</p>
+<p>(5) Colebrooke on Obligations, p. 248. [(a) According to Mit. on InK, ch. I, sect. v&gt; § 2, a father has no rignt to a " double shore."] so much as would be necessary for Ms subsistence, if, previous to the fulfilment of the obligation, he happened to be reduced to want. Jagannatha, citing the Pracasa's exposition of a text ofMenu^says, "Should any one of undividedbrothers, " through laziness or knavery, make no exertion for " gain, not striving to improve the existing stock9 and " acquire farther wealth^ by agriculture, or the like, *f he may be debarred from his share of that which " has been added by the rest of the brethren ; subject " to a trifle being given him for his maintenance ; and " without prejudice to his claim for a share of the ori- €f ginal stock ;?? — a reasonable provision surely as against a drone! But the Southern Pundits deny this; they insist, that to the right of sharing there is no such, exception j but that all participate equally, including such as may have done nothing toward improving the common stock ; not admitting the power of driving</p>
+<p>Ignavum /ucos pecus a prcesepibus — And, for this, referring to the Mitacshara* they think the text of Menu (already cited) to be declaratory of the only case, in which a parcener may be excluded from his share, namely, with his consent. CI)</p>
+<p>It remains to treat of partition among co-heirs ; — previous to which, it will be consonant to advert to the state of a Hindu family 5 on the descent of the paternal property, and while it remains undivided.<sup id="fnref:p255-1"><a class="footnote-ref" href="#fn:p255-1">5</a></sup></p>
+<p>Wlierever a plurality of sons exists^ the inheritance descends to them 3 as Co-par ceners^making together but one heir ; like the descent with us, by the common law, to females, or by particular custom, as gavelkind, to all the males in equal degree. To this descendibllity of estates, by the Hindu law, to all the sons in common, there appears to have been ever, in point of fact,, an exception in the case of the crown ; as it is with us, at this day, in the same case, where there are only females to inherit. The exception, arising from the nature of the thing, is noticed by Menu, who speaks of a dying king "having duly committed his kingdom " to his son ;??C1) a course, which Jagannatha refers to usage rather than to law/2) Upon the same principle of usage, stands, with respect to many of the great Zemindaries of Bengal, and other parts of India, at this day, the exclusive succession of the eldest son,&lt;3) or of a Jbt&gt;rai(Y&amp;vB.-TR&amp;j&amp;Juveriisrex), — ay oung prince, associated to the empire, as coadjutor to the king, and his designated representative. w With these exceptions^ the rule of co-parcenary prevails ; in investigating whichjit isnecessary to observe, that thedeceasedmay have left, not only more sons than one, but brothers., as well as a widow or widows, and daughters, together with other dependents ; and such sons and brothers may have their wives and children respectively; the whole having ccmstitutedj in his lifetime^ (not so many co-parceners indeed, in the proper sense of the term, but) an undivided family. Or, supposing him to have been a single man9 with collateral relations only, their descendants and connexions all living together in co-parcenary, his death makes no difference in this respect among the survivors. If undivided while he lived, till a division takes place among them, they still continue so, in point of law, howsoever appearances may indicate a different state.</p>
+<p>In the property thus descended, so long as they remain undivided, the family possesses a community of interest ;(1) though, in order to avoid confusion, reason and law alike suggest the expediency of adopting some one member of it to manage its concerns. To this confidence, the claim, is with the eldest, but it is subject to character, and the general sense of the co-parceners, without a concurrence of which no express or implied pretension of the kind can have any validity. (2) This management regards the dealings and transactions that are carried on under it, professedly on behalf of the family ;(3) the obligatory force of which becomes of importance, alike to the members in general, and to creditors. In this capacity, as manager, all his acts and disbursements, to be of validity, must be for the general good , if not for the immediate and indispensable maintenance of the whole ; — for objects, chargeable upon the common stock, including works of piety, which it concerns all should not go unperformed ;(1) with this difference, that where his acts have been for the support of the family, the charge is in its nature binding upon the joint property, though the remedy may eventually be against him only by whom it was incurred, so acting ;(2J whereas, if in the course of trade, or for charitable purposes, in order to its being so, it must have had the consent of the rest, express or implied. (3) Accordingly 3 it imports creditors to take notice, whether the family, with which they are about to deal or contract, be divided, or undivided; and, if the latter, at their peril, to see that the transaction be one, by which the rest of the co-heirs will be concluded ; since, otherwise, he only, with whom it has been entered into, will be answerable for it, and not the common stock. Such seems to be the result of the decisions referred to below :(4) of which those at Bengal rest upon the highest living authority in Hindu law, — that of Mr. Colebrooke ; who, upon his point, and with reference to a case at Madras, upon which he was* con-<sup id="fnref:p258-1"><a class="footnote-ref" href="#fn:p258-1">6</a></sup><sup id="fnref:p258-2"><a class="footnote-ref" href="#fn:p258-2">7</a></sup> — observing, in the course of Ms opinion^ " that the " only doubt which the subtlety of Hindu reasoning- £C might raise., would be; whether it be maintainable c£ even for his own, the property being undivided. 'w Such may be the construction of a passage in the M£- tacshara, on the ground of co-ordinate property. (2) But where each parcener is considered to have vested in him, during the co-partnership, a several, though unascertained right, as is the case where the authority of Jimuta Vahana prevails/^ it is clear that there may be an assignment before partition; the alienee becoming a sort of tenant in common with the other parceners, admissible^ as such, to his distributive share, upon a partition taking place ;(4) and, even with respect to an alienation of the whole., it would be good for the alienor's share j though,, for his attempt to dispose of more, unwarranted, he would be liable to penal eonsec[uences.(5) The eminent person alluded to, was careful at the same time to admit the force of circumstances, under which, consent in these cases may be presumed ; especially when the management of the property supposes a power of disposal ; and, generally 5 when the acts, or even silence of the other sharers^ may have given Mm a credit, and the alienee had no<sup id="fnref:p259-1"><a class="footnote-ref" href="#fn:p259-1">8</a></sup> notice. (1) It Is so obvious that, in a multitude of cases here contemplated, fraud and collusion, on the part of the co-heirs, would be imputable ; and, wherever this is manifest, the consequence is so likewise ; once ascertainedj it never is to succeed. (2) But, wherever they appear to have been unconscious of a transaction militating against their interests, the policy of the lawwould be,, to exact of the persons so dealing with the manager, or other member of the family thus abusing1 his power, themost extreme caution ;(3) for, though the want of notice may be always pleaded on the part of the alienee, yet it is to be so pleaded as a circumstance only, and not in bar ; nor, even as a circumstance, is it to be attended to but with much reserve ; open, as it must always be, to argument, and leading to endless uncertainty, as well as to perjury ; — so much better is it, that the rights of subjects should depend upon certain and fixed principles of law, rather than upon constructive inferences, by which justice is but too often misled, and loose and pernicious practices encouraged, to the subversion, of property ! in favor of a bond fide alienee of undivided property, where the sale or mortgage could not be sustained as against the family, such amends as it could afford would be due, out of the share of him, with whom, he had dealt; and, for this purpose, a Court would be warranted in enforcing a partition. (4) The necessity</p>
+<p>(1) Post, Append, to ch. IX, p.</p>
+<p>(2) Menu, eh. VIII, 165.</p>
+<p>(3) Post, Append, to cli, IX, p. 348.— -C.</p>
+<p>(4) Post, Append, to en. IX, p, 349,— C.</p>
+<p>And Append, to ck. XI, 433. of inquiry, on the part of persons dealing- with a family that may be undivided, will be naturally greater, where minors happen to be concerned ; who, in general^ will not be bound but by necessary acts, or such as are evidently for their benefit; the jealousy, in their favor, of the Hindu, corresponding with that of the English law.</p>
+<p>II. Having thus adverted to the condition of the family undivided, partition among co-heirs comes next to be considered ; in investigating which, the following points are material : viz., 1. The right. 2. The property to be divided. 3. How the division takes place. 4. The proof, where it is disputed. To which will Tbe added, 5. Matters subsequent ; and; 6. General observations concerning.</p>
+<p>1 „ As to the right y it is far from commensurate with the interest existing in the property ; numbers being eventually concerned^ who cannot demand a division. Thus, the females of the family have a right to be maintained, and provided for out of it, as will have been seen in the last chapter. But, since a wife cannot claim partition as against her husband, nor a daughter a share upon its taking place in the life of the father/0 so neither can the one? or the other, generally, call for it after his death. This can be done by those alone, who are considered as heirs ; in contradistinction to those? who have a claim only to be maintained, — of which latter description are the widow</p>
+<p>(I) Ante, pp. 178, ISO. or widows of the deceased, leaving at Ms death male issue ; — the principle being, that the rig-lit is co-ordinate with the gift of funeral cakes. (1) It may take place with reference to one only, leaving the rest as they were before, undivided ; ors it may be general, all consenting. (a) According to Menu, it has been thought to be prohibited during the life of the mother ; his words being, that, " after the death of the father and *' mother., the brothers may divide the paternal and ".maternal estate. "C2) But the author of the Smriti Chandrica has explained the meaning to be? that the death of the one, and of the other, has reference distrlbutively to their respective property ; so that the partition of the father's may be made, living1 the mother, and that of the mother's while the father is yet in existence ; there being no reason to wait the demise of both, in order to divide what has belonged to either; neither having ownership in the other's property, where there are children. Jimuta "Vahana, indeed, denies the lawfulness of distribution, while the mother survives, {s) but his opinion is construed by his commentator Sricrishna, and others, as importing only that such partition is wrong, not that it is null.(4) And the result of a careful examination by Mr* Colebrooke, of every material passage applicable to the point, was, that a division, living the mother, Is competent throughout every province, that of<sup id="fnref:p262-1"><a class="footnote-ref" href="#fn:p262-1">9</a></sup> Bengal excepted ; where the prohibition, after all, is considered , by the best authorities, to be merely ethical; so that a division in breach of it is not even there invalid/1-' But, where the deceased has left several widows, with sons, more or fewer, by each : in such case, if the number by each be equal , in order to avoid the trouble of a more detailed distribution, the allotment may be to the mothers, leaving it to them to sxib-divide among the sons, instead of dividing to the sons in the first instance ; a mode of division called JPatm-b&amp;agaf or division by wives/a) in contradistinction to Puttra- \~bTiaga&gt; or the division by sons,(2) In this there appears nothing unreasonable ; but the principle of this mode being, that the division to the wives is always to be an equal one3 its effect becomes very different, "where the number of sons by each varies. As, if one wife has one son, another three, and a third six, and each wife takes a third of the property, it is evident that the shares of the sons5 all by the same father, will be very different. So unnatural a mode of division, therefore, is allowed only among Sudras ; nors among' them, but where there is a custom for it, which must of course be strictly proved ;(s) though it is said to prevail in the southern territories of India, as much as did formerly the custom of gavelkuid in Kent ; thus, to a certain extent* but still in the Sudra class only? superceding the law of the Sastras ; and, to this opinion, the frequency with which references of the kind appear to have been made, in. the Courts of the Company in the Peninsula, seems to give countenance. (1) The same text of Menu, last cited, is also referred to, as inconsistent with the right of a single co-heir to call for partition, since it speaks of " the brothers being assembled for the purpose ;" — but the construction has been different, and the right is distinctly affirmed by Jimuta Vahana.&lt;2) It seems equally clear, that it may be enforced for the benefit of a minor, as where his coparceners are committing waste. (a) In such a case, his guardian, or, in default of one, any relation not interested, would be competent to institute a jsuit for the purpose ;(a) by which his share, being separated, must be secured for him. till he come of age ; otherwise, as against him, a partition would be void.(4) Upon the same footing, in this respect, with minors,are abseentees, residing in a foreign country ;(5} whose consent, at the time, not being attainable, partition may proceed without it, the law enjoining the preservation of their respective shares, till the one arrive at majority, and the other returns ; and this, in the case of the latter, to the extent of the seventh in descent, the right of parceners, remaining at home, being lost by dispossession beyond</p>
+<p>(1) Post, Append, to ch. IX, pp. 351 to 357.</p>
+<p>And Append, to ch. IV, p. 167.</p>
+<p>(2) Jim. Yah., ch. Ill, sect, i, § 16.</p>
+<p>Post, Append, to ch. IX, p. 359.— O.</p>
+<p>(3) Id., Append, to ch. IX, pp. 360, 361.</p>
+<p>(4) Id., Append, to ch. IX, p. 361. [(a) Dec. M.S.U.,1859, pp. 7, 263, and Madras High Court Reports, 1862-63, p, 105,]</p>
+<p>Admitting the consent of the mother, where living", not to be universally necessary ^ in those parts of India where it may be dispensed with? if a widow of a deceased co-heir happen to be pregnant at the time of his death, or be supposed to be so? either partition should wait, or a share should be set aside, to abide the contingency of her having an after-born son ; failing which, it reverts, and is distributable, subject to the maintenance of the widow. Or, should such a birth take place subsequent, though not apprehended at the time, so as to have suggested the reservation of a share,, an allotment must be made, by contribution among the parceners who have divided, making due allowances ; as in case of partition in th© life of the father. Grandsons, claiming by representation, distribution in their case must be settled through their deceased fathers ; the aggregate sons of each being en titled per stirpemy not to an equality individually with their uncles and cousins.(2&gt; And, as on partition by a father, so among co-heirs, any one, not wantinghis share.,xnay 'waive it by acceptance of a trifle, such acceptance operating as an estoppel against his claim ever after .^</p>
+<p>2. As to theproperty to be divided. — Upon partition in the life of the father, there is, as has appeared^ a<sup id="fnref:p265-1"><a class="footnote-ref" href="#fn:p265-1">10</a></sup> material difference between the ancestral property that has descended, and what has been since acquired; the distribution of the latter being subject, in some degree, to the will and discretion of the father j(1) but no such distinction exists upon partition among co-heirs, •whose right attaches alike on both kinds, and among whom the division of everything must be equal. Things destined to religious uses, indeed^ remain in common ; except that the idols of the family are, by some texts, assigned to the eldest son, deductions in favor of whom are, by the modern law, in general, obsolete.(2&gt; Such is the general rule, founded on the supposition of the property not inherited having been acquired by the joint labor of all, or under circumstances rendering it common. But this not being always the case&gt; and other considerations intervening to modify the right,, this part of the subject will be best discussed, by considering, a What things are imparti- Tile with the reason rendering them so : £, Such as are partible indeed, but in a special manner.</p>
+<p>a As to things vesting in an individual of a family, in exclusion of the other members,andconsequently ini~ partible, the instance of Regalities, and ofZemindaries, (standing upon the same ground) has been already noticed ;(s} of which it has been thought, however,, that</p>
+<p>(i; Ante, p. 184.</p>
+<p>(2) Jiin. Yah., cli. Ill, sect, ii, 27.</p>
+<p>Hit. on Ink., ctu I, sect, ii, 1, 6. — Id., sect, iii, 4.</p>
+<p>"ESTecLkaitnt Raj v. Munee Chowdraeii ; Beng. Rep., ante,</p>
+<p>1805, p. 63.</p>
+<p>Post, Append, to cli. IX, p. 382.</p>
+<p>See a contest for an. object of this nature, in Bombay R-,, p. 181, where the revenue of the Idol was computed at</p>
+<p>Bupees 100,000 per annum.</p>
+<p>(3) Ante, p. 188.— Post, Append, to ch, IX, p. 328. it is the ruling power only that is not subject to division; whilethe effects and privateestate of a sovereign, like those of any ordinary individual^ are in common^ and distributable among all his sons.(1) These seem to be the only instances of thekind; the exception arising from the nature of the thing, sanctioned by custom. It may be convenient, however, to advert here to some other subjects, upon which doubts havebeen entertained, upon no solid foundation. Such, upon a supposed analogy to a corody, as well as on the ground that partition of them among a number, for whose maintenance they cannot adequately provide, would defeat; their object, are the Jfara Vurtanah, Bazaar V^lrta/nah&#36; and other dues accruing to the conicopoly of a village; which, though agreed tobeheritable3have been denied to be divisible. (2) But a corody ', being, the grant of an annuity assigned upon some particular fund/s) if made to one of an undivided family and his heirs^ with nothingin it to control the operation of the law, would, upon the death of the grantee, leaving sons, descend in common, andbe divisible among them on partition/** It is the same with a village granted inSrotryum^'^ — a favorable tenure, conferred occasionally by Government, in consideration of the individual merits of the grantee. Supposing the grant to be exclusive, it would<sup id="fnref:p267-1"><a class="footnote-ref" href="#fn:p267-1">11</a></sup> not be partible among* collaterals ;(1)and consequently, upon the death oftlieSrotri/umdar, leaving sons, their uncles not sharing in the inheritance, it would descend (not to the eldest merely, but) to all the sons in common. And, as to this leading to endless divisibility^ the objection, being- inherent, cannot be helped, unless obviated by the terms of the grant, importing a particular limitation; since, otherwise, the law must prevail. Nor is the case of the conicopoly distinguishable from that of the various offices attached to the pagodas, and other religious establishments of the natives, the rights of Brahmins attendant upon funerals, and the like ; which, however, some of them may be disposable by regulating the periods of their enjoyment, as they are in general hereditary, so are they likewise common and divisible ;(2) as are also assignments to individuals of the Government share of the produce of aportion of land, celled JagJiires.^ Butlands endowedfor religious purposes are not inherit able, and consequently not divisible, though the management of them may be so.(4) Impartibility results also from appropriation; upon which ground, as well as to obviate the inference from their havingbeen obtained at the expense of the joint estate, ithasbeen thought expedient (it seems) expressly to declare, that wives continue to belong to their respective husbands, upon, and after partition. Such is the explanation given of ** women/' In theseveral texts enumerating1 things that are exempt. They are said to respect the wives of the co-heirs,, the female slaves of the family being clearly partible. (1) Upon this ground rests the exemption of the clothes and jewels of the different members of the family^ whether male or female ;'2; but it is confined to such as have been usually worn ; habitual wear (says Jagannatha) being considered as a mode of acquisition,^ So, by the English law, under similar circumstances, it is matter of reference, in the Court of Chancery, to the Master, to enquire what jewels or other things, a lady is entitled to, for her paraphernalia; and that the same be retained by; or delivered to her* But, by the Hindu law, clothes of value, as courtdresses and the like, worn only on particular occasions, in which all are interested, remain, on partition, as before, for common use, unless sold ; in which case, the proceeds are distributable. (4) And, even of common apparel, if one happen to have much more than the rest, the difference must be adjusted, excessive disparity being in all things forbidden.(5} The same principle of appropriation extends to slave girls ; with respect to which, where there are in a family several, of whom any of the members have been in the habit of employing one in particular to rub his limbs, or for whatever other purpose, his property in her may be confirmed, when they come to divide ; without regard to any accidental difference between her and the others, as to age, strength, or other qualities ; provided that, upon the whole, the partition be equal. (1) If there be but one, it can only be done by compensation.^ And, where there being but one, there have existed no such appropriation, she may be distributed by computation of time and work (alternis vicifais), like anything else physically indi visible, (3) and which9 therefore, where many are concerned, can only be enjoyed by turns, or in common, subject to specific distribution by means of sale.(4)(a) With respect to women of the kind alluded to, that have belonged specially to the fathers or other ancestor, they are not to be distributed, but maintained, as long as they continue to conduct themselves irreproachably.^5 And, as to other things that were his, in a peculiar sense, such as clothes and ornaments, Ms bed, with its furniture, as well as his conveyance and the like, c* after perfuming them with fragrant *( drugs ? and wreaths of flowers," they are directed to be given to the person partaking of food at his obsequies. (&lt;5) Any other particular article, as a horse, or carriage, may be exempt on the same ground ; and, analogous to what will be stated hereafter, with respect to acquisitions by science, — "books, tools^ and implements of art belong generally to those who can best employ theni? the rest taking to other parts of the property, unless where the whole consists of nothing else; in which case there must be a general distribution, or a sale., and equal division of the proceeds. But the most general ground of impartibility is separate acquisition^ The common stock (as has been repeatedly observed) may consist either of ancestral, or of acquired property, or of both; and, having been augmented or improved, the benefit, on partition, as well as during the period of joint occupancy, accrues to all alike, without regard to the degree, in which each may have contributed to its enhancement. It is like accretion, under the Civil law. The property is substantially the same that it was, though rendered more valuable by cultivation and care.&lt;2) But a member of an undivided family, continuing such, and enjoying1, in common with his coheirs, every advantage incident to their unseparated state, may, in the meantime, acquire separate property to his own particular use ; in which, upon a division, they will have no right to share* But the acquisition, in order to ba so, must have been an original and independent one ; the essence of the exclusive title consisting in its having been made by the sole agency of the individual, without employing for the purpose what belongs in common to the family. Ca) If the family property have been instrumental to it, it vests In the family. (1) Whether it have been so, to the effect of rendering* joint that acquisition "which was, in fact, the product of an individual, maybe sometimes a question of nicety, suited to the subtle disquisition of Hindu lawyers. Asjsuming1 as a Hindu principle, that de minimis noncurat lex, (it being said, on another occasion, that &lt;f things of ordinary value may be given ** up for they are mere chaff " )^} in the instances adduced, of a co-parcener, in the practice of separate agriculture, taking a rope for his plough out of the common stock, or of one begging alms, in a pair of shoes that had belonged to it,(8} It might be disputed, whether such contributions could invalidate his pretensions to an exclusive right in property so acquired. (a} The question, in these cases, must be one of discretion/4* It seems agreed, that maintenance in the family, during the period of the separate acquisition, though it contribute to the end, Is not alone sufficient to affect it with a joint character, the expenditure for the purpose being incidental. (5) As well (says an author) might It be said that it should be common, inasmuch as the acquirer " sucked his mother's " milk.??C6) So, though there should have been ever so considerable a disbursement from the family property, on his initiation, or marriage, neither</p>
+<p>(1) Menu, oh. IX, 208.</p>
+<p>Jim. Vak., oh. VI, sect. I? § 5, 10, 21, 24.</p>
+<p>(4) Post, Append, to en. IX, p. 372.— E.</p>
+<p>(5) Jim. Vah., ch. VI, sect, i, § 47. — Post, Append, to oil. IX, p. 374*</p>
+<p>(6) Visverapa, Jim. Van., ch. VI, 1, § 48. [(a) Another curious instance of this is noted at page 4, where property la regardedWcestaral if acquired ]by any art or science inculcated by one's parent.] will this subject Ms individual gains to be participated ;(1) because everything of the kind is collateral to them, and not with the view in question ; "whereas, to take the ease out of the rule, where there has been no conjoint labor, the common fund must have been directly instrumental.^ The rule applies to all the various modes by which property is acquirable, as agriculture, merchandize, service, science, and military achievement ; with gifts, or presents ; as also to whatever may have been recovered, by an unseparated member, of family property, which, in the time of the ancestor, had been lost.(s)/a) But, with regard to a gift, in order to its vesting separately., it must have been pure in its motive, and personal in its object ; for, if it were in return for somethingpreviously given, it would be liabletobeconsideredasconamonproperty, commop. property having been used in obtaining it.00 "Not that wherever there have been mutual gifts, the gift to the co-parcener is necessarily partible. It depends upon whether the one have been in consideration of the other, a present made, with a view to a return/5* A. gift under such circumstances loses the nature of one; do ut des, it is too like a contract, the result of which is common. Nuptial gifts, which a man receives with<sup id="fnref:p273-1"><a class="footnote-ref" href="#fn:p273-1">12</a></sup> 206 OK pABTiTioar. iGrh®p&gt; 9. his wife, are particularly noticed as exclusively his ;a) — which is the more remarkable, as the funds of the family must "bear the expenses of the marriage ; "but, as already intimated, this does not render them partible, the expenditure being incidental only. So, as to what is received at a marriage, in the form termed Asura, at "which, presents are made by the bridegroom to the father, or kinsmen of the bride. (2) It must be exclusive also to the donee ; for, if it be made on the ground of his being- the son* of a particular person. named, all the other sons (if any) participating- in the consideration, the effect of common relationship prevails ; and it is the same as though it had been expressed as for all, in which case there could arise no question as to the effect. (3) It is of no importance who the giver is, and therefore, upon principle, a gift by a stranger through commiseration should be the donee's ; yet such a gift ensures to the benefit of the family of which he is a member, though not referable to the joint funds ; and treasure found is another exception; both cdms and it being5 at all events, partible.^ The instance of presents is of this importance, that it is the most usual mode in -which acquisitions are made, without expenditure j(5) particularly among the Brahmins, with whom they are one of the seven recognized means of acquiring property, though not respectable persons ; while acceptance of them from low ones is so mncli the contrary, that it requires to be expiated by abandonment, and rigorous devotion.(1) And? though the benefit of them belongs, in point of law, to the individual, — in practice, partition of giftsis said to beiiot uncommon., particularly among the liberal ; founded, it may be, sometimes., on the mistake of supposing an acquisition to be subject to partition, simply becauseit wasobtained by an unseparated co-parcener, according to an ancient opinion., that has been refuted. (2) Next, as to property recovered ; at whatsoever time lost, and referable to whatsoever title, soit befamily property, being redeemed, without use of the common stock^ it belongs exclusively to the recoverer, notwithstanding the former right. (4) The recovery 3 however, according to some authorities/^ must have been with the privity of the co-heirs? unless there appear to have been an abandonment by them, of which silent neglect on their part may be evidence. &lt;6) It must at least have been bond fide, that is, not in fraud of their title, by anticipating them in their Intention of recovering it. Still less would it be available to exclude partition, if pursued in face of an express injunction on their part.(T) It is laid down by Jimuta</p>
+<p>(1) Menu, oh. XI, 24, 42, 70, 254.</p>
+<p>(2) 3, Big. , 401. — Jim. Vah.,cli. VI, sect, i, § 63. — Id., aect.ii, §13, note.</p>
+<p>(3j Sricrishua, note to Jkn. Vah., ch. VI, sect, i, § 33. — Id., ii, 37.</p>
+<p>(4) Menu, ch. IX, 209. — Yajnyawalcya, 2,— 3, Dig., 343.</p>
+<p>Mit. on Inh., ch. I, sect. iv? § i.</p>
+<p>Jim. Vah.s ch. VI, sect i, § 40.</p>
+<p>Daya Crama Sangmlia, ch. IV, sect, ii, II.</p>
+<p>(5) Mit. on Inh,, cli. I, sect, iv, § 2.</p>
+<p>Cliandeswara, Contra.— 3, Dig., 364, 365.</p>
+<p>Post, Append, to ch. IX, p. 377.</p>
+<p>(7) 3, Dig., 367. — Daya Crama Sangralia, ch. IV, sect, ii, S, 9. Vahana, and In the Mitacshara, on the authority of Sancha, that land is not includedin this rule; a position not admitted by Jaganiiatha.(1) Where, from circumstances the recovery is available to the family, the recoverer., on partition, takes a fourth^ and the residue only is divisible^ As to gains by science, the rule applicable to these embraces a variety of particulars^ the root (vid) from •which the Sanscrit word (vidya, science) is derived, signifying any knowledge, or skill. &lt;s) es In fact, (says Jagamiatha,) in all cases whatsoever, " wherein superior skill is required, the wealth gained ££ is technically denominated the acquisition of sci- " ence.?J(4) Hence, beside what may be gained by it in its more direct and appropriate sense, it includes what is received by a teacher from his pupil, or by a priest from those for whom he has officiated ; a fee for an opinion in law, or upon any other subject on which the receiver may have been professionally consulted; a literary prize,, or a reward for reading in a superior manner ; not to mention what is "won at play.C5) It extends also to the liberal and elegant arts, among which working in metals, long practised in the East, is enumerated, with music and painting. Thus, having taken gold? for instance, and made it into<sup id="fnref:p276-1"><a class="footnote-ref" href="#fn:p276-1">13</a></sup> bracelets^ the ornament^ so far as respects the material, is common and partible ; while the value superadded by the skill of the artist, regarded as an acquisition made through science, is subject to the rule applicable to that particular subject. (1) "With respect to gains by valour, falling under the same consideration., :2) — by these, technically understood, isnot meant military pay,, "which, as to its partibility. is not distinguishable from any other ordinary acquisition ;(3) but such, "where extraordinary prowess has been displayed; being resolved by Menu;(4) and others^ into the reward of a gallant action in the field, or into spoil taken under a standard, after a route of the enemy ; of which latter it is remarkable, that, as "with us, it does not vest without the assent of the king.(5) By the ancient law, acquisitions by the elder brother, without use of the family property, were partible with such of the rest as had cultivated learning ; on the ground that, after the death of the father, being in loco parentis, he could not acquire for himself exclusively ; but this* consideration of the elder brother gradually subsiding, the distinction is "worn out, and he stands, in this respect, as in others, now, upon the same footing with the rest.(&lt;s) Wherever there has existed an employment of the</p>
+<p>(1) Jim. Yah., cli. VI, sect. ii? note to § 1, and §11.</p>
+<p>(2) Jim. Vah., eh. VI, sect. i, § 10, 12, and note to § 51.</p>
+<p>(3) 3, Big., 346, et seq.</p>
+<p>(4) Menu, cited in 3, Dig., 367,</p>
+<p>Catyayana, cited in Jim. Van,, eh.. VI, 1, SO.</p>
+<p>(6) Menu, ch. IX, 204, 109, 110,</p>
+<p>Jim. Vah., sect, i, § 54. joint funds, or a common exertion of the co-heirs, in either of which cases the acquisition is partible, the acquirer takes a superior share. In all other instances, that of property recovered excepted, a share, extra the number that is to divide, is given to the special acquirer, beyond his equal share ; and, if more than one have been concerned with him, they participate in the excess. (1) In the instance of property recovered, the special claim of the recoverer is to a fourth only, instead of to a double share ; the merit of recovering what has only been withheld., not being considered equal to that of making- a new acquisition.^ But •whether by this is to be understood a fourth of the whole property recovered, or only a fourth of an equal share, added to a share, seems uiicertain.(3) Claims to extra shares may of course be adjusted with consent of parties, being sometimes treated as discretionary in amount. (4} But the specific measures are as has been stated. This effect of the use of the joint stock, in rendering separate acquisitions^ in general, common, is attended sometimes with injustice, where, in cases of small patrimony 9 large fortunes are made by the unaided exertions of enterprizing parceners; of which the benefit may eventually be shared by drones, who have in no degree conduced to their accumulation. (5) Nor^to obviate this, is there any resource, where timely<sup id="fnref:p278-1"><a class="footnote-ref" href="#fn:p278-1">14</a></sup> separation lias been omitted ; a right to the benefit of each other's labors being incident, where co-partnership has continued, and the joint property been instrumental. But, where the latter has not been the case, the claim to participate fails, though made by an un~ separated member. (1) #. As to things specially divisible; they are distinguishable from such as are impartible^ in that the latter are so upon the grounds that have been stated, the former, in point of fact, being of a nature to render division inconvenient, if not, as is often the case, impracticable ; and for which, therefore, a virtual partition is substituted, -where a direct one cannot easily, if at all, be had. Such are a road, a way, pasture for cattle, or a well ; with other instances that have been already incidentally noticed ;(2) and of which the number and kind are indefinite, liable to be modified by custom, whether local, or applicable to a particular class or community ;(8) — and, in general, where this does not interfere, equality , subject to convenience, being the object, the means of attaining it appear to be left very much to the suggestions of reason and good sense, having regard to the circumstances of families, and the nature of the property to be divided.</p>
+<p>3. Hoiv partition takes place** — Under this head are to be consider ed;^rs£, the modes that may be resorted to for partition ; secondly ', the rules to be observed in making it. The modes being the same as on partition by a father, (1) namely, by arbitration, adjustment, or lot; in whlcheYer way it is effected, the law prescribes an instrument in writing, called by Vrihaspati " the tt writtenraemorial of distribution/' but it has not rendered it indispensable. (2)(a) It may be here remarked, that the instruments and agreements of the Hindus are, in point of form; models in their way. Penned in general by the vHlage accountants, fc0m?0p0KesJ while they express every thing that is material, they do so with a compactness and precision, not easy to be surpassed. A regular instrument of partition, being entitled according to its purport, the things distributed by it are specified by name, and may be inventoried on the back, the amount being noted also in figures^ to preclude any fraudulent insertion subsequent. But they are considered to be best enumerated in the body ; and this, so as to show what each has received, that the fairness of the division may appear. With the date, the names of the parceners are inserted, designated by those of their fathers, the same names, among Hindus, being usually common to many; for which reason, the paternal names of the drawer of the instrument, and of the witnesses to it, are added. Where it is olograph, there is the less nean instrument, executed in the presence of, and attested by the Raja, and his officers ;(1) by which is to be understood simply a public,, authenticated attestation. What the law expects in general is, that it should "be attested by kinsmen ; the want of whom, however., and the consequent substitution of more distant relations.* or even of neighbours, is always open to be explained. (~" Such. in fact' is the orders in which witnesses for this purpose are classed ; kinsmen being described as persons allied by community of funeral oblations, or as sprung1 from the same race ; relations, as maternal uncles* and other collateral and distant relations of the family.</p>
+<p>As to the partition itself, accounts being previously settled, and debts and other charges provided for;;s) whatever course be adopted^ the division of all, acquired as well as ancestral , must be intrinsically the same, el e., in general, equal, without deductions ;(4) making- allowance for disqualifications resulting from defects, moral and physical. (5) Even under the old Iaw5 the right of primogeniture, on partition, operated only upon what had descended, not upon that which, had been acquired. With regard to this, an unequal augmentation of that which is ancestral leaves it still what it was, equally divisible, so, whatever is entitled to be considered as joint, is alike partible among all, without attention to the degree in which individuals may have contributed to its production j subject always to the special claim of any one,, for extra acquisitions. (1) So5 where the enjoyment of what is in common may have been unequal, that of some having been greater than that of others, the shares upon a division are still to be the same, the law taking no account of greater or less expenditure, unless the difference be such as to exclude all idea of proportion, the object entirely selfish-, or the circumstances of a kind to impute fraud. (2) If the family of one brother , being more numerous than those of the rest, have, in the maintaining of it, incurred a greater expense^so it has been proportionate, and not excessive, the difference is not to be regarded when they come to divide ; and the same principle applies as to what may have been laid out on the nuptials of a daughter^ or the initiation of a son/3) — occurrences, in Hindu families* which, it has been seen, constitute a charge on the joint property, where they are undivided. (4) But, If one, giving a loose to pleasures, in which the rest have not participated, have thereby broken in upon the common fund to an extent not to be justified, he will, upon partition, receive his portion, diminished by what he has dissipated ; though it is said, that if more than the amount of his share have been so expended, the law does not direct that the excess shall be considered as a debt.(6) So, in the Bengal Provinces* but not in Southern India, an unproductive parcener may be shared out of the property acquired; but must receive his portion of the original stock descended.(1) It is the same of a loan or gift, even for a good (as for a religions) purpose, if made by a parcener on his sole account ; or of a sale^ a purchase^ or an hypothecation ; the principle being, that the patrimony, or family property, is not to be arbitrarily aliened ;(2) otherwise, where the purpose and end have been the support,, the interest, or the spiritual benefit of the whole. (s)</p>
+<p>4. With respect to the proof of a disputed partition, though the law favors separation, by which religious ceremonies are multiplied, (4) it presumes joint tenancy as the primary state of every Hindu family ; and this especially among brothers, it being most natural for such u to dwell together in unity' J.(5) Important as the question may be to strangers, appearances as to the fact are not always to be relied upon. The legal idea of undivided, regarding as it does, property , a family may be separated as to residence^ meals, and ceremonies, so as to seem even to their neighbours, as well as to others, to be divided, without being so ; remaining, in truth, united in interest. (G) As, on the other hand, having parted property ^ they may have become legally divided by a severance in their worldly conperforming also in common their solemn and accustomed rites, they will appear to be still united, though, in reality, and to legal purposes, they are no longer so.(1} This renders it, moreover, in many cases, where contested, (as it often is,) difficult to determine, whether the family be, or be not, a divided one. The question may arise among themselves, one member claiming partition, while the rest insist upon its having already taken place, at a time past. Or it may be raised by a creditor, having an interest in considering it as undivided, whereby he extends the fund for the payment of his debt, the credit having perhaps been given under this idea, though in truth., perhaps, a mistaken one. The obscurity in which it is sometimes involved, productive, as it is, not only of eventual litigation, but of occasional fraud and injustice, may be attributed to the law, allowing partition, without the presence of witnesses, or intervention of any deed ; thus leaving a transaction of such possible consequence to others, as well as to the family, to be performed in secret, resting in the breasts^ and in the consciousness alone of the parties* Where this has been the case, and the interest of any one is opposed to the claim, the fact remains to be collected from circumstances ; observing, wherever the English rules of evidence do not prevail, the distinctions that have been noticed, as to the order and credit of the witnesses/2)</p>
+<p>The presumption raised by the law, from the natural state of families j in favor of union ; may Tbe destroy ed3 by evidence of separate acts, inferring a contrary one, and amounting to proof of partition Laving taken place.a) Such, are for this purpose religious ones,, the religious duty of co-parceners being single ;(2) dressing food ; transactions inconsistent with the idea of their continuing united, as making mutual loans, sales,, purchases, and other contracts ; or becoming sureties, or witnesses for one another, on subjects of property.(3} To which, as indicating the understanding of neighbours, may be added, delivery to them severally of provisions, and other dues, by the village peasants. (4) Of each of these a little more at large, in their order.</p>
+<p>Of the religious duties of the Hindu, some are indispensable, others in their nature voluntary. Of the latter sort are sacrifices, consecrations, the stated oblations at noon or evening, with whatever else there may be of a similar kind? the performance or non-performanceof whichrespectsthe individualmerely. It being, under any circumstances, competent to discharge these jointly or severally, it follows that the performance of them, the one way or the other, affords no inference as to the state to be investigated. The proof in question results from the separate solemnization of such,, the acquittal or neglect of which is attended with consequences beneficial, or otherwise, to the individual, in his capacity of Housekeeper, (Grihasta,) or master of</p>
+<p>(1) Post, Append, to ch, IX, pp. 387, 395.</p>
+<p>("2) Mit. on Mi., clu II, sect. xii.</p>
+<p>Kareda, a, Dig., 407, 417. —Post, Append to db. IX, p. 391.-— C.</p>
+<p>and E. ; and 393, 397.</p>
+<p>(3) 3, Dig., 421.— Vrihaspati, Id., 427.— Yajiryawalcya, 1, Dig., 258,</p>
+<p>(4) 3, Dig., 439.— Infra, p. 220.</p>
+<p>1, Bombay Rep., p. 211. a family, the third and most Important order among the Hindus. Of this kind are among others,, the five great sacraments, in favor of " the divine sages, the * * manes; the gods, the spirits, and guests/5 enumerated, described, and enforced by Menu ; it being of such, of which it is said^ that of undivided brethren the religious duty Is single, i. e, , performed by an act In which all join; severing in them, and performing them separately In their respective houses after partition. (1) Still, such separate performance is not conclusive ; it is a circumstance merely. (2)</p>
+<p>Reciprocal gifts and mutual contracts are Inconsistent with the relation of parceners ; In which, generally speaking, every thing is in common. They become evidence, therefore, where they appear, of partition having taken place. So, with regard to income and expenditure, with theinfinlte dealings In which men's interests are concerned, carried on withoutconsultlngeach other, and this publicly, and without reserve ; the same inference arises.(3) As to separate acquisition, it concludes nothing, since, as has been seen,(4) it may take place, consistently with co-partnership. And, with respect to any one, or more, of the Instances specified, they are but evidence ; though the concurrence of all, to constitute proof, Is not requisite. (5) The one the most to be relied upon Is, the taking food, separately pre-<sup id="fnref:p286-1"><a class="footnote-ref" href="#fn:p286-1">15</a></sup> pared* Yet&gt; as It may be matter of convenience, among parceners having large families^ to have separate cookery, dressing their victuals apart, this also is but a circumstance, which may be explained ; or its effect, in point of evidence, may be removed^by showing not separate, but joint preparation of grain, for oblations to deities^ and the entertainment of guests, as well as for other purposes which , among united co-heirs, are essentially common. JBut&gt; in general^ a distinct preparation of food^ after an agreement to separate^ proves partition, and the previous agreement may in some cases be inferred from that sole evidence; but more satisfactorily in proportion as a greater number of the indicated circumstances concur .a&gt;</p>
+<p>Nor can brothers undivided, or other parceners, become sureties, or give evidence for each other ,(a) any more than make mutual loans«(b) The connexion, so subsisting, forbids everything of the kind. With regard to their beingwitnesses for, or against each other., the restriction does not apply to cases of slander, violence, or the like ; but only to matters affecting the joint interest, and so raising a direct objection to theix competency. Testimony therefore between them, admittedin such a case, implies partition.^ Jagannatha, in the close of his chapter on the subject, admitting that liberties may be taken with the patrimony, inas to render equivocal, as proof of partition, many of the acts that have been alluded to, sums up the whole in thefollowing words: — "In a doubt (says he) respect- " ing* a prior distribution, among those who severally " transact commercial affairs, and the like, but without " having separated their preparation of food by a pre- " vious agreement, what (he asks) is the rule of deci- " sion, if the dispute concern that property, to which "the transactions relate? Deduce the principle of "decision (he answers) from reciprocal gift and re- "ceipt : for, in that case, donation, which is an act " done for a spiritual end* has been made in contem- "plation of abundant fruit from liberality to a kins- "man» Again, the people know whether these co- " heirs have separated their preparation of food by c * previous agreement or not. Again, do the peasants " deliver to them, severally, the provisions, and other " dues from their village 1 Hence also a principle of " decision may be deduced. In like manner, the a question may be determined by their annual obse- " quies for a deceased ancestor, and by their worship " of Laehsmii or other deities, and the like." On this topic Jimuta Vahana adds,(1) " this, and similar " acts, can only be done severally by divided co-heirs; " any one of them must therefore be considered as a u presumptive proof of partition, on failure of written^ " and oral evidence.??(2)</p>
+<p>5. It remainsto consider somematfers ml&#36;equenf,&#36;wp-&gt; posing a partition to have taken place. Ingeneral, once made, it cannot be opened. (1) Yet, If effects that were not forthcoming at the time, foe afterwards recover ed^ in a way to warrant a claim £o participation ; and much more if concealment had taken place, a discovery leads to a second di vision. (2) In the latter case, the tenderness of the law, as to the means of ascertaining the fact, is remarkable, as if anything like an exertion of authority for the purpose were, if possible, to be avoided ; by which, however,, is to be understood only, that persuasion is to be used in the first instance., rather than coercion ;(s) it being admitted that, the former failing, more effectual ones may be resorted to3 such as ordeal ;(4) a mode of course not to be adopted in our Courts, in which trials and processes of all sorts are to be according to the provisions of their respective charters, or commissions. All aiithorities at the same time agree, that, to justify an ultimate proceeding of the kind, in order to force a discovery from an unwilling concealer, there should be a preceding enquiry, founded, not upon the light suspicion of any individual, but upon circumstances, the lawforbidding hasty recourse to ordeal.(5) This delicacy, suitable to the intimate relation of the parties, is by some referred to the consideration, that concealment is simply a moral offence/61 as opposed to theft 9 which is defined to be the taking of another's goods, where there exists in the taker</p>
+<p>(1) Yrlhaspati, 39 Dig,, 399.— Id., 400.</p>
+<p>(2) Catyayana, 4.— 35Dig.,398.— Id.944i.— -J*im. Yah., eh. XIII, § 7,</p>
+<p>(3) Jim. Yah., cli. XIII, § 7.</p>
+<p>(4) Catyayana, 3, Dig., 395.— Id., 402.</p>
+<p>(5) 3/DIg., 397,— See also 2a Id., 9,— Culluca Bhatta, I,— Id., 440,</p>
+<p>(6) a, Dig., 391. no common property. (1) On discovery, distribution takes place, subject to the question, whether the concealer, who would have fraudulently appropriated what lie kept back, is to receive, with the rest,, an equal share. That he should, may be cited a number of authorities, including that of Jimuta Valiana ;(2) to these may be opposed the reasoning1 of the Mitacshara,C8) with the analogy of the text of Merra/4) which, in the case of an elder brother defrauding his younger ones? visits him at once with punishment and privation. Nor, upon the principle of its being still undivided, is he, by whom it lias been attempted to embezzle, answerable for what lie may have nsed^ provided Ms consumption have not been more than would have subjected him to account, in the ordinary course of the employment by one co-parcener, of property belonging in common to himself and the rest«(5) But, independent of concealment —</p>
+<p>Wherever, from any cause not understood at the time, the division proves to have been unequal, or in any respect defective? it may be set to rights, notwithstanding the maxim that, &lt;€ once is partition of inheritance 'made ;"^&lt;» — a position, that supposes it to have been fair, and made according to law*(7)</p>
+<p>(1) Jim, "Vah., oh. XIII, § 8, 9, 15, and note.</p>
+<p>3, Big., 397. Commentary on Yajnyawaleya. — Id.j 401.</p>
+<p>(2) Jim. Van., eh. XIII, § 2.— 3, Dig., 39G5 397, 398,</p>
+<p>Daya Crama Sangraha, ch, VIII, 2.</p>
+<p>(3) Mit. on Inh., en. I, sect, ix, § 4, 5, 12.</p>
+<p>(4) Menu, ch. IX, 213.</p>
+<p>(5) 3, Big., 402.</p>
+<p>(6) Menu, ch. IX, 47.— 3, Dig., 214.</p>
+<p>(7) Menu, ch. IX, 218.— Jim. Vah,, oh. XIII, § 4, 5.</p>
+<p>Catyayana, 3, Dig., 398.— Id., 307, 399, 400, 401.</p>
+<p>Daya Grama Sangraha, ch. V, 22, 23, and VIII, 4. [(a) Where an unequal disposition was unchallenged for 19 years, acquiescence was presumed. — Xr. Jf, Pitchama v. Z*. IT, GQQIW&#36;&gt;P#. —Madras Budder Court Dec., 1859, p, 84.]</p>
+<p>Distinct both from fraud and mistake, is the case, where^ the partition not having been completed when it was begun , a residue remains undivided ; upon which the rule is, that while it continues in the possession of any of the co-heirs^ the title to their shares^ of such as remain at home, is preserved to them to the fourth generation ; and, where the ancestors of any one have been so long absent abroad, it is good as far as the seventh. (1) But, whether, in other respects, an undivided residue shall be subject to rules of succession relative to separated, or unseparated brothers3 a difference of opinion exists.(2) In the meantime, pending its suspension, contrary to the course while the family continues generally undivided, the acquisition of a separated parcener, by means of such residue, is exclusively his ; subject to an equitable allowance bjr him for the use he may have made of it ; analogous to the case, as among partners in trade, to whom in general the law of co-heirs bears no affinity. (s] Not only may an original partition be reformed, by means of a supplemental one, but there may be an entirely new one, upon a re-union of any of the separated parceners, competent to the purpose ;(4) and this, as well after partition by a father, as among co-heirs. (5) The</p>
+<p>(!) Jim. Vah., ch. VIII.</p>
+<p>Devala, 3? Dig., 10.— Vrikaspatl, Id., MS,</p>
+<p>(2) Post, Append, to ch. IX, p. 388.</p>
+<p>Mit. on Inh., ch. I, sect, vi, 2 and 16,</p>
+<p>(3) S? Big., 401,</p>
+<p>(4) Mit. on Inh., ch. II? ix, 3,</p>
+<p>Vrikaspati, 3, Dig., 512. —Id. , 553.</p>
+<p>Bay a Grama Saiigraha, ch. V, 3, et se&lt;£.</p>
+<p>(5) Jim, Yah., ch. XII, 8. deduction to which, by the old law, an elder brother was entitled to an original partition, merged on a re-union^ reviTing to him upon re*partition, Being a privilege he could enjoy but once.(1) A re-united parcener dying while the re-union continues, leaving no issue, but a widow* according to the Mitacshara/2} she is entitled to maintenance onlya the deceased's share vesting by survivorship in his co-parceners ; it being affirmed by Vachespati Misra, (3) that all texts suggesting her succession, in preference to them, relate to the estate of a husband who has made a partition with his brothers; while Jagannatha, reviewing the various opinions that exist upon the point/4) contends that there is no difference in this respect, whether divided., or undivided : so that the schools differing, it may be liable to be differently determined, according as the one or the other prevails, in the Bengal Provinces, or in those depending on the Government of Madras. Other claims being disposed of, if the surviving re-united parceners be partly of the whole, and partly of the half blood, those of the whole take in exclusion of thoseof the half :(5) while, consisting of half blood only, any d&amp;-united co-heirs of the whole divide with them, — union in blood being, for this purpose, equivalent to re-union in co-par cenery. (6) And the participation of the<sup id="fnref:p292-1"><a class="footnote-ref" href="#fn:p292-1">16</a></sup> half blood at all In this case regards the ?eal estate only ; for, as to moveable effects, they at all events descend exclusively to the whole blood, re-milted or not/1} The share of one who has entered Into the fourth order, or become otherwise disqualified, on re-partition., vests in his representatives ;(2) and, in general, the rules prescribed for an original partition are applicable to the one in question.(s)</p>
+<p>Partition of estates by the Athenian law has met with its advocate in the eminent translator of the speeches of Isseus ;(4) and the last public act of the celebrated Mirabeau was the preparation of an argument, (of which death prevented the delivery by him in the National Assembly,) against the testamentary power, as a source of inequality and injustice in the transmission of property. The system of perpetual partition may be proper for democratic governments, like Athens of old, and modern America. It exists partially in England under the denomination ofgavelkind, a remnant of the old Saxon law ; but has long been wearing out, not being adapted to a constitution like ours, in which unequal fortunes, and hereditary wealth* are indispensable to the maintenance of that aristocracy, or intermediate class, between the prince and the rest of the people, which forms one of the essential orders of the State. For the same reason, it Is unsuitable to France, as settled under its late, and present Charter. It may be consistent for despotic countries, such as India ; by preventing that accumulation, which has a tendency to produce checks on the supreme power. Accordingly, the great Zemindaries of Bengal having been, by the custom of the country, or usage of particular families, descendible to the eldest, or other appointed son3 in exclusion of the rest, it became the policy of Lord Cornwallis, when Governor-General, to adopt means for breaking them gradually down, by subjecting them, as deaths happened, to the law of partition. (1) It has been supposed indeed thatr till our possession of them, all property was, in those provinces, among Hindus, so descendible, i. e., to the eldest son exclusively. Had It been so, the conclusion would be, that it had been rendered so by their Mahomedan conquerors, innovating upon their ancient institutions. Whatever opinion may be entertained of its policy, the course of Inheritance, as it at present obtains, with this class of natives, throughout India, is consonant to their original law,(2) though, how far to the advancement of the species in arts, and civilization, may be doubtful.</p>
+<p><em>Scan pages 235–294 of the <a href="https://archive.org/details/hindulaw014853mbp">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p235-1">
+<p>(1) Jim. Vali., eh. XI, sect, i, 26. -</p>
+<p>Mit. on Inh., cli. 1, sect, i, 4, and note. (2) Mit. on lull., ch. I, sect, i, 4} and note.</p>
+<p>Jim. Vah., note to en. XII, 1. (3) Ante, p. 159. — Post, Append, to cli. XI, p. 427. (4) Gautama : cited in Mit. on Inh., eh. I, sect. i, 23,</p>
+<p>Compared with, note to Jim. Va,h., cli. I, [Skt.] 19. — Also, Id., [Skt.] 31. (5) Ante, p. 74, et seq. — [Skt.] Big., 150.</p>
+<p>Post, Append, to ch. IX, p. 315.— C. (1) Hit. on Ink, cli. I, sect, i, [Skt.] 23, 27. (2) Jim. Vah., ch, II, [Skt.] 15, et seq.. Mit. on Inh., ch. I, sect. ii? [Skt.] 6. Id., sect, v, [Skt.] 3. — Vishnu, 2, Dig., 538. (3) Viramitrodaya. ISTote to Mit. on lull., ch. I5 sect* ii, [Skt.] 7. (1) Menu, ch. IX, 104. — Sancha and Xdehita, ^ Dig., 533, 536. ISTareda. — Yyasa, 3, Dig., 35. — Gautama, 2y Dig., 535. Bandhayana, Id., 536. — Jim. Yah., cli. II, [Skt.] 8. Mit. on Inh., ch. I, sect. ii. Post, Append, to ch. IS, p. 319 to 323. (2) -Menu, ch. IX, 209. (3) Mit. on Inh., ch. I, sect, v, [Skt.] 11. [ a) Tide note # Post, page 174.] (1) Menu, cli. IX, 104. (2) Menu, ch. IX, 209.— But, according to Mr. Colebrooke, the version by Sir W. J. is from tile context, and not literal. See note to 3, Dig., 34, (3) 3, Dig., 45. (4) 3, Dig., 47. (1) Jim. Yah., eh. I, [Skt.] 3S5 34. Mit. on Inh., cli. I, sect- ii, [Skt.] 7. — 3, Dig«5 48. (2) Jim. Vali., eh. I, [Skt.] 4T.—3, Dig., 52. (3) Jim. Yah., eh. I, [Skt.] 39, and note. (4) Jim. Yah., ch. II, III. (3) IsTareda, 25 Dig., 313.— 3, Id., 50. Jim, Yah., ch. I, [Skt.] 45.— Id., oh. II, [Skt.] 1. And note to [Skt.] 7, 33, and note to [Skt.] 34* Srierishna, note to Id., ch, I, [Skt.] 50. Balambhatta, note to MIt. on Inh., ch. I, sect, ii, [Skt.] 7, Post, Append, to ch. IX, p. 324. — S. (2) Menu, ch. IX, 216.— 3, Dig., 50. —Id., 434 to 439. Hit, on Inh.? ch. I, sect, vi, 2, 16. Daya Crania Sangraha, ch. V&gt; 10, et seq.&#160;<a class="footnote-backref" href="#fnref:p235-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p243-1">
+<p>(1) Jim. Vala., oh. I, 34, 41, 44. 2STote toMit. on Intu, ch. I, sect. ii» 7. I&gt;evala? 2, Pig., 522. — ISTareda, let, 523. (2) Menu, oh. XI, 228,— J3 Dig., 270, 288, 312. 2, Dig., 525, et seq. (3) Oh. VII, p. 150. (£) Harita, 2, Dig., 536,— Jim. Vab.., cla. II, [Skt.] 57. Menu, ck. IV, i.— - Id,, VI, i, 33, 3SU Sidh I^aram v, Futeh Narain, Beng. Kep.? ante, 1805, p. 36. (1) Menu, ch. VI, 87.— Note 60 to Datfc. Mini., p. 22.— Ante, p. 23, Note (1). (2) Jim. Vali., eh. I, [Skt.] 39. (3) Menu, ch. VI, 3. (4) Of persons of this description in former times, the forests and wilds of the country were full., as appears by the beautiful drama of Sacontala ; where, having abdicated the common intercourse of life, among the diversity of courts known to the Hindu law, one was specially provided for this ascetic community, called aranya sabha ; from aranija, forest, and saWia, a court. — See ante, Pref ., p. xiii — letter B, post, p. 31 3, and Append, to ch. VII, p. 267. (5) Ch. VI, p. 109. (6) Nareda and Smriti— See general note at end of the translation of Menu, pp. 364, 365. (1) Menu, ch. VI, 17. (2) Yachespati, Bliattaclbarya,, 2 Dig., 525. (3) 3 Dig., 176, 287, 290. (4) Mit. on Inli., ch. I, sect. xii. Daya Crama Sangralia, ch. VI, 32. Mahabharatta, 3, Dig,, 115. — Id., 140. — Ante, pp. 57, 163. Post, Append, to ch. Ill, pp. 65 to 71. [(a) And so may grandsons. — Vide Ante, p. 174, note (a.)] the life of the husband, Is, that it is Incidental ;(a} it not (1) 3, Dig., 7, 63, 65. Daya Grama Sangraha, ch. I, sect. I, 3. (2) Vrihaspati, 8, Big., 84, 440. Jim. Vala., ch. VIII. Post, Append, to ch. IX, pp. 327, 396. (3) 1, Dig., 266—269. (4) 1, Dig., 278. (5) Vrihat Menu, and Vrihaspati, 2, Dig., 20. (6) Ante, p. 172. (7) Post, Append, to ch. IX, p. 362. — C. [(a) The division of property with reference to wives is not recognized in Southern India. — Huttuvengadac'heliasam'y Monigar v. Moni&amp;ar.—Dec. M, S. TL, 1849, p. 27.] (1) Apastamba, 3, Dig., 27.— Id., (2) Jim. Vah., ch. Ill, 31. — Mit, on Int., ch. I, sect, ii, 8, a Id., sect, vii, 1.— Post, ch. VIII, p. 161. Yajnyawaley a, 3, Dig., 1 l?et seq. — Id., 19, et seq. — 1, Dig., Daya Crama Sangraha, cli. "VI, 22 — 27. (3) Apastamba, 3, Dig., 26. Mit. on Inh,9 ch. I, sect, ii, 103 and sect, iii, €« (4) 3, Dig., 30. (5) Apastamba, 3, Dig., 27. (6) 3, Dig., 426, 427.&#160;<a class="footnote-backref" href="#fnref:p243-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p250-1">
+<p>est,^ Upon the former construction, a fortieth was given (1) Catyayana, 1, Dig., 277.</p>
+<p>Post, Append, to ch. VIII, p. 277, and to ch. IX, 826. (2) Ante, Ch. VIII, p. 156. (3) Ante, p. 156. (4) Menu, eh, IX, 112. — Mit. on Inn., ch. I, sect, iii, [Skt.] 3. (5) Menu, ch. IX, 113.— 2, Dig., 550. (6) Sricrislinas note to Jim. Yah.} ch. II, [Skt.] 37.&#160;<a class="footnote-backref" href="#fnref:p250-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p253-1">
+<p>heritance.^ "With regard to the Indivisibility of par-</p>
+<p>(1) Ante, ch. 1, p. 4.</p>
+<p>(2) Kit. on In!i», ch. I, sect* ii, 14.— 3, Dig., 43, 45, 49, 67.</p>
+<p>Post, Append, to ch. IX, pp. 417, 419.— I.</p>
+<p>(3) Menu, ch. IX, 207, —Hit. on Inh., ch. I, sect, ii, [Skt.] 11, 12,</p>
+<p>Yajnyawalcya, 3, Dig., 65.</p>
+<p>(4) 3, Dig., 68.</p>
+<p>(5) 2, Dig., 527. — Post, Append, to ch. IX, p. 392. — CX [(a) The recovery must be, as subsequently explained, infra, p. 207, bond Jlde, and, according to some authorities with the privity of co -heirs, — not in fraud of their title by anticipating them, in their intention of recovering it.} ( b) But he must be able to support himself, otherwise the renunciation is invalid as affecting his heirs. — Hit, on In3i., ch. I, sect, ii, [Skt.] 11, 12,]&#160;<a class="footnote-backref" href="#fnref:p253-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p255-1">
+<p>(I) Mit. on Ink., eh. I, sect, iv, 31, — Menu, ck, IX, 207.</p>
+<p>Post, p. 210. (1) Menu, ch, IX, 32G. Post, Append, to clu IX, p. 328. (2) 2, Dig., 121, 122. See also Id., pp. 118, 188, and 3, Id, 97. (3) Beemlah. Dibeli v. Goculnetk ; Beng. Rep., ante, 1805, p. 32» Koonwur Bodn Sing v. Sconath Singh ; Id., 1813, p. 415. Post, pp. 198, 226, and Append, to ch. XI, p. 447. [Mootoovengadachellasawmy Moru v. Coombayasa'WBiy Mmdali, Madras Sud. Court Dec., 1840, p, 27.] (4) Hamgunga Deo v. DoorganmneeJobrai; Beng. Hep,, 1809, p, 100, TTrjiin Manic Thakoor v. Kamgtinga Deo ; Id.* 1814, p. 469. (1) Priina socletas in ipso conjugio est ; proslma in liberis; deinde, una domiis ; conwnunia omnia. 1, Cie. Offie. lib, i, 17, Oxford edit., 4to. (2) Jim, Yah., ch. I, 36, S7,— 2y Dig^ 533»— Ante, p. 174. Post, Append, to eh. VI, p. 252. — And Infra, p. 255. (3) Jim. Vah., cli. Ill, sect, i, 15.—- Vyasa, 2, Dig., 180. Prannatli Das-y.CaiishunkerG.; Beng. Bep., ante, 1805, p. 49. sulted, held, " that the consent of the sharers, express&#160;<a class="footnote-backref" href="#fnref:p255-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p258-1">
+<p>or implied, is indispensable to a valid alienation of&#160;<a class="footnote-backref" href="#fnref:p258-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p258-2">
+<p>joint property, beyond the share of the actual alienor" (1) Mit. on Ink., ch. I, sect. I, 28, 29 — Post, Append, to ck, IX, p. 339. (2) Bengal Hep., Clause 12, for 1817, p. 607.</p>
+<p>Post, Append, to eh. IX, pp. 336—338. (3) Post, Append, to ch, IX, p. 342. (4) Prannath Bass v. Calisliunker G-noosal ; Beng. Rep., ante, 1805, p, 51.</p>
+<p>Sheva Dass v. Biskonatli Dobee; Id,, p. 46, (1) Notes of Gases at Madras, vol. ii, p. 79, Ed., 1S27. Post, Append, to ch, IX? pp. 343, 348. (2) Mit. on Inli.5 ch. I, sect, i, 30. — 2, Big., 519, (3) Srlcrlshna, note to Jim, Vah., ch, II, 28.&#160;<a class="footnote-backref" href="#fnref:p258-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p259-1">
+<p>Dig., 104.</p>
+<p>Baya Grama Sangraha, ch, XI3 2, [Skt.] 7. (4) 2, Big., 104. (5) 2, Big., 105.</p>
+<p>Post, Append, to oh. IX, p. 350. — E.</p>
+<p>Antinelnind Rai y. KLisken Moimn Eunoja ; Beng.Iiep., I805? p. 32,</p>
+<p>. v. Mt. Buneta Be ; Id.? aiite3 1805, p, 48 *&#160;<a class="footnote-backref" href="#fnref:p259-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p262-1">
+<p>(1) Devala, 3, Big., 10. (2) Menu, ch. IX, 104. — Daya Crania Sangraha, ch. VIII, 1. (3) Jim. Vaii., ch. Ill, sect, i, 13. — 3, Dig., 78. (4) Note to Jim. Voh., ch. Ill, sect, i, 1. £(a) Under the Maroomakatayam law, the consent of all [Skt.] members are necessary, oven though on3y one of them wish to separate* — Dec, M. S, II,. 1857, (1) [Skt.] penes me. — And see Post, Append, to cli. VI, p, 252, (2) 2, Dig., 572, 575.— 3, Id., 110. (3) Sumrun Singh v. ELhedim Singh ; Beng. Rep., 1314, p. 443; where the custom in question is called JToolacka? [(a) This mode of division? tie [Skt.] is not recognized in Southern India, —Deo, M. S, 17., 1S49? p. 27,3&#160;<a class="footnote-backref" href="#fnref:p262-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p265-1">
+<p>(1) Jim. Vali., ch. [Skt.] Vrihaspati, 3, Dig., 440.— Id., 448. — Id,, 10. Daya, Grama Sangraha, cli. X. Ante, p. 178, and Post, Append, to ch. IX, pp. 327a 396. (2) Mit. on lull., ch. I, sect, v, 2. Catyayana, 2.-— 3, Dig., 7.— Id., 82. (3) Menu, ch. [Skt.] 207.— -Ante, p, 185.&#160;<a class="footnote-backref" href="#fnref:p265-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p267-1">
+<p>(1) Post, Append, to cli. IX, p. 329.— E.</p>
+<p>(2) Id., Append, to eh. IX, p. 363.— E,</p>
+<p>(3) 2, Dig., 163*</p>
+<p>(4) Catyayana, 3, Dig., 375.</p>
+<p>(5) Post, Append, to ch. IX., p, 365.— E. [(a) And so with, land specially granted to maintain t&amp;e rank and dignity of a family, but tne annual produce is divisible, — Dec. M. S» tl., 1851, p. 96, and Zemindaries descend to tiie eldest son.] (1) Purtaub Baliauder Sing v. Tilukdhasse Sing1 ; Beng. Hep., 1805, p. 101. (2) 3, Dig, 375. — Post, Append, to cli. IX, p. 368. Mt. Bajoo v. Mt. Buddun ; Beng. Rep., 1812, p. 327. Kalaclinnd Chuckurbnttee v. J. Glmckurbuttee ; Id., 1809, p. 211. (3) Post, Append, to ch. IX, p. 329.— E. (4) Elder widow of Baja Cliutter Sein v* Younger do. of do.? Id,, 1807, p. 103, Ante, p. 140. (1) Jim. Vali., ch. [Skt.] sect;, ii, 23, 21.— 3, Big., 382. (2) Menu, ch. IX, 219.— 3, Dig,, 37S. Jim, Tali,, eh. VI, sect, ii, 14. 3Mit. oo. luh., ch. I, sect, iv, 17, 19. (3) Daya Grama Saugraha, ch. IV, secfe. iif IS. (4) 3, Big., S7G3 et seq.— -Id., [Skt.] et seq. (5) 3, Big., 373.— Post, Append, to ch. IX, p, 370. (1) Menu, eh. IX, 219.— Gautama, 3, Dig,, 380.— Id., 374. Jim. Vah., ch. VI, sect, ii, [Skt.] 24. Mit. on Inh., ch. I, sect, iv, [Skt.] 33. (2) 3, Dig., 384. (3) 2, Dig., 505.— Vrihaspati, 3, Id., 379. (4) Jim. Vah., ch. I, 10. — 3, Dig., 373, 379, et seq. (5) Mit. on Inh., ch. I, sect, iv, [Skt.] 17, 22. — Id., ch. II, sect, i, [Skt.] 7, 28, (6) Mit. on Inh., ch. I, sect, iv, [Skt.] 17, 18, 22. [(a) This portion, of the law lias become obsolete in consegraenco of the abolition of slavery, ] (1) Post, Append, to cli. IX, p. 871, (2) Mit. on Inh., cli. I, sect. iv, SO, 31.— Big., 3S7. Pnrtaub BakauderS. v. TilnkdJbasee S-; Bong. Sep., 1SQ7, p. 101, Sheopersliaud S. -y. Knlunder S.; Beng. Kep.? ante3 1S05, p. 82. [(a) Oalutty Pittay v, Yelfa Pittay and another — I, 2tlad. Sudder Court Dec.9 p. 148.}&#160;<a class="footnote-backref" href="#fnref:p267-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p273-1">
+<p>(1) Jim Vah.? ch. VI, sect, i, [Skt.] 49. (2) Jim. Yah., ch, VI, sect, i, [Skt.] 16, 46, et [Skt.]— 3, Dig., 552. (3) Jim. Vah., ch. VI, I, 36. — Hit. on Inli., ch. I, iv9 6. (4) Menu, ch. IX, 206. — Jim. Vah., ch. VI, i, 7, et seq.</p>
+<p>Yajnyawaleya, 3, Dig., 343. — Mit. on Inh., ch. I3 iv5 1.</p>
+<p>Kareda and Vyasa, 3, Dig,, 344, (5) 3, Dig., 363, et. seq.</p>
+<p>[(a) Vide note (a), ante, p. 185.] a commendable mode, even when received from (1) Menu, eli. IX, 206.— Jim. Vah., ch, VI, sect, i, [Skt.] 9, 33. 3, Dig., 333. — Daya Crams, Snngralia., cli. IV, sect, it (2) Mit. on Itth., cli. T, sect, iv, [Skt.] 6. Menu, oh. Ill, 25. —Ante, p. SO, (3) Sricrislina,, note to Jlia. Vah., eh. VI, sect. i? [Skt.] 51. — 3, Big., 402. (4) SricrlsKna, note to Jim. Vab.., cli. VI, sect, i, [Skt.] 37. (5) Jim. Vak., en. VI, sect, i, &#36; 8. — Menu, ch. X, 115*&#160;<a class="footnote-backref" href="#fnref:p273-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p276-1">
+<p>{!) Sancha, 3, Dig., 375. — Yajnyawalcya, Id., 843.</p>
+<p>Jim. Vah., ch. VI, sect.ii, [Skt.] 3S, 39. — Miton Ink., eh. I, sect, iv,</p>
+<p>S, Big., 357.</p>
+<p>See also Beng. Rep., ante, 1805, p. 30 ; which seem a to have been</p>
+<p>a case of land, (2) Mit. on Inh., eh. I, sect, iv,.</p>
+<p>Post, Append, to eh. IX, p. 179, — C. (3) Jim. Vali., ch. VI, sect, ii, [Skt.] 17. (4) 3, Big., 339. (5) Jim. Vah., ch. VI, sect, ii, [Skt.] 1 to 13. — Oatyayana, 8, Dig., 533.</p>
+<p>Daya Grama Sangraha, oh. IV, sect, i, 13, et seq,</p>
+<p>2, Big., 65, 179.&#160;<a class="footnote-backref" href="#fnref:p276-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p278-1">
+<p>(1) Jim. Van,, ch. VI, i, 28.— Mit. on Inh., cb. I, iv, 29.</p>
+<p>Vaslshta, 3, Dig., 356, 405. (2) Jim. Vah., ch. VI, sect, ii, 39. —3, Dig,, 366, 367.</p>
+<p>Kadhacliurn R. v. Raghooimncla H. ; Beng. Hep., ante, 1805, p. 36. (3) Jim. Vali., ch. VI, sect, ii, 38,— Mit. oix Inn., ch. I, iv, 3.</p>
+<p>Note to 3, Dig., 86G. — Beng. Hep., ante, 1805, p. 36* (4) Post, Append, to oh. IX, p. BS2, (5) Ante, p. 7. — Post, Append, to eh. IX, p. 374. — 2T. (1) Soobuns Lai v. Hurbuns Lai ; Beng. Bep.? 1805* p. 7. (2) 3, Dig., p. 372, et seq. Daya Grama Saxtgraha, clu IY5 sect, ii, 3 3, et seq. (3) Catyayana3 3, Big., 375, cessity for -witnesses ; but they are in all cases recommended.w The greatest credit attaches to such (1) Ante, p. 180. — Post, Append, to ch. IX, p, 385.— E. (2) 3, Big,, 408. — Post, Append, to ch, IX, p. 389. (3) Vrihaspati, 3., Big., 408, with the commentary. Yajnyawalcya, 1&gt; Big., 23. J[(a) Actual possession of the shares by each member is essential to a valid division, although a deed of separation exist — M, S, U, Deo., 1853rp. 125 ', 1857, &#36;&gt;, 29 ; 1859, pp. 11, 260,] (1) 3, Dig., 4ie. (2) 3, Dig., 414, (3) Ante, pp. 156—181. (4) Beng. Rep. Case 6 for 1818, p, 630. (5) Ante, eh. YET, p. 142. (1) Mean, ch. IX, 205.— -2, Big., 584. Mit. on Inh., oh. I, sect, iv, 31. — 3, Dig., 387. Post, Append, to oh. VIII, p, 312. (2) 3, Dig., 391, to the end of the section* Post, Append, to ch. IX, p. 394. — C. (8) 3, Big., 108.— Daya Crama Sangraha, ch, VII, 29. (4) Post, Append, to ch, VIII, p. 170. (5) 3, Dig., 299,— -Vide ante, p. 157. cerns; and yet 3 continuing to live and eat together/7* (1) 3, Dig., 67-— Ante, p. 187. (2) Ante, p. 6.— Post, Append, to en. IX, pp. 338, 339. — G, (3) 2? Dig., 103. — 3, Big., 391? et se&lt;£. — Post, Append, to ch. IX, pp. 338, 339.— C. (4) Menu, en. IX.— 2, D!g,, 534.— 3, Id,, 70. (5) Post, Append, to cli, [Skt.] p, 347. — S. (6) Id., p. 847.— K (7) Jim. Vah., oh. VI, sect. i3 [Skt.] 27. (1) 3, Dig., 417, et seq, KhodeeramSerma v* Tirlochun ; Beng, Rep., ante, 1805, p. 37. (2) Antea p. 213.&#160;<a class="footnote-backref" href="#fnref:p278-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p286-1">
+<p>(1) Menu, ch. Ill, 69 to 81, — 4-non. text ccclxxxviii, 3, Dig., 420.</p>
+<p>3, Dig., 417, 418. (2) Post, Append, to oh. IX, p. 391, (3) 3, Dig., 418. (4) ISareda, 3, Dig., 417.— Id., 419. (5) Jim. Yah., du XIV, 10. consistent with the relation under which it is held, so (1) 3, Dig., 421, 428. (2) 3, Dig., 421, at seq, £(a) In cases where the English law of Evidence prevails, incompetency arising: jcom pecuniary interest no longer exists (Act II of 1855, Sect* 17) and [Skt.] •/lie presumption of partition alluded to in the text cannot be drawn from the Dimple circumstance of one brother having: been admitted a witness in a suit infecting another or the family interests generally,]. £(b) Self-acquired funds may be advanced for improvement of ancestral pro- •erty, subject to re-payment.— I, Had. Higli Court IUp,? 309.] (1) Jim. Valu, oh. XIV, 0, (2) 3, Big,,&#160;<a class="footnote-backref" href="#fnref:p286-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p292-1">
+<p>(1) Menu, ch. IX, 210.— Jim. Vah., ch. XII, 1.</p>
+<p>Note on 3, Big., SSO.—Vrihaspati, Id,, 476, 552. (2) Mit. on Bah., eh. II, ix, 4. — See also Yajnyawalcya, 3, Dig.,</p>
+<p>450, 467, Vasishta, Id., 477. — Vachespati Misra, Id, (8) Vachespati Misra, 3, Dig., 477. (4) 3, Dig., 478.— See also Menu, eh. IX, 212. — Frieda Memi, 3, Dig,,</p>
+<p>478, Vrihaspati, 3, Dig., 476, 438.— Culluca Bhatta, Id., 477. (5) Mit." on Inh.? ch. II, sect. Is:, 6. (6) Hit, on Inh.? ch, II, sect?, ix, 9, (1) Jim. "Vali., note to ch. XI, sect, v, 36. (2) Mit. on Ink., cb. II, sect, ix, 13,— 3, Dig., 476. (3) Jim. Yah., ch. XII, 5.— 3, Dig., 549, et seq. (4) Commentary on Isasua, by Sir William Jones, p. 168, (1) Eleventh. Bengal Begulation, 1793,— Ante, pp. 1 88, 198, Post, Append, to ck IX, p. 330, (*) Mean, ch. VII, 203.&#160;<a class="footnote-backref" href="#fnref:p292-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-ix.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 16. CHAPTER IX">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+16. CHAPTER IX
+</div>
+</div>
+</a>
+<a href="chapter-x.html" class="md-footer__link md-footer__link--next" aria-label="Next: 18. CHAPTER X">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+18. CHAPTER X
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
