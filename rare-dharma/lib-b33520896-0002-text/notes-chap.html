@@ -1,0 +1,733 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-b33520896-0002-text/notes-chap.html">
+<link rel="prev" href="general-note.html">
+<link rel="next" href="errata.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=0342bceaf1"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>NOTES. CHAP. - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#notes-chap_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+NOTES. CHAP.
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Mánava-Dherma-Sástra (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="manava-dherma-sastra-or-the-institutes-of-menu.html" class="md-nav__link">
+<span class="md-ellipsis">
+MANAVA-DHERMA-SASTRA; OR THE INSTITUTES OF MENU
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="institutes-of-hindu-law.html" class="md-nav__link">
+<span class="md-ellipsis">
+INSTITUTES OF HINDU LAW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="advertisement.html" class="md-nav__link">
+<span class="md-ellipsis">
+ADVERTISEMENT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="laws-of-menu-i-menu-sat-reclined-with-his-attention-fixed.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. LAWS OF MENU. I. MENU sat reclined, with his attention fixed on cuap.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chap-ii-on-education.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAP. II. On Education;
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chap-iii-on-marriage.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAP. III. On Marriage;
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chap-iv-on-economicks-and-private-morals.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAP. IV. On Economicks ; and Private Morals.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chap-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAP. V.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chap-vi-on-devotion-3-or.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAP. VI. On Devotion 3 or
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chap-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAP. VII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chap-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAP. VIII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chap-lx-on-the-same-and-on-the-commercial-and-servile.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAP. LX. On the same ; and on the Commercial and Servile Classes.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chap-xi-on-penance-and-expiation.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAP. XI. On Penance and Expiation.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chap-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAP. XII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="general-note.html" class="md-nav__link">
+<span class="md-ellipsis">
+GENERAL NOTE
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+NOTES. CHAP.
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="notes-chap.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+NOTES. CHAP.
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#notes-chap_1" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES. CHAP.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="errata.html" class="md-nav__link">
+<span class="md-ellipsis">
+ERRATA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#notes-chap_1" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES. CHAP.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="notes-chap">NOTES. CHAP.<a class="headerlink" href="#notes-chap" title="Permanent link">&para;</a></h1>
+<h2 id="notes-chap_1">NOTES. CHAP.<a class="headerlink" href="#notes-chap_1" title="Permanent link">&para;</a></h2>
+<p><em>Scan pages 465–482 of the <a href="https://archive.org/details/b33520896_0002">original scan</a>.</em></p>
+<p><sup id="fnref:p465-1"><a class="footnote-ref" href="#fn:p465-1">1</a></sup><sup id="fnref:p465-2"><a class="footnote-ref" href="#fn:p465-2">2</a></sup></p>
+<p>4:34 While that given by the late Mr. Ward in his account the Hindus, is evidently too hastily prepared to give any, but a general impression of the very curious and interesting documents of ancient Hindu civilization and refined speculation.<sup id="fnref:p466-1"><a class="footnote-ref" href="#fn:p466-1">3</a></sup></p>
+<p>435 most accurate view of the real nature of the Magian religion. Init we find the same prevailing idea common in all the theogonies of the ancients, namely, the finite nature of their gods, and their subordinate rank, as the personifications or the powers of the boundless whole, that is, of nature.</p>
+<p>Moses Chorenensis speaks of the same mythological character under the name of Zrrovan. quetil du Perron in his Zend Avesta,* likewise mentions Zrrvan, whom he considers as time personified;</p>
+<p>but the sense of the word Sarva or Sarvam enables us at once to find a clue to the real nature of ‘ the chief of all the Gods.’</p>
+<p>Good and evil were, under this point of view, the inevitable results or offspring of material existence ; and the pantheism which saw God in all, by the language of personification, made Sarva, or the whole, the parent of the two principles, which were named Hormispa and Sarana. 41. Sana is both hemp (Cannabis sativa), and Bengal san, a plant from which a kind of hemp is prepared, viz. crotolaria juncea, and other kinds. Cshuma, is the linum usitatissimum. 42. Munja is a sort of grass (saccharum munja). Miurva is a sort of creeper, from the fibres of which bowstrings are made, (Sanseviera zeylanica). 43. Cusa is a species of grass used in many solemn and religious observances, hence called sacrificial grass (Poa cynosuroides). The Asmdntaca does not occur in the dictionaries.</p>
+<p>Valvaja isa sort of grass (saccharum cylindricum). 45. The Vilva is a fruit- ae commonly named Bel (Aigle marmelos). The Paldsa is the Butea frondosa. The Vata is the Ficus Indica. C’hadira is a tree, the resin of which is used in bémedicihe, khayar or catechu (Mimosa catechu). _ The Vénu is the bamboo, but the text says the Pil, which is<sup id="fnref:p467-1"><a class="footnote-ref" href="#fn:p467-1">4</a></sup> 436 either the Careya arborea or the Salvadora Persica.</p>
+<p>It likewise implies the stem of the palm-tree. The Udumbara is the glomerous fig-tree (Ficus glomerata). 87.. The learned translator has, in conformity with the view<sup id="fnref:p468-1"><a class="footnote-ref" href="#fn:p468-1">5</a></sup><sup id="fnref:p468-2"><a class="footnote-ref" href="#fn:p468-2">6</a></sup><sup id="fnref:p468-3"><a class="footnote-ref" href="#fn:p468-3">7</a></sup><sup id="fnref:p468-4"><a class="footnote-ref" href="#fn:p468-4">8</a></sup><sup id="fnref:p468-5"><a class="footnote-ref" href="#fn:p468-5">9</a></sup><sup id="fnref:p468-6"><a class="footnote-ref" href="#fn:p468-6">10</a></sup><sup id="fnref:p468-7"><a class="footnote-ref" href="#fn:p468-7">11</a></sup> 44. The word pratdéda rather implies a goad used to compel oxen, than a whip. It may be remarked, that there seems to be some difficulty in reconciling the allusion in this verse of a Stéidrd marrying a<sup id="fnref:p469-1"><a class="footnote-ref" href="#fn:p469-1">12</a></sup><sup id="fnref:p469-2"><a class="footnote-ref" href="#fn:p469-2">13</a></sup><sup id="fnref:p469-3"><a class="footnote-ref" href="#fn:p469-3">14</a></sup><sup id="fnref:p469-4"><a class="footnote-ref" href="#fn:p469-4">15</a></sup><sup id="fnref:p469-5"><a class="footnote-ref" href="#fn:p469-5">16</a></sup><sup id="fnref:p469-6"><a class="footnote-ref" href="#fn:p469-6">17</a></sup> 438 this country for the same opinion, and one of them suggests, with great justice, that it may perhaps be found in the mountain districts to the north of India, though it be unknown to the inhabitants of the plains. 272. The potherb cdlasdca is not found in the dictionaries. The mahdsalka is the shrimp or prawn. 6. The meaning of ‘ satydnrita,’</p>
+<p>is * truth and falsehood,’ by which commercial dealings are not unaptly designated ; there being necessarily a mixture of both in such transactions. 477. The passage<sup id="fnref:p470-1"><a class="footnote-ref" href="#fn:p470-1">18</a></sup><sup id="fnref:p470-2"><a class="footnote-ref" href="#fn:p470-2">19</a></sup><sup id="fnref:p470-3"><a class="footnote-ref" href="#fn:p470-3">20</a></sup><sup id="fnref:p470-4"><a class="footnote-ref" href="#fn:p470-4">21</a></sup><sup id="fnref:p470-5"><a class="footnote-ref" href="#fn:p470-5">22</a></sup></p>
+<p>4:39 90. Among the list of places of future punishment here enumerated, I have in the Sanscrit text adopted, on the authority of other mss. that of * Léhaddrica’ or ‘ iron-pincers,’ instead of ‘ Lohdngdrica’</p>
+<p>or ‘the pit of red hot charcoal,’</p>
+<p>By &lt; iron-<sup id="fnref:p471-1"><a class="footnote-ref" href="#fn:p471-1">23</a></sup><sup id="fnref:p471-2"><a class="footnote-ref" href="#fn:p471-2">24</a></sup><sup id="fnref:p471-3"><a class="footnote-ref" href="#fn:p471-3">25</a></sup> 4.4.0</p>
+<p>CHAP. V. 6. The sélu is the cordia myxa. 11. The ¢ittibha is the Parra jacana or goensis.<sup id="fnref:p472-1"><a class="footnote-ref" href="#fn:p472-1">26</a></sup><sup id="fnref:p472-2"><a class="footnote-ref" href="#fn:p472-2">27</a></sup><sup id="fnref:p472-3"><a class="footnote-ref" href="#fn:p472-3">28</a></sup><sup id="fnref:p472-4"><a class="footnote-ref" href="#fn:p472-4">29</a></sup></p>
+<p>441 - The réhita is familiarly known as the réhi-fish (cyptinus denticulatus). The rdjtva is a large fish (cyprinus niloticus. Buchannon.) The sinhatunda (lion-faced) isnot noticed in the dictionaries. 4.4.2 has generally given those terms which are most sanctioned by familiar usage.</p>
+<p>It must be likewise borne in mind, that at the period when the translation was made, many of the commonest objects of natural history had not been identified with their Sanscrit designations. The ‘ rabbit and hare :’ see note on Chap. III. v. 270. 20. The nature of the penance sdntapana may be seen in v. 213, Chap. XI. An explanation of the chandrayana penance will be found in v. 217 and 218, Chap. XI. 21. The penance prdjdpatya is given in v. 212 of the eleventh chapter. 25. The term chirastit’?ham &lt; stale,’ which qualifies every article enumerated, has not been rendered by the translator. 63. The translator has followed the comment rather than the text, in translating the last hemistich of this verse, * but after begetting a child on a parapurva, he must medidate three days on his impure state.’</p>
+<p>The text is more general, being ‘ after any seminal connexion, &amp;c.’</p>
+<p>For an explanation of paraptirvd see v. 163 of this chapter. 66. The translator, in rendering the word rajas by ‘ blood,’ has made the legislator adopt a vulgar prejudice to which he was superiour.</p>
+<p>‘That word does not mean blood, but, according to the Hindus, the fructifying medium: they apply it equally to the pollen of a flower, or the monthly secretion of a female; both being indispensable to precede production, the one in all vegetable, and the other in the human and in some animal bodies. One of the terms by which this appearance is known in Sanscrit, viz. pushpa a flower, will strikingly support the idea of an ancient connexion between the popular opinions of the Gothick and Hindu nations. 71. Every manuscript I have been enabled to consult reads ‘one,’ and not ‘three days of impurity.’ 83. The evident order of progression would be sufficient to point out an errour in the number five.</p>
+<p>The mss. all say fifteen, agreeably to which the text has been restored, as there is no doubt the errour is the effect of a mere oversight, perhaps of the<sup id="fnref:p475-1"><a class="footnote-ref" href="#fn:p475-1">30</a></sup><sup id="fnref:p475-2"><a class="footnote-ref" href="#fn:p475-2">31</a></sup></p>
+<p>CHAP. VU. Verse 3.’ The learned translator seems to have understood the word vidruté as in the present tense of the middle voice, instead of being the prefect participle employed in the ablative absolute<sup id="fnref:p476-1"><a class="footnote-ref" href="#fn:p476-1">32</a></sup><sup id="fnref:p476-2"><a class="footnote-ref" href="#fn:p476-2">33</a></sup></p>
+<p>4.45 One pana of copper is at present the equivalent of . eighty cowries, and appears to be the original of the janam now in current use at Madras.</p>
+<p>In Chap. VIII. v. 136, it is laid down ‘that a carshdpana weighs eighty racticds.</p>
+<p>The racticd is the seed of by Mr. Colebrooke (page 3), it is stated that a c’hart of Magad’ha, contains a solid cubick foot, and that a dréna is the fourth part achart.</p>
+<p>All that can be learnt from these clashing authorities, is the uncertainty of the real capacity of the dréna in ancient times. 195. By wood is meant fuel.</p>
+<p>See note on v. 118 of this<sup id="fnref:p478-1"><a class="footnote-ref" href="#fn:p478-1">34</a></sup><sup id="fnref:p478-2"><a class="footnote-ref" href="#fn:p478-2">35</a></sup><sup id="fnref:p478-3"><a class="footnote-ref" href="#fn:p478-3">36</a></sup></p>
+<p>44°7 that place and time:</p>
+<p>for that small omission annuls legal interest. «* But Cutttca Buatra expounds the text otherwise: theterm ‘wheel’</p>
+<p>denotes the use of a wheel-carriage, or the like.<sup id="fnref:p479-1"><a class="footnote-ref" href="#fn:p479-1">37</a></sup><sup id="fnref:p479-2"><a class="footnote-ref" href="#fn:p479-2">38</a></sup> 448 By the ¢d/a is most probably meant the palmyra-tree, or fanpalm (borassus flabelliformis).</p>
+<p>It likewise bars a species of the mountain palm (corypha taliera). Of the two names brought in. from the comment as abounding<sup id="fnref:p480-1"><a class="footnote-ref" href="#fn:p480-1">39</a></sup><sup id="fnref:p480-2"><a class="footnote-ref" href="#fn:p480-2">40</a></sup></p>
+<p>449 375—377. I think the employment of the word. ‘ priestess’ hardly admissable, as nothing more is intended by the word brahmeni than a female brdhmen, or the wife of a brdhmen. the word priestess I am led to understand a female constituted to<sup id="fnref:p481-1"><a class="footnote-ref" href="#fn:p481-1">41</a></sup><sup id="fnref:p481-2"><a class="footnote-ref" href="#fn:p481-2">42</a></sup> 450 136. It has just been remarked in the note on v. 25, that bhdsa is rendered vulture by Mr. Wilson. Instead of ‘ if priests have accepted any property from. base hands,’ we should read ‘ if priests have acquired any Ba Lies by</p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p465-1">
+<p>CHAP. Verse 15. In Hindu metaphysicks, ‘the five perceptions of sense imply, the sight as referable to the eyes, the hearing to the ears, the scent to the nose, the taste to the tongue, and the touch to the skin.</p>
+<p>By ‘the five organs of sensation’ (sense ?), are intended the hand, the foot, the voice, the organ of generation, and that of excretion.</p>
+<p>‘The commentator identifies what is mentioned here with what is said Chap. II. verses 90 and 91, but the difference in the denominations would lead to a doubt whether the same objects are intended in the two places; for in the latter verses the first class are termed ‘ organs of sense,’ and the second ‘ organs of action.”</p>
+<p>Were it not for this interpretation of the passage, Chap. I. verse 15, by the Hindu.commentators, I should be inclined to translate the hemistich thus:&#160;<a class="footnote-backref" href="#fnref:p465-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p465-2">
+<p>and the five organs of sense, and the five senses gradually.’</p>
+<p>In the twelfth chapter and the fiftieth verse, Sir William Jones has mentioned the agreement of the system of theogony and cosmogony of Menu with that of Carita, the reputed founder of the Sanc’Hya,</p>
+<p>or sceptical school of philosophy.</p>
+<p>The essay given by Mr. Colebrooke on this branch of Hindu metaphysicks, in the first volume of the Transactions of the Royal Asiatic Society, is a real favour to all who take an interest in so important a link between ancient and modern opinions.</p>
+<p>‘The notices on the same subject, to be found at the end of Dr. Taylor’s translation of the Prabéd’ha-chandrédaya, were too scanty to do more than excite a wish that some one competently versed in the philosophieal opinions of Europe and Asia would undertake the task.</p>
+<p>While Neglected as these mattershave heretofore been, it must prove highly satisfactory to every Sanscrit scholar that the philosophy of the Hindus has found so able an expositor as Mr. Colebrooke. It is to be hoped, that he will complete what he has so well begun, by affording the world the means of judging of the other schools in which are contained the philosophical speculations of a portion of the human race so anciently civilized as the Hindus; and whose literature is impressed with characteristick features, that are ample pledges of its antiquity and originality. CHAP. II. Verse 25. The word ‘ universe,’ has, by an errour of the press, been printed in Italick instead of Roman letters, as it originally stood in Sir W. Jones’s works. It may not be uninteresting to observe, that the word sarva, employed here to signify the universe, in its original and primary sense implies all, or the whole. Hence it is employed as an epithet of Srva, as well as of VisHnu, by the worshippers of those Gods, agreeably to the Hindu doctrine, that contemplates the wnzversal whole through any one of its multiform parts. In the account given in Enfield’s History of Philosophy*, it will be seen that Zarva was the chief of all the Gods among the Persians, and produced the good and evil principles, or Hormispa and Satana. I think, from the evident connexion between the religious systems of the Persians and the Hindus, the identity of the god Zarva and the Sarva of India must be incontestible ; and we are thus enabled to take a new and most&#160;<a class="footnote-backref" href="#fnref:p465-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p466-1">
+<p>Vol. I. p. 64. either&#160;<a class="footnote-backref" href="#fnref:p466-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p467-1">
+<p>Tom. II. 90. n. 2. of his commentator, varied in translating the sentence maztra brahmena uchyaté, which occurs again in Chap, XI. v. 35. 99. * As water flows through one hole of a bottle.’ ‘The original is more expressive, and alludes to the custom of carrying water in goat-skins in India. The skin is sewed together again, just as taken off the animal, and one of the feet is left open for the purpose of filling and emptying the skin, which is carried on a man’s back; the foot for use being firmly grasped by the hand of the carrier, who thus distributes the water his pleasure. Hence the passage would be more exactly rendered ‘as water from one foot of a skin.’ 113. The expression&#160;<a class="footnote-backref" href="#fnref:p467-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p468-1">
+<p>should rather die with his learning,’ would be more exactly rendered&#160;<a class="footnote-backref" href="#fnref:p468-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p468-2">
+<p>should rather willingly</p>
+<p>die with his learning.’ 142. Instead of- * father’ the text reads&#160;<a class="footnote-backref" href="#fnref:p468-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p468-3">
+<p>brahmen,’ but the comment favours Sir W. Jones’s translation; yet v. 144 inclines to the latter interpretation. 156. The word viduh, which the translator has rendered in the past, is-most commonly employed in a present sense, which is required in this verse.</p>
+<p>See Mr. Wilkins’ grammar, page 174, Rule 196.</p>
+<p>CHAP. Verse 24. In the original we have cavayé viduh,&#160;<a class="footnote-backref" href="#fnref:p468-3" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p468-4">
+<p>poets, 7. e. legislators consider’ and not&#160;<a class="footnote-backref" href="#fnref:p468-4" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p468-5">
+<p>some consider.’&#160;<a class="footnote-backref" href="#fnref:p468-5" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p468-6">
+<p>That</p>
+<p>sinful marriage’</p>
+<p>should have been&#160;<a class="footnote-backref" href="#fnref:p468-6" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p468-7">
+<p>that most sinful marriage.’</p>
+<p>44, The priest, when we find the prohibition so strong in verses 13, 14, 15, and 16 of this chapter, The text clearly intends a marriage with a Brahmen by the expression wécrishté védé&#160;<a class="footnote-backref" href="#fnref:p468-7" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p469-1">
+<p>in the highest marriages.’ 76. I have been particular in marking the words of this verse in Italick letters, as the translation</p>
+<p>is very paraphrastical. deed the original verse, which will be found exactly in the Roman letters, conveys in the latter part the exact germ of the doctrine which has been so ably handled of late by an eminent writer, namely,</p>
+<p>the dependence of population upon sustenance. 123. The words * of the Pitris,’ should follow&#160;<a class="footnote-backref" href="#fnref:p469-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p469-2">
+<p>the monthly srdddha.’ 133.&#160;<a class="footnote-backref" href="#fnref:p469-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p469-3">
+<p>Spears’ should be included with ‘iron balls’ as among the number of things to be swallowed in the next world, by the giver of the sraddha. 158. It is not the mountain-rue,</p>
+<p>but the swallow-wort (the Asclepias acida). 261. The word purastdt, which I find in the mss.</p>
+<p>as well as in the Calcutta edition, implies&#160;<a class="footnote-backref" href="#fnref:p469-3" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p469-4">
+<p>before,’ therefore we should read ‘ before the repast,’ and not&#160;<a class="footnote-backref" href="#fnref:p469-4" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p469-5">
+<p>after the repast.’ 270. Though the learned translator has rendered the word sasa by ‘ rabbits or hares,’ yet I think there is a reasonable doubt whether the rabbit came within the contemplation of the lawgiver, as such an interpretation is not given even by the commentator.</p>
+<p>far as my experience</p>
+<p>goes,</p>
+<p>it is decidedly against the supposition that the rabbit is indigenous in India. The opinion of the natives is clear from their designating them&#160;<a class="footnote-backref" href="#fnref:p469-5" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p469-6">
+<p>wildyatt khargosh,’ ‘Foreign or English hares.’</p>
+<p>But I have the authority of the two</p>
+<p>most eminent oriental scholars</p>
+<p>this&#160;<a class="footnote-backref" href="#fnref:p469-6" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p470-1">
+<p>on the bank of a river,’ would be more exact if rendered&#160;<a class="footnote-backref" href="#fnref:p470-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p470-2">
+<p>on reaching the bank of a river.’ 49. I have ventured to alter the word ‘ potherb’ into ‘ potsherd,’ which I think must have been the word intended by the translator. The selection of potherbs, for the purpose noticed, carries with it something ridiculous, the sole intention of the injunction being to preserve the earth from contamination.</p>
+<p>‘The original passage&#160;<a class="footnote-backref" href="#fnref:p470-2" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p470-3">
+<p>cdsht’ha-léshta-patra-trinddina,’&#160;<a class="footnote-backref" href="#fnref:p470-3" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p470-4">
+<p>with wood, clods,</p>
+<p>leaves, grass, and the like.’ 52. The words&#160;<a class="footnote-backref" href="#fnref:p470-4" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p470-5">
+<p>in water,’ should be inserted, and then the passage will read ‘ in water or against a twice-born man.’ 68. Here, as inv. 44 of Chap. III. the word uaa should be rendered ‘ goad,’ and not * whip.’ 69. « The</p>
+<p>sun in the</p>
+<p>sign canya.’</p>
+<p>Canyd,</p>
+<p>in its general sense, means a virgin, and here designates the sign Virco. ‘74. We should here read, ‘let him not himself put off his sandals with his hand.’ 82. ‘The verb ‘ na candiyét’ implies (as coming from the root candu,</p>
+<p>‘itch’) ‘let him not scratch his head with both hands,’ instead of * let him not stroke, &amp;c.’</p>
+<p>90. Among pincers ’ I suppose a place of torment where the damned are continually tortured by being torn with iron-pincers. 129. ‘The word&#160;<a class="footnote-backref" href="#fnref:p470-5" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p471-1">
+<p>repeatedly’ should be here added, and the passage will then stand&#160;<a class="footnote-backref" href="#fnref:p471-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p471-2">
+<p>nor repeatedly with many clothes.’ 156.</p>
+<p>The passage ‘such practice gives desirable offspring ’ has been omitted by the translator, and should immediately follow the first sentence.</p>
+<p>168. The same idea that is found in this couplet, will be seen in Chap. XI. v. 208. 230.&#160;<a class="footnote-backref" href="#fnref:p471-2" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p471-3">
+<p>A giver of silver,</p>
+<p>exquisite</p>
+<p>beauty.’</p>
+<p>Beauty</p>
+<p>has been assigned as the reward for a gift of silver, apparently because it made a sort of pun;</p>
+<p>rupya implying both silver and beautiful.</p>
+<p>Similar</p>
+<p>cases occur throughout</p>
+<p>the work, which a play upon words has been allowed, when no solid reason could be assigned for any other allotment of rewards or punishments.</p>
+<p>In the twelfth</p>
+<p>chapter many such are to be observed. 243. This verse has not been translated with the same felicity and exactness</p>
+<p>which</p>
+<p>distinguish</p>
+<p>the</p>
+<p>rest:</p>
+<p>perhaps it might be rendered more in consonance with the general spirit of the version thus (See v. 167. Chap. II.): _« Yes, verily! Sovereign virtue instantly conducts</p>
+<p>the man whose</p>
+<p>sins have</p>
+<p>been</p>
+<p>expiated by penance,</p>
+<p>to. the higher world, with a radiant and etherial body.”</p>
+<p>CHAP, 12. The plava, is both the diver and a sort of duck, (Wilson); and Mr. Wilkins considers it the same as the plover. The [Skt.] is the ruddy goose, familiarly known in India by the name of Brahmany duck or goose (Anas casarca). ” The sdrasa is the Indian crane. The rajuvdla is not found in the dictionaries. The ddatyzha which Sir William Jones has translated&#160;<a class="footnote-backref" href="#fnref:p471-3" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p472-1">
+<p>woodpecker,’</p>
+<p>is rendered&#160;<a class="footnote-backref" href="#fnref:p472-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p472-2">
+<p>a gallinule’ by Mr. Colebrooke in the Amera</p>
+<p>Coésha, to which Mr. Wilson adds in his Dictionary,&#160;<a class="footnote-backref" href="#fnref:p472-2" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p472-3">
+<p>the chataca, a sort of cuckoo.’</p>
+<p>The chdtaca is specified by Mr. Colebrooke to be the cuculus melano-leucus. It is worthy of remark, that the sdricdé, which Sir William Jones renders female parrot, is actually a species of jay (gracula religiosa),</p>
+<p>By a similar connexion, the sdricd is fixed upon as a suitable mate for the parrot in the Bengali&#160;<a class="footnote-backref" href="#fnref:p472-3" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p472-4">
+<p>Tales of a Parrot.’ Are we here to suppose,</p>
+<p>for the purpose of reconciling</p>
+<p>this apparent inconsistency, that the word sdricd is familiarly applied to the female parrot, though unnoticed in such a sense by the dictionaries ? 13. The céyashii is the lapwing. 14. Sir William Jones has omitted to render the baldca, which should have been inserted between ‘the heron, the raven,’ and which Mr. Wilson renders ‘a sort of crane.’ The word which Sir William Jones writes c’hanjana, as it is given in the comment, is spelt c’hanjaritaca in the text.</p>
+<p>Neither the one or the other is found in the dictionaries. 16. The pdt’?hina is the sheat-fish (Silurus pelorius. Buchannon [Skt.]</p>
+<p>The The sasalka is likewise unmentioned in the dictionaries; but Cux.utca in his comment on the Mahdsalka, Chap. III. v. 272, identifies these fish with one another: it is therefore the shrimp or prawn. 18. I am happy to be able to quote the words of an eminent orientalist, as explanatory of the proper import of the passage ‘the lizard gédhd, the gandaca.’ The first of which, namely, ‘the gédhd, not being the lizard or iguana.’ [Skt.] With deference I wish to correct the translation of a verse of Mewnvu relating to this subject. In his interlineary version, Sir William Jones has translated chadga rhinoceros, which is the undoubted meaning of the word. I can assign no reason for his substituting the Sanscrit word gandaca, which is another name for the rhinoceros. In‘the same version, Sir William Jones translated gédhd, iguana; I am led to understand by that term the gédhica, or lacerta gangetica, named goht and garidl in the vulgar dialects of Bengal; the iguana is in Sanscrit called gaud’héra, gaud@’hara, gaud’héya, and god’ hicatmaga, which literally signifies offspring of the Jacerta gangetica. May I add, that this species of alligator has been ill-described by European naturalists; and through a strange mistake, has been called the open-bellied crocodile.” A Digest of Hindu Law, translated by H. T. Colebrooke, Esq. Vol. III. p. 345, note. The interlineary version ailuded to by Mr. Colebrooke, was made by Sir William Jones in his own copy of the original text. The reason why Sir William Jones substituted gandaca for the original word chadga, arose, probably, from that word being adopted by Cutttca in his comment upon the text: a practice repeatedly followed by Sir William Jones; as the commentator -. wae as&#160;<a class="footnote-backref" href="#fnref:p472-4" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p475-1">
+<p>printer.</p>
+<p>‘This is likewise the opinion of Mr. Colebrooke, Hindu Digest, Vol. Il. p. 45'7. 134. The injunction does not apply to vessels contaminated, as here mentioned, but to persons after performing any of the natural wants.</p>
+<p>Indeed, the latter part of the injunction clearly shews that personal purity was the object of the notice.</p>
+<p>CHAP Verse 14.</p>
+<p>The U’histrina is a fragant grass (andropogon schoenanthus). The sigruca is a potherb not yet specified, and is not in the dictionaries.</p>
+<p>It is different from the sigru, a tree (morunga guilandina and hyperanthera). The sléshmataca appears to be the same mentioned by Mr. Wilson under the form sléshmdéta, a small tree (cordia myxa). 67. The cataca is the clearing-nut plant (strychnos potatorum). One of the seeds of the plant being rubbed on the inside of the water-jars used in Bengal, occasions a precipitation of the earthy particles diffused through the water. Wilson. “77, Instead of [Skt.] the quality of darkness,’ we should read ‘ the quality of passion,’ as the original word is rqjaswalam,&#160;<a class="footnote-backref" href="#fnref:p475-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p475-2">
+<p>possessing the quality of passion.’</p>
+<p>Fe Bh ie</p>
+<p>CHAP. to agree with /éké, ‘on (this) world.’ Perhaps the following. will be a more literal interpretation of the verse, which is curious, as shewing the ancient opinion of the Hindus as to the origin of sovereignty&#160;<a class="footnote-backref" href="#fnref:p475-2" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p476-1">
+<p>Since this world, on being destitute of a king, quaked on all sides, therefore the Lord created a king, for the maintenance of this system (locomotive and stationary).”’ 111. The words ‘ere long’ should be read before&#160;<a class="footnote-backref" href="#fnref:p476-1" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p476-2">
+<p>deprived,’ and the passage will then stand ‘ (will) be ere long deprived both of his kingdom and life.’ 118. Wherever wood is mentioned here, it is always for the purpose of fuel.</p>
+<p>The original word, indhana, means: fuel: 2. -e. wood, grass, &amp;c. used for that purpose. 119. There appears to be an errour here; for the text states that the ‘ lord of twenty’ is to have five cula, each cula consisting of two ploughed lands; therefore, as the lord of ten villages is to enjoy the produce of two ploughed lands, the lord of twenty villages should have that of [Skt.] and not five ploughed lands. Ll 126. Though the errour of the legislator, in assigning a ‘specifick sum of money as a remuneration of service, is similar what our own institutions afford many examples, yet it could not have been attended with so many disadvantages in India as with us, even had the specification been for other servants</p>
+<p>besides those of a king; firstly, because even for a long course of ages there seems to have been but little variation in the value of exchangeable produce; and secondly, because the wages were to be accompanied with a certain</p>
+<p>quantity of grain, apparently sufficient for the servant’s maintenance.</p>
+<p>One the abrus precatorius, and weighs one grain five-sixteenths.. The commentator considers the carshdpana and ae pana as equal or equivalent to one another. A drona implies two different measures at the present day: its capacity is either one or four dd’haca. Now to determine which of these is meant we must be guided by the quantity. d@haca is a measure of grain, weighing seven pounds, eleven ounces avoirdupois. ‘This would be clearly insufficient to sustain a mau and his family during a month; and we must therefore suppose, if either of the present assignable quantities were those contemplated by the legislator, that it must be the larger one, containing thirty pounds, twelve ounces avoirdupois. As rice is mentioned in the text, it would support more persons than. could be effected by any other grain; yet still it seems, if we have the right capacity of the drona, but very poor pay to allow’ even the lowest servant of a king but little better than one pound of rice each day. I cannot help thinking, therefore, that the drona must have been larger in ancient times than either of the two - measures already specified. It is likewise to be remembered, that the pana which was to accompany it, would hardly have been sufficient to have purchased the necessary condiments that must be eaten with the rice, to make it either wholesome or nutritious. Since writing the foregoing remarks, I find that Mr. Carey in his Bengdlt Dictionary, states that the dd’haca varies in capacity, but is considered to be equal to two mans in the neighbourhood of Calcutta. The bazar man being equal to eighty pounds, the dréna would consequently contain six hundred and forty pounds, if it consisted of four such dd’haca; and would be equivalent to about twenty-one pounds of rice per diem. In the Indian Algebra, translated chapter. 202. The words ‘and his nobles’ should have followed&#160;<a class="footnote-backref" href="#fnref:p476-2" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p478-1">
+<p>the new prince ;’ we must therefore read, ‘and let him gratify the new prince and his nobles with gems, and other precious gifts.’</p>
+<p>CHAP. VIII. Verse 77. ‘The words ‘even’ and ‘pure’ are omitted here; and the passage will accordingly read, ‘and will have more weight than even many pure women.’ 156. Considerable difficulty attends the some a of this verse.</p>
+<p>Sir William Jones renders chacravridd’hi&#160;<a class="footnote-backref" href="#fnref:p478-1" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p478-2">
+<p>safe carriage.’ The word has been before used in these Institutes in the sense of compound interest, which is its usual import.</p>
+<p>Mr. Colebrooke, in his translation of the DiceEst, gives a gloss of CHANDESWaRA as well as that of Cutttca: both are here subjoined.&#160;<a class="footnote-backref" href="#fnref:p478-2" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p478-3">
+<p>Who has agreed on the place and time,’ is thus expounded on the authority of CuanpEswara: the debtor says, ‘I will pay the debt at such a place, and at such a time;’ and the creditor assents to that proposal.</p>
+<p>Such-a creditor is a lender at wheel-interest (compound interest), having bargained for interest of that description.</p>
+<p>If he pass that place and time, if he do not go to that place at that time, the creditor shall not receive such interest, namely, wheel-interest : of course he must receive back the sum lent without interest.</p>
+<p>Hence, even should interest prescribed by the law be stipulated for a certain time and place, it shall not be received by the creditor if he do not attend at</p>
+<p>that lender who has accepted that by way of interest, and has agreed. on the place and time; for instance, he has agreed, that ‘a journey to Vdrdnast, or the use of a carriage for the year, shall be the only interest :’ in such a case, if the debtor fail in time and place, ifhe do not carry goods to Vardnast, or do not carry goods during the year, he shall receive the benefit, that is, the whole hire of the carriage: consequently, the whole interest is undischarged.”* Hindu Digest, Vol. I. p. 361. 193. The word &lt; publickly’ should be inserted in the last clause of this verse, and the passage will then read,&#160;<a class="footnote-backref" href="#fnref:p478-3" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p479-1">
+<p>be publickly punished by various degrees of whipping or mutilation, or even by death.’ 234. The word rdchand, which the translator interprets ‘ the liquor exuding from their foreheads,’ may be equally rendered ‘the concrete bile of the cow,’ which is used as a yellow pigment. 946. Instead of the names which occur in the text, the translator has substituted in some instances the more familiar Sanscrit terms by which they are generally known.</p>
+<p>Thus, for nyagréd’ha, he has given vata: both imply the ficus Indica,</p>
+<p>And for aswatt? ha, he writes pippala: they are the same tree, viz. ficus religiosa.</p>
+<p>The palasa is likewise substituted for the cinsuca, a tree bearing beautiful red blossoms, and hence often alluded to by the poets: they are both known as butea frondosa. [Skt.] sdlmali is the silk-cotton tree (bambu heptaphyllium).</p>
+<p>The sdla is the shorea robusta.</p>
+<p>‘The translation (of the text) which&#160;<a class="footnote-backref" href="#fnref:p479-1" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p479-2">
+<p>Note on the above by Mr. Colebrooke. I quote unaltered, varies from both comments.” in milk, the first or wdumbara is the glomerous fig-tree (ficus glomerata), and the second or vajradru implies the various species of euphorbia. 247. By vénu are intended all the varieties of the bamboo. Sami is the name for two plants; viz. the sami-tree or mimosa suma, and a shrub (serratula anthelmintica). The sara is a sort of reed or grass (saccharum sara). In Mr. Wilson’s Dictionary the culjaca is mentioned as an aquatick plant (trapa bispinosa), this is not therefore likely to be the one alluded to in this verse; and we may therefore suppose it is the same as the culya (achyranthes aspera). The attributive affix ca being often subjoined at pleasure. 268. There is a mistake in the number [Skt.] five hundred,’ which is out of all proportion when compared with the other fines: all the. mss. state&#160;<a class="footnote-backref" href="#fnref:p479-2" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p480-1">
+<p>fifty.’</p>
+<p>The mistake is easily accounted for, by remembering how very similar the word panchasat is to panchasat, there being but the difference of a long and short vowel between them. 289. The words &lt; flowers, roots, and fruits,’ have been omitted in the translation, and should have followed the words ‘ wood or clay.’ 299. In opposition to the dictum of the lawgiver, I feel happy in borrowing a note of Mr. Colebrooke’s on this very verse.&#160;<a class="footnote-backref" href="#fnref:p480-1" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p480-2">
+<p>May I quote a maxim of. no less authority ? Setdparddhair anitdm pushpénapi ne tdd'yét ; strike not, even with a blossom, a wife guilty of a hundred faults.” Hindu Digest, Vol. II. p. 209. 359. Instead of « a man of the servile class,’ the text reads ‘(a man) nota brahmen.’</p>
+<p>The translator has followed Cutitca’s comment.</p>
+<p>375direct ‘or perform the offices of religion. By a reference to v. 18, Chap. IX. it will, be seen that women can have nothing to do with the offices of religion. See likewise v. 155, Chap. V. CHAP. IX. Verse 108. I am supported by Mr. Colebrooke’s authority in reading the first hemistich of this verse,&#160;<a class="footnote-backref" href="#fnref:p480-2" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p481-1">
+<p>As a father</p>
+<p>, should support his sons, so let the first-born support his younger brothers,’</p>
+<p>Mr. Colebrooke thinks that Sir William Jones must have read pitaiva instead of pitéva. 242, The translator has followed the commentator, in reading&#160;<a class="footnote-backref" href="#fnref:p481-1" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p481-2">
+<p>shall be corporally or even capitally punished, according to .circumstances.’</p>
+<p>‘The original simply decrees banishment as the punishment of the crime specified in the preceding verses.</p>
+<p>CHAP. Verse 25. The bhdsa is explained to be a vulture, and not a kite, by Mr. Wilson. 49. The colour sydva has been before rendered</p>
+<p>&lt;‘ black-yellow’ by the translator in v. 153, Chap. III.: here he simply translates it ‘black.?</p>
+<p>It is a matter of little or no consequence, but the</p>
+<p>In Menv it is only emcolour is generally interpreted brown. ployed to describe the teeth. 90. Instead of ‘ this is no expiation,’, the original reads expiation is decreed,’ &amp;c.</p>
+<p>136. It infamous actions.’ 260. The mss. state that the sinner should plunge ‘ thrice a day,’ and not ‘ twice a day,’ as perhaps-was in Sir William Jones’s copy, which he seems to have followed. CHAP. XII. The variations from the text in this chapter of the translator’s version consist more in amplifications, owing to the translator having followed the comment, and not so much in any verbal differences. It will be evident, therefore, that no notice could be given of them that would not have swelled these remarks beyond the space they were intended to occupy. It will be sufficient for the mere English reader to know, that the general sense of the original has been faithfully rendered by the translator. THE END. LONDON: PRINTED BY COX AND [Skt.] GREAT QUEEN STREET.&#160;<a class="footnote-backref" href="#fnref:p481-2" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="general-note.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: GENERAL NOTE">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+GENERAL NOTE
+</div>
+</div>
+</a>
+<a href="errata.html" class="md-footer__link md-footer__link--next" aria-label="Next: ERRATA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+ERRATA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

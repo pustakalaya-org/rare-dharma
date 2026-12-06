@@ -1,0 +1,1132 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-atmadharma-text/atma-dharma.html">
+<link rel="prev" href="preface.html">
+<link rel="next" href="part-ii.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=0342bceaf1"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. ATMA-DHARMA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#part-i" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. ATMA-DHARMA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Selections from ATMA DHARMA (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="selections-from-atma-dharma.html" class="md-nav__link">
+<span class="md-ellipsis">
+SELECTIONS FROM ATMA-DHARMA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. ATMA-DHARMA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="atma-dharma.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. ATMA-DHARMA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#part-i" class="md-nav__link">
+<span class="md-ellipsis">
+PART I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#11-atma-dharma" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 ATMA-DHARMA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="part-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+PART II
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#part-i" class="md-nav__link">
+<span class="md-ellipsis">
+PART I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#11-atma-dharma" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 ATMA-DHARMA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-atma-dharma">Chapter 1: ATMA-DHARMA<a class="headerlink" href="#chapter-1-atma-dharma" title="Permanent link">&para;</a></h1>
+<h2 id="part-i">PART I<a class="headerlink" href="#part-i" title="Permanent link">&para;</a></h2>
+<p>SELECTIONS AND MUSINGS. ATMA-DHARMA at—even</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0006.jpg" alt="Page 6 of the scan: a picture, a plate or a page with little text." loading="lazy" width="578" height="858">
+<figcaption><strong>Scan page 6.</strong> Page 6 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0007.jpg" alt="Page 7 of the scan: a picture, a plate or a page with little text." loading="lazy" width="560" height="838">
+<figcaption><strong>Scan page 7.</strong> Page 7 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 6–7 of the <a href="https://archive.org/details/AtmaDharma">original scan</a>.</em></p>
+<h2 id="11-atma-dharma">1.1 ATMA-DHARMA<a class="headerlink" href="#11-atma-dharma" title="Permanent link">&para;</a></h2>
+<p>Whomsoever we might at our look own selves if we like—it is apparent that every one and misery</p>
+<p>' and happiness* abhors pain likes craving always is that we and peace.</p>
+<p>The inner should have no bodily pain or mental trouble-—aillazinessr-also weakness of every ment, lassitude, kind"should keep away from physical, body, the which should always remain fit, healthy, strong, and</p>
+<p>(one wants his mind to be</p>
+<p>Similarly, no energetic. troubled with worry, grief, pain, or dieanxiety, turbance of any kind mental</p>
+<p>; but every</p>
+<p>. one loves keenness and serenity, cheerfulness, intellectual strength ef will.</p>
+<p>We all oiir internal atmosphere alBOt’wish that should not be afieeted by passions, such as angerf</p>
+<p>* Cf. “This soul is always afraid of pain and longs for happiness ; for this reason, I shall also impart the lesson which shall pain and lead to happiness.”—Afmanushasana, .by destroy Onnahhadra Swami., t Cf. “ Anger leads one to do, harm to one’s 'father, mother, friends, etc., and ill to one's /well-wishers; it is destructive of bodily health as well as of the resolutions formed..</p>
+<p>Anger and the like, which disturb mental serenity, destroy ruin bodily health and, generally, thoughtfulness,</p>
+<p>; but we desire produce a feeling of misery and pain equanimity and thoughtfulness that tranquillity, should become the chief attributes of our souls and or causes that there, shduld</p>
+<p>•, arise no- such .cause which might rob our minds of peace and replace it jy^th disquietude.</p>
+<p>Therefore, if we reflect on the matter, no one can deny that he .desires peace, and happiness. Whether we consider the case of a king or a beggar, a wise man or a fool,, an! ascetic or a householder (layman), of a healthy or of one suffering from, ill.</p>
+<p>.person</p>
+<p>‘ disease—they health and for .happiness all, long every, moment -of</p>
+<p>Similarly,, whether their life..</p>
+<p>hail from some one belong</p>
+<p>India distant</p>
+<p>China, and e.g.y Germany,</p>
+<p>(the like, whether land, one be handsome, ugly,, whether one.,possess white, whether, dark complexion, or yellow, or one be horn in a high family, or in one that is low, whether one imbibe the</p>
+<p>-Jaina -or Hindu, faith<sup id="fnref:p9-1"><a class="footnote-ref" href="#fn:p9-1">1</a></sup></p>
+<p>If we now turn away from humanity to look birds and the .like, it will be observed animals,'</p>
+<p>; none that they also desire peace arid happiness of them heat and hunger, likes excessive thirst, harsh speech and cold, health ill-treatment, ill nor animal is there regards himself that happy when worry trouble,- pain, distress, liked by any one</p>
+<p>Fear and worry are not grief.</p>
+<p>It may be that the animals not able are either. to express their feelings to "us on account their to, speak but peace inability is certain that</p>
+<p>- human and joy are as dear to them as they are to beings.</p>
+<p>Even petty small to be that are too insects easily visible, feel happy when to themselves.</p>
+<p>left that when one disis a matter of observation turbs one of these tiny creatures with one’s finger, . it runs about here and there, in evident distress. .This shows then agitated with a sense that</p>
+<p>We also observe of danger for its tiny life.</p>
+<p>' that accompanied by the peace</p>
+<p>. cessation fear arid tranquillity on and part of the the insect, to infer from this that</p>
+<p>1 it is .comparaare entitled</p>
+<p>. now happier undisturbed.</p>
+<p>, that it - is tively left The is that fear, anger other such pasfact arid</p>
+<p>« even misery causes operate' as sions the low stand those the that scale case'</p>
+<p>the greater the influence of these that life the the* unhappiness for passions,</p>
+<p>, the ^ .greater living being concerned and vice versa. .,The case with plants is not much different. has now been demonstrated scientifically that they'</p>
+<p>The great Indian scienendowed*, with are life.</p>
+<p>Bose,.has transtist;, Prof. Sir ,J. G.</p>
+<p>successfully</p>
+<p>, trees from . one place to another by planted large anaesthetics. This shows that the use of suitable to shock and susceptible and sensitive are trees</p>
+<p>, affected by it, some even dying of are adversely</p>
+<p>The, fact:,is that even the vegetable kingdom</p>
+<p>&gt; furnish an does not exception the rule that dislike and and beings dread living pain, like peace and happiness.</p>
+<p>Introspection reveals the that passions fact the like—rob anger, worry and us of our greed, mental peace and tranquillity which are regained as become</p>
+<p>Our soon, as passions quiescent.</p>
+<p>,thei thoughts and language are also affected by our mood6, happiness accompanying purer emotions alone.</p>
+<p>, What is happiness then ?</p>
+<p>The very attribute of</p>
+<p>It can be. nothing else.</p>
+<p>If you ponder one's soul {•* over this, you will find happiness to have its abode in your very self, and not outside you.</p>
+<p>Later what wonderful</p>
+<p>, shall see powers the soul is, invested with it must be</p>
+<p>; but clear every one, that we are not mere automatons of clay or of .some unconscious because we material, exercise the, functions, of knowing,, underperceiving, desiring,.,because^we standing, thinking and are</p>
+<p>1 the sway of passions and subject emotions, because we are capable of showing forgiveness, hustraightforwardness and contentment, and, mility, lastly, because we are liable' to. experience pleasure and pain.</p>
+<p>. This .very soul of ours, which is endowed with all these attributes, is also the repository of happiness and peace</p>
+<p>If you will ponder oyer, the</p>
+<p>, matter, /you will soon realize that the pleasure resulting, fromt such dress, agreeable, company, things as food, trayel, drama, feminine society and the.like, is, *,in reality purely imaginary on the part of the soul.',; For this is, called imaginary or par&amp;dhin (dependreason, it man ent upon things)/, Whatever external will give him regards as. the- source of pleasure and whatever as the -source of pain will pleasure, cause him pain.</p>
+<p>For this very reason the pleasures</p>
+<p>These are our mental- products.</p>
+<p>the ‘.world they are dependent upon paradhin, because are with things our,, association that are desirable<sup id="fnref:p12-1"><a class="footnote-ref" href="#fn:p12-1">2</a></sup></p>
+<p>suppose a certain’ man is the illustrate point,</p>
+<p>T of "milt, very 'fond a certain other person while it whole-heartedly;</p>
+<p>suppose</p>
+<p>‘further that detests these/ men</p>
+<p>• that.they have to‘live are so, situated</p>
+<p>1 certain' period, of “ time. on, milk for a</p>
+<p>- It is obvious that tKelBrst man would be very happy those very circumstances' which will be utterly distasteful to the happiness second.-, ‘Milk, - then, neither nor misery in itself but only the external cause which gives rise to</p>
+<p>‘different lands of experiences pain</p>
+<p>* pleasure ‘.4nd individuals, in* different</p>
+<p>! their desires and according own* individual temperaments. The same is the case with the other world ourselves, whether objects the outside we’ enjoy them through the sense of taste, or touch, or any other.</p>
+<p>Mind, too, plays a very important in' our 'personal joys and part sorrows.</p>
+<p>If I re-a certain, person as my enemy and would garded like to see him ruined, it would cause me no little find him prosper mental pain and flourish. t ,f « Tfcg happiness that transcends the senses and springs from fcho soul's own .being itself, is such as cannot be compared with anything else in the world.</p>
+<p>It is beyond the mental reach of the ignorant, it is the giver of eternal indeslife, tructible, nnabating, free from the impurities of private loves and hatreds it Is nob accompanied by senility or disease it does not lead to further transmigration, nor involve the idea of dependence on any external object</p>
+<p>; it is without an end, without trouble, and, because it originates in one’s own self, also, qjsta</p>
+<p>( indestructible</p>
+<p>Ibid. Worry, and</p>
+<p>• the peevishness like are jealousy, indications of intense mental pain and disquietude which cannot appertain to the said soul. They all have their origin in</p>
+<p>• mind, and the are, in some form or other, connected with our individual desires.</p>
+<p>Deception also leads to mental agitation when it fails to secure its</p>
+<p>. and the same end,</p>
+<p>The happiness which is the case greed.</p>
+<p>with, temporarily experienced when deceit is successfully practised or when pelf is amassed, is also the product</p>
+<p>All these forms of happiness of imagination.</p>
+<p>are unreal because they depend on the acquisition, pre-servation, or destruction ofthings external to .one’s own self, and because the. very existence and conditions* of existence of such are not within</p>
+<p>- things one’B control. Suppose a mands very fond of his wife and loves her with all his heart ,: he will, no doubt,</p>
+<p>- in her company experience great happiness</p>
+<p>; but ' since the conditions Of her life are beyond his control, his,happiness is liable to be marred by her, infidelity^ ill-health,, death and the like.,</p>
+<p>This is tantamount is,- pdradhin, saying -that his -happiness!</p>
+<p>1 -being of depends not on himself but on the tothers), and is, therefore, more imaginary than real*.;</p>
+<p>This unreal happiness never yields satisfaction55<sup id="fnref:p14-1"><a class="footnote-ref" href="#fn:p14-1">3</a></sup></p>
+<p>for ho sooner de one desire gratified to any one-; than i there arises another in the mind;</p>
+<p>This goes with the result that when the on; throughout life, rimpaired by senescence, senses</p>
+<p>.are disease, and can jtno longer</p>
+<p>&gt; extract pleasures from their welcomed happy surroundings,</p>
+<p>, death of an termination the misery existence that sees nought but the embitterment of dissatisfaction, and disappointment before it.</p>
+<p>* formB of happiness being found rjThe usual to be unreal and false, the question</p>
+<p>\: what is arises real happiness?</p>
+<p>- question being raised, it must be pointed</p>
+<p>This is an attribute or property of out that -happiness</p>
+<p>. soul, and the that peace, is present in it by too, matter natures daily observation that whenthe mind is strongly agitated by anger, one</p>
+<p>1 with</p>
+<p>{unhappy, the whole body shaking and feels the .features with but when the distorted fury; passion subsides the disappears and one agitation becomes directly conscious of a great relief as if jheavy</p>
+<p>- painful burden were off the soul.</p>
+<p>lifted is not appeased -with fuel nor an ocean with the thousand streams that pour into it, so is the wandering soul not gratified withthe pleasures of the</p>
+<p>The pursuit ofsensous senses. luBt leads to ruin, and is the cause of a lot of troubles</p>
+<p>; but there is neither ruination nor trouble in the enjoyment of the true happiness appertaining to one’s bwn 'self, intelligently enjoyed,”—Sivaltoti.</p>
+<p>' same way, when the mind In the is possessed by.</p>
+<p>is robbed the soul pride;* greed, deceit, tranquillity and which are regained on the joy, the normal conditions. re-establishment</p>
+<p>.Fear, passion, grief, disguBt and the like are also causes of mind and pollute the one’s peace that destroy mental</p>
+<p>These atmosphere.</p>
+<p>conditions,- therefore, do not appertain to the soul, and are foreign to it.</p>
+<p>* belongs to the soul</p>
+<p>That happiness really will be fully realised by us if we reflect on the joy resulting from unselfish deeds of piety and philanthropy.</p>
+<p>1 good to others The</p>
+<p>• doing</p>
+<p>* joy that feel</p>
+<p>' own being.</p>
+<p>from within our</p>
+<p>This clearly arises shows happiness</p>
+<p>, that the</p>
+<p>- very, nature of the every one feels reason</p>
+<p>- that soul.</p>
+<p>for this happy when the desires and passions that deprive and of mental peace are</p>
+<p>' rendered serenity and. subdued. quiescent</p>
+<p>Dispassion, then, is the</p>
+<p>It will be seen that the hapharbinger of true joy. piness which is felt in the doing of good does not any kind of sensations—visual, tactile consist like—but arises altogether independently and the therefore, from within.</p>
+<p>the senses, -and,</p>
+<p>It' is say,* a mere product of not imaginary,</p>
+<p>-, that</p>
+<p>1 individual* mind, but ‘a real, genuine state of the our -being consciousness that directly felt by. the soul.</p>
+<p>show happiness</p>
+<p>All that this suffices property of i original attribute i the soul arise from and, pain substance.</p>
+<p>Grief causes external the soul, and,;</p>
+<p>for that reason, are 'temporary (extraneous of our</p>
+<p>,conditions life.</p>
+<p>to say, ofpain and it ,were otherwise, that misery were the attributes of life) then,they should have .arisen in</p>
+<p>- the in unselfish deeds ; since soul is a natural attribute of a thing always whatever</p>
+<p>.&lt; without a cause as- soon j arises the obstacle</p>
+<p>»way is- removed which from bars path.</p>
+<p>'its its Now, both pain and misery arise from extraneous causes which mayv be summed up under two general heads for- the sake* of</p>
+<p>,namely, brevity, the</p>
+<p>, with that which undesireablej and association</p>
+<p>,the’.- dissociation with what desireable and arise wheni we do not desiredi -iThey are left to that is, without the one or the other, or ourselves, both of the causes enumerated above,</p>
+<p>Indeed, far as physical pain is concerned, l it is the resultant physical processes chemical action between different substances and going on in the body, and not a spontaneelements ous' growth from withinthe body or the souL For the same, and other similar reasons, grief and all mental other conditions- of the unpleasant type foreign the nature are, -also of the soul which is endowed with happiness as its natural attribute, as is clear from the instances analysed above.</p>
+<p>How then, that this natural happiness is not always enjoyed by the', soul ?</p>
+<p>The answer to that our infatuations and the fact this consists have ignorance corrupted</p>
+<p>, our happiness, which has consequently become vitiated in quality.</p>
+<p>to which these.infatuations and ignorthe extent ance are destroyed our happiness natural becomes ours to be enjoyed by the</p>
+<p>Verily soul.</p>
+<p>experience' full perfect happiness the soul shall only when the its enjoyment that obstruct forced are completely destroyed.</p>
+<p>Such the nature happiness, which, of real without doubt, is an attribute of the soul.</p>
+<p>be now and evident .that peace joy will have to be brought out from within by attending to one’s own being, i.e. t the life.or soul.</p>
+<p>But it is necessary that we should know the real nature, that is to and properties the Bay, the attributes soul, before we can ever hope to realise' the bliss that</p>
+<p>1 For just is our birthright or heritage, so to speak. as the mere knowledge of the word “ mango ” is not tantamount to the enjoyment of the sweet "relish of the enjoyment of our real innot fruit, so the formulation of the the obtainable born joy if we 'wish to point word “soul.”’</p>
+<p>‘The is&gt; that<sup id="fnref:p18-1"><a class="footnote-ref" href="#fn:p18-1">4</a></sup> apply our minct this ,unique substance or to; feel</p>
+<p>1 which’ -is</p>
+<p>. fountain-</p>
+<p>. termed, the -'isoul, the thing,</p>
+<p>',. Do we</p>
+<p>, hot put' our lips in</p>
+<p>. happiness. spring' of contact with a mahgo' fruit tO'enjoy its taste ?'. Just</p>
+<p>- If you would 'experience the so • with-' ''the- •soul</p>
+<p>1 of ‘the. Immortals, then you must, delight,i and 'bliss</p>
+<p>L place yourself, &gt;in your contact with soul; first &lt;</p>
+<p>* flips i’of ' attention you should extract the with the sweet nectar of joy from the divine life-giving fruit.</p>
+<p>But/ in order to</p>
+<p>- experience the true joy that soul, we must know how to distininherent in the</p>
+<p>This the world. guish it from-'- other things</p>
+<p>.that vwe should know some distinguishing means .feature that shall unmistakeably0 point to the soul. 'm. Now; .such a. distinguishing feature of souls that, wherever you come consciousness across consciousness—the power experience different through the kinds of . sensations thought, senses, .memory;</p>
+<p>emotional inference, willing, activity, passions and the like— there yon may -safely pre-</p>
+<p>„ u There are two kinds of ajfva (non-living) substance that^which is endowed with, sensible qualities—colour, smell and the like -namely* matter, and which that is devoid of such qualities e, gn space.</p>
+<p>For this reason the quality of being amurtiktx tdevoid of sensible qualities) is not regarded as a distinguishing feature of</p>
+<p>The wise souh should always regard distinguishing mark of souls, consciousness the it is not found for in anything else and is always present in them in some form or other.”—The Samuyasaru Kalashaf by Amtita Chandra.</p>
+<p>The substance Slime the presence o£ soul. thing' which is the abode of consciousness the always in sub-soul inhere for attributes itself, stances* and cannot exist independently of them.</p>
+<p>How many kinds of substances arb there in the universe?</p>
+<p>Jivaf the substance of</p>
+<p>(Life or</p>
+<p>Life) is, of course, one, with its special property or attriit, we</p>
+<p>Apart from bute consciousness.</p>
+<p>also another substance which is not endowed perceive</p>
+<p>‘ possesses which with consciousness' but sensible sound and properties—touch, colour, smell, taste. Any substance by one can directly perceive this things—pen,<sup id="fnref:p20-1"><a class="footnote-ref" href="#fn:p20-1">5</a></sup><sup id="fnref:p20-2"><a class="footnote-ref" href="#fn:p20-2">6</a></sup><sup id="fnref:p20-3"><a class="footnote-ref" href="#fn:p20-3">7</a></sup><sup id="fnref:p20-4"><a class="footnote-ref" href="#fn:p20-4">8</a></sup> and endowed</p>
+<p>This gives t with sensible properties. ns our second substance, which is termed pudgala (matter).</p>
+<p>Now, four kinds of changes taking</p>
+<p>,we observe bodies,,namely, changes of place, place in different ' changes of condition, and changes of movement and-</p>
+<p>A thing is nowhere and stationariness or. rest.</p>
+<p>is called a change of again at another place this</p>
+<p>,A thing may be now unripe and then ripe place.</p>
+<p>thing is now in is change condition. this motion,, and again comes to rest, or it may be now stationary and motion:, these are</p>
+<p>'later of movement and stationariness, known aB changes</p>
+<p>But changes cannot since these respectively. brought about except with the aid of certain helpful causeB, we muBtpresume the existence of these causes</p>
+<p>We thusbave Space as the as separate substances.</p>
+<p>changes of helpful cause place ; Time, as that of changes of condition ; and two kinds of ether for the remaining two kinds of changes.</p>
+<p>These six spbBtances are known as jiva, pudgala, dharmcc,</p>
+<p>The jiva ° is to be disadharma, It&amp;la snd^dk&amp;sha.<sup id="fnref:p21-1"><a class="footnote-ref" href="#fn:p21-1">9</a></sup> tinguished from the remaining five substances by its special attribute' of consciousness. Our bodies, bodily organs and limbs—hands, feet; heart, spleen and the' like^-our rpassions, emotions; loves and hatreds, our</p>
+<p>1 very organ thoughts and words, even our the' thought, namely, mind, and its chief vehicle instrument, the physical brain, all comthese are posed unconscious and matter, that are, for different from our real self whose reason, peculiar - characteristic is consciousness.</p>
+<p>With</p>
+<p>* the soul is respect to our infatuations white like which crystal reflects all colours, but is- different from them.</p>
+<p>These modifications arise in the soul from its union with matter, because , changes of function are inconceivable without the of an intervention its own external cause. nature, the soul the subject pure perfect knowledge, and may be likened to a light that is pure and undefiled by absolutely any kind</p>
+<p>There is no relationship' between m© and blood</p>
+<p>The faculty which perceives infatuation.</p>
+<p>and knows, that<sup id="fnref:p22-1"><a class="footnote-ref" href="#fn:p22-1">10</a></sup><sup id="fnref:p22-2"><a class="footnote-ref" href="#fn:p22-2">11</a></sup> shadow</p>
+<p>\: .For this reason, it sliade .whatsoever.</p>
+<p>fpr-</p>
+<p>. Baramfitman , /called i P.arabrahmam (God),</p>
+<p>(the Supreme Soul)’, and the like./</p>
+<p>. subject'of knowledge . In addition to -being.the and blissful, by nature, the. soul is also immortal,</p>
+<p>. a substance by itself, and ‘because because, only forms and modes of substances but never, the' 3ubstances themselves, destroyed.</p>
+<p>are liable to soul passes on from Being .immortal, -the life life, -taking birtliB, in different bodies, according to its, harmful successively. The sizes of the numerous todies which it organises for itself in the course of its -transmigration, no doubt, vary from time sopl is endowed unique time but the with the and contraction which enproperty expansion vof ables it now to be ensouled in the body of an ant again in that of elephant.</p>
+<p>It is evident a-nd whole</p>
+<p>#;the soul that l^ody, since otherits fills wise it would be impossible tor it to feel pleasure or its bodily limbs and pain in those of parts where it was not ; and it is also evident that the body has its own during its not constant size of growth. These two facts taken together suffice to show, that, the soul expands with its body as it grows during</p>
+<p>According childhood.</p>
+<p>the ancient</p>
+<p>- rishis, the may expand soul whole the universe, fill without leaving its physical body.- this proor power perty the soul which- explains the phenomena occurring mysterious at' the closing certain, cases, when the soul of moments o£ life the .dying man is known and</p>
+<p>, have observed to conveyed an intimation of* its impending, death to those dear and near to it at a distance of thousands have</p>
+<p>These .phenomena baffled the miles. modem investigator who .is mostly ignorant of the soul’s special attributes and' powers</p>
+<p>; but the ancients knew that the ego had the power to annihilate distance and could expand out even without leaving its physical body to reach the remotest part of the expanding outwards without soul universe.</p>
+<p>body , leaving physical perform said its -samudghata^</p>
+<p>Every</p>
+<p>The soul an,’ individual itself. supposition that, there is only, one soul in existence is contradictedby facts of observation.</p>
+<p>Knowledge and experience demonstrate to a certainty this there be, only one soul in common between a for if how and teacher his pupil, account for their relationship ? As for experience, suppose there are a hundred .men present at' a feast of whom, ten are attending upon /.the reBtwho are partaking,, of kinds of obvious, that different delicacies. each and every ,ohe of these only relishes the, inOTsei that he eats</p>
+<p>, himself, and has no idea .of the taste -of what the -others eat.</p>
+<p>And, so far as .those who<sup id="fnref:p24-1"><a class="footnote-ref" href="#fn:p24-1">12</a></sup></p>
+<p>the food/ though ;they experience of the taste of might he longing to enjoy it.</p>
+<p>- All this shows that the being of every soul is self-contained and quite of any independent being the other soul existence.</p>
+<p>The error of those who propound the doctrine of there being only one soul in existence is due to their failure to distinguish between a genus or class and the individuals that are included in it.</p>
+<p>Their error is exactly like that which we should commit were we to confound manhood with humanity, t.e., human</p>
+<p>It is true that with respect to manhood beings.</p>
+<p>all human beings and that existence are, alike, common all; but manhood and existence' are, purely mental abstractions invented for facility of human discourse and not concrete realities or things. There never, was such a thing as manhood in nature which could belaid to have subsequently given birth to have</p>
+<p>- been split</p>
+<p>' individuals.</p>
+<p>into, Nor shall the individuals be ever- rolled up into</p>
+<p>' any time; in</p>
+<p>The their species the future.</p>
+<p>(is that manhood and existence are but qualities fact</p>
+<p>% individuals and have ho found ii common among existence independently of them.</p>
+<p>Qualities are either general</p>
+<p>The.</p>
+<p>special: general qualities are those found that are .common in all the six substances, while the special to some specific Bubstance, but not , ones appertain</p>
+<p>The soul is also endowed with both to' any other.</p>
+<p>The :six general qualities these,kinds of qualities.</p>
+<p>- it enjoys in common with matter and other which</p>
+<p>\: existence, function, knowexisting substances are ability, form and the attribute of being the abode</p>
+<p>1 accidents or states.</p>
+<p>To these is to be of changing .added the general property which maintains *all in their own nature and prevents their substances becoming one</p>
+<p>This transformed another.</p>
+<p>into may be non-transformthe attribute called the soul are</p>
+<p>.The special qualities ability.</p>
+<p>faith and conduct, since .consciousness, joy, will, none of them is found in any substance.</p>
+<p>other</p>
+<p>- every thing else with Every soul is independent of qualities, which is tantamount reference to these it has them all within its own self saying, that its own and has not to seek them being.</p>
+<p>outside to be ex- Neither supply the thereof liable hausted, because a substance and its attributes are eternal and inseparable t from one another, though<sup id="fnref:p26-1"><a class="footnote-ref" href="#fn:p26-1">13</a></sup> subject to the fluctuations or -changes</p>
+<p>,of accidents? i.e.; modes.</p>
+<p>Accid&amp;nts two</p>
+<p>,kinds, namely, svakh&amp;vik</p>
+<p>. are (natural) tmd-vibhdvik</p>
+<p>- Natural acci-</p>
+<p>(extraneous). dents imply the changes of modes that take place in a substance without the of any intervention</p>
+<p>The vibhavik accidents agent -* or external</p>
+<p>. cause. arise in compounds where" two or moTe substances or things state of combination are existing -in a</p>
+<p>, the two concerned.</p>
+<p>. .The difference, between types while the sodbhdvih, changes imply no loss, is that limitation or curtailment of</p>
+<p>; the natural attributes,</p>
+<p>1 always associated of a .'substabce, the vibhdvik are with</p>
+<p>, the idea qualitative deterioration</p>
+<p>Vibhdvijc. modes only occur in 60uls,*and change.</p>
+<p>Our hut,, not- in any matter, other substance. passions,; emotions, likes, dislikes, loves, hatreds, ' thoughts, desires, longings, feelings, sensations, and the like^are all vibhavik in nature.</p>
+<p>They are not to,' be- found in a pure soul, and arise by virtue' of with association</p>
+<p>The’</p>
+<p>innumerable matter. its • changes form which matter</p>
+<p>‘undergoes at different times are, similarly,’ all vibhavik modes different kinds of atoms, arising from their</p>
+<p>, the ever-renewing, and ever-varied combinations' groupings.</p>
+<p>It must</p>
+<p>, now obvious that the soul different from the modes vihhavih 'accidents which occur self-contained, from self-dependent matter substance, different and</p>
+<p>- existing com-</p>
+<p>, other all</p>
+<p>.substances. bination with matter, kinds is, subject all of passions, emotions, thoughts, longings feelings, and birth and physical death desires, also a reality endowed with perfection otherwise in knowledge, happiness, energy, faith, immortality and purity of conduct, as Jainism, clearly</p>
+<p>, points</p>
+<p>Because its innumerable natural perfecout. tions and its divine excellence with especially respect to knowledge, which its completeness implies nothing short of full perfect omniscience, and to its pure inborn joy that is unchanging and unabating, as well as unexcelled in the three worlds, divine and Godly is because of these attributes residing within it that it is termed Paramdt-</p>
+<p>Parainprablm, Bhagwan and man,</p>
+<p>Parameshvara, of which terms are expressive of our the like,' all and</p>
+<p>God- .most exalted conceptions</p>
+<p>Divinity hood.</p>
+<p>.Our shortcomings, errors, defects, disbeliefs, wrongful actions, ignorance and sins are due to the impure our which are being condition of souls constantly, corrupted and defiled by the pernicious association with and the influence of matter, subtle compound resulting from the union of soul and. matter^ is known as- the kdrana spirit aarmana; sarira {karmic body), and , tcausaL) or a very fine, invisible ethereal' fabric underlying the</p>
+<p>1 this" inner gross physical body ;of matter^ vestment ethereal the soul which- is the 'source</p>
+<p>1 and</p>
+<p>‘ are ;oi&lt; our</p>
+<p>• for through troubles, in', it developed</p>
+<p>* powerful forces -of evil-which rob those ’ us of our exalted divine attributed and our curtail - godly</p>
+<p>These*' powers, however, are never powers.' destroyed, though' their suspension is more less .complete; - according to the quality and quantity of the power-robbing union material actually with the 'soul.*</p>
+<p>As.gold' always remains pure gold, ' notwithstanding that it' may be embedded within of- mud at; thick coating the soul never •actually deprived- of its natural attributes, however much it might be loaded with impurities.</p>
+<p>And as a- white discoloured by the cloth been that&gt;-has contactofdirt always regains spotless purity its</p>
+<p>, washing; * so does the soul attain to its inborn glory the momeht'it is the unholy material rid filth adhering to it on account of its evil karmas. ' iThefwiBe always know the soul to be distinct and, separate from and matter from the modifications: due to the influence</p>
+<p>As the matter. . expert eye at a glance recognises the precious gem • even in its unhewn crude state who so does he with •gifted discrimination, distinguish the living divinity even when lying buried beneath deposits</p>
+<p>He knows that of accumulated filth and rubbish. the natural divine attributes the</p>
+<p>' soul are</p>
+<p>, from its being, and; only need careful inseparable</p>
+<p>The main , guidance to be developed into perfection.</p>
+<p>to acquire a thing is desire for, self-knowledge, that is* to say, a longing, for, the direct realization</p>
+<p>. knowledge and the soul the repository -of</p>
+<p>One must evolve out a‘. strong .unshakable bliss. ” faith virtues of the soul towards that end.</p>
+<p>the - And the faith to be acquired -should be' grounded possible, though the word of on reason as. far- as acquiesced</p>
+<p>Teacher,</p>
+<p>. fully</p>
+<p>. qualified</p>
+<p>Those who would for a</p>
+<p>„ also retire little while every. day to meditate on the virtues of the and directly perceive glorious nature soul its speedily reach the. certainty of its being, different from all its passions and emotions and a- .perfectembodiment of knowledge and bliss.</p>
+<p>Meditation leads to the strengthening of faith.</p>
+<p>directly perceived but If the soul’s being be once,<sup id="fnref:p30-1"><a class="footnote-ref" href="#fn:p30-1">14</a></sup><sup id="fnref:p30-2"><a class="footnote-ref" href="#fn:p30-2">15</a></sup> compared with which all' that. 'the senses* of -man can produce in the; shape of a' pleaslirable- feeling</p>
+<p>'• This' 'will; is absolutely worthless arid insipid.</p>
+<p>its own pure its turn,* induce" the will to cling in due self with- greater tenacity^ and, finally, also, in. .the* perfection .course of time, establish-: it Knowledge and Bliss.- ' V* - meditation, habit' of</p>
+<p>To'' acquire*, the.</p>
+<p>of men who are</p>
+<p>-to 'court' the .company necessary and interested in the investigation of the soul, boohs that deal with</p>
+<p>, the subject of self-realisation. But more important than these the cultivation, of the habit of thinking for one self and of applying • the mind to feel the ‘being of the soul directly by au</p>
+<p>• The place for meditation should . effort of one’s will'. -be a.q’uiet retreat— a forest, a garden, the top of a mountain, a unoccupied house, and the cave, - like—where there is no danger of interruption by women, -children, and which animals, not</p>
+<p>‘ extremes '..exposed to danger, nor characterised by of heat and</p>
+<p>Such a place cold.</p>
+<p>is. necessary for sustained mental concentration and, it is the mental . .‘concentration that is to be developed.</p>
+<p>time, any moment for suitable for rheditation when the mind can be concentrated</p>
+<p>Those who are best qualified •with .ease.</p>
+<p>speak on the however, recommend subject, the three of morning, noon and evening as the most periods</p>
+<p>Tlie beBt time for medisuitable for the’ purpose.</p>
+<p>.two hours in tation, no doubt; is the period of the' early morning before sunrise,</p>
+<p>Thfe posture for meditation should be such as is'</p>
+<p>steadiness and ease -and calculated afford</p>
+<p>The lethargy and prevent somnolence* postures that are specially' suitable fof the purpose are the two which are characteristic of the images of Holy Tirthamkaras a .Jaina</p>
+<p>Temple.</p>
+<p>Ofthefee the</p>
+<p>1 pndmtisana and the</p>
+<p>'is known sitting ptisture standing one as Ithargdsana.</p>
+<p>It is not necessary to practise retention of breath or'any' special exercises is needed being „ for breathing (prav&amp;y&amp;ma), all that that? breath should flow hot’ violently or spasniodismoothly and evenly,' which /cally, but gently, when' the 'xnind becomes .absorbed always; does</p>
+<p>The'bodily distortions, meditation dispassionately.’ known</p>
+<p>Hatha yoga, are als'6’ tb be rejected being 'necessary for meditation. not’</p>
+<p>is'*’ to be' remembered and not posture that meditation is what is to be practised.</p>
+<p>Hence, it-is permissible asdna' (posture) also when to change the prescribed found to beirksoine or inconvenient. Of course, the body is not to be employed in any other way while performing’ meditation;</p>
+<p>With respect to the part ‘to' be played,by speech; or language,, only such text, sacred'formulas; recitations or words be recited</p>
+<p>Or uttered as are are to</p>
+<p>Certainly, one should not meditation. helpful in</p>
+<p>When with another at hold converse the time. reciting aloud, you should be careful mot to be too louddo interfere with the meditations of others, if any happen t in your vicinity.</p>
+<p>to be whatevergrasped and you read or recite is not intelligently it means only a understood by you, waste of valuable tinie. ,,The mind should be withdrawn from all other pursuits and occupations and applied with determination the acquisition self-knowledge. But the mind is a very fickle thing</p>
+<p>; its very nature</p>
+<p>One vacillation and unsteadiness. foredooms it to be distressed when it should not suffer oneself to its pranks or goes off begins to play after undesir-</p>
+<p>If you remain cheerful at the time and able things. maintain towards attitude of indifference the subjects which it upon, it will soon alights cease</p>
+<p>In this way, to play the equanitruant.</p>
+<p>serenity, obtained and mity and mental equipoise will be meditation itself will become easy.</p>
+<p>The physical body, too, is not to be ignored or. neglected by the aspirant for progress.</p>
+<p>spiritual It must ever be kept attuned to vitality and health.</p>
+<p>indolent, unwieldy, cumbersome body holy communion the practising obstacle between the mind and the is one</p>
+<p>Neither soul.</p>
+<p>with cough, or any asthma afflicted fever, other disquieting disease ,a lesser hindrance to the fixing</p>
+<p>The object of attention on the being of the soul.</p>
+<p>to become engaged not merely of meditation</p>
+<p>. speculation, on in metaphysical the subject ,of the the inner meaning soul, but of Life by to realise &gt; directly feeling its pulsation in one's own self. Every movement, every breath every</p>
+<p>.tremour, this substance, must, therefore, be brought mysterious and minutely under direct personal observation</p>
+<p>But this can only be accomplished by analysed.</p>
+<p>fixed steadily upon the soul,' keeping the attention exclusive of every thing else. The mind is, however, it. will attend to anything but ;8o constituted that and even when deliberate the soul- if left to itself effort is made to bring itunder.some sort of control, loose on</p>
+<p>- to break very the inclinedfirst an excuse—bodily, discomfort, sensual shadow excitement and-, the like—that might present itself.- For this reason, the curbing of passions' and' d.esires and the mortifying and subjugation of the physical body are absolutely essential and have been prescribed as the necessary preliminary to meditasteps that intellectual tion.</p>
+<p>ratiocination riot acquisition, though not possible .without their is necessary if the quality of work their observance of knowledge is not to be even in that department rate- and low,- but third impossible that- it of Life- under direct bring the substance elusive .personal observation or to feel .and be benefited' by, v with an un-</p>
+<p>* except its powerful joyous vibrations, ruffled,* -undisturbed; dispassionate mind, associated” with a body ' that is healthy,* lithe, energetic and fully</p>
+<p>&lt; well-regulated' life ' with phre under</p>
+<p>• control. wholesome light food* is, therefore, absolutely neces-</p>
+<p>1 path. ” sary, if- real progress is to be made on the The use of* meat and wine forbidden, as they * tend' to disturb mental equanimity, excite the pas-</p>
+<p>“ threads ” and nervsidnsand coarsen those finer filamentB" which ous connect the soul with the mind/ preventing thereby the turning of attention inwards 'in the direction of the Self.</p>
+<p>So much</p>
+<p>' for helpful external causes</p>
+<p>’the inner, internal, or mental . meditation the causes • consist of ' certain thought-forms, which have been found to be highly useful as aids to self-realisation;</p>
+<p>these; a very simple form of mental exercise is to imagine a pure Effulgent Divinity, of a size slightly smaller than the physical body, a partless embodiment of pure pure intelligence, happiness and' peace residing within the outward</p>
+<p>This'’</p>
+<p>self. is to be visualised by closing the eyes and by fix-</p>
+<p>“ inside.” ing the attention on the</p>
+<p>If it is found necessary to employ words with reference this embodiment of pure knowledge and joy, it should - only be meditated upon with the aid of such words as are descriptive of the true nature of the soul</p>
+<p>, Paramdtman</p>
+<p>Sokairi, Arhan,</p>
+<p>Siddka</p>
+<p>(God),</p>
+<p>. The following sloka Niranjan (pure), and the like. will also he found to be highly helpful in this connection</p>
+<p>5lTft?T *TRT ^ one; lam free</p>
+<p>I am</p>
+<p>This is to the effect that from impurities ; I am divine</p>
+<p>I am pure</p>
+<p>; I am and of knowledge invested with the attributes outside me is not me perception;</p>
+<p>all else and</p>
+<p>In this way, the product of one liarmas. should meditate on one’s own the power self.</p>
+<p>meditation increases, a time comes when of steady there is a coalescence of the subject and object of contemplation, when he who</p>
+<p>. contemplates finds being whom he himself merged the contemplates upon</p>
+<p>; the apparent is absorbed in the Real. The lover and the beloved</p>
+<p>; become one ; the here devotee .now his God/ his oneness with realises This dissolution of the personal in the Real, of the</p>
+<p>- the as it might be termed, temporary in eternal, full of life and joy that those, who is a process have experienced its thrilling ecstasy, even for the have been “ filled ” with of a brief space second, is known as entering' into</p>
+<p>This is what life , and he who does so, perceives nothing necessarily</p>
+<p>1 Let the novice do but/ Life and 'Light* all round. this* daily' for 10 or 15. minutes in some quiet place, soon learn' what untold and unique and lie i will joy the knowers of the soul have enjoyed in the past and enjoy to-day.</p>
+<p>Another simple method of self-realisation is to a luminous effulgent imagine i^the* soul fluid body, which to be conceived as a the filling</p>
+<p>’ The soul might also be visualreceptacle br</p>
+<p>\: jar.</p>
+<p>the- mono-syllable &amp; of glowing’ ised in the region of the solar or the splendour,- located</p>
+<p>1 plexus .and shedding an effulgent radiance^ cardiac all round"from its seat in the body.</p>
+<p>f The following method is also recommended by<sup id="fnref:p37-1"><a class="footnote-ref" href="#fn:p37-1">16</a></sup><sup id="fnref:p37-2"><a class="footnote-ref" href="#fn:p37-2">17</a></sup><sup id="fnref:p37-3"><a class="footnote-ref" href="#fn:p37-3">18</a></sup> and t.be syallable, &amp;'!0m) or f</p>
+<p>(of sifi-r arhanta) on imagine, similarly, a black JotuB the pericarp eight petals in the, plexus of the.heart, and suspenddownwards above the. white ed face the lotus</p>
+<p>; how imagine flames of fire to emanate from navel or f in white the the centre -of. -the lotus,</p>
+<p>‘ whose eight burning and destroying the other one"</p>
+<p>represent the eight principal kinds petals karma which keep souk the tied ever-</p>
+<p>'the revolving wheel of transmigration; imagine also these flames of fife to spread all round till they cover the whole body-in the shape of a •triangle* consuming the inner subtle and the bodies from outer gross within and without -and reducing- them ashes. Imagine the also soul seated tranquillity and peace within the conflagration, while its bodies are being consumed and destroyed:</p>
+<p>Next imagine subside, and to be sucthiB great conflagration ceeded' by powerful winds which blow away the</p>
+<p>- the from ashes of</p>
+<p>These bodies the are soul. followed by downpours of water which wash off all that might still be there of the ashes adhering to the self.- ;Now, finally, imagine this purified</p>
+<p>Self as pure Divine free from all kinds of</p>
+<p>Effulgence, impurities and limitations and the worobject ship and veneration on the part excellent all beings, devas (angels) and men.</p>
+<p>"The method especially recommended fbr self-contemplation (with reference .to. recitation of mantras .(holy texts or</p>
+<p>, formulas) consists in. visualising inthe central region of the chest of a -white lotus of eight petals^dotted with* yello.w. spots, of which there</p>
+<p>. a row of .6 on each of the</p>
+<p>‘ 108,- distributed ‘.in are ;two rsides, right 'and left- of- every with petal the (remaining 12 placed in the centre in the form of a in the mind after a</p>
+<p>,,This. wpdl become fixed ping. Jittle practice. ,’Whenthis is done, the aspirant after iimmortality andjoy should recite some mantra, e.g.-y</p>
+<p>’’ " Arhdri Siddha” “ Soham,” “ Paramatmane •V. 0m namah” or any, other suitable one, 108 times, that is, .once on 'each yellow spot, contemplating himself all' ,the time as;a full and perfect embodiment of knowledge, and bliss and all other divine attributes. » We shall describe only one more method here' which consists in, imagining the universe as a huge ocean of the Living Essence, comprising an infinity each and perfect</p>
+<p>The</p>
+<p>! souls,</p>
+<p>»full itself.</p>
+<p>should imagine himself as one such perfect yogi soul in this all-pervading ocean of Life and joy.</p>
+<p>Thesbi are some the most helpful forms of holy contemplation which should be practised with 1 one-pointed mind.</p>
+<p>Should distractions occur, recourse is to be had to hymns, books, and the like, always remembering that any aid is welcome that' tends to strengthen the belief in the divinity the i soul. Amongst the books to be recommended for the purpose are to he mentioned the Paramdtma Prakasha, the Adhyatma</p>
+<p>Tarangini,the Atmdbodha, and"the like, of which are highly useful for all meditation.</p>
+<p>'Devotion is a(so a potent means for fixing the mind on one’s own</p>
+<p>‘ adoration</p>
+<p>The of those self. great souls -that have risen to the Eminence of 'perfection in Self-knowledge and Realisation, through images, deemed duly consecrated to be invested with the Godly attributes of their divine originals, is fully calculated to inspire'the worshipper’s mind</p>
+<p>" confidence and courage and to impress him with with the glorious nature of his own</p>
+<p>Just as soul.</p>
+<p>exhibited and the likeness of a great ’king comes the the homage and fealty of recipient during absence, on certain cerehis subjects, his monial occasions, images of those Holy so are the</p>
+<p>1 who Ones who have entered nirvana and are, for that reason, not lining with us now, fit and proper objects of devotion on our devotion part. the' Holy Ones, the devotee is led to recognize his own</p>
+<p>’ soul equal to</p>
+<p>Theirs, with respect to its natural properties and attributes, and soon evolves out a longing to become like Them.</p>
+<p>The are some of the principal above, briefly, means laid' down aim</p>
+<p>Their for self-realization. is always one—to place the soul in concord with its own inner</p>
+<p>As a bee resorts to various perfection. flowers for its drop of honey, so should the, seeker</p>
+<p>,bliss utilise them' all, according to his afte,r divine own temperament .and the heed of the. moment. The thing is to acquire a longing or passion for the Self, no, one who is not possessed :by a longing for for self-knowledge .is likely to seek out his own soul.</p>
+<p>only when he feels happy Ahd,</p>
+<p>,as. a ,-lover the true seeker with his' sweetheart, after and' bliss constantly engaged, 0 in the immortality contemplation of his- self.</p>
+<p>, It iB this longing for self-realization that is the most thing the universe</p>
+<p>; it is the auspicious harbinger of, the.highest the bestower perfection, ofthe .most exalted status and the source of the most</p>
+<p>And there i6 this great excellent and ecstatic joy. thing about it, that it is not confined to any caste, of men. community, or tribe</p>
+<p>It is as open to a as it is to one who</p>
+<p>, Europe, or resident</p>
+<p>Africa, belongs to Bh&amp;ratvarsha (India)</p>
+<p>is no there dis-</p>
+<p>; it may even be</p>
+<p>V&gt;r white with it of black tinction acquired by a sweeper.</p>
+<p>Not concerned with the of men, conventionalities tranquilartificial its lizing and purifying influence is directly felt by the<sup id="fnref:p41-1"><a class="footnote-ref" href="#fn:p41-1">19</a></sup> soul, whenever and wherever it arises in the heart.</p>
+<p>- and Good at the, merest contact, with evil- vanish the self; likes and dislikes disappear from the heart and fury of a battlefield, if one even din in the becomes .conscious of his true being for as much</p>
+<p>- No need to dwell fractional part of a second. the self-knowledge, when any further on the point ripens into a firm belief in the existence -of- the soul separate and distinct from body, the as that body is from the clothes in which it is clad; is the of all conceivable kinds, of good to him who source meditates on his own divine and being also</p>
+<p>The forms of meditation that .godly in every way. have been recommended by us, it is to be noticed-, are only helpful secondary causes to which.the mind for support when might cling wavering', or un-</p>
+<p>They are not needed when the soul can steady.</p>
+<p>directly and without recourse to any feel its being such mental device..</p>
+<p>on now<sup id="fnref:p42-1"><a class="footnote-ref" href="#fn:p42-1">20</a></sup><sup id="fnref:p42-2"><a class="footnote-ref" href="#fn:p42-2">21</a></sup><sup id="fnref:p42-3"><a class="footnote-ref" href="#fn:p42-3">22</a></sup><sup id="fnref:p42-4"><a class="footnote-ref" href="#fn:p42-4">23</a></sup> observed and daily brought into practice, before anyapproaching steadiness in meditation can be thing attained.</p>
+<p>•Mental and physical 'equilibrium is necessary as an accompanying cause meditation, if one’s desired kind of bear the intended efforts'; are fruit ; and attachment and aversion chief are the</p>
+<p>The beginner equilibrium. disturbers that proceed by eliminating attachshould, therefore, ment and aversion from his soul.</p>
+<p>To make areal-beginning, hatred is to be elimina-</p>
+<p>How is this to be accomplited from one’s life.</p>
+<p>service and mercy for all that is shed ?</p>
+<p>love, living,—for every form of life.</p>
+<p>One should be a well-beings, but a hater of name. wisher of all living * Serve all, injure none,’ should be the motto in lif4j.of the aspirantfor perfection.</p>
+<p>This is ahimsd, the true service of our fellow-beings, the giving of a full chance to every manifestation of life to develop it-</p>
+<p>Eimsa (injuring others), whether in sport, self. for food, trade, and the like, only spells ruination for</p>
+<p>“ I will have mercy its author and the victim both. and not sacrifice ”—is the noble message of every</p>
+<p>But if himsd, i.e., the taking of life, true Christos. is' cruel and calls for the exercise of mercy when practised as a sacrifice to a god or gods, should be ’otherwise when indulged in for any other, esmore pecially purpose?</p>
+<p>selfish, different if the destruction of life is condemned as language,</p>
+<p>' the name of one’s god once cruel when done a year or so, does it cease to he cruel when done in</p>
+<p>As Tolstoy one’s own name every day of- the year ? maintains “ if a man’s aspirations towards a rigliteoufc</p>
+<p>.if he' earnestly and sincerely life are seriouB. seeks a righteous life, his first; act' of abstinence will be abstinence from animal not food, because, passion’ produced of the mention the excitement</p>
+<p>’ its use is plainly immoral,- as it re-from such food, quires an act contrary to moral feeling i.e., killing —and is called forth only by greed.”-</p>
+<p>The shedding of blood is condemnable alike . in sport and trade, as well as for science and medicine. What-right have we to destroy innocent life, so that we ourselves might live ?</p>
+<p>The scuryival-of-the-fittest</p>
+<p>• Whoever conceived theory is a heartless -doctrine. itwas ndt a</p>
+<p>' It ignores the most scientist in truth.</p>
+<p>the soul, and does precious in nature", not</p>
+<p>, -thing account the undesirable ' consequences take, into that, result from disregard of the great fundamental, principle govering namely,- ahimsd life* parmo dharmali (ahimsd is the highest<sup id="fnref:p44-1"><a class="footnote-ref" href="#fn:p44-1">24</a></sup><sup id="fnref:p44-2"><a class="footnote-ref" href="#fn:p44-2">25</a></sup><sup id="fnref:p44-3"><a class="footnote-ref" href="#fn:p44-3">26</a></sup> To-day none there the chemical fact .*..Jwhich cati gainsay that the products of the vegetable kingdom contain all that is necessary for 6he fullest sustenance of human life/ is an unnatural food, and, Flesh therefore, tends to create functional disturbance</p>
+<p>Flesh-eating is one of the most serious causes of the diseases that carry off ninety-nine out of every hundred people that are born.”</p>
+<p>This the opinion</p>
+<p>Oldfield, D. C. L., M. A., M. R. 0, S., L. R; C. P.</p>
+<p>Dr. G. Sims Woodhead,</p>
+<p>Professor Pathology</p>
+<p>Cambridge</p>
+<p>University,</p>
+<p>(Jie also, holds,:—</p>
+<p>“Meat absolutely unnecessary for perfectly healthy . existence, and the best "work can be done on a "vegetarian</p>
+<p>Vegetarians have done a great deal in -a quiet -way to diet. make possible that simpler life for "which a great number of people are crying out very loudly without any deGnite idea of what they mean."</p>
+<p>who</p>
+<p>Those given up have meat, and also vegetarian menu taken have nothing but diet. “I have praise for a non-flesh abstained,” writes Mr. S. Saunders, in the Herald of the Golden Age, for July 1904, “ I have abstained from fish, flesh and fowl for 62 years, and I havd been observant of the rules of health.</p>
+<p>have never had, a headache, never been in bed a whole day from illness or suffered pain except from trivial</p>
+<p>'.acci-</p>
+<p>I have led a very happy, and dents.</p>
+<p>I hope somewhat useful life, and nov^i my 88th year I am .as light and lissom and as 'capable receiving new ;idea as Iwas agoj”</p>
+<p>This years sufficient to show that meat is not only not necessary as an article of- food, but positively harmful to health as well.</p>
+<p>As' for vivisection which is the perpetration of human . endless horrors in the name good and science, it is well to know the that ancients studied, their anatomy and physiology direct by</p>
+<p>The moderns have ternal concentration.</p>
+<p>yet remote learn the greatness their ancestors these sciences, but the powers of a yogi in the healing art have always been regarded astonishing by all who have had an opportunity observing</p>
+<p>But even were their manifestation.</p>
+<p>otherwise and vivisection could be regarded as the only source or means of .scientific knowledge, what good would it.do to purchase a day or two’s respite from here death and then to pay for it with perennial suffering in the most</p>
+<p>. surroundings undesirable the</p>
+<p>. No need to repeat what has already life to come ?</p>
+<p>undesirable consequences been said about the evil</p>
+<p>“ hereafter ”</p>
+<p>from himsd;</p>
+<p>« accrue the that if you want study the to’ say that suffice future welfare of your soul, then you should know life is—love all and .that the best motto in injure none. • And one.may</p>
+<p>’ has eyes to one that see if see, of the Gods on the the, Message</p>
+<p>Victory-banner of of _ Mercy and Truth, is the joyous Gospel</p>
+<p>Love, preached unceasingly to, 'all, .through three the</p>
+<p>, words,—-akimsa parmo simple but, sweetest dharma]</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0047.jpg" alt="Page 47 of the scan: a picture, a plate or a page with little text." loading="lazy" width="567" height="844">
+<figcaption><strong>Scan page 47.</strong> Page 47 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 8–47 of the <a href="https://archive.org/details/AtmaDharma">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p9-1">
+<p>.any other—in, each and eiverysoill there resides the one desire that he should have peace and happiness. ‘strengthens hatred, ‘destroys friendship, affects heanfcy, brings 'discredit on the. intellect,</p>
+<p>Inch, and obscures</p>
+<p>increases</p>
+<p>ill</p>
+<p>For</p>
+<p>is no enemy eqa&amp;l</p>
+<p>this reason fame.</p>
+<p>there'</p>
+<p>anger. Excellent men desirous' of salvation do not suffer anger to 'have mastery oyer them ”^uWid&#36;?fa Ratna&#36;andolia by Amitgati Swarrii.&#160;<a class="footnote-backref" href="#fnref:p9-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p12-1">
+<p>the avoidance and on</p>
+<p>the</p>
+<p>undesirable^ ones.*</p>
+<p>*Cf. “ The happiness that is enjoyed through the senses, is dependent on another than one’s own self for its experiencing</p>
+<p>fall of trouble, terminable, the</p>
+<p>, cause of</p>
+<p>inauspicious ltdrna and transient ; in reality, it is only a form of pain.” Paryachansara, by Knhdknnd&amp;chdrya.&#160;<a class="footnote-backref" href="#fnref:p12-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p14-1">
+<p>Cf.- “ This soul is’not satiated even, -with things -which it</p>
+<p>Without satisfaction the mind remains enjoys for a long time. disturbed and -wanders from one</p>
+<p>thing- to ^another,</p>
+<p>.As.fire&#160;<a class="footnote-backref" href="#fnref:p14-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-1">
+<p>bliss which apperreal genuine natural the enjoy soul, we must make an</p>
+<p>effort to taste the tains, to</p>
+<p>say, in different words, that we must that&#160;<a class="footnote-backref" href="#fnref:p18-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-1">
+<p>ckair3, observing</p>
+<p>the</p>
+<p>ink,</p>
+<p>table's,</p>
+<p>\: and</p>
+<p>the like—with</p>
+<p>bones, clothes,</p>
+<p>hair,</p>
+<p>nails which he is surrounded.</p>
+<p>These are all unconscious</p>
+<p>Existence is the hall-mark of substance, that is, what has always been, and always will be&#160;<a class="footnote-backref" href="#fnref:p20-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-2">
+<p>exists</p>
+<p>in the form of origination, destruction and continuance</p>
+<p>; further</p>
+<p>, ivhat rests* on attributes and modifications, or forms, is what the alilcnowtngVasfcers (</p>
+<p>infcamfcaras)"have termed druvya (substance).” —KundkundSeliflrys.&#160;<a class="footnote-backref" href="#fnref:p20-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-3">
+<p>reference ,t" Of.’** Prom one point of view, that</p>
+<p>is with</p>
+<p>characterised</p>
+<p>attributes,</p>
+<p>znany-ness;</p>
+<p>infinite its&#160;<a class="footnote-backref" href="#fnref:p20-3" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-4">
+<p>at without'</p>
+<p>which looked</p>
+<p>distinction o£</p>
+<p>never</p>
+<p>attributes</p>
+<p>it is over one</p>
+<p>; with respect to</p>
+<p>its changing modadesert it, lities, it is evanescent and perishing; as'regards its attributes and continuity of substance, it is enduring and eternal, being always manifest</p>
+<p>as knowledge,</p>
+<p>it is all-pervading in</p>
+<p>so far as it knows</p>
+<p>all things;</p>
+<p>t in point of form, it abides 'in its &lt;fwn extension or size</p>
+<p>even such is</p>
+<p>the, unique natural glory of this soul.”—Amrita Chandra*&#160;<a class="footnote-backref" href="#fnref:p20-4" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-1">
+<p>CL “ The distinguishing features</p>
+<p>dravya (spirit</p>
+<p>of jiva or soul) are not found</p>
+<p>in akdsha, kdla, pudgala, dharma and adUarma ; for this reason, they are</p>
+<p>Called unconscious, while</p>
+<p>That which theytvo has consciousness.</p>
+<p>is enjoyable through the senses, the senses themselves, the body, mind and kamas</p>
+<p>endowed with sensible</p>
+<p>that</p>
+<p>else and' all</p>
+<p>qualities, is</p>
+<p>(matter),” — PawchastiteSi/a, by Swami pudgala</p>
+<p>Kundkundfioh&amp;rya.&#160;<a class="footnote-backref" href="#fnref:p21-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-1">
+<p>Those who .have comprehended the nature&#160;<a class="footnote-backref" href="#fnref:p22-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-2">
+<p>am.</p>
+<p>of pure spirit know this faculty</p>
+<p>to be</p>
+<p>distinct from infatuations.”— Samayasura. by Swami Kandkundichfirya.</p>
+<p>All these attributes, colour, attachment, aversion, and the</p>
+<p>be deemed co be assciated"with the soul like the like, should . adriltration of milk with water ; they are not the prpperties af , the soul for the soul with its specific functions of knowing and perceiving, is separate from thera."-VAmrita Chandra.&#160;<a class="footnote-backref" href="#fnref:p22-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-1">
+<p>.concerned, they</p>
+<p>. have certainly no</p>
+<p>.serving are</p>
+<p>are&#160;<a class="footnote-backref" href="#fnref:p24-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-1">
+<p>Cf. “ That which exists by itself is' never destroyed ; the</p>
+<p>; what</p>
+<p>. is never</p>
+<p>produced</p>
+<p>is a thing non-existent</p>
+<p>in itself</p>
+<p>in its own always persists</p>
+<p>attributes, snbjeot to origination, destruction and continuation</p>
+<p>at one and the same time." Rnndkundficharya. , t Cf. “ There is no substance devoid of attributes;</p>
+<p>attributes must reside</p>
+<p>in substances;</p>
+<p>for this reason there no real distinction between a substance and its attributes."— Kundknnduehfirya.&#160;<a class="footnote-backref" href="#fnref:p26-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-1">
+<p>it will create a longing</p>
+<p>for*, self-knowledge,</p>
+<p>since, such direct perception will be replete with pure joy</p>
+<p>V What shalt thou obtain by puzzling thy brain over</p>
+<p>meditate on the virtues</p>
+<p>of the soul with dispassion dry logic;&#160;<a class="footnote-backref" href="#fnref:p30-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-2">
+<p>for sir months,and why will not the radiance of thy effulgent</p>
+<p>r;the unruffled</p>
+<p>purity</p>
+<p>of thy</p>
+<p>heart? soul be reflected 'in</p>
+<p>of, a -surety, be</p>
+<p>therein).—The</p>
+<p>reflected (that</p>
+<p>will, Samayasura Kalashu, ,by Amrita Chandra.&#160;<a class="footnote-backref" href="#fnref:p30-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-1">
+<p>the adepts as.a highly efficacious one: imagine a white-</p>
+<p>petals placed facing upwards in the lo't'u^ of sixteen&#160;<a class="footnote-backref" href="#fnref:p37-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-2">
+<p>plexus at the navel with the sixteen Hindi Vowels, sr,. sir and</p>
+<p>the</p>
+<p>inscribed</p>
+<p>like</p>
+<p>sixteen</p>
+<p>petals</p>
+<p>its&#160;<a class="footnote-backref" href="#fnref:p37-2" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-3">
+<p>*Cf , " "When the Light of the Soul compared with which all othjOr, lights are only so many forms of darkness, is perceived,</p>
+<p>an end to nayavod, that is to then there</p>
+<p>say, the sys-</p>
+<p>; pramaua tem</p>
+<p>(abstract metaphysical know-</p>
+<p>of standpoints ledge) has disappeared ; the current methods of nomenclature of.the learned—udma</p>
+<p>(naming without attaching any special significance to the name), sthapand (investing a thing with certain specific qualities in naming it) and the like—-are gone,irib one can say where, and there is no need to say anything</p>
+<p>else except that then the soul knows no second besides its own</p>
+<p>Samayaedra Kalasltaf by Amrita Chandra Sari. self.”&#160;<a class="footnote-backref" href="#fnref:p37-3" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-1">
+<p>. " Whatever the mind is attracted</p>
+<p>by, faith</p>
+<p>or desire, springs up</p>
+<p>for that thing;</p>
+<p>similarly, in whatever</p>
+<p>-within it one place one’s</p>
+<p>one’s mind becomes absorbed does</p>
+<p>faith, contemplation.” —Samadhi</p>
+<p>Sataka,</p>
+<p>Pnjyapada its Swami,&#160;<a class="footnote-backref" href="#fnref:p41-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-1">
+<p>of</p>
+<p>Passing</p>
+<p>to a consideration of some&#160;<a class="footnote-backref" href="#fnref:p42-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-2">
+<p>the accessories&#160;<a class="footnote-backref" href="#fnref:p42-2" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-3">
+<p>have</p>
+<p>seen</p>
+<p>self-realisation,</p>
+<p>is a, Paramatman that</p>
+<p>every, soul</p>
+<p>in potency, being who</p>
+<p>to be</p>
+<p>Or a god that is to</p>
+<p>perfected,</p>
+<p>How this, deification, of be.deified.</p>
+<p>the individual soul is .to be brought about ?—is the one theme&#160;<a class="footnote-backref" href="#fnref:p42-3" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-4">
+<p>culminating</p>
+<p>Dhydna, religion.</p>
+<p>. (meditation),</p>
+<p>. ultimately in pure self-contemplation, is the. main cause</p>
+<p>; but a number of minor points have to be, of success&#160;<a class="footnote-backref" href="#fnref:p42-4" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-1">
+<p>religion).</p>
+<p>the killing of</p>
+<p>beings</p>
+<p>living</p>
+<p>necessary</p>
+<p>for food?&#160;<a class="footnote-backref" href="#fnref:p44-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-2">
+<p>most</p>
+<p>emphatically</p>
+<p>ho.- "Here</p>
+<p>; no, f the.- testimony -of science on,,the&#160;<a class="footnote-backref" href="#fnref:p44-2" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-3">
+<p>point</p>
+<p>soiei.0^e fact, assured "that man be-</p>
+<p>“To-day [Skt.] is the</p>
+<p>. not longs</p>
+<p>the</p>
+<p>but</p>
+<p>flesh-eaters</p>
+<p>the-</p>
+<p>fruit-eaters*&#160;<a class="footnote-backref" href="#fnref:p44-3" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="preface.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: PREFACE">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+PREFACE
+</div>
+</div>
+</a>
+<a href="part-ii.html" class="md-footer__link md-footer__link--next" aria-label="Next: PART II">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+PART II
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
