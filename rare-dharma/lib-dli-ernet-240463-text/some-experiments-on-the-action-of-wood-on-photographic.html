@@ -1,0 +1,846 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-dli-ernet-240463-text/some-experiments-on-the-action-of-wood-on-photographic.html">
+<link rel="prev" href="on-the-fossil-genus-sporocarpon.html">
+<link rel="next" href="studies-in-the-physiology-of-parasitism-viii-on-the.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=0342bceaf1"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>6. Some Experiments on the Action of Wood on Photographic Plates - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#61-some-experiments-on-the-action-of-wood-on-photographic-plates" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+6. Some Experiments on the Action of Wood on Photographic Plates
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Manu Smriti Notes (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-moisture-relations-of-terrestrial-algae-i-some-general.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. The Moisture Relations of Terrestrial Algae. I. Some General Observations and Experiments
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="anatomical-structure-of-the-roots-of-barley.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Anatomical Structure of the Roots of Barley
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="some-observations-on-isoetes-drummondii-a-br.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Some Observations on Isoetes Drummondii, A.Br.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="observations-in-malaya-on-bud-rot-of-coco-nuts.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Observations in Malaya on Bud-rot of Coco-nuts
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-the-fossil-genus-sporocarpon.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. On the Fossil Genus Sporocarpon
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+6. Some Experiments on the Action of Wood on Photographic Plates
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="some-experiments-on-the-action-of-wood-on-photographic.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+6. Some Experiments on the Action of Wood on Photographic Plates
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-some-experiments-on-the-action-of-wood-on-photographic-plates" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 Some Experiments on the Action of Wood on Photographic Plates
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="studies-in-the-physiology-of-parasitism-viii-on-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Studies in the Physiology of Parasitism. VIII. On the Exosmosis of Nutrient Substances from the Host Tissues
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-flowering-curve-of-the-egyptian-cotton-plant.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. The Flowering Curve of the Egyptian Cotton-plant
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="note-abnormal-flowers-in-eranthis.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. NOTE. ABNORMAL FLOWERS IN ERANTHIS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-leaf-skin-theory-of-the-stem-a-consideration-of-certain.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. The Leaf-skin Theory of the Stem: A Consideration of certain Anatomico-physiological Relations in the Spermophyte Shoot
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-the-absorption-of-ions-by-the-roots-of-living-plants-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. On the Absorption of Ions by the Roots of Living Plants. I. The Absorption of the Ions of Calcium Chloride by Pea and Maize
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-hybridization-of-some-species-of-salix-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. On Hybridization of some Species of Salix. II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-fungus-present-in-pellia-epiphylla-l-corda.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. The Fungus present in Pellia epiphylla, (L.) Corda
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-south-east-african-flora-its-origin-migrations-and.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. The South-east African Flora: Its Origin, Migrations, and Evolutionary Tendencies
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="growth-studies-i-a-quantitative-study-of-the-growth-of-roots.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. Growth Studies. I. A Quantitative Study of the Growth of Roots
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="growth-studies-ii-an-interpretation-of-some-growth-curves.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. Growth Studies. II. An Interpretation of some Growth-curves
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="studies-on-intrafascicular-cambium-in-monocotyledons-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. Studies on Intrafascicular Cambium in Monocotyledons. V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-the-germination-and-growth-of-fungi-at-various.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. On the Germination and Growth of Fungi at various Temperatures and in various Concentrations of Oxygen and of Carbon Dioxide
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="studies-in-the-physiology-of-parasitism-ix-the-effect-on.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. Studies in the Physiology of Parasitism. IX. The Effect on the Germination of Fungal Spores of Volatile Substances arising from Plant Tissues
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-conjugation-in-zygnema.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. A Note on Conjugation in Zygnema
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="further-studies-of-the-brown-rot-fungi-i-a-shoot-wilt-and.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. Further Studies of the ‘Brown Rot’ Fungi. I. A Shoot-Wilt and Canker of Plum Trees caused by Sclerotinia cinerea
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-some-experiments-on-the-action-of-wood-on-photographic-plates" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 Some Experiments on the Action of Wood on Photographic Plates
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-6-some-experiments-on-the-action-of-wood-on-photographic-plates">Chapter 6: Some Experiments on the Action of Wood on Photographic Plates<a class="headerlink" href="#chapter-6-some-experiments-on-the-action-of-wood-on-photographic-plates" title="Permanent link">&para;</a></h1>
+<h2 id="61-some-experiments-on-the-action-of-wood-on-photographic-plates">6.1 Some Experiments on the Action of Wood on Photographic Plates<a class="headerlink" href="#61-some-experiments-on-the-action-of-wood-on-photographic-plates" title="Permanent link">&para;</a></h2>
+<p>on Photographic Plates.</p>
+<p>IiY</p>
+<p>HELEN STUART WILLIAMSON,</p>
+<p>Imperial College of .Science and Technology, London.</p>
+<p>With Plate XI. DR. RUSSELL1 discovered that certain woods have a definite action in darkness on a photographic plate. The present investigation was undertaken in order to ascertain whether this action provides a suitable method, first, for determining the incidence of decay before it is macroscopically visible ; second, for observing the effect of exposing wood to various temperatures and degrees of moisture and its bearing upon the means of recognizing wood that has been kiln-dried ; third, for the identifi¬ cation of timbers.</p>
+<p>The interesting behaviour of the Pines in this connexion has been pointed out by Russell. He found in Scotch Pine, for example, that the light rings, i.e. the spring wood, have acted on the plate, giving dark rings, and that the autumn wood is without any action. All the Pines he investigated agreed with this, whilst the Larch gave a reverse picture, having the spring wood inactive and the autumn wood active. Professor Brereton Baker has proved that this action on the photographic plate is due to hydrogen per¬ oxide given off from the wood. Experiments made during the course of this investigation show that there is no question of enzyme action, since steaming at ioo° C. does not permanently destroy the activity of the wood.</p>
+<p>In some woods, such as bass (lime) wood, Dr. Russell points out, a picture is formed which is not visible to the naked eye nor when a lens is used. It seemed possible, therefore, that this method might be a means of identification of timber and also might reveal the first sign of decay, making it easy to adopt remedial measures at an early stage.</p>
+<p>Method.</p>
+<p>The method employed was to place a specimen of wood on a photo¬ graphic plate in the dark, usually with the smooth planed transverse surface [Annals of Botany. Vol. XXXVI. No. CXLI. January, 19*2) in contact with the plate, and secure it in place by means of a rubber band. It was enclosed in black paper and then placed in a cardboard box. It was found necessary to take further precautions against any light filtering through by placing the boxes in a tin, blackened on the inner surface and possessing a tight-fitting lid. After numerous experiments it was decided that, for the seasoned timber used, process plates were the most satisfactory, so Ilford process plates were used throughout. The most reliable developers were pyro soda made up without any bromide and Imperial hydrokinone. I am inclined to think the latter gave the best results, and it was the one used in the most critical work.</p>
+<p>The optimum temperature and time of exposure were ascertained by preliminary experiments on Oak. The first plates were failures; in these cases air-dried oak was used and it did not give more than a faint negative. A plate was then prepared with two pieces of oak, one of which had been left in a moist atmosphere at C. for forty-two hours and the other one was air-dry. The former gave a sharper image with greater density. It appeared that a certain amount of moisture was necessary to produce a good negative, so wherever air-dried material was used it was first exposed to moist air for times varying from i to 3 days. The factors of time and temperature of exposure interact. Generally speaking, the higher the temperature the shorter the exposure required, e. g. a good negative was obtained with oak in 72 hours at 30°C. ; the same material gave as good a result when the exposure was 24 hours at 40° C. At 50° C. an exposure of 5 hours was sufficient, but the film was slightly injured. On the whole an exposure of 24 hours at 40° C. was found satisfactory.</p>
+<p>Oak leaves an exact picture of itself on a photographic plate in the dark. The spring wood is inactive, giving a light band, and the autumn wood is active, giving a dark band showing the tracheides and fibres and parenchyma ; the medullary rays are also clearly visible as dark lines. Fig. 1 shows a print of such an image, giving the positive. For convenience it is proposed to call the wood that acts on a photographic plate, giving a dark band, positive, and the wood that fails to act, so producing a light band, negative. In the oak, then, the spring wood is negative and the autumn wood is positive. In order to be quite certain of the interpretation of these positive and negative bands, two thin paper indicators were gummed on to the wood, one on a ring of spring wood and one on a ring of autumn wood. The wood does not act through the paper, so an active ring of wood produces a dark band on the film interrupted by a white line in the posi¬ tion of the paper. A comparison of the positions of the indicators on the wood and the negative soon determines whether it is the spring or autumn wood that is positive. Images taken without this precaution are apt to be misleading. I. The Incidence of Decay.</p>
+<p>The timbers used for these experiments were Oak and Pine in a fairly advanced stage of decay, since it was evident that, if no differences occurred between plates from sound and diseased timbers at that stage of decay, then it was unlikely that disease in an early *stage could be detected. In all these cases the wood used was already air-dried, so as a preliminary each piece was exposed to moist air for three days. The specimens employed had a transverse surface not greater than x 3I in. and were finally placed on Ilford process plates of that size. Controls of normal Oak and Pine were photographed by the same method at the same time. No differences could be found in the images obtained, except where the disease had progressed so far that the wood was almost powdery. Even then the image partook of the same character in both, c.g. in Scotch Pine the normal wood gave spring wood positive and autumn wood negative. The same occurred in the diseased wood except for a blurring effect where the decay was very advanced. It was soon evident from these results that this method would not be successful for detecting disease before it is macroscopically visible. II. The Effect of Varying Conditions of Temperature and Moisture and the recognition of ll?od that has been kiln-dried.</p>
+<p>Sam{&gt;les of Scotch Pine and Oak were dried in air, over sulphuric acid, over calcium chloride, and by heating to ico° C. for two days. Their weights were taken and negatives obtained in the dark. Then the samples were placed in moist air for three days, again weighed and images obtained in the dark. In the end each was dried at ioo°C. for several days till the dr}’ weight was obtained, and from these results the percentage of moisture was calculated.</p>
+<p>Sam I’M*: I. Scotch Pine.<sup id="fnref:p130-1"><a class="footnote-ref" href="#fn:p130-1">1</a></sup><sup id="fnref:p130-2"><a class="footnote-ref" href="#fn:p130-2">2</a></sup><sup id="fnref:p130-3"><a class="footnote-ref" href="#fn:p130-3">3</a></sup><sup id="fnref:p130-4"><a class="footnote-ref" href="#fn:p130-4">4</a></sup><sup id="fnref:p130-5"><a class="footnote-ref" href="#fn:p130-5">5</a></sup><sup id="fnref:p130-6"><a class="footnote-ref" href="#fn:p130-6">6</a></sup><sup id="fnref:p130-7"><a class="footnote-ref" href="#fn:p130-7">7</a></sup><sup id="fnref:p130-8"><a class="footnote-ref" href="#fn:p130-8">8</a></sup><sup id="fnref:p130-9"><a class="footnote-ref" href="#fn:p130-9">9</a></sup><sup id="fnref:p130-10"><a class="footnote-ref" href="#fn:p130-10">10</a></sup><sup id="fnref:p130-11"><a class="footnote-ref" href="#fn:p130-11">11</a></sup><sup id="fnref:p130-12"><a class="footnote-ref" href="#fn:p130-12">12</a></sup><sup id="fnref:p130-13"><a class="footnote-ref" href="#fn:p130-13">13</a></sup></p>
+<p>Sample II. Scotch Pine.</p>
+<p>Condition</p>
+<p>Mois¬</p>
+<p>Temp, of</p>
+<p>Time of</p>
+<p>Spring</p>
+<p>Autumn</p>
+<p>Weight</p>
+<p>Dry wt.</p>
+<p>ture Condition.</p>
+<p>Exposure.</p>
+<p>Exposure.</p>
+<p>Wood.</p>
+<p>in grm.</p>
+<p>Wood.</p>
+<p>Negative.</p>
+<p>24 hrs.</p>
+<p>Very faint la. Air dry</p>
+<p>27.S60</p>
+<p>13.0</p>
+<p>4o° C.</p>
+<p>3I-485</p>
+<p>More dense b. Moist air</p>
+<p>35-035</p>
+<p>25-7 than 1 a</p>
+<p>3 days</p>
+<p>Fair 2a. Dried over</p>
+<p>28.880</p>
+<p>31*349 h2so4 b. Moist air</p>
+<p>Faint</p>
+<p>34760</p>
+<p>20.3</p>
+<p>3 days 3 a. Dried over</p>
+<p>Good</p>
+<p>10.68</p>
+<p>37-565</p>
+<p>30-499</p>
+<p>CaCl2</p>
+<p>„ (a little b. Moist air</p>
+<p>32-335</p>
+<p>17*35</p>
+<p>3 days clearer) 4 a. Dried at.</p>
+<p>Better than</p>
+<p>29.279 any ioo° C.</p>
+<p>As good as b. Moist air</p>
+<p>33*f90</p>
+<p>13-35</p>
+<p>3 days</p>
+<p>The results from the Oak used were on the same lines as these. It is obvious from these results that the amount of moisture present seems to affect the kind of negative produced very little, if at all. The negative obtained from wood that has been dried at ioo°C. and that from the same piece of wood containing 13-35 per cent, of moisture are indistinguishable. In each case the negative obtained from an air-dried piece of wood, ex¬ posed at a given temperature and for a given time, is fainter than where the wood has been dried over calcium chloride or at a temperature of ioo°C. This difference is hardly stable or marked enough to use it as a criterion for determining the exact temperature used to season a given timber or the amount of moisture present in a given timber.</p>
+<p>Images were obtained from kiln-dried Scotch Pine and Oak by this method, and they agreed in every detail with the negatives obtained from air-dried specimens which had been left in moist air for three days. The only difference observable in some of the samples was that wood, dry heated to ioo° C., often gave a denser image with a shorter exposure than was the case with the unheated samples, but the character of the image was the same. Dry heating to ioo° C. may be said to increase the activity of the wood.</p>
+<p>The effect of heating the wood in steam was observed. Thin pieces of four samples of Scotch Pine were subjected to steam for twelve hours. Images were then obtained in the dark. Three of the samples made no impression on the plates after an exposure at 40° C. for forty-eight hours. The fourth gave a fair negative, but rather poor in intensity. A longer ex¬ posure was tried with the same result. The steaming had evidently inhibited the activity of the wood ; controls showed activity in all four -cases. After forty-one days images of the samples were again taken. They were exposed at 40° C. for 120 hours. In every case a good negative was obtained. It would appear that steaming has the effect of diminishing the activity of the wood on a photographic plate for a time only and not permanently. This method is, therefore, useless for detecting artificial seasoning or drastic treatment with wet or dry heat. IIL The Identification of Timbers.</p>
+<p>Russell said in his papers that Scotch Pine in the dark acts on a photo¬ graphic plate in such a way that the spring wood gives a dark ring and the summer or autumn wood does not have any effect. So the plate shows a dark ring for every ring of spring wood and a light one for every ring of autumn wood (Fig. 2). He stated that all the Pines he tested behaved in the same way. On the other hand, Larch gives a reverse image, the spring wood being negative and the autumn wood positive (Fig. 3). It seemed that this method would provide a means of distinguishing between a Pine and a Larch.</p>
+<p>In the course of my preliminary experiments with Scotch Pine, to determine time of exposure and optimum temperature, I came across a specimen of Scotch Pine that gave the reverse image ; its spring wood was negative and autumn wood positive, so it resembled a Larch. Struc¬ tural examination confirmed that it was Scotch Pine. It was then necessary to ascertain the action on a photographic plate in the dark of a number of different specimens of Scotch Pine, under varying conditions, to see if there were other exceptions. Also it was considered that there might be some difference in behaviour of heart-wood and sap-wood, so in the specimens selected for experiment some were pure sap-wood, some pure heart-wood, and some partly one and partly the other. In each case the history of the particular Scotch Pine was known and two pieces of wood were selected from each specimen. One piece was air-dried, so it was left in moist air before the experiment was performed ; the other had been dried at jco°C. for two days.</p>
+<p>The following results were obtained No. of</p>
+<p>Temp. and 'Time</p>
+<p>No. of</p>
+<p>Spring</p>
+<p>Autumn</p>
+<p>Condition</p>
+<p>Type of Wood. Scotch of Wood.</p>
+<p>of Exposure.</p>
+<p>l i'cod.</p>
+<p>Wood.</p>
+<p>Plate. J'ine.</p>
+<p>40° C. 24 hrs.</p>
+<p>Sap-wood chang¬</p>
+<p>Moist air 3 days 321 ing to heart- Fig. 4 wood</p>
+<p>Dried at ioo°C.<sup id="fnref:p132-1"><a class="footnote-ref" href="#fn:p132-1">14</a></sup> No. oj</p>
+<p>Temp, and Time</p>
+<p>No. of</p>
+<p>Condition</p>
+<p>Spring</p>
+<p>Autumn Scotch</p>
+<p>Type of Wood.</p>
+<p>Plate.</p>
+<p>of Wood.</p>
+<p>of Exposure.</p>
+<p>Wood.</p>
+<p>Wood. Pine.</p>
+<p>Mostly heart-</p>
+<p>24 hrs.</p>
+<p>Moist air 3 days</p>
+<p>4o°C. 220</p>
+<p>49 A wood</p>
+<p>Dried at ioo° C.</p>
+<p>101</p>
+<p>40“ c.</p>
+<p>Moist air 3 days</p>
+<p>96 1.</p>
+<p>Dried at ioo° C.</p>
+<p>140</p>
+<p>161</p>
+<p>Steamed 12 hrs.</p>
+<p>1 20 ,,</p>
+<p>192 and left 41 days</p>
+<p>72 hrs.</p>
+<p>Ileart-wood with</p>
+<p>Dried at ioo° C.</p>
+<p>30° C. 260 small sap-wood at one edge</p>
+<p>Moist air 3 days</p>
+<p>50” C.</p>
+<p>24 a</p>
+<p>Dried at ioo° C.</p>
+<p>40° c. 120 „</p>
+<p>Moist air 3 days</p>
+<p>111</p>
+<p>Dried at ioo° C.</p>
+<p>1 28</p>
+<p>Moist air 3 days</p>
+<p>48 M</p>
+<p>14S</p>
+<p>Dried at ioo° C.</p>
+<p>24 hrs. 482</p>
+<p>40" C.</p>
+<p>Sap-wood</p>
+<p>109</p>
+<p>10S ,,</p>
+<p>Moist air 3 days</p>
+<p>482</p>
+<p>134</p>
+<p>Dried at ioo° C.</p>
+<p>Activity all over</p>
+<p>17,8</p>
+<p>— but</p>
+<p>159 some ac¬ tivity</p>
+<p>120 „</p>
+<p>Steamed 12 hrs.</p>
+<p>190 and left 41 days</p>
+<p>In the foregoing cases, whatever the time or temperature of exposure or condition of moisture of the specimen, the result shows that the spring wood is positive, giving a dark ring on the film, and the autumn wood is negative. These all agree with Dr. Russell’s results. Other cases show exactly the reverse image<sup id="fnref:p133-1"><a class="footnote-ref" href="#fn:p133-1">15</a></sup><sup id="fnref:p133-2"><a class="footnote-ref" href="#fn:p133-2">16</a></sup><sup id="fnref:p133-3"><a class="footnote-ref" href="#fn:p133-3">17</a></sup><sup id="fnref:p133-4"><a class="footnote-ref" href="#fn:p133-4">18</a></sup> No. of</p>
+<p>No. of</p>
+<p>Temp, and Time</p>
+<p>Condition</p>
+<p>Spring</p>
+<p>Autumn Scotch</p>
+<p>Type of wood.</p>
+<p>Plate.</p>
+<p>of Wood.</p>
+<p>of Exposure.</p>
+<p>IVood.</p>
+<p>Wood. Pine.</p>
+<p>40° C. 21 hrs.</p>
+<p>sap-wood, )</p>
+<p>Moist air 3 days 229</p>
+<p>T37 j heart-wood (</p>
+<p>158</p>
+<p>» 24 tt</p>
+<p>201</p>
+<p>Dried at ioo° C.</p>
+<p>So active that no rx39 detail seen</p>
+<p>Slightly 4* k 160</p>
+<p>40° C. 48 hrs.</p>
+<p>2 sap-wood,</p>
+<p>Moist air 3 days 283</p>
+<p>283 Fig. 8</p>
+<p>-I heart-wood</p>
+<p>&gt;&gt; 120 „</p>
+<p>154</p>
+<p>Steamed 12 hrs.</p>
+<p>and left 41 days</p>
+<p>Dried at ioo° C,</p>
+<p>In these cases specimens of Scotch Pines No. 191 and 471 gave throughout the spring wood negative and the autumn wood positive, as in the Larch, where air-dried timber was used. In these two cases also, where the timber has been subjected to ioo° C. for two days, its activity is totally altered ; the spring wood becomes positive and the autumn wood negative, just as in the specimens given in the first tables. Specimen 229 gave rather puzzling results, since plate 158 apparently contradicts the other negatives obtained. Both plates 158 and 201 are clear and definite negatives, though the position of the indicators is much better defined in the latter. The piece of specimen 229 which had been dried at ioo°C. for two days showed activity all over, so that a very short exposure had to be used to obtain any differentiation. Even then the spring wood was still slightly active, though not so active as the autumn wood. This, then, is inclined to the Larch picture. Specimen 283 shows the Larch image in the case of wood dried at ioo° C. for two days, the spring wood being negative and the autumn wood positive, whilst the air-dried wood of 283 follows the usual trend for Scotch Pines (see Irigs. 8 and 9).</p>
+<p>These results cannot depend on the time and temperature of exposure or the amount of moisture present, since these varied without any corre¬ sponding variation in the image. The type of wood used—sap-wood or heart-wood—does not affect the results, for the specimens which gave results consistent with those of Dr. Russell were some heart-wood, some sap-wood, and some both. In the same way Scotch Pines Nos. 471 and 291, which were consistent in producing the reverse image, were one heart-wood and the other sap-wood.</p>
+<p>It was also discovered that if the same piece of wood was used many times on photographic plates its activity diminished, so that a piece of wood which gave a perfectly good negative at 40° C. in 24S hours at first required a time of exposure of 3-4-5 days later on to obtain anything like the same intensity.</p>
+<p>The Scotch Pines that gave reverse images were examined with special reference to the distribution of resin ducts, since it was thought that some difference in the number of resin ducts in the autumn wood might account for the reversal. However, it was found that numerous resin ducts were present in the autumn wood of the heated and unheated pieces of all the specimens used, whether they gave the ordinary or reverse image. What¬ ever the cause of this reversal of image in some Scotch Pines, there is no doubt of its occurrence, and it certainly weakens the case for using this method for identification purposes. Images of Larch were obtained in the same way. Four specimens were chosen and two pieces taken of each, dried at ioo° C. and air-dried. In these cases the spring wood was negative and the autumn wood positive in each one. It would be necessary to use this method with many more specimens before it could be deduced that a reversal never takes place in the Larch.</p>
+<p>The same method was used with examples of timber from other Coniferae, with the result that they were found to fall into two categories: Spring wood + and Autumn wood—</p>
+<p>Spring wood — and Autumn wood +</p>
+<p>Pinus sylvestris (usually)</p>
+<p>Larix f, cubensis</p>
+<p>,, Taxifolia</p>
+<p>Pseudotsuga Douglasii</p>
+<p>,, palustris</p>
+<p>,, macrocarpa</p>
+<p>„ mil is</p>
+<p>„ Khasia</p>
+<p>Picea</p>
+<p>„ longifolia</p>
+<p>Abies</p>
+<p>„ Merkusii</p>
+<p>Agathis Australis</p>
+<p>„ Pinaster</p>
+<p>Podocarpus Totara</p>
+<p>Cupressus Lawsoniana #</p>
+<p>Pinus Strobus</p>
+<p>., cxcelsa</p>
+<p>Lambertiana</p>
+<p>Pinus Gerardiana</p>
+<p>These results show that the Coniferae can be divided into two groups according to their type of activity on a photographic plate. An examina¬ tion of these two groups shows that the first consists of Pines, which all show certain morphological features. That is, they all have diploxylic needles; their leaf-sheaths are not deciduous ; their cone-scales#have a central umbo each, and the ray-tracheides bear denticulations on their walls. These Pines also agree in producing an image on a photographic plate in which the spring wood is positive and the autumn wood negative.</p>
+<p>The second group consists of other Conifers and that class of Pines that have haploxylic needles, their leaf-sheaths deciduous, their cone-scales each with a terminal umbo, and the ray-tracheides bearing no denticulations on their walls. This group agrees in producing an image on a photographic plate in which the spring wood is negative and the autumn wood positive.</p>
+<p>Pinus Gerardiana2 is very interesting in this connexion. It has haploxylic needles with deciduous leaf-sheaths ; in these features it agrees with the second group. On the other hand, it is a three-needled species with a central umbo on its cone-scales. The ray-tracheides bear very scantily and feebly suggested denticulations; these features agree with the first group. Pinus Gerardiana is, then, intermediate, morphologically, between the two groups. The result by this photographic method is peculiarly interesting in view of this. The image obtained showed great activity all over, with the medullary rays particularly marked in dark lines. The general activity is so great that it is somewhat difficult to distinguish between the spring and autumn wood, the latter being, if anything, slightly more active. This photographic method leaves Pinus Gerardiana occupy¬ ing an intermediate position between the two groups, in agreement with its morphological position.</p>
+<p>Conclusions.</p>
+<p>1. The action of wood in darkness on photographic plates docs not give a suitable method for discovering the incidence of decay before it is macroscopically visible.</p>
+<p>2. Neither does it form a sufficiently critical method of determining the amount of moisture present in timber nor of recognizing kiln-dried timber or drastically heated timber.</p>
+<p>3. The case for identification of timber by this method is somewhat weakened by the fact that different samples of Scotch Pine may give reverse results. On the other hand, apart from these few cases of reversal in Scotch Pine, it has been found that this photographic method confirms the division of the Pines into two groups already differentiated by their 1 no r ph o 1 og ic a 1 fe a t u r e s.</p>
+<p>In conclusion, my best thanks are due to Professor Percy Groom, M.A., D.Sc., at whose suggestion this investigation was undertaken, for the material he put at my disposal and for his helpful criticism; also to Professor Brereton Baker, F.R.S., for his information on the chemical action involved. This research was subsidized by the Department of Scientific and Industrial Research. June, U)21. xoo Williamson.—Action of Wood on Photographic Plates.</p>
+<p>Bibliography. 1. Russell, W. J.: The Action of Wood on a Photographic Plate in the Dark. Philosophical</p>
+<p>Transactions of the Royal Society, 197.B, 1904. 2. Groom, Prof. P., and Rushton, W.: Structure of Wood of Indian Species of Pitius, Journal<sup id="fnref:p137-1"><a class="footnote-ref" href="#fn:p137-1">19</a></sup></p>
+<p>Huth coll, WILLIAMSON — ACTION OF WOOD.</p>
+<p>Studies in the Physiology of Parasitism. VIII. On the Exosmosis of Nutrient Substances from the</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0138.jpg" alt="Page 138 of the scan: a picture, a plate or a page with little text." loading="lazy" width="650" height="987">
+<figcaption><strong>Scan page 138.</strong> Page 138 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0139.jpg" alt="Page 139 of the scan: a picture, a plate or a page with little text." loading="lazy" width="650" height="987">
+<figcaption><strong>Scan page 139.</strong> Page 139 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 128–139 of the <a href="https://archive.org/details/dli.ernet.240463">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p130-1">
+<p>. . Condition</p>
+<p>si itt it m n -&#160;<a class="footnote-backref" href="#fnref:p130-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p130-2">
+<p>'cm/ 0/ Time of Spring Mcisll'tiyht Try &lt;1A Exposure. E.posit n. 11 ood. ttli c Condition. in yi w.</p>
+<p>i rood.</p>
+<p>A oyativc.&#160;<a class="footnote-backref" href="#fnref:p130-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p130-3">
+<p>C. 24 hrs. +</p>
+<p>— Fair&#160;<a class="footnote-backref" href="#fnref:p130-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p130-4">
+<p>a. Air dry 32.897 29.04 1.3-3</p>
+<p>— No difference b. Moist air 36.275 29.04&#160;<a class="footnote-backref" href="#fnref:p130-4" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p130-5">
+<p>4*9</p>
+<p>from 1 a&#160;<a class="footnote-backref" href="#fnref:p130-5" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p130-6">
+<p>days&#160;<a class="footnote-backref" href="#fnref:p130-6" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p130-7">
+<p>a. Dried over</p>
+<p>Better than 3--209 -29-45 H, sty</p>
+<p>— As in 2 a. b. Moist air 190 35-085</p>
+<p>n tf 4"&#160;<a class="footnote-backref" href="#fnref:p130-7" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p130-8">
+<p>days</p>
+<p>— Good&#160;<a class="footnote-backref" href="#fnref:p130-8" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p130-9">
+<p>a. Dried over 33.030 29-765</p>
+<p>t&gt; a 4- TO-3</p>
+<p>— Not quite so CaCl, b. Moist air 34.660 16.4</p>
+<p>intense as&#160;<a class="footnote-backref" href="#fnref:p130-9" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p130-10">
+<p>days</p>
+<p>— Good&#160;<a class="footnote-backref" href="#fnref:p130-10" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p130-11">
+<p>a. Dried at</p>
+<p>m n 4-&#160;<a class="footnote-backref" href="#fnref:p130-11" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p130-12">
+<p>*'44</p>
+<p>— ,, Better too0 C. b. Moist air 56-981&#160;<a class="footnote-backref" href="#fnref:p130-12" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p130-13">
+<p>days</p>
+<p>definition</p>
+<p>than 4 a&#160;<a class="footnote-backref" href="#fnref:p130-13" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p132-1">
+<p>70 C. 72 hrs.</p>
+<p>100</p>
+<p>40°C. 24 „</p>
+<p>Moist air 3 days</p>
+<p>M 48 »</p>
+<p>114</p>
+<p>321</p>
+<p>Dried at ioo° 0.</p>
+<p>131</p>
+<p>Moist air 1 day</p>
+<p>,, 120 „</p>
+<p>Steamed 12 hrs.</p>
+<p>and left 41 days No. of Temp, and Time No. of Spring Autumn Condition Type of Wood. Scotch Plate. of Wood. of Exposure. Wood. Wood. Fine. Moist air 3 days&#160;<a class="footnote-backref" href="#fnref:p132-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p133-1">
+<p>hrs.</p>
+<p>40° C.</p>
+<p>Sap-wood</p>
+<p>191</p>
+<p>Fig. 5</p>
+<p>27° C</p>
+<p>103</p>
+<p>40° c</p>
+<p>110</p>
+<p>108 ,,</p>
+<p>156</p>
+<p>200&#160;<a class="footnote-backref" href="#fnref:p133-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p133-2">
+<p>54</p>
+<p>Dried at ioo° C.</p>
+<p>Ficr 6</p>
+<p>rig. u</p>
+<p>126</p>
+<p>Moist air 3 days&#160;<a class="footnote-backref" href="#fnref:p133-2" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p133-3">
+<p>hrs.</p>
+<p>4o° C.</p>
+<p>Heart-wood</p>
+<p>112</p>
+<p>136</p>
+<p>218</p>
+<p>120 „</p>
+<p>224&#160;<a class="footnote-backref" href="#fnref:p133-3" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p133-4">
+<p>a</p>
+<p>Dried at ioo° C.</p>
+<p>V107</p>
+<p>( 127&#160;<a class="footnote-backref" href="#fnref:p133-4" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p137-1">
+<p>of the Linneau Society, vol. xli.</p>
+<p>EXPLANATION OF PLATE XI.</p>
+<p>Illustrating Miss Williamson’s paper on Some Experiments on the Action of Wood on</p>
+<p>Photographic Plates.</p>
+<p>Eig. 1. Print from negative from sample of Oak, showing the spring wood dark, autumn wood light, and medullary rays light. This is the reverse of the negative.</p>
+<p>Fig. 2. Specimen 260, Scotch Pine, which had been subjected to ioo°C. for two days some months previously. The negative gave the spring wood dark and the autumn wood light, so the reverse is shown in the print.</p>
+<p>Fig. 3. Larch. The negative gave spring wood light and autumn wood dark, so in the print there are broad dark rings in the position of the spring wood and narrower light bands in the position of the autumn wood. Cf. Fig. 2.</p>
+<p>Fig. 4. Scotch Pine, Specimen 321.</p>
+<p>Fig. 5. Scotch Pine, Specimen 191. This specimen showed broad bands of both spring and autumn wood. The paper indicators showed that this gave a negative of the Larch type. Cf. Fig. 3.</p>
+<p>Fig. 6. Scotch Pine, Specimen 191, which had been subjected to 1 oo°C. for two days some months before the negative was obtained. This follows the general rule for Scotch Pine, as in Fig. 2, and is the reverse of Fig. 6</p>
+<p>Fig, 7. Scotch Pine, Specimen 471, air-dried. This is again the Larch type of image, as in Fig. 3.</p>
+<p>Fig. 8. Scotch Pine, Specimen 283, air-dried. This follows the normal rule for Scotch Pinesspring wood active and autumn wood inactive.</p>
+<p>Fig. 9. Scotch Pine, Specimen 283, previously heated to ioo' C. for tv o days. .This shows a negative with spring wood inactive and autumn wood active.&#160;<a class="footnote-backref" href="#fnref:p137-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="on-the-fossil-genus-sporocarpon.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 5. On the Fossil Genus Sporocarpon">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+5. On the Fossil Genus Sporocarpon
+</div>
+</div>
+</a>
+<a href="studies-in-the-physiology-of-parasitism-viii-on-the.html" class="md-footer__link md-footer__link--next" aria-label="Next: 7. Studies in the Physiology of Parasitism. VIII. On the Exosmosis of Nutrient Substances from the Host Tissues">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+7. Studies in the Physiology of Parasitism. VIII. On the Exosmosis of Nutrient Substances from the Host Tissues
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
