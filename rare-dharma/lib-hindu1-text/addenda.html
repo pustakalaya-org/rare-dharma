@@ -1,0 +1,631 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-dharma/rare-dharma/lib-hindu1-text/addenda.html">
+<link rel="prev" href="abbreviations.html">
+<link rel="next" href="corrigenda.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=29a79da872"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>ADDENDA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#addenda_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+ADDENDA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Principles of Hindu Law (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-principles-of-hindu-law.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE PRINCIPLES OF HINDU LAW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-the-third-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO THE THIRD EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+TABLE OF CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="list-of-books-and-manuscripts-consulted.html" class="md-nav__link">
+<span class="md-ellipsis">
+LIST OF BOOKS AND MANUSCRIPTS CONSULTED
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="abbreviations.html" class="md-nav__link">
+<span class="md-ellipsis">
+ABBREVIATIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+ADDENDA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="addenda.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+ADDENDA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#addenda_1" class="md-nav__link">
+<span class="md-ellipsis">
+ADDENDA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="corrigenda.html" class="md-nav__link">
+<span class="md-ellipsis">
+CORRIGENDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-cases.html" class="md-nav__link">
+<span class="md-ellipsis">
+TABLE OF CASES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CHAPTER I.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER II.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER III.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER IV.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#addenda_1" class="md-nav__link">
+<span class="md-ellipsis">
+ADDENDA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="addenda">ADDENDA<a class="headerlink" href="#addenda" title="Permanent link">&para;</a></h1>
+<h2 id="addenda_1">ADDENDA<a class="headerlink" href="#addenda_1" title="Permanent link">&para;</a></h2>
+<p>68. Add Wanita g Val Wa Tanta F Gey w feraficer wa oqarfe teHg</p>
+<p>Putrika is obsolete. Babu Reta Koer v. Puran, 1 Pat. L. J. 581. Thakoor Jeebnath, v, Court of Wards, 2 I. A. 163, Sre Raju v. Sre Raju, 31 Mad. 310.</p>
+<p>P. 143, 1. 29. After ‘ceremony’ add or ‘offer what are called the undivided oblations.’</p>
+<p>1. 30. After Sraddha add “once for all.”</p>
+<p>In Oude it has been held that in case of conflict between the different High Courts the rule of the Allahabad High Court should be followed and thus on the ground of spiritual benefit, the great-grandson of the great-grandfather should be preferred to the great-great-grandson of the grandfather, Harnandan v. Rachpal, 20 I. C. 32.</p>
+<p>P. 144. Since the above was written the Bombay decision has been expressly dissented from by the Madras High Court which has held that Samanodaka relationship cannot extend beyond the 13th in degree.</p>
+<p>P. 152. Add in the end Rama Row z. Kalluya, 30 Mad. L. J. 5143 34 1. C. 294.</p>
+<p>The Patna High Court in a recent case has held that the test to discover the preferential heir is the capacity to offer oblations and thus the mother’s paternal aunt’s son should be preferred to the mother’s sister’s grandson who though he may be considered as an Atma Bandhu still is inferior to the former as he offers no Pinda. Adit Narayanan v. Mahabir, 35 I. C. 689.</p>
+<p>P. 156. Father’s sister has been preferred in Bombay and Nagpore as Bandhu to the maternal grandfather. Madho v. Janki, 36 I. C. 514. Saguna v. Sadashiva, 28 Bomb. 715.</p>
+<p>P. 177. Add the following foot note to line 20:</p>
+<p>The Smriti Chandrika reads wofefyar for wawat; The meaning would thus be that the unprovided daughter takes immediately after the maiden daughter. This reading if correct would make the position of the Dayabhaga absolutely untenable. It is based on a doubtful text and is opposed to all the Smritis and the commentaries,</p>
+<p>P, 210, In Madras it has been held that a mere tumor in the nasal cavity, even if it is congenital, does not disqualify and the judges added that it was doubtful “ whether all the texts as to disqualification are in force now-a-days.” Subba Naidu v. Vencataram, 23 I. C. 528. Vencata Subba Rao ». Purushottam, 26 Mad. 133. 4dd@to Note 2. Ram Singh z, Bhanu, 38 All. 117.</p>
+<p>P. 211. Note 2. Add Run Bijai v. Jagat Pal, 18 Cal, rrr</p>
+<p>P. 212. In Calcutta it has been held that the patricide, his chaste wife and his son are entitled to maintenance. The son was held to be excluded because he was born after the succession had opened out. Nilmadhob 2. Jotindra, 18 I. C. 764.</p>
+<p>P. 212, 1. 8. Add Madras after Bombay and in foot note 3 add Kayarohana v. Subbaraga, 38 Mad. 250.</p>
+<p>P. 213. In Calcutta it has been held that when a Hindu married woman during the life-time of her husband was converted to Muhammadanism and married a Muhammadan she was in the position of an unchaste wife and her children could not succeed to her Hindu husband’s property. Sundari Letani v. Petambar Letani, 32 Cal. 871.</p>
+<p>Living separate from the husband has been held not to be such hostility to him as to disqualify. The opinion has been expressed that the grounds which excluded a son also excluded a wife or daughter and it was assumed that malignant hostility (which was defined) disqualifies. Khettermoni z, Kadambini, 17 I. C. 82.</p>
+<p>It has been held in Bombay that unchastity if condoned by the husband who continues to live with her notwithstanding, cannot exclude a wife from inheritance and in such a case outsiders should not be allowed to raise the question. Gungadhur v. Yella, 13 Bom. L. R. 1038, 12 I. C. 714.</p>
+<p>P. 214. The Madras High Court has held that even degradation from caste on account of unchastity after Act 21 of 1850 could not disqualify a mother who had misconducted herself with a Muhammadan, 31 Mad. roo. The son or grandson of a disqualified heir may succeed to the share which the latter might have taken, if not disqualified, in respect of separate or self-acquired property under the Mitakshara and in every case under the Dayabhaga but under the Mitakshara the daughter of an insane coparcener cannot succeed. Ram Sing v. Musmut Bham, 32 I. C. 127, 14 All. L. J. 4, 38 All.</p>
+<p>P. 215. Add before Bombay, Allahabad in the third line from the end.</p>
+<p>P 216. In foot-note (1) add Dalsing v. Mussammut Dini,<sup id="fnref:p38-1"><a class="footnote-ref" href="#fn:p38-1">1</a></sup></p>
+<p>P. 216. In footnote 2 add Akora v. Borianee, 2 B. L. R 199, Lakshana v. Sadasiva, 28 Mad. 725. Somar v. Bhago, 5 C.P.L. R. 85. Kashirao v. Ukarda, 31 1. C. 290 (Nagpore).</p>
+<p>P. 220, 1. 13. After ‘excluded’ add ‘except in cases where a custom is proved by which persons of lower castes are allowed to enter certain monastic orders and by which they lose they right to succeed to their own family estate and the inheritance eft by them devolves according to the rules of the particular order.’</p>
+<p>P. 220. In foot-note (3) add Harish v, Ater Mohomed, 40 Cal. 545, Lochan Bhuimali v. Adhar, 35 I. C. 630.</p>
+<p>P. 220. It has been held in the Punjab that Jat Fakirs and Udasis do not necessarily lose their rights to ancestral property and they are found sometimes marrying. Lachman Das v. Chakuri, 29 Punj, R 1881. But the burden of proving that they have not renounced the world and thus lost their rights is on the party alleging it. Badhawa v. Anaukha, 7 Punj. R. 1892. Among Agarwala Banias, it has been held that a person by becoming a Suthra Fakir renounces the world and loses his right of inheritance. Luchman Das v. Raha, 106 Punj. L. Re giz. or I. C. 378.</p>
+<p>P, 228. Add.</p>
+<p>arareranret tH aeaty qay qeymrrenia 9 frowarergare wfteinefind yret &lt;reatar TTT, 1</p>
+<p>GT ATE RTT T TAT</p>
+<p>Food and raiment for lifes hould be given to him (who is a disqualified heir) for life by his kinsmen. But when there are no kinsmen he takes the paternal wealth. The kinsmen should not be compelled to give him any property acquired by them which is not derived from his ancestors, Katyayana cited in the Smriti Chandrika.</p>
+<p>wieatter WaT, AST VAT A BERKS</p>
+<p>The son born of a woman married ; in the inverse order is no heir. Katyayana cited in the Smriti Chandrika.</p>
+<p>P. 261. Foot note (6), add—In Papparayadu v. Ruttaina, 37 Mad. 275 the judges refused to follow 31 Mad. 158 and held that a declaratory decree may be made declaring that the portion necessary would be a charge on the estate.</p>
+<p>P. 261. dd to Note 6, Papparayudu Rathama, 37 Mad. 275. In this case judges dissented from 31 Mad. 158 and held that a decree may be made declaring the portion necessary would be a charge on the estate,</p>
+<p>P 265. No surrender by a widow or can affect the succession unless made with the consent of all the reversioners. Rameswar Parmd 2. Baranashi, 38 I. C. 532. 1 Pat. L. W. 38.</p>
+<p>P. 272, The Bombay High Court has recently held that a partial alienation on favour of the next reversioner in pursuance of an award of arbitrators is invalid. Moti Raijiv. Lal Das,</p>
+<p>The Patna High Court has upheld the validity of a transaction by which a widow surrendered her interest to one daughter’s sons giving one-third of the property to a barren daughter and arranging for her own maintenance. Raghunath v. Kura, 38 I. C. 167.</p>
+<p>An alienation giving effect to family settlement and compromise is good if proved to be dond fide and justifiable necessity need not be proved. A compromise is not the same as an alienation, Vencata v. Tulgarar, 38 I. C. 270.</p>
+<p>Gift of a part of the estate to the next reversioner is invalid not being a complete remuneration but it may be good if it is for consideration. Khewani Sing v. Chetram, 39 All. 1. Pilu Appa v. Babaji, 34 Bom. 163, see 21 Mad. 128.</p>
+<p>In case of partial necessity the reversioner can claim Possession on payment of the amount paid for necessity but when only a small portion was not necessary, the whole sale must stand. Bunayeed Hossan v. Mata Sing, 36 1. C. 57 (Oude).</p>
+<p>It ison the plaintiff to prove affirmatively that he is the reversioner and that there are no neare: heirs. Rama Row. v. Kutteya, 30 Mad.L. J. 14.</p>
+<p>Reversioner sues in representative character. Vencatanarayana v. Subbammal, 42 I. A. 125.</p>
+<p>P. 279. Note 2.—Add Janaki v. Narayun 39 Mad. 634 P. C.</p>
+<p>P. 294. Mother is entitled to a share equal to that of a son in a suit for partition between her sons and step-sons and the possession of separate property may reduce her share pro éanto. Sarut Chand 2. Pani, 19 Oud Cas. 240.</p>
+<p>_ P. 307. A Hindu wife is not entitled even to bare maintenance when she is unchaste and persists in her viceous course, Debi Saram v. Daulata, 39 1.C. 10. 45 All. L, J. 169.</p>
+<p>P. 311, 1. a1. After ‘daughter-in-law ’ edd ‘or the widow of a deceased coparcener.’</p>
+<p>Foot note (3)—Add Parwati Bai v. Chatree Limbaji, 36</p>
+<p>P, 312, After 1. 2 add—The same rule applies to a widowed daughter-in-law.</p>
+<p>Foot note (1)—Sukan Saha v, Musmut Gangajali, 13 I. C. 136. Subaji v. Rangubai, 14 I. C. 821.</p>
+<p>P. 315. In fixing the amount of maintenance of a widow provision must be made for her reasonable wants which include charities and religious obligations and for her residence in addition to her food and raiment according to her status in life. Kewativ. Chandu Lal, 36 I. C.985. 123 Punj R. 1916.</p>
+<p>P. 317. Maintenance of widows is a charge on the estate. Raghunath v. Kura, 38 I. C. 167 (Patna).</p>
+<p>P, 348. The Madras High Court has held that whether a female if acquired absolute right by adverse possession is a question of intention, the presumption being in case of a mother for instance that she held as heiress of her son. In e Prattipath Seshayya, 15 I. C. 403.</p>
+<p>Land forming the emoluments of the office of Moniegar which had been enfranchised in favour of a Hindu woman has been held to be her Stridhana. Slemmav. Lutchman, 21 Mad. 100.</p>
+<p>In foot note 4.—&lt;Add Veeraghava v. Kota, 33 I. C. 532.</p>
+<p>P, 349. It has been held by the Privy ‘Council that a woman took an absolute interest in immovable property conveyed by her future husband to her, heir heirs, executors and assigns. Bai Kessarbai v. Hansraj, 30 Bom. 431 P. C.</p>
+<p>P. 350. In Bombay and Berars where the Mayukha prevails, property inherited by a daughter from her father has been held to be Stridhana. Gulappa v. Tayawa, 31 Bom. 463, Chandrabhaga v. Vishwanath, 20 I. C. 560.</p>
+<p>P, 351. Foot-note (1) ddd Jogindra Chunder v. Phani Bhushun, 43 Cal. 464.</p>
+<p>Foot-note (3)}—Add where it was held that in case of the property of a maiden who had inherited her mother’s Stridhan, her brother succeeded in preference to the father. It was pointed out in 19 Mad. rog that the case of the maiden was the only exception to the general rule as it came under Mitakshara Ch. 2, Sec. XI 3o.</p>
+<p>In foot 3 lost but one line omet contra,</p>
+<p>P. 421. Coparceners are tenants in common under the Dayabhaga and there may be a suit for account against the manager. In Oude it has been held that under the Dayabhaga<sup id="fnref:p41-1"><a class="footnote-ref" href="#fn:p41-1">2</a></sup> property. Ramanathan v. Subramaniam, 28 I. C. 688, Subramaniam v. Rokku, 20 Mad. 232 overruling Vencataramanna 2. Vecaya, 14 Mad. 377. See Perayya v, Ahmad, 27 Mad. L. J. 236.</p>
+<p>The joint property of a Mitakshara family can be placed under the charge of the Court of Wards by the managing member. Golab Sing v. Raja Seth Gokul Das, 40 Cal. 78 P.C.</p>
+<p>P. 423. Coparceners can sue to recover possession of the entire property against a trespasser let into possession by one of the coparceners, even if he be the manager, by making the latter a party defendant. Narainbhai v. Ranchol, 26 Bom. 141, Jainarayan v. Ram Kishore, 40 Cal. 966 P. C.</p>
+<p>Foot note s—Add Muhammad Sadiq v. Khedan, 1 Pat. L. J. 154 refusing to follow Sati Prosad v. Radhanath, 16 Cal. L. J. 427.</p>
+<p>P. 424. When a bond stood in the name of three members of a joint family and one of them died before suit, the survivors alone have been held entitled to sue on it as the representative character which the family gave to them continued. Ramkishore v. Parmeshri, 14 All. L. J. 255. See 33 All. 272 P.C, 34 All. 567 F. B.</p>
+<p>P. 431. Add the position of a manager is not that of an agent or a partner but is like that of a trustee. Annamalu v Arjun Sing, 30 I. A. 220. See 26 Mad. 544.</p>
+<p>P. 436. Where father and son trade together the presumption is not that the son is a partner but the business becomes joint family business and the acquisitions of both parties become joint property. Narasunhappa v. Chinua, 38 I. C. 744.</p>
+<p>There has been a difference of opinion in Madras about the rights of minor and other coparceners whose names do not appear on a partnership between the managing member and strangers. Spencer, J., held that a coparcener had no right to sue for dissolution or for an account. Phillips, J. held otherwise. Grandhi v. Gangayya, 38 I. C. rrr.</p>
+<p>P. 437. Foot note 4—Add Doraisami v. Nundusami, 38 Mad. 118 F. B.</p>
+<p>P. 463, 1. 14 For ‘to’ read ‘of’</p>
+<p>1.16 add after ‘family’ ‘or of his own interest in such property.’</p>
+<p>1. 16.—Add a separated coparcener when he adopts thereby becomes a member of a joint family and cannot make a valid will, Vencataramayan v7. Subbammal, 42 I. A. 125.</p>
+<p>In Patna it has been held that a coparcener cannot alienate his own undivided interest but in execution his interest may pass and the auction purchaser may sue for partition. Soman Koeri v. Ramkinker, 38 J.C. 222, 1 Pat. L. R. 16.</p>
+<p>Foot-note (1)—.4dd Subba Reddi v. Darasami, 30 Mad. 69, Praglal v. Rameshar, 20 I. C. g21.</p>
+<p>P. 464. L. 5—After ‘consideration’ add ‘of his own share without necessity.’</p>
+<p>In Madras it has been recently held differing from earlier cases that an alienation for consideration of a joint undivided share has effect of an equitable transfer entitling the alienee to sue and to get a decree for partition. Maharaja of Bobbili v. Vencataramangalu, 25 I. C. 585. Contra 25 Mad. 716. 35 Mad. 47, 23 Mad. L. J. 64.</p>
+<p>Foot-note 2.—Add Vadevelum v. Natesa, 37 Mad. 435. Hira Ram v, Udhe Ram, 19 I. C. 861 (Nagpore).</p>
+<p>P. 470. An unjustified alienation by a father or manager without necessity is only voidable and when the sale is set aside, the sons are entitled to mesne profits only “from the date on which they gave notice of their option to avoid it to the purchaser.” Bhrigu Nath v. Narsing, 39 All. 61.</p>
+<p>P. 475, 1. 1—After (1) add ‘the doctrine of necessity has been supposed in such cases to have merged in that of benefit to the estate.’ Sakrabai v. Mangar Lal, 28 Bom. 206. South Indian Export Co. v. Subbier, 28 Mad. L. J. 696. Muneshar v. Arjun Sing, 34 I. C. 738. See 33 1. C. 60, 26 Mad. 505. 17 1. C. 609.</p>
+<p>The Patna High Court has held that when a manager contracts a debt or makes an alienation for necessity and for the benefit of the family, it binds the other coparceners whether they are adults or minors. Mandil v. Megh, x Pat. L. J. 39.</p>
+<p>P. 481. In Nagpore the Full Bench decision of the Allahabad High Court (31 All. 176) to the effect that a Hindu father cannot alienate ancestral property so as to bind his sons, except to pay off an antecedent debt or for legal necessity has not been followed. It has adopted the Bombay and Madras rule that such an alienations for consideration will pass the father’s undivided share. Bhajrag v. Nathuram, 37 I. C. 498. 12 Nag. L. R. 161. See 33 1.C. 60, 26 Mad. 505, 17 1. C. 609.</p>
+<p>P. 481. Foot-note (4)—Add Nandram v. Bhupal, 34 All. 116, Chandradeo v. Mata, 31 All. 176, Rao Raghunath v. ‘Nazir, 19 I. C. 639.</p>
+<p>P. 482. Foot-note (2)—Add Sarabjit v. Garbuksh, 19 Oud Cas. 152. See 191. C. 639. ; ¢_pootnote (3).—Add Tribeni Pershad v. Ram Narain, 20 . C. 951.</p>
+<p>P. 482. Rate of interest at 18 p.c. compound interest is exorbitant and the necessity for borrowing by the father at the rate must be proved. The rate was reduced to ro p. c. simple interest though the debt was for family necessity. Lal Singh v. Surjan Singh, 15 All. L. J. 124, 38 I. C. 564.</p>
+<p>P. 484. On a money decree being executed against the father joint property was attached. The sons brought a suit for a declaration that the debt was illegal and immoral and not binding on them. Pending the suit an order was passed that the right, title and interest of the judgment-debtor should be sold and the sale took place accordingly. The suit of the sons failed. The Privy Council held on the authority of Mahabir Prosad v. Markunda Nath, (17 I. A. 11) that in cases of this kind it is of the utmost importance that the substance and not the mere technicalities of the transaction should be regarded and that notwithstanding the observations in Simbu Nath vw. Golap Sing, (14 I. A. 77), the entire family property passed though it was described as the right title and interest of the judgment-debtor. Sripat Singh Daga v. Maharaja Sir Prodyot Kumar Tagore, 21 C. W. N. 442.</p>
+<p>P. 495. In Allahabad in the latest case on the question, it has been held that when ancestral property is sold in execution of a decree against the father, the sons can set the sale aside only by showing that the debt was illegal or immoral. Panaru Sukul v. Baldeo Sahai, 21 I. C 46. Pakhpal Sing v. Chhutta Sing, 9 All. L. J. 653, Jadunath v Bhabuti, 33 I. C. 785 (Punj.) Gurnarain wv. Gulzari, 17 Oud Cas, 318 Ponnappa v. Pappuyyangar, 4 Mad. 1 F. B.</p>
+<p>P. 499. Foot-note (4)—Add Biswanath v. Jagdip, 40 Cal. 342.</p>
+<p>P. sor. Last line after ‘dismissed’ add the decision has been followed in a recent case in which it was held that when the managing member was sued alone the suit was good but otherwise all the members were necessary parties and if one of them was left out and afterwards brought on the record after the period of limitation the whole suit must be dismissed on the ground of non-joinder. Jugol Kishore v. Gunga Sing, 21 1.C. 712.</p>
+<p>P. 502. Foot-note (3)—Add Lal Bahadur Sing v. Abheru Sing, 13 All. L. J. 138 F. B.</p>
+<p>P. 508. In the Punjab it has been held that where the father at the time of the alienation was leading a licentious life beyond his means, was indulging in drunkenness and debauchery and was without any business or occupation, it is unnecessary to prove that each item of the consideration was spent on immoral purposes. Kishen Sing v. Bhugwan Das, 31 I. C. 476. Ramnath v. Bolaquee, 50 Punj. R. 1913,</p>
+<p>Foot-note (1)—Add 36 Bom. 68, 17 C. W. N 250, 124.</p>
+<p>Foot-note (3)—Add 39 Cal. 843.</p>
+<p>P. 510. Foot-note (1)—Add Sumer Sing v. Liladhur, 33</p>
+<p>Foot-note (2)—Add 37 Mad. 458.</p>
+<p>Foot-note (4)—Add 14 Mad. L. J. 372, 38 I. C. 16r.</p>
+<p>P. 512. Alienation of joint family property for an antecedent time-barred debt is not binding on the sons existing at the time. But the aliance is entitled to the father’s share. In Bombay an alienee without valuable consideration has no right but an alienee for a consideration acquires a right to the share of the father by partition and not to joint possession before patition and in a suit by the son’s possession of the whole may be granted subject to the declaration of the above rights of the alienee. It was also held differing from 21 Bom. 797 and 14 Mad. 408 that the interest that passed to the alienee could not be deminished by the subsequent birth of other sons. Naro Gopal v. Paragowda, 19 Bom. L. R. 69.</p>
+<p>P. 521. Ina very recent case the Privy Council has held that in case of a void gift by the father when some of the sons were born after the alienation, they as well as the sons born before had equal rights to the share so alienated. Ramkishore ». Jainarayun, go I. A. 213.</p>
+<p>A son in the womb can question a will-by the father. Hanumaut v. Bhimacharya, 12 Bom. ro5, Minakshi v. Virapi 8 Mad. 89.</p>
+<p>A gift by a father when a son was in the womb is invalid and its invalidity cannot be cured by his subsequent death. Jogjivan v. Patraj, 38 I. C. 449 (Oude).</p>
+<p>P. 523. Ina mortgage suit against the father and the son, the son was excepted. The Allahabad High Court held that the creditor might afterwards bring a suit against the son for the unsatisfied portion of the decree. (Jogeshwar Rai v. Aurut Rai, 35 All. 302). It has also been held that the creditor may give up the sons who were brought on the record and in execution of the decree against the father alone bring the entire property to sale but the sons can come in the execution proceedings and prevent the sale by showing that the debt was not binding on them being illigal or immoral. Indu Lal, Imperial Bank, 37 All. 214.</p>
+<p>In case of a dond fide and not collusive partition between father and son the Madras High Court held that the creditor would have to bring a fresh suit against the son to enforce the decree against the family property in the son’s hands. (Krishnasami v. Ramasami, 22 Mad. 519). The Allahabad High Court in the most recent case in the question has differed from the Madras Court, (Indar Pal. v. Imperial Bank, 37 All. 214 mentioned above).</p>
+<p>P. 566 It has been held in Madras that an agreement that only the income of the family property should be divided does not prevent partition by metes and bounds as that would be opposed to the ordinary incidents of joint property. Muthusami v. Muthusami, 27 I. C. 3. Subbaraya v. Rajaram 25 Mad. 585.</p>
+<p>Add after 1.13 where no equitable ground is made out for not giving effect to the agreement. (Chaita Dassi v. Madan Chandra Das, 33 I. C. 33).</p>
+<p>P. 567. The mother or any other proper guardian can on behalf of a minor consent to a partition or demand a partition. Pothe Naicken v. Najamma, 28 I. C. 628. A partition made by the adult members in which a minor was given an extra share in recognition of his rights of primogeniture was held binding and enforceable by the minor on attaining majority. Ayudha Sargu Prasad v. Sitaram, 29 All 37. Aumamali Chettry z. Muragasa 30 I. A. 220.</p>
+<p>Foot-note I.—Add Bale v. Girja, 20 I. C. 563 (Nagpore).</p>
+<p>Foot-note (3).—Add Sarabjit v. Indrajit, 27 All. 203</p>
+<p>P. 580, Where a coparcener was refused partition and remained out of possession and received no profits for 12 years and was denied maintenance, his claim was held to be barred.</p>
+<p>The burden of proof was on the purchaser of the share of a coparcener who was admittedly out of possession to show that his vendor had been excluded within 12 years of suit. Sinnasami v. Subana, 26 I. C. 904. Ram Lakhiv. Durga Charan Sen, 11 Cal. 680.</p>
+<p>Add to foot-note (8)—Jogendra v. Baldeo, 35 Cal. 961. Kulada v. Haripada, 40 Cal. 407.</p>
+<p>P. 610. In the Punjab it has been held that the gains of a Vakil educated at family expense was joint property. Gokul Chand vw. Hakim, 34 I. C. 714.</p>
+<p>P. 615. Note 3.—Add. Sudarsanam v. Narasinhati 25 Mad., 149 P. C.</p>
+<p>P. 631. Add in the end—The Smriti Chandrika says that a partition after reunion should be made according to the property brought into the common fund by each one of the members The Mayukha lays down that notwithstanding inequality of property brought in at reunion partition must be made on the basis that each had equal shares. The Madras High Court has ina case of partition after reunion given effect to the rule of the Smriti Chandrika. (Masjanath v. Narayana, 5 Mad. 362). But the Bombay High Court in a recent case has differed from it and given effect to the rule of the Mayukha. (Pranjivandas v. Icharam, 17 Bom. L. R. Jor, 30 I. C. 918). In another recent case the Madras High Court has held that on a partition in a reunited family as in an ordinary joint family, jewels made from the common fund exclusively used by some of the female members are their separate property and are not liable to partition. After a reunion the subsequent interest of the members could not be identical with the interest of coparceners in an ordinary joint family, and each members should have interest proportionate to the property brought in by him at reunion and ina second partition the shares will be proportionate to the properties brought in by each member at reunion and reunited coparceners are merely tenants in common. Before partition property goes by survivorship. After reunion the case is one of succession though the rule of succession may be different from that of separated individuals. (Alamelumauguthayaramma v. Namberummal Chetty, 15 Mad. L. J. 353, 23 I. C. 824.)</p>
+<p>The opinion has been expressed in Sastri Golap Chunder Sircar’s learned book on Hindu Law that a reunited son cannot claim preference to a son who is separate. Mayne and West and Buhler are of a different opinion and the Mayukha has specially given preference to the reunited son. The rule of the Mayukha has been adopted by the Nagpore Court (Sital y. Khetri, 21 I. C. 597) and the judgments of other Courts also favour this position. (Fakirappa v. Yellappa, 22 Bom. 1o4, Ramasami v. Vencatasam, 16 Mad. 490 P. C).</p>
+<p>P. 665. In Bombay also the Dattaka Chandrika has been considered as a work of authority. (Waman v. Krishnaji, 14 Bom. 257 F. B).</p>
+<p>P. 682. Foot-note (8)—Add Sundiji Sundiji, 32 Mad. L. J. 47, 38 I. C. 164.</p>
+<p>The Chief Court of Lahore has held that the Khatris of Lahore can adopt a daughter’s son. Nikki v. Giyar Mal, 34 I. C. 478.</p>
+<p>Foot-note (5)—Add Putta Lal v. Parvati, 42 I. A. 156.</p>
+<p>P. 700, 1. g—After sister’s son add ‘and daughter’s son.’</p>
+<p>P. 701, 1. 7—After Madras add and Bombay.</p>
+<p>l. 15—Add ‘even in the case of the twice born castes.’</p>
+<p>1. 2o—Add after the above was written, the Privy Council has so held (Bal Gangadhur ‘Tilak v. Srinivash, 42 I. A. 135). Sir A. T. Mukerji, J., in a learned judgment has- doubted the authenticity of the Dattaka Chandrika and expressed the opinion that the Datta Homa is not necessary in any case. (Katki v. Lakpati, 20 Cal. L. J. 319).</p>
+<p>P, 703. In the Punjab it has been beld that the strict Hindu Law about ceremonies of adoptions is rarely observed there and the giving and accepting a child in adoption is what is essential even in the case of the twice-born Khatri. Nikki v. Gujar Mul, 34 I. C. 478. Harsahai v. Bhawan, 43 Punj, R. 1869. Musamut Parmeshri v. Vasdeo, 35 Punj. R. 1885.</p>
+<p>P, 704. The Privy Council recently held that Agarwala Jainas belonged to the twice-born castes governed by the Mitakshara and a custom in derogation of Hindu Law must be proved by the party alleging it. Rup Chand v. Jamba, 37 LA. ror.</p>
+<p>Foot-note (4)—Add Kuppasami Reddi v. Vencatalakshmi, 31 I. C. 865, 18 Mad. L. J 434. Asita v. Nerode, 20 C. W. N. gor.</p>
+<p>P. 707. Anadoption does not take away the right of alienating self-acquired property. Taj Mulah v. Jugmohun, 1 Punj. L. J. 529. Sriramkrishna v. Court of Wards, 22 Mad. 888 P. C.</p>
+<p>P, 708, In the most recent case on the question it has been held that an agreement between the natural father and the adopting mother by which the latter retained the right of management during her life-time was not binding on the adopted son as it was not fair and reasonable. Purshottom v. Rukhmabai, 23 I. C. 577.</p>
+<p>P. 713. Translation of the Dattaka Chundrika, Sec. V p. 24-25 has been found to be incorrect, 32 I. C. gor.</p>
+<p>1. 14.—Add since the above was written a Full Bench of the Madras Court has set aside the decision and also the decision that the concubine must be one who could be married according to the rules of his caste and has also expressed a doubt on the decision that a dancing girl attached to a temple could not be considered as a continuous concubine Soundarayam v. Arunachelam, 39 Mad. 136 F. B.</p>
+<p>P. 723. Where there no need of adoption, no books of account showing the expenses incurred at adoption, no feast, no notification to the Government and ceremonies were of briefest kind and the boy was not taken to the adopter’s house the proof of adoption failed, Diwakar v, Chandan Lall, 44 Cal. 201 P.C.</p>
+<p>P. 733. Dryamushyayana as mentioned in Mitakhara is obsolete but the Nitya Dwamushyana is still recognized in the Bombay Presidency. In that a stipulation that the adopted boy is the son of both parents is necessary and must be proved even if the boy be the only son of a brother. In the kevala adoption there is an entire cessation of the connection of an adopted boy with the natural father’s. family. Laxmipatirao, v. Vencatesh, 381. C. 552, 19 Bom. L. R. 23.</p>
+<p>P. 771. Inthe latest case on the question it has been held that the illegitimate son is entitled to one-third of the estate when there is a daughter. (Gangabai v. Bandu, 32 I. C. 786, 18 Bom. L. R. 70). The judges were of opinion that according to the rule of construction adopted by the Mitakshara, the illegitimate son would be entitled to half the share of a legitimate son or daughter, if there were two legitimate sons, 7.¢., 14th of estate, but they adopted the rule of the 34rd as it had been established by a long series of cases in Bombay, Madras and Allahabad. What would be share of the illegitimate son if there were more than one daughter or son has not been decided.</p>
+<p>P. 771. Pollution on account of birth in a family does not vitiate adoption. Asita v. Nerode, 20 C. W. N. go.</p>
+<p>773- Ina recent case the Privy Council declined to decide the question whether the son of a Kshatriya female married to the illegitimate son of a Kshatriya by a Muhammadan woman was legitimate but it was held that he could take under a will in which he was described as a legitimate son. Bhya Sher Bahadoor v, Bhya Gunga Buksh, 36 All. tor P.C.</p>
+<p>P. 894. Foot-note (3)—Add Babu Rita Koer v. Puran, Pat. L. J. 58r.</p>
+<p>P. 915. Though a Mutt is governed by its special customs, the general usage to be presumed is that the head of a Mutt has the right to nominate his successor in his lifetime. He has, however, no right to alienate any portion of the Mutt property except for proper and necessary purposes.</p>
+<p>Rajaram v. Bakarta, 38 I. C. 221—see 33 Mad. 265 F. B 43 Cal. 707. P. C. 33 I. 583.</p>
+<p>A female is not disqualified from succeeding to a hereditary religious office and getting such duties as she may be incompetent tc performed by proxy. Raja Rajeswari v. Subramania, 40 Mad. 105.</p>
+<p>P. 936. Where a Hindu by will directed that certain idols should be maintained out of the income of the property, the balance to be appropriated by the heirs, the bequest was a charge and not an endowment. Gunga Kunwari v. Pande Har Narayun, 15 All. L. J. 182, 38 I. C. 166.</p>
+<p>P.947. The members of the family of Pujaris having rights to the offerings of an ancient temple cannot alienate their rights to third parties and such alienations are void being against public policy ‘and there can be no estoppel. Pancha Thakoor v. Bindeswari 37 I. C. 960 (Patna).</p>
+<p>P. 977. Foot-note (3)—4dd Jagdamba v. Wazir, 38 I. C. 255 {Serampore case).</p>
+<p>P. 980. A creditor having a money decree against the holder of an impartible estate governed by the Mitakshara though he had not attached the! property could follow the property in the hands of the successor of the latter as his assets liable for his debts Shyam Lal Sing v. Raja Bejoy Narayan, 2 Pat. L. J. 136 F. B. 39, I. C. 36.</p>
+<p>P. 993. Kutchi Memonsare governed by the Hindu Law in matters relating to succession and kindred matters but are governed by Mahammadan Law in matters of guardianship. Siddick v. Mahomed Hossien, 37 I. C. 728. (1916) 2 Mad. W. N. 341.</p>
+<p>P. 996. A Hindu marrying a Burmese Kalac and becoming a Kalac may be a Hindu, (33 Mad. 342). Itis not necessary to be a Hindu by birth to be governed by Hindu Law. There may be unorthodox Hindus—37 I. C. 780.</p>
+<p>1016. In case of urgent and imperative necessity or where a transaction from its nature must necessarily be beneficial to a minor, a de facto guardian who is not the guardian in law can alienate both moveable and immoveable property of a minor. Hyderaian v. Syed Ali, 37 Mad. 514 Abid Ali z. Mahomed, 38 All. 177, Abul Hossin v. Mohammad, 35 I. C. 248, 19 Mad. L. J. 248.</p>
+<p>P. 1016. Anunauthorized guardian who is not the guardian in law but only de facfo guardian can assume, important responsibilities in relation to the minor’s property but cannot clothe himself the legal power to sell it. Matadin v. Ahmad Ali, 34 All. 213 P. C.</p>
+<p>All the members of the joint family are personally liable for a debt contracted by the manager for the purposes of the family Sita Ram Sonar v. Raj Kumar, (Patna) 381.C 691, following Chalainayya v. Varadavy, 22 Mad. 166.</p>
+<p>A surety obligation of the father is binding on the son even when no money had been advanced. Deo Narain v. Lal Harihar, 38 I. C. 821, 20 Oud. Cas. 1. Rasik Lal v. Singhaswar 39 Cal. 843. Sitaramayya v. Vencatramanna, 11 Mad. 373. Venkitachala v, Chettikuram, 28 Mad. 377.</p>
+<p>ADDENDA.</p>
+<p>Ona simple bond executed by a Mitakshara father a decree may be passed against the father personally and against the son to the extent of the coparcenary property unless the son can show that the debt was immoral there being no duty on the creditor to show that the loan was for family purposes. Nathuni Sahu v. Baijnath, 2 Pat. L. J. 212, Ramasami v. Ulaganathan, 22 Mad. 49 F. B.</p>
+<p>The managing member of a joint Hindu family who has executed an agreement to sell immovable joint property, if the agreement cannot be executed against the joint property, is personally liable for damages for breach of contract. Adikesavan v. Gurunatha, 40 Mad. 338 F B.</p>
+<p>The managing member is not entitled without the consent of the other members to spend the family funds for his own defence in a criminal charge. Nathu Rai v. Donyal, 2 Pat. L. J. 166.</p>
+<p>The Patna High Court has held disagreeing with Lala Suraj Prosad v. Golab Chand that a minor son not made a party even with knowledge in a mortgage suit against the father cannot bring a redemption suit only on that ground notwithstanding order XXXIV, rule 1 and Sec. 85, Transfer of Property Act. “If the mortgage was a family transaction the whole family is on the record through the head of the family. All that the junior members can claim is that they ought not to be debarred from trying in a suit of their own the fact or the nature of the transaction.” Raghunundun v. Parmeswar, 39 I. C. 779, 2 Pal. L. J. 306.</p>
+<p>A gift of land to a widow by her husband is presumably for her life. Properties acquired by a Hindu widow out of the income of the life estate and not kept separate are accretions. Sasisnau v. Sibnarain, 39 I. C. 755.</p>
+<p>A Mohunt or Manager of a temple can make only temporary arrangements and in case of the grants of a permanent lease or alienation, it is for the lessee to show necessity for the arrangement, even if it is a commutation of service rent, but it is necessary to set aside such arrangement within 6 years of the death of the Mohunt who made the alienation. Surya Dutt Doloi v. Ekadahea, 39 I. C. 522.</p>
+<p>When the lender and borrower are both dead and when successive Mohunts have recognized a mortgage the Court should be more easily satisfied of its necessity than in the case of a debt of recent date. Murgesam v, Gnana Sambandh, 40 Mad., 402 P. C.</p>
+<p>It is a breach of duty on the part of a Mohant or Shebait to grant a permanent lease either of agricultural or town lands without necessity, even if the transaction be pecuniarily profitable and reasonable and prudent. Benefit was not defined but preservation of the estate from destruction, protection of it or portions of it from injury or deterioration by inundation, defence against hostile litigation and such things were held to be benefits.</p>
+<p>The finding that for a long time permanent leases of temple lands are being granted and the alienees are in undisturbed possession is not sufficient for establishing custom. Palaneappa v. Sreemati, 39 I. C. 722, 21 C. W. N. 729 P. C.</p>
+<p>When the managing members of a joint Mitakshara family mortgage the family property neither for necessity nor for antecedent debt, the mortgage is wholly invalid and no equities arise by which the shares of the mortgagors may be bound except under special circumstances. The question whether such equities would arise when there was an express or implied representation of authority to charge the property as decided in the case of Mahabeer Pershad v. Ramyad Sing (20 W. R. 192) was left undecided.</p>
+<p>Lachhman Prasad v. Narain Prasad, 40 I. C. 284 P. C.</p>
+<p>Institution of a suit for partition though the suit may be dismissed is sufficient to constitute separation.</p>
+<p>Kawal Nain v. Budh Sing, 40 I. C. 286 P. C.</p>
+<p>It is the pious duty of sons to pay debts incurred by the father for defending himself against a criminal charge.</p>
+<p>Ohuman Chaudhury v. Ram Sunder, 39 I. C. 861.</p>
+<p>Usage governs succession to religious institutions.</p>
+<p>Ram Parkash Das v, Anand Das, 43 Cal. 707 P. C.</p>
+<p>It is by the ordination of the head of a Mull that a Sanyasi can be a members of it.</p>
+<p>Narayana »v. Ittule, 39 I. C. 893.</p>
+<p>Art. 49 of the Limitation Act is inapplicable to a suit to declare an alienation by a natural guardian invalid.</p>
+<p>Appana v. Appana, 40 I. C. 405.</p>
+<p>It is sufficient to effect a severance of joint rights to execute a unilateral declaration of separation which does not require registration.</p>
+<p>Sikhamani v, Ammani, 40 I. C. 36.</p>
+<p>The transferee of a house from a cowidow has no right to disbursement for improvement.</p>
+<p>Musmut Nandi v. Sarup Lal, 40 I.C. 71, 15 AIL L. J. 509.</p>
+<p>The father in a Mitakshara family can with the consent of the adult son and of relations interested in the minor son can make a valid disposition by will in favour of female members of his family provided 1t 1s reasonable.</p>
+<p>Appan Patrachaniar v Srinivashachanriar, 40 I C 118,</p>
+<p>32 Mad. L. J. 364.</p>
+<p>After a partial partition the possession of one member of the undivided portion 1s on behalf of all Jagdamb z. Bikulal, 40 I. C. 115.</p>
+<p>A gift by a widow of the entire estate to the next reversioner is valid in Allahabad. Sham Rathi v. Jaiccha Kunwas, 40 I. C. 117, 15 All. L. J. 304°</p>
+<p>The Patna High Court has held that a son could sues for partition even when his fathe: and grand father was living. It was also held that the existence of a minor who was not 1epresented in the suit would not vitiate the decree if 1t was not prejudicial to him. Ajodhya v. Manohar, 401.C. 131.</p>
+<p>Specific performance of a contract for sale by the manager of a Mitakshara family can be enforced even when there are minors but not unless it 1s shown to be for the benefit of the minors. Hari Charan z. Kavla Rai, 1 Pat. L. W. 587.</p>
+<p>P. 354, 1 6. In Madras the same rule has been established.</p>
+<p>Mittukarapa z. Sellatamal, 39 Mad. 298.</p>
+<p>Authourity to adopt does not curtail powers of widow.</p>
+<p>Akanmal 2. Vinkayya, t2 Mad. L. J. 1.</p>
+<p>Widow’s position is analogous to that of a tenantin-tail. 3C. W.N. 637.</p>
+<p>Father’s sister has been preferred in Bombay and Nagpore as Bandhu to the maternal grandfather. Madho v. Janki, 36 I. C. 514; Saguna »v. Sadasiva, 28, Bom. 710.</p>
+<p>awtat qraragerat warat yerrear</p>
+<p>Smriti on Sraddha cited in the Nirnaya Sigdhu.</p>
+<p>WaT Gertrerqynathraa fart.</p>
+<p>wanna g gente afvesra saftey</p>
+<p>Text of Vridha Manu cited in the Prithvi: Chandrodaya and from it, in the Nirnaya Sinhhu.</p>
+<p>are tener, wrafiorert fir</p>
+<p>Wy SYM, TAT HAT |.</p>
+<p>aarfe afente gmail arene far</p>
+<p>TAS Yea ee Tyrdarieet We; TMT serene ETT ua fara warTaTTay gare aT ae earflts rer VU Taher frerreer xfrary afiqaiaey fe areata wert het Firger, aerial wat Tet frarergi tam: fraqaatty, frdfeqat Ve Tet aerfuefrat we: UTA Hae werigheahe HA are fort ey ae wafer catia mrarrend fer’ ange egatteti: Saag aTe wait forraa werfreriaaay (Re</p>
+<p><em>Scan pages 37–54 of the <a href="https://archive.org/details/Hindu1">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p38-1">
+<p>All. 155, Baldeo Sing v. Mathura Koeri, 33 All. 783.&#160;<a class="footnote-backref" href="#fnref:p38-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-1">
+<p>there may be a suit for account against the Kurta but no money relief can be granted. Sarat Kumar v. Bholanath, 15 I. C. 616,</p>
+<p>P. 422. Under the Mitakshara, no succession certificate is necessary even for a minor adopted son in respect of ancestral&#160;<a class="footnote-backref" href="#fnref:p41-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="abbreviations.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: ABBREVIATIONS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+ABBREVIATIONS
+</div>
+</div>
+</a>
+<a href="corrigenda.html" class="md-footer__link md-footer__link--next" aria-label="Next: CORRIGENDA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+CORRIGENDA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
